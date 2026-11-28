@@ -1130,7 +1130,7 @@
       if ((!av.length && !(me && me.constituidas)) || !$('#directo')) return;
       $('#directo').hidden = false; jornada(); soloElectorales();
       $('#d-nombre').textContent = META.directo.nombre || y;
-      $('#d-esc').textContent = pct(0);
+      verEsc(false);   // antes de las 21:00 (sin escrutinio) no se enseña «Escrutado 0,0 %», solo la participación
       $('#d-estado').textContent = av.length ? `${TPROVS ? 'en toda España, ' : ''}participación en el ${av.length > 1 ? '2.º' : '1.er'} avance de Interior: ${pct(Math.round(av[av.length - 1] * 10) / 1000)}`
         : `mesas constituidas: ${me.constituidas.toLocaleString('es-ES')} de ${me.total.toLocaleString('es-ES')}`;
       $('#d-seats').innerHTML = ''; $('#d-seats').style.display = 'none'; $('#d-leg').innerHTML = '';
@@ -1190,7 +1190,7 @@
     const box = $('#directo'); box.hidden = false; jornada(); soloElectorales();
     const h1 = HOME(); if (enCasa && h1.zoom !== view.zoom) { view = { ...view, ...h1 }; dk.setProps({ initialViewState: view }); }
     $('#d-nombre').textContent = (F.simulacro ? 'Simulacro con datos del 23J · ' : '') + (META.directo.nombre || y);
-    $('#d-esc').textContent = pct(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
+    verEsc(true); $('#d-esc').textContent = pct(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
     const t = F.actualizado ? new Date(F.actualizado) : new Date();
     $('#d-estado').textContent = 'actualizado a las ' + t.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
     const ord = FCOD.map((c, k) => k).filter(k => seats[k] > 0 || nat.f[k] / nat.val > .01)
@@ -1205,6 +1205,18 @@
     $('#d-leg').innerHTML = ord.map(k => `<span><b style="background:${FAM[k].color}"></b>${nomF(FAM[k], y)} <span class="n">${seats[k]}</span> <span class="mut">${pct(nat.val ? nat.f[k] / nat.val : 0)}</span></span>`).join('');
     if (TPROVS) cajaTerritorio(F, y);
     sync();
+  }
+  // «· Escrutado X» del recuadro del directo: oculto mientras solo hay avances (antes de las 21:00), visible con el escrutinio
+  function verEsc(si) {
+    const b = $('#d-esc'); if (!b) return;
+    let w = document.getElementById('d-escw');
+    if (!w) {
+      w = document.createElement('span'); w.id = 'd-escw';
+      const t = b.previousSibling; b.parentNode.insertBefore(w, b);
+      if (t && t.nodeType === 3) w.appendChild(t);
+      w.appendChild(b);
+    }
+    w.hidden = !si;
   }
   // en el mapa de una comunidad o una provincia (?t=), el recuadro del directo con las cifras de Interior de ese territorio
   // (ámbito PR o CM: escrutado, votos y escaños), no las de España
