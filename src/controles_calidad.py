@@ -270,18 +270,25 @@ def comprobar_navegador(informes, rutas, ancho=390):
         for inf in informes.values():
             inf.aviso('Navegador', 'no hay Node: no se han abierto las piezas en el navegador')
         return
-    try:
-        r = subprocess.run(['node', script, str(ancho)] + [rutas[s] for s in informes if s in rutas],
-                           capture_output=True, text=True, timeout=600, cwd=RAIZ)
-        res = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else None
-    except Exception as e:
-        res, r = None, None
-        err = str(e)
-    if not isinstance(res, dict) or 'piezas' not in res:
-        motivo = ((r.stderr.strip().splitlines() or [''])[0][:300] if r is not None else err) or 'sin salida'
-        for inf in informes.values():
-            inf.aviso('Navegador', f'no se pudo abrir el navegador: {motivo}')
-        return
+    # Por tandas de 30 páginas, cada una con su tiempo: un PR con piezas nuevas toca las ~280 páginas («Sigue leyendo») y una sola
+    # llamada pasaba de los 600 s, así que no se comprobaba ninguna (PR #761, 28-11-2026)
+    todas = [rutas[s] for s in informes if s in rutas]
+    res = {'piezas': {}}
+    for i in range(0, len(todas), 30):
+        tanda, r, err = todas[i:i + 30], None, ''
+        try:
+            r = subprocess.run(['node', script, str(ancho)] + tanda, capture_output=True, text=True, timeout=600, cwd=RAIZ)
+            parte = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else None
+        except Exception as e:
+            parte, err = None, str(e)
+        if not isinstance(parte, dict) or 'piezas' not in parte:
+            motivo = ((r.stderr.strip().splitlines() or [''])[0][:300] if r is not None else err[:300]) or 'sin salida'
+            por_ruta = {v: k for k, v in rutas.items()}
+            for ruta in tanda:
+                if por_ruta.get(ruta) in informes:
+                    informes[por_ruta[ruta]].aviso('Navegador', f'no se pudo abrir el navegador: {motivo}')
+            continue
+        res['piezas'].update(parte['piezas'])
     por_ruta = {v: k for k, v in rutas.items()}
     for ruta, d in res['piezas'].items():
         inf = informes.get(por_ruta.get(ruta))
