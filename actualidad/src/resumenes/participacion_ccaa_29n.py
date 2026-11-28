@@ -27,29 +27,7 @@ mm = lambda d: 'más' if d > 0 else 'menos'
 NACIONAL = 'participacion-elecciones-generales-2026'
 DAT = RAIZ / 'actualidad/src/resumenes/datos'
 
-# nombre, slug, «en …», provincias, slug de «El mapa electoral de…»
-CCAA = [
-    ('Andalucía', 'andalucia', 'en Andalucía', ['04', '11', '14', '18', '21', '23', '29', '41'], 'mapa-electoral-andalucia-29n'),
-    ('Aragón', 'aragon', 'en Aragón', ['22', '44', '50'], 'mapa-electoral-aragon-29n'),
-    ('Asturias', 'asturias', 'en Asturias', ['33'], 'mapa-electoral-asturias-29n'),
-    ('Baleares', 'baleares', 'en Baleares', ['07'], 'mapa-electoral-baleares-29n'),
-    ('Canarias', 'canarias', 'en Canarias', ['35', '38'], 'mapa-electoral-canarias-29n'),
-    ('Cantabria', 'cantabria', 'en Cantabria', ['39'], 'mapa-electoral-cantabria-29n'),
-    ('Castilla y León', 'castilla-y-leon', 'en Castilla y León', ['05', '09', '24', '34', '37', '40', '42', '47', '49'], 'mapa-electoral-castilla-y-leon-29n'),
-    ('Castilla-La Mancha', 'castilla-la-mancha', 'en Castilla-La Mancha', ['02', '13', '16', '19', '45'], 'mapa-electoral-castilla-la-mancha-29n'),
-    ('Cataluña', 'cataluna', 'en Cataluña', ['08', '17', '25', '43'], 'mapa-electoral-cataluna-29n'),
-    ('Comunitat Valenciana', 'comunitat-valenciana', 'en la Comunitat Valenciana', ['03', '12', '46'], 'mapa-electoral-comunitat-valenciana-29n'),
-    ('Extremadura', 'extremadura', 'en Extremadura', ['06', '10'], 'mapa-electoral-extremadura-29n'),
-    ('Galicia', 'galicia', 'en Galicia', ['15', '27', '32', '36'], 'mapa-electoral-galicia-29n'),
-    ('Madrid', 'madrid', 'en la Comunidad de Madrid', ['28'], 'mapa-electoral-madrid-29n'),
-    ('Murcia', 'murcia', 'en la Región de Murcia', ['30'], 'mapa-electoral-murcia-29n'),
-    ('Navarra', 'navarra', 'en Navarra', ['31'], 'mapa-electoral-navarra-29n'),
-    ('País Vasco', 'pais-vasco', 'en el País Vasco', ['01', '20', '48'], 'mapa-electoral-pais-vasco-29n'),
-    ('La Rioja', 'la-rioja', 'en La Rioja', ['26'], 'mapa-electoral-la-rioja-29n'),
-    ('Ceuta y Melilla', 'ceuta-y-melilla', 'en Ceuta y Melilla', ['51', '52'], 'mapa-electoral-ceuta-melilla-29n'),
-]
-assert sorted(c for x in CCAA for c in x[3]) == [f'{i:02d}' for i in range(1, 53)]
-slug_de = lambda c: f'participacion-elecciones-generales-2026-{c[1]}'
+from participacion_territorios import CCAA, slug_de, titulos  # noqa: E402
 
 # ---------- Datos comunes ----------
 AV = pd.read_csv(RAIZ / 'data/censo/avances_participacion.csv', dtype={'mun_code': str})
@@ -134,14 +112,14 @@ def una(c):
         assert cober > 95, (nombre, cober)
         DC = C14 - R23['p14']
         D.update(E14=E14, C14=round(C14, 3), DC=round(DC, 3))
-        TIT = f'Participación {en} a las 14.00 del 29N: {p(C14)} %, {p(abs(DC))} puntos {mm(DC)} que en 2023'
         lead = (f'<p data-tipo="dato">A las 14.00 del 29N había votado el {p(C14)} % de los electores residentes {en}, '
                 f'según el avance del Ministerio del Interior por municipio. Son {p(abs(DC))} puntos {mm(DC)} que a la misma hora de julio de 2023 ({p(R23["p14"])} %). '
                 f'En el conjunto de España, el {p(E14)} %.</p>\n')
     else:
-        TIT = f'Participación {en} en las elecciones generales: la serie desde 2004'
         lead = (f'<p data-tipo="dato">A las 14.00 de julio de 2023 había votado el {p(R23["p14"])} % de los electores residentes {en}, y a las 18.00, '
-                f'el {p(R23["p18"])} %. Al final del día, con el voto por correo, votó el {p(R23["pf"])} %.</p>\n')
+                f'el {p(R23["p18"])} %. Al final del día, con el voto por correo, votó el {p(R23["pf"])} %.</p>\n'
+                f'<p data-tipo="contexto">El Ministerio del Interior da el primer avance del 29N hacia las 14.00 y el segundo hacia las 18.00. Esta página se actualiza con cada uno, '
+                f'con el dato {"provincia a provincia, " if len(provs) > 1 else ""}municipio a municipio y por secciones. El de tu municipio, en cuanto llega, en {L(NACIONAL, "el buscador de participación")}.</p>\n')
     # Serie
     filas = [(r['nombre'], r['p14'], 'var(--otros)', f'{p(r["p14"])} %') for r in H] + ([('29N (2026)', C14, ACC, f'{p(C14)} %')] if hay else [])
     partes.append(lead + figura(f'La participación a las 14.00 {en}, elección a elección',
@@ -242,7 +220,7 @@ def una(c):
             'Cálculo: participacion_ccaa_29n.py, en actualidad/src/resumenes.')
     datos_js = ('<style>\n:root{--baja:#1b8fa8}\n@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--baja:#2a9ab4}}\n:root[data-theme="dark"]{--baja:#2a9ab4}\n</style>\n'
                 '<script>const D=' + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + ';</script>\n')
-    DEK = 'PENDIENTE: se escribe con el dato de las 14.00.' if hay else 'Borrador con la historia: el dato del 29N entra con el avance de las 14.00.'
+    TIT, DEK = titulos(c)
     pieza(slug, f'Participación {en}', TIT, DEK, '29 de noviembre de 2026', cuerpo, preguntas, enlaces, foot, scripts=datos_js)
     return slug, TIT
 

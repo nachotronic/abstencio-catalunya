@@ -1,0 +1,28 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-madrid",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 40,8 % de los electores residentes",
+      "cifra": "40,8",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Madrid, y a las 18.00, el 53,7 %. Al final del día,",
+      "cifra": "53,7",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 74,1 %.",
+      "cifra": "74,1",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

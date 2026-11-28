@@ -1,0 +1,38 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-cataluna",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 36,8 % de los electores residentes",
+      "cifra": "36,8",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Cataluña, y a las 18.00, el 48,7 %. Al final del día,",
+      "cifra": "48,7",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 65,4 %.",
+      "cifra": "65,4",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    },
+    {
+      "texto": "votaba más gente en Tarragona (37,6 %) y menos en Girona",
+      "cifra": "37,6",
+      "calculo": "D[\"PROV\"][\"Tarragona\"][\"p23\"]"
+    },
+    {
+      "texto": "(37,6 %) y menos en Girona (34,7 %).",
+      "cifra": "34,7",
+      "calculo": "D[\"PROV\"][\"Girona\"][\"p23\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

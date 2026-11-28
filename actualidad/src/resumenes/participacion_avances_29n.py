@@ -21,6 +21,7 @@ import numpy as np
 import pandas as pd
 
 from comun import BASE, RAIZ, esc, figura, n, barras, mapa_provincias, pieza
+from participacion_territorios import CCAA, slug_de
 
 A = BASE + 'actualidad/'
 L = lambda s, t: f'<a href="{A}{s}/">{t}</a>'
@@ -260,18 +261,17 @@ carga();setInterval(carga,60000);})();</script>
 """)
 
 # ---------- Texto ----------
-if A26:
-    TITULO = f'Participación a las 14.00 del 29N: {p(E14)} %, {p(abs(D14))} puntos {"más" if D14 > 0 else "menos"} que en 2023'
-    DEK = 'PENDIENTE: se escribe con el dato de las 14.00.'
-else:
-    TITULO = 'Participación a las 14.00 en las elecciones generales: la serie desde 2004'
-    DEK = 'Borrador con la historia: el dato del 29N entra con el avance de las 14.00.'
+# Título y entradilla fijos (Nacho, 28-11: se publica por la mañana y no se tocan con los avances; el dato va en el cuerpo)
+TITULO = 'Participación en las elecciones generales 2026: a las 14.00 y a las 18.00, municipio a municipio'
+DEK = ('Busca cuánto ha votado tu municipio en los avances de Interior y compáralo con la misma hora de 2023. '
+       f'En las generales desde 2008, el avance de las 14.00 anticipó en {len(ACIERTA14)} de {len(PARES)} si la participación final subía o bajaba.')
 
 if A26:
     c26 = f'''<p data-tipo="dato">A las 14.00 del 29N había votado el {p(E14)} % de los electores residentes en España, según el avance del Ministerio del Interior. Son {p(abs(D14))} puntos {"más" if D14 > 0 else "menos"} que a la misma hora de julio de 2023 ({p(R23['p14'])} %) y {p(abs(D14_19))} {"más" if D14_19 > 0 else "menos"} que en noviembre de 2019 ({p(R19N['p14'])} %), las últimas generales celebradas en otoño.</p>
 '''
 else:
     c26 = f'''<p data-tipo="dato">A las 14.00 de julio de 2023 había votado el {p(R23['p14'])} % de los electores residentes en España, y a las 18.00, el {p(R23['p18'])} %. En noviembre de 2019, las últimas generales celebradas en otoño, el {p(R19N['p14'])} % y el {p(R19N['p18'])} %.</p>
+<p data-tipo="contexto">El Ministerio del Interior da el primer avance del 29N hacia las 14.00 y el segundo hacia las 18.00. Esta página se actualiza con cada uno; el buscador enseña el dato de tu municipio en cuanto llega.</p>
 '''
 
 cuerpo = c26 + BUSCADOR + f'''{g_nac}
@@ -294,6 +294,8 @@ else:
     cuerpo += f'''<p data-tipo="dato">En 2023, a las 14.00 votaba más gente en Valencia ({p(PR14['2023_07']['46'])} %) y Castellón ({p(PR14['2023_07']['12'])} %), y menos en Melilla ({p(PR14['2023_07']['52'])} %), Ceuta ({p(PR14['2023_07']['51'])} %) y las dos provincias canarias, donde el avance es una hora antes.</p>
 {g_prov}
 '''
+cuerpo += ('<h2>Comunidad a comunidad</h2>\n<p data-tipo="contexto">La participación de cada comunidad, provincia a provincia, municipio a municipio y por secciones, '
+           'y lo que votaron en 2023 los barrios donde más sube y más baja: ' + ', '.join(L(slug_de(c), c[0]) for c in CCAA) + '.</p>\n')
 cuerpo += f'''<h2>Lo que no dice</h2>
 <p data-tipo="contexto">El avance es una foto de media jornada: no cuenta el voto por correo y en Canarias se da a las 13.00, hora de las islas. Que la participación suba o baje en un sitio no dice quién ha ido a votar ni a quién: la comparación con el voto de 2023 es una relación entre municipios, no una previsión del resultado. Dentro de cada grupo hay pueblos y ciudades que votaron de manera muy distinta, y una parte de las diferencias entre grupos es de región: Cataluña, Canarias o Galicia votan a su propio ritmo. La participación final y los resultados, desde las 20.00 en {L("a-que-hora-resultados-elecciones-generales-29n", "la guía de horarios de la noche electoral")} y en <a href="{BASE}elecciones/resultados-elecciones-generales-2026/">los resultados de las elecciones generales 2026</a>.</p>
 '''
