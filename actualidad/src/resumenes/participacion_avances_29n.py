@@ -25,8 +25,8 @@ from comun import BASE, RAIZ, esc, figura, n, barras, mapa_provincias, pieza
 A = BASE + 'actualidad/'
 L = lambda s, t: f'<a href="{A}{s}/">{t}</a>'
 p = lambda v: n(v, 1)
-s1 = lambda v: f'{v:+.1f}'.replace('.', ',').replace('-', '−')
-SLUG = 'participacion-14-horas-29n-historico'
+s1 = lambda v: '0,0' if round(v, 1) == 0 else f'{v:+.1f}'.replace('.', ',').replace('-', '−')
+SLUG = 'participacion-elecciones-generales-2026'
 DATOS26 = RAIZ / 'actualidad/src/resumenes/datos/avances_29n.json'
 WORKER = json.load(open(RAIZ / 'generales-2026/data/meta.json'))['directo']['url']
 
@@ -44,6 +44,18 @@ if '--capturar' in sys.argv:
         sys.exit('El fichero guardado ya tiene el avance de las 18.00 y el Worker no: no se sobrescribe')
     DATOS26.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     print('guardado', DATOS26, out['es'], len(out['avmun']), 'municipios')
+    # Avance por sección (el Worker suma las mesas: {cod10: [[censo, votantes] del 1.er avance, [lo mismo] del 2.º]})
+    filas = []
+    for pp in sorted(av['pr']):
+        try:
+            with urllib.request.urlopen(WORKER.replace('resultados.json', f'secciones/{pp}.json'), timeout=60) as r:
+                sc = json.load(r).get('av') or {}
+        except Exception as e:   # noqa: BLE001
+            print('sin secciones', pp, e); continue
+        filas += [(k, v[0][0], v[0][1], v[1][0], v[1][1]) for k, v in sc.items()]
+    if filas:
+        pd.DataFrame(filas, columns=['sec', 'c1', 'v1', 'c2', 'v2']).to_csv(DATOS26.with_name('avances_secc_29n.csv.gz'), index=False)
+        print('secciones', len(filas))
     sys.exit()
 
 # ---------- Historia nacional ----------
@@ -215,6 +227,38 @@ if A26:
                     (['Grupo', 'Municipios', 'Electores', 'Cambio (puntos)', 'PP (%)', 'PSOE (%)', 'Vox (%)', 'Sumar (%)', 'Otros (%)'],
                      [[nm, n(t['n']), n(t['censo']), s1(t['d'])] + [p(t[k]) for k in PART + ['OTROS']] for nm, t in zip(_qn, Q)]))
 
+
+# ---------- Buscador: cuánto ha votado tu municipio (datos en directo del Worker, sin fusiones durante el día) ----------
+_av23 = json.load(open(RAIZ / 'generales-2026/data/avances_2023.json'))   # avances de Interior del 23-7-2023 por municipio, en %
+_nm = MUN[['mun_code', 'municipio', 'provincia', '2023_07_censo']].rename(columns={'2023_07_censo': 'censo'})
+assert len(_av23) == len(_nm) == 8131
+BUSCA = [[r.mun_code, r.municipio, r.provincia.split('/')[0]] + list(_av23[r.mun_code]) + [int(r.censo)] for r in _nm.itertuples()]
+# Fichero aparte, que la página pide al empezar a escribir: así la pieza no carga 8.131 municipios de entrada
+(RAIZ / 'generales-2026/data/busca_participacion.json').write_text(json.dumps(BUSCA, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+BUSCADOR = f"""<div class="busca-part" id="busca-part">
+<label for="bp-q" style="font-family:var(--ui);font-weight:700;display:block;margin-bottom:.3rem">¿Cuánto ha votado tu municipio?</label>
+<input id="bp-q" type="search" autocomplete="off" placeholder="Escribe el nombre del municipio" style="width:100%;box-sizing:border-box;font:inherit;font-size:1.05rem;padding:.55rem .7rem;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--fg)">
+<ul id="bp-lista" role="listbox" style="list-style:none;margin:.2rem 0 0;padding:0;font-family:var(--ui)"></ul>
+<div id="bp-ficha" aria-live="polite" style="font-family:var(--ui);margin-top:.6rem"></div>
+<p id="bp-estado" style="font-family:var(--ui);font-size:.85rem;color:var(--muted);margin:.4rem 0 0"></p>
+</div>
+"""
+BUSCA_JS = ("<script>(()=>{let M=[],N=[];const U='" + BASE + "generales-2026/data/busca_participacion.json',W=" + json.dumps(WORKER) + r""";
+const $=i=>document.getElementById(i),q=$('bp-q'),ul=$('bp-lista'),fi=$('bp-ficha'),es=$('bp-estado');
+const sa=t=>t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+let F=null,sel=null,pide=null;const nombres=()=>pide||(pide=fetch(U).then(r=>r.json()).then(j=>{M=j;N=M.map(m=>sa(m[1]+' '+m[2]))}).catch(()=>{pide=null}));
+const pc=v=>v==null?'—':v.toLocaleString('es-ES',{minimumFractionDigits:1,maximumFractionDigits:1})+' %';
+const df=(a,b)=>{if(a==null||b==null)return'';const d=Math.round((a-b)*10)/10;return d===0?'igual que en 2023 a la misma hora':(d>0?'+':'−')+Math.abs(d).toLocaleString('es-ES',{minimumFractionDigits:1})+' puntos frente a 2023 a la misma hora ('+pc(b)+')';};
+function ficha(){if(!sel){fi.innerHTML='';return}const [c,n,p,a1,a2]=sel,v=F&&F.avmun&&F.avmun[c],pr=F&&F.avances&&F.avances.pr&&F.avances.pr[c.slice(0,2)],e=F&&F.avances&&F.avances.es;
+const fila=(h,x,y,xp,xe)=>`<tr><th style="text-align:left;padding:.25rem .5rem .25rem 0">${h}</th><td style="padding:.25rem 0"><b style="font-size:1.25rem">${pc(x)}</b> <span style="color:var(--muted)">${x==null?(y==null?'':'en 2023 a esa hora: '+pc(y)):df(x,y)}</span>${xp!=null?`<br><span style="color:var(--muted);font-size:.85rem">Provincia: ${pc(xp)} · España: ${pc(xe)}</span>`:''}</td></tr>`;
+fi.innerHTML=`<p style="margin:.2rem 0;font-weight:700">${n} <span style="font-weight:400;color:var(--muted)">(${p})</span></p><table style="border-collapse:collapse">`+fila('14.00',v?v[0]:null,a1,pr?pr[0]:null,e?e[0]:null)+fila('18.00',v?v[1]:null,a2,pr?pr[1]:null,e?e[1]:null)+'</table>'+(F&&!F.avmun?'<p style="font-size:.85rem;color:var(--muted)">Interior deja de dar el avance por municipio cuando empieza el escrutinio, a partir de las 20.00.</p>':'');}
+function lista(){const t=sa(q.value.trim());ul.innerHTML='';if(t.length<2)return;const r=[];for(let i=0;i<M.length;i++){const a=N[i].startsWith(t);if(a||N[i].includes(' '+t))r.push([a?0:1,-M[i][5],i])}
+r.sort((x,y)=>x[0]-y[0]||x[1]-y[1]);for(const [,,i] of r.slice(0,8)){const li=document.createElement('li');li.textContent=M[i][1]+' ('+M[i][2]+')';li.setAttribute('role','option');li.style.cssText='padding:.45rem .5rem;border-bottom:1px solid var(--rule);cursor:pointer';li.onclick=()=>{sel=M[i];q.value=M[i][1];ul.innerHTML='';ficha()};ul.appendChild(li)}}
+q.addEventListener('focus',nombres);q.addEventListener('input',()=>{nombres().then(lista)});q.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&ul.firstChild){ev.preventDefault();ul.firstChild.click()}});
+async function carga(){try{const r=await fetch(W,{cache:'no-store'});if(!r.ok)throw 0;F=await r.json();const e=F.avances&&F.avances.es;es.textContent=e&&e[0]!=null?'Datos del Ministerio del Interior, en directo. Se actualiza cada minuto.':'Interior da el primer avance a las 14.00 y el segundo a las 18.00. Mientras, se ve el dato de 2023 a la misma hora.';}catch(_){es.textContent='No se han podido cargar los datos en directo: vuelve a intentarlo en un momento.'}ficha()}
+carga();setInterval(carga,60000);})();</script>
+""")
+
 # ---------- Texto ----------
 if A26:
     TITULO = f'Participación a las 14.00 del 29N: {p(E14)} %, {p(abs(D14))} puntos {"más" if D14 > 0 else "menos"} que en 2023'
@@ -230,7 +274,7 @@ else:
     c26 = f'''<p data-tipo="dato">A las 14.00 de julio de 2023 había votado el {p(R23['p14'])} % de los electores residentes en España, y a las 18.00, el {p(R23['p18'])} %. En noviembre de 2019, las últimas generales celebradas en otoño, el {p(R19N['p14'])} % y el {p(R19N['p18'])} %.</p>
 '''
 
-cuerpo = c26 + f'''{g_nac}
+cuerpo = c26 + BUSCADOR + f'''{g_nac}
 <p data-tipo="dato">Desde 2004, la participación a las 14.00 ha ido del {p(P14MIN['p14'])} % de 2016 al {p(P14MAX['p14'])} % de abril de 2019. Al final del día, la de 2016 fue la más baja de la serie ({p(P['2016_06']['pf'])} %, por poco menos que en noviembre de 2019) y la de abril de 2019, la segunda más alta, tras 2004 ({p(P['2019_04']['pf'])} %).</p>
 <h2>¿Anticipa el avance cómo acaba el día?</h2>
 <p data-tipo="patron">En {len(ACIERTA14)} de las {len(PARES)} elecciones generales desde 2008, la participación de las 14.00 se movió frente a la anterior en el mismo sentido que la final. La excepción fue 2015: a las 14.00 votaba {p(abs(R15['d14']))} puntos menos que en 2011 y al final votó {p(R15['df'])} más. Con el avance de las 18.00 pasa lo mismo, {len(ACIERTA18)} de {len(PARES)}, y la excepción es 2023: a las 18.00 votaba {p(abs(R23['d18']))} puntos menos que en noviembre de 2019 y al final votó {p(R23['df'])} más.</p>
@@ -280,7 +324,7 @@ if A26:
 datos_js = '<style>\n:root{--baja:#1b8fa8}\n@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--baja:#2a9ab4}}\n:root[data-theme="dark"]{--baja:#2a9ab4}\n</style>\n' + \
            '<script>const D=' + json.dumps(DATOS, ensure_ascii=False, separators=(',', ':')) + ';</script>\n'
 
-pieza(SLUG, 'Participación a las 14.00', TITULO, DEK, '29 de noviembre de 2026', cuerpo, preguntas, enlaces, foot, scripts=datos_js)
+pieza(SLUG, 'Participación', TITULO, DEK, '29 de noviembre de 2026', cuerpo, preguntas, enlaces, foot, scripts=datos_js + BUSCA_JS)
 print(TITULO)
 for r in H: print({k: (round(v, 2) if isinstance(v, float) else v) for k, v in r.items()})
 if A26:
