@@ -1009,7 +1009,12 @@
     if (jornadaHecha) return; jornadaHecha = true;
     const mapa = document.getElementById('mapa'); if (!mapa || !mapa.parentNode || !document.querySelector('section.votar-29n')) return;
     const sec = id => { const h = document.getElementById(id); return h && h.closest('section'); };
-    [document.querySelector('section.ep'), document.querySelector('section.votar-29n'), sec('h-del-internacional'), sec('h-del-videos'),
+    // «Votar el 29N» y las listas siguen hasta el cierre de Canarias (21:00 en Madrid): el domingo por la mañana es cuando más se
+    // busca dónde y cómo votar (Nacho, 28-11). A esa hora se ocultan solas, también con la página abierta.
+    const CIERRE = Date.parse('2026-11-29T20:00:00Z'), deDia = [document.querySelector('section.votar-29n'), sec('h-del-listas')];
+    const ocultaDia = () => deDia.forEach(x => { if (x) x.hidden = true; });
+    if (Date.now() >= CIERRE) ocultaDia(); else setTimeout(ocultaDia, Math.min(CIERRE - Date.now(), 2147483647));
+    [document.querySelector('section.ep'), sec('h-del-internacional'), sec('h-del-videos'),
      sec('h-del-historia'), sec('h-del-comunidades'), sec('h-del-atlas')]   // la noche del 29N, solo los carruseles del día
       .forEach(x => { if (x) x.hidden = true; });
     document.querySelectorAll('nav.site a[href$="encuestas/"]').forEach(a => { a.hidden = true; });   // y el enlace del menú
@@ -1031,7 +1036,7 @@
     });
     let tras = pac;
     // las listas, fuera: en su sitio, quién sale elegido en cada provincia (con el escrutinio)
-    const lis = sec('h-del-listas'); if (lis) lis.hidden = true;
+    // (la sección de listas se oculta a las 21:00, arriba)
     const ele = document.createElement('section');
     ele.className = 'wide'; ele.id = 'electos-29n'; ele.hidden = true;
     ele.innerHTML = '<h2 style="font:700 15px var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px">Quién sale elegido</h2><div id="electos-cuerpo"></div>';
