@@ -34,6 +34,18 @@ export default {
     // si no hay envío nuevo son solo las dos peticiones de getEnvio (sin ráfagas, como pide Interior); y solo si la
     // primera acabó en menos de 25 s, para no pisar la del minuto siguiente
     const p = env.PUBLICA ? Date.parse(env.PUBLICA) : NaN, ahora = Date.now();
+    // 29-11 14:15 (Nacho, tras la llamada de Interior): solo las lecturas imprescindibles. Hasta las 14:45 (Madrid), hasta
+    // tener el 1.er avance y sus ficheros por mesa; de 18:10 a 18:40, cada 10 minutos hasta tener el 2.º; desde PUBLICA
+    // (21:00, escrutinio), cada 5 minutos (el cron). El resto del día, ninguna petición a Interior.
+    if (!(ahora >= p)) {
+      const u = new Date(ahora), min = u.getUTCHours() * 60 + u.getUTCMinutes();
+      const ult = await env.RESULTADOS.get('ultimo', 'json').catch(() => null), es = (ult && ult.avances && ult.avances.es) || [];
+      const ms = (await env.RESULTADOS.get('mesas', 'json').catch(() => null)) || {}, avm = ms.av || [];
+      const toca = min < 13 * 60 + 45 ? (es[0] == null || !avm.includes(1))
+        : min >= 17 * 60 + 10 && min <= 17 * 60 + 40 ? min % 10 === 0 && (es[1] == null || !avm.includes(2))
+        : false;
+      if (!toca) { console.log('sin lectura (horario acordado con Interior)'); return; }
+    }
     ctx.waitUntil(lee().then(() => false && ahora >= p - 60e3 && ahora < p + 30 * 60e3 && Date.now() - ahora < 25e3 ? new Promise(r => setTimeout(r, Math.max(0, 30e3 - (Date.now() - ahora)))).then(lee) : null));
   },
   async fetch(req, env) {
