@@ -20,10 +20,11 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (161)
+## Pendientes (162)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
+| 2026-11-29 | [`partidos-29n-valencia-coruna-vigo-donostia`](https://mapaelectoral.es/actualidad/partidos-29n-valencia-coruna-vigo-donostia/) | Fútbol el 29N: 3 de las 4 ciudades que juegan hoy en casa cambiaron de ganador entre 2019 y 2023, y en Donostia el PNV pasó de 99 secciones a 29 | primer gráfico de la pieza |
 | 2026-11-29 | [`participacion-elecciones-generales-2026`](https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026/) | Participación en las elecciones generales 2026: a las 14.00 y a las 18.00, municipio a municipio | primer gráfico de la pieza |
 | 2026-11-29 | [`participacion-elecciones-generales-2026-andalucia`](https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-andalucia/) | Participación en Andalucía en las elecciones generales 2026: a las 14.00 y a las 18.00 | primer gráfico de la pieza |
 | 2026-11-29 | [`participacion-elecciones-generales-2026-aragon`](https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-aragon/) | Participación en Aragón en las elecciones generales 2026: a las 14.00 y a las 18.00 | primer gráfico de la pieza |
