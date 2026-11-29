@@ -17,38 +17,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mapaelectoral.es/actualidad/debate-a-cuatro-sanchez-feijoo-abascal-colau-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Debate a cuatro: hora, dónde verlo y en qué orden hablan Sánchez, Feijóo, Abascal y Colau</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Los pueblos que siempre aciertan se juegan la racha por un puñado de votos: en Ayerbe, el PP ganó en 2023 por 2</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/encuestas-fallos-elecciones-espana-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Las encuestas fallaron por más de 3 puntos en 15 de 30 elecciones analizadas desde 2015: Andalucía 2022 y 2018, los mayores sustos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/voto-exterior-cera-loreg-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Votar desde el extranjero el 29N, ley en mano: la urna de los consulados cierra el jueves 26 y esos votos no se cuentan hasta el viernes 4 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -60,7 +28,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en las elecciones generales 2026: a las 14.00 y a las 18.00, municipio a municipio</news:title>
     </news:news>
   </url>
@@ -68,7 +36,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-andalucia/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Andalucía en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -76,7 +44,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-aragon/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Aragón en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -84,7 +52,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-asturias/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Asturias en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -92,7 +60,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-baleares/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Baleares en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -100,7 +68,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-canarias/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Canarias en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -108,7 +76,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-cantabria/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Cantabria en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -116,7 +84,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-castilla-y-leon/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Castilla y León en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -124,7 +92,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-castilla-la-mancha/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Castilla-La Mancha en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -132,7 +100,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-cataluna/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Cataluña en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -140,7 +108,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-comunitat-valenciana/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en la Comunitat Valenciana en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -148,7 +116,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-extremadura/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Extremadura en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -156,7 +124,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-galicia/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Galicia en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -164,7 +132,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-madrid/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en la Comunidad de Madrid en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -172,7 +140,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-murcia/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en la Región de Murcia en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -180,7 +148,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-navarra/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Navarra en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -188,7 +156,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-pais-vasco/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en el País Vasco en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -196,7 +164,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-la-rioja/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en La Rioja en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
@@ -204,7 +172,7 @@
     <loc>https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-ceuta-y-melilla/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
+      <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Participación en Ceuta y Melilla en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>

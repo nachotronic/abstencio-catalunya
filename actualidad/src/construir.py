@@ -5589,7 +5589,7 @@ PIEZAS += [
 # cambian el cuerpo (con su «actualizado»). Scripts: participacion_avances_29n.py y participacion_ccaa_29n.py.
 sys.path.insert(0, os.path.join(SRC, 'resumenes'))
 from participacion_territorios import registro as _registro_participacion  # noqa: E402
-_PART_FECHA, _PART_ACT = '2026-11-28', '2026-11-28 23:00'
+_PART_FECHA, _PART_ACT = '2026-11-29', '2026-11-29 08:30'
 _PART_LIM = ('Los avances solo cuentan a quienes han votado en la mesa hasta esa hora: el voto por correo se suma al final, y en julio de 2023 fue de 2,6 millones '
              'de solicitudes aceptadas. En Canarias, el primer avance es a las 13.00, hora de las islas. Comparar el voto de 2023 de los sitios donde la participación '
              'sube o baja es una relación entre territorios, no una previsión del resultado. En municipios y secciones pequeños, unos pocos votantes mueven mucho el porcentaje.')
