@@ -1224,7 +1224,7 @@
     const box = $('#directo'); box.hidden = false; jornada(); soloElectorales();
     const h1 = HOME(); if (enCasa && h1.zoom !== view.zoom) { view = { ...view, ...h1 }; dk.setProps({ initialViewState: view }); }
     $('#d-nombre').textContent = (F.simulacro ? 'Simulacro con datos del 23J · ' : '') + (META.directo.nombre || y);
-    verEsc(true); titularAvance(null); barrasCCAA(null); $('#d-esc').textContent = pct(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
+    verEsc(true); titularAvance(null); try { PAGP[y] = partFinal(F); barrasFinal(PAGP[y], F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0)); } catch (x) { delete PAGP[y]; barrasCCAA(null); } $('#d-esc').textContent = pct(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
     const t = F.actualizado ? new Date(F.actualizado) : new Date();
     $('#d-estado').textContent = 'actualizado a las ' + t.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
     const ord = FCOD.map((c, k) => k).filter(k => seats[k] > 0 || nat.f[k] / nat.val > .01)
@@ -1281,14 +1281,39 @@
     }
     const L = Object.keys(S).map(c => [NOMCM[c] || c, S[c] / C[c], false]).sort((a, b) => b[1] - a[1]);
     if (!L.length) { if (b) b.hidden = true; return; }
+    pintaBarras(`Participación a las ${HORA_AV[k]} en cada comunidad`, es[k], L, `${k ? '2.º' : '1.er'} avance del Ministerio del Interior, sin voto por correo. Cada comunidad, con los datos de todos sus municipios.`);
+  }
+  function pintaBarras(tit, esp, L, nota) {
+    let b = document.getElementById('part-ccaa');
     if (!b) { b = document.createElement('div'); b.id = 'part-ccaa'; b.style.cssText = 'margin:16px 0;font:14px/1.3 var(--sans);max-width:640px'; ($('#legend').closest('.mapwrap') || $('#legend')).after(b); }   // fuera del marco del mapa: en pantalla ancha la leyenda va encima del mapa
-    const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }), mx = Math.max(es[k], ...L.map(x => x[1]));
-    b.innerHTML = `<h3 style="font:700 17px/1.3 var(--sans);margin:0 0 8px">Participación a las ${HORA_AV[k]} en cada comunidad</h3>`
-      + [['España', es[k], true], ...L].map(([n, v, e]) => `<div style="display:grid;grid-template-columns:minmax(96px,128px) 1fr 52px;gap:8px;align-items:center;margin:4px 0${e ? ';font-weight:700' : ''}">`
+    const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }), mx = Math.max(esp, ...L.map(x => x[1]));
+    b.innerHTML = `<h3 style="font:700 17px/1.3 var(--sans);margin:0 0 8px">${tit}</h3>`
+      + [['España', esp, true], ...L].map(([n, v, e]) => `<div style="display:grid;grid-template-columns:minmax(96px,128px) 1fr 52px;gap:8px;align-items:center;margin:4px 0${e ? ';font-weight:700' : ''}">`
         + `<span>${n}</span><span style="background:rgba(127,127,127,.15);height:14px;border-radius:2px;overflow:hidden"><span style="display:block;height:100%;width:${(v / mx * 100).toFixed(1)}%;background:${e ? '#08306b' : '#3a78b8'}"></span></span>`
         + `<span style="text-align:right;font-variant-numeric:tabular-nums">${f1(v)} %</span></div>`).join('')
-      + `<p style="font-size:12px;color:var(--muted);margin:8px 0 0">${k ? '2.º' : '1.er'} avance del Ministerio del Interior, sin voto por correo. Cada comunidad, con los datos de todos sus municipios.</p>`;
+      + `<p style="font-size:12px;color:var(--muted);margin:8px 0 0">${nota}</p>`;
     b.hidden = false;
+  }
+  // Con el escrutinio (desde las 21:00), las barras siguen con la participación de las mesas ya escrutadas: votantes entre
+  // censo escrutado, sumando los municipios de cada comunidad (Nacho, 29-11 18:32: «y la participación»).
+  function partFinal(F) {
+    const S = { PR: {}, CM: {} }, C = { PR: {}, CM: {} }; let sv = 0, sc = 0;
+    for (const [c, a] of Object.entries(F.mun || {})) {
+      const ce = a[1], vot = a[2], p = c.padStart(5, '0').slice(0, 2), cm = PR2CM[p];
+      if (!ce || vot == null || !cm) continue;
+      sv += vot; sc += ce;
+      for (const [n, q] of [['PR', p], ['CM', cm]]) { S[n][q] = (S[n][q] || 0) + vot; C[n][q] = (C[n][q] || 0) + ce; }
+    }
+    const out = { PR: {}, CM: {}, ES: sc ? sv / sc : null };
+    for (const n of ['PR', 'CM']) for (const q of Object.keys(S[n])) out[n][q] = S[n][q] / C[n][q];
+    return out;
+  }
+  function barrasFinal(P, esc) {
+    let b = document.getElementById('part-ccaa');
+    if (!P || P.ES == null || TPROVS || !$('#legend')) { if (b) b.hidden = true; return; }
+    const L = Object.keys(P.CM).map(c => [NOMCM[c] || c, P.CM[c] * 100, false]).sort((a, b) => b[1] - a[1]);
+    const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    pintaBarras(`Participación en cada comunidad, con el ${f1(esc * 100)} % escrutado`, P.ES * 100, L, 'Votantes de las mesas ya escrutadas, sobre su censo (residentes en España), según el escrutinio provisional del Ministerio del Interior. Cada comunidad, con los datos de todos sus municipios.');
   }
   function titularAvance(es) {
     let t = document.getElementById('d-titav');
@@ -1365,7 +1390,7 @@
     } catch (e) { return NODATA(); }
   }
   function agFicha(k) {
-    if (agPart()) { const v = PAGP[st.y][AGREG][k]; return `<b>${escH((AGREG === 'CM' ? NOMCM : NOMPR)[k] || k)}</b><br><span class="mut">${escH(nomE(st.y))} · Interior, sin voto por correo</span><br><b style="font-size:18px">${v == null ? 'sin dato' : pct(v)}</b>`; }
+    if (agPart()) { const v = PAGP[st.y][AGREG][k]; return `<b>${escH((AGREG === 'CM' ? NOMCM : NOMPR)[k] || k)}</b><br><span class="mut">${escH(nomE(st.y))} · ${(ELEC.find(e => e.cod === st.y) || {}).avance ? 'Interior, sin voto por correo' : 'mesas escrutadas (Interior)'}</span><br><b style="font-size:18px">${v == null ? 'sin dato' : pct(v)}</b>`; }
     const D = agDatos(), o = D && D[AGREG] && D[AGREG][k]; if (!o) return '';
     const val = o.c.reduce((t, x) => t + x[1], 0) + (o.bl || 0), hist = D !== AGD;
     const fil = o.c.slice().sort((a, b) => b[1] - a[1]).filter((x, i) => i < 8 && (x[1] || x[2]));
