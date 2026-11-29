@@ -38,9 +38,9 @@
       return MISMO[f] && MISMO[f].test(a) ? { k: f, n: FAM[f].nombre, col: FAM[f].color } : { k: 's:' + (NOMBRE[a] || a), n: NOMBRE[a] || s, col: (FAM[f] || {}).color || '#999' }; };
     const nombre = (META.directo && META.directo.nombre) || '29N';
     // Plan B del 29N: hay redes que bloquean el Worker (workers.dev, de Cloudflare) durante el fútbol. Si no responde en 3 s,
-    // se lee la copia que el workflow «Directo 29N: copia en mapaelectoral.es» deja cada 2 minutos en GitHub Pages, y se
+    // se lee la copia que el workflow «Directo 29N: copia del Worker» deja cada 2 minutos en raw.githubusercontent.com, y se
     // sigue con la copia 10 vueltas antes de volver a probar el Worker.
-    const ESPEJO = 'https://mapaelectoral.es/generales-2026/data/directo/';
+    const ESPEJO = 'https://raw.githubusercontent.com/nachotronic/abstencio-catalunya/directo-espejo/';
     let ESPN = 0;
     async function pideDirecto(url) {
       const q = u => u + (u.includes('?') ? '&' : '?') + 't=' + Date.now();
