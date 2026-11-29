@@ -28,9 +28,10 @@
     const famDe = s => { const a = (s || '').toUpperCase().trim(); for (const x of [a, a.replace(/\./g, '')]) for (const [c, r] of REG) if (r.test(x)) return c; return 'OTROS'; };
     const nombre = META.directo.nombre || '29N';
     // Plan B del 29N: hay redes que bloquean el Worker (workers.dev, de Cloudflare) durante el fútbol. Si no responde en 3 s,
-    // se lee la copia que el workflow «Directo 29N: copia del Worker» deja cada 2 minutos en raw.githubusercontent.com, y se
-    // sigue con la copia 10 vueltas antes de volver a probar el Worker. Una copia más vieja que el último dato no se usa.
-    const ESPEJO = 'https://raw.githubusercontent.com/nachotronic/abstencio-catalunya/directo-espejo/';
+    // se leen las dos copias, la de mapaelectoral.es (cada avance de participación, hasta las 20:00) y la de
+    // raw.githubusercontent.com (cada 2 minutos, workflow «Directo 29N: copia del Worker»), y se usa la más reciente.
+    // Se sigue con las copias 10 vueltas antes de volver a probar el Worker. Nunca se pinta un dato más viejo que el último.
+    const COPIAS = ['https://mapaelectoral.es/generales-2026/data/directo/', 'https://raw.githubusercontent.com/nachotronic/abstencio-catalunya/directo-espejo/'];
     let ESPN = 0, ULTJ = null;
     async function pideDirecto(url) {
       const q = u => u + (u.includes('?') ? '&' : '?') + 't=' + Date.now(), pu = /\/pieurna\.json/.test(url);
@@ -42,8 +43,10 @@
         ESPN = 10;
       }
       ESPN--;
-      const r = await fetch(q(ESPEJO + (pu ? 'pieurna.json' : 'resultados.json')), { cache: 'no-store' });
-      return r.ok ? sale(await r.json()) : r;
+      const f = pu ? 'pieurna.json' : 'resultados.json';
+      const v = await Promise.allSettled(COPIAS.map(u => fetch(q(u + f), { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject(r.status))));
+      const js = v.filter(x => x.status === 'fulfilled' && x.value).map(x => x.value).sort((a, b) => (b.actualizado || '').localeCompare(a.actualizado || ''));
+      return js.length ? sale(js[0]) : { ok: false, status: 503, json: async () => null };
     }
     const tick = () => pideDirecto(url)
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
