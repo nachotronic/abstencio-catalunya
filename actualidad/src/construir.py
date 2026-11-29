@@ -5686,7 +5686,7 @@ PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio 
 
 # Tarjetas de páginas que no son piezas de Actualidad, delante de todo el carrusel de la portada mientras estén en fecha
 # (primer día y último día incluidos). Nacho, 26-11-2026 11.43, del voto útil: «Ponlos en el carrusel»
-PORTADA_DELANTE = {'participacion-elecciones-generales-2026': '2026-11-29', 'mesas-constituidas-elecciones-generales-29n': '2026-11-29'}   # en este orden (Nacho, 29-11 16:28: participación, la primera)
+PORTADA_DELANTE = {'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29', 'mesas-constituidas-elecciones-generales-29n': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
 PORTADA_EXTERNAS = [

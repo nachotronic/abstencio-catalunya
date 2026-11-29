@@ -21,7 +21,7 @@ PATRON_ENCUESTAS = re.compile(r'encuesta|sondeo|^cis-')
 PIEZAS_ENCUESTAS = {'generacion-2008-primer-voto-29n'}   # Nacho, 26-11-2026 13:24: fuera del carrusel durante la veda, sin tocar el título
 # Piezas que hablan de encuestas pero no dan cifras de ninguna: siguen en el carrusel durante la veda (Nacho, 23-11-2026: «Sí, primera»)
 # y piezas históricas sin ninguna cifra de encuestas del 29N (Nacho, 26-11-2026: «ok a todo», excepción del carrusel para la de los fallos)
-NO_SON_ENCUESTAS = {'encuestas-andorra-29n', 'encuestas-fallos-elecciones-espana-29n'}
+NO_SON_ENCUESTAS = {'encuestas-andorra-29n', 'encuestas-fallos-elecciones-espana-29n', 'sondeos-pie-de-urna-elecciones-generales-29n'}   # la de pie de urna: solo cifras de 2023 hasta las 20:00 (Nacho, 29-11 18:39 «Fusiona», la primera del carrusel)
 
 
 def en_veda(ahora=None):
