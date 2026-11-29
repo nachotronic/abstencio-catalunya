@@ -594,7 +594,11 @@ def bloque_mapa(nombre, provs, raiz, comunidad):
         t = 'c' + next(c for c, L in CMPR_INTERIOR.items() if sorted(L) == sorted(provs))
     else:
         t = provs[0]
-    return ('<h2 id="mapa-territorio">Mapa por municipios y secciones</h2>'
+    # participación en directo del 29N (generales-2026/participacion-directo.js; Nacho, 29-11 18:48): avances y, desde las 21:00, escrutinio
+    attr = f'data-cm="{t[1:]}"' if t.startswith('c') else f'data-pr="{t}"'
+    directo = (f'<div id="part-directo" {attr} hidden style="border:1px solid var(--rule,#ddd);border-left:4px solid #c0392b;border-radius:6px;padding:12px 14px;margin:1.2rem 0 1.6rem" aria-live="polite"></div>'
+               f'<script src="{raiz}generales-2026/participacion-directo.js" defer></script>')
+    return (directo + '<h2 id="mapa-territorio">Mapa por municipios y secciones</h2>'
             f'<p>El partido más votado en cada municipio de {escape(nombre)} y, al acercarte, en cada sección censal. '
             'Pulsa en un municipio para ver su resultado y cambia de elección en el desplegable.</p>'
             '<div class="chart"><div style="position:relative;min-height:720px;background:color-mix(in srgb, var(--muted) 10%, var(--bg));border-radius:6px">'

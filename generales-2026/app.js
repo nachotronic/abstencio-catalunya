@@ -821,7 +821,7 @@
   function pieUrna(P) {
     let b = document.getElementById('pie-urna');
     PUP = P;
-    if (!(P && P.titular && P.medio) || ESCNAT >= 0.3) { if (b) b.hidden = true; mapaEnEspera(false); return; }
+    if (!(P && P.titular && P.medio) || ESCNAT > 0) { if (b) b.hidden = true; mapaEnEspera(false); return; }
     const mapa = document.getElementById('mapa'); if (!mapa) return;
     if (!b) {
       b = document.createElement('div'); b.id = 'pie-urna'; b.setAttribute('aria-live', 'polite');
@@ -1147,7 +1147,7 @@
       nat.val = TO.c.reduce((t, x) => t + x[1], 0) + TO.bl;
     }
     ESCNAT = nat.ct ? nat.ce / nat.ct : 0;
-    if (ESCNAT >= 0.3 && document.getElementById('pie-urna')) document.getElementById('pie-urna').hidden = true;   // el sondeo, fuera con el recuento
+    if (ESCNAT > 0 && document.getElementById('pie-urna')) document.getElementById('pie-urna').hidden = true;   // el sondeo, fuera con el primer dato del recuento (Nacho, 29-11 18:48)
     if (ESCNAT > 0) mapaEnEspera(false);   // con los primeros datos, vuelve el mapa
     colocaPU();
     if (!PUF && F.ant23 && PUP) { PUF = F; pieUrna(PUP); } else PUF = F;   // el hemiciclo de 2023 del sondeo, en cuanto llega
