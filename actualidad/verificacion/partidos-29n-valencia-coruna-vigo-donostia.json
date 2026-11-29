@@ -1,0 +1,362 @@
+{
+ "pieza": "partidos-29n-valencia-coruna-vigo-donostia",
+ "_datos_disponibles": {
+  "D": "dict"
+ },
+ "cifras": [
+  {
+   "texto": "Fútbol el 29N: 3 de las 4 ciudades que",
+   "cifra": "3",
+   "calculo": "D['CAMBIAN']",
+   "_donde": "titular"
+  },
+  {
+   "texto": "Fútbol el 29N: 3 de las 4 ciudades que juegan",
+   "cifra": "4",
+   "calculo": "len(D['C'])",
+   "_donde": "titular"
+  },
+  {
+   "texto": "en Donostia el PNV pasó de 99 secciones a 29",
+   "cifra": "99",
+   "calculo": "D['C']['20069']['2019_11']['secc']['PNV']",
+   "_donde": "titular"
+  },
+  {
+   "texto": "PNV pasó de 99 secciones a 29",
+   "cifra": "29",
+   "calculo": "D['C']['20069']['2023_07']['secc']['PNV']",
+   "_donde": "titular"
+  },
+  {
+   "texto": "cerrado los colegios. Las cuatro ciudades que juegan",
+   "cifra": "cuatro",
+   "calculo": "len(D['C'])",
+   "_donde": "contexto"
+  },
+  {
+   "texto": "De las cuatro, tres cambiaron de ganador",
+   "cifra": "cuatro",
+   "calculo": "len(D['C'])",
+   "_donde": "dato"
+  },
+  {
+   "texto": "De las cuatro, tres cambiaron de ganador",
+   "cifra": "tres",
+   "calculo": "D['CAMBIAN']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "2019, el PSOE ganó al PP por 1.583 votos: 24,8 % frente",
+   "cifra": "1.583",
+   "calculo": "D['C']['46250']['2019_11']['vPSOE']-D['C']['46250']['2019_11']['vPP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "ganó al PP por 1.583 votos: 24,8 % frente a 24,4 %. En",
+   "cifra": "24,8",
+   "calculo": "D['C']['46250']['2019_11']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "1.583 votos: 24,8 % frente a 24,4 %. En 2023, el PP sacó",
+   "cifra": "24,4",
+   "calculo": "D['C']['46250']['2019_11']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "%. En 2023, el PP sacó el 36,5 % y el PSOE, el 29,5",
+   "cifra": "36,5",
+   "calculo": "D['C']['46250']['2023_07']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "sacó el 36,5 % y el PSOE, el 29,5 %. Sección a sección,",
+   "cifra": "29,5",
+   "calculo": "D['C']['46250']['2023_07']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "el PSOE pasó de ganar en 350 de las 591 a ganar en",
+   "cifra": "350",
+   "calculo": "D['C']['46250']['2019_11']['secc']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "pasó de ganar en 350 de las 591 a ganar en 241, y el",
+   "cifra": "591",
+   "calculo": "D['C']['46250']['nsec']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "350 de las 591 a ganar en 241, y el PP, de 222 a 332.",
+   "cifra": "241",
+   "calculo": "D['C']['46250']['2023_07']['secc']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "ganar en 241, y el PP, de 222 a 332. En el barrio",
+   "cifra": "222",
+   "calculo": "D['C']['46250']['2019_11']['secc']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "en 241, y el PP, de 222 a 332. En el barrio de Mestalla,",
+   "cifra": "332",
+   "calculo": "D['C']['46250']['2023_07']['secc']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "del estadio, el PP ganó las 10 secciones en las dos",
+   "cifra": "10",
+   "calculo": "D['ME']['n']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "las dos elecciones, con el 49,9 % en 2023, como contamos",
+   "cifra": "49,9",
+   "calculo": "D['ME']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "A Coruña, el PP subió del 27,4 % al 39,9 %, y el PSOE",
+   "cifra": "27,4",
+   "calculo": "D['C']['15030']['2019_11']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "el PP subió del 27,4 % al 39,9 %, y el PSOE se quedó",
+   "cifra": "39,9",
+   "calculo": "D['C']['15030']['2023_07']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "y el PSOE se quedó en el 31,0 %. El PSOE había ganado",
+   "cifra": "31,0",
+   "calculo": "D['C']['15030']['2023_07']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "%. El PSOE había ganado en 142 de las 186 secciones",
+   "cifra": "142",
+   "calculo": "D['C']['15030']['2019_11']['secc']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "había ganado en 142 de las 186 secciones en 2019; en",
+   "cifra": "186",
+   "calculo": "D['C']['15030']['nsec']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "secciones en 2019; en 2023, en 54. El PP pasó de 43 a",
+   "cifra": "54",
+   "calculo": "D['C']['15030']['2023_07']['secc']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "2023, en 54. El PP pasó de 43 a 129. Riazor está en",
+   "cifra": "43",
+   "calculo": "D['C']['15030']['2019_11']['secc']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "en 54. El PP pasó de 43 a 129. Riazor está en un barrio",
+   "cifra": "129",
+   "calculo": "D['C']['15030']['2023_07']['secc']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "está en un barrio de solo 2 secciones, y el PP ganó",
+   "cifra": "2",
+   "calculo": "D['RI']['n']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "en 2019 y en 2023, con el 53,7 % la última vez. El",
+   "cifra": "53,7",
+   "calculo": "D['RI']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "más votado en 2023, con el 33,2 %.",
+   "cifra": "33,2",
+   "calculo": "D['VIS']['08019']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "Vigo es la única de las cuatro donde ganó el mismo",
+   "cifra": "cuatro",
+   "calculo": "len(D['C'])",
+   "_donde": "dato"
+  },
+  {
+   "texto": "en 2023: el PSOE, con el 37,3 % la última vez. Pero",
+   "cifra": "37,3",
+   "calculo": "D['C']['36057']['2023_07']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "PP también subió allí, del 22,4 % al 31,4 %, y pasó",
+   "cifra": "22,4",
+   "calculo": "D['C']['36057']['2019_11']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "subió allí, del 22,4 % al 31,4 %, y pasó de ganar en",
+   "cifra": "31,4",
+   "calculo": "D['C']['36057']['2023_07']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "31,4 %, y pasó de ganar en 27 de las 241 secciones",
+   "cifra": "27",
+   "calculo": "D['C']['36057']['2019_11']['secc']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "pasó de ganar en 27 de las 241 secciones a ganar en",
+   "cifra": "241",
+   "calculo": "D['C']['36057']['nsec']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "241 secciones a ganar en 59. El PSOE, en 181. El",
+   "cifra": "59",
+   "calculo": "D['C']['36057']['2023_07']['secc']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "ganar en 59. El PSOE, en 181. El Villarreal llega",
+   "cifra": "181",
+   "calculo": "D['C']['36057']['2023_07']['secc']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "ganó al PP por poco en 2023: 33,4 % frente a 32,3 %.",
+   "cifra": "33,4",
+   "calculo": "D['VIS']['12135']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "en 2023: 33,4 % frente a 32,3 %.",
+   "cifra": "32,3",
+   "calculo": "D['VIS']['12135']['PP']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "votado en la ciudad, con el 30,3 %, y en 99 de sus 144",
+   "cifra": "30,3",
+   "calculo": "D['C']['20069']['2019_11']['PNV']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "ciudad, con el 30,3 %, y en 99 de sus 144 secciones.",
+   "cifra": "99",
+   "calculo": "D['C']['20069']['2019_11']['secc']['PNV']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "el 30,3 %, y en 99 de sus 144 secciones. En 2023 bajó",
+   "cifra": "144",
+   "calculo": "D['C']['20069']['nsec']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "secciones. En 2023 bajó al 21,3 % y ganó en 29. El más",
+   "cifra": "21,3",
+   "calculo": "D['C']['20069']['2023_07']['PNV']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "bajó al 21,3 % y ganó en 29. El más votado fue el",
+   "cifra": "29",
+   "calculo": "D['C']['20069']['2023_07']['secc']['PNV']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "votado fue el PSOE, con el 25,0 % y 61 secciones, y",
+   "cifra": "25,0",
+   "calculo": "D['C']['20069']['2023_07']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "el PSOE, con el 25,0 % y 61 secciones, y EH Bildu",
+   "cifra": "61",
+   "calculo": "D['C']['20069']['2023_07']['secc']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "secciones, y EH Bildu sacó el 21,8 % y ganó en 39. Cómo",
+   "cifra": "21,8",
+   "calculo": "D['C']['20069']['2023_07']['BILDU']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "sacó el 21,8 % y ganó en 39. Cómo se repartió el",
+   "cifra": "39",
+   "calculo": "D['C']['20069']['2023_07']['secc']['BILDU']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "en 2019, el PNV ganó las 10 secciones del barrio;",
+   "cifra": "10",
+   "calculo": "D['AI']['n']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "secciones del barrio; en 2023, 4, y el PSOE, 3.",
+   "cifra": "4",
+   "calculo": "D['AI']['gana']['PNV']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "barrio; en 2023, 4, y el PSOE, 3.",
+   "cifra": "3",
+   "calculo": "D['AI']['gana']['PSOE']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "municipio, también de estas cuatro ciudades, estarán en",
+   "cifra": "cuatro",
+   "calculo": "len(D['C'])",
+   "_donde": "contexto"
+  },
+  {
+   "texto": "3 de las 4 ciudades que",
+   "cifra": "3",
+   "calculo": "D['CAMBIAN']",
+   "_donde": "pie"
+  },
+  {
+   "texto": "3 de las 4 ciudades que juegan",
+   "cifra": "4",
+   "calculo": "len(D['C'])",
+   "_donde": "pie"
+  },
+  {
+   "texto": "Donostia, el PNV pasó de ganar en 99 secciones a ganar en",
+   "cifra": "99",
+   "calculo": "D['C']['20069']['2019_11']['secc']['PNV']",
+   "_donde": "pie"
+  },
+  {
+   "texto": "2019 y en julio de 2023 (de 144)",
+   "cifra": "144",
+   "calculo": "D['C']['20069']['nsec']",
+   "_donde": "pie"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "juega al fútbol. La jornada 14 de LaLiga tiene cuatro",
+   "motivo": "jornada de LaLiga (calendario oficial)"
+  },
+  {
+   "texto": "jornada 14 de LaLiga tiene cuatro partidos este domingo,",
+   "motivo": "partidos del domingo según el calendario oficial de LaLiga"
+  }
+ ],
+ "permitir_espana": []
+}
