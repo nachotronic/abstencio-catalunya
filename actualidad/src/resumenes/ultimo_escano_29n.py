@@ -58,7 +58,7 @@ assert (C['n'], C['ult'], C['riv'], C['need']) == ('Cantabria', 'Vox', 'PP', 404
 D = {'F': F[:10], 'MIL': len(MIL), 'DIEZ': len(DIEZ)}
 
 TOP = F[:10]
-filas = [(f'{x["n"]}', x['need'], COL.get(x['riv'], 'var(--otros)'), f'{n(x["need"])} ({x["riv"]} a {x["ult"]})') for x in TOP]
+filas = [(f'{x["n"]}', x['need'], COL.get(x['riv'], 'var(--otros)'), n(x['need'])) for x in TOP]
 g23 = figura(f'En 2023, el último escaño de Girona se decidió por {n(G["need"])} votos',
              'Votos que le faltaron a la candidatura más cercana para quitar el último escaño, en las diez provincias más ajustadas de las generales de julio de 2023',
              barras(filas, max(x['need'] for x in TOP), 'Votos que faltaron para el último escaño en 2023, diez provincias', W=440, ml=150, separar=True),

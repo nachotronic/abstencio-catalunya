@@ -73,7 +73,7 @@
     const TO = F.ambitos.TO, hora = new Date(F.actualizado || Date.now()).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
     const mil = filas.filter(x => x.riv.need < 1000).length, diezmil = filas.filter(x => x.riv.need < 10000).length;
     est.innerHTML = `<b>Escrutado el ${f1(TO && TO.esc != null ? TO.esc : 0)} % en España</b> · actualizado a las ${esc(hora)}. `
-      + `Con estos votos, ${mil === 1 ? 'un último escaño se decide' : mil + ' últimos escaños se deciden'} por menos de 1.000 votos y ${diezmil} por menos de 10.000.`;
+      + `Con estos votos, ${mil === 0 ? 'ningún último escaño se decide' : mil === 1 ? 'un último escaño se decide' : mil + ' últimos escaños se deciden'} por menos de 1.000 votos y ${diezmil === 0 ? 'ninguno' : diezmil} por menos de 10.000.`;
     cuerpo.innerHTML = '<ol class="ue-lista">' + filas.map(x => {
       const u = parte(x.ult.p), v = parte(x.riv.p);
       return `<li><div class="ue-c"><b>${esc(x.n)}</b> <span class="ue-m">${x.el} ${x.el === 1 ? 'escaño' : 'escaños'} · ${f1(x.esc)} % escrutado</span></div>`
