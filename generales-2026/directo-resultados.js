@@ -58,7 +58,11 @@
     const tick = () => pideDirecto(url)
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(F => pinta(F, grupo, nombre))
-      .catch(() => { const e = caja.querySelector('.d-estado'); if (e) e.textContent = 'Sin conexión con los resultados, reintentando…'; });
+      .catch(() => {   // sin Worker ni copia: si está la foto fija (21:15-2:00, en el HTML), se deja y se avisa debajo; si no, el aviso
+        const e = caja.querySelector('.d-estado'); if (!e) return;
+        if (/^Escrutado/.test(e.textContent)) { if (!caja.querySelector('.d-sinc')) e.insertAdjacentHTML('afterend', '<p class="d-sinc" style="font-size:12px;color:var(--muted)">Sin conexión con el directo: estos son los datos de la última foto publicada. Reintentando…</p>'); }
+        else e.textContent = 'Sin conexión con los resultados, reintentando…';
+      });
     tick(); setInterval(tick, 30000);   // cada 30 s: los primeros datos, lo antes posible (Nacho, 24-11)
   }).catch(() => {});
 
