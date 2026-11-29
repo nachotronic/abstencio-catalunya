@@ -98,6 +98,12 @@
     if (totEsc) sig.forEach((s, k) => { if (totEsc[k]) { G[grupo(s).k].e += totEsc[k]; conEsc = true; } });
     else if (F.escanos) for (const d of Object.values(F.escanos)) for (const [s, n] of Object.entries(d)) { const g = grupo(s); (G[g.k] ||= { ...g, v: 0, e: 0 }).e += n; conEsc = conEsc || n > 0; }
     const val = Object.values(G).reduce((t, x) => t + x.v, 0) + bl;
+    // 2023, con la misma agrupación, en gris claro bajo cada barra y en la tabla (Nacho, 29-11 21:35: «el num de votos en 2023, en más flojito… y el % también»)
+    const T23 = F.ant23 && F.ant23.ambitos && F.ant23.ambitos.TO, V23 = {};
+    let val23 = 0;
+    // el Sumar de 2023, frente al Frente Amplio (como en la portada)
+    if (T23 && T23.c) { T23.c.forEach(x => { const g = grupo(x[0]).k, k = /^SUMAR$/i.test((x[0] || '').trim()) ? 'FA' : g; V23[k] = (V23[k] || 0) + x[1]; val23 += x[1]; }); val23 += T23.bl || 0; }
+    const d23 = (k, f) => val23 ? `<span style="display:block;font-size:11px;line-height:1.2;color:var(--muted);opacity:.8;white-space:nowrap">2023: ${V23[k] ? f(V23[k]) : '—'}</span>` : '';
     const L = Object.values(G).sort((x, y) => (y.e - x.e) || (y.v - x.v));
     const ord = L.filter(x => x.v / val >= 0.005 || x.e), resto = L.filter(x => !ord.includes(x)).reduce((t, x) => t + x.v, 0);
     const t = F.actualizado ? new Date(F.actualizado) : new Date();
@@ -111,10 +117,10 @@
       + `Participación en las mesas escrutadas: ${pct(vot / ce)}.</p>`;
     const mx = Math.max(...ord.map(x => x.v));
     h += '<div class="d-barras">' + ord.slice(0, 12).map(x => `<div class="d-fila"><span class="d-et">${esc(x.n)}</span>`
-      + `<span class="d-bar"><i style="width:${(x.v / mx * 100).toFixed(1)}%;background:${x.col}"></i></span><span class="d-va">${pct(x.v / val)}</span></div>`).join('') + '</div>';
+      + `<span class="d-bar"><i style="width:${(x.v / mx * 100).toFixed(1)}%;background:${x.col}"></i></span><span class="d-va">${pct(x.v / val)}${d23(x.k, v => pct(v / val23))}</span></div>`).join('') + '</div>';
     h += '<table class="d-tabla"><caption>Votos' + (conEsc ? ' y escaños' : '') + ` del 29N en España (${pct(ce / ct)} escrutado)</caption><thead><tr><th>Candidatura</th><th>Votos</th><th>% voto válido</th>`
       + (conEsc ? '<th>Escaños</th>' : '') + '</tr></thead><tbody>'
-      + ord.map(x => `<tr><td><i class="d-pt" style="background:${x.col}"></i>${esc(x.n)}</td><td>${nf(x.v)}</td><td>${pct(x.v / val)}</td>${conEsc ? `<td>${x.e}</td>` : ''}</tr>`).join('')
+      + ord.map(x => `<tr><td><i class="d-pt" style="background:${x.col}"></i>${esc(x.n)}</td><td>${nf(x.v)}${d23(x.k, nf)}</td><td>${pct(x.v / val)}${d23(x.k, v => pct(v / val23))}</td>${conEsc ? `<td>${x.e}</td>` : ''}</tr>`).join('')
       + (resto ? `<tr><td>Otras</td><td>${nf(resto)}</td><td>${pct(resto / val)}</td>${conEsc ? '<td>0</td>' : ''}</tr>` : '')
       + `<tr><td>En blanco</td><td>${nf(bl)}</td><td>${pct(bl / val)}</td>${conEsc ? '<td></td>' : ''}</tr></tbody></table>`;
     h += '<p class="leyenda">Escrutinio provisional del Ministerio del Interior, sobre voto válido (candidaturas más blancos) y sin el voto desde el extranjero (CERA). '
