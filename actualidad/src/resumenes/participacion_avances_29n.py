@@ -252,7 +252,7 @@ const pc=v=>v==null?'—':v.toLocaleString('es-ES',{minimumFractionDigits:1,maxi
 const df=(a,b)=>{if(a==null||b==null)return'';const d=Math.round((a-b)*10)/10;return d===0?'igual que en 2023 a la misma hora':(d>0?'+':'−')+Math.abs(d).toLocaleString('es-ES',{minimumFractionDigits:1})+' puntos frente a 2023 a la misma hora ('+pc(b)+')';};
 function ficha(){if(!sel){fi.innerHTML='';return}const [c,n,p,a1,a2]=sel,v=F&&F.avmun&&F.avmun[c],pr=F&&F.avances&&F.avances.pr&&F.avances.pr[c.slice(0,2)],e=F&&F.avances&&F.avances.es;
 const fila=(h,x,y,xp,xe)=>`<tr><th style="text-align:left;padding:.25rem .5rem .25rem 0">${h}</th><td style="padding:.25rem 0"><b style="font-size:1.25rem">${pc(x)}</b> <span style="color:var(--muted)">${x==null?(y==null?'':'en 2023 a esa hora: '+pc(y)):df(x,y)}</span>${xp!=null?`<br><span style="color:var(--muted);font-size:.85rem">Provincia: ${pc(xp)} · España: ${pc(xe)}</span>`:''}</td></tr>`;
-fi.innerHTML=`<p style="margin:.2rem 0;font-weight:700">${n} <span style="font-weight:400;color:var(--muted)">(${p})</span></p><table style="border-collapse:collapse">`+fila('14.00',v?v[0]:null,a1,pr?pr[0]:null,e?e[0]:null)+fila('18.00',v?v[1]:null,a2,pr?pr[1]:null,e?e[1]:null)+'</table>'+(F&&!F.avmun?'<p style="font-size:.85rem;color:var(--muted)">Interior deja de dar el avance por municipio cuando empieza el escrutinio, a partir de las 20.00.</p>':'');}
+fi.innerHTML=`<p style="margin:.2rem 0;font-weight:700">${n} <span style="font-weight:400;color:var(--muted)">(${p})</span></p><table style="border-collapse:collapse">`+fila('14.00',v?v[0]:null,a1,pr?pr[0]:null,e?e[0]:null)+fila('18.00',v?v[1]:null,a2,pr?pr[1]:null,e?e[1]:null)+'</table>'+(F&&!F.avmun&&e&&e[0]!=null?'<p style="font-size:.85rem;color:var(--muted)">Interior deja de dar el avance por municipio cuando empieza el escrutinio, a partir de las 20.00.</p>':'');}
 function lista(){const t=sa(q.value.trim());ul.innerHTML='';if(t.length<2)return;const r=[];for(let i=0;i<M.length;i++){const a=N[i].startsWith(t);if(a||N[i].includes(' '+t))r.push([a?0:1,-M[i][5],i])}
 r.sort((x,y)=>x[0]-y[0]||x[1]-y[1]);for(const [,,i] of r.slice(0,8)){const li=document.createElement('li');li.textContent=M[i][1]+' ('+M[i][2]+')';li.setAttribute('role','option');li.style.cssText='padding:.45rem .5rem;border-bottom:1px solid var(--rule);cursor:pointer';li.onclick=()=>{sel=M[i];q.value=M[i][1];ul.innerHTML='';ficha()};ul.appendChild(li)}}
 q.addEventListener('focus',nombres);q.addEventListener('input',()=>{nombres().then(lista)});q.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&ul.firstChild){ev.preventDefault();ul.firstChild.click()}});
@@ -326,7 +326,7 @@ if A26:
 datos_js = '<style>\n:root{--baja:#1b8fa8}\n@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--baja:#2a9ab4}}\n:root[data-theme="dark"]{--baja:#2a9ab4}\n</style>\n' + \
            '<script>const D=' + json.dumps(DATOS, ensure_ascii=False, separators=(',', ':')) + ';</script>\n'
 
-pieza(SLUG, 'Participación', TITULO, DEK, '29 de noviembre de 2026', cuerpo, preguntas, enlaces, foot, scripts=datos_js + BUSCA_JS)
+pieza(SLUG, 'Participación', TITULO, DEK, '29 de noviembre de 2026', cuerpo, preguntas, enlaces, foot, scripts=datos_js[:datos_js.rindex('</script>')] + BUSCA_JS[len('<script>'):])  # construir.py solo copia el primer <script>: el buscador va en el mismo bloque que D
 print(TITULO)
 for r in H: print({k: (round(v, 2) if isinstance(v, float) else v) for k, v in r.items()})
 if A26:
