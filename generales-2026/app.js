@@ -1232,7 +1232,7 @@
       $('#directo .d-top').after(t);
     }
     const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-    const v = Math.round(es[k] * 10) / 10, r = Math.round(AV23_ES[k] * 10) / 10, d = Math.round((v - r) * 10) / 10;
+    const v = Math.round(es[k] * 10) / 10, r = Math.round(AV23_ES[k] * 10) / 10, d = Math.round((es[k] - AV23_ES[k]) * 10) / 10;   // la diferencia, con los datos sin redondear (45,74 − 40,48 = 5,3)
     const cmp = d === 0 ? `lo mismo que en 2023 a la misma hora`
       : `${f1(Math.abs(d))} ${Math.abs(d) === 1 ? 'punto' : 'puntos'} ${d > 0 ? 'más' : 'menos'} que en 2023 a la misma hora (${f1(r)} %)`;
     t.textContent = `${TPROVS ? 'En toda España, a' : 'A'} las ${HORA_AV[k]} ha votado el ${f1(v)} % del censo, ${cmp}`;
