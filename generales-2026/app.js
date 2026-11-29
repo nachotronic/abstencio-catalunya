@@ -1033,7 +1033,9 @@
     const sec = id => { const h = document.getElementById(id); return h && h.closest('section'); };
     // «Votar el 29N» y las listas siguen hasta el cierre de Canarias (21:00 en Madrid): el domingo por la mañana es cuando más se
     // busca dónde y cómo votar (Nacho, 28-11). A esa hora se ocultan solas, también con la página abierta.
-    const CIERRE = Date.parse('2026-11-29T20:00:00Z'), deDia = [document.querySelector('section.votar-29n'), sec('h-del-listas')];
+    const CIERRE = Date.parse('2026-11-29T20:00:00Z'), deDia = [sec('h-del-listas')];
+    // Cerradas las urnas (20:00), fuera «Votar el 29N»: tarjeta censal, mesa, voto por correo (Nacho, 29-11 20:32)
+    if (Date.now() >= Date.parse('2026-11-29T19:00:00Z')) { const v = document.querySelector('section.votar-29n'); if (v) v.hidden = true; }
     const ocultaDia = () => deDia.forEach(x => { if (x) x.hidden = true; });
     if (Date.now() >= CIERRE) ocultaDia(); else setTimeout(ocultaDia, Math.min(CIERRE - Date.now(), 2147483647));
     [document.querySelector('section.ep'), sec('h-del-internacional'), sec('h-del-videos'),

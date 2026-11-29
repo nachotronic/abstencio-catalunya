@@ -5686,8 +5686,10 @@ PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio 
 
 # Tarjetas de páginas que no son piezas de Actualidad, delante de todo el carrusel de la portada mientras estén en fecha
 # (primer día y último día incluidos). Nacho, 26-11-2026 11.43, del voto útil: «Ponlos en el carrusel»
-PORTADA_DELANTE = {'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29', 'mesas-constituidas-elecciones-generales-29n': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna)
+PORTADA_DELANTE = {'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna)
    # slug: último día en que va la primera del carrusel, delante de las externas
+
+PORTADA_FUERA_TRAS_VOTAR = {'mesas-constituidas-elecciones-generales-29n', 'como-votar-elecciones-generales-29n', 'voto-correo-29n', 'voto-correo-plazo-jueves-29n'}
 
 PORTADA_EXTERNAS = [
     dict(url='elecciones/voto-util-29n/', antetitulo='Voto útil · 52 circunscripciones',
@@ -5722,6 +5724,9 @@ def franja_portada(todas, pre=''):
     from veda import en_veda, es_pieza_de_encuestas
     if en_veda():
         recientes = [q for q in recientes if not es_pieza_de_encuestas(q['slug'], q['titulo'])]
+    # Cerradas las urnas, fuera del carrusel lo que solo servía para votar (Nacho, 29-11-2026 20:32: «Voto por correo y mesa etc se puede quitar»)
+    if hoy >= '2026-11-29':
+        recientes = [q for q in recientes if q['slug'] not in PORTADA_FUERA_TRAS_VOTAR]
     ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and not es_participacion_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:10]
     # Las de PORTADA_DELANTE, por delante incluso de las externas (voto útil), hasta su último día (Nacho, 29-11-2026: «Tiene que salir primera»)
     delante = sorted([q for q in ult if hoy <= PORTADA_DELANTE.get(q['slug'], '')], key=lambda q: list(PORTADA_DELANTE).index(q['slug']))
