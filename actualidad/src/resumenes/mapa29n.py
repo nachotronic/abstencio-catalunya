@@ -65,7 +65,7 @@ def exporta():
 
 ESTILO = '''<style>
 .m29{position:relative;margin:.6rem 0}.m29 svg{display:block;width:100%;height:auto}.m29 .can{max-width:62%;margin-top:.3rem}
-.m29 path{stroke:var(--bg);stroke-width:.25;stroke-linejoin:round}.m29 path:hover{stroke:var(--fg);stroke-width:.8}
+.m29 path{stroke:var(--bg);stroke-width:.25;stroke-linejoin:round}.m29 path:hover{stroke:var(--fg);stroke-width:.8}.m29 path.mk{stroke:var(--fg);stroke-width:.35}
 .m29 .rot{font-family:var(--ui);font-size:.9rem;color:var(--muted);margin:.2rem 0}
 .m29 .cargando{font-family:var(--ui);color:var(--muted);font-size:.95rem}
 .m29tip{position:absolute;z-index:6;pointer-events:none;background:var(--bg);color:var(--fg);border:1px solid var(--rule);border-radius:6px;
@@ -99,10 +99,10 @@ function color(c,o){const m=U.mun[c];if(!m||!m[5].length)return'var(--grid)';con
  if(md==='dpart'){if(m[3]==null||m[4]==null)return'var(--grid)';const d=m[3]-m[4],t=o.tramos;let j=0;while(j<t.length&&Math.abs(d)>=t[j]*10)j++;
   return`color-mix(in srgb,${d>=0?'#2f6db5':'#c0563a'} ${Math.round(100*j/t.length)}%,var(--bg))`}
  return'var(--grid)'}
-function pinta(box){const o=D.M29[box.dataset.m29];const sol=o.solo?new Set(o.solo):null;const svg=(cam,H,cls,et)=>{let s=`<svg class="${cls}" viewBox="0 0 ${G.W} ${H}" role="img" aria-label="${et}">`;
-  for(const c in cam){if(sol&&!sol.has(c.slice(0,2)))continue;s+=`<path data-k="${c}" fill="${color(c,o)}" d="${cam[c]}"/>`}return s+'</svg>'};
+function pinta(box){const o=D.M29[box.dataset.m29];const sol=o.solo?new Set(o.solo):null;const mk=o.marca?new Set(o.marca):null;const svg=(cam,H,cls,et)=>{let s=`<svg class="${cls}" viewBox="0 0 ${G.W} ${H}" role="img" aria-label="${et}">`;
+  for(const c in cam){if(sol&&!sol.has(c.slice(0,2)))continue;s+=`<path data-k="${c}" fill="${color(c,o)}" d="${cam[c]}"${mk&&mk.has(c)?' class="mk"':''}/>`}return s+'</svg>'};
  let h=svg(G.pen,G.H,'pen',o.etiqueta||'Mapa municipal');if(!sol||[...sol].some(p=>p==='35'||p==='38'))h+='<p class="rot">Canarias</p>'+svg(G.can,G.HC,'can','Canarias');
- box.innerHTML=h;const t=document.createElement('div');t.className='m29tip';t.hidden=true;box.appendChild(t);let toque=0;
+ box.innerHTML=h;if(sol){const v=box.querySelector('svg.pen');try{const b=v.getBBox();if(b.width)v.setAttribute('viewBox',`${b.x-2} ${b.y-2} ${b.width+4} ${b.height+4}`)}catch(e){}}const t=document.createElement('div');t.className='m29tip';t.hidden=true;box.appendChild(t);let toque=0;
  const ver=ev=>{const e=ev.target.closest&&ev.target.closest('[data-k]');if(!e){t.hidden=true;return}const q=ev.touches?ev.touches[0]:ev,r=box.getBoundingClientRect();
   t.innerHTML=pop(e.dataset.k,(o.extra||{})[e.dataset.k]);t.hidden=false;const w=t.offsetWidth,x=q.clientX-r.left,y=q.clientY-r.top;
   t.style.left=Math.min(Math.max(x-w/2,0),box.clientWidth-w)+'px';t.style.top=(y>t.offsetHeight+16?y-t.offsetHeight-12:y+18)+'px'};
