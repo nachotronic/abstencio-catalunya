@@ -1,0 +1,28 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-navarra",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 41,3 % de los electores residentes",
+      "cifra": "41,3",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Navarra, y a las 18.00, el 51,8 %. Al final del día,",
+      "cifra": "51,8",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 69,9 %.",
+      "cifra": "69,9",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

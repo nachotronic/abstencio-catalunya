@@ -1,0 +1,38 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-comunitat-valenciana",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 46,2 % de los electores residentes",
+      "cifra": "46,2",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Valenciana, y a las 18.00, el 57,9 %. Al final del día,",
+      "cifra": "57,9",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 73,6 %.",
+      "cifra": "73,6",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    },
+    {
+      "texto": "votaba más gente en Valencia (46,8 %) y menos en Alicante",
+      "cifra": "46,8",
+      "calculo": "D[\"PROV\"][\"Valencia\"][\"p23\"]"
+    },
+    {
+      "texto": "(46,8 %) y menos en Alicante (45,4 %).",
+      "cifra": "45,4",
+      "calculo": "D[\"PROV\"][\"Alicante\"][\"p23\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

@@ -18,6 +18,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = os.environ.get('GENERALES_CACHE', os.path.expanduser('~/.cache/generales'))
 ELECCIONES = ['2004_03', '2008_03', '2011_11', '2015_12', '2016_06', '2019_04', '2019_11', '2023_07']
 SALIDA = ROOT / 'data' / 'censo' / 'avances_participacion.csv'
+# Por sección censal (código INE de 10 cifras), solo julio de 2023: para comparar con los avances por mesa del 29N
+SALIDA_SECC = ROOT / 'data' / 'censo' / 'avances_secciones_2023.csv'
 
 
 def fuente():
@@ -39,6 +41,11 @@ def main():
                                       votantes=('votantes', 'sum'), mesas=('census_INE', 'size')).reset_index()
         g.insert(1, 'eleccion', y)
         filas.append(g)
+        if y == '2023_07':
+            sc = m.assign(sec=m.mun_code + m.cod_mun_district + m.cod_sec).groupby('sec').agg(
+                censo=('census_INE', 'sum'), a14=('ballots_1', 'sum'), a18=('ballots_2', 'sum')).astype(int).reset_index()
+            sc.to_csv(SALIDA_SECC, index=False)
+            print(SALIDA_SECC, len(sc), f'secciones, {sc.a14.sum() / sc.censo.sum():.2%} a las 14.00')
         print(y, f'{g.a14.sum() / g.censo.sum():.2%} a las 14.00, {g.a18.sum() / g.censo.sum():.2%} a las 18.00, '
                  f'{g.votantes.sum() / g.censo.sum():.2%} al cierre ({len(g)} municipios)')
     d = pd.concat(filas)

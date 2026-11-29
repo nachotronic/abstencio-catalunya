@@ -1,0 +1,38 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-castilla-y-leon",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 41,4 % de los electores residentes",
+      "cifra": "41,4",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "y León, y a las 18.00, el 54,8 %. Al final del día,",
+      "cifra": "54,8",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 74,4 %.",
+      "cifra": "74,4",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    },
+    {
+      "texto": "votaba más gente en Segovia (43,9 %) y menos en León (39,5",
+      "cifra": "43,9",
+      "calculo": "D[\"PROV\"][\"Segovia\"][\"p23\"]"
+    },
+    {
+      "texto": "(43,9 %) y menos en León (39,5 %).",
+      "cifra": "39,5",
+      "calculo": "D[\"PROV\"][\"León\"][\"p23\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

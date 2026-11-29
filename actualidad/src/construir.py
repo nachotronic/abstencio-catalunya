@@ -3878,7 +3878,7 @@ def pieza(p, todas):
     if len(serie) > len(ventana):
         lista += f'<li class="todas"><a href="{"../../internacional/" if intl else "../index.html#" + p["serie"]}"><b>Ver las {len(serie)} piezas de la serie</b></a></li>'
     # «Sigue leyendo»: seis cards con imagen, las seis piezas más recientes menos la actual (Nacho, 17-11-2026)
-    otras = [q for q in todas if q is not p and (intl or q['serie'] != 'internacional')]   # las piezas españolas no recomiendan las internacionales
+    otras = [q for q in todas if q is not p and (intl or q['serie'] != 'internacional') and not es_participacion_ccaa(q)]   # las piezas españolas no recomiendan las internacionales
     if VEDA_SIGUE:   # veda (LOREG 69.7): las cards no enseñan titulares con cifras de encuestas
         otras = [q for q in otras if not es_de_encuestas(q)]
     otras = [q for _, q in sorted(enumerate(otras), key=lambda iq: (iq[1]['fecha'], iq[0]), reverse=True)][:6]
@@ -5584,6 +5584,36 @@ PIEZAS += [
     ),
 ]
 
+# Participación del 29N (Nacho, 28-11-2026): la pieza de España, con el buscador por municipio, y una por comunidad (17 y
+# Ceuta y Melilla juntas). Título y entradilla fijos: se publican por la mañana y los avances de las 14.00 y las 18.00 solo
+# cambian el cuerpo (con su «actualizado»). Scripts: participacion_avances_29n.py y participacion_ccaa_29n.py.
+sys.path.insert(0, os.path.join(SRC, 'resumenes'))
+from participacion_territorios import registro as _registro_participacion  # noqa: E402
+_PART_FECHA, _PART_ACT = '2026-11-29', '2026-11-29 08:30'
+_PART_LIM = ('Los avances solo cuentan a quienes han votado en la mesa hasta esa hora: el voto por correo se suma al final, y en julio de 2023 fue de 2,6 millones '
+             'de solicitudes aceptadas. En Canarias, el primer avance es a las 13.00, hora de las islas. Comparar el voto de 2023 de los sitios donde la participación '
+             'sube o baja es una relación entre territorios, no una previsión del resultado. En municipios y secciones pequeños, unos pocos votantes mueven mucho el porcentaje.')
+PIEZAS += [dict(
+    slug='participacion-elecciones-generales-2026', fecha=_PART_FECHA, actualizado=_PART_ACT,
+    titulo='Participación en las elecciones generales 2026: a las 14.00 y a las 18.00, municipio a municipio', serie='29n', figura=0,
+    descripcion='Busca cuánto ha votado tu municipio en los avances de Interior y compáralo con la misma hora de 2023. En las generales desde 2008, el avance de las 14.00 anticipó en 6 de 7 si la participación final subía o bajaba.',
+    compara='La participación a las 14.00 y a las 18.00 del 29N, en España y en cada municipio (buscador con los datos de Interior en directo), frente a la misma hora de las ocho generales de 2004 a 2023; si el avance anticipó el cambio de la participación final; provincia a provincia, y lo que votaron en 2023 los municipios donde más sube y más baja.',
+    limites=_PART_LIM,
+    calculo='Participación de cada avance: votantes en la mesa sobre el censo de residentes en España, sumados por municipio de los ficheros por mesa de Interior (2004-2023, vía pollspaindata) y del avance de Interior del 29N. Grupos de municipios: cinco con el mismo número de electores, ordenados por el cambio frente a 2023; su voto de 2023, la suma de los votos de sus municipios sobre todas las candidaturas. Script: actualidad/src/resumenes/participacion_avances_29n.py.',
+    fuentes=[INTERIOR, ('https://www.ine.es/jaxi/Tabla.htm?tpx=59759', 'INE, solicitudes de voto por correo aceptadas (generales de julio de 2023)')],
+    enlaces=[], lugar='España')]
+for _q in _registro_participacion(_PART_FECHA, _PART_ACT):
+    PIEZAS.append(dict(
+        slug=_q['slug'], fecha=_q['fecha'], actualizado=_q['actualizado'], titulo=_q['titulo'], descripcion=_q['descripcion'], serie='29n', figura=0,
+        compara=f"La participación a las 14.00 y a las 18.00 del 29N {_q['en']}, frente a la misma hora de las generales de 2004 a 2023: "
+                + ('provincia a provincia, ' if _q['pluri'] else '') + 'municipio a municipio y por secciones censales, y lo que votaron en 2023 las secciones donde más sube y más baja.',
+        limites=_PART_LIM,
+        calculo='Participación de cada avance: votantes en la mesa sobre el censo de residentes en España, de los ficheros por mesa y por municipio de Interior (2004-2023, vía pollspaindata) y de los avances del 29N; por sección, la suma de sus mesas. Grupos de secciones: cinco con el mismo número de electores, ordenados por el cambio frente a 2023; su voto de 2023, la suma de los votos de sus secciones sobre todas las candidaturas. Script: actualidad/src/resumenes/participacion_ccaa_29n.py.',
+        fuentes=[INTERIOR], enlaces=[], lugar=_q['lugar']))
+    ANTETITULOS[_q['slug']] = 'Participación'
+ANTETITULOS['participacion-elecciones-generales-2026'] = 'Participación'
+
+
 PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio del carrusel de la portada
     # 23-11-2026: la de las encuestas de Andorra, delante durante la veda, detrás solo de la pieza nueva de cada día (Nacho: «Sí, primera»)
     'encuestas-andorra-29n': '2026-11-29',
@@ -5639,7 +5669,7 @@ def franja_portada(todas, pre=''):
     hoy = datetime.datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()   # hora de Madrid, no UTC
     # La pieza nueva del día, siempre la primera, delante de las fijas, sin que haya que pedirlo (Nacho, 5-11-2026)
     # La serie «El mapa electoral de…» tampoco va en el de Actualidad: tiene su propio carrusel debajo (Nacho, 12-11-2026)
-    del_dia = [q['slug'] for q in recientes if q['fecha'] == hoy and q['serie'] not in ('historia', 'internacional') and not es_mapa_ccaa(q)]
+    del_dia = [q['slug'] for q in recientes if q['fecha'] == hoy and q['serie'] not in ('historia', 'internacional') and not es_mapa_ccaa(q) and not es_participacion_ccaa(q)]
     fijas = del_dia + [s for s, dias in PORTADA_FIJAS.items()
                        if (dias[0] <= hoy <= dias[1] if isinstance(dias, tuple) else hoy <= dias) and s not in del_dia]
     recientes = sorted(recientes, key=lambda q: fijas.index(q['slug']) if q['slug'] in fijas else len(fijas))
@@ -5647,7 +5677,7 @@ def franja_portada(todas, pre=''):
     from veda import en_veda, es_pieza_de_encuestas
     if en_veda():
         recientes = [q for q in recientes if not es_pieza_de_encuestas(q['slug'], q['titulo'])]
-    ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:10]
+    ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and not es_participacion_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:10]
     return (f'<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-actualidad"><div class="da-cab"><h2 id="h-del-actualidad"><a href="{pre}actualidad/">Actualidad</a></h2>'
             '<span class="da-nav"><button type="button" class="da-prev" aria-label="Piezas anteriores">←</button><button type="button" class="da-next" aria-label="Más piezas">→</button></span></div>'
             '<ul class="carrusel">' +
@@ -5660,6 +5690,12 @@ def franja_portada(todas, pre=''):
             '<style>.del-actualidad .carrusel img{object-fit:contain;background:#fff}.del-actualidad .carrusel img.ilu{background:none}</style>'
             '<script>document.querySelectorAll(".del-actualidad").forEach(s=>{const u=s.querySelector(".carrusel"),m=d=>()=>u.scrollBy({left:d*u.querySelector("li").offsetWidth*1.05,behavior:"smooth"});'
             's.querySelector(".da-prev").onclick=m(-1);s.querySelector(".da-next").onclick=m(1)})</script></section>')
+
+
+def es_participacion_ccaa(q):
+    """Una de las 18 piezas de participación del 29N por comunidad: no entran en «Sigue leyendo» ni en las franjas de la
+    portada (serían 18 cards iguales); se llega a ellas desde la de España."""
+    return q['slug'].startswith('participacion-elecciones-generales-2026-')
 
 
 def es_mapa_ccaa(q):

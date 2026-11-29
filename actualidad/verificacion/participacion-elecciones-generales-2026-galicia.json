@@ -1,0 +1,38 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-galicia",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 39,0 % de los electores residentes",
+      "cifra": "39,0",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Galicia, y a las 18.00, el 56,0 %. Al final del día,",
+      "cifra": "56,0",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 73,1 %.",
+      "cifra": "73,1",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    },
+    {
+      "texto": "más gente en Pontevedra (40,3 %) y menos en Lugo (37,3",
+      "cifra": "40,3",
+      "calculo": "D[\"PROV\"][\"Pontevedra\"][\"p23\"]"
+    },
+    {
+      "texto": "(40,3 %) y menos en Lugo (37,3 %).",
+      "cifra": "37,3",
+      "calculo": "D[\"PROV\"][\"Lugo\"][\"p23\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

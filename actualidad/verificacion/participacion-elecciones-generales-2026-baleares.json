@@ -1,0 +1,28 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-baleares",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 37,3 % de los electores residentes",
+      "cifra": "37,3",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Baleares, y a las 18.00, el 48,6 %. Al final del día,",
+      "cifra": "48,6",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 63,6 %.",
+      "cifra": "63,6",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

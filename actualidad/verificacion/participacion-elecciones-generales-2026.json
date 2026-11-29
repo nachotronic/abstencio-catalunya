@@ -1,0 +1,157 @@
+{
+  "pieza": "participacion-elecciones-generales-2026",
+  "cifras": [
+    {
+      "texto": "de las 14.00 anticipó en 6 de 7 si la participación",
+      "cifra": "6",
+      "calculo": "D[\"ACIERTA14\"]"
+    },
+    {
+      "texto": "las 14.00 anticipó en 6 de 7 si la participación",
+      "cifra": "7",
+      "calculo": "D[\"NPARES\"]"
+    },
+    {
+      "texto": "julio de 2023 había votado el 40,5 % de los electores residentes",
+      "cifra": "40,5",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "España, y a las 18.00, el 53,1 %. En noviembre de 2019,",
+      "cifra": "53,1",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "generales celebradas en otoño, el 37,9 % y el 56,9 %.",
+      "cifra": "37,9",
+      "calculo": "D[\"H\"][6][\"p14\"]"
+    },
+    {
+      "texto": "en otoño, el 37,9 % y el 56,9 %.",
+      "cifra": "56,9",
+      "calculo": "D[\"H\"][6][\"p18\"]"
+    },
+    {
+      "texto": "participación a las 14.00 ha ido del 36,9 % de 2016 al 41,5 %",
+      "cifra": "36,9",
+      "calculo": "D[\"H\"][4][\"p14\"]"
+    },
+    {
+      "texto": "ido del 36,9 % de 2016 al 41,5 % de abril de 2019.",
+      "cifra": "41,5",
+      "calculo": "D[\"H\"][5][\"p14\"]"
+    },
+    {
+      "texto": "la más baja de la serie (69,8 %, por poco menos que",
+      "cifra": "69,8",
+      "calculo": "D[\"H\"][4][\"pf\"]"
+    },
+    {
+      "texto": "segunda más alta, tras 2004 (75,7 %).",
+      "cifra": "75,7",
+      "calculo": "D[\"H\"][5][\"pf\"]"
+    },
+    {
+      "texto": "En 6 de las 7 elecciones",
+      "cifra": "6",
+      "calculo": "D[\"ACIERTA14\"]"
+    },
+    {
+      "texto": "En 6 de las 7 elecciones generales",
+      "cifra": "7",
+      "calculo": "D[\"NPARES\"]"
+    },
+    {
+      "texto": "2015: a las 14.00 votaba 0,9 puntos menos que en",
+      "cifra": "0,9",
+      "calculo": "abs(D[\"H\"][3][\"d14\"])"
+    },
+    {
+      "texto": "que en 2011 y al final votó 1,4 más. Con el avance de",
+      "cifra": "1,4",
+      "calculo": "D[\"H\"][3][\"df\"]"
+    },
+    {
+      "texto": "las 18.00 pasa lo mismo, 6 de 7, y la excepción",
+      "cifra": "6",
+      "calculo": "D[\"ACIERTA18\"]"
+    },
+    {
+      "texto": "18.00 pasa lo mismo, 6 de 7, y la excepción es 2023:",
+      "cifra": "7",
+      "calculo": "D[\"NPARES\"]"
+    },
+    {
+      "texto": "2023: a las 18.00 votaba 3,7 puntos menos que en",
+      "cifra": "3,7",
+      "calculo": "abs(D[\"H\"][7][\"d18\"])"
+    },
+    {
+      "texto": "noviembre de 2019 y al final votó 0,6 más.",
+      "cifra": "0,6",
+      "calculo": "D[\"H\"][7][\"df\"]"
+    },
+    {
+      "texto": "pleno verano, y el INE aceptó 2.604.386 solicitudes de voto",
+      "cifra": "2.604.386",
+      "calculo": "D[\"CORREO23\"]"
+    },
+    {
+      "texto": "residentes en España, el 7,4 % del censo. Cuánto",
+      "cifra": "7,4",
+      "calculo": "D[\"CORREO23_P\"]"
+    },
+    {
+      "texto": "votaba más gente en Valencia (46,8 %) y Castellón (46,5",
+      "cifra": "46,8",
+      "calculo": "D[\"PROV23\"][\"Valencia\"]"
+    },
+    {
+      "texto": "Valencia (46,8 %) y Castellón (46,5 %), y menos en Melilla",
+      "cifra": "46,5",
+      "calculo": "D[\"PROV23\"][\"Castellón\"]"
+    },
+    {
+      "texto": "(46,5 %), y menos en Melilla (23,3 %), Ceuta (27,4 %) y",
+      "cifra": "23,3",
+      "calculo": "D[\"PROV23\"][\"Melilla\"]"
+    },
+    {
+      "texto": "Melilla (23,3 %), Ceuta (27,4 %) y las dos provincias",
+      "cifra": "27,4",
+      "calculo": "D[\"PROV23\"][\"Ceuta\"]"
+    },
+    {
+      "texto": "14.00 ha votado entre el 36,9 y el 41,5 % en las generales",
+      "cifra": "36,9",
+      "calculo": "D[\"H\"][4][\"p14\"]"
+    },
+    {
+      "texto": "votado entre el 36,9 y el 41,5 % en las generales desde",
+      "cifra": "41,5",
+      "calculo": "D[\"H\"][5][\"p14\"]"
+    },
+    {
+      "texto": "la participación final en 6 de 7 eleccionesCambio",
+      "cifra": "6",
+      "calculo": "D[\"ACIERTA14\"]"
+    },
+    {
+      "texto": "participación final en 6 de 7 eleccionesCambio de",
+      "cifra": "7",
+      "calculo": "D[\"NPARES\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    },
+    {
+      "texto": "CanariasParticipación a las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

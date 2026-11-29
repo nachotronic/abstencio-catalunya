@@ -1,0 +1,38 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-pais-vasco",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 37,2 % de los electores residentes",
+      "cifra": "37,2",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Vasco, y a las 18.00, el 52,4 %. Al final del día,",
+      "cifra": "52,4",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 67,6 %.",
+      "cifra": "67,6",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    },
+    {
+      "texto": "votaba más gente en Gipuzkoa (38,6 %) y menos en Araba",
+      "cifra": "38,6",
+      "calculo": "D[\"PROV\"][\"Gipuzkoa\"][\"p23\"]"
+    },
+    {
+      "texto": "(38,6 %) y menos en Araba (36,2 %).",
+      "cifra": "36,2",
+      "calculo": "D[\"PROV\"][\"Araba\"][\"p23\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}
