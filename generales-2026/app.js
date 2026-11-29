@@ -69,7 +69,7 @@
   });
   const SEC = {};           // prov -> {d, polys}
   let SECC = null, VERD = 0; const SECCV = {};
-  let AGREG = '', AGD = null, AGMANO = false, HAG = null, HAGP = null; const AGUMBRAL = 0.10, HAGN = {};   // mapa por provincias ('PR') o comunidades ('CM') del directo (ver agregados)   // secciones del directo (ver seccDirecto) y versión de los datos del directo
+  const PAGP = {}; let AGREG = '', AGD = null, AGMANO = false, HAG = null, HAGP = null; const AGUMBRAL = 0.10, HAGN = {};   // mapa por provincias ('PR') o comunidades ('CM') del directo (ver agregados)   // secciones del directo (ver seccDirecto) y versión de los datos del directo
   const loading = new Set();
 
   // ---------- estado
@@ -566,7 +566,7 @@
       cols = [0, .25, .5, .75, 1].map(t => `rgb(${mix(bg, f.rgb, .06 + .94 * t)})`); lo = 0; hi = mx; fmt = pct; name = 'Voto a ' + nomF(f, st.y) + ' · ' + nomE(st.y);
     } else {
       const V = VARS[st.v]; cols = rampa(V.ramp).map(c => `rgb(${c})`); [lo, hi] = st.v === 'part' ? domPart(st.y) : V.dom; fmt = V.fmt;
-      name = V.name + (st.v === 'part' ? ' · ' + nomE(st.y) : '');
+      name = V.name + (st.v === 'part' ? ' · ' + nomE(st.y) + (agPart() ? ` · por ${AGREG === 'PR' ? 'provincia' : 'comunidad'}` : '') : '');
     }
     el.innerHTML = `<div class="lg-t">${name}</div><div class="lg-g" style="background:linear-gradient(90deg,${cols.join(',')})"></div><div class="lg-x"><span>${fmt(lo)} o menos</span><span>${fmt(hi)} o más</span></div><div class="lg-n"><b class="nd" style="background:rgb(${NODATA()})"></b>sin dato</div>`;
   }
@@ -1180,6 +1180,7 @@
           const e = { cod, nombre: (META.directo.nombre || y) + (k ? ' · 2.º avance' : ' · 1.er avance'), tipo: 'generales', avance: true, secciones: !!(SECC && (SECC.av || []).includes(k + 1)),
             dom: [Math.max(0, ya - .15), Math.min(1, ya + .15)] };   // escala centrada en el dato de España de ese avance
           const i = ELEC.findIndex(x => x.cod === cod); if (i >= 0) ELEC[i] = e; else ELEC.push(e);
+          try { PAGP[cod] = partAgregada(F, k); } catch (x) { delete PAGP[cod]; }
           disp.push(cod);
         });
         if (disp.length) {
@@ -1249,6 +1250,25 @@
   const NOMCM = { '01': 'Andalucía', '02': 'Aragón', '03': 'Asturias', '04': 'Illes Balears', '05': 'Canarias', '06': 'Cantabria', '07': 'Castilla-La Mancha',
     '08': 'Castilla y León', '09': 'Cataluña', '10': 'Extremadura', '11': 'Galicia', '12': 'C. de Madrid', '13': 'Navarra', '14': 'País Vasco', '15': 'R. de Murcia',
     '16': 'La Rioja', '17': 'C. Valenciana', '18': 'Ceuta', '19': 'Melilla' };
+  const NOMPR = { '01': 'Araba', '02': 'Albacete', '03': 'Alicante', '04': 'Almería', '05': 'Ávila', '06': 'Badajoz', '07': 'Illes Balears', '08': 'Barcelona', '09': 'Burgos',
+    '10': 'Cáceres', '11': 'Cádiz', '12': 'Castellón', '13': 'Ciudad Real', '14': 'Córdoba', '15': 'A Coruña', '16': 'Cuenca', '17': 'Girona', '18': 'Granada', '19': 'Guadalajara',
+    '20': 'Gipuzkoa', '21': 'Huelva', '22': 'Huesca', '23': 'Jaén', '24': 'León', '25': 'Lleida', '26': 'La Rioja', '27': 'Lugo', '28': 'Madrid', '29': 'Málaga', '30': 'Murcia',
+    '31': 'Navarra', '32': 'Ourense', '33': 'Asturias', '34': 'Palencia', '35': 'Las Palmas', '36': 'Pontevedra', '37': 'Salamanca', '38': 'Santa Cruz de Tenerife', '39': 'Cantabria',
+    '40': 'Segovia', '41': 'Sevilla', '42': 'Soria', '43': 'Tarragona', '44': 'Teruel', '45': 'Toledo', '46': 'Valencia', '47': 'Valladolid', '48': 'Bizkaia', '49': 'Zamora',
+    '50': 'Zaragoza', '51': 'Ceuta', '52': 'Melilla' };
+  // Participación de cada avance por provincia y por comunidad (Nacho, 29-11 18:00: «Ver por» provincias también con la
+  // participación). Misma cuenta que las barras: sus municipios ponderados por censo. Solo los avances, antes del escrutinio.
+  function partAgregada(F, k) {
+    const S = { PR: {}, CM: {} }, C = { PR: {}, CM: {} };
+    for (const [c, v] of Object.entries(F.avmun || {})) {
+      const x = Array.isArray(v) ? v[k] : (k ? null : v), r = (F.mun || {})[c] || (F.mun || {})[c.padStart(5, '0')] || (F.mun || {})[String(+c)], p = c.padStart(5, '0').slice(0, 2), cm = PR2CM[p];
+      if (x == null || !r || !r[0] || !cm) continue;
+      for (const [n, q] of [['PR', p], ['CM', cm]]) { S[n][q] = (S[n][q] || 0) + r[0] * x; C[n][q] = (C[n][q] || 0) + r[0]; }
+    }
+    const out = { PR: {}, CM: {} };
+    for (const n of ['PR', 'CM']) for (const q of Object.keys(S[n])) out[n][q] = S[n][q] / C[n][q] / 100;
+    return out;
+  }
   function barrasCCAA(F) {
     let b = document.getElementById('part-ccaa');
     const es = F && F.avances && F.avances.es, k = es ? (es[1] != null ? 1 : es[0] != null ? 0 : -1) : -1;
@@ -1261,7 +1281,7 @@
     }
     const L = Object.keys(S).map(c => [NOMCM[c] || c, S[c] / C[c], false]).sort((a, b) => b[1] - a[1]);
     if (!L.length) { if (b) b.hidden = true; return; }
-    if (!b) { b = document.createElement('div'); b.id = 'part-ccaa'; b.style.cssText = 'margin:16px;font:14px/1.3 var(--sans);max-width:640px'; $('#legend').after(b); }
+    if (!b) { b = document.createElement('div'); b.id = 'part-ccaa'; b.style.cssText = 'margin:16px 0;font:14px/1.3 var(--sans);max-width:640px'; ($('#legend').closest('.mapwrap') || $('#legend')).after(b); }   // fuera del marco del mapa: en pantalla ancha la leyenda va encima del mapa
     const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }), mx = Math.max(es[k], ...L.map(x => x[1]));
     b.innerHTML = `<h3 style="font:700 17px/1.3 var(--sans);margin:0 0 8px">Participación a las ${HORA_AV[k]} en cada comunidad</h3>`
       + [['España', es[k], true], ...L].map(([n, v, e]) => `<div style="display:grid;grid-template-columns:minmax(96px,128px) 1fr 52px;gap:8px;align-items:center;margin:4px 0${e ? ';font-weight:700' : ''}">`
@@ -1332,9 +1352,11 @@
   }
   // la vista por provincias automática de los primeros minutos (#703) es solo del 29N: en otra fecha, solo si la elige el lector
   function agNivelVisto() { return AGMANO || (META.directo && st.y === META.directo.eleccion) ? AGREG : ''; }
-  function agActivo() { const D = agNivelVisto() && st.v === 'gana' ? agDatos() : null; return !!(D && D[AGREG]); }   // (funciones: layers() las usa antes de llegar aquí)
+  function agPart() { return st.v === 'part' && !!AGREG && !!PAGP[st.y] && !(TPROVS && (AGREG === 'CM' || TPROVS.length < 2)); }   // participación de un avance por provincia o comunidad
+  function agActivo() { if (agPart()) return true; const D = agNivelVisto() && st.v === 'gana' ? agDatos() : null; return !!(D && D[AGREG]); }   // (funciones: layers() las usa antes de llegar aquí)
   function agKey(o) { const p = PROV.cod[o.i]; return AGREG === 'CM' ? PR2CM[p] : p; }
   function agColor(p) {
+    if (agPart()) { const v = PAGP[st.y][AGREG][AGREG === 'CM' ? PR2CM[p] : p], dom = domPart(st.y); return v == null ? NODATA() : ramp(VARS.part.ramp, (v - dom[0]) / (dom[1] - dom[0])); }
     try {
       const o = agDatos()[AGREG][AGREG === 'CM' ? PR2CM[p] : p];
       if (!o || o.gana == null || o.gana === -1) return NODATA();
@@ -1343,6 +1365,7 @@
     } catch (e) { return NODATA(); }
   }
   function agFicha(k) {
+    if (agPart()) { const v = PAGP[st.y][AGREG][k]; return `<b>${escH((AGREG === 'CM' ? NOMCM : NOMPR)[k] || k)}</b><br><span class="mut">${escH(nomE(st.y))} · Interior, sin voto por correo</span><br><b style="font-size:18px">${v == null ? 'sin dato' : pct(v)}</b>`; }
     const D = agDatos(), o = D && D[AGREG] && D[AGREG][k]; if (!o) return '';
     const val = o.c.reduce((t, x) => t + x[1], 0) + (o.bl || 0), hist = D !== AGD;
     const fil = o.c.slice().sort((a, b) => b[1] - a[1]).filter((x, i) => i < 8 && (x[1] || x[2]));
@@ -1390,7 +1413,7 @@
       ctl.after(w);
       w.querySelector('select').onchange = async e => {
         const v = e.target.value; AGMANO = true;
-        if (v && !HAG) { try { await cargaHAG(); } catch (x) { e.target.value = ''; return; } }
+        if (v && !HAG && st.v === 'gana') { try { await cargaHAG(); } catch (x) { e.target.value = ''; return; } }
         AGREG = v; tip.hidden = true; hover = null;
         document.querySelectorAll('#d-ver button[data-ag]').forEach(x => { const on = x.dataset.ag === AGREG;
           x.style.background = on ? 'var(--ink, #222)' : 'transparent'; x.style.color = on ? 'var(--bg, #fff)' : 'inherit'; });
@@ -1398,8 +1421,9 @@
       };
     }
     const dir = META.directo && st.y === META.directo.eleccion;
-    const hay = st.v === 'gana' && !(TPROVS && TPROVS.length < 2) && (dir ? !!AGD : /^\d{4}_\d{2}$/.test(st.y) && st.y >= '1982' && st.y <= '2023_12');
-    w.hidden = !hay; w.querySelector('select').value = agNivelVisto();
+    const hayP = st.v === 'part' && !!PAGP[st.y] && !(TPROVS && TPROVS.length < 2);
+    const hay = hayP || st.v === 'gana' && !(TPROVS && TPROVS.length < 2) && (dir ? !!AGD : /^\d{4}_\d{2}$/.test(st.y) && st.y >= '1982' && st.y <= '2023_12');
+    w.hidden = !hay; w.querySelector('select').value = hayP ? AGREG : agNivelVisto();
     if (hay && !dir && AGREG && !HAG) cargaHAG().then(() => { legend(); redraw(); }, () => {});
   }
   function cargaHAG() { return HAGP || (HAGP = get('agregados.json').then(d => { HAG = d; }, e => { HAGP = null; throw e; })); }
