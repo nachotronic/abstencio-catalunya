@@ -1281,7 +1281,7 @@
     }
     const L = Object.keys(S).map(c => [NOMCM[c] || c, S[c] / C[c], false]).sort((a, b) => b[1] - a[1]);
     if (!L.length) { if (b) b.hidden = true; return; }
-    if (!b) { b = document.createElement('div'); b.id = 'part-ccaa'; b.style.cssText = 'margin:16px;font:14px/1.3 var(--sans);max-width:640px'; $('#legend').after(b); }
+    if (!b) { b = document.createElement('div'); b.id = 'part-ccaa'; b.style.cssText = 'margin:16px 0;font:14px/1.3 var(--sans);max-width:640px'; ($('#legend').closest('.mapwrap') || $('#legend')).after(b); }   // fuera del marco del mapa: en pantalla ancha la leyenda va encima del mapa
     const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }), mx = Math.max(es[k], ...L.map(x => x[1]));
     b.innerHTML = `<h3 style="font:700 17px/1.3 var(--sans);margin:0 0 8px">Participación a las ${HORA_AV[k]} en cada comunidad</h3>`
       + [['España', es[k], true], ...L].map(([n, v, e]) => `<div style="display:grid;grid-template-columns:minmax(96px,128px) 1fr 52px;gap:8px;align-items:center;margin:4px 0${e ? ';font-weight:700' : ''}">`
