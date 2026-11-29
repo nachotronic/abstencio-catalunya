@@ -43,8 +43,8 @@ export default {
       const ms = (await env.RESULTADOS.get('mesas', 'json').catch(() => null)) || {}, avm = ms.av || [];
       // Nacho 14:17: «hasta las 18h no se llama más» y «luego cuatro o cinco veces hasta las 20 h y luego cada cinco minutos»:
       // nada hasta las 18:10; a las 18:10, 18:30, 19:00, 19:30 y 19:55 (Madrid), una lectura; desde las 20:00, cada 5 minutos
-      const toca = min >= 19 * 60 || [17 * 60 + 10, 17 * 60 + 30, 18 * 60, 18 * 60 + 30, 18 * 60 + 55].includes(min);
-      void es; void avm;
+      const toca = min >= 19 * 60 || [16 * 60 + 10, 17 * 60 + 10, 17 * 60 + 30, 18 * 60, 18 * 60 + 30, 18 * 60 + 55].includes(min);
+      void es; void avm;   // 17:10 (Madrid): una lectura extra que pidió Nacho a las 16:58 para el 1.er avance de todos los municipios
       if (!toca) { console.log('sin lectura (horario acordado con Interior)'); return; }
     }
     ctx.waitUntil(lee().then(() => false && ahora >= p - 60e3 && ahora < p + 30 * 60e3 && Date.now() - ahora < 25e3 ? new Promise(r => setTimeout(r, Math.max(0, 30e3 - (Date.now() - ahora)))).then(lee) : null));
