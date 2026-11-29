@@ -5672,6 +5672,8 @@ PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio 
 
 # Tarjetas de páginas que no son piezas de Actualidad, delante de todo el carrusel de la portada mientras estén en fecha
 # (primer día y último día incluidos). Nacho, 26-11-2026 11.43, del voto útil: «Ponlos en el carrusel»
+PORTADA_DELANTE = {'mesas-constituidas-elecciones-generales-29n': '2026-11-29'}   # slug: último día en que va la primera del carrusel, delante de las externas
+
 PORTADA_EXTERNAS = [
     dict(url='elecciones/voto-util-29n/', antetitulo='Voto útil · 52 circunscripciones',
          titulo='Voto útil el 29N: qué escaños estaban en juego en cada provincia',
@@ -5706,14 +5708,18 @@ def franja_portada(todas, pre=''):
     if en_veda():
         recientes = [q for q in recientes if not es_pieza_de_encuestas(q['slug'], q['titulo'])]
     ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and not es_participacion_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:10]
+    # Las de PORTADA_DELANTE, por delante incluso de las externas (voto útil), hasta su último día (Nacho, 29-11-2026: «Tiene que salir primera»)
+    delante = [q for q in ult if hoy <= PORTADA_DELANTE.get(q['slug'], '')]
     return (f'<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-actualidad"><div class="da-cab"><h2 id="h-del-actualidad"><a href="{pre}actualidad/">Actualidad</a></h2>'
             '<span class="da-nav"><button type="button" class="da-prev" aria-label="Piezas anteriores">←</button><button type="button" class="da-next" aria-label="Más piezas">→</button></span></div>'
             '<ul class="carrusel">' +
+            ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
+                    f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in delante) +
             ''.join(f'<li><a href="{pre}{x["url"]}"><img src="{pre}{x["imagen"]}" alt="{html.escape(x["alt"])}" loading="lazy" width="300" height="200">'
                     f'<span class="atlas-k">{html.escape(x["antetitulo"])}</span><b>{html.escape(x["titulo"])}</b></a></li>'
                     for x in PORTADA_EXTERNAS if x['dias'][0] <= hoy <= x['dias'][1]) +
             ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
-                    f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in ult) +
+                    f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in ult if q not in delante) +
             f'<li class="todas"><a href="{pre}actualidad/"><b>Todas las piezas de actualidad →</b><span>{" · ".join(SERIES[k] for k in SERIES if k not in NOMES_ENLLACADES and k != 'internacional')}</span></a></li></ul>'
             '<style>.del-actualidad .carrusel img{object-fit:contain;background:#fff}.del-actualidad .carrusel img.ilu{background:none}</style>'
             '<script>document.querySelectorAll(".del-actualidad").forEach(s=>{const u=s.querySelector(".carrusel"),m=d=>()=>u.scrollBy({left:d*u.querySelector("li").offsetWidth*1.05,behavior:"smooth"});'
