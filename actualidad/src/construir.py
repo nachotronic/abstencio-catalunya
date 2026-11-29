@@ -5438,6 +5438,8 @@ PIEZAS += [
     ),
     dict(
         slug='vispera-29n-la-semana-en-el-mapa', fecha='2026-11-28',
+        actualizado='2026-11-29 08:30',
+        correcciones='29-11-2026: decía «otros 2.769.645 electores viven fuera», como si se sumaran a los 38.728.356. Ya están incluidos en esa cifra: 35.958.711 viven en España y 2.769.645 en el extranjero.',
         titulo='La víspera del 29N: pueden votar 38.728.356 personas y 37 de los 350 escaños de 2023 cambiaban de manos con menos de un 10 % de votos', serie='29n', figura=0,
         descripcion='La semana del debate a cuatro y del voto útil, contada desde los mapas en la jornada de reflexión de las elecciones generales: qué se elige mañana, qué escaños estuvieron más ajustados y qué pueblos se juegan la racha.',
         compara='Las cifras de las piezas y páginas de Actualidad publicadas del 22 al 28 de noviembre: el censo y las candidaturas del 29N, el voto útil de las 52 provincias con los votos de 2023, la verificación del debate a cuatro y los pueblos que siempre aciertan.',
