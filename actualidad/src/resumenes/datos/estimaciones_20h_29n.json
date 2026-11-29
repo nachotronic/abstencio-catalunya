@@ -1,0 +1,19 @@
+{"_nota": "Encuestas publicadas a las 20.00 del 29-11-2026, al cerrar los colegios (no son sondeos a pie de urna: su trabajo de campo acabó el 28-11 como tarde). Solo cifras comprobadas en el medio que la encargó o coincidentes en dos medios; en «fuente», dónde se ha leído. Sumar = espacio de Frente Amplio con Compromís y UPC. 40dB (El País / SER) y NC Report (La Razón) se dejan fuera: sus cifras de las 20.00 no se han podido comprobar en el medio y las que circulan no coinciden entre sí.",
+"estimaciones": [
+ {"nom": "Sigma Dos", "medio": "RTVE y FORTA", "campo": "19.501 entrevistas, del 12 al 28 de noviembre, telefónicas y en línea",
+  "voto": {"PP": 32.2, "PSOE": 28.8, "VOX": 16.2, "SUMAR": 7.6}, "voto_nota": "Frente Amplio 5,7, Compromís 1,5 y UPC 0,4",
+  "pp": [129, 134], "vox": [44, 48], "psoe": [119, 124],
+  "fuente": "Público (directo, 20.00) y El Catalán", "url": "https://www.publico.es/politica/elecciones-generales-29n-directo-3_1122.html", "url2": "https://www.elcatalan.es/pp-y-vox-rozan-la-mayoria-absoluta-segun-el-sondeo-para-rtve-y-la-forta"},
+ {"nom": "SocioMétrica", "medio": "El Español", "campo": "tracking de 10.000 entrevistas en línea desde el 1 de septiembre",
+  "voto": {"PP": 33.1, "VOX": 16.9}, "voto_nota": "",
+  "pp": [137, 137], "vox": [53, 53], "psoe": [115, 115],
+  "fuente": "El Español", "url": "https://www.elespanol.com/espana/politica/20261129/derecha-clara-mayoria-pp-votado-pese-incertidumbre-participacion-record/1003744476886_0.html"},
+ {"nom": "GESOP", "medio": "El Periódico", "campo": "2.982 entrevistas, del 18 al 28 de noviembre",
+  "voto": {"PP": 33.0, "PSOE": 29.6, "VOX": 15.7}, "voto_nota": "Frente Amplio 9,0 con Compromís, BNG y CHA: no comparable",
+  "pp": [130, 138], "vox": [47, 57], "psoe": [113, 125],
+  "fuente": "Público (directo) y El Español", "url": "https://www.publico.es/politica/elecciones-generales-29n-directo-3_1122.html"},
+ {"nom": "SW Demoscopia", "medio": "La Séptima", "campo": "datos hasta el 28 de noviembre",
+  "voto": {"PP": 30.2, "PSOE": 33.0, "VOX": 15.3, "SUMAR": 7.0}, "voto_nota": "Frente Amplio",
+  "pp": [124, 124], "vox": [47, 47], "psoe": [137, 137],
+  "fuente": "SW Demoscopia en X y elDiario.es (20.09)", "url": "https://www.eldiario.es/politica/encuesta-septima-da-psoe-ganador-elecciones-deja-suma-pp-vox-debajo-mayoria-absoluta_1_13703263.html"}
+]}

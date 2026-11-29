@@ -5668,6 +5668,20 @@ PIEZAS += [dict(
     fuentes=[INTERIOR], enlaces=[], lugar='España')]
 ANTETITULOS['ultimo-escano-provincia-elecciones-generales-29n'] = 'El último escaño'
 
+# Cuánto acertaron las encuestas del 29N y qué empresa lo hizo mejor (Nacho, 29-11-2026 21.25: «Otra de como han acertado las
+# encuestas. Y que empresa lo ha hecho mejor»; «esperate a que se acabe el recuento»). Escrutinio del Worker al 99,09 %, copiado en
+# resumenes/datos/escrutinio_29n_acierto_encuestas.json. Script: acierto_encuestas_29n.py.
+PIEZAS += [dict(
+    slug='acierto-encuestas-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:00',
+    titulo='Elecciones generales: GESOP fue la encuestadora que más acertó el 29N', serie='29n', figura=0,
+    descripcion='La última encuesta de GESOP para Prensa Ibérica se equivocó de media en 0,49 puntos con PP, PSOE, Vox y Sumar. Casi todas fallaron en lo mismo: 23 de 25 dieron a Vox más del 16,1 % que sacó. El CIS fue el que más se alejó.',
+    compara='La última encuesta nacional de cada empresa publicada antes de la veda (hasta el 23-11-2026) y las publicadas a las 20.00 del 29N, frente al escrutinio provisional de Interior, en votos y en escaños; la media de encuestas de 2019 y 2023 frente a sus resultados, y el voto de Vox por provincia frente al reparto provincial del modelo de mapaelectoral.es/encuestas.',
+    limites='El resultado es el escrutinio provisional al 99,09 %, sin el voto de los residentes en el extranjero, que se cuenta el 4 de diciembre. Cada empresa agrupa a su manera el voto del espacio de Sumar; con solo PP, PSOE y Vox el primer puesto no cambia. Las encuestas son una foto de cuando se hicieron, no una predicción: parte de la diferencia puede ser un cambio de voto en la última semana. Las cifras de las 20.00 de 40dB y NC Report no se han podido comprobar en su medio y no se usan.',
+    calculo='Error absoluto medio: la media, sin signo, de la diferencia en puntos entre la encuesta y el resultado de PP, PSOE, Vox y el espacio de Sumar (Frente Amplio, confluencias, Compromís y UPC), sobre el voto válido. Escaños: suma de los errores absolutos en esos cuatro partidos, con el punto medio de la horquilla; para el PP vale cualquier cifra entre 132 y 134, con o sin UPN-PP. Script: actualidad/src/resumenes/acierto_encuestas_29n.py.',
+    fuentes=[('https://mapaelectoral.es/encuestas/', 'Encuestas de las elecciones generales 2026, cada una con el enlace a su medio'), INTERIOR],
+    enlaces=[], lugar='España')]
+ANTETITULOS['acierto-encuestas-elecciones-generales-29n'] = 'El acierto de las encuestas'
+
 
 PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio del carrusel de la portada
     # 23-11-2026: la de las encuestas de Andorra, delante durante la veda, detrás solo de la pieza nueva de cada día (Nacho: «Sí, primera»)
