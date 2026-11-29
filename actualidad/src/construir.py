@@ -5689,7 +5689,7 @@ PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio 
 PORTADA_DELANTE = {'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
-PORTADA_FUERA_TRAS_VOTAR = {'mesas-constituidas-elecciones-generales-29n', 'como-votar-elecciones-generales-29n', 'voto-correo-29n', 'voto-correo-plazo-jueves-29n'}
+PORTADA_FUERA_TRAS_VOTAR = {'mesas-constituidas-elecciones-generales-29n', 'a-que-hora-resultados-elecciones-generales-29n', 'como-votar-elecciones-generales-29n', 'voto-correo-29n', 'voto-correo-plazo-jueves-29n'}
 
 PORTADA_EXTERNAS = [
     dict(url='elecciones/voto-util-29n/', antetitulo='Voto útil · 52 circunscripciones',
