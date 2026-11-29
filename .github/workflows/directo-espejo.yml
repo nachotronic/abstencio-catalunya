@@ -3,7 +3,9 @@
 # Este workflow copia cada 2 minutos lo que YA sirve el Worker (resultados.json y pieurna.json) a la rama «directo-espejo»,
 # que la web lee por raw.githubusercontent.com (Fastly, fuera de Cloudflare). La web prueba primero el Worker y, si no
 # responde en 3 s, lee esta copia. NO llama a Interior: solo lee el Worker, que ya tiene los datos en su KV.
-# No toca main ni lanza builds de GitHub Pages: la rama lleva un único commit, que se rehace en cada copia.
+# La rama lleva un único commit, que se rehace en cada copia. Además, hasta las 20:00 y solo cuando cambia la participación
+# (los avances de Interior), sube la copia a main en generales-2026/data/directo/resultados.json (mapaelectoral.es):
+# dos o tres despliegues de la web en toda la tarde. Desde las 20:00 no toca main.
 # Interruptor: Settings → Secrets and variables → Actions → Variables → ESPEJO_29N = no.
 name: "Directo 29N: copia del Worker"
 on:
@@ -13,6 +15,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  statuses: write
 concurrency:
   group: espejo29n
   cancel-in-progress: false
@@ -22,6 +25,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
       - name: Copiar el Worker cada 2 minutos en la rama directo-espejo
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -48,6 +54,17 @@ jobs:
               git add -A .
               git commit -q --amend -m "Copia del Worker ($(TZ=Europe/Madrid date +%H:%M))" 2>/dev/null || git commit -qm "Copia del Worker ($(TZ=Europe/Madrid date +%H:%M))"
               if git push -qf origin HEAD:refs/heads/directo-espejo; then antes=$ahora; else echo "::warning::no se pudo subir esta copia"; fi
+            fi
+            # copia en mapaelectoral.es: solo hasta las 20:00 (Madrid) y solo si cambia la participación
+            if [ -f resultados.json ] && [ "$(TZ=Europe/Madrid date +%d%H%M)" -lt 292000 ] && python3 -c "
+          import json,sys
+          n=json.load(open('resultados.json')); v=json.load(open('../repo/generales-2026/data/directo/resultados.json'))
+          k=lambda d:json.dumps([d.get('avances'),d.get('avmun')],sort_keys=True)
+          sys.exit(0 if k(n)!=k(v) else 1)"; then
+              cp resultados.json ../repo/generales-2026/data/directo/resultados.json
+              ( cd ../repo && git config user.name "github-actions[bot]" && git config user.email "41898341+github-actions[bot]@users.noreply.github.com" \
+                && git add generales-2026/data/directo/resultados.json && git commit -qm "Directo 29N: participación de Interior en mapaelectoral.es ($(TZ=Europe/Madrid date +%H:%M))" \
+                && src/subir_a_main.sh --theirs ) || { echo "::warning::no se pudo subir la copia a main"; ( cd ../repo && git reset -q --hard origin/main ); }
             fi
             sleep 120
           done
