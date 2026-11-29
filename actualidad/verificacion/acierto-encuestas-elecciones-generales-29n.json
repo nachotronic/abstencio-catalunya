@@ -30,8 +30,8 @@
    "calculo": "D[\"N_TOTAL\"]"
   },
   {
-   "texto": "provisional de Interior: el 99,09 % del voto, a las 23.57",
-   "cifra": "99,09",
+   "texto": "provisional de Interior: el 99,67 % del voto, a las 0.27",
+   "cifra": "99,67",
    "calculo": "D[\"ESCRUTADO\"]"
   },
   {
@@ -453,8 +453,8 @@
    "calculo": "D[\"E20\"][\"GESOP\"][\"voto\"][\"VOX\"]"
   },
   {
-   "texto": "Vox: con esos tres partidos, 0,52 puntos de error medio.",
-   "cifra": "0,52",
+   "texto": "Vox: con esos tres partidos, 0,53 puntos de error medio.",
+   "cifra": "0,53",
    "calculo": "D[\"E20\"][\"GESOP\"][\"eam3\"]"
   },
   {
@@ -518,17 +518,17 @@
    "calculo": "D[\"VOXP\"][\"51\"][\"prev\"]"
   },
   {
-   "texto": "se le daba el 30,9 % y el 24,9 % y sacó el 15,3 % y",
+   "texto": "se le daba el 30,9 % y el 24,9 % y sacó el 15,1 % y",
    "cifra": "24,9",
    "calculo": "D[\"VOXP\"][\"52\"][\"prev\"]"
   },
   {
-   "texto": "30,9 % y el 24,9 % y sacó el 15,3 % y el 9,2 %, y en Soria",
-   "cifra": "15,3",
+   "texto": "30,9 % y el 24,9 % y sacó el 15,1 % y el 9,2 %, y en Soria",
+   "cifra": "15,1",
    "calculo": "D[\"VOXP\"][\"51\"][\"real\"]"
   },
   {
-   "texto": "24,9 % y sacó el 15,3 % y el 9,2 %, y en Soria (−5,9",
+   "texto": "24,9 % y sacó el 15,1 % y el 9,2 %, y en Soria (−5,9",
    "cifra": "9,2",
    "calculo": "D[\"VOXP\"][\"52\"][\"real\"]"
   },
@@ -562,17 +562,17 @@
    "calculo": "D[\"AND_ARRIBA\"]"
   },
   {
-   "texto": "provincias, con Huelva (+2,3), Málaga (+2,0) y Cádiz",
-   "cifra": "2,3",
-   "calculo": "D[\"VOXP\"][\"21\"][\"dif\"]"
+   "texto": "provincias, con Huelva (+2,2), Málaga (+2,0) y Cádiz",
+   "cifra": "2,2",
+   "calculo": "D[\"VOXP\"][\"26\"][\"dif\"]"
   },
   {
-   "texto": "con Huelva (+2,3), Málaga (+2,0) y Cádiz (+2,0) a la",
+   "texto": "con Huelva (+2,2), Málaga (+2,0) y Cádiz (+2,0) a la",
    "cifra": "2,0",
    "calculo": "D[\"VOXP\"][\"29\"][\"dif\"]"
   },
   {
-   "texto": "(+2,3), Málaga (+2,0) y Cádiz (+2,0) a la cabeza. Fuera",
+   "texto": "(+2,2), Málaga (+2,0) y Cádiz (+2,0) a la cabeza. Fuera",
    "cifra": "2,0",
    "calculo": "D[\"VOXP\"][\"29\"][\"dif\"]"
   },
@@ -648,8 +648,8 @@
    "calculo": "D[\"CIS84\"][\"VOX\"]"
   },
   {
-   "texto": "%: con esos tres partidos, 4,60 puntos de error medio,",
-   "cifra": "4,60",
+   "texto": "%: con esos tres partidos, 4,59 puntos de error medio,",
+   "cifra": "4,59",
    "calculo": "D[\"CIS84_EAM\"]"
   },
   {
@@ -789,13 +789,13 @@
    "calculo": "D[\"TRES_EAM\"]"
   },
   {
-   "texto": "provisional de Interior, al 99,09 %, con los votos de",
-   "cifra": "99,09",
+   "texto": "provisional de Interior, al 99,67 %, con los votos de",
+   "cifra": "99,67",
    "calculo": "D[\"ESCRUTADO\"]"
   },
   {
-   "texto": "Sumar sobre el voto válido (28.043.840 votos, candidaturas",
-   "cifra": "28.043.840",
+   "texto": "Sumar sobre el voto válido (28.202.758 votos, candidaturas",
+   "cifra": "28.202.758",
    "calculo": "D[\"VAL\"]"
   },
   {
@@ -952,7 +952,7 @@
    "motivo": "veda: cinco días antes de la votación (LOREG, art. 69.7) y sus fechas (martes 24, lunes 23, sábado 28)"
   },
   {
-   "texto": "el 15,7 % a Vox: con esos tres partidos, 0,52 puntos",
+   "texto": "el 15,7 % a Vox: con esos tres partidos, 0,53 puntos",
    "cifra": "tres",
    "motivo": "explicación del método (número de partidos o ejemplo), no un dato"
   },
@@ -987,7 +987,7 @@
    "motivo": "número del estudio del CIS"
   },
   {
-   "texto": "a Vox el 18,4 %: con esos tres partidos, 4,60 puntos",
+   "texto": "a Vox el 18,4 %: con esos tres partidos, 4,59 puntos",
    "cifra": "tres",
    "motivo": "explicación del método (número de partidos o ejemplo), no un dato"
   },
