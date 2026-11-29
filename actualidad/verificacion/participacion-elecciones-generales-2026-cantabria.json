@@ -2,26 +2,52 @@
   "pieza": "participacion-elecciones-generales-2026-cantabria",
   "cifras": [
     {
-      "texto": "julio de 2023 había votado el 43,0 % de los electores residentes",
+      "texto": "14.00 del 29N había votado el 46,3 % de los electores residentes",
+      "cifra": "46,3",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 3,3 puntos más que a la",
+      "cifra": "3,3",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (43,0 %). En el conjunto de",
       "cifra": "43,0",
       "calculo": "D[\"H\"][7][\"p14\"]"
     },
     {
-      "texto": "Cantabria, y a las 18.00, el 60,4 %. Al final del día,",
-      "cifra": "60,4",
-      "calculo": "D[\"H\"][7][\"p18\"]"
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
     },
     {
-      "texto": "voto por correo, votó el 75,4 %.",
-      "cifra": "75,4",
-      "calculo": "D[\"H\"][7][\"pf\"]"
+      "texto": "Entre los 5 municipios con más de",
+      "cifra": "5",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "14.00 es en Castro-Urdiales (+6,8 puntos), y donde menos",
+      "cifra": "6,8",
+      "calculo": "D[\"MUN20\"][\"Castro-Urdiales\"][\"d\"]"
+    },
+    {
+      "texto": "menos sube, en Santander (+0,2).",
+      "cifra": "0,2",
+      "calculo": "D[\"MUN20\"][\"Santander\"][\"d\"]"
     }
   ],
   "externas": [],
   "ignorar": [
     {
-      "texto": "A las 14.00 de julio de 2023",
-      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+      "texto": "los 5 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
     }
   ],
   "permitir_espana": []

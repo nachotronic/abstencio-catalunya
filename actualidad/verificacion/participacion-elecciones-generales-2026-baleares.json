@@ -2,26 +2,52 @@
   "pieza": "participacion-elecciones-generales-2026-baleares",
   "cifras": [
     {
-      "texto": "julio de 2023 había votado el 37,3 % de los electores residentes",
+      "texto": "14.00 del 29N había votado el 43,1 % de los electores residentes",
+      "cifra": "43,1",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 5,8 puntos más que a la",
+      "cifra": "5,8",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (37,3 %). En el conjunto de",
       "cifra": "37,3",
       "calculo": "D[\"H\"][7][\"p14\"]"
     },
     {
-      "texto": "Baleares, y a las 18.00, el 48,6 %. Al final del día,",
-      "cifra": "48,6",
-      "calculo": "D[\"H\"][7][\"p18\"]"
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
     },
     {
-      "texto": "voto por correo, votó el 63,6 %.",
-      "cifra": "63,6",
-      "calculo": "D[\"H\"][7][\"pf\"]"
+      "texto": "Entre los 10 municipios con más de",
+      "cifra": "10",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "las 14.00 es en Calvià (+9,6 puntos), y donde menos",
+      "cifra": "9,6",
+      "calculo": "D[\"MUN20\"][\"Calvià\"][\"d\"]"
+    },
+    {
+      "texto": "donde menos sube, en Palma (+4,5).",
+      "cifra": "4,5",
+      "calculo": "D[\"MUN20\"][\"Palma\"][\"d\"]"
     }
   ],
   "externas": [],
   "ignorar": [
     {
-      "texto": "A las 14.00 de julio de 2023",
-      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+      "texto": "10 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
     }
   ],
   "permitir_espana": []

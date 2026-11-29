@@ -2,36 +2,122 @@
   "pieza": "participacion-elecciones-generales-2026-canarias",
   "cifras": [
     {
-      "texto": "julio de 2023 había votado el 28,9 % de los electores residentes",
+      "texto": "14.00 del 29N había votado el 35,4 % de los electores residentes",
+      "cifra": "35,4",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 6,5 puntos más que a la",
+      "cifra": "6,5",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (28,9 %). En el conjunto de",
       "cifra": "28,9",
       "calculo": "D[\"H\"][7][\"p14\"]"
     },
     {
-      "texto": "Canarias, y a las 18.00, el 45,4 %. Al final del día,",
-      "cifra": "45,4",
-      "calculo": "D[\"H\"][7][\"p18\"]"
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
     },
     {
-      "texto": "voto por correo, votó el 63,6 %.",
-      "cifra": "63,6",
-      "calculo": "D[\"H\"][7][\"pf\"]"
+      "texto": "14.00 sube frente a 2023 en 2 de 2. Donde más sube",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "en Santa Cruz de Tenerife (29,1 %) y menos en Las Palmas",
-      "cifra": "29,1",
-      "calculo": "D[\"PROV\"][\"Santa Cruz de Tenerife\"][\"p23\"]"
+      "texto": "sube frente a 2023 en 2 de 2. Donde más sube es en",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "%) y menos en Las Palmas (28,7 %).",
-      "cifra": "28,7",
-      "calculo": "D[\"PROV\"][\"Las Palmas\"][\"p23\"]"
+      "texto": "más sube es en Las Palmas (+6,6 puntos), y donde menos",
+      "cifra": "6,6",
+      "calculo": "D[\"PROV\"][\"Las Palmas\"][\"d\"]"
+    },
+    {
+      "texto": "Santa Cruz de Tenerife (+6,3).",
+      "cifra": "6,3",
+      "calculo": "D[\"PROV\"][\"Santa Cruz de Tenerife\"][\"d\"]"
+    },
+    {
+      "texto": "Entre los 20 municipios con más de",
+      "cifra": "20",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "las 14.00 es en Arucas (+8,0 puntos), y donde menos",
+      "cifra": "8,0",
+      "calculo": "D[\"MUN20\"][\"Arucas\"][\"d\"]"
+    },
+    {
+      "texto": "menos sube, en Ingenio (+4,6).",
+      "cifra": "4,6",
+      "calculo": "D[\"MUN20\"][\"Ingenio\"][\"d\"]"
+    },
+    {
+      "texto": "participación a las 14.00, de media +8,2 puntos, el PSOE sacó",
+      "cifra": "8,2",
+      "calculo": "D[\"Q\"][4][\"d\"]"
+    },
+    {
+      "texto": "puntos, el PSOE sacó en 2023 el 32,1 % del voto a candidaturas,",
+      "cifra": "32,1",
+      "calculo": "D[\"Q\"][4][\"PSOE\"]"
+    },
+    {
+      "texto": "candidaturas, y el PP, el 27,8 %. En la quinta parte",
+      "cifra": "27,8",
+      "calculo": "D[\"Q\"][4][\"PP\"]"
+    },
+    {
+      "texto": "parte donde menos sube (+5,0 puntos de media), el",
+      "cifra": "5,0",
+      "calculo": "D[\"Q\"][0][\"d\"]"
+    },
+    {
+      "texto": "de media), el PSOE sacó el 32,5 %, y el PP, el 30,3",
+      "cifra": "32,5",
+      "calculo": "D[\"Q\"][0][\"PSOE\"]"
+    },
+    {
+      "texto": "sacó el 32,5 %, y el PP, el 30,3 %.",
+      "cifra": "30,3",
+      "calculo": "D[\"Q\"][0][\"PP\"]"
+    },
+    {
+      "texto": "participación a las 14.00Los 88 municipios en Canarias,",
+      "cifra": "88",
+      "calculo": "D[\"NSEC\"]"
     }
   ],
   "externas": [],
   "ignorar": [
     {
-      "texto": "A las 14.00 de julio de 2023",
-      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+      "texto": "20 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Los 88 municipios",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
     }
   ],
   "permitir_espana": []

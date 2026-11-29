@@ -2,36 +2,122 @@
   "pieza": "participacion-elecciones-generales-2026-castilla-la-mancha",
   "cifras": [
     {
-      "texto": "julio de 2023 había votado el 44,7 % de los electores residentes",
+      "texto": "14.00 del 29N había votado el 48,0 % de los electores residentes",
+      "cifra": "48,0",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 3,3 puntos más que a la",
+      "cifra": "3,3",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (44,7 %). En el conjunto de",
       "cifra": "44,7",
       "calculo": "D[\"H\"][7][\"p14\"]"
     },
     {
-      "texto": "Mancha, y a las 18.00, el 56,3 %. Al final del día,",
-      "cifra": "56,3",
-      "calculo": "D[\"H\"][7][\"p18\"]"
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
     },
     {
-      "texto": "voto por correo, votó el 74,4 %.",
-      "cifra": "74,4",
-      "calculo": "D[\"H\"][7][\"pf\"]"
+      "texto": "14.00 sube frente a 2023 en 5 de 5. Donde más sube",
+      "cifra": "5",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "más gente en Ciudad Real (45,5 %) y menos en Guadalajara",
-      "cifra": "45,5",
-      "calculo": "D[\"PROV\"][\"Ciudad Real\"][\"p23\"]"
+      "texto": "sube frente a 2023 en 5 de 5. Donde más sube es en",
+      "cifra": "5",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "%) y menos en Guadalajara (41,0 %).",
-      "cifra": "41,0",
-      "calculo": "D[\"PROV\"][\"Guadalajara\"][\"p23\"]"
+      "texto": "sube es en Guadalajara (+8,0 puntos), y donde menos",
+      "cifra": "8,0",
+      "calculo": "D[\"PROV\"][\"Guadalajara\"][\"d\"]"
+    },
+    {
+      "texto": "menos sube, en Ciudad Real (+1,7).",
+      "cifra": "1,7",
+      "calculo": "D[\"PROV\"][\"Ciudad Real\"][\"d\"]"
+    },
+    {
+      "texto": "Entre los 13 municipios con más de",
+      "cifra": "13",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "14.00 es en Guadalajara (+9,7 puntos), y donde menos",
+      "cifra": "9,7",
+      "calculo": "D[\"MUN20\"][\"Guadalajara\"][\"d\"]"
+    },
+    {
+      "texto": "menos sube, en Tomelloso (+2,5).",
+      "cifra": "2,5",
+      "calculo": "D[\"MUN20\"][\"Tomelloso\"][\"d\"]"
+    },
+    {
+      "texto": "participación a las 14.00, de media +8,6 puntos, el PP sacó en",
+      "cifra": "8,6",
+      "calculo": "D[\"Q\"][4][\"d\"]"
+    },
+    {
+      "texto": "puntos, el PP sacó en 2023 el 36,7 % del voto a candidaturas,",
+      "cifra": "36,7",
+      "calculo": "D[\"Q\"][4][\"PP\"]"
+    },
+    {
+      "texto": "candidaturas, y el PSOE, el 33,7 %. En la quinta parte",
+      "cifra": "33,7",
+      "calculo": "D[\"Q\"][4][\"PSOE\"]"
+    },
+    {
+      "texto": "quinta parte donde más baja (−2,2 puntos de media), el",
+      "cifra": "2,2",
+      "calculo": "abs(D[\"Q\"][0][\"d\"])"
+    },
+    {
+      "texto": "de media), el PP sacó el 39,8 %, y el PSOE, el 36,6",
+      "cifra": "39,8",
+      "calculo": "D[\"Q\"][0][\"PP\"]"
+    },
+    {
+      "texto": "el 39,8 %, y el PSOE, el 36,6 %.",
+      "cifra": "36,6",
+      "calculo": "D[\"Q\"][0][\"PSOE\"]"
+    },
+    {
+      "texto": "participación a las 14.00Los 874 municipios en Castilla-La",
+      "cifra": "874",
+      "calculo": "D[\"NSEC\"]"
     }
   ],
   "externas": [],
   "ignorar": [
     {
-      "texto": "A las 14.00 de julio de 2023",
-      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+      "texto": "13 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Los 874 municipios",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
     }
   ],
   "permitir_espana": []

@@ -2,36 +2,122 @@
   "pieza": "participacion-elecciones-generales-2026-galicia",
   "cifras": [
     {
-      "texto": "julio de 2023 había votado el 39,0 % de los electores residentes",
+      "texto": "14.00 del 29N había votado el 43,8 % de los electores residentes",
+      "cifra": "43,8",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 4,8 puntos más que a la",
+      "cifra": "4,8",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (39,0 %). En el conjunto de",
       "cifra": "39,0",
       "calculo": "D[\"H\"][7][\"p14\"]"
     },
     {
-      "texto": "Galicia, y a las 18.00, el 56,0 %. Al final del día,",
-      "cifra": "56,0",
-      "calculo": "D[\"H\"][7][\"p18\"]"
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
     },
     {
-      "texto": "voto por correo, votó el 73,1 %.",
-      "cifra": "73,1",
-      "calculo": "D[\"H\"][7][\"pf\"]"
+      "texto": "14.00 sube frente a 2023 en 4 de 4. Donde más sube",
+      "cifra": "4",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "más gente en Pontevedra (40,3 %) y menos en Lugo (37,3",
-      "cifra": "40,3",
-      "calculo": "D[\"PROV\"][\"Pontevedra\"][\"p23\"]"
+      "texto": "sube frente a 2023 en 4 de 4. Donde más sube es en",
+      "cifra": "4",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "(40,3 %) y menos en Lugo (37,3 %).",
-      "cifra": "37,3",
-      "calculo": "D[\"PROV\"][\"Lugo\"][\"p23\"]"
+      "texto": "Donde más sube es en Lugo (+5,4 puntos), y donde menos",
+      "cifra": "5,4",
+      "calculo": "D[\"PROV\"][\"Lugo\"][\"d\"]"
+    },
+    {
+      "texto": "menos sube, en Pontevedra (+3,8).",
+      "cifra": "3,8",
+      "calculo": "D[\"PROV\"][\"Pontevedra\"][\"d\"]"
+    },
+    {
+      "texto": "Entre los 18 municipios con más de",
+      "cifra": "18",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "las 14.00 es en Ourense (+8,2 puntos), y donde menos",
+      "cifra": "8,2",
+      "calculo": "D[\"MUN20\"][\"Ourense\"][\"d\"]"
+    },
+    {
+      "texto": "donde menos sube, en Cangas (+1,9).",
+      "cifra": "1,9",
+      "calculo": "D[\"MUN20\"][\"Cangas\"][\"d\"]"
+    },
+    {
+      "texto": "participación a las 14.00, de media +7,7 puntos, el PP sacó en",
+      "cifra": "7,7",
+      "calculo": "D[\"Q\"][4][\"d\"]"
+    },
+    {
+      "texto": "puntos, el PP sacó en 2023 el 44,5 % del voto a candidaturas,",
+      "cifra": "44,5",
+      "calculo": "D[\"Q\"][4][\"PP\"]"
+    },
+    {
+      "texto": "candidaturas, y el PSOE, el 31,3 %. En la quinta parte",
+      "cifra": "31,3",
+      "calculo": "D[\"Q\"][4][\"PSOE\"]"
+    },
+    {
+      "texto": "parte donde menos sube (+1,9 puntos de media), el",
+      "cifra": "1,9",
+      "calculo": "D[\"Q\"][0][\"d\"]"
+    },
+    {
+      "texto": "de media), el PP sacó el 47,2 %, y el PSOE, el 28,0",
+      "cifra": "47,2",
+      "calculo": "D[\"Q\"][0][\"PP\"]"
+    },
+    {
+      "texto": "el 47,2 %, y el PSOE, el 28,0 %.",
+      "cifra": "28,0",
+      "calculo": "D[\"Q\"][0][\"PSOE\"]"
+    },
+    {
+      "texto": "participación a las 14.00Los 312 municipios en Galicia,",
+      "cifra": "312",
+      "calculo": "D[\"NSEC\"]"
     }
   ],
   "externas": [],
   "ignorar": [
     {
-      "texto": "A las 14.00 de julio de 2023",
-      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+      "texto": "18 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Los 312 municipios",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
     }
   ],
   "permitir_espana": []

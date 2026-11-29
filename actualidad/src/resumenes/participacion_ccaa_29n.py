@@ -55,6 +55,8 @@ COLP = {'PP': 'var(--pp)', 'PSOE': 'var(--psoe)', 'VOX': 'var(--vox)', 'SUMAR': 
 
 A26 = json.load(open(DAT / 'avances_29n.json')) if (DAT / 'avances_29n.json').exists() else None
 S26 = pd.read_csv(DAT / 'avances_secc_29n.csv.gz', dtype={'sec': str}).set_index('sec') if (DAT / 'avances_secc_29n.csv.gz').exists() else None
+if S26 is not None and not (S26.v1 > 0).any():   # el Worker tiene las secciones a cero: Interior no ha dado aún el avance por mesa
+    S26 = None
 ACC, BAJA = 'var(--acc)', 'var(--baja)'
 
 
@@ -138,7 +140,7 @@ def una(c):
             sube = int((P.d > 0).sum())
             D['PROV'] = {r.nombre: {'p26': r.p26, 'p23': round(r.p23, 3), 'd': round(r.d, 3)} for r in P.itertuples()}
             txt = (f'<p data-tipo="dato">Por provincias, la participación a las 14.00 sube frente a 2023 en {sube} de {len(P)}. '
-                   f'Más {"sube" if P.d.iloc[0] > 0 else "baja"} en {P.nombre.iloc[0]} ({s1(P.d.iloc[0])} puntos), y menos, en {P.nombre.iloc[-1]} ({s1(P.d.iloc[-1])}).</p>\n')
+                   f'{"Donde más sube es" if P.d.iloc[0] > 0 else "Donde menos baja es"} en {P.nombre.iloc[0]} ({s1(P.d.iloc[0])} puntos), y {"donde más baja" if P.d.iloc[-1] < 0 else "donde menos sube"}, en {P.nombre.iloc[-1]} ({s1(P.d.iloc[-1])}).</p>\n')
             graf = figura('La participación a las 14.00, provincia a provincia', 'Diferencia frente a las 14.00 de julio de 2023, en puntos',
                           barras([(r.nombre, abs(r.d), ACC if r.d > 0 else BAJA, s1(r.d)) for r in P.itertuples()], max(4, P.d.abs().max() * 1.15),
                                  'Cambio por provincia', W=440, ml=120),
@@ -166,48 +168,62 @@ def una(c):
         svg = mapa_svg(cam, Hm, lambda k: rel(k) + f'" fill-opacity="{op(k)}', lambda k: (f'{p(M.p26[k])} % a las 14.00 ({s1(M.d[k])} frente a 2023)' if k in M.index else 'sin dato'),
                         f'Cambio de la participación a las 14.00 por municipio {en}', NOMM.reindex(list(cam)).fillna('').to_dict())
         txt = ''
-        if len(G20) >= 2:
+        if len(G20) >= 3:
             txt = (f'<p data-tipo="dato">Entre los {len(G20)} municipios con más de 20.000 electores, donde más sube la participación a las 14.00 es en '
-                   f'{G20.nombre.iloc[0]} ({s1(G20.d.iloc[0])} puntos), y donde menos, en {G20.nombre.iloc[-1]} ({s1(G20.d.iloc[-1])}).</p>\n')
+                   f'{G20.nombre.iloc[0]} ({s1(G20.d.iloc[0])} puntos), y {"donde más baja" if G20.d.iloc[-1] < 0 else "donde menos sube"}, en {G20.nombre.iloc[-1]} ({s1(G20.d.iloc[-1])}).</p>\n')
         partes.append('<h2>Municipio a municipio</h2>\n' + txt + trazados(cam) + figura(
             'La participación a las 14.00 frente a 2023, municipio a municipio',
             'Diferencia frente a las 14.00 de julio de 2023. Cuanto más intenso el color, mayor la diferencia. Pasa el ratón o toca un municipio para ver su dato',
             svg, 'Fuente: Ministerio del Interior, avances de participación por municipio. Cálculo propio.', [('Sube', ACC), ('Baja', BAJA)],
             (['Municipio (más de 20.000 electores)', '29N (%)', '2023 (%)', 'Diferencia (puntos)'], [[r.nombre, p(r.p26), p(r.p23), s1(r.d)] for r in G20.itertuples()]) if len(G20) else None))
     # Secciones: qué votaron en 2023 las que más suben y más bajan
-    if hay and S26 is not None:
-        s26 = S26[S26.index.str[:2].isin(provs) & (S26.c1 > 0)]
-        S = pd.DataFrame({'p26': s26.v1 / s26.c1 * 100, 'censo': s26.c1}).join(SC23.assign(p23=SC23.a14 / SC23.censo * 100)[['p23']], how='inner')
-        S = S.join(VS[PCOLS], how='inner')
+    # Sin avance por sección (el Worker las tiene a cero hasta que Interior da el dato por mesa), los mismos grupos con municipios
+    if hay:
+        if S26 is not None:
+            s26 = S26[S26.index.str[:2].isin(provs) & (S26.c1 > 0)]
+            S = pd.DataFrame({'p26': s26.v1 / s26.c1 * 100, 'censo': s26.c1}).join(SC23.assign(p23=SC23.a14 / SC23.censo * 100)[['p23']], how='inner')
+            PC = PCOLS
+            S = S.join(VS[PC], how='inner')
+            UNI, UNI1, UNI_T = 'secciones censales', 'secciones', 'barrios'
+        else:
+            PC = list(VM.columns)
+            S = M[M.censo > 0][['p26', 'p23', 'censo']].join(VM.fillna(0), how='inner')
+            UNI, UNI1, UNI_T = 'municipios', 'municipios', 'municipios'
         S['d'] = S.p26 - S.p23
         S = quintiles(S, 'censo')
+        S = S if len(S) >= 20 else None   # Ceuta y Melilla: dos ciudades no hacen cinco grupos
+    if hay and S is not None:
         Q = []
         for q, g in S.groupby('q'):
-            v = g[PCOLS].sum()
+            v = g[PC].sum()
             t = {'q': int(q), 'n': len(g), 'censo': int(g.censo.sum()), 'd': float(np.average(g.d, weights=g.censo))}
             t.update({k: float(v.get(k, 0) / v.sum() * 100) for k in TOP})
             t['OTROS'] = 100 - sum(t[k] for k in TOP)
             Q.append(t)
+    # Con municipios, una ciudad muy grande (Madrid, Zaragoza, Palma...) no deja hacer cinco grupos parecidos: sin bloque
+    if hay and S is not None and (len(Q) < 5 or max(x['censo'] for x in Q) > 0.3 * sum(x['censo'] for x in Q)):
+        S = None
+    if hay and S is not None:
         D['Q'] = [{k: (round(x, 3) if isinstance(x, float) else x) for k, x in t.items()} for t in Q]
         D['NSEC'] = len(S)
         b, t = Q[0], Q[-1]
-        _qn = ['Donde más baja', 'Baja algo más', 'En medio', 'Sube algo más', 'Donde más sube']
+        _qn = ['Donde más baja' if Q[0]['d'] < -0.05 else 'Donde menos sube', 'Segundo grupo', 'En medio', 'Cuarto grupo', 'Donde más sube']
         _qn = [f'{nm} ({s1(x["d"])})' for nm, x in zip(_qn, Q)]
         k1, k2 = TOP[0], TOP[1]
-        partes.append('<h2>Qué votaron esos barrios</h2>\n' +
-                      f'<p data-tipo="patron">En la quinta parte de los electores que viven en las secciones censales donde más sube la participación a las 14.00, '
+        partes.append(f'<h2>Qué votaron esos {UNI_T}</h2>\n' +
+                      f'<p data-tipo="patron">En la quinta parte de los electores que viven en los {UNI} donde más sube la participación a las 14.00, '
                       f'de media {s1(t["d"])} puntos, {elp(k1)} sacó en 2023 el {p(t[k1])} % del voto a candidaturas, y {elp(k2)}, el {p(t[k2])} %. '
-                      f'En la quinta parte donde más baja ({s1(b["d"])} puntos), {elp(k1)} sacó el {p(b[k1])} %, y {elp(k2)}, el {p(b[k2])} %.</p>\n' +
-                      figura('Lo que votaron en 2023 las secciones donde sube y donde baja la participación a las 14.00',
-                             f'Las {n(len(S))} secciones censales {en}, ordenadas por el cambio de su participación a las 14.00 frente a 2023 y repartidas en cinco grupos con '
-                             'el mismo número de electores. Entre paréntesis, el cambio medio, en puntos. Las barras, el voto de 2023 sobre todas las candidaturas',
-                             apiladas([(nm, [(x[k], COLP.get(k, 'var(--otros)'), nomp(k)) for k in TOP + ['OTROS']]) for nm, x in zip(_qn, Q)], 'Voto de 2023 por grupo de secciones'),
-                             'Fuente: Ministerio del Interior, avances de participación por mesa del 29N y de 2023, sumados por sección, y resultados por sección de 2023. Cálculo propio.',
+                      f'En la quinta parte donde {"más baja" if b["d"] < -0.05 else "menos sube"} ({s1(b["d"])} puntos de media), {elp(k1)} sacó el {p(b[k1])} %, y {elp(k2)}, el {p(b[k2])} %.</p>\n' +
+                      figura(f'Lo que votaron en 2023 los {UNI1} donde sube y donde baja la participación a las 14.00',
+                             f'Los {n(len(S))} {UNI} {en}, ordenados por el cambio de su participación a las 14.00 frente a 2023 y repartidos en cinco grupos con '
+                             'un número de electores parecido. Entre paréntesis, el cambio medio, en puntos. Las barras, el voto de 2023 sobre todas las candidaturas',
+                             apiladas([(nm, [(x[k], COLP.get(k, 'var(--otros)'), nomp(k)) for k in TOP + ['OTROS']]) for nm, x in zip(_qn, Q)], f'Voto de 2023 por grupo de {UNI1}'),
+                             ('Fuente: Ministerio del Interior, avances de participación por mesa del 29N y de 2023, sumados por sección, y resultados por sección de 2023. Cálculo propio.' if UNI1 == 'secciones' else 'Fuente: Ministerio del Interior, avances de participación y resultados de 2023 por municipio. Cálculo propio.'),
                              [(nomp(k), COLP.get(k, 'var(--otros)')) for k in TOP + ['OTROS']],
-                             (['Grupo', 'Secciones', 'Electores', 'Cambio (puntos)'] + [f'{nomp(k)} (%)' for k in TOP] + ['Otros (%)'],
+                             (['Grupo', UNI1.capitalize(), 'Electores', 'Cambio (puntos)'] + [f'{nomp(k)} (%)' for k in TOP] + ['Otros (%)'],
                               [[nm, n(x['n']), n(x['censo']), s1(x['d'])] + [p(x[k]) for k in TOP + ['OTROS']] for nm, x in zip(_qn, Q)])))
     partes.append(f'''<h2>Lo que no dice</h2>
-<p data-tipo="contexto">El avance es una foto de media jornada: solo cuenta a quienes han votado en la mesa, no el voto por correo{", y en Canarias se da a las 13.00, hora de las islas" if cslug == "canarias" else ""}. Que la participación suba o baje en un barrio no dice quién ha ido a votar ni a quién: la comparación con el voto de 2023 es una relación entre secciones, no una previsión del resultado. En los municipios y las secciones pequeños, unos pocos votantes mueven mucho el porcentaje. Busca tu municipio en {L(NACIONAL, "la participación de las elecciones generales 2026")}; el voto de 2023 municipio a municipio, en {L(mapa, f"el mapa electoral de {nombre}")}.</p>
+<p data-tipo="contexto">El avance es una foto de media jornada: solo cuenta a quienes han votado en la mesa, no el voto por correo{", y en Canarias se da a las 13.00, hora de las islas" if cslug == "canarias" else ""}. Que la participación suba o baje en un sitio no dice quién ha ido a votar ni a quién: la comparación con el voto de 2023 es una relación entre territorios, no una previsión del resultado. En los municipios y las secciones pequeños, unos pocos votantes mueven mucho el porcentaje. Busca tu municipio en {L(NACIONAL, "la participación de las elecciones generales 2026")}; el voto de 2023 municipio a municipio, en {L(mapa, f"el mapa electoral de {nombre}")}.</p>
 ''')
     cuerpo = ''.join(partes)
     preguntas = [(f'¿Qué participación hubo a las 14.00 {en} en las elecciones generales de 2023?',
