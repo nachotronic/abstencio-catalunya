@@ -58,8 +58,11 @@ def informe(lab,a,b):
     print('CATVISTAS',lab,sorted(cv.items(),key=lambda x:-x[1]))
     print('NVU',lab,len(nvu))
     print('TOP',lab,paths.most_common(25))
+    pre=collections.Counter()
+    for p,v in paths.items():
+        if cat(p) in ('otras','elecciones_otras'): pre['/'.join(p.split('/')[:2])]+=v
+    print('PRE',lab,pre.most_common(10))
+    print('OTR',lab,[(p,v) for p,v in paths.most_common(600) if cat(p)=='otras'][:15])
     print('ACT',lab,[(p,v) for p,v in paths.most_common(400) if p.startswith('/actualidad/')][:20])
-for lab,k in [('DOM29',0),('SAB28',1),('DOM22',7)]:
+for lab,k in [('DOM29',0),('SAB28',1)]:
     a=HOY-D(days=k); informe('MISMAHORA_'+lab,a,a+corte)
-for lab,k in [('SAB28',1),('VIE27',2),('DOM22',7)]:
-    a=HOY-D(days=k); print('DIA_COMPLETO',lab,sum(r['sum']['visits'] for r in grp(['date'],5,Z(a),Z(a+D(days=1)))))
