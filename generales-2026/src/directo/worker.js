@@ -27,13 +27,14 @@
 
 export default {
   async scheduled(event, env, ctx) {
+    // 29-11 13:00: Interior pide no leer tan a menudo -> cron cada 5 minutos (wrangler.toml) y sin la segunda lectura a los 30 s
     // el resultado de cada lectura (ok o el error) queda en KV para verlo en GET /estado, sin datos ni claves
     const lee = () => actualiza(env).then(m => { console.log(m); return env.RESULTADOS.get('mesas').then(ms => env.RESULTADOS.put('estado', JSON.stringify({ t: new Date().toISOString(), m, av: MUESTRA_AV, sen: MUESTRA_SEN, mesas: ms ? JSON.parse(ms) : null }))); });
     // en la primera media hora tras PUBLICA (21:00), otra lectura a los 30 s de cada minuto para no esperar al siguiente:
     // si no hay envío nuevo son solo las dos peticiones de getEnvio (sin ráfagas, como pide Interior); y solo si la
     // primera acabó en menos de 25 s, para no pisar la del minuto siguiente
     const p = env.PUBLICA ? Date.parse(env.PUBLICA) : NaN, ahora = Date.now();
-    ctx.waitUntil(lee().then(() => ahora >= p - 60e3 && ahora < p + 30 * 60e3 && Date.now() - ahora < 25e3 ? new Promise(r => setTimeout(r, Math.max(0, 30e3 - (Date.now() - ahora)))).then(lee) : null));
+    ctx.waitUntil(lee().then(() => false && ahora >= p - 60e3 && ahora < p + 30 * 60e3 && Date.now() - ahora < 25e3 ? new Promise(r => setTimeout(r, Math.max(0, 30e3 - (Date.now() - ahora)))).then(lee) : null));
   },
   async fetch(req, env) {
     const url = new URL(req.url);
