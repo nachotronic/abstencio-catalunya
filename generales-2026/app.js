@@ -821,6 +821,7 @@
   function pieUrna(P) {
     let b = document.getElementById('pie-urna');
     PUP = P;
+    if (ULT_ES && ESCNAT === 0) try { titularAvance(ULT_ES); } catch (e) { }
     if (!(P && P.titular && P.medio) || ESCNAT > 0) { if (b) b.hidden = true; mapaEnEspera(false); return; }
     const mapa = document.getElementById('mapa'); if (!mapa) return;
     if (!b) {
@@ -1245,6 +1246,8 @@
   // (comprobado con data/avances_2023.json ponderado por censo: 40,48 y 53,13). Mismo ámbito que el 29N: registro TO, censo
   // de residentes (sin CERA) y sin voto por correo. Con el escrutinio (21:00) se quita.
   const AV23_ES = [40.48, 53.12], HORA_AV = ['14:00', '18:00'];
+  var SIN_BARRAS = true;   // var: pieUrna() puede llegar antes
+  var ULT_ES = null;
   // Barras de participación por comunidad debajo del mapa, con el último avance (Nacho, 29-11 17:32). Cada comunidad es la
   // suma de sus municipios ponderada por censo (comprobado con el 1.er avance: España 45,74 y cada provincia a ±0,01 de Interior).
   const NOMCM = { '01': 'Andalucía', '02': 'Aragón', '03': 'Asturias', '04': 'Illes Balears', '05': 'Canarias', '06': 'Cantabria', '07': 'Castilla-La Mancha',
@@ -1285,6 +1288,7 @@
   }
   function pintaBarras(tit, esp, L, nota) {
     let b = document.getElementById('part-ccaa');
+    if (SIN_BARRAS) { if (b) b.hidden = true; return; }   // Nacho, 29-11 20:09: «quitemos las barras de participación»
     if (!b) { b = document.createElement('div'); b.id = 'part-ccaa'; b.style.cssText = 'margin:16px 0;font:14px/1.3 var(--sans);max-width:640px'; ($('#legend').closest('.mapwrap') || $('#legend')).after(b); }   // fuera del marco del mapa: en pantalla ancha la leyenda va encima del mapa
     const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }), mx = Math.max(esp, ...L.map(x => x[1]));
     b.innerHTML = `<h3 style="font:700 17px/1.3 var(--sans);margin:0 0 8px">${tit}</h3>`
@@ -1317,6 +1321,14 @@
   }
   function titularAvance(es) {
     let t = document.getElementById('d-titav');
+    if (es) ULT_ES = es;
+    // con el sondeo a pie de urna (20:00) y sin escrutinio, el titular del recuadro «En directo» es el del sondeo (Nacho, 29-11 20:09)
+    if (es && PUP && PUP.titular && ESCNAT === 0) {
+      if (!t) { t = document.createElement('p'); t.id = 'd-titav'; t.style.cssText = 'font:700 19px/1.25 var(--sans);margin:8px 0 4px;color:var(--ink)'; $('#directo .d-top').after(t); }
+      const a = document.createElement('a'); a.href = 'https://mapaelectoral.es/actualidad/sondeos-pie-de-urna-elecciones-generales-29n/';
+      a.style.cssText = 'color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px';
+      a.textContent = 'Sondeo a pie de urna: ' + PUP.titular + ' →'; t.replaceChildren(a); t.hidden = false; return;
+    }
     const k = es ? (es[1] != null ? 1 : es[0] != null ? 0 : -1) : -1;
     if (k < 0) { if (t) t.hidden = true; return; }
     if (!t) {
