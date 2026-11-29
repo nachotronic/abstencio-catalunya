@@ -40,7 +40,7 @@ jobs:
               c=$(curl -sS -m 30 -o /tmp/$f -w '%{http_code}' "$W/$f?t=$(date +%s)" || echo 000)
               if [ "$c" = 200 ] && python3 -c "import json,sys; d=json.load(open('/tmp/$f')); sys.exit(0 if d else 1)"; then
                 cp /tmp/$f $f
-              elif [ "$c" = 404 ]; then rm -f $f   # el Worker no lo sirve (p. ej. el sondeo antes de las 20:00): la copia tampoco
+              elif [ "$c" = 404 ] && [ $f = pieurna.json ]; then rm -f $f   # el Worker no lo sirve (p. ej. el sondeo antes de las 20:00): la copia tampoco
               fi
             done
             ahora=$(cat *.json 2>/dev/null | sha1sum)
