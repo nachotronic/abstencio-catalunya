@@ -41,9 +41,8 @@ export default {
       const u = new Date(ahora), min = u.getUTCHours() * 60 + u.getUTCMinutes();
       const ult = await env.RESULTADOS.get('ultimo', 'json').catch(() => null), es = (ult && ult.avances && ult.avances.es) || [];
       const ms = (await env.RESULTADOS.get('mesas', 'json').catch(() => null)) || {}, avm = ms.av || [];
-      const toca = min < 13 * 60 + 45 ? (es[0] == null || !avm.includes(1))
-        : min >= 17 * 60 + 10 && min <= 17 * 60 + 40 ? min % 10 === 0 && (es[1] == null || !avm.includes(2))
-        : false;
+      // Nacho 14:17: «hasta las 18h no se llama más» -> antes de las 18:10, nada; 18:10, 18:20 y 18:30, solo si falta el 2.º avance
+      const toca = min >= 17 * 60 + 10 && min <= 17 * 60 + 30 && min % 10 === 0 && (es[1] == null || !avm.includes(2));
       if (!toca) { console.log('sin lectura (horario acordado con Interior)'); return; }
     }
     ctx.waitUntil(lee().then(() => false && ahora >= p - 60e3 && ahora < p + 30 * 60e3 && Date.now() - ahora < 25e3 ? new Promise(r => setTimeout(r, Math.max(0, 30e3 - (Date.now() - ahora)))).then(lee) : null));
