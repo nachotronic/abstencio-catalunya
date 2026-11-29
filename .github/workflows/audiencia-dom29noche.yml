@@ -1,0 +1,15 @@
+name: audiencia-dom29noche
+on:
+  push:
+    branches: [claude/project-thread-c4szw8]
+    paths: ['.github/audiencia_origen.py', '.github/workflows/audiencia-dom29noche.yml']
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth requests
+      - run: python3 .github/audiencia_origen.py
+        env:
+          CF: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          GSC: ${{ secrets.GSC_CREDENTIALS }}
