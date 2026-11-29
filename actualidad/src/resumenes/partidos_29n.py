@@ -5,7 +5,7 @@ Cifras: municipio (generales-2026/descargas/municipios.csv) y secciones (general
 cada sección lista a lista) de las generales de noviembre de 2019 y julio de 2023; barrios de data/barrios/secciones_barrio.csv
 (OpenStreetMap). Mestalla está en la sección 4625006008 (Mestalla, el Pla del Real), Riazor en la 1503005014 (Riazor) y el
 estadio de la Real Sociedad en la 2006906016, que OpenStreetMap sitúa en Aiete, por sus coordenadas sobre los polígonos de
-data/barrios/geo. Vigo no tiene barrios en nuestro mapa. Sin cifras de encuestas: rige la veda hasta las 20.00 (LOREG 69.7).
+data/barrios/geo. Vigo no tiene barrios en nuestro mapa. Sin cifras de encuestas: rige la veda hasta que cierren los colegios (LOREG 69.7).
 Uso, desde la raíz: python3 actualidad/src/resumenes/partidos_29n.py
 """
 import json
@@ -19,6 +19,7 @@ E, E0 = '2023_07', '2019_11'
 p = lambda v: n(v, 1)
 P = ['PP', 'PSOE', 'SUMAR', 'VOX', 'BNG', 'BILDU', 'PNV']
 ETQ = {'PP': 'PP', 'PSOE': 'PSOE', 'SUMAR': 'Sumar', 'VOX': 'Vox', 'BNG': 'BNG', 'BILDU': 'EH Bildu', 'PNV': 'PNV', 'EMPATE': 'empate'}
+ETQ0 = dict(ETQ, SUMAR='Unidas Podemos')  # Sumar no existía en 2019
 COLP = {'PP': COLOR['PP'], 'PSOE': COLOR['PSOE'], 'SUMAR': COLOR['Sumar'], 'VOX': COLOR['Vox'], 'BNG': COLOR['BNG'], 'BILDU': COLOR['EH Bildu'], 'PNV': COLOR['PNV']}
 CIUDADES = [('46250', 'Valencia', 'valencia/valencia', 'Valencia-Osasuna', '14.00', 'Osasuna', '31201', 'Pamplona'),
             ('15030', 'A Coruña', 'a-coruna/a-coruna', 'Deportivo-Barcelona', '16.15', 'Barcelona', '08019', 'Barcelona'),
@@ -108,14 +109,14 @@ g_sec = figura(f'{CAMBIAN} de las 4 ciudades que juegan en casa cambiaron de gan
                'Fuente: Ministerio del Interior, generales por sección censal; más votado de cada sección lista a lista. El color es el del partido más votado en la ciudad ese año.',
                [('PSOE', COLOR['PSOE']), ('PP', COLOR['PP']), ('PNV', COLOR['PNV'])],
                (['Ciudad', 'Secciones', 'Más votado en 2019', 'Secciones por partido en 2019', 'Más votado en 2023', 'Secciones por partido en 2023'],
-                [[NOMC[cod], str(C[cod]['nsec']), ETQ[C[cod][E0]['gana']], ', '.join(f'{ETQ[k]} {v}' for k, v in C[cod][E0]['secc'].items()),
+                [[NOMC[cod], str(C[cod]['nsec']), ETQ[C[cod][E0]['gana']], ', '.join(f'{ETQ0[k]} {v}' for k, v in C[cod][E0]['secc'].items()),
                   ETQ[C[cod][E]['gana']], ', '.join(f'{ETQ[k]} {v}' for k, v in C[cod][E]['secc'].items())] for cod in C]))
 
 g_don = figura(f'En Donostia, el PNV pasó de ganar en {DO[E0]["secc"]["PNV"]} secciones a ganar en {DO[E]["secc"]["PNV"]}',
                f'Secciones censales de Donostia-San Sebastián según el partido más votado, en noviembre de 2019 y en julio de 2023 (de {DO["nsec"]})',
-               barras([(f'{ETQ[k]} · {t}', DO[e]['secc'].get(k, 0), f(COLP[k]), str(DO[e]['secc'].get(k, 0)))
+               barras([(f'{(ETQ0 if e == E0 else ETQ)[k]} · {t}', DO[e]['secc'].get(k, 0), f(COLP[k]), str(DO[e]['secc'].get(k, 0)))
                        for k in ('PNV', 'PSOE', 'BILDU', 'PP', 'SUMAR') for e, t, f in ((E0, '2019', claro), (E, '2023', lambda x: x))],
-                      100, 'Secciones ganadas por cada partido en Donostia', W=420, ml=130),
+                      100, 'Secciones ganadas por cada partido en Donostia', W=420, ml=150),
                'Fuente: Ministerio del Interior, más votado de cada sección lista a lista. En 2019, Unidas Podemos; en 2023, Sumar. Hubo además un empate en 2019 y tres en 2023.',
                [('2019', claro(COLOR['PNV'])), ('2023', COLOR['PNV'])])
 
@@ -125,8 +126,8 @@ LALIGA = 'https://www.laliga.com/noticias/horarios-de-la-decimocuarta-jornada-de
 RES = f'{BASE}elecciones/resultados-elecciones-generales-2026/'
 
 cuerpo = f'''<div style="margin-top:1.4rem"></div>
-<p data-tipo="contexto">Hoy se vota en las elecciones generales del 29N, y también se juega al fútbol. La jornada 14 de LaLiga tiene cuatro partidos este domingo, según el horario oficial de <a href="{LALIGA}">LaLiga</a>: el Valencia-Osasuna a las 14.00, el Deportivo-Barcelona a las 16.15, el Celta-Villarreal a las 18.30 y el Real Sociedad-Sevilla a las 21.00, cuando ya habrán cerrado los colegios. Las cuatro ciudades que juegan en casa votaron así en las dos últimas generales.</p>
-<p data-tipo="dato">De las cuatro, <strong>tres cambiaron de ganador entre 2019 y 2023</strong>. {M('valencia/valencia', 'Valencia')} y {M('a-coruna/a-coruna', 'A Coruña')} pasaron del PSOE al PP, y {M('gipuzkoa/donostia-san-sebastian', 'Donostia')}, del PNV al PSOE. Solo {M('pontevedra/vigo', 'Vigo')} siguió con el mismo, el PSOE. Son datos de las elecciones pasadas: hoy rige la veda hasta las 20.00 y esta pieza no lleva ninguna encuesta.</p>
+<p data-tipo="contexto">Hoy se vota en las elecciones generales del 29N, y también se juega al fútbol. La jornada 14 de LaLiga tiene cuatro partidos este domingo, según el horario oficial de <a href="{LALIGA}">LaLiga</a>: el Valencia-Osasuna a las 14.00, el Deportivo-Barcelona a las 16.15, el Celta-Villarreal a las 18.30 y el Real Sociedad-Sevilla a las 21.00, cuando cierran los últimos colegios, los de Canarias. Las cuatro ciudades que juegan en casa votaron así en las dos últimas generales.</p>
+<p data-tipo="dato">De las cuatro, <strong>tres cambiaron de ganador entre 2019 y 2023</strong>. {M('valencia/valencia', 'Valencia')} y {M('a-coruna/a-coruna', 'A Coruña')} pasaron del PSOE al PP, y {M('gipuzkoa/donostia-san-sebastian', 'Donostia')}, del PNV al PSOE. Solo {M('pontevedra/vigo', 'Vigo')} siguió con el mismo, el PSOE. Son datos de las elecciones pasadas: hoy rige la veda hasta que cierren los colegios y esta pieza no lleva ninguna encuesta.</p>
 {g_sec}
 
 <h2>Valencia y A Coruña, del PSOE al PP</h2>
@@ -143,7 +144,7 @@ cuerpo = f'''<div style="margin-top:1.4rem"></div>
 
 <h2>Lo que estos datos no dicen</h2>
 <p data-tipo="contexto">Las cifras son de las generales de 2019 y de 2023. Hoy no hay encuestas que mirar: la veda dura hasta que cierren los colegios. Unidas Podemos en 2019 y Sumar en 2023 no son la misma candidatura. Y el fútbol no vota: la afición de cada equipo no vive solo junto a su estadio, y nada de esto dice cómo vota cada una.</p>
-<p data-tipo="contexto">Los colegios cierran a las 20.00, y los resultados de cada municipio, también de estas cuatro ciudades, estarán en <a href="{RES}">los resultados de las elecciones generales 2026</a> en cuanto Interior empiece a darlos. Lo que hay que saber para votar está en {L('como-votar-elecciones-generales-29n', 'cómo votar el 29N')}, y la hora de los primeros datos, en {L('a-que-hora-resultados-elecciones-generales-29n', 'a qué hora se sabrán los resultados')}.</p>
+<p data-tipo="contexto">Los colegios cierran a las 20.00, hora local, y los resultados de cada municipio, también de estas cuatro ciudades, estarán en <a href="{RES}">los resultados de las elecciones generales 2026</a> en cuanto Interior empiece a darlos. Lo que hay que saber para votar está en {L('como-votar-elecciones-generales-29n', 'cómo votar el 29N')}, y la hora de los primeros datos, en {L('a-que-hora-resultados-elecciones-generales-29n', 'a qué hora se sabrán los resultados')}.</p>
 '''
 
 preguntas = [
