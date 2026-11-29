@@ -117,6 +117,20 @@ def una(c):
         lead = (f'<p data-tipo="dato">A las 14.00 del 29N había votado el {p(C14)} % de los electores residentes {en}, '
                 f'según el avance del Ministerio del Interior por municipio. Son {p(abs(DC))} puntos {mm(DC)} que a la misma hora de julio de 2023 ({p(R23["p14"])} %). '
                 f'En el conjunto de España, el {p(E14)} %.</p>\n')
+        hay18 = A26['es'][1] is not None
+        if hay18:
+            E18 = A26['es'][1]
+            # a las 18.00 Interior va dando los municipios poco a poco: la comunidad, con las provincias (completas) ponderadas por su censo
+            cprov = {}
+            for k, v in cen.items(): cprov[k[:2]] = cprov.get(k[:2], 0) + v
+            pr18 = {k: v[1] for k, v in A26['pr'].items() if k in provs}
+            assert set(pr18) == set(provs) and all(v is not None for v in pr18.values()), nombre
+            C18 = sum(pr18[k] * cprov[k] for k in provs) / sum(cprov[k] for k in provs)
+            DC18 = C18 - R23['p18']
+            D.update(E18=E18, C18=round(C18, 3), DC18=round(DC18, 3))
+            lead = (f'<p data-tipo="dato">A las 18.00 había votado el {p(C18)} % de los electores residentes {en}, según el segundo avance del Ministerio del Interior: '
+                    f'{p(abs(DC18))} puntos {mm(DC18)} que a la misma hora de julio de 2023 ({p(R23["p18"])} %). En el conjunto de España, el {p(E18)} %.</p>\n'
+                    + lead.replace('<p data-tipo="dato">A las 14.00 del 29N había votado', '<p data-tipo="dato">En el primer avance, a las 14.00, había votado'))
     else:
         lead = (f'<p data-tipo="dato">A las 14.00 de julio de 2023 había votado el {p(R23["p14"])} % de los electores residentes {en}, y a las 18.00, '
                 f'el {p(R23["p18"])} %. Al final del día, con el voto por correo, votó el {p(R23["pf"])} %.</p>\n'
@@ -139,7 +153,17 @@ def una(c):
             P = P.sort_values('d', ascending=False)
             sube = int((P.d > 0).sum())
             D['PROV'] = {r.nombre: {'p26': r.p26, 'p23': round(r.p23, 3), 'd': round(r.d, 3)} for r in P.itertuples()}
-            txt = (f'<p data-tipo="dato">Por provincias, la participación a las 14.00 sube frente a 2023 en {sube} de {len(P)}. '
+            txt18 = ''
+            if hay18:
+                g23b = a[a.eleccion == '2023_07'].groupby('prov')[['censo', 'a18']].sum()
+                P['q26'] = pd.Series({k: v[1] for k, v in A26['pr'].items() if k in provs})
+                P['q23'] = g23b.a18 / g23b.censo * 100
+                P['dq'] = P.q26 - P.q23
+                D['PROV18'] = {r.nombre: {'q26': r.q26, 'q23': round(r.q23, 3), 'dq': round(r.dq, 3)} for r in P.itertuples()}
+                _a = P.sort_values('q26', ascending=False)
+                txt18 = (f'<p data-tipo="dato">A las 18.00, por provincias, la participación más alta es la de {_a.nombre.iloc[0]} ({p(_a.q26.iloc[0])} %) y la más baja, la de {_a.nombre.iloc[-1]} ({p(_a.q26.iloc[-1])} %). '
+                         f'Frente a las 18.00 de 2023, sube en {int((P.dq > 0).sum())} de {len(P)}: ' + '; '.join(f'{r.nombre}, {s1(r.dq)} puntos' for r in P.sort_values('dq', ascending=False).itertuples()) + '.</p>\n')
+            txt = txt18 + (f'<p data-tipo="dato">Por provincias, la participación a las 14.00 sube frente a 2023 en {sube} de {len(P)}. '
                    f'{"Donde más sube es" if P.d.iloc[0] > 0 else "Donde menos baja es"} en {P.nombre.iloc[0]} ({s1(P.d.iloc[0])} puntos), y {"donde más baja" if P.d.iloc[-1] < 0 else "donde menos sube"}, en {P.nombre.iloc[-1]} ({s1(P.d.iloc[-1])}).</p>\n')
             graf = figura('La participación a las 14.00, provincia a provincia', 'Diferencia frente a las 14.00 de julio de 2023, en puntos',
                           barras([(r.nombre, abs(r.d), ACC if r.d > 0 else BAJA, s1(r.d)) for r in P.itertuples()], max(4, P.d.abs().max() * 1.15),
@@ -231,6 +255,9 @@ def una(c):
     if hay:
         preguntas.insert(0, (f'¿Cuál es la participación a las 14.00 {en} en las elecciones generales del 29N?',
                              f'El {p(C14)} % de los electores residentes, según el avance de Interior por municipio: {p(abs(DC))} puntos {mm(DC)} que a la misma hora de 2023.'))
+        if hay18:
+            preguntas.insert(1, (f'¿Cuál es la participación a las 18.00 {en} en las elecciones generales del 29N?',
+                                 f'El {p(C18)} % de los electores residentes, según el segundo avance de Interior: {p(abs(DC18))} puntos {mm(DC18)} que a la misma hora de 2023.'))
     enlaces = f'{L(NACIONAL, "Participación en España y en tu municipio")} · {L(mapa, f"El mapa electoral de {nombre}")}'
     foot = ('Datos: Ministerio del Interior, avances de participación por mesa y municipio de las generales de 2004 a 2023 y del 29N, y resultados por sección y municipio de 2023. '
             'Cálculo: participacion_ccaa_29n.py, en actualidad/src/resumenes.')

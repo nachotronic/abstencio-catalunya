@@ -2,7 +2,27 @@
   "pieza": "participacion-elecciones-generales-2026-navarra",
   "cifras": [
     {
-      "texto": "14.00 del 29N había votado el 49,1 % de los electores residentes",
+      "texto": "las 18.00 había votado el 68,0 % de los electores residentes",
+      "cifra": "68,0",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 16,2 puntos más que a la",
+      "cifra": "16,2",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (51,8 %). En el conjunto de",
+      "cifra": "51,8",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 49,1 % de los electores residentes",
       "cifra": "49,1",
       "calculo": "D[\"C14\"]"
     },
@@ -24,6 +44,11 @@
   ],
   "externas": [],
   "ignorar": [
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
     {
       "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
       "cifra": "14",

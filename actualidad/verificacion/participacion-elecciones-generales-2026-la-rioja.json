@@ -2,13 +2,33 @@
   "pieza": "participacion-elecciones-generales-2026-la-rioja",
   "cifras": [
     {
-      "texto": "14.00 del 29N había votado el 50,8 % de los electores residentes",
-      "cifra": "50,8",
+      "texto": "las 18.00 había votado el 70,5 % de los electores residentes",
+      "cifra": "70,5",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 13,4 puntos más que a la",
+      "cifra": "13,4",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (57,1 %). En el conjunto de",
+      "cifra": "57,1",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 50,9 % de los electores residentes",
+      "cifra": "50,9",
       "calculo": "D[\"C14\"]"
     },
     {
-      "texto": "Interior por municipio. Son 5,0 puntos más que a la",
-      "cifra": "5,0",
+      "texto": "Interior por municipio. Son 5,1 puntos más que a la",
+      "cifra": "5,1",
       "calculo": "D[\"DC\"]"
     },
     {
@@ -24,6 +44,11 @@
   ],
   "externas": [],
   "ignorar": [
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
     {
       "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
       "cifra": "14",

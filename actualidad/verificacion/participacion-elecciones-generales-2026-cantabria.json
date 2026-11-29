@@ -2,7 +2,27 @@
   "pieza": "participacion-elecciones-generales-2026-cantabria",
   "cifras": [
     {
-      "texto": "14.00 del 29N había votado el 46,3 % de los electores residentes",
+      "texto": "las 18.00 había votado el 70,7 % de los electores residentes",
+      "cifra": "70,7",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 10,3 puntos más que a la",
+      "cifra": "10,3",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (60,4 %). En el conjunto de",
+      "cifra": "60,4",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 46,3 % de los electores residentes",
       "cifra": "46,3",
       "calculo": "D[\"C14\"]"
     },
@@ -39,6 +59,16 @@
   ],
   "externas": [],
   "ignorar": [
+    {
+      "texto": "los 5 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
     {
       "texto": "los 5 municipios con más de 20.000 electores, donde más",
       "cifra": "20.000",

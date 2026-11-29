@@ -2,8 +2,28 @@
   "pieza": "participacion-elecciones-generales-2026-extremadura",
   "cifras": [
     {
-      "texto": "14.00 del 29N había votado el 44,9 % de los electores residentes",
-      "cifra": "44,9",
+      "texto": "las 18.00 había votado el 65,9 % de los electores residentes",
+      "cifra": "65,9",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 10,0 puntos más que a la",
+      "cifra": "10,0",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (55,8 %). En el conjunto de",
+      "cifra": "55,8",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 45,0 % de los electores residentes",
+      "cifra": "45,0",
       "calculo": "D[\"C14\"]"
     },
     {
@@ -20,6 +40,36 @@
       "texto": "el conjunto de España, el 45,7 %.",
       "cifra": "45,7",
       "calculo": "D[\"E14\"]"
+    },
+    {
+      "texto": "más alta es la de Cáceres (66,2 %) y la más baja, la",
+      "cifra": "66,2",
+      "calculo": "D[\"PROV18\"][\"Cáceres\"][\"q26\"]"
+    },
+    {
+      "texto": "más baja, la de Badajoz (65,6 %). Frente a las 18.00",
+      "cifra": "65,6",
+      "calculo": "D[\"PROV18\"][\"Badajoz\"][\"q26\"]"
+    },
+    {
+      "texto": "las 18.00 de 2023, sube en 2 de 2: Badajoz, +10,2",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "18.00 de 2023, sube en 2 de 2: Badajoz, +10,2 puntos;",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "sube en 2 de 2: Badajoz, +10,2 puntos; Cáceres, +9,7",
+      "cifra": "10,2",
+      "calculo": "D[\"PROV18\"][\"Badajoz\"][\"dq\"]"
+    },
+    {
+      "texto": "Badajoz, +10,2 puntos; Cáceres, +9,7 puntos.",
+      "cifra": "9,7",
+      "calculo": "D[\"PROV18\"][\"Cáceres\"][\"dq\"]"
     },
     {
       "texto": "14.00 sube frente a 2023 en 0 de 2. Donde menos baja",
@@ -52,8 +102,8 @@
       "calculo": "D[\"MUN20\"][\"Badajoz\"][\"d\"]"
     },
     {
-      "texto": "más baja, en Plasencia (−0,7).",
-      "cifra": "0,7",
+      "texto": "más baja, en Plasencia (−0,5).",
+      "cifra": "0,5",
       "calculo": "abs(D[\"MUN20\"][\"Plasencia\"][\"d\"])"
     },
     {
@@ -87,8 +137,8 @@
       "calculo": "D[\"Q\"][0][\"PP\"]"
     },
     {
-      "texto": "participación a las 14.00Los 380 municipios en Extremadura,",
-      "cifra": "380",
+      "texto": "participación a las 14.00Los 388 municipios en Extremadura,",
+      "cifra": "388",
       "calculo": "D[\"NSEC\"]"
     }
   ],
@@ -110,7 +160,27 @@
       "motivo": "Hora del avance."
     },
     {
-      "texto": "baja la participación a las 14.00Los 380 municipios",
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
+    },
+    {
+      "texto": "los 7 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Los 388 municipios",
       "cifra": "14",
       "motivo": "Hora del avance."
     },
