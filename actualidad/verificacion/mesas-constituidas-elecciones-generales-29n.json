@@ -47,7 +47,7 @@
       "calculo": "D['CENSO_C']"
     },
     {
-      "texto": "reúnen a 35.952.281 de los 35.953.542 electores residentes",
+      "texto": "reúnen a 35.952.281 de los 35.953.542 electores que",
       "cifra": "35.953.542",
       "calculo": "D['CENSO']"
     },
@@ -62,22 +62,22 @@
       "calculo": "D['MESAS23']"
     },
     {
-      "texto": "Interior: este domingo hay 719 más. El censo de residentes",
+      "texto": "Interior: este domingo hay 719 más. El censo de las mesas",
       "cifra": "719",
       "calculo": "D['MAS']"
     },
     {
-      "texto": "España también ha crecido, de 35.140.881 a 35.953.542 electores,",
+      "texto": "también ha crecido: sumaba 35.140.881 electores en 2023",
       "cifra": "35.140.881",
       "calculo": "D['CENSO23']"
     },
     {
-      "texto": "crecido, de 35.140.881 a 35.953.542 electores, y cada mesa",
+      "texto": "por municipio, y 35.953.542 este domingo, según",
       "cifra": "35.953.542",
       "calculo": "D['CENSO']"
     },
     {
-      "texto": "cada mesa tiene de media 589 electores, frente a",
+      "texto": "Cada mesa tiene de media 589 electores, frente a",
       "cifra": "589",
       "calculo": "D['EPM26']"
     },

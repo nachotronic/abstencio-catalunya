@@ -4,7 +4,7 @@
   total y censo de las mesas constituidas) que lee el Worker de la noche electoral; /estado da la línea TO tal cual, con la hora
   de Interior. Leída cada minuto desde las 9.55 en datos/mesas_constituidas_29n.csv.
 - 2023: mesas del Congreso por municipio (data/censo/mesas_congreso_2023.csv, ficheros por mesa de Interior) y censo de
-  residentes en España (data/censo/avances_participacion.csv).
+  de las mesas (avances de Interior por municipio, data/censo/avances_participacion.csv).
 - Qué pasa si una mesa no se constituye: artículo 80 de la LOREG (BOE).
 Uso, desde la raíz: python3 actualidad/src/resumenes/mesas_constituidas_29n.py
 """
@@ -62,11 +62,11 @@ g_min = figura(f'Mesas que faltaban por constituir, de {P0.hora} a {U.hora}',
 TITULO = f'Mesas electorales del 29N: constituidas {n(CONST)} de {n(TOTAL)}, {n(MAS)} más que en 2023'
 DEK = ((f'A las {U.hora} estaban constituidas todas las mesas menos {n(FALTAN)}' if FALTAN else f'A las {U.hora} estaban constituidas todas las mesas') + ', según el Ministerio del Interior, y ninguna suspendida. '
        'Si una mesa no se forma una hora después de abrir, la Junta Electoral de Zona convoca otra votación en los dos días siguientes.')
-cuerpo = f'''<p data-tipo="dato">A las {U.hora} de este domingo estaban constituidas {n(CONST)} de las {n(TOTAL)} mesas electorales del Congreso, el {p(CONST / TOTAL * 100, 3)} %, según el avance del Ministerio del Interior. {"No faltaba ninguna" if FALTAN == 0 else f"Faltaban {n(FALTAN)}"}, y ninguna estaba suspendida. Las mesas constituidas reúnen a {n(CENSO_C)} de los {n(CENSO)} electores residentes en España llamados a votar en ellas.</p>
+cuerpo = f'''<p data-tipo="dato">A las {U.hora} de este domingo estaban constituidas {n(CONST)} de las {n(TOTAL)} mesas electorales del Congreso, el {p(CONST / TOTAL * 100, 3)} %, según el avance del Ministerio del Interior. {"No faltaba ninguna" if FALTAN == 0 else f"Faltaban {n(FALTAN)}"}, y ninguna estaba suspendida. Las mesas constituidas reúnen a {n(CENSO_C)} de los {n(CENSO)} electores que Interior cuenta en el conjunto de las mesas.</p>
 <p data-tipo="dato">A las {P0.hora}, la primera lectura que guardamos, faltaban {n(int(P0.total - P0.constituidas))}.</p>
 {g_min}
 <h2>Más mesas que en 2023</h2>
-<p data-tipo="dato">En las generales de julio de 2023 hubo {n(MESAS23)} mesas para el Congreso, según los ficheros por mesa de Interior: este domingo hay {n(MAS)} más. El censo de residentes en España también ha crecido, de {n(CENSO23)} a {n(CENSO)} electores, y cada mesa tiene de media {n(EPM26)} electores, frente a {n(EPM23)} en 2023.</p>
+<p data-tipo="dato">En las generales de julio de 2023 hubo {n(MESAS23)} mesas para el Congreso, según los ficheros por mesa de Interior: este domingo hay {n(MAS)} más. El censo de las mesas también ha crecido: sumaba {n(CENSO23)} electores en 2023, según los avances de Interior por municipio, y {n(CENSO)} este domingo, según el avance de constitución de mesas. Cada mesa tiene de media {n(EPM26)} electores, frente a {n(EPM23)} en 2023.</p>
 <h2>Qué pasa si una mesa no se constituye</h2>
 <p data-tipo="contexto">La <a href="{LOREG}">Ley Orgánica del Régimen Electoral General</a> fija los pasos en su artículo 80. El presidente, los dos vocales y sus suplentes se reúnen a las ocho de la mañana; si falta el presidente, lo sustituye un suplente o uno de los vocales. «No puede constituirse la Mesa sin la presencia de un Presidente y dos Vocales». Si no se llega, los presentes o la autoridad gubernativa lo comunican a la Junta Electoral de Zona, que «designa, en tal caso, libremente, a las personas que habrán de constituir la Mesa Electoral, pudiendo incluso ordenar que forme parte de ella alguno de los electores que se encuentre presente en el local», y avisa al Ministerio Fiscal por la posible responsabilidad penal de quienes no fueron.</p>
 <p data-tipo="contexto">Si una hora después del inicio de la votación, a las 10.00, la mesa sigue sin poder formarse, la Junta de Zona «convocará para nueva votación en la mesa, dentro de los dos días siguientes», y nombra a sus miembros de oficio.</p>
