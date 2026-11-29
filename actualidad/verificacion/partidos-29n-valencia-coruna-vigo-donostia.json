@@ -29,7 +29,7 @@
    "_donde": "titular"
   },
   {
-   "texto": "cerrado los colegios. Las cuatro ciudades que juegan",
+   "texto": "los de Canarias. Las cuatro ciudades que juegan",
    "cifra": "cuatro",
    "calculo": "len(D['C'])",
    "_donde": "contexto"
