@@ -98,7 +98,7 @@ def filas_sec(cod):
     for e, t, f in ((E0, '2019', claro), (E, '2023', lambda x: x)):
         g = C[cod][e]['gana']
         out.append((f'{CORTO[cod]} · {t}', C[cod][e]['secc'][g] / C[cod]['nsec'] * 100, f(COLP[g]),
-                    f'{ETQ[g]}: {C[cod][e]["secc"][g]} de {C[cod]["nsec"]}'))
+                    f'{ETQ[g]} {C[cod][e]["secc"][g]}/{C[cod]["nsec"]}'))
     return out
 
 
