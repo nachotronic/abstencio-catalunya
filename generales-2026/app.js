@@ -1136,8 +1136,9 @@
       $('#directo').hidden = false; jornada(); soloElectorales();
       $('#d-nombre').textContent = META.directo.nombre || y;
       verEsc(false);   // antes de las 21:00 (sin escrutinio) no se enseña «Escrutado 0,0 %», solo la participación
-      $('#d-estado').textContent = av.length ? `${TPROVS ? 'en toda España, ' : ''}participación en el ${av.length > 1 ? '2.º' : '1.er'} avance de Interior: ${pct(Math.round(av[av.length - 1] * 10) / 1000)}`
+      $('#d-estado').textContent = av.length ? `${av.length > 1 ? '2.º' : '1.er'} avance de Interior, sin voto por correo`
         : `mesas constituidas: ${me.constituidas.toLocaleString('es-ES')} de ${me.total.toLocaleString('es-ES')}`;
+      titularAvance(F.avances.es);
       $('#d-seats').innerHTML = ''; $('#d-seats').style.display = 'none'; $('#d-leg').innerHTML = '';
       // con los avances municipio a municipio, el mapa pinta la participación: un botón por avance (y la final, con el escrutinio)
       if (F.avmun && av.length) {
@@ -1195,7 +1196,7 @@
     const box = $('#directo'); box.hidden = false; jornada(); soloElectorales();
     const h1 = HOME(); if (enCasa && h1.zoom !== view.zoom) { view = { ...view, ...h1 }; dk.setProps({ initialViewState: view }); }
     $('#d-nombre').textContent = (F.simulacro ? 'Simulacro con datos del 23J · ' : '') + (META.directo.nombre || y);
-    verEsc(true); $('#d-esc').textContent = pct(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
+    verEsc(true); titularAvance(null); $('#d-esc').textContent = pct(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
     const t = F.actualizado ? new Date(F.actualizado) : new Date();
     $('#d-estado').textContent = 'actualizado a las ' + t.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
     const ord = FCOD.map((c, k) => k).filter(k => seats[k] > 0 || nat.f[k] / nat.val > .01)
@@ -1210,6 +1211,27 @@
     $('#d-leg').innerHTML = ord.map(k => `<span><b style="background:${FAM[k].color}"></b>${nomF(FAM[k], y)} <span class="n">${seats[k]}</span> <span class="mut">${pct(nat.val ? nat.f[k] / nat.val : 0)}</span></span>`).join('');
     if (TPROVS) cajaTerritorio(F, y);
     sync();
+  }
+  // titular de cada avance en el recuadro del directo: «A las 14:00 ha votado el 40,5 %, N puntos más/menos que en 2023 a la
+  // misma hora». 2023: avances oficiales de Interior del 23J para toda España, 40,48 % a las 14:00 y 53,12 % a las 18:00
+  // (comprobado con data/avances_2023.json ponderado por censo: 40,48 y 53,13). Mismo ámbito que el 29N: registro TO, censo
+  // de residentes (sin CERA) y sin voto por correo. Con el escrutinio (21:00) se quita.
+  const AV23_ES = [40.48, 53.12], HORA_AV = ['14:00', '18:00'];
+  function titularAvance(es) {
+    let t = document.getElementById('d-titav');
+    const k = es ? (es[1] != null ? 1 : es[0] != null ? 0 : -1) : -1;
+    if (k < 0) { if (t) t.hidden = true; return; }
+    if (!t) {
+      t = document.createElement('p'); t.id = 'd-titav';
+      t.style.cssText = 'font:700 19px/1.25 var(--sans);margin:8px 0 4px;color:var(--ink)';
+      $('#directo .d-top').after(t);
+    }
+    const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    const v = Math.round(es[k] * 10) / 10, r = Math.round(AV23_ES[k] * 10) / 10, d = Math.round((v - r) * 10) / 10;
+    const cmp = d === 0 ? `lo mismo que en 2023 a la misma hora`
+      : `${f1(Math.abs(d))} ${Math.abs(d) === 1 ? 'punto' : 'puntos'} ${d > 0 ? 'más' : 'menos'} que en 2023 a la misma hora (${f1(r)} %)`;
+    t.textContent = `${TPROVS ? 'En toda España, a' : 'A'} las ${HORA_AV[k]} ha votado el ${f1(v)} % del censo, ${cmp}`;
+    t.hidden = false;
   }
   // «· Escrutado X» del recuadro del directo: oculto mientras solo hay avances (antes de las 21:00), visible con el escrutinio
   function verEsc(si) {
