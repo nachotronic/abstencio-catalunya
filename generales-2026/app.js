@@ -915,15 +915,15 @@
   // filas [familia, votos, escaños] de una lista de candidaturas de Interior: [siglas, votos, escaños]
   const porFamilia = c => { const v = {}, e = {}; for (const [s, x, n] of c) { const k = FCOD.indexOf(famDe(s)); if (k < 0) continue; v[k] = (v[k] || 0) + (x || 0); e[k] = (e[k] || 0) + (n || 0); }
     return Object.keys(v).map(Number).map(k => [k, v[k], e[k]]); };
-  function tablaRes(y, filas, val, conVotos, E23) {   // filas: [k, votos, escaños]; E23: escaños de 2023 por familia
+  function tablaRes(y, filas, val, conVotos, E23, V23) {   // filas: [k, votos, escaños]; E23: escaños de 2023 por familia; V23: {votos: {k: votos}, val} de 2023 (Nacho, 29-11 21:35: «el num de votos en 2023, en más flojito… y el % también»)
     filas = filas.filter(([k, v, e]) => e || (conVotos && v / val >= .005))
       .sort((a, b) => (FCOD[a[0]] === 'OTROS') - (FCOD[b[0]] === 'OTROS') || (conVotos ? b[1] - a[1] : b[2] - a[2]));
     const mx = Math.max(...filas.map(f => conVotos ? f[1] : f[2]), 1);
     return '<table style="width:100%;border-collapse:collapse;font:15px/1.3 var(--sans);margin-top:10px"><thead><tr style="color:var(--muted);font-size:13px;text-align:left"><th style="font-weight:500;padding:4px 0">Partido</th><th></th>'
       + (conVotos ? '<th style="font-weight:500;text-align:right">% voto</th>' : '') + '<th style="font-weight:500;text-align:right;padding-left:8px">Escaños</th>' + (E23 ? '<th style="font-weight:500;text-align:right;padding-left:8px">2023</th>' : '') + '</tr></thead><tbody>'
-      + filas.map(([k, v, e]) => `<tr style="border-top:1px solid var(--line)"><td style="padding:5px 8px 5px 0;white-space:nowrap">${escH(nomF(FAM[k], y))}</td>`
-        + `<td style="width:55%"><span style="display:block;height:12px;border-radius:0 3px 3px 0;width:${Math.max(1, (conVotos ? v : e) / mx * 100).toFixed(1)}%;background:${FAM[k].color}"></span>${conVotos ? `<span class="mut" style="display:block;font-size:11px;line-height:1.2">${num(Math.round(v))} votos</span>` : ''}</td>`
-        + (conVotos ? `<td style="text-align:right;font-family:var(--mono);font-size:13px">${pct(v / val)}</td>` : '') + `<td style="text-align:right;font-weight:700;padding-left:8px">${e}</td>${E23 ? `<td class="mut" style="text-align:right;padding-left:8px">${E23[k] || 0}</td>` : ''}</tr>`).join('')
+      + filas.map(([k, v, e]) => `<tr style="border-top:1px solid var(--line)"><td style="padding:5px 8px 5px 0${V23 ? '' : ';white-space:nowrap'}">${escH(nomF(FAM[k], y))}</td>`
+        + `<td style="width:55%"><span style="display:block;height:12px;border-radius:0 3px 3px 0;width:${Math.max(1, (conVotos ? v : e) / mx * 100).toFixed(1)}%;background:${FAM[k].color}"></span>${conVotos ? `<span class="mut" style="display:block;font-size:11px;line-height:1.2">${num(Math.round(v))} votos</span>${V23 ? `<span class="mut" style="display:block;font-size:11px;line-height:1.2;opacity:.75;white-space:nowrap">2023: ${V23.votos[k] ? num(V23.votos[k]) : '—'}</span>` : ''}` : ''}</td>`
+        + (conVotos ? `<td style="text-align:right;font-family:var(--mono);font-size:13px;white-space:nowrap">${pct(v / val)}${V23 && V23.val ? `<span class="mut" style="display:block;font-size:11px;opacity:.75">2023: ${V23.votos[k] ? pct(V23.votos[k] / V23.val) : '—'}</span>` : ''}</td>` : '') + `<td style="text-align:right;font-weight:700;padding-left:8px">${e}</td>${E23 ? `<td class="mut" style="text-align:right;padding-left:8px">${E23[k] || 0}</td>` : ''}</tr>`).join('')
       + '</tbody></table>';
   }
   function resultados(y, ord, seats, nat, esc, deInterior, F) {
@@ -945,14 +945,16 @@
     const e23 = !X23 ? null : cam === 'S' ? porFamilia(X23.c.map(([s, e]) => [s, 0, e])).map(([k, , e]) => [k, e])
       : porFamilia(X23.c).map(([k, , e]) => [k, e]);
     const E23 = e23 ? Object.fromEntries(e23) : null;
+    let V23 = null;   // votos de 2023 por familia, con el mismo agrupamiento (porFamilia) que los del 29N
+    if (X23 && cam === 'C') { V23 = { votos: {}, val: X23.c.reduce((t, x) => t + (x[1] || 0), X23.bl || 0) }; porFamilia(X23.c).forEach(([k, v]) => { V23.votos[k] = v; }); }
     if (cam === 'C' && !X) {   // sin los totales de Interior: lo calculado con los municipios
       const hem = ord.filter(k => seats[k]).sort(ordIzq).map(k => [FAM[k].color, seats[k], nomF(FAM[k], y)]);
       h += `<p class="mut" style="font:14px/1.4 var(--sans);margin:0 0 6px">Con el ${pct(esc)} escrutado. ${deInterior ? 'Escaños provisionales de Interior' : 'Escaños calculados con el voto escrutado (sin el voto desde el extranjero)'}; la mayoría absoluta, 176.</p>`
-        + donuts(y, ord.filter(k => seats[k]).map(k => [k, seats[k]]), e23) + tablaRes(y, FCOD.map((_, k) => [k, nat.f[k], seats[k]]), nat.val, true, E23);
+        + donuts(y, ord.filter(k => seats[k]).map(k => [k, seats[k]]), e23) + tablaRes(y, FCOD.map((_, k) => [k, nat.f[k], seats[k]]), nat.val, true, E23, V23);
     } else if (cam === 'C') {
       const fil = porFamilia(X.c), val = fil.reduce((t, f) => t + f[1], 0) + (X.bl || 0);
       h += `<p class="mut" style="font:14px/1.4 var(--sans);margin:0 0 6px">${escH(X.n)}: ${pct(X.esc / 100)} escrutado. Escaños provisionales de Interior${SELR.amb === 'TO' ? '; la mayoría absoluta, 176' : ` (${X.el} en juego)`}.</p>`
-        + donuts(y, fil.map(([k, , e]) => [k, e]), e23) + tablaRes(y, fil, val, true, E23);
+        + donuts(y, fil.map(([k, , e]) => [k, e]), e23) + tablaRes(y, fil, val, true, E23, V23);
     } else if (SELR.amb.startsWith('CI')) {   // una circunscripción del Senado: candidatos, votos y electos
       const C = X.c.slice().sort((a, b) => b[2] - a[2]), mx = Math.max(...C.map(x => x[2]), 1);
       const col = s => FAM[FCOD.indexOf(famDe(s))] ? FAM[FCOD.indexOf(famDe(s))].color : '#999';
