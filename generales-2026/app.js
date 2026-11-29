@@ -1138,6 +1138,11 @@
       verEsc(false);   // antes de las 21:00 (sin escrutinio) no se enseña «Escrutado 0,0 %», solo la participación
       $('#d-estado').textContent = av.length ? `${av.length > 1 ? '2.º' : '1.er'} avance de Interior, sin voto por correo`
         : `mesas constituidas: ${me.constituidas.toLocaleString('es-ES')} de ${me.total.toLocaleString('es-ES')}`;
+      if (!av.length) {   // antes del 1.er avance, la línea de las mesas enlaza a la pieza de las mesas constituidas (Nacho, 29-11)
+        const a = document.createElement('a'); a.href = 'https://mapaelectoral.es/actualidad/mesas-constituidas-elecciones-generales-29n/';
+        a.textContent = $('#d-estado').textContent + ' →'; a.style.cssText = 'color:var(--ink);text-decoration:underline';
+        $('#d-estado').replaceChildren(a);
+      }
       titularAvance(F.avances.es);
       $('#d-seats').innerHTML = ''; $('#d-seats').style.display = 'none'; $('#d-leg').innerHTML = '';
       // con los avances municipio a municipio, el mapa pinta la participación: un botón por avance (y la final, con el escrutinio)
