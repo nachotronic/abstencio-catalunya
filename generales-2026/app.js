@@ -1234,6 +1234,7 @@
       .sort((a, b) => (seats[b] - seats[a]) || (nat.f[b] - nat.f[a]));
     const tot = seats.reduce((s, x) => s + x, 0) || 1;
     pactos(F, F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
+    if (!TPROVS) try { titularEscrutinio(ord, seats, F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0), y); } catch (x) { }
     electos(F);
     resultados(y, ord, seats, nat, F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0), !!(F.escanos && Object.keys(F.escanos).length), F);
     $('#d-seats').style.display = ''; $('#d-seats').innerHTML = ord.filter(k => seats[k]).map(k => `<span title="${nomF(FAM[k], y)}: ${seats[k]}" style="flex:${seats[k]};background:${FAM[k].color}"></span>`).join('') +
@@ -1320,6 +1321,22 @@
     const L = Object.keys(P.CM).map(c => [NOMCM[c] || c, P.CM[c] * 100, false]).sort((a, b) => b[1] - a[1]);
     const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
     pintaBarras(`Participación en cada comunidad, con el ${f1(esc * 100)} % escrutado`, P.ES * 100, L, 'Votantes de las mesas ya escrutadas, sobre su censo (residentes en España), según el escrutinio provisional del Ministerio del Interior. Cada comunidad, con los datos de todos sus municipios.');
+  }
+  // titular del recuadro «En directo» con el escrutinio: los dos primeros en escaños y lo que suman PP y Vox (Nacho, 29-11 21:04)
+  function titularEscrutinio(ord, seats, esc, y) {
+    const tot = seats.reduce((s, x) => s + x, 0); if (!tot || !esc) return;
+    let t = document.getElementById('d-titav');
+    if (!t) { t = document.createElement('p'); t.id = 'd-titav'; t.style.cssText = 'font:700 19px/1.25 var(--sans);margin:8px 0 4px;color:var(--ink)'; $('#directo .d-top').after(t); }
+    const ART = { PP: 'el ', PSOE: 'el ' }, nom = k => (ART[FCOD[k]] || '') + nomF(FAM[k], y);
+    const [a, b] = ord.filter(k => seats[k]);
+    const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    const ix = c => FCOD.indexOf(c), dv = ['PP', 'VOX', 'UPN'].reduce((s, c) => s + (ix(c) >= 0 ? seats[ix(c)] : 0), 0);   // como el bloque de pactos: UPN con el PP
+    let s = `Con el ${f1(esc * 100)} % escrutado, ${nom(a)} obtendría ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`;
+    if (b != null) s += ` y ${nom(b)}, ${seats[b]}`;
+    if (tot >= 350) s += `. PP y Vox sumarían ${dv}: ${dv >= 176 ? 'mayoría absoluta' : `a ${176 - dv} de la mayoría absoluta`}`;
+    const L = document.createElement('a'); L.href = 'https://mapaelectoral.es/elecciones/resultados-elecciones-generales-2026/';
+    L.style.cssText = 'color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px';
+    L.textContent = s + ' (resultados provisionales) →'; t.replaceChildren(L); t.hidden = false;
   }
   function titularAvance(es) {
     let t = document.getElementById('d-titav');
