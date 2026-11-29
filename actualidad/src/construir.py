@@ -5642,6 +5642,19 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['mesas-constituidas-elecciones-generales-29n'] = 'Mesas constituidas'
 
+# Sondeos a pie de urna (aprobada por Nacho el 24-11; 29-11: «todo preparado para la de las 20 horas»). Sin cifras de 2026: el
+# sondeo de las 20.00 lo lee el navegador del Worker (/pieurna.json, que no sirve nada antes de las 20.00). Script: sondeos_pie_urna_29n.py.
+PIEZAS += [dict(
+    slug='sondeos-pie-de-urna-elecciones-generales-29n', fecha='2026-11-29', actualizado='2026-11-29 18:32',
+    titulo='Sondeos a pie de urna de las elecciones generales del 29N: lo que dicen a las 20.00 y cuánto fallaron en 2023', serie='29n', figura=0,
+    descripcion='A las 20.00, al cerrar los colegios, las televisiones publican sus sondeos a pie de urna. Aquí, el que se publique, con su medio. En 2023, GAD3 dio a las 20.00 150 escaños al PP y 181 al PP y Vox juntos; sacaron 137 y 170.',
+    compara='Los escaños que dieron los sondeos a pie de urna de GAD3 (Telecinco) y Sigma Dos (RTVE) a las 20.00 del 23 de julio de 2023 frente al resultado oficial, y el sondeo del 29N en cuanto se publica.',
+    limites='El sondeo del 29N es el de un medio, citado con su nombre y su enlace, no una estimación propia. Las cifras de 2023 son las que recogió Infobae a las 20.02 de aquella noche. Los resultados oficiales de 2023 incluyen el voto de los residentes en el extranjero.',
+    calculo='Diferencia entre los escaños de cada sondeo (el extremo de la horquilla más cercano) y los del resultado oficial de 2023. Script: actualidad/src/resumenes/sondeos_pie_urna_29n.py.',
+    fuentes=[('https://www.infobae.com/espana/2023/07/23/caos-en-las-encuestas-a-pie-de-urna-gad3-da-la-mayoria-a-feijoo-y-abascal-pero-sigma-dos-lo-pone-en-duda/', 'Infobae, sondeos a pie de urna de GAD3 y Sigma Dos (23-7-2023)'), INTERIOR],
+    enlaces=[], lugar='España')]
+ANTETITULOS['sondeos-pie-de-urna-elecciones-generales-29n'] = 'Sondeos a pie de urna'
+
 
 PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio del carrusel de la portada
     # 23-11-2026: la de las encuestas de Andorra, delante durante la veda, detrás solo de la pieza nueva de cada día (Nacho: «Sí, primera»)

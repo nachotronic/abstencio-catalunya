@@ -1,0 +1,119 @@
+{
+  "pieza": "sondeos-pie-de-urna-elecciones-generales-29n",
+  "cifras": [
+    {
+      "texto": "2023, GAD3 dio a las 20.00 150 escaños al PP y 181",
+      "cifra": "150",
+      "calculo": "D[\"GAD3\"][\"PP\"][0]"
+    },
+    {
+      "texto": "20.00 150 escaños al PP y 181 al PP y Vox juntos;",
+      "cifra": "181",
+      "calculo": "D[\"G_PPVOX\"]"
+    },
+    {
+      "texto": "PP y Vox juntos; sacaron 137 y 170.",
+      "cifra": "137",
+      "calculo": "D[\"REAL\"][\"PP\"]"
+    },
+    {
+      "texto": "Vox juntos; sacaron 137 y 170.",
+      "cifra": "170",
+      "calculo": "D[\"R_PPVOX\"]"
+    },
+    {
+      "texto": "publicó a las 20.00 daba al PP 150 escaños, al PSOE 112,",
+      "cifra": "150",
+      "calculo": "D[\"GAD3\"][\"PP\"][0]"
+    },
+    {
+      "texto": "al PP 150 escaños, al PSOE 112, a Vox 31 y a Sumar",
+      "cifra": "112",
+      "calculo": "D[\"GAD3\"][\"PSOE\"][0]"
+    },
+    {
+      "texto": "escaños, al PSOE 112, a Vox 31 y a Sumar 27, según",
+      "cifra": "31",
+      "calculo": "D[\"GAD3\"][\"VOX\"][0]"
+    },
+    {
+      "texto": "PSOE 112, a Vox 31 y a Sumar 27, según Infobae: el PP",
+      "cifra": "27",
+      "calculo": "D[\"GAD3\"][\"SUMAR\"][0]"
+    },
+    {
+      "texto": "Infobae: el PP y Vox sumaban 181, más de los 176 de la",
+      "cifra": "181",
+      "calculo": "D[\"G_PPVOX\"]"
+    },
+    {
+      "texto": "para RTVE daba al PP entre 145 y 150 y al PSOE entre",
+      "cifra": "145",
+      "calculo": "D[\"SIGMA\"][\"PP\"][0]"
+    },
+    {
+      "texto": "RTVE daba al PP entre 145 y 150 y al PSOE entre 113",
+      "cifra": "150",
+      "calculo": "D[\"SIGMA\"][\"PP\"][1]"
+    },
+    {
+      "texto": "145 y 150 y al PSOE entre 113 y 118.",
+      "cifra": "113",
+      "calculo": "D[\"SIGMA\"][\"PSOE\"][0]"
+    },
+    {
+      "texto": "150 y al PSOE entre 113 y 118.",
+      "cifra": "118",
+      "calculo": "D[\"SIGMA\"][\"PSOE\"][1]"
+    },
+    {
+      "texto": "resultado oficial fue de 137 escaños para el PP,",
+      "cifra": "137",
+      "calculo": "D[\"REAL\"][\"PP\"]"
+    },
+    {
+      "texto": "de 137 escaños para el PP, 121 para el PSOE, 33 para",
+      "cifra": "121",
+      "calculo": "D[\"REAL\"][\"PSOE\"]"
+    },
+    {
+      "texto": "el PP, 121 para el PSOE, 33 para Vox y 31 para Sumar:",
+      "cifra": "33",
+      "calculo": "D[\"REAL\"][\"VOX\"]"
+    },
+    {
+      "texto": "para el PSOE, 33 para Vox y 31 para Sumar: el PP y",
+      "cifra": "31",
+      "calculo": "D[\"REAL\"][\"SUMAR\"]"
+    },
+    {
+      "texto": "el PP y Vox se quedaron en 170. GAD3 dio al PP 13 escaños",
+      "cifra": "170",
+      "calculo": "D[\"R_PPVOX\"]"
+    },
+    {
+      "texto": "quedaron en 170. GAD3 dio al PP 13 escaños de más; Sigma",
+      "cifra": "13",
+      "calculo": "D[\"G_FALLO_PP\"]"
+    },
+    {
+      "texto": "más; Sigma Dos, al menos 8, y al PSOE, al menos",
+      "cifra": "8",
+      "calculo": "D[\"S_FALLO_PP\"]"
+    },
+    {
+      "texto": "menos 8, y al PSOE, al menos 3 de menos.",
+      "cifra": "3",
+      "calculo": "D[\"S_FALLO_PSOE\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "Vox sumaban 181, más de los 176 de la mayoría absoluta.",
+      "cifra": "176",
+      "motivo": "Mayoría absoluta del Congreso: 176 de 350 escaños (constante)."
+    }
+  ],
+  "permitir_espana": []
+}
