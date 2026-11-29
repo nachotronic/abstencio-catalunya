@@ -1,0 +1,38 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-extremadura",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 45,2 % de los electores residentes",
+      "cifra": "45,2",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Extremadura, y a las 18.00, el 55,8 %. Al final del día,",
+      "cifra": "55,8",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 73,7 %.",
+      "cifra": "73,7",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    },
+    {
+      "texto": "votaba más gente en Cáceres (45,6 %) y menos en Badajoz",
+      "cifra": "45,6",
+      "calculo": "D[\"PROV\"][\"Cáceres\"][\"p23\"]"
+    },
+    {
+      "texto": "(45,6 %) y menos en Badajoz (44,9 %).",
+      "cifra": "44,9",
+      "calculo": "D[\"PROV\"][\"Badajoz\"][\"p23\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

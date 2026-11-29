@@ -1,0 +1,38 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-ceuta-y-melilla",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 25,5 % de los electores residentes",
+      "cifra": "25,5",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Melilla, y a las 18.00, el 35,8 %. Al final del día,",
+      "cifra": "35,8",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 52,9 %.",
+      "cifra": "52,9",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    },
+    {
+      "texto": "votaba más gente en Ceuta (27,4 %) y menos en Melilla",
+      "cifra": "27,4",
+      "calculo": "D[\"PROV\"][\"Ceuta\"][\"p23\"]"
+    },
+    {
+      "texto": "(27,4 %) y menos en Melilla (23,3 %).",
+      "cifra": "23,3",
+      "calculo": "D[\"PROV\"][\"Melilla\"][\"p23\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

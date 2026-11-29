@@ -1,0 +1,38 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-andalucia",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 42,1 % de los electores residentes",
+      "cifra": "42,1",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Andalucía, y a las 18.00, el 53,2 %. Al final del día,",
+      "cifra": "53,2",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 69,0 %.",
+      "cifra": "69,0",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    },
+    {
+      "texto": "votaba más gente en Córdoba (46,1 %) y menos en Cádiz",
+      "cifra": "46,1",
+      "calculo": "D[\"PROV\"][\"Córdoba\"][\"p23\"]"
+    },
+    {
+      "texto": "(46,1 %) y menos en Cádiz (39,3 %).",
+      "cifra": "39,3",
+      "calculo": "D[\"PROV\"][\"Cádiz\"][\"p23\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

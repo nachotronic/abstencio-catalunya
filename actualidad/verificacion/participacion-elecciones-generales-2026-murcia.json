@@ -1,0 +1,28 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-murcia",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 44,2 % de los electores residentes",
+      "cifra": "44,2",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Murcia, y a las 18.00, el 55,1 %. Al final del día,",
+      "cifra": "55,1",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 70,8 %.",
+      "cifra": "70,8",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}

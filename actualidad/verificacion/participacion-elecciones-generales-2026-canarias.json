@@ -1,0 +1,38 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-canarias",
+  "cifras": [
+    {
+      "texto": "julio de 2023 había votado el 28,9 % de los electores residentes",
+      "cifra": "28,9",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "Canarias, y a las 18.00, el 45,4 %. Al final del día,",
+      "cifra": "45,4",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "voto por correo, votó el 63,6 %.",
+      "cifra": "63,6",
+      "calculo": "D[\"H\"][7][\"pf\"]"
+    },
+    {
+      "texto": "en Santa Cruz de Tenerife (29,1 %) y menos en Las Palmas",
+      "cifra": "29,1",
+      "calculo": "D[\"PROV\"][\"Santa Cruz de Tenerife\"][\"p23\"]"
+    },
+    {
+      "texto": "%) y menos en Las Palmas (28,7 %).",
+      "cifra": "28,7",
+      "calculo": "D[\"PROV\"][\"Las Palmas\"][\"p23\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "A las 14.00 de julio de 2023",
+      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+    }
+  ],
+  "permitir_espana": []
+}
