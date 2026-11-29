@@ -2,36 +2,122 @@
   "pieza": "participacion-elecciones-generales-2026-andalucia",
   "cifras": [
     {
-      "texto": "julio de 2023 había votado el 42,1 % de los electores residentes",
+      "texto": "14.00 del 29N había votado el 44,1 % de los electores residentes",
+      "cifra": "44,1",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 2,1 puntos más que a la",
+      "cifra": "2,1",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (42,1 %). En el conjunto de",
       "cifra": "42,1",
       "calculo": "D[\"H\"][7][\"p14\"]"
     },
     {
-      "texto": "Andalucía, y a las 18.00, el 53,2 %. Al final del día,",
-      "cifra": "53,2",
-      "calculo": "D[\"H\"][7][\"p18\"]"
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
     },
     {
-      "texto": "voto por correo, votó el 69,0 %.",
-      "cifra": "69,0",
-      "calculo": "D[\"H\"][7][\"pf\"]"
+      "texto": "14.00 sube frente a 2023 en 6 de 8. Donde más sube",
+      "cifra": "6",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "votaba más gente en Córdoba (46,1 %) y menos en Cádiz",
-      "cifra": "46,1",
-      "calculo": "D[\"PROV\"][\"Córdoba\"][\"p23\"]"
+      "texto": "sube frente a 2023 en 6 de 8. Donde más sube es en",
+      "cifra": "8",
+      "calculo": "len(D[\"PROV\"])"
     },
     {
-      "texto": "(46,1 %) y menos en Cádiz (39,3 %).",
-      "cifra": "39,3",
-      "calculo": "D[\"PROV\"][\"Cádiz\"][\"p23\"]"
+      "texto": "más sube es en Almería (+5,5 puntos), y donde más",
+      "cifra": "5,5",
+      "calculo": "D[\"PROV\"][\"Almería\"][\"d\"]"
+    },
+    {
+      "texto": "donde más baja, en Jaén (−2,1).",
+      "cifra": "2,1",
+      "calculo": "abs(D[\"PROV\"][\"Jaén\"][\"d\"])"
+    },
+    {
+      "texto": "Entre los 52 municipios con más de",
+      "cifra": "52",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "14.00 es en Roquetas de Mar (+7,6 puntos), y donde más",
+      "cifra": "7,6",
+      "calculo": "D[\"MUN20\"][\"Roquetas de Mar\"][\"d\"]"
+    },
+    {
+      "texto": "donde más baja, en Andújar (−1,9).",
+      "cifra": "1,9",
+      "calculo": "abs(D[\"MUN20\"][\"Andújar\"][\"d\"])"
+    },
+    {
+      "texto": "participación a las 14.00, de media +5,4 puntos, el PP sacó en",
+      "cifra": "5,4",
+      "calculo": "D[\"Q\"][4][\"d\"]"
+    },
+    {
+      "texto": "puntos, el PP sacó en 2023 el 38,1 % del voto a candidaturas,",
+      "cifra": "38,1",
+      "calculo": "D[\"Q\"][4][\"PP\"]"
+    },
+    {
+      "texto": "candidaturas, y el PSOE, el 31,9 %. En la quinta parte",
+      "cifra": "31,9",
+      "calculo": "D[\"Q\"][4][\"PSOE\"]"
+    },
+    {
+      "texto": "quinta parte donde más baja (−3,5 puntos de media), el",
+      "cifra": "3,5",
+      "calculo": "abs(D[\"Q\"][0][\"d\"])"
+    },
+    {
+      "texto": "de media), el PP sacó el 33,8 %, y el PSOE, el 39,0",
+      "cifra": "33,8",
+      "calculo": "D[\"Q\"][0][\"PP\"]"
+    },
+    {
+      "texto": "el 33,8 %, y el PSOE, el 39,0 %.",
+      "cifra": "39,0",
+      "calculo": "D[\"Q\"][0][\"PSOE\"]"
+    },
+    {
+      "texto": "participación a las 14.00Los 782 municipios en Andalucía,",
+      "cifra": "782",
+      "calculo": "D[\"NSEC\"]"
     }
   ],
   "externas": [],
   "ignorar": [
     {
-      "texto": "A las 14.00 de julio de 2023",
-      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+      "texto": "52 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Los 782 municipios",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
     }
   ],
   "permitir_espana": []

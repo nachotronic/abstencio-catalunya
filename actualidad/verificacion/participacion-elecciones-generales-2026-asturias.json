@@ -2,26 +2,97 @@
   "pieza": "participacion-elecciones-generales-2026-asturias",
   "cifras": [
     {
-      "texto": "julio de 2023 había votado el 39,0 % de los electores residentes",
+      "texto": "14.00 del 29N había votado el 44,9 % de los electores residentes",
+      "cifra": "44,9",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 5,9 puntos más que a la",
+      "cifra": "5,9",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (39,0 %). En el conjunto de",
       "cifra": "39,0",
       "calculo": "D[\"H\"][7][\"p14\"]"
     },
     {
-      "texto": "Asturias, y a las 18.00, el 54,1 %. Al final del día,",
-      "cifra": "54,1",
-      "calculo": "D[\"H\"][7][\"p18\"]"
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
     },
     {
-      "texto": "voto por correo, votó el 71,1 %.",
-      "cifra": "71,1",
-      "calculo": "D[\"H\"][7][\"pf\"]"
+      "texto": "Entre los 6 municipios con más de",
+      "cifra": "6",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "las 14.00 es en Oviedo (+7,5 puntos), y donde menos",
+      "cifra": "7,5",
+      "calculo": "D[\"MUN20\"][\"Oviedo\"][\"d\"]"
+    },
+    {
+      "texto": "donde menos sube, en Gijón (+4,4).",
+      "cifra": "4,4",
+      "calculo": "D[\"MUN20\"][\"Gijón\"][\"d\"]"
+    },
+    {
+      "texto": "participación a las 14.00, de media +7,7 puntos, el PP sacó en",
+      "cifra": "7,7",
+      "calculo": "D[\"Q\"][4][\"d\"]"
+    },
+    {
+      "texto": "puntos, el PP sacó en 2023 el 41,1 % del voto a candidaturas,",
+      "cifra": "41,1",
+      "calculo": "D[\"Q\"][4][\"PP\"]"
+    },
+    {
+      "texto": "candidaturas, y el PSOE, el 31,3 %. En la quinta parte",
+      "cifra": "31,3",
+      "calculo": "D[\"Q\"][4][\"PSOE\"]"
+    },
+    {
+      "texto": "parte donde menos sube (+3,0 puntos de media), el",
+      "cifra": "3,0",
+      "calculo": "D[\"Q\"][0][\"d\"]"
+    },
+    {
+      "texto": "de media), el PP sacó el 33,0 %, y el PSOE, el 37,6",
+      "cifra": "33,0",
+      "calculo": "D[\"Q\"][0][\"PP\"]"
+    },
+    {
+      "texto": "el 33,0 %, y el PSOE, el 37,6 %.",
+      "cifra": "37,6",
+      "calculo": "D[\"Q\"][0][\"PSOE\"]"
+    },
+    {
+      "texto": "participación a las 14.00Los 77 municipios en Asturias,",
+      "cifra": "77",
+      "calculo": "D[\"NSEC\"]"
     }
   ],
   "externas": [],
   "ignorar": [
     {
-      "texto": "A las 14.00 de julio de 2023",
-      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+      "texto": "los 6 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Los 77 municipios",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
     }
   ],
   "permitir_espana": []

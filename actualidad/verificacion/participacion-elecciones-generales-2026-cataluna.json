@@ -2,36 +2,77 @@
   "pieza": "participacion-elecciones-generales-2026-cataluna",
   "cifras": [
     {
-      "texto": "julio de 2023 había votado el 36,8 % de los electores residentes",
+      "texto": "14.00 del 29N había votado el 45,2 % de los electores residentes",
+      "cifra": "45,2",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 8,5 puntos más que a la",
+      "cifra": "8,5",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (36,8 %). En el conjunto de",
       "cifra": "36,8",
       "calculo": "D[\"H\"][7][\"p14\"]"
     },
     {
-      "texto": "Cataluña, y a las 18.00, el 48,7 %. Al final del día,",
-      "cifra": "48,7",
-      "calculo": "D[\"H\"][7][\"p18\"]"
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
     },
     {
-      "texto": "voto por correo, votó el 65,4 %.",
-      "cifra": "65,4",
-      "calculo": "D[\"H\"][7][\"pf\"]"
+      "texto": "14.00 sube frente a 2023 en 4 de 4. Donde más sube",
+      "cifra": "4",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "votaba más gente en Tarragona (37,6 %) y menos en Girona",
-      "cifra": "37,6",
-      "calculo": "D[\"PROV\"][\"Tarragona\"][\"p23\"]"
+      "texto": "sube frente a 2023 en 4 de 4. Donde más sube es en",
+      "cifra": "4",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "(37,6 %) y menos en Girona (34,7 %).",
-      "cifra": "34,7",
-      "calculo": "D[\"PROV\"][\"Girona\"][\"p23\"]"
+      "texto": "Donde más sube es en Girona (+8,8 puntos), y donde menos",
+      "cifra": "8,8",
+      "calculo": "D[\"PROV\"][\"Girona\"][\"d\"]"
+    },
+    {
+      "texto": "donde menos sube, en Lleida (+7,2).",
+      "cifra": "7,2",
+      "calculo": "D[\"PROV\"][\"Lleida\"][\"d\"]"
+    },
+    {
+      "texto": "Entre los 51 municipios con más de",
+      "cifra": "51",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "14.00 es en Sant Joan Despí (+12,4 puntos), y donde menos",
+      "cifra": "12,4",
+      "calculo": "D[\"MUN20\"][\"Sant Joan Despí\"][\"d\"]"
+    },
+    {
+      "texto": "en Cornellà de Llobregat (+4,8).",
+      "cifra": "4,8",
+      "calculo": "D[\"MUN20\"][\"Cornellà de Llobregat\"][\"d\"]"
     }
   ],
   "externas": [],
   "ignorar": [
     {
-      "texto": "A las 14.00 de julio de 2023",
-      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+      "texto": "51 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
     }
   ],
   "permitir_espana": []

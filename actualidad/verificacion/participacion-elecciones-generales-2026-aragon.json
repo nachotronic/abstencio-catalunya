@@ -2,36 +2,77 @@
   "pieza": "participacion-elecciones-generales-2026-aragon",
   "cifras": [
     {
-      "texto": "julio de 2023 había votado el 42,1 % de los electores residentes",
+      "texto": "14.00 del 29N había votado el 49,3 % de los electores residentes",
+      "cifra": "49,3",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 7,2 puntos más que a la",
+      "cifra": "7,2",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (42,1 %). En el conjunto de",
       "cifra": "42,1",
       "calculo": "D[\"H\"][7][\"p14\"]"
     },
     {
-      "texto": "Aragón, y a las 18.00, el 52,6 %. Al final del día,",
-      "cifra": "52,6",
-      "calculo": "D[\"H\"][7][\"p18\"]"
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
     },
     {
-      "texto": "voto por correo, votó el 73,0 %.",
-      "cifra": "73,0",
-      "calculo": "D[\"H\"][7][\"pf\"]"
+      "texto": "14.00 sube frente a 2023 en 3 de 3. Donde más sube",
+      "cifra": "3",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "votaba más gente en Zaragoza (42,3 %) y menos en Huesca",
-      "cifra": "42,3",
-      "calculo": "D[\"PROV\"][\"Zaragoza\"][\"p23\"]"
+      "texto": "sube frente a 2023 en 3 de 3. Donde más sube es en",
+      "cifra": "3",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "(42,3 %) y menos en Huesca (41,3 %).",
-      "cifra": "41,3",
-      "calculo": "D[\"PROV\"][\"Huesca\"][\"p23\"]"
+      "texto": "más sube es en Zaragoza (+7,7 puntos), y donde menos",
+      "cifra": "7,7",
+      "calculo": "D[\"PROV\"][\"Zaragoza\"][\"d\"]"
+    },
+    {
+      "texto": "donde menos sube, en Huesca (+5,6).",
+      "cifra": "5,6",
+      "calculo": "D[\"PROV\"][\"Huesca\"][\"d\"]"
+    },
+    {
+      "texto": "Entre los 3 municipios con más de",
+      "cifra": "3",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "las 14.00 es en Zaragoza (+8,5 puntos), y donde menos",
+      "cifra": "8,5",
+      "calculo": "D[\"MUN20\"][\"Zaragoza\"][\"d\"]"
+    },
+    {
+      "texto": "donde menos sube, en Huesca (+6,6).",
+      "cifra": "6,6",
+      "calculo": "D[\"MUN20\"][\"Huesca\"][\"d\"]"
     }
   ],
   "externas": [],
   "ignorar": [
     {
-      "texto": "A las 14.00 de julio de 2023",
-      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+      "texto": "los 3 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
     }
   ],
   "permitir_espana": []

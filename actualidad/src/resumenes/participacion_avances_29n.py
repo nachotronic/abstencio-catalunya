@@ -32,7 +32,9 @@ DATOS26 = RAIZ / 'actualidad/src/resumenes/datos/avances_29n.json'
 WORKER = json.load(open(RAIZ / 'generales-2026/data/meta.json'))['directo']['url']
 
 if '--capturar' in sys.argv:
-    with urllib.request.urlopen(WORKER, timeout=60) as r:
+    def abre(u):   # Cloudflare responde 403 al User-Agent por defecto de urllib
+        return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'curl/8'}), timeout=60)
+    with abre(WORKER) as r:
         w = json.load(r)
     av = w.get('avances') or {}
     assert av.get('es') and av['es'][0] is not None, 'Interior aún no ha dado el primer avance'
@@ -49,7 +51,7 @@ if '--capturar' in sys.argv:
     filas = []
     for pp in sorted(av['pr']):
         try:
-            with urllib.request.urlopen(WORKER.replace('resultados.json', f'secciones/{pp}.json'), timeout=60) as r:
+            with abre(WORKER.replace('resultados.json', f'secciones/{pp}.json')) as r:
                 sc = json.load(r).get('av') or {}
         except Exception as e:   # noqa: BLE001
             print('sin secciones', pp, e); continue
@@ -216,7 +218,7 @@ def apiladas(filas, etiqueta, W=440, ml=150, alto=30):
 COLP = {'PP': 'var(--pp)', 'PSOE': 'var(--psoe)', 'VOX': 'var(--vox)', 'SUMAR': 'var(--sumar)', 'OTROS': GRIS}
 NOMPART = {'PP': 'PP', 'PSOE': 'PSOE', 'VOX': 'Vox', 'SUMAR': 'Sumar', 'OTROS': 'Otros'}
 if A26:
-    _qn = ['Donde más baja', 'Baja algo más', 'En medio', 'Sube algo más', 'Donde más sube']
+    _qn = ['Donde más baja' if Q[0]['d'] < -0.05 else 'Donde menos sube', 'Segundo grupo', 'En medio', 'Cuarto grupo', 'Donde más sube']
     _qn = [f'{nm} ({s1(t["d"])})' for nm, t in zip(_qn, Q)]
     g_voto = figura('Lo que votaron en 2023 los municipios donde sube y donde baja la participación a las 14.00',
                     'Municipios ordenados por el cambio de su participación a las 14.00 frente a 2023 y repartidos en cinco grupos con el mismo número de electores del 29N. '
@@ -284,10 +286,13 @@ cuerpo = c26 + BUSCADOR + f'''{g_nac}
 '''
 if A26:
     _top = PV.iloc[::-1].head(5); _bot = PV.head(5)
-    cuerpo += f'''<p data-tipo="dato">A las 14.00, la participación es más alta que en 2023 en {SUBEN} de las 52 provincias. Más sube en {", ".join(f"{r.nombre} ({s1(r.d)})" for _, r in _top.iterrows())}; más baja en {", ".join(f"{r.nombre} ({s1(r.d)})" for _, r in _bot.iterrows())}.</p>
+    _neg = PV[PV.d < 0].head(5)
+    _lista = lambda df: ", ".join(f"{r.nombre} ({s1(r.d)})" for _, r in df.iloc[:-1].iterrows()) + (" y " if len(df) > 1 else "") + f"{df.iloc[-1].nombre} ({s1(df.iloc[-1].d)})"
+    _frase_bajan = (f"baja en {_lista(_neg)}" if len(_neg) else f"donde menos sube es en {_lista(_bot)}")
+    cuerpo += f'''<p data-tipo="dato">A las 14.00, la participación es más alta que en 2023 en {SUBEN} de las 52 provincias. Donde más sube es en {_lista(_top)}; {_frase_bajan}.</p>
 {g_prov}
 <h2>Qué votaron esos sitios</h2>
-<p data-tipo="patron">En la quinta parte de los electores que viven en los municipios donde más sube la participación a las 14.00, de media {s1(ARRIBA['d'])} puntos, el PP y Vox sumaron en 2023 el {p(ARRIBA['PP'] + ARRIBA['VOX'])} % del voto a candidaturas, y el PSOE y Sumar, el {p(ARRIBA['PSOE'] + ARRIBA['SUMAR'])} %. En el quinto donde más baja ({s1(ABAJO['d'])} puntos), el PP y Vox sumaron el {p(ABAJO['PP'] + ABAJO['VOX'])} %, y el PSOE y Sumar, el {p(ABAJO['PSOE'] + ABAJO['SUMAR'])} %.</p>
+<p data-tipo="patron">En la quinta parte de los electores que viven en los municipios donde más sube la participación a las 14.00, de media {s1(ARRIBA['d'])} puntos, el PP y Vox sumaron en 2023 el {p(ARRIBA['PP'] + ARRIBA['VOX'])} % del voto a candidaturas, y el PSOE y Sumar, el {p(ARRIBA['PSOE'] + ARRIBA['SUMAR'])} %. En el quinto donde {'más baja' if ABAJO['d'] < -0.05 else 'menos sube'} ({s1(ABAJO['d'])} puntos de media), el PP y Vox sumaron el {p(ABAJO['PP'] + ABAJO['VOX'])} %, y el PSOE y Sumar, el {p(ABAJO['PSOE'] + ABAJO['SUMAR'])} %.</p>
 {g_voto}
 '''
 else:

@@ -2,26 +2,32 @@
   "pieza": "participacion-elecciones-generales-2026-la-rioja",
   "cifras": [
     {
-      "texto": "julio de 2023 había votado el 45,8 % de los electores residentes",
+      "texto": "14.00 del 29N había votado el 50,8 % de los electores residentes",
+      "cifra": "50,8",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 5,0 puntos más que a la",
+      "cifra": "5,0",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (45,8 %). En el conjunto de",
       "cifra": "45,8",
       "calculo": "D[\"H\"][7][\"p14\"]"
     },
     {
-      "texto": "Rioja, y a las 18.00, el 57,1 %. Al final del día,",
-      "cifra": "57,1",
-      "calculo": "D[\"H\"][7][\"p18\"]"
-    },
-    {
-      "texto": "voto por correo, votó el 74,9 %.",
-      "cifra": "74,9",
-      "calculo": "D[\"H\"][7][\"pf\"]"
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
     }
   ],
   "externas": [],
   "ignorar": [
     {
-      "texto": "A las 14.00 de julio de 2023",
-      "motivo": "Hora: las 14.00 (el patrón de fechas se come «00 de julio»)."
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
     }
   ],
   "permitir_espana": []
