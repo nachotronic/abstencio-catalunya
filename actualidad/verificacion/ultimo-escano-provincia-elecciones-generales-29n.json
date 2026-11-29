@@ -1,0 +1,92 @@
+{
+  "pieza": "ultimo-escano-provincia-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Girona: al PP le faltaron 285 votos para quitárselo",
+      "cifra": "285",
+      "calculo": "D[\"F\"][0][\"need\"]"
+    },
+    {
+      "texto": "generales de julio de 2023, 2 últimos escaños se decidieron",
+      "cifra": "2",
+      "calculo": "D[\"MIL\"]"
+    },
+    {
+      "texto": "Girona, al PP le faltaron 285 para quitárselo a Junts,",
+      "cifra": "285",
+      "calculo": "D[\"F\"][0][\"need\"]"
+    },
+    {
+      "texto": "a Junts, y en Cantabria, 404 para quitárselo a Vox.",
+      "cifra": "404",
+      "calculo": "D[\"F\"][1][\"need\"]"
+    },
+    {
+      "texto": "para quitárselo a Vox. En 34 de las 52 provincias,",
+      "cifra": "34",
+      "calculo": "D[\"DIEZ\"]"
+    },
+    {
+      "texto": "de Girona se decidió por 285 votosVotos que le faltaron",
+      "cifra": "285",
+      "calculo": "D[\"F\"][0][\"need\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "candidaturas que pasan del 3 % del voto válido. El",
+      "cifra": "3",
+      "motivo": "barrera legal del 3 % (LOREG, art. 163)"
+    },
+    {
+      "texto": "más, se lo queda. Aquí, las 52 circunscripciones, de",
+      "cifra": "52",
+      "motivo": "número de circunscripciones"
+    },
+    {
+      "texto": "se decidieron por menos de 1.000 votos: en Girona, al",
+      "cifra": "1.000",
+      "motivo": "umbral del recuento, no un dato"
+    },
+    {
+      "texto": "quitárselo a Vox. En 34 de las 52 provincias, el último",
+      "cifra": "52",
+      "motivo": "número de circunscripciones"
+    },
+    {
+      "texto": "escaño se decidió por menos de 10.000 votos. Lo contamos,",
+      "cifra": "10.000",
+      "motivo": "umbral del recuento, no un dato"
+    },
+    {
+      "texto": "candidatura se dividen entre 1, 2, 3… y los escaños",
+      "cifra": "1",
+      "motivo": "explicación del método de reparto o fecha/hora, no un dato"
+    },
+    {
+      "texto": "candidatura se dividen entre 1, 2, 3… y los escaños van",
+      "cifra": "2",
+      "motivo": "explicación del método de reparto o fecha/hora, no un dato"
+    },
+    {
+      "texto": "candidatura se dividen entre 1, 2, 3… y los escaños van a",
+      "cifra": "3",
+      "motivo": "barrera legal del 3 % (LOREG, art. 163)"
+    },
+    {
+      "texto": "supere, y si aún no llega al 3 %, cuántos le faltan",
+      "cifra": "3",
+      "motivo": "barrera legal del 3 % (LOREG, art. 163)"
+    },
+    {
+      "texto": "el último escaño, en las diez provincias más ajustadas",
+      "cifra": "diez",
+      "motivo": "explicación del método de reparto o fecha/hora, no un dato"
+    }
+  ],
+  "permitir_espana": []
+}

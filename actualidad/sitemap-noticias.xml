@@ -200,4 +200,12 @@
       <news:title>Sondeos a pie de urna de las elecciones generales del 29N: lo que dicen a las 20.00 y cuánto fallaron en 2023</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/ultimo-escano-provincia-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>El último escaño de cada provincia en las elecciones generales del 29N: cuántos votos faltan para que cambie de manos, en directo</news:title>
+    </news:news>
+  </url>
 </urlset>

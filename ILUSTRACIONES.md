@@ -20,7 +20,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (164)
+## Pendientes (165)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
@@ -46,6 +46,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 | 2026-11-29 | [`participacion-elecciones-generales-2026-ceuta-y-melilla`](https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-ceuta-y-melilla/) | Participación en Ceuta y Melilla en las elecciones generales 2026: a las 14.00 y a las 18.00 | primer gráfico de la pieza |
 | 2026-11-29 | [`mesas-constituidas-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/mesas-constituidas-elecciones-generales-29n/) | Mesas electorales del 29N: constituidas las 61.033, 719 más que en 2023 | primer gráfico de la pieza |
 | 2026-11-29 | [`sondeos-pie-de-urna-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/sondeos-pie-de-urna-elecciones-generales-29n/) | Sondeos a pie de urna de las elecciones generales del 29N: lo que dicen a las 20.00 y cuánto fallaron en 2023 | primer gráfico de la pieza |
+| 2026-11-29 | [`ultimo-escano-provincia-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/ultimo-escano-provincia-elecciones-generales-29n/) | El último escaño de cada provincia en las elecciones generales del 29N: cuántos votos faltan para que cambie de manos, en directo | primer gráfico de la pieza |
 | 2026-11-28 | [`real-madrid-alaves-chamartin-vitoria-29n`](https://mapaelectoral.es/actualidad/real-madrid-alaves-chamartin-vitoria-29n/) | Real Madrid-Alavés: en Vitoria, el PSOE ganó en 128 de las 166 secciones, pero en Mendizorrotza, el barrio del estadio del Alavés, el PP sacó el 46,5 % | primer gráfico de la pieza |
 | 2026-11-28 | [`vispera-29n-la-semana-en-el-mapa`](https://mapaelectoral.es/actualidad/vispera-29n-la-semana-en-el-mapa/) | La víspera del 29N: pueden votar 38.728.356 personas y 37 de los 350 escaños de 2023 cambiaban de manos con menos de un 10 % de votos | primer gráfico de la pieza |
 | 2026-11-27 | [`verificacion-debate-a-cuatro-datos-29n`](https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/) | El debate a cuatro, comprobado con datos: de cinco frases de Sánchez, Feijóo, Abascal y Colau, solo una es exacta | primer gráfico de la pieza |
