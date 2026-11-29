@@ -1235,7 +1235,11 @@
     const v = Math.round(es[k] * 10) / 10, r = Math.round(AV23_ES[k] * 10) / 10, d = Math.round((es[k] - AV23_ES[k]) * 10) / 10;   // la diferencia, con los datos sin redondear (45,74 − 40,48 = 5,3)
     const cmp = d === 0 ? `lo mismo que en 2023 a la misma hora`
       : `${f1(Math.abs(d))} ${Math.abs(d) === 1 ? 'punto' : 'puntos'} ${d > 0 ? 'más' : 'menos'} que en 2023 a la misma hora (${f1(r)} %)`;
-    t.textContent = `${TPROVS ? 'En toda España, a' : 'A'} las ${HORA_AV[k]} ha votado el ${f1(v)} % del censo, ${cmp}`;
+    // el titular enlaza a la pieza de participación, con el dato de cada municipio (Nacho, 29-11 16:28)
+    const a = document.createElement('a'); a.href = 'https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026/';
+    a.style.cssText = 'color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px';
+    a.textContent = `${TPROVS ? 'En toda España, a' : 'A'} las ${HORA_AV[k]} ha votado el ${f1(v)} % del censo, ${cmp} →`;
+    t.replaceChildren(a);
     t.hidden = false;
   }
   // «· Escrutado X» del recuadro del directo: oculto mientras solo hay avances (antes de las 21:00), visible con el escrutinio
