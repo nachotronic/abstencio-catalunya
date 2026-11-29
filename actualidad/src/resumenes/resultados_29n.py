@@ -33,7 +33,7 @@ MISMO = [('FA', re.compile(r'FRENTE AMPLIO|FRONT AMPLI|FRONTE AMPLA|FRONTE ZABAL
 OTRAS = {'VOX': 'VOX', 'PODEMOS': 'PODEMOS', 'ERC': 'ERC', 'JXCAT': 'JUNTS', 'JXCAT - JUNTS': 'JUNTS', 'EAJ-PNV': 'PNV',
          'EH BILDU': 'BILDU', 'B.N.G.': 'BNG', 'BNG': 'BNG', 'ADELANTE ANDALUCÍA': 'AA', 'SALF': 'SALF', 'TERUEL EXISTE': 'TE',
          'SY': 'SY', 'GBAI': 'GBAI', 'PACMA': 'PACMA', 'FO': 'FO', 'CCA': 'CC', 'CC': 'CC', 'NC-BC': 'NC', 'UPL': 'UPL', 'XAV': 'XAV',
-         'CUP-PR': 'CUP', 'PRC': 'PRC', 'D21': 'D21', 'ALHORA': 'ALHORA'}
+         'CUP-PR': 'CUP', 'PRC': 'PRC', 'CCA-1ºCAN': 'CC', '1.ºCAN-CCA': 'CC', 'CCA': 'CC', 'NC-BC': 'NC', 'FRENTE OBRERO': 'FO', 'F.I.A.': 'FIA', 'PCTE/ELAK': 'PCTE', 'ELAK/PCTE': 'PCTE', 'D21': 'D21', 'ALHORA': 'ALHORA'}
 
 
 def familia(s):
@@ -149,3 +149,52 @@ def reparto(c, bl, el):
         if riv is None or need < riv[1]:
             riv = (s, need)
     return V, e, ult, riv
+
+
+# ------------------------------------------------------------------ derivados comunes (los dos años sin voto exterior)
+COLS = ['censo', 'votantes', 'blancos', 'nulos', 'candidaturas', 'validos']
+T26 = M26[COLS + P26].sum()
+T23 = M23[COLS + P23 + (['PP_NAV'] if 'PP_NAV' in M23 else [])].sum()
+PR26 = M26.groupby(M26.index.str[:2])[COLS + P26].sum()
+PR23 = M23.groupby(M23.index.str[:2])[COLS + P23 + ['PP_NAV']].sum()
+CC26 = PR26.groupby(PR26.index.map(PROV_CCAA)).sum()
+CC23 = PR23.groupby(PR23.index.map(PROV_CCAA)).sum()
+C23 = [c for c in GANAN23 if c not in ('PP', 'UPN')] + ['PP_NAV']   # listas de 2023 que pueden ganar (PP de Navarra con UPN)
+COMP23 = {'PP': 'PP_NAV', 'PSOE': 'PSOE', 'VOX': 'VOX', 'FA': 'SUMAR', 'ERC': 'ERC', 'JUNTS': 'JUNTS', 'PNV': 'PNV', 'BILDU': 'BILDU',
+          'BNG': 'BNG', 'CC': 'CC', 'TE': 'TE', 'SY': 'SY', 'UPL': 'UPL', 'XAV': 'XAV', 'CUP': 'CUP', 'NC': 'NC', 'FO': 'FO', 'AA': 'AA'}
+
+
+def ganadores(df26, df23):
+    g26, s26, m26 = ganador(df26, [k for k in P26 if k in df26])
+    g23, s23, m23 = ganador(df23, [k for k in C23 if k in df23])
+    return g26, g23.replace({'PP_NAV': 'PP', 'SUMAR': 'FA'}), s26, m26   # Sumar 2023 y Frente Amplio 2026, el mismo espacio
+
+
+CAPITALES = ['01059', '02003', '03014', '04013', '05019', '06015', '07040', '08019', '09059', '10037', '11012', '12040', '13034', '14021',
+             '15030', '16078', '17079', '18087', '19130', '20069', '21041', '22125', '23050', '24089', '25120', '26089', '27028', '28079',
+             '29067', '30030', '31201', '32054', '33044', '34120', '35016', '36038', '37274', '38038', '39075', '40194', '41091', '42173',
+             '43148', '44216', '45168', '46250', '47186', '48020', '49275', '50297', '51001', '52001']
+
+
+def historico_participacion():
+    """Participación en las generales desde 1977 sobre el censo de residentes en España (sin voto exterior): 1977-2000 de
+    municipios_historico.csv (Interior por municipio); 2004-2023, de los ficheros por mesa; 2026, del escrutinio."""
+    h = pd.read_csv(RAIZ / 'generales-2026/descargas/municipios_historico.csv', dtype={'mun_code': str})
+    out = {}
+    for y in sorted({c[:7] for c in h.columns if c.endswith('_censo') and c[:2] in ('19', '20')}):
+        if y < '2004':
+            out[y] = (float(h[y + '_censo'].sum()), float(h[y + '_votantes'].sum()))
+    g = _r0.groupby('eleccion')[['censo', 'votantes']].sum()
+    for y, f in g.iterrows():
+        out[y] = (float(f.censo), float(f.votantes))
+    out['2026_11'] = (float(T26.censo), float(T26.votantes))
+    return out
+
+
+_r0 = pd.read_csv(RAIZ / 'generales-2026/descargas/resultados_secciones_largo.csv', dtype={'tract_code': str, 'mun_code': str},
+                  usecols=['eleccion', 'censo', 'votantes', 'blancos', 'nulos', 'candidaturas'], low_memory=False)
+_r0 = _r0[_r0.eleccion.str[:2].isin(['20'])]
+HIST_BN = _r0.groupby('eleccion')[['blancos', 'nulos', 'candidaturas', 'votantes']].sum()
+ANIO = {'1977_06': 'jun. 1977', '1979_03': '1979', '1982_10': '1982', '1986_06': '1986', '1989_10': '1989', '1993_06': '1993', '1996_03': '1996',
+        '2000_03': '2000', '2004_03': '2004', '2008_03': '2008', '2011_11': '2011', '2015_12': '2015', '2016_06': '2016', '2019_04': 'abr. 2019',
+        '2019_11': 'nov. 2019', '2023_07': '2023', '2026_11': '2026'}

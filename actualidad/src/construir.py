@@ -5668,6 +5668,22 @@ PIEZAS += [dict(
     fuentes=[INTERIOR], enlaces=[], lugar='España')]
 ANTETITULOS['ultimo-escano-provincia-elecciones-generales-29n'] = 'El último escaño'
 
+# Reportajes de datos del 29N (Nacho, 29-11-2026 21.27: «Todas. Las haces con mucha amplitud, como reportajes, buscando citas, enlazando,
+# textos largos y con densidad»). Datos del escrutinio provisional de Interior (copia del Worker al terminar), en
+# actualidad/src/resumenes/datos/worker_29n_final.json; comunes en resultados_29n.py y el mapa municipal en mapa29n.py.
+_REP29 = json.load(open(os.path.join(SRC, 'resumenes', 'datos', 'reportajes_29n.json'), encoding='utf-8'))   # PROVISIONAL: se fijan como texto antes de publicar
+PIEZAS += [dict(
+    slug='participacion-final-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['participacion-final-elecciones-generales-29n'][0], descripcion=_REP29['participacion-final-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='La participación del 29N en España, cada comunidad, provincia y municipio, frente a las generales de julio de 2023 y a las 16 generales desde 1977; el voto en blanco y nulo desde 2004; la participación y el voto por tamaño de municipio, y la relación entre la subida de la participación y el cambio de voto de cada partido.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general; la serie histórica tampoco lo incluye. En los municipios pequeños, pocos votantes mueven mucho el porcentaje: las listas de municipios solo incluyen los de más de 1.000 electores. La relación entre participación y voto es entre territorios, no entre personas (falacia ecológica).',
+    calculo='Participación: votantes (votos a candidaturas, en blanco y nulos) sobre el censo de residentes en España de cada municipio, sumados. 1977-2000, ficheros por municipio de Interior; 2004-2023, ficheros por mesa (vía pollspaindata). Porcentajes de partidos sobre votos válidos. Correlación de Pearson ponderada por censo. Script: actualidad/src/resumenes/participacion_final_29n.py.',
+    fuentes=[INTERIOR, ('https://www.ine.es/dynt3/inebase/index.htm?padre=525', 'INE, padrón municipal: cifras oficiales de población a 1 de enero de 2023'),
+             ('https://www.equaltimes.org/spip.php?action=converser&redirect=19582&var_lang=es', 'Equal Times, Los barrios pobres cada vez votan menos… y a nadie le importa (26-4-2019)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['participacion-final-elecciones-generales-29n'] = 'Participación final'
+
 
 PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio del carrusel de la portada
     # 23-11-2026: la de las encuestas de Andorra, delante durante la veda, detrás solo de la pieza nueva de cada día (Nacho: «Sí, primera»)
