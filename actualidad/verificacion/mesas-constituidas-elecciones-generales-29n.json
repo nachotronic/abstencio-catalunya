@@ -2,17 +2,12 @@
   "pieza": "mesas-constituidas-elecciones-generales-29n",
   "cifras": [
     {
-      "texto": "electorales del 29N: constituidas 61.031 de 61.033, 719 más que",
-      "cifra": "61.031",
-      "calculo": "D['CONST']"
-    },
-    {
-      "texto": "29N: constituidas 61.031 de 61.033, 719 más que en 2023",
+      "texto": "del 29N: constituidas las 61.033, 719 más que",
       "cifra": "61.033",
       "calculo": "D['TOTAL']"
     },
     {
-      "texto": "constituidas 61.031 de 61.033, 719 más que en 2023",
+      "texto": "constituidas las 61.033, 719 más que en 2023",
       "cifra": "719",
       "calculo": "D['MAS']"
     },
@@ -92,7 +87,20 @@
       "calculo": "D['TOTAL']"
     }
   ],
-  "externas": [],
+  "externas": [
+    {
+      "texto": "A las 10.50, el avance de Interior ya daba constituidas las 61.033 mesas",
+      "cifra": "61.033",
+      "fuente": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+      "nota": "avances.mesas del Worker (Interior): total 61033, constituidas 61033, suspendidas 0, comprobado en vivo a las 10.50 y a las 11.19"
+    },
+    {
+      "texto": "A las 10.50, el avance de Interior ya daba constituidas",
+      "cifra": "10.50",
+      "fuente": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+      "nota": "hora de la comprobación del editor"
+    }
+  ],
   "ignorar": [
     {
       "texto": "los pasos en su artículo 80. El presidente, los",
