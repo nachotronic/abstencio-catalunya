@@ -37,7 +37,23 @@
       if (/^EH ?BILDU/.test(a)) return { k: 'BILDU', n: 'EH Bildu', col: (FAM.BILDU || {}).color || '#999' };   // con «EH BILDU-ERC» de Navarra
       return MISMO[f] && MISMO[f].test(a) ? { k: f, n: FAM[f].nombre, col: FAM[f].color } : { k: 's:' + (NOMBRE[a] || a), n: NOMBRE[a] || s, col: (FAM[f] || {}).color || '#999' }; };
     const nombre = (META.directo && META.directo.nombre) || '29N';
-    const tick = () => fetch(url + (url.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' })
+    // Plan B del 29N: hay redes que bloquean el Worker (workers.dev, de Cloudflare) durante el fútbol. Si no responde en 3 s,
+    // se lee la copia que el workflow «Directo 29N: copia en mapaelectoral.es» deja cada 2 minutos en GitHub Pages, y se
+    // sigue con la copia 10 vueltas antes de volver a probar el Worker.
+    const ESPEJO = 'https://mapaelectoral.es/generales-2026/data/directo/';
+    let ESPN = 0;
+    async function pideDirecto(url) {
+      const q = u => u + (u.includes('?') ? '&' : '?') + 't=' + Date.now();
+      if (!/\.workers\.dev\//.test(url)) return fetch(q(url), { cache: 'no-store' });
+      if (ESPN <= 0) {
+        const c = new AbortController(), to = setTimeout(() => c.abort(), 3000);
+        try { const r = await fetch(q(url), { cache: 'no-store', signal: c.signal }); clearTimeout(to); if (r.ok || r.status === 404) return r; } catch (e) { clearTimeout(to); }
+        ESPN = 10;
+      }
+      ESPN--;
+      return fetch(q(ESPEJO + (/\/pieurna\.json/.test(url) ? 'pieurna.json' : 'resultados.json')), { cache: 'no-store' });
+    }
+    const tick = () => pideDirecto(url)
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(F => pinta(F, grupo, nombre))
       .catch(() => { const e = caja.querySelector('.d-estado'); if (e) e.textContent = 'Sin conexión con los resultados, reintentando…'; });

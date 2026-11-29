@@ -27,7 +27,23 @@
     // Como familia() de partidos.py y famDe() de app.js: siglas tal cual y sin puntos.
     const famDe = s => { const a = (s || '').toUpperCase().trim(); for (const x of [a, a.replace(/\./g, '')]) for (const [c, r] of REG) if (r.test(x)) return c; return 'OTROS'; };
     const nombre = META.directo.nombre || '29N';
-    const tick = () => fetch(url + (url.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' })
+    // Plan B del 29N: hay redes que bloquean el Worker (workers.dev, de Cloudflare) durante el fútbol. Si no responde en 3 s,
+    // se lee la copia que el workflow «Directo 29N: copia en mapaelectoral.es» deja cada 2 minutos en GitHub Pages, y se
+    // sigue con la copia 10 vueltas antes de volver a probar el Worker.
+    const ESPEJO = 'https://mapaelectoral.es/generales-2026/data/directo/';
+    let ESPN = 0;
+    async function pideDirecto(url) {
+      const q = u => u + (u.includes('?') ? '&' : '?') + 't=' + Date.now();
+      if (!/\.workers\.dev\//.test(url)) return fetch(q(url), { cache: 'no-store' });
+      if (ESPN <= 0) {
+        const c = new AbortController(), to = setTimeout(() => c.abort(), 3000);
+        try { const r = await fetch(q(url), { cache: 'no-store', signal: c.signal }); clearTimeout(to); if (r.ok || r.status === 404) return r; } catch (e) { clearTimeout(to); }
+        ESPN = 10;
+      }
+      ESPN--;
+      return fetch(q(ESPEJO + (/\/pieurna\.json/.test(url) ? 'pieurna.json' : 'resultados.json')), { cache: 'no-store' });
+    }
+    const tick = () => pideDirecto(url)
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(F => pinta(F, famDe, FAM, nombre))
       .catch(() => { const e = caja.querySelector('.d-estado'); if (e) e.textContent = 'Sin conexión con los resultados, reintentando…'; });

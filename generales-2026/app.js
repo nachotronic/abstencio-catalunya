@@ -774,12 +774,28 @@
   const REG = (META.reglas || []).map(([c, p]) => [c, new RegExp(p)]);
   // Como familia() de partidos.py: se prueba con las siglas tal cual y sin puntos (U.P.N. es UPN, con el PP).
   const famDe = s => { const a = (s || '').toUpperCase().trim(); for (const x of [a, a.replace(/\./g, '')]) for (const [c, r] of REG) if (r.test(x)) return c; return 'OTROS'; };
+  // Plan B del 29N: hay redes que bloquean el Worker (workers.dev, de Cloudflare) durante el fútbol. Si no responde en 3 s,
+  // se lee la copia que el workflow «Directo 29N: copia en mapaelectoral.es» deja cada 2 minutos en GitHub Pages, y se
+  // sigue con la copia 10 vueltas antes de volver a probar el Worker.
+  const ESPEJO = 'https://mapaelectoral.es/generales-2026/data/directo/';
+  let ESPN = 0;
+  async function pideDirecto(url) {
+    const q = u => u + (u.includes('?') ? '&' : '?') + 't=' + Date.now();
+    if (!/\.workers\.dev\//.test(url)) return fetch(q(url), { cache: 'no-store' });
+    if (ESPN <= 0) {
+      const c = new AbortController(), to = setTimeout(() => c.abort(), 3000);
+      try { const r = await fetch(q(url), { cache: 'no-store', signal: c.signal }); clearTimeout(to); if (r.ok || r.status === 404) return r; } catch (e) { clearTimeout(to); }
+      ESPN = 10;
+    }
+    ESPN--;
+    return fetch(q(ESPEJO + (/\/pieurna\.json/.test(url) ? 'pieurna.json' : 'resultados.json')), { cache: 'no-store' });
+  }
   if (DIRURL) directo(DIRURL);
   async function directo(url) {
     let first = true;
     const tick = async () => {
       try {
-        const r = await fetch(url + (url.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' });
+        const r = await pideDirecto(url);
         if (!r.ok) throw new Error(r.status);
         aplica(await r.json(), first); first = false;
       } catch (e) { $('#d-estado').textContent = 'sin conexión con los resultados, reintentando…'; }
@@ -793,7 +809,7 @@
   const PUURL = new URLSearchParams(location.search).get('pieurna') || (DIRURL && /\/resultados\.json(\?|$)/.test(DIRURL) ? DIRURL.replace(/\/resultados\.json.*$/, '/pieurna.json') : null);
   if (PUURL) {
     const pu = async () => {
-      try { const r = await fetch(PUURL + (PUURL.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' }); pieUrna(r.ok ? await r.json() : null); } catch (e) { /* sin red: se queda como está */ }
+      try { const r = await pideDirecto(PUURL); pieUrna(r.ok ? await r.json() : null); } catch (e) { /* sin red: se queda como está */ }
     };
     pu(); setInterval(pu, 60000);
   }

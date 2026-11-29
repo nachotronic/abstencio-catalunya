@@ -1,0 +1,55 @@
+# Plan B del directo del 29N (Nacho, 29-11 tarde): en algunas redes (wifi de casa durante el fútbol, por los bloqueos de
+# LaLiga a Cloudflare) no carga generales-directo.nachotronic.workers.dev, y la web se queda sin directo.
+# Este workflow copia cada 2 minutos lo que YA sirve el Worker (resultados.json y pieurna.json) a
+# generales-2026/data/directo/ en mapaelectoral.es (GitHub Pages, fuera de Cloudflare). La web prueba primero el Worker
+# y, si no responde en 3 s, lee esta copia. NO llama a Interior: solo lee el Worker, que ya tiene los datos en su KV.
+# Solo sube esos dos ficheros; si toca cualquier otro, no sube nada.
+# Interruptor: Settings → Secrets and variables → Actions → Variables → ESPEJO_29N = no.
+name: "Directo 29N: copia en mapaelectoral.es"
+on:
+  schedule:
+    - cron: '*/20 15-23 29 11 *'
+    - cron: '*/20 0 30 11 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  statuses: write
+concurrency:
+  group: espejo29n
+  cancel-in-progress: false
+jobs:
+  copia:
+    if: vars.ESPEJO_29N != 'no'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copiar el Worker cada 2 minutos
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          W=https://generales-directo.nachotronic.workers.dev
+          D=generales-2026/data/directo
+          mkdir -p $D
+          inicio=$(date +%s)
+          # hasta las 2:05 en Madrid (1:05 UTC del 30) o 5 h 40 min de job, lo que llegue antes
+          fin=$(date -u -d '2026-11-30 01:05' +%s)
+          while [ "$(date +%s)" -lt "$fin" ] && [ $(( $(date +%s) - inicio )) -lt 20400 ]; do
+            for f in resultados.json pieurna.json; do
+              c=$(curl -sS -m 30 -o /tmp/$f -w '%{http_code}' "$W/$f?t=$(date +%s)" || echo 000)
+              if [ "$c" = 200 ] && python3 -c "import json,sys; d=json.load(open('/tmp/$f')); sys.exit(0 if d else 1)"; then
+                cp /tmp/$f $D/$f
+              elif [ "$c" = 404 ]; then rm -f $D/$f   # el Worker no lo sirve (p. ej. el sondeo antes de las 20:00): la copia tampoco
+              fi
+            done
+            git add -A $D
+            if ! git diff --cached --quiet; then
+              if git diff --cached --name-only | grep -vxE "$D/(resultados|pieurna)\.json"; then
+                echo "::error::La copia ha tocado otros ficheros: no se sube nada"; exit 1; fi
+              git commit -qm "Directo 29N: copia del Worker en mapaelectoral.es ($(TZ=Europe/Madrid date +%H:%M))"
+              src/subir_a_main.sh --theirs || { echo "::warning::no se pudo subir esta copia"; git reset -q --hard origin/main; }
+            fi
+            sleep 120
+          done
