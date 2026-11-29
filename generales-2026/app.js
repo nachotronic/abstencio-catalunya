@@ -1165,6 +1165,7 @@
         $('#d-estado').replaceChildren(a);
       }
       titularAvance(F.avances.es);
+      barrasCCAA(F);
       $('#d-seats').innerHTML = ''; $('#d-seats').style.display = 'none'; $('#d-leg').innerHTML = '';
       // con los avances municipio a municipio, el mapa pinta la participación: un botón por avance (y la final, con el escrutinio)
       if (F.avmun && av.length) {
@@ -1222,7 +1223,7 @@
     const box = $('#directo'); box.hidden = false; jornada(); soloElectorales();
     const h1 = HOME(); if (enCasa && h1.zoom !== view.zoom) { view = { ...view, ...h1 }; dk.setProps({ initialViewState: view }); }
     $('#d-nombre').textContent = (F.simulacro ? 'Simulacro con datos del 23J · ' : '') + (META.directo.nombre || y);
-    verEsc(true); titularAvance(null); $('#d-esc').textContent = pct(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
+    verEsc(true); titularAvance(null); barrasCCAA(null); $('#d-esc').textContent = pct(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
     const t = F.actualizado ? new Date(F.actualizado) : new Date();
     $('#d-estado').textContent = 'actualizado a las ' + t.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
     const ord = FCOD.map((c, k) => k).filter(k => seats[k] > 0 || nat.f[k] / nat.val > .01)
@@ -1243,6 +1244,32 @@
   // (comprobado con data/avances_2023.json ponderado por censo: 40,48 y 53,13). Mismo ámbito que el 29N: registro TO, censo
   // de residentes (sin CERA) y sin voto por correo. Con el escrutinio (21:00) se quita.
   const AV23_ES = [40.48, 53.12], HORA_AV = ['14:00', '18:00'];
+  // Barras de participación por comunidad debajo del mapa, con el último avance (Nacho, 29-11 17:32). Cada comunidad es la
+  // suma de sus municipios ponderada por censo (comprobado con el 1.er avance: España 45,74 y cada provincia a ±0,01 de Interior).
+  const NOMCM = { '01': 'Andalucía', '02': 'Aragón', '03': 'Asturias', '04': 'Illes Balears', '05': 'Canarias', '06': 'Cantabria', '07': 'Castilla-La Mancha',
+    '08': 'Castilla y León', '09': 'Cataluña', '10': 'Extremadura', '11': 'Galicia', '12': 'C. de Madrid', '13': 'Navarra', '14': 'País Vasco', '15': 'R. de Murcia',
+    '16': 'La Rioja', '17': 'C. Valenciana', '18': 'Ceuta', '19': 'Melilla' };
+  function barrasCCAA(F) {
+    let b = document.getElementById('part-ccaa');
+    const es = F && F.avances && F.avances.es, k = es ? (es[1] != null ? 1 : es[0] != null ? 0 : -1) : -1;
+    if (k < 0 || TPROVS || !F.avmun || !F.mun || !$('#legend')) { if (b) b.hidden = true; return; }
+    const S = {}, C = {};
+    for (const [c, v] of Object.entries(F.avmun)) {
+      const x = Array.isArray(v) ? v[k] : (k ? null : v), r = F.mun[c] || F.mun[c.padStart(5, '0')] || F.mun[String(+c)], cm = PR2CM[c.padStart(5, '0').slice(0, 2)];
+      if (x == null || !r || !r[0] || !cm) continue;
+      S[cm] = (S[cm] || 0) + r[0] * x; C[cm] = (C[cm] || 0) + r[0];
+    }
+    const L = Object.keys(S).map(c => [NOMCM[c] || c, S[c] / C[c], false]).sort((a, b) => b[1] - a[1]);
+    if (!L.length) { if (b) b.hidden = true; return; }
+    if (!b) { b = document.createElement('div'); b.id = 'part-ccaa'; b.style.cssText = 'margin:16px;font:14px/1.3 var(--sans);max-width:640px'; $('#legend').after(b); }
+    const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }), mx = Math.max(es[k], ...L.map(x => x[1]));
+    b.innerHTML = `<h3 style="font:700 17px/1.3 var(--sans);margin:0 0 8px">Participación a las ${HORA_AV[k]} en cada comunidad</h3>`
+      + [['España', es[k], true], ...L].map(([n, v, e]) => `<div style="display:grid;grid-template-columns:minmax(96px,128px) 1fr 52px;gap:8px;align-items:center;margin:4px 0${e ? ';font-weight:700' : ''}">`
+        + `<span>${n}</span><span style="background:rgba(127,127,127,.15);height:14px;border-radius:2px;overflow:hidden"><span style="display:block;height:100%;width:${(v / mx * 100).toFixed(1)}%;background:${e ? '#08306b' : '#3a78b8'}"></span></span>`
+        + `<span style="text-align:right;font-variant-numeric:tabular-nums">${f1(v)} %</span></div>`).join('')
+      + `<p style="font-size:12px;color:var(--muted);margin:8px 0 0">${k ? '2.º' : '1.er'} avance del Ministerio del Interior, sin voto por correo. Cada comunidad, con los datos de todos sus municipios.</p>`;
+    b.hidden = false;
+  }
   function titularAvance(es) {
     let t = document.getElementById('d-titav');
     const k = es ? (es[1] != null ? 1 : es[0] != null ? 0 : -1) : -1;
