@@ -5655,6 +5655,19 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['sondeos-pie-de-urna-elecciones-generales-29n'] = 'Sondeos a pie de urna'
 
+# El último escaño de cada provincia (Nacho, 29-11-2026 20.57: «una pieza de el último escaño e cada provincia. De cuántos votos
+# les queda a cada uno»). Sin cifras de 2026: el recuadro lo pinta el navegador con el escrutinio del Worker
+# (generales-2026/ultimo-escano.js). 2023: datos/congreso_2023_provincias.json. Script: ultimo_escano_29n.py.
+PIEZAS += [dict(
+    slug='ultimo-escano-provincia-elecciones-generales-29n', fecha='2026-11-29', actualizado='2026-11-29 21:15',
+    titulo='El último escaño de cada provincia en las elecciones generales del 29N: cuántos votos faltan para que cambie de manos, en directo', serie='29n', figura=0,
+    descripcion='Con el escrutinio de Interior, provincia a provincia: quién se lleva el último diputado y cuántos votos más necesitaría el siguiente para quitárselo. En 2023, el más ajustado fue el de Girona: al PP le faltaron 285 votos para quitárselo a Junts.',
+    compara='El último escaño de las 52 circunscripciones con el escrutinio provisional del 29N, en directo, y con el resultado definitivo de las generales de julio de 2023.',
+    limites='Con el escrutinio a medias, los votos que faltan por contar pueden cambiar el último escaño. El escrutinio provisional no incluye el voto de los residentes en el extranjero. El cálculo supone que el resto de candidaturas no cambia sus votos.',
+    calculo="Ley d'Hondt en cada provincia con la barrera del 3 % del voto válido (candidaturas y blancos). Votos que faltan: los que necesita cada candidatura sin el último escaño para que su siguiente cociente supere al del último escaño (o para pasar el 3 %, si no llega); se da la que menos necesita. Con los datos de 2023, el reparto da los mismos escaños que Interior en las 52 provincias. Scripts: actualidad/src/resumenes/ultimo_escano_29n.py y generales-2026/ultimo-escano.js.",
+    fuentes=[INTERIOR], enlaces=[], lugar='España')]
+ANTETITULOS['ultimo-escano-provincia-elecciones-generales-29n'] = 'El último escaño'
+
 
 PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio del carrusel de la portada
     # 23-11-2026: la de las encuestas de Andorra, delante durante la veda, detrás solo de la pieza nueva de cada día (Nacho: «Sí, primera»)
@@ -5686,7 +5699,7 @@ PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio 
 
 # Tarjetas de páginas que no son piezas de Actualidad, delante de todo el carrusel de la portada mientras estén en fecha
 # (primer día y último día incluidos). Nacho, 26-11-2026 11.43, del voto útil: «Ponlos en el carrusel»
-PORTADA_DELANTE = {'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna)
+PORTADA_DELANTE = {'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
 PORTADA_FUERA_TRAS_VOTAR = {'mesas-constituidas-elecciones-generales-29n', 'a-que-hora-resultados-elecciones-generales-29n', 'como-votar-elecciones-generales-29n', 'voto-correo-29n', 'voto-correo-plazo-jueves-29n'}
