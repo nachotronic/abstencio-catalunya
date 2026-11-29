@@ -184,4 +184,12 @@
       <news:title>Participación en Ceuta y Melilla en las elecciones generales 2026: a las 14.00 y a las 18.00</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/mesas-constituidas-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Mesas electorales del 29N: constituidas 61.031 de 61.033, 719 más que en 2023</news:title>
+    </news:news>
+  </url>
 </urlset>

@@ -5628,6 +5628,19 @@ for _q in _registro_participacion(_PART_FECHA, _PART_ACT):
     ANTETITULOS[_q['slug']] = 'Participación'
 ANTETITULOS['participacion-elecciones-generales-2026'] = 'Participación'
 
+# Mesas constituidas el 29N (Nacho, 29-11-2026 9.52: «Haz una pieza de eso»). Título y entradilla con la última lectura del
+# avance de Interior antes de publicar. Script: mesas_constituidas_29n.py.
+PIEZAS += [dict(
+    slug='mesas-constituidas-elecciones-generales-29n', fecha='2026-11-29', actualizado='2026-11-29 10:24',
+    titulo='Mesas electorales del 29N: constituidas 61.031 de 61.033, 719 más que en 2023', serie='29n', figura=0,
+    descripcion='A las 10.22 estaban constituidas todas las mesas menos 2, según el Ministerio del Interior, y ninguna suspendida. Si una mesa no se forma una hora después de abrir, la Junta Electoral de Zona convoca otra votación en los dos días siguientes.',
+    compara='Las mesas electorales del Congreso constituidas el 29N en cada lectura del avance de Interior, frente a las mesas y el censo de residentes en España de las generales de julio de 2023.',
+    limites='Interior solo da la constitución de mesas para toda España, no por comunidad ni por provincia, y no tenemos la constitución de mesas de 2023 hora a hora, así que no hay comparación a la misma hora. La lectura es cada minuto, pero Interior actualiza el dato cada pocos minutos.',
+    calculo='Porcentaje: mesas constituidas sobre el total de mesas del avance de Interior. Mesas de 2023: suma de las mesas del Congreso de los ficheros por mesa de Interior, en data/censo/mesas_congreso_2023.csv. Electores por mesa: censo de residentes en España entre el número de mesas. Script: actualidad/src/resumenes/mesas_constituidas_29n.py.',
+    fuentes=[INTERIOR, ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (artículo 80)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['mesas-constituidas-elecciones-generales-29n'] = 'Mesas constituidas'
+
 
 PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio del carrusel de la portada
     # 23-11-2026: la de las encuestas de Andorra, delante durante la veda, detrás solo de la pieza nueva de cada día (Nacho: «Sí, primera»)
