@@ -358,7 +358,7 @@
    "calculo": "D[\"C\"][\"GESOP\"][\"es\"][\"VOX\"][1]"
   },
   {
-   "texto": "Público y El Catalán: el PP, el 32,2 %; el PSOE, el 28,8",
+   "texto": "que publicó RTVE: el PP, el 32,2 %; el PSOE, el 28,8",
    "cifra": "32,2",
    "calculo": "D[\"E20\"][\"Sigma Dos\"][\"voto\"][\"PP\"]"
   },
@@ -860,24 +860,29 @@
  ],
  "externas": [
   {
-   "texto": "autonómicas de la FORTA, con 19.501 entrevistas, del 12",
-   "cifra": "19.501",
-   "fuente": "https://www.elcatalan.es/pp-y-vox-rozan-la-mayoria-absoluta-segun-el-sondeo-para-rtve-y-la-forta"
+   "texto": "se hizo por teléfono; el 62 % de las entrevistas,",
+   "cifra": "62",
+   "fuente": "https://www.rtve.es/noticias/20261129/elecciones-2026-sondeo-posibles-resultados/17319702.shtml"
+  },
+  {
+   "texto": "autonómicas de la FORTA, con 19.500 entrevistas telefónicas,",
+   "cifra": "19.500",
+   "fuente": "https://www.rtve.es/noticias/20261129/elecciones-2026-sondeo-posibles-resultados/17319702.shtml"
   },
   {
    "texto": "Sumar, el 7,6 % (Frente Amplio 5,7, Compromís 1,5 y UPC",
    "cifra": "5,7",
-   "fuente": "https://www.publico.es/politica/elecciones-generales-29n-directo-3_1122.html"
+   "fuente": "https://www.rtve.es/noticias/20261129/elecciones-2026-sondeo-posibles-resultados/17319702.shtml"
   },
   {
    "texto": "(Frente Amplio 5,7, Compromís 1,5 y UPC 0,4). Su error",
    "cifra": "1,5",
-   "fuente": "https://www.publico.es/politica/elecciones-generales-29n-directo-3_1122.html"
+   "fuente": "https://www.rtve.es/noticias/20261129/elecciones-2026-sondeo-posibles-resultados/17319702.shtml"
   },
   {
    "texto": "5,7, Compromís 1,5 y UPC 0,4). Su error medio, 0,34",
    "cifra": "0,4",
-   "fuente": "https://www.publico.es/politica/elecciones-generales-29n-directo-3_1122.html"
+   "fuente": "https://www.rtve.es/noticias/20261129/elecciones-2026-sondeo-posibles-resultados/17319702.shtml"
   }
  ],
  "ignorar": [
@@ -942,7 +947,7 @@
    "motivo": "veda: cinco días antes de la votación (LOREG, art. 69.7) y sus fechas (martes 24, lunes 23, sábado 28)"
   },
   {
-   "texto": "acabó, como tarde, el sábado 28.",
+   "texto": "acabó, como tarde, el sábado 28. La de Sigma Dos para",
    "cifra": "28",
    "motivo": "veda: cinco días antes de la votación (LOREG, art. 69.7) y sus fechas (martes 24, lunes 23, sábado 28)"
   },
