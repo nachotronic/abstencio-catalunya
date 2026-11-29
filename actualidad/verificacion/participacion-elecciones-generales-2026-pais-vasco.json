@@ -2,13 +2,33 @@
   "pieza": "participacion-elecciones-generales-2026-pais-vasco",
   "cifras": [
     {
-      "texto": "14.00 del 29N había votado el 47,3 % de los electores residentes",
-      "cifra": "47,3",
+      "texto": "las 18.00 había votado el 69,2 % de los electores residentes",
+      "cifra": "69,2",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 16,8 puntos más que a la",
+      "cifra": "16,8",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (52,4 %). En el conjunto de",
+      "cifra": "52,4",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 47,4 % de los electores residentes",
+      "cifra": "47,4",
       "calculo": "D[\"C14\"]"
     },
     {
-      "texto": "Interior por municipio. Son 10,1 puntos más que a la",
-      "cifra": "10,1",
+      "texto": "Interior por municipio. Son 10,2 puntos más que a la",
+      "cifra": "10,2",
       "calculo": "D[\"DC\"]"
     },
     {
@@ -22,6 +42,41 @@
       "calculo": "D[\"E14\"]"
     },
     {
+      "texto": "más alta es la de Bizkaia (70,0 %) y la más baja, la",
+      "cifra": "70,0",
+      "calculo": "D[\"PROV18\"][\"Bizkaia\"][\"q26\"]"
+    },
+    {
+      "texto": "la más baja, la de Araba (67,6 %). Frente a las 18.00",
+      "cifra": "67,6",
+      "calculo": "D[\"PROV18\"][\"Araba\"][\"q26\"]"
+    },
+    {
+      "texto": "las 18.00 de 2023, sube en 3 de 3: Araba, +19,4 puntos;",
+      "cifra": "3",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "18.00 de 2023, sube en 3 de 3: Araba, +19,4 puntos;",
+      "cifra": "3",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "2023, sube en 3 de 3: Araba, +19,4 puntos; Bizkaia, +16,6",
+      "cifra": "19,4",
+      "calculo": "D[\"PROV18\"][\"Araba\"][\"dq\"]"
+    },
+    {
+      "texto": "Araba, +19,4 puntos; Bizkaia, +16,6 puntos; Gipuzkoa, +15,9",
+      "cifra": "16,6",
+      "calculo": "D[\"PROV18\"][\"Bizkaia\"][\"dq\"]"
+    },
+    {
+      "texto": "+16,6 puntos; Gipuzkoa, +15,9 puntos.",
+      "cifra": "15,9",
+      "calculo": "D[\"PROV18\"][\"Gipuzkoa\"][\"dq\"]"
+    },
+    {
       "texto": "14.00 sube frente a 2023 en 3 de 3. Donde más sube",
       "cifra": "3",
       "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
@@ -32,8 +87,8 @@
       "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
     },
     {
-      "texto": "más sube es en Bizkaia (+10,6 puntos), y donde menos",
-      "cifra": "10,6",
+      "texto": "más sube es en Bizkaia (+10,7 puntos), y donde menos",
+      "cifra": "10,7",
       "calculo": "D[\"PROV\"][\"Bizkaia\"][\"d\"]"
     },
     {
@@ -52,28 +107,28 @@
       "calculo": "D[\"MUN20\"][\"Durango\"][\"d\"]"
     },
     {
-      "texto": "donde menos sube, en Getxo (+2,3).",
-      "cifra": "2,3",
+      "texto": "donde menos sube, en Getxo (+2,5).",
+      "cifra": "2,5",
       "calculo": "D[\"MUN20\"][\"Getxo\"][\"d\"]"
     },
     {
-      "texto": "participación a las 14.00, de media +13,8 puntos, el PSOE sacó",
-      "cifra": "13,8",
+      "texto": "participación a las 14.00, de media +13,7 puntos, el PSOE sacó",
+      "cifra": "13,7",
       "calculo": "D[\"Q\"][4][\"d\"]"
     },
     {
-      "texto": "puntos, el PSOE sacó en 2023 el 27,5 % del voto a candidaturas,",
-      "cifra": "27,5",
+      "texto": "puntos, el PSOE sacó en 2023 el 24,2 % del voto a candidaturas,",
+      "cifra": "24,2",
       "calculo": "D[\"Q\"][4][\"PSOE\"]"
     },
     {
-      "texto": "candidaturas, y el PNV, el 23,6 %. En la quinta parte",
-      "cifra": "23,6",
+      "texto": "candidaturas, y el PNV, el 25,6 %. En la quinta parte",
+      "cifra": "25,6",
       "calculo": "D[\"Q\"][4][\"PNV\"]"
     },
     {
-      "texto": "parte donde menos sube (+5,0 puntos de media), el",
-      "cifra": "5,0",
+      "texto": "parte donde menos sube (+5,1 puntos de media), el",
+      "cifra": "5,1",
       "calculo": "D[\"Q\"][0][\"d\"]"
     },
     {
@@ -87,8 +142,8 @@
       "calculo": "D[\"Q\"][0][\"PNV\"]"
     },
     {
-      "texto": "participación a las 14.00Los 245 municipios en el País",
-      "cifra": "245",
+      "texto": "participación a las 14.00Los 251 municipios en el País",
+      "cifra": "251",
       "calculo": "D[\"NSEC\"]"
     }
   ],
@@ -110,7 +165,27 @@
       "motivo": "Hora del avance."
     },
     {
-      "texto": "baja la participación a las 14.00Los 245 municipios",
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
+    },
+    {
+      "texto": "15 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Los 251 municipios",
       "cifra": "14",
       "motivo": "Hora del avance."
     },

@@ -2,13 +2,33 @@
   "pieza": "participacion-elecciones-generales-2026-madrid",
   "cifras": [
     {
-      "texto": "14.00 del 29N había votado el 47,2 % de los electores residentes",
+      "texto": "las 18.00 había votado el 72,7 % de los electores residentes",
+      "cifra": "72,7",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 19,0 puntos más que a la",
+      "cifra": "19,0",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (53,7 %). En el conjunto de",
+      "cifra": "53,7",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 47,2 % de los electores residentes",
       "cifra": "47,2",
       "calculo": "D[\"C14\"]"
     },
     {
-      "texto": "Interior por municipio. Son 6,3 puntos más que a la",
-      "cifra": "6,3",
+      "texto": "Interior por municipio. Son 6,4 puntos más que a la",
+      "cifra": "6,4",
       "calculo": "D[\"DC\"]"
     },
     {
@@ -39,6 +59,16 @@
   ],
   "externas": [],
   "ignorar": [
+    {
+      "texto": "29 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
     {
       "texto": "29 municipios con más de 20.000 electores, donde más",
       "cifra": "20.000",

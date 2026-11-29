@@ -2,7 +2,27 @@
   "pieza": "participacion-elecciones-generales-2026-castilla-y-leon",
   "cifras": [
     {
-      "texto": "14.00 del 29N había votado el 44,8 % de los electores residentes",
+      "texto": "las 18.00 había votado el 68,0 % de los electores residentes",
+      "cifra": "68,0",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 13,1 puntos más que a la",
+      "cifra": "13,1",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (54,8 %). En el conjunto de",
+      "cifra": "54,8",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 44,8 % de los electores residentes",
       "cifra": "44,8",
       "calculo": "D[\"C14\"]"
     },
@@ -22,6 +42,71 @@
       "calculo": "D[\"E14\"]"
     },
     {
+      "texto": "alta es la de Valladolid (70,5 %) y la más baja, la",
+      "cifra": "70,5",
+      "calculo": "D[\"PROV18\"][\"Valladolid\"][\"q26\"]"
+    },
+    {
+      "texto": "la más baja, la de Soria (65,4 %). Frente a las 18.00",
+      "cifra": "65,4",
+      "calculo": "D[\"PROV18\"][\"Soria\"][\"q26\"]"
+    },
+    {
+      "texto": "las 18.00 de 2023, sube en 9 de 9: Burgos, +14,9",
+      "cifra": "9",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "18.00 de 2023, sube en 9 de 9: Burgos, +14,9 puntos;",
+      "cifra": "9",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "sube en 9 de 9: Burgos, +14,9 puntos; Valladolid,",
+      "cifra": "14,9",
+      "calculo": "D[\"PROV18\"][\"Burgos\"][\"dq\"]"
+    },
+    {
+      "texto": "+14,9 puntos; Valladolid, +14,8 puntos; Palencia, +13,2",
+      "cifra": "14,8",
+      "calculo": "D[\"PROV18\"][\"Valladolid\"][\"dq\"]"
+    },
+    {
+      "texto": "+14,8 puntos; Palencia, +13,2 puntos; Salamanca, +13,0",
+      "cifra": "13,2",
+      "calculo": "D[\"PROV18\"][\"Palencia\"][\"dq\"]"
+    },
+    {
+      "texto": "+13,2 puntos; Salamanca, +13,0 puntos; Soria, +12,5",
+      "cifra": "13,0",
+      "calculo": "D[\"PROV18\"][\"Salamanca\"][\"dq\"]"
+    },
+    {
+      "texto": "Salamanca, +13,0 puntos; Soria, +12,5 puntos; Segovia, +12,4",
+      "cifra": "12,5",
+      "calculo": "D[\"PROV18\"][\"Soria\"][\"dq\"]"
+    },
+    {
+      "texto": "Soria, +12,5 puntos; Segovia, +12,4 puntos; León, +12,1",
+      "cifra": "12,4",
+      "calculo": "D[\"PROV18\"][\"Segovia\"][\"dq\"]"
+    },
+    {
+      "texto": "Segovia, +12,4 puntos; León, +12,1 puntos; Zamora, +11,4",
+      "cifra": "12,1",
+      "calculo": "D[\"PROV18\"][\"León\"][\"dq\"]"
+    },
+    {
+      "texto": "León, +12,1 puntos; Zamora, +11,4 puntos; Ávila, +10,2",
+      "cifra": "11,4",
+      "calculo": "D[\"PROV18\"][\"Zamora\"][\"dq\"]"
+    },
+    {
+      "texto": "Zamora, +11,4 puntos; Ávila, +10,2 puntos.",
+      "cifra": "10,2",
+      "calculo": "D[\"PROV18\"][\"Ávila\"][\"dq\"]"
+    },
+    {
       "texto": "14.00 sube frente a 2023 en 9 de 9. Donde más sube",
       "cifra": "9",
       "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
@@ -37,8 +122,8 @@
       "calculo": "D[\"PROV\"][\"Burgos\"][\"d\"]"
     },
     {
-      "texto": "donde menos sube, en Ávila (+1,3).",
-      "cifra": "1,3",
+      "texto": "donde menos sube, en Ávila (+1,4).",
+      "cifra": "1,4",
       "calculo": "D[\"PROV\"][\"Ávila\"][\"d\"]"
     },
     {
@@ -62,13 +147,13 @@
       "calculo": "D[\"Q\"][4][\"d\"]"
     },
     {
-      "texto": "puntos, el PP sacó en 2023 el 40,3 % del voto a candidaturas,",
-      "cifra": "40,3",
+      "texto": "puntos, el PP sacó en 2023 el 40,4 % del voto a candidaturas,",
+      "cifra": "40,4",
       "calculo": "D[\"Q\"][4][\"PP\"]"
     },
     {
-      "texto": "candidaturas, y el PSOE, el 34,0 %. En la quinta parte",
-      "cifra": "34,0",
+      "texto": "candidaturas, y el PSOE, el 33,9 %. En la quinta parte",
+      "cifra": "33,9",
       "calculo": "D[\"Q\"][4][\"PSOE\"]"
     },
     {
@@ -77,18 +162,18 @@
       "calculo": "abs(D[\"Q\"][0][\"d\"])"
     },
     {
-      "texto": "de media), el PP sacó el 44,4 %, y el PSOE, el 31,1",
-      "cifra": "44,4",
+      "texto": "de media), el PP sacó el 44,5 %, y el PSOE, el 31,0",
+      "cifra": "44,5",
       "calculo": "D[\"Q\"][0][\"PP\"]"
     },
     {
-      "texto": "el 44,4 %, y el PSOE, el 31,1 %.",
-      "cifra": "31,1",
+      "texto": "el 44,5 %, y el PSOE, el 31,0 %.",
+      "cifra": "31,0",
       "calculo": "D[\"Q\"][0][\"PSOE\"]"
     },
     {
-      "texto": "participación a las 14.00Los 2.124 municipios en Castilla",
-      "cifra": "2.124",
+      "texto": "participación a las 14.00Los 2.248 municipios en Castilla",
+      "cifra": "2.248",
       "calculo": "D[\"NSEC\"]"
     }
   ],
@@ -110,7 +195,27 @@
       "motivo": "Hora del avance."
     },
     {
-      "texto": "baja la participación a las 14.00Los 2.124 municipios",
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
+    },
+    {
+      "texto": "13 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Los 2.248 municipios",
       "cifra": "14",
       "motivo": "Hora del avance."
     },

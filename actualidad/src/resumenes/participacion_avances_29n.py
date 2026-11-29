@@ -127,6 +127,14 @@ if A26:
     PV['nombre'] = NOMP
     PV = PV.sort_values('d')
     SUBEN = int((PV.d > 0).sum())
+    if HAY18:   # segundo avance: participación y cambio a las 18.00 por provincia
+        D18 = E18 - R23['p18']
+        D18_19 = E18 - R19N['p18']
+        PV['q26'] = pd.Series({c: v[1] for c, v in A26['pr'].items()})
+        PV['q23'] = PR18['2023_07']
+        PV['dq'] = PV.q26 - PV.q23
+        assert PV.q26.notna().all()
+        SUBEN18 = int((PV.dq > 0).sum())
     # Municipios: cambio a las 14.00 frente a 2023, ponderado por el censo del 29N; quintiles de electores
     m23 = AV[AV.eleccion == '2023_07'].set_index('mun_code')
     MM = pd.DataFrame({'p26': {c: v[0] for c, v in A26['avmun'].items() if v[0] is not None}})
@@ -186,6 +194,22 @@ if A26:
                     [('Más que en 2023', ACC), ('Menos que en 2023', BAJA)],
                     (['Provincia', '29N (%)', '2023 (%)', 'Diferencia (puntos)'],
                      [[esc(r.nombre), p(r.p26), p(r.p23), s1(r.d)] for _, r in PV.iloc[::-1].iterrows()]))
+    if HAY18:
+        g_prov18 = figura(f'A las 18.00, la participación sube frente a 2023 en {SUBEN18} de las 52 provincias' if SUBEN18 >= 26 else
+                          f'A las 18.00, la participación baja frente a 2023 en {52 - SUBEN18} de las 52 provincias',
+                          'Diferencia entre la participación a las 18.00 del 29N y la de las 18.00 de julio de 2023, en puntos. Cuanto más intenso el color, mayor la diferencia',
+                          mapa_provincias({c: (ACC if r.dq > 0 else BAJA) for c, r in PV.iterrows()}, {c: f'{r.nombre}: {s1(r.dq)} puntos ({p(r.q26)} % frente a {p(r.q23)} %)' for c, r in PV.iterrows()},
+                                          'Cambio de la participación a las 18.00 por provincia', {c: _o(r.dq) for c, r in PV.iterrows()}),
+                          'Fuente: Ministerio del Interior, avances de participación. Cálculo propio.',
+                          [('Más que en 2023', ACC), ('Menos que en 2023', BAJA)],
+                          (['Provincia', '18.00 del 29N (%)', '18.00 de 2023 (%)', 'Diferencia (puntos)', '14.00 del 29N (%)'],
+                           [[esc(r.nombre), p(r.q26), p(r.q23), s1(r.dq), p(r.p26)] for _, r in PV.sort_values('dq', ascending=False).iterrows()]))
+        _mn, _mx = PV.q26.min(), PV.q26.max()
+        g_nivel18 = figura(f'A las 18.00 había votado entre el {p(_mn)} % y el {p(_mx)} %, según la provincia',
+                           'Participación a las 18.00 del 29N por provincia (en Canarias, a las 17.00). Cuanto más intenso el color, más participación',
+                           mapa_provincias({c: ACC for c in PV.index}, {c: f'{r.nombre}: {p(r.q26)} %' for c, r in PV.iterrows()},
+                                           'Participación a las 18.00 por provincia', {c: max(.15, (r.q26 - _mn) / (_mx - _mn)) for c, r in PV.iterrows()}),
+                           'Fuente: Ministerio del Interior, avance de participación de las 18.00. Cálculo propio.')
 else:
     g_prov = figura('A las 14.00 de 2023, la participación fue más alta en Valencia y Castellón y más baja en Melilla, Ceuta y Canarias',
                     'Participación a las 14.00 de julio de 2023 por provincia (en Canarias, a las 13.00). Cuanto más intenso el color, más participación',
@@ -272,12 +296,22 @@ DEK = ('Busca cuánto ha votado tu municipio en los avances de Interior y compá
 if A26:
     c26 = f'''<p data-tipo="dato">A las 14.00 del 29N había votado el {p(E14)} % de los electores residentes en España, según el avance del Ministerio del Interior. Son {p(abs(D14))} puntos {"más" if D14 > 0 else "menos"} que a la misma hora de julio de 2023 ({p(R23['p14'])} %) y {p(abs(D14_19))} {"más" if D14_19 > 0 else "menos"} que en noviembre de 2019 ({p(R19N['p14'])} %), las últimas generales celebradas en otoño.</p>
 '''
+    if HAY18:
+        c26 = f'''<p data-tipo="dato">A las 18.00 había votado el {p(E18)} % de los electores residentes en España, según el segundo avance del Ministerio del Interior: {p(abs(D18))} puntos {"más" if D18 > 0 else "menos"} que a la misma hora de julio de 2023 ({p(R23['p18'])} %) y {p(abs(D18_19))} {"más" if D18_19 > 0 else "menos"} que en noviembre de 2019 ({p(R19N['p18'])} %).</p>
+''' + c26.replace('<p data-tipo="dato">A las 14.00 del 29N había votado', '<p data-tipo="dato">En el primer avance, a las 14.00, había votado')
 else:
     c26 = f'''<p data-tipo="dato">A las 14.00 de julio de 2023 había votado el {p(R23['p14'])} % de los electores residentes en España, y a las 18.00, el {p(R23['p18'])} %. En noviembre de 2019, las últimas generales celebradas en otoño, el {p(R19N['p14'])} % y el {p(R19N['p18'])} %.</p>
 <p data-tipo="contexto">El Ministerio del Interior da el primer avance del 29N hacia las 14.00 y el segundo hacia las 18.00. Esta página se actualiza con cada uno; el buscador enseña el dato de tu municipio en cuanto llega.</p>
 '''
 
-cuerpo = c26 + BUSCADOR + f'''{g_nac}
+g_nac18 = ''
+if HAY18:
+    g_nac18 = figura(f'A las 18.00 del 29N votaba el {p(E18)} %, {s1(D18)} puntos frente a 2023',
+                     'Participación a las 18.00 en cada elección general: votantes en la mesa sobre el censo de residentes en España. En Canarias, a las 17.00',
+                     barras([(r['nombre'], r['p18'], GRIS, f'{p(r["p18"])} %') for r in H] + [('29N (2026)', E18, ACC, f'{p(E18)} %')], 70,
+                            'Participación a las 18.00 en cada elección general', W=440, ml=100, fmt=lambda v: p(v) + ' %'),
+                     'Fuente: Ministerio del Interior, avances de participación por municipio (2004-2023) y avance del 29N. Cálculo propio.')
+cuerpo = c26 + BUSCADOR + f'''{g_nac18}{g_nac}
 <p data-tipo="dato">Desde 2004, la participación a las 14.00 ha ido del {p(P14MIN['p14'])} % de 2016 al {p(P14MAX['p14'])} % de abril de 2019. Al final del día, la de 2016 fue la más baja de la serie ({p(P['2016_06']['pf'])} %, por poco menos que en noviembre de 2019) y la de abril de 2019, la segunda más alta, tras 2004 ({p(P['2019_04']['pf'])} %).</p>
 <h2>¿Anticipa el avance cómo acaba el día?</h2>
 <p data-tipo="patron">En {len(ACIERTA14)} de las {len(PARES)} elecciones generales desde 2008, la participación de las 14.00 se movió frente a la anterior en el mismo sentido que la final. La excepción fue 2015: a las 14.00 votaba {p(abs(R15['d14']))} puntos menos que en 2011 y al final votó {p(R15['df'])} más. Con el avance de las 18.00 pasa lo mismo, {len(ACIERTA18)} de {len(PARES)}, y la excepción es 2023: a las 18.00 votaba {p(abs(R23['d18']))} puntos menos que en noviembre de 2019 y al final votó {p(R23['df'])} más.</p>
@@ -290,6 +324,16 @@ if A26:
     _neg = PV[PV.d < 0].head(5)
     _lista = lambda df: ", ".join(f"{r.nombre} ({s1(r.d)})" for _, r in df.iloc[:-1].iterrows()) + (" y " if len(df) > 1 else "") + f"{df.iloc[-1].nombre} ({s1(df.iloc[-1].d)})"
     _frase_bajan = (f"baja en {_lista(_neg)}" if len(_neg) else f"donde menos sube es en {_lista(_bot)}")
+    if HAY18:
+        _alta, _baja = PV.sort_values('q26', ascending=False), PV.sort_values('q26')
+        _l18 = lambda df, k: ", ".join(f"{r.nombre} ({p(r[k])} %)" for _, r in df.iloc[:-1].iterrows()) + " y " + f"{df.iloc[-1].nombre} ({p(df.iloc[-1][k])} %)"
+        _ld = lambda df: ", ".join(f"{r.nombre} ({s1(r.dq)})" for _, r in df.iloc[:-1].iterrows()) + (" y " if len(df) > 1 else "") + f"{df.iloc[-1].nombre} ({s1(df.iloc[-1].dq)})"
+        _sq = PV.sort_values('dq'); _negq = _sq[_sq.dq < 0].head(5)
+        cuerpo += f'''<p data-tipo="dato">A las 18.00, donde más se ha votado es en {_l18(_alta.head(3), 'q26')}, y donde menos, en {_l18(_baja.head(3), 'q26')}. Entre la provincia que más vota y la que menos hay {p(_alta.q26.iloc[0] - _baja.q26.iloc[0])} puntos.</p>
+<p data-tipo="dato">Frente a las 18.00 de 2023, la participación sube en {SUBEN18} de las 52 provincias. Donde más, en {_ld(_sq.iloc[::-1].head(5))}; {f"baja en {_ld(_negq)}" if len(_negq) else f"donde menos sube es en {_ld(_sq.head(5))}"}.</p>
+{g_prov18}
+{g_nivel18}
+'''
     cuerpo += f'''<p data-tipo="dato">A las 14.00, la participación es más alta que en 2023 en {SUBEN} de las 52 provincias. Donde más sube es en {_lista(_top)}; {_frase_bajan}.</p>
 {g_prov}
 <h2>Qué votaron esos sitios</h2>
@@ -317,6 +361,9 @@ preguntas = [
 if A26:
     preguntas.insert(0, ('¿Cuál es la participación a las 14.00 en las elecciones generales del 29N?',
                          f'El {p(E14)} % de los electores residentes en España, según el avance de Interior: {p(abs(D14))} puntos {"más" if D14 > 0 else "menos"} que a la misma hora de 2023.'))
+if HAY18:
+    preguntas.insert(1, ('¿Cuál es la participación a las 18.00 en las elecciones generales del 29N?',
+                         f'El {p(E18)} % de los electores residentes en España, según el segundo avance de Interior: {p(abs(D18))} puntos {"más" if D18 > 0 else "menos"} que a la misma hora de 2023 ({p(R23["p18"])} %).'))
 enlaces = (f'{L("participacion-elecciones-generales-29n-prevision", "La participación desde 1977")} · {L("a-que-hora-resultados-elecciones-generales-29n", "A qué hora hay resultados")} · '
            f'<a href="{BASE}elecciones/resultados-elecciones-generales-2026/">Resultados de las elecciones generales 2026</a>')
 foot = ('Datos: Ministerio del Interior, avances de participación por municipio de las generales de 2004 a 2023 y del 29N, y resultados por municipio de 2023; '
@@ -329,6 +376,9 @@ if A26:
     DATOS.update({'E14': E14, 'E18': E18, 'D14': round(D14, 3), 'D14_19': round(D14_19, 3), 'SUBEN': SUBEN,
                   'PROV': {r.nombre: {'p26': r.p26, 'p23': round(r.p23, 3), 'd': round(r.d, 3)} for _, r in PV.iterrows()},
                   'Q': [{k: (round(v, 3) if isinstance(v, float) else v) for k, v in t.items()} for t in Q]})
+    if HAY18:
+        DATOS.update({'D18': round(D18, 3), 'D18_19': round(D18_19, 3), 'SUBEN18': SUBEN18,
+                      'PROV18': {r.nombre: {'q26': r.q26, 'q23': round(r.q23, 3), 'dq': round(r.dq, 3)} for _, r in PV.iterrows()}})
 datos_js = '<style>\n:root{--baja:#1b8fa8}\n@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--baja:#2a9ab4}}\n:root[data-theme="dark"]{--baja:#2a9ab4}\n</style>\n' + \
            '<script>const D=' + json.dumps(DATOS, ensure_ascii=False, separators=(',', ':')) + ';</script>\n'
 

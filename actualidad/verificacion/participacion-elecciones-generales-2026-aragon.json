@@ -2,8 +2,28 @@
   "pieza": "participacion-elecciones-generales-2026-aragon",
   "cifras": [
     {
-      "texto": "14.00 del 29N había votado el 49,3 % de los electores residentes",
-      "cifra": "49,3",
+      "texto": "las 18.00 había votado el 68,9 % de los electores residentes",
+      "cifra": "68,9",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 16,4 puntos más que a la",
+      "cifra": "16,4",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (52,6 %). En el conjunto de",
+      "cifra": "52,6",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 49,2 % de los electores residentes",
+      "cifra": "49,2",
       "calculo": "D[\"C14\"]"
     },
     {
@@ -22,6 +42,41 @@
       "calculo": "D[\"E14\"]"
     },
     {
+      "texto": "más alta es la de Zaragoza (69,8 %) y la más baja, la",
+      "cifra": "69,8",
+      "calculo": "D[\"PROV18\"][\"Zaragoza\"][\"q26\"]"
+    },
+    {
+      "texto": "la más baja, la de Huesca (65,8 %). Frente a las 18.00",
+      "cifra": "65,8",
+      "calculo": "D[\"PROV18\"][\"Huesca\"][\"q26\"]"
+    },
+    {
+      "texto": "las 18.00 de 2023, sube en 3 de 3: Zaragoza, +17,4",
+      "cifra": "3",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "18.00 de 2023, sube en 3 de 3: Zaragoza, +17,4 puntos;",
+      "cifra": "3",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "sube en 3 de 3: Zaragoza, +17,4 puntos; Teruel, +13,7",
+      "cifra": "17,4",
+      "calculo": "D[\"PROV18\"][\"Zaragoza\"][\"dq\"]"
+    },
+    {
+      "texto": "Zaragoza, +17,4 puntos; Teruel, +13,7 puntos; Huesca, +13,3",
+      "cifra": "13,7",
+      "calculo": "D[\"PROV18\"][\"Teruel\"][\"dq\"]"
+    },
+    {
+      "texto": "Teruel, +13,7 puntos; Huesca, +13,3 puntos.",
+      "cifra": "13,3",
+      "calculo": "D[\"PROV18\"][\"Huesca\"][\"dq\"]"
+    },
+    {
       "texto": "14.00 sube frente a 2023 en 3 de 3. Donde más sube",
       "cifra": "3",
       "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
@@ -37,8 +92,8 @@
       "calculo": "D[\"PROV\"][\"Zaragoza\"][\"d\"]"
     },
     {
-      "texto": "donde menos sube, en Huesca (+5,6).",
-      "cifra": "5,6",
+      "texto": "donde menos sube, en Huesca (+5,5).",
+      "cifra": "5,5",
       "calculo": "D[\"PROV\"][\"Huesca\"][\"d\"]"
     },
     {
@@ -59,6 +114,21 @@
   ],
   "externas": [],
   "ignorar": [
+    {
+      "texto": "los 3 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
     {
       "texto": "los 3 municipios con más de 20.000 electores, donde más",
       "cifra": "20.000",
