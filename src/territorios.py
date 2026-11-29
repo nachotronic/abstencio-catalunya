@@ -2832,6 +2832,13 @@ def tema_resultados(resumen):
              'empiece a publicar el escrutinio, publicaremos aquí los votos y los escaños, en toda España y en cada provincia, municipio y barrio. '
              f'Hasta entonces, aquí está el resultado de las generales del 23 de julio de 2023: el PP fue el más votado, con el {pc(pt[0]["pct"])} del voto válido y {num(pt[0]["escanos"])} diputados, '
              f'y el PSOE el segundo, con el {pc(pt[1]["pct"])} y {num(pt[1]["escanos"])}. La mayoría absoluta es de 176 escaños.</p>')
+    # El mapa, encima del escrutinio (Nacho, 29-11 16:46: el de participación de los avances tiene que verse primero)
+    h.append('<h2 id="directo">El mapa, la noche del 29N</h2>'
+             + p_('Dato', 'Hoy el mapa enseña la participación de los avances de Interior, municipio a municipio, y desde las 21.00, el recuento del 29N a medida que llegue. '
+                  'Busca tu calle o tu municipio, o elige otra elección en el desplegable.')
+             + f'<iframe class="mapa-vivo" src="{raiz}insertar/" title="Mapa electoral de España: resultados por sección censal" loading="lazy" '
+               'style="width:100%;height:640px;border:1px solid #ddd;border-radius:6px"></iframe>'
+             + f'<p><a class="vermapa" href="{raiz}">Abrir el mapa a pantalla completa</a></p>')
     # Escrutinio de toda España: lo pinta generales-2026/directo-resultados.js con el JSON del directo (sin URL en meta.json, solo el aviso)
     h.append(f'<style>{DIRECTO_CSS}.d-tabla{{width:100%;border-collapse:collapse;font:14px var(--sans);margin:.8em 0}}.d-tabla th,.d-tabla td{{text-align:right;padding:.25em .4em;border-bottom:1px solid var(--line,#ddd)}}'
              '.d-tabla th:first-child,.d-tabla td:first-child{text-align:left}.d-pt{display:inline-block;width:.7em;height:.7em;border-radius:2px;margin-right:.4em;vertical-align:baseline}'
@@ -2847,12 +2854,6 @@ def tema_resultados(resumen):
                f'<a href="{raiz}municipio/">fichas de los municipios</a> · <a href="{raiz}{RUTA_HORAS}">participación hora a hora</a></p></div>'
              '<div class="d-cuerpo" aria-live="polite"></div>'
              f'<script src="{raiz}generales-2026/directo-resultados.js" defer></script></section>')
-    h.append('<h2 id="directo">El mapa, la noche del 29N</h2>'
-             + p_('Dato', 'El mapa muestra hoy el partido más votado en cada sección censal en 2023. La noche electoral cambiará al recuento del 29N a medida que llegue. '
-                  'Busca tu calle o tu municipio, o elige otra elección en el desplegable.')
-             + f'<iframe class="mapa-vivo" src="{raiz}insertar/" title="Mapa electoral de España: resultados por sección censal" loading="lazy" '
-               'style="width:100%;height:640px;border:1px solid #ddd;border-radius:6px"></iframe>'
-             + f'<p><a class="vermapa" href="{raiz}">Abrir el mapa a pantalla completa</a></p>')
     h.append('<h2 id="escanos">Escaños de cada partido en 2023</h2>'
              + p_('Dato', 'Votos y diputados de cada candidatura en las generales de 2023, y los que tendría con los mismos votos y el reparto de 2026, '
                   'en el que Madrid gana un diputado y Cádiz lo pierde.')
