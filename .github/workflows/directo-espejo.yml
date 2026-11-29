@@ -1,0 +1,53 @@
+# Plan B del directo del 29N (Nacho, 29-11 tarde): en algunas redes (wifi y datos, durante el fútbol, por los bloqueos de
+# LaLiga a Cloudflare) no carga generales-directo.nachotronic.workers.dev, y la web se queda sin directo.
+# Este workflow copia cada 2 minutos lo que YA sirve el Worker (resultados.json y pieurna.json) a la rama «directo-espejo»,
+# que la web lee por raw.githubusercontent.com (Fastly, fuera de Cloudflare). La web prueba primero el Worker y, si no
+# responde en 3 s, lee esta copia. NO llama a Interior: solo lee el Worker, que ya tiene los datos en su KV.
+# No toca main ni lanza builds de GitHub Pages: la rama lleva un único commit, que se rehace en cada copia.
+# Interruptor: Settings → Secrets and variables → Actions → Variables → ESPEJO_29N = no.
+name: "Directo 29N: copia del Worker"
+on:
+  schedule:
+    - cron: '*/20 15-23 29 11 *'
+    - cron: '*/20 0 30 11 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: espejo29n
+  cancel-in-progress: false
+jobs:
+  copia:
+    if: vars.ESPEJO_29N != 'no'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Copiar el Worker cada 2 minutos en la rama directo-espejo
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          W=https://generales-directo.nachotronic.workers.dev
+          mkdir espejo && cd espejo && git init -q -b directo-espejo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          inicio=$(date +%s)
+          # hasta las 2:05 en Madrid (1:05 UTC del 30) o 5 h 40 min de job, lo que llegue antes
+          fin=$(date -u -d '2026-11-30 01:05' +%s)
+          antes=""
+          while [ "$(date +%s)" -lt "$fin" ] && [ $(( $(date +%s) - inicio )) -lt 20400 ]; do
+            for f in resultados.json pieurna.json; do
+              c=$(curl -sS -m 30 -o /tmp/$f -w '%{http_code}' "$W/$f?t=$(date +%s)" || echo 000)
+              if [ "$c" = 200 ] && python3 -c "import json,sys; d=json.load(open('/tmp/$f')); sys.exit(0 if d else 1)"; then
+                cp /tmp/$f $f
+              elif [ "$c" = 404 ] && [ $f = pieurna.json ]; then rm -f $f   # el Worker no lo sirve (p. ej. el sondeo antes de las 20:00): la copia tampoco
+              fi
+            done
+            ahora=$(cat *.json 2>/dev/null | sha1sum)
+            if [ -f resultados.json ] && [ "$ahora" != "$antes" ]; then
+              git add -A .
+              git commit -q --amend -m "Copia del Worker ($(TZ=Europe/Madrid date +%H:%M))" 2>/dev/null || git commit -qm "Copia del Worker ($(TZ=Europe/Madrid date +%H:%M))"
+              if git push -qf origin HEAD:refs/heads/directo-espejo; then antes=$ahora; else echo "::warning::no se pudo subir esta copia"; fi
+            fi
+            sleep 120
+          done

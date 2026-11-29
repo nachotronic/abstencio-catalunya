@@ -27,7 +27,25 @@
     // Como familia() de partidos.py y famDe() de app.js: siglas tal cual y sin puntos.
     const famDe = s => { const a = (s || '').toUpperCase().trim(); for (const x of [a, a.replace(/\./g, '')]) for (const [c, r] of REG) if (r.test(x)) return c; return 'OTROS'; };
     const nombre = META.directo.nombre || '29N';
-    const tick = () => fetch(url + (url.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' })
+    // Plan B del 29N: hay redes que bloquean el Worker (workers.dev, de Cloudflare) durante el fútbol. Si no responde en 3 s,
+    // se lee la copia que el workflow «Directo 29N: copia del Worker» deja cada 2 minutos en raw.githubusercontent.com, y se
+    // sigue con la copia 10 vueltas antes de volver a probar el Worker. Una copia más vieja que el último dato no se usa.
+    const ESPEJO = 'https://raw.githubusercontent.com/nachotronic/abstencio-catalunya/directo-espejo/';
+    let ESPN = 0, ULTJ = null;
+    async function pideDirecto(url) {
+      const q = u => u + (u.includes('?') ? '&' : '?') + 't=' + Date.now(), pu = /\/pieurna\.json/.test(url);
+      if (!/\.workers\.dev\//.test(url)) return fetch(q(url), { cache: 'no-store' });
+      const sale = j => { if (!pu) { if (ULTJ && j && (j.actualizado || '') < (ULTJ.actualizado || '')) j = ULTJ; else ULTJ = j; } return { ok: true, status: 200, json: async () => j }; };
+      if (ESPN <= 0) {
+        const c = new AbortController(), to = setTimeout(() => c.abort(), 3000);
+        try { const r = await fetch(q(url), { cache: 'no-store', signal: c.signal }); clearTimeout(to); if (r.status === 404) return r; if (r.ok) return sale(await r.json()); } catch (e) { clearTimeout(to); }
+        ESPN = 10;
+      }
+      ESPN--;
+      const r = await fetch(q(ESPEJO + (pu ? 'pieurna.json' : 'resultados.json')), { cache: 'no-store' });
+      return r.ok ? sale(await r.json()) : r;
+    }
+    const tick = () => pideDirecto(url)
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(F => pinta(F, famDe, FAM, nombre))
       .catch(() => { const e = caja.querySelector('.d-estado'); if (e) e.textContent = 'Sin conexión con los resultados, reintentando…'; });
