@@ -5834,7 +5834,7 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['cambios-ganador-municipios-elecciones-generales-29n'] = 'Cambios de ganador'
 PIEZAS += [dict(
-    slug='vuelcos-municipios-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 07:00',
+    slug='vuelcos-municipios-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 07:15',
     correcciones='30-11-2026: las subidas y bajadas de cada partido se cuentan solo donde tuvo lista los dos años. Vox no se presentó en Santa Cruz de Tenerife en 2023 y contábamos como subida sus 54 municipios (antes, «Vox sube en 7.073 de 8.065»; el mayor vuelco era Vox en El Tanque); el Frente Amplio no tiene lista en Teruel, Ceuta ni Melilla (antes, «el espacio de Sumar baja en 7.125» y caía más en Melilla, Ceuta y Teruel).',
     titulo=_REP29['vuelcos-municipios-elecciones-generales-29n'][0], descripcion=_REP29['vuelcos-municipios-elecciones-generales-29n'][1],
     serie='29n', figura=0,
