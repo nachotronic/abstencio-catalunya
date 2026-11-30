@@ -2,21 +2,6 @@
  "pieza": "vox-renta-estudios-29n",
  "cifras": [
   {
-   "texto": "Vox subió entre 4,1 y 4,3",
-   "cifra": "4,1",
-   "calculo": "abs(RES['d_11'])*100"
-  },
-  {
-   "texto": "Vox subió entre 4,1 y 4,3 puntos",
-   "cifra": "4,3",
-   "calculo": "abs(RES['d_21'])*100"
-  },
-  {
-   "texto": "fuera cual fuera su renta, y 2,3 en los",
-   "cifra": "2,3",
-   "calculo": "abs(RES['d_33'])*100"
-  },
-  {
    "texto": "cruce, sección a sección, de las 34.822 secciones",
    "cifra": "34.822",
    "calculo": "RES['nT']"
