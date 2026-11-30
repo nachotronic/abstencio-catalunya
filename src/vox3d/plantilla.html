@@ -136,7 +136,6 @@ select,button{font:inherit;font-family:var(--mono);font-size:.8rem;color:var(--f
     <p class="loading" id="loading">Cargando el mapa…</p>
     <div class="placelabel" id="placelabel" hidden aria-hidden="true"><span></span></div>
     <div class="maplegend" id="maplegend"></div>
-    <div class="attr" id="attr" hidden>Callejero: <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></div>
     <div class="fallback" id="fallback" hidden>Tu navegador no puede mostrar el mapa 3D (WebGL desactivado). El texto recoge los mismos datos.</div>
     <div class="explore" id="explore" hidden>
       <label for="vz">Ir a <select id="vz"></select></label>
@@ -304,29 +303,18 @@ function provColor(p) {
   return rampColor(PCV, p.v, 235);
 }
 const esOf = z => Math.max(.02, Math.min(5, Math.pow(2, BASEZ - z)));
-// ---- callejero (OpenFreeMap, teselas vectoriales de OpenStreetMap sin clave, como el mapa de resultados)
-let OFM = null;
+// ---- rótulos: municipios (o distritos de Madrid) de cada caso y, en «Tu turno», provincias. Sin teselas externas.
+let MUNLAB = [];
 const dark = () => (matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme !== 'light') || document.documentElement.dataset.theme === 'dark';
-const VIA = { motorway: [1.6, 7], trunk: [1.4, 8], primary: [1.2, 9], secondary: [1, 10.5], tertiary: [.8, 12], minor: [.6, 13], residential: [.6, 13] };
-const PLACE = { city: 4, town: 8, village: 10, suburb: 11, quarter: 12, neighbourhood: 13 };
 function callesLayers() {
-  if (!OFM || (state.prov && !isEx())) return [];
-  const dk = dark(), road = dk ? [120, 126, 150, 200] : [255, 255, 255, 235], casing = dk ? [20, 22, 32, 0] : [170, 175, 190, 255], water = dk ? [26, 40, 60, 255] : [196, 214, 232, 255];
-  const fg = dk ? [235, 237, 245, 255] : [22, 26, 43, 255], halo = dk ? [16, 18, 28, 230] : [255, 255, 255, 235];
-  const base = { data: OFM, minZoom: 4, maxZoom: 14, binary: false, loadOptions: { mvt: { shape: 'geojson' } } };
-  return [
-    new deck.MVTLayer({ ...base, id: 'calles', filled: true, stroked: true, pointType: 'circle', getPointRadius: 0, pointRadiusMinPixels: 0,
-      getFillColor: f => f.properties.layerName === 'water' ? water : [0, 0, 0, 0],
-      lineWidthUnits: 'pixels', lineWidthMinPixels: 0,
-      getLineWidth: f => { const P = f.properties, v = P.layerName === 'transportation' && P.brunnel !== 'tunnel' && VIA[P.class]; return v && camView.zoom >= v[1] ? v[0] * (camView.zoom > 12 ? 2 : 1) : 0; },
-      getLineColor: f => f.properties.layerName === 'transportation' ? road : [0, 0, 0, 0], pickable: false,
-      updateTriggers: { getLineWidth: [Math.floor(camView.zoom)], getLineColor: [dk], getFillColor: [dk] } }),
-    new deck.MVTLayer({ ...base, id: 'rotulos', parameters: { depthCompare: 'always', depthWriteEnabled: false }, filled: false, stroked: false,
-      pointType: 'text', getText: f => { const P = f.properties; return P.layerName === 'place' && P.name && PLACE[P.class] !== undefined && camView.zoom >= PLACE[P.class] ? (P['name:es'] || P['name:latin'] || P.name) : ''; },
-      getTextSize: f => f.properties.class === 'city' ? 14 : 12, getTextColor: fg,
-      textCharacterSet: 'auto', textFontFamily: 'IBM Plex Mono, monospace', textFontWeight: 500, textFontSettings: { sdf: true },
-      textOutlineWidth: 4, textOutlineColor: halo, pickable: false, updateTriggers: { getText: [Math.floor(camView.zoom)] } })
-  ];
+  if (state.prov && !isEx()) return [[], []];
+  const fg = dark() ? [235, 237, 245, 255] : [22, 26, 43, 255], halo = dark() ? [16, 18, 28, 230] : [255, 255, 255, 235];
+  const data = isEx() ? [...BB.values()].map(b => ({ name: b.n, pos: [(b.w + b.e) / 2, (b.s + b.nn) / 2], big: true }))
+    : MUNLAB.filter(l => state.z && state.z.includes(l.z) && camView.zoom >= l.minz);
+  return [[], [new deck.TextLayer({ id: 'rotulos', data, parameters: { depthCompare: 'always', depthWriteEnabled: false },
+    getPosition: d => d.pos, getText: d => d.name, getSize: d => d.big ? 13 : 12, getColor: fg, characterSet: 'auto',
+    fontFamily: 'IBM Plex Mono, monospace', fontWeight: 500, fontSettings: { sdf: true }, outlineWidth: 4, outlineColor: halo,
+    updateTriggers: { getColor: [dark()] } })]];
 }
 // ---- «Tu turno»: secciones de toda España, provincia a provincia (geometría del mapa de resultados, valores del 29N)
 const LOADED = new Map(); let EXS = [], LOADING = null;
@@ -349,7 +337,6 @@ function layers() {
       elevationScale: es, pickable: state.prov || ex, autoHighlight: state.prov || ex, highlightColor: [255, 255, 255, 90],
       material: { ambient: .55, diffuse: .55, shininess: 20, specularColor: [40, 40, 40] },
       updateTriggers: { getFillColor: [state.prov, ex, xc, LOADED.size], getElevation: [state.prov, ex] }, transitions: { getElevation: 600 } }),
-    ...callesLayers().slice(0, 1),
     new deck.PolygonLayer({ id: 'exsecs', data: EXS, visible: ex, getPolygon: d => d.polygon, extruded: true, filled: true, stroked: false,
       getFillColor: exColor, getElevation: exElev, elevationScale: es * 0.6, pickable: true, autoHighlight: true, highlightColor: [255, 255, 255, 110],
       material: { ambient: .55, diffuse: .55, shininess: 20, specularColor: [40, 40, 40] }, updateTriggers: { getFillColor: [xc] } }),
@@ -358,7 +345,7 @@ function layers() {
       material: { ambient: .55, diffuse: .55, shininess: 20, specularColor: [40, 40, 40] },
       updateTriggers: { getFillColor: [state.c, state.mark, String(state.z)], getElevation: [state.h, state.hs, String(state.z)] },
       transitions: { getElevation: { duration: 600 }, getFillColor: { duration: 700 } } }),
-    ...callesLayers().slice(1)
+    ...callesLayers()[1]
   ];
 }
 function tooltip({ object, layer }) {
@@ -458,7 +445,6 @@ function setScene(name) {
   state = { ...state, prov: !!s.prov, c: s.c || state.c, h: s.h || 'none', mark: s.mark || null, z: s.z || null, hs: s.hs || 1 };
   const ex = name === 'explore';
   $('#explore').hidden = !ex;
-  $('#attr').hidden = !!(s.prov && !ex);
   if (ex) $('#vc').value = xc; else exploreTouched = false;
   deckgl.setProps({ controller: ex ? { scrollZoom: false, dragPan: !narrow(), dragRotate: false, doubleClickZoom: true, touchZoom: false, touchRotate: false, keyboard: true } : false, layers: layers() });
   legend();
@@ -510,6 +496,9 @@ async function init() {
   PROVS = []; j.provs.forEach(p => p.r.forEach(f => PROVS.push({ p, polygon: ring(f, j.S) })));
   PROVS.forEach(({ p, polygon }) => { const b = BB.get(p.cod) || { cod: p.cod, n: p.n, w: 180, e: -180, s: 90, nn: -90 };
     polygon.forEach(([x, y]) => { b.w = Math.min(b.w, x); b.e = Math.max(b.e, x); b.s = Math.min(b.s, y); b.nn = Math.max(b.nn, y); }); BB.set(p.cod, b); });
+  const cnt = {}; D.m.forEach((m, i) => { const k = D.muns[m]; cnt[k] = cnt[k] || { n: 0, z: D.z[i] }; cnt[k].n++; });
+  MUNLAB = Object.entries(cnt).filter(([k, c]) => D.cent[k] && (k.startsWith('Madrid · ') || c.n >= 6))
+    .map(([k, c]) => ({ name: k.replace('Madrid · ', ''), pos: D.cent[k], z: c.z, minz: k.startsWith('Madrid · ') ? 10.5 : c.n >= 25 ? 7 : 9.6 }));
   flyI = new deck.FlyToInterpolator({ curve: 1.42, speed: 1.2 });
   camView = fit(SCENES.espana.view); state.prov = true;
   deckgl = new deck.Deck({ parent: $('#deck'), viewState: camView, controller: false, touchAction: 'pan-y',
@@ -523,7 +512,6 @@ async function init() {
   $('#vc').addEventListener('change', e => { xc = e.target.value; deckgl.setProps({ layers: layers() }); legend(); });
   $('#vz').addEventListener('change', e => { if (e.target.value) goProv(e.target.value); });
   $('#vall').addEventListener('click', () => { $('#vz').value = ''; animateTo(fit(SCENES.explore.view), 1600); });
-  fetch('https://tiles.openfreemap.org/planet').then(r => r.json()).then(x => { OFM = x.tiles[0]; deckgl.setProps({ layers: layers() }); }).catch(() => {});
   $('#zin').addEventListener('click', () => animateTo({ ...camView, zoom: Math.min(15, camView.zoom + 1) }, 400));
   $('#zout').addEventListener('click', () => animateTo({ ...camView, zoom: Math.max(5, camView.zoom - 1) }, 400));
   addEventListener('scroll', requestTick, { passive: true }); addEventListener('resize', requestTick);
