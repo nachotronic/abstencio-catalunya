@@ -13,9 +13,9 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: dee996483598974c337d0777f5ef047c
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/registro/bajar.py
+      - run: python3 .github/registro/escrutinio.py
       - uses: actions/upload-artifact@v4
         with:
-          name: registro-descargas
+          name: escrutinio-29n
           path: salida/
           retention-days: 30
