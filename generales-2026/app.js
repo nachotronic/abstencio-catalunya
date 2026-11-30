@@ -20,6 +20,8 @@
   FAM.forEach(f => f.rgb = hex(f.color));
   const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const pct = v => v == null ? '–' : (v * 100).toFixed(1).replace('.', ',') + '%';
+  // escrutado: de 99,95 % a 100 % (sin llegar) con dos decimales, para no poner «100,0%» antes de tiempo
+  const pctEsc = v => v != null && v >= 0.9995 && v < 1 ? Math.min(Math.round(v * 10000) / 100, 99.99).toFixed(2).replace('.', ',') + '%' : pct(v);
   const eur = v => v == null ? '–' : v.toLocaleString('es-ES') + ' €';
   const num = v => v == null ? '–' : v.toLocaleString('es-ES');
 
@@ -482,7 +484,7 @@
     const vivo = !yo && !isSec && META.directo && y === META.directo.eleccion && d['2023_07_part'];
     if (vivo) {
       const part = d[y + '_part'] ? d[y + '_part'][i] : null, esc = d[y + '_esc'] ? d[y + '_esc'][i] : null;
-      return h + compara(d, i, y) + `<dl class="t-kv">${esc != null ? `<dt>Escrutado</dt><dd>${pct(esc)}</dd>` : ''}`
+      return h + compara(d, i, y) + `<dl class="t-kv">${esc != null ? `<dt>Escrutado</dt><dd>${pctEsc(esc)}</dd>` : ''}`
         + `<dt>Participación</dt><dd>${pct(part)} <span class="mut" style="font-size:11px">(2023: ${pct(d['2023_07_part'][i])})</span></dd>`
         + `<dt>Habitantes</dt><dd>${num(d.poblacion[i])}</dd></dl>`;
     }
@@ -497,7 +499,7 @@
     }
     const part = d[y + '_part'] ? d[y + '_part'][i] : null;
     const esc = d[y + '_esc'] ? d[y + '_esc'][i] : null;
-    h += `<dl class="t-kv">${esc != null ? `<dt>Escrutado</dt><dd>${pct(esc)}</dd>` : ''}<dt>Participación</dt><dd>${pct(part)}</dd>
+    h += `<dl class="t-kv">${esc != null ? `<dt>Escrutado</dt><dd>${pctEsc(esc)}</dd>` : ''}<dt>Participación</dt><dd>${pct(part)}</dd>
       <dt>Renta por u. de consumo</dt><dd>${eur(d.renta_uc[i])}</dd>
       <dt>En riesgo de pobreza</dt><dd>${pct(d.pobreza[i])}</dd>
       <dt>Edad media</dt><dd>${VARS.edad_media.fmt(d.edad_media[i])}</dd>
@@ -1041,7 +1043,7 @@
     const ocultaDia = () => deDia.forEach(x => { if (x) x.hidden = true; });
     if (Date.now() >= CIERRE) ocultaDia(); else setTimeout(ocultaDia, Math.min(CIERRE - Date.now(), 2147483647));
     [document.querySelector('section.ep'), sec('h-del-internacional'), sec('h-del-videos'),
-     sec('h-del-historia'), sec('h-del-comunidades'), sec('h-del-atlas')]   // la noche del 29N, solo los carruseles del día
+     sec('h-del-historia'), sec('h-del-comunidades'), sec('h-del-atlas'), sec('h-del-guias')]   // la noche del 29N, solo los carruseles del día; las guías, fuera (Nacho, 29-11 21:30)
       .forEach(x => { if (x) x.hidden = true; });
     document.querySelectorAll('nav.site a[href$="encuestas/"]').forEach(a => { a.hidden = true; });   // y el enlace del menú
     // bajo el titular, solo el enlace a los resultados del 29N (el de la guía previa habla de 2023)
@@ -1229,7 +1231,7 @@
     const box = $('#directo'); box.hidden = false; jornada(); soloElectorales();
     const h1 = HOME(); if (enCasa && h1.zoom !== view.zoom) { view = { ...view, ...h1 }; dk.setProps({ initialViewState: view }); }
     $('#d-nombre').textContent = (F.simulacro ? 'Simulacro con datos del 23J · ' : '') + (META.directo.nombre || y);
-    verEsc(true); titularAvance(null); try { PAGP[y] = partFinal(F); barrasFinal(PAGP[y], F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0)); } catch (x) { delete PAGP[y]; barrasCCAA(null); } $('#d-esc').textContent = pct(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
+    verEsc(true); titularAvance(null); try { PAGP[y] = partFinal(F); barrasFinal(PAGP[y], F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0)); } catch (x) { delete PAGP[y]; barrasCCAA(null); } $('#d-esc').textContent = pctEsc(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
     const t = F.actualizado ? new Date(F.actualizado) : new Date();
     $('#d-estado').textContent = 'actualizado a las ' + t.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
     const ord = FCOD.map((c, k) => k).filter(k => seats[k] > 0 || nat.f[k] / nat.val > .01)
@@ -1392,7 +1394,7 @@
     o.c.forEach(([s, v, es]) => { const k = FCOD.indexOf(famDe(s)); if (k >= 0) { f[k] += v || 0; e[k] += es || 0; } });
     const ord = FCOD.map((c, k) => k).filter(k => e[k] > 0 || (val && f[k] / val > .01)).sort((a, b) => (e[b] - e[a]) || (f[b] - f[a]));
     $('#d-nombre').textContent = (F.simulacro ? 'Simulacro con datos del 23J · ' : '') + (META.directo.nombre || y) + ' en ' + (o.n || '');
-    $('#d-esc').textContent = pct((o.esc || 0) / 100);
+    $('#d-esc').textContent = pctEsc((o.esc || 0) / 100);
     $('#d-seats').style.display = ord.some(k => e[k]) ? '' : 'none';
     $('#d-seats').innerHTML = ord.filter(k => e[k]).map(k => `<span title="${nomF(FAM[k], y)}: ${e[k]}" style="flex:${e[k]};background:${FAM[k].color}"></span>`).join('');
     const conE = ord.some(k => e[k]);   // sin escaños aún (Interior los da al avanzar el recuento), solo el porcentaje

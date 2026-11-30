@@ -5531,7 +5531,7 @@ PIEZAS += [
         lugar='España',
     ),
     dict(
-        slug='pueblos-que-siempre-aciertan-29n', fecha='2026-11-26', actualizado='2026-11-26 15:00',
+        slug='pueblos-que-siempre-aciertan-29n', fecha='2026-11-26', actualizado='2026-11-30 08:00',
         titulo='Los pueblos que siempre aciertan se juegan la racha por un puñado de votos: en Ayerbe, el PP ganó en 2023 por 2', serie='29n', figura=0,
         descripcion='Solo 24 municipios han votado al ganador en las 16 elecciones generales. En seis, el PP ganó en 2023 por menos de tres puntos; en Plasencia, el mayor, por 641 votos.',
         compara='Los 24 municipios que han votado como primera fuerza al partido ganador en España en las 16 elecciones generales de 1977 a 2023, con la ventaja del PP sobre el PSOE en 2023 en cada uno, su perfil (edad, renta, estudios, paro, población extranjera) frente al de España y cuántos siguieron acertando en cada elección.',
@@ -5645,7 +5645,8 @@ ANTETITULOS['mesas-constituidas-elecciones-generales-29n'] = 'Mesas constituidas
 # Sondeos a pie de urna (aprobada por Nacho el 24-11; 29-11: «todo preparado para la de las 20 horas»). Sin cifras de 2026: el
 # sondeo de las 20.00 lo lee el navegador del Worker (/pieurna.json, que no sirve nada antes de las 20.00). Script: sondeos_pie_urna_29n.py.
 PIEZAS += [dict(
-    slug='sondeos-pie-de-urna-elecciones-generales-29n', fecha='2026-11-29', actualizado='2026-11-29 18:32',
+    slug='sondeos-pie-de-urna-elecciones-generales-29n', fecha='2026-11-29', actualizado='2026-11-30 00:40',
+    correcciones='30-11-2026: la estimación de Sigma Dos para RTVE publicada a las 20.00 del 29N no era un sondeo a pie de urna, sino una encuesta telefónica de 19.500 entrevistas hechas del 13 al 28 de noviembre, según su ficha técnica, publicada por RTVE.',
     titulo='Sondeos a pie de urna de las elecciones generales del 29N: lo que dicen a las 20.00 y cuánto fallaron en 2023', serie='29n', figura=0,
     descripcion='A las 20.00, al cerrar los colegios, las televisiones publican sus sondeos a pie de urna. Aquí, el que se publique, con su medio. En 2023, GAD3 dio a las 20.00 150 escaños al PP y 181 al PP y Vox juntos; sacaron 137 y 170.',
     compara='Los escaños que dieron los sondeos a pie de urna de GAD3 (Telecinco) y Sigma Dos (RTVE) a las 20.00 del 23 de julio de 2023 frente al resultado oficial, y el sondeo del 29N en cuanto se publica.',
@@ -5681,6 +5682,111 @@ PIEZAS += [dict(
     fuentes=[('https://mapaelectoral.es/encuestas/', 'Encuestas de las elecciones generales 2026, cada una con el enlace a su medio'), INTERIOR],
     enlaces=[], lugar='España')]
 ANTETITULOS['acierto-encuestas-elecciones-generales-29n'] = 'El acierto de las encuestas'
+# Reportajes de datos del 29N (Nacho, 29-11-2026 21.27: «Todas. Las haces con mucha amplitud, como reportajes, buscando citas, enlazando,
+# textos largos y con densidad»). Datos del escrutinio provisional de Interior (copia del Worker al terminar), en
+# actualidad/src/resumenes/datos/worker_29n_final.json; comunes en resultados_29n.py y el mapa municipal en mapa29n.py.
+_REP29 = json.load(open(os.path.join(SRC, 'resumenes', 'datos', 'reportajes_29n.json'), encoding='utf-8'))   # PROVISIONAL: se fijan como texto antes de publicar
+PIEZAS += [dict(
+    slug='participacion-final-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['participacion-final-elecciones-generales-29n'][0], descripcion=_REP29['participacion-final-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='La participación del 29N en España, cada comunidad, provincia y municipio, frente a las generales de julio de 2023 y a las 16 generales desde 1977; el voto en blanco y nulo desde 2004; la participación y el voto por tamaño de municipio, y la relación entre la subida de la participación y el cambio de voto de cada partido.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general; la serie histórica tampoco lo incluye. En los municipios pequeños, pocos votantes mueven mucho el porcentaje: las listas de municipios solo incluyen los de más de 1.000 electores. La relación entre participación y voto es entre territorios, no entre personas (falacia ecológica).',
+    calculo='Participación: votantes (votos a candidaturas, en blanco y nulos) sobre el censo de residentes en España de cada municipio, sumados. 1977-2000, ficheros por municipio de Interior; 2004-2023, ficheros por mesa (vía pollspaindata). Porcentajes de partidos sobre votos válidos. Correlación de Pearson ponderada por censo. Script: participacion_final_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.ine.es/dynt3/inebase/index.htm?padre=525', 'INE, padrón municipal: cifras oficiales de población a 1 de enero de 2023'),
+             ('https://www.equaltimes.org/spip.php?action=converser&redirect=19582&var_lang=es', 'Equal Times, Los barrios pobres cada vez votan menos… y a nadie le importa (26-4-2019)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['participacion-final-elecciones-generales-29n'] = 'Participación final'
+PIEZAS += [dict(
+    slug='cambios-ganador-municipios-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['cambios-ganador-municipios-elecciones-generales-29n'][0], descripcion=_REP29['cambios-ganador-municipios-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El partido más votado en cada municipio, provincia, comunidad y capital de provincia el 29N frente a las generales de julio de 2023, y los municipios que votaron distinto de su provincia.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Un empate de los dos primeros no es ganador ni cuenta como cambio. En 2023, el PP de Navarra se suma a UPN para compararlo con UPN-PP, y Sumar se compara con el Frente Amplio.',
+    calculo='Partido más votado por votos a candidaturas, con las candidaturas de cada familia sumadas (PSC con el PSOE, las listas autonómicas del Frente Amplio con este). Script: cambios_ganador_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://es.ara.cat/misc/articulo-pablo-simon-manipulacion-electoral_1_1758559.html', 'Pablo Simón, «Una obra maestra de la manipulación electoral», Ara (30-11-2015)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['cambios-ganador-municipios-elecciones-generales-29n'] = 'Cambios de ganador'
+PIEZAS += [dict(
+    slug='vuelcos-municipios-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['vuelcos-municipios-elecciones-generales-29n'][0], descripcion=_REP29['vuelcos-municipios-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='Cuánto subió o bajó cada partido en cada municipio el 29N frente a 2023, en puntos y en votos; los mayores cambios, los municipios que menos se movieron y lo que conserva el espacio de Sumar.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. En los municipios pequeños, pocos votos mueven muchos puntos: las listas de los mayores cambios solo incluyen los de más de 1.000 electores.',
+    calculo='Porcentajes sobre votos válidos. Volatilidad de Pedersen: la mitad de la suma de los cambios absolutos de todas las candidaturas. Frente Amplio y Podemos frente a Sumar de 2023. Script: vuelcos_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://theloop.ecpr.eu/spains-electoral-maze-winners-trends-and-the-road-ahead', 'Contin Trillo-Figueroa y Downes, The Loop (ECPR, 28-7-2023)'), ('https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html', 'El MIRA, directo de la noche electoral (29-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['vuelcos-municipios-elecciones-generales-29n'] = 'Los vuelcos'
+PIEZAS += [dict(
+    slug='records-municipios-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['records-municipios-elecciones-generales-29n'][0], descripcion=_REP29['records-municipios-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El municipio donde cada partido sacó su mejor porcentaje el 29N, en todos los tamaños y entre los de más de 1.000 y 20.000 electores; los municipios donde un partido pasó del 80 %, los empates y las victorias por un voto.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Los empates y las victorias por un voto pueden cambiar en el escrutinio general.',
+    calculo='Porcentajes sobre votos válidos. Ganador y empate, por votos a candidaturas. Script: records_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR],
+    enlaces=[], lugar='España')]
+ANTETITULOS['records-municipios-elecciones-generales-29n'] = 'Los récords'
+PIEZAS += [dict(
+    slug='escanos-votos-sin-escano-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['escanos-votos-sin-escano-elecciones-generales-29n'][0], descripcion=_REP29['escanos-votos-sin-escano-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El margen del último escaño de cada provincia con el escrutinio terminado, los votos por escaño de cada partido, los votos a listas sin escaño y el reparto con una sola circunscripción, frente a 2023.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. En 2023 se usan los resultados definitivos, con el voto exterior. La circunscripción única es un ejercicio con los mismos votos: con otro sistema se votaría distinto.',
+    calculo="Ley d'Hondt con la barrera del 3 % del voto válido por provincia; el reparto coincide con los escaños de Interior en las 52. Votos que faltan: los que necesita la candidatura más cercana para que su siguiente cociente supere al del último escaño. Circunscripción única: d'Hondt con 350 escaños sobre los votos sumados por partido. Script: escanos_votos_29n.py, en actualidad/src/resumenes.",
+    fuentes=[INTERIOR, ('https://es.ara.cat/misc/articulo-pablo-simon-manipulacion-electoral_1_1758559.html', 'Pablo Simón, «Una obra maestra de la manipulación electoral», Ara (30-11-2015)'), ('https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html', 'El MIRA, directo de la noche electoral (29-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['escanos-votos-sin-escano-elecciones-generales-29n'] = 'Escaños y votos'
+PIEZAS += [dict(
+    slug='pueblos-que-siempre-aciertan-resultado-29n', fecha='2026-11-30',
+    titulo=_REP29['pueblos-que-siempre-aciertan-resultado-29n'][0], descripcion=_REP29['pueblos-que-siempre-aciertan-resultado-29n'][1],
+    serie='29n', figura=0,
+    compara='Si los 24 municipios que habían votado al partido ganador en las 16 generales de 1977 a 2023, y los 4 que solo fallaron por un empate, volvieron a votar al PP, el más votado en España el 29N.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Un empate no cuenta como acierto. Jaca acierta por un voto, que el escrutinio general puede cambiar.',
+    calculo='Partido más votado por votos a candidaturas; porcentajes sobre votos a candidaturas, como en la pieza del 26 de noviembre. Script: pueblos_aciertan_resultado_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.laportadadeextremadura.com/extremadura/pedro-sanchez-participara-este-viernes-en-un-acto-en-plasencia_9984_102.html', 'La Portada de Extremadura, Sánchez en Plasencia')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['pueblos-que-siempre-aciertan-resultado-29n'] = 'Los pueblos que siempre aciertan'
+PIEZAS += [dict(
+    slug='dana-pueblos-voto-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['dana-pueblos-voto-elecciones-generales-29n'][0], descripcion=_REP29['dana-pueblos-voto-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El voto en los 74 municipios valencianos del anexo del Real Decreto-ley 6/2024 en las primeras generales desde la riada, frente a 2023, al resto de la provincia de Valencia y a la capital.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Es una comparación entre zonas, no una medida del efecto de la DANA: los municipios afectados son sobre todo el área metropolitana del sur de la capital.',
+    calculo='Porcentajes sobre votos a candidaturas, como en la pieza del 29 de octubre. Frente Amplio frente a Sumar de 2023 (Compromís fue dentro de los dos). Script: dana_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.boe.es/buscar/act.php?id=BOE-A-2024-22928', 'BOE, Real Decreto-ley 6/2024, anexo'), ('https://ideas.repec.org/a/cup/apsrev/v103y2009i03p387-406_99.html', 'Healy y Malhotra, American Political Science Review (2009)'), ('https://ideas.repec.org/a/wly/amposc/v55y2011i4p852-868.html', 'Bechtel y Hainmueller, American Journal of Political Science (2011)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['dana-pueblos-voto-elecciones-generales-29n'] = 'La DANA'
+PIEZAS += [dict(
+    slug='urda-adamuz-trenes-voto-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['urda-adamuz-trenes-voto-elecciones-generales-29n'][0], descripcion=_REP29['urda-adamuz-trenes-voto-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El voto en Urda y Los Yébenes (Toledo) y en Adamuz (Córdoba), los municipios de los dos accidentes ferroviarios de 2026, frente a 2023, a sus provincias y a España, y en la provincia de Valladolid, la de Óscar Puente.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Las víctimas no eran de estos municipios, y en pueblos pequeños pocos votos mueven varios puntos: la comparación no mide el efecto de los accidentes.',
+    calculo='Porcentajes sobre votos a candidaturas; participación sobre el censo escrutado. Script: trenes_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://rtvc.es/ultima-hora-accidente-trenes-ave-yryo-sevilla-madrid-toledo-directo-heridos-30-octubre-2026/', 'RTVC, accidente de Urda'), ('https://maldita.es/desinfo/20261028/preguntas-respuestas-accidente-tren-urda/', 'Maldita, accidente de Urda'), ('https://www.bolsamania.com/noticias_print/empresas/economia--ascienden-a-41-los-fallecidos-por-el-accidente-ferroviario-en-adamuz-cordoba--21521159.html', 'Europa Press, accidente de Adamuz'), ('https://www.democrata.es/politica/pp-exige-dimision-oscar-puente-accidente-tren-urda/', 'Demócrata, el PP pide la dimisión de Puente')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['urda-adamuz-trenes-voto-elecciones-generales-29n'] = 'Urda y Adamuz'
+PIEZAS += [dict(
+    slug='ccaa-gobierno-pp-vox-voto-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['ccaa-gobierno-pp-vox-voto-elecciones-generales-29n'][0], descripcion=_REP29['ccaa-gobierno-pp-vox-voto-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El voto al PP y a Vox el 29N en Andalucía, Aragón, Castilla y León y Extremadura, las cuatro comunidades con gobierno de los dos, frente a 2023 y al resto de España, por comunidad, provincia y municipio.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. La comparación con 2023 mezcla cambios entre muchos partidos y no prueba que los gobiernos de coalición expliquen el voto.',
+    calculo='Porcentajes sobre votos válidos. En 2023, el PP de Navarra se suma a UPN. Script: ccaa_vox_gobierno_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.infobae.com/espana/2026/07/05/cuatro-vicepresidencias-nueve-consejerias-y-puestos-clave-en-medioambiente-cultura-y-ayudas-sociales-todo-lo-que-ha-sacado-vox-de-la-maraton-electoral-de-2026/', 'Infobae, lo que ha sacado Vox de las autonómicas de 2026 (5-7-2026)'), ('https://es.euronews.com/my-europe/2026/06/09/manueco-investido-presidente-de-castilla-y-leon-gracias-al-acuerdo-entre-pp-y-vox', 'Euronews, investidura de Mañueco (9-6-2026)'), ('https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html', 'El MIRA, directo de la noche electoral (29-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['ccaa-gobierno-pp-vox-voto-elecciones-generales-29n'] = 'Las comunidades de PP y Vox'
+PIEZAS += [dict(
+    slug='mayorias-congreso-senado-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['mayorias-congreso-senado-elecciones-generales-29n'][0], descripcion=_REP29['mayorias-congreso-senado-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='Las mayorías que salen del 29N en el Congreso (investidura, mayoría absoluta, tres quintos) y en el Senado, con los senadores elegidos y los designados por los parlamentos autonómicos.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Los senadores designados los renuevan los parlamentos autonómicos tras sus elecciones.',
+    calculo='Escaños y senadores de Interior. Tres quintos del Senado sobre elegidos y designados. Designados de PP y Vox, según Europa Press. Script: mayorias_senado_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.europapress.es/nacional/noticia-senado-tiene-casi-60-escanos-asignados-margen-elecciones-23-pp-19-psoe-vox-20261026175641.html', 'Europa Press, senadores designados (26-10-2026)'), ('https://www.europapress.es/nacional/noticia-pp-vox-esperan-lograr-140-senadores-gracias-pacto-concurrir-senado-20261026185958.html', 'Europa Press, PP y Vox esperan 140 senadores (26-10-2026)'), ('https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html', 'El MIRA, directo de la noche electoral (29-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['mayorias-congreso-senado-elecciones-generales-29n'] = 'Las mayorías'
 
 
 PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio del carrusel de la portada
@@ -5713,9 +5819,11 @@ PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio 
 
 # Tarjetas de páginas que no son piezas de Actualidad, delante de todo el carrusel de la portada mientras estén en fecha
 # (primer día y último día incluidos). Nacho, 26-11-2026 11.43, del voto útil: «Ponlos en el carrusel»
-PORTADA_DELANTE = {'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna)
+PORTADA_DELANTE = {'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
+# Carrusel de Actualidad de la portada en tres filas, con las piezas de datos del 29N (Nacho, 29-11-2026 21:29: «Yo pasaría a tres filas el carrusel con todos estos temas»)
+PORTADA_N = 30
 PORTADA_FUERA_TRAS_VOTAR = {'mesas-constituidas-elecciones-generales-29n', 'a-que-hora-resultados-elecciones-generales-29n', 'como-votar-elecciones-generales-29n', 'voto-correo-29n', 'voto-correo-plazo-jueves-29n'}
 
 PORTADA_EXTERNAS = [
@@ -5754,7 +5862,7 @@ def franja_portada(todas, pre=''):
     # Cerradas las urnas, fuera del carrusel lo que solo servía para votar (Nacho, 29-11-2026 20:32: «Voto por correo y mesa etc se puede quitar»)
     if hoy >= '2026-11-29':
         recientes = [q for q in recientes if q['slug'] not in PORTADA_FUERA_TRAS_VOTAR]
-    ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and not es_participacion_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:10]
+    ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and not es_participacion_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:PORTADA_N]
     # Las de PORTADA_DELANTE, por delante incluso de las externas (voto útil), hasta su último día (Nacho, 29-11-2026: «Tiene que salir primera»)
     delante = sorted([q for q in ult if hoy <= PORTADA_DELANTE.get(q['slug'], '')], key=lambda q: list(PORTADA_DELANTE).index(q['slug']))
     return (f'<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-actualidad"><div class="da-cab"><h2 id="h-del-actualidad"><a href="{pre}actualidad/">Actualidad</a></h2>'
@@ -5768,7 +5876,16 @@ def franja_portada(todas, pre=''):
             ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
                     f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in ult if q not in delante) +
             f'<li class="todas"><a href="{pre}actualidad/"><b>Todas las piezas de actualidad →</b><span>{" · ".join(SERIES[k] for k in SERIES if k not in NOMES_ENLLACADES and k != 'internacional')}</span></a></li></ul>'
-            '<style>.del-actualidad .carrusel img{object-fit:contain;background:#fff}.del-actualidad .carrusel img.ilu{background:none}</style>'
+            '<style>.del-actualidad .carrusel img{object-fit:contain;background:#fff}.del-actualidad .carrusel img.ilu{background:none}'
+            # tres filas: tarjetas en horizontal (miniatura a la izquierda, antetítulo y titular a la derecha), se desplazan juntas
+            '.del-actualidad .carrusel{grid-template-rows:repeat(3,auto);grid-auto-columns:minmax(280px,calc((100% - 32px)/3.15));row-gap:14px}'
+            '.del-actualidad .carrusel a{display:grid;--mini:132px;grid-template-columns:var(--mini) 1fr;grid-template-rows:auto 1fr;column-gap:12px;row-gap:3px;align-content:start}'
+            '.del-actualidad .carrusel a>picture,.del-actualidad .carrusel a>img,.del-actualidad .carrusel a>.sinfoto{grid-column:1;grid-row:1/3;align-self:start;display:block;width:var(--mini)}'
+            '.del-actualidad .carrusel a>.atlas-k,.del-actualidad .carrusel a>b{grid-column:2}'
+            '.del-actualidad .carrusel a img,.del-actualidad .carrusel a .sinfoto{width:100%;height:auto;margin:0}'
+            '.del-actualidad .carrusel b{font-size:15px;line-height:1.25;max-height:5em;overflow:hidden}'
+            '.del-actualidad .carrusel li.todas a{display:flex}'
+            '@media(max-width:760px){.del-actualidad .carrusel{grid-auto-columns:88%}.del-actualidad .carrusel a{--mini:104px}.del-actualidad .carrusel b{font-size:14.5px}}</style>'
             '<script>document.querySelectorAll(".del-actualidad").forEach(s=>{const u=s.querySelector(".carrusel"),m=d=>()=>u.scrollBy({left:d*u.querySelector("li").offsetWidth*1.05,behavior:"smooth"});'
             's.querySelector(".da-prev").onclick=m(-1);s.querySelector(".da-next").onclick=m(1)})</script></section>')
 
