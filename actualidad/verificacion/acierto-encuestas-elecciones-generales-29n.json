@@ -5,8 +5,8 @@
  },
  "cifras": [
   {
-   "texto": "Ibérica se equivocó de media en 0,49 puntos con PP, PSOE,",
-   "cifra": "0,49",
+   "texto": "Ibérica se equivocó de media en 0,48 puntos con PP, PSOE,",
+   "cifra": "0,48",
    "calculo": "D[\"C\"][\"GESOP\"][\"eam\"]"
   },
   {
@@ -30,8 +30,8 @@
    "calculo": "D[\"N_TOTAL\"]"
   },
   {
-   "texto": "provisional de Interior: el 99,67 % del voto, a las 0.27",
-   "cifra": "99,67",
+   "texto": "provisional de Interior: el 99,99 % del voto, a las 3.12",
+   "cifra": "99,99",
    "calculo": "D[\"ESCRUTADO\"]"
   },
   {
@@ -80,8 +80,8 @@
    "calculo": "D[\"RP\"][\"SUMAR\"]"
   },
   {
-   "texto": "%. Su error medio fue de 0,49 puntos, y la ventaja",
-   "cifra": "0,49",
+   "texto": "%. Su error medio fue de 0,48 puntos, y la ventaja",
+   "cifra": "0,48",
    "calculo": "D[\"C\"][\"GESOP\"][\"eam\"]"
   },
   {
@@ -106,17 +106,17 @@
    "calculo": "D[\"C\"][\"Target Point\"][\"eam\"]"
   },
   {
-   "texto": "SocioMétrica (El Español), con 0,83. Siete de las 25 empresas",
-   "cifra": "0,83",
+   "texto": "SocioMétrica (El Español), con 0,82. Siete de las 25 empresas",
+   "cifra": "0,82",
    "calculo": "D[\"C\"][\"SocioMétrica\"][\"eam\"]"
   },
   {
-   "texto": "SocioMétrica (El Español), con 0,83. Siete de las 25 empresas se",
+   "texto": "SocioMétrica (El Español), con 0,82. Siete de las 25 empresas se",
    "cifra": "Siete",
    "calculo": "D[\"MEN1\"]"
   },
   {
-   "texto": "Español), con 0,83. Siete de las 25 empresas se quedaron",
+   "texto": "Español), con 0,82. Siete de las 25 empresas se quedaron",
    "cifra": "25",
    "calculo": "D[\"N_V\"]"
   },
@@ -131,8 +131,8 @@
    "calculo": "D[\"C\"][\"YouGov\"][\"eam\"]"
   },
   {
-   "texto": "Public First para POLITICO (2,27).",
-   "cifra": "2,27",
+   "texto": "Public First para POLITICO (2,26).",
+   "cifra": "2,26",
    "calculo": "D[\"C\"][\"Public First\"][\"eam\"]"
   },
   {
@@ -562,17 +562,17 @@
    "calculo": "D[\"AND_ARRIBA\"]"
   },
   {
-   "texto": "provincias, con Huelva (+2,2), Málaga (+2,0) y Cádiz",
-   "cifra": "2,2",
-   "calculo": "D[\"VOXP\"][\"26\"][\"dif\"]"
+   "texto": "provincias, con Huelva (+2,3), Málaga (+2,0) y Cádiz",
+   "cifra": "2,3",
+   "calculo": "D[\"VOXP\"][\"21\"][\"dif\"]"
   },
   {
-   "texto": "con Huelva (+2,2), Málaga (+2,0) y Cádiz (+2,0) a la",
+   "texto": "con Huelva (+2,3), Málaga (+2,0) y Cádiz (+2,0) a la",
    "cifra": "2,0",
    "calculo": "D[\"VOXP\"][\"29\"][\"dif\"]"
   },
   {
-   "texto": "(+2,2), Málaga (+2,0) y Cádiz (+2,0) a la cabeza. Fuera",
+   "texto": "(+2,3), Málaga (+2,0) y Cádiz (+2,0) a la cabeza. Fuera",
    "cifra": "2,0",
    "calculo": "D[\"VOXP\"][\"29\"][\"dif\"]"
   },
@@ -729,8 +729,8 @@
    "calculo": "D[\"MOD\"][\"SUMAR\"]"
   },
   {
-   "texto": "%. Su error medio fue de 0,93 puntos: habría quedado",
-   "cifra": "0,93",
+   "texto": "%. Su error medio fue de 0,92 puntos: habría quedado",
+   "cifra": "0,92",
    "calculo": "D[\"MOD_EAM\"]"
   },
   {
@@ -784,18 +784,18 @@
    "calculo": "D[\"MOD_VOX_DE_MAS\"]"
   },
   {
-   "texto": "Vox, su error medio fue de 0,86 puntos). El CIS no publica",
-   "cifra": "0,86",
+   "texto": "Vox, su error medio fue de 0,85 puntos). El CIS no publica",
+   "cifra": "0,85",
    "calculo": "D[\"TRES_EAM\"]"
   },
   {
-   "texto": "provisional de Interior, al 99,67 %, con los votos de",
-   "cifra": "99,67",
+   "texto": "provisional de Interior, al 99,99 %, con los votos de",
+   "cifra": "99,99",
    "calculo": "D[\"ESCRUTADO\"]"
   },
   {
-   "texto": "Sumar sobre el voto válido (28.202.758 votos, candidaturas",
-   "cifra": "28.202.758",
+   "texto": "Sumar sobre el voto válido (28.290.539 votos, candidaturas",
+   "cifra": "28.290.539",
    "calculo": "D[\"VAL\"]"
   },
   {
@@ -809,8 +809,8 @@
    "calculo": "D[\"RE\"][\"PP\"] + D[\"UPN\"]"
   },
   {
-   "texto": "fue la que más se acercó: 0,49 puntos de error medioError",
-   "cifra": "0,49",
+   "texto": "fue la que más se acercó: 0,48 puntos de error medioError",
+   "cifra": "0,48",
    "calculo": "D[\"C\"][\"GESOP\"][\"eam\"]"
   },
   {

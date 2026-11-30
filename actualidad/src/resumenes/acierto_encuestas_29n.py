@@ -323,7 +323,7 @@ EMPATE12 = (f'empatadas con {p2(CONVOTO[1]["eam"])} puntos' if p2(CONVOTO[1]['ea
             else f'con {p2(CONVOTO[1]["eam"])} y {p2(CONVOTO[2]["eam"])} puntos')
 DOS = SEGUNDO['nom']
 TITULO = f'Elecciones generales: {MEJOR["nom"]} fue la encuestadora que más acertó el 29N'
-DEK = (f'Con el {n(ESCRUTADO, 1)} % escrutado, la última encuesta de {MEJOR["nom"]} para Prensa Ibérica se equivocó de media en {p2(MEJOR["eam"])} puntos con PP, PSOE, Vox y Sumar. '
+DEK = (f'Con el {n(ESCRUTADO, 2)} % escrutado, la última encuesta de {MEJOR["nom"]} para Prensa Ibérica se equivocó de media en {p2(MEJOR["eam"])} puntos con PP, PSOE, Vox y Sumar. '
        f'Casi todas fallaron en lo mismo: {VOX_ARRIBA} de {N_V} dieron a Vox más del {p(RP["VOX"])} % que sacó. El CIS fue el que más se alejó.')
 assert MEJOR['medio'] == 'Prensa Ibérica' and len(SINMAY) == 1
 
@@ -404,7 +404,7 @@ cuerpo = f'''{resumen}
 preguntas = [
     ('¿Qué encuesta acertó más en las elecciones generales del 29N?',
      f'En votos, la última de {MEJOR["nom"]} para Prensa Ibérica, del 23 de noviembre: se equivocó de media en {p2(MEJOR["eam"])} puntos con PP, PSOE, Vox y Sumar. '
-     f'En escaños, {MEJOR_E["nom"]} ({MEJOR_E["medio"]}). Con el {n(ESCRUTADO, 1)} % escrutado y sin el voto exterior.'),
+     f'En escaños, {MEJOR_E["nom"]} ({MEJOR_E["medio"]}). Con el {n(ESCRUTADO, 2)} % escrutado y sin el voto exterior.'),
     ('¿En qué fallaron las encuestas del 29N?',
      f'Sobre todo con Vox: la media le daba el {p(MEDIA["VOX"])} % y sacó el {p(RP["VOX"])} %. {VOX_ARRIBA} de {N_V} empresas le dieron más. '
      f'En escaños, casi todas acertaron la mayoría absoluta de PP y Vox, pero más amplia que los {PPVOX} que sacaron.'),
