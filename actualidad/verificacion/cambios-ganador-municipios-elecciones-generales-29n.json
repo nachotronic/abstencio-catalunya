@@ -70,36 +70,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GANA_NETO['ERC']\"]"
     },
     {
-      "texto": "quien más pierde, PSOE (-159). El PP es el más votado",
-      "cifra": "159",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN23['ERC']\"]"
-    },
-    {
-      "texto": "El PP es el más votado en 4.574 municipios (+35 desde",
-      "cifra": "4.574",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['PP']\"]"
-    },
-    {
-      "texto": "votado en 4.574 municipios (+35 desde 2023) y el PSOE,",
-      "cifra": "35",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"DIF_GAN['PP']\"]"
-    },
-    {
-      "texto": "desde 2023) y el PSOE, en 2.467 (-151). Vox gana en",
-      "cifra": "2.467",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['PSOE']\"]"
-    },
-    {
-      "texto": "2023) y el PSOE, en 2.467 (-151). Vox gana en 78, frente",
-      "cifra": "151",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"DIF_GAN['PSOE']\"])"
-    },
-    {
-      "texto": "2.467 (-151). Vox gana en 78, frente a 36 en 2023.",
-      "cifra": "78",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['VOX']\"]"
-    },
-    {
       "texto": "Vox gana en 78, frente a 36 en 2023.",
       "cifra": "36",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN23['VOX']\"]"
@@ -283,6 +253,31 @@
       "texto": "2.904 municipios votaron distinto",
       "cifra": "2.904",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(DIST)']"
+    },
+    {
+      "texto": "quien más pierde, PSOE (-159). Ese saldo cuenta los",
+      "cifra": "159",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['JUNTS']\"]"
+    },
+    {
+      "texto": "el PP es el más votado en 4.574 municipios, frente a",
+      "cifra": "4.574",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['PP']\"]"
+    },
+    {
+      "texto": "4.574 municipios, frente a 4.539 en 2023, y el PSOE,",
+      "cifra": "4.539",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN23['PP']\"]"
+    },
+    {
+      "texto": "4.539 en 2023, y el PSOE, en 2.467, frente a 2.618; la",
+      "cifra": "2.467",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['PSOE']\"]"
+    },
+    {
+      "texto": "PSOE, en 2.467, frente a 2.618; la diferencia de esos",
+      "cifra": "2.618",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN23['PSOE']\"]"
     }
   ],
   "externas": [],

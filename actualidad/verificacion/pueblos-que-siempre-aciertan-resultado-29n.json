@@ -1,236 +1,236 @@
 {
- "pieza": "pueblos-que-siempre-aciertan-resultado-29n",
- "_datos_disponibles": {
-  "D": "dict"
- },
- "cifras": [
-  {
-   "texto": "18 de los 24 pueblos que",
-   "cifra": "18",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(SI)']"
+  "pieza": "pueblos-que-siempre-aciertan-resultado-29n",
+  "_datos_disponibles": {
+    "D": "dict"
   },
-  {
-   "texto": "18 de los 24 pueblos que siempre",
-   "cifra": "24",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(S)']"
-  },
-  {
-   "texto": "Plasencia, el mayor, acierta por 70 votos.",
-   "cifra": "70",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"PLAS['mg']\"]"
-  },
-  {
-   "texto": "De los 24 municipios que habían",
-   "cifra": "24",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(S)']"
-  },
-  {
-   "texto": "elecciones generales desde 1977, 18 volvieron a hacerlo",
-   "cifra": "18",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(SI)']"
-  },
-  {
-   "texto": "conjunto de España. Los otros 6 rompieron la racha.",
-   "cifra": "6",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(NO)']"
-  },
-  {
-   "texto": "6 rompieron la racha. En 5 ganó el PSOE: Ayerbe",
-   "cifra": "5",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(FALLA)']"
-  },
-  {
-   "texto": "(Huesca), donde el PSOE gana por 72 votos, Ezcaray (La Rioja),",
-   "cifra": "72",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"AYER['mg']\"]"
-  },
-  {
-   "texto": "Rioja), donde el PSOE gana por 12 votos, Murillo de Río",
-   "cifra": "12",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['12'])"
-  },
-  {
-   "texto": "Rioja), donde el PSOE gana por 6 votos, Biescas (Huesca),",
-   "cifra": "6",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(NO)']"
-  },
-  {
-   "texto": "(Huesca), donde el PSOE gana por 2 votos y Jarque de Moncayo",
-   "cifra": "2",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2'])"
-  },
-  {
-   "texto": "(Zaragoza), donde el PSOE gana por 2 votos. Y en La Cañada",
-   "cifra": "2",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2'])"
-  },
-  {
-   "texto": "donde el PP y Vox empatan a 18 votos, así que tampoco",
-   "cifra": "18",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(SI)']"
-  },
-  {
-   "texto": "Jaca (Huesca): el PP sacó 2.743 votos y el PSOE, 2.742.",
-   "cifra": "2.743",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2.743'])"
-  },
-  {
-   "texto": "sacó 2.743 votos y el PSOE, 2.742. Un voto de diferencia",
-   "cifra": "2.742",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2.742'])"
-  },
-  {
-   "texto": "diferencia en un municipio de 10.404 electores. Plasencia",
-   "cifra": "10.404",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"JACA['censo']\"]"
-  },
-  {
-   "texto": "(Cáceres), el mayor de los 24, siguió acertando por",
-   "cifra": "24",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(S)']"
-  },
-  {
-   "texto": "24, siguió acertando por 70 votos, cuando en 2023",
-   "cifra": "70",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"PLAS['mg']\"]"
-  },
-  {
-   "texto": "pieza que en seis de los 24 pueblos la racha dependía",
-   "cifra": "24",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(S)']"
-  },
-  {
-   "texto": "donde el PP había ganado por 2 votos, se fue al PSOE",
-   "cifra": "2",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2'])"
-  },
-  {
-   "texto": "votos, se fue al PSOE por 72 el 29N, y Biescas, por",
-   "cifra": "72",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"AYER['mg']\"]"
-  },
-  {
-   "texto": "72 el 29N, y Biescas, por 2. Los Navalmorales, Villaquilambre,",
-   "cifra": "2",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2'])"
-  },
-  {
-   "texto": "la ventaja del PP pasó de 2,9 puntos en 2023 a 0,3",
-   "cifra": "2,9",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"PLAS['d23']\"]"
-  },
-  {
-   "texto": "pasó de 2,9 puntos en 2023 a 0,3 el 29N. Para el viernes",
-   "cifra": "0,3",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"PLAS['d26']\"]"
-  },
-  {
-   "texto": "es que el PSOE se quedó a 70 votos.",
-   "cifra": "70",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"PLAS['mg']\"]"
-  },
-  {
-   "texto": "Los 5 que fallan están en",
-   "cifra": "5",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(FALLA)']"
-  },
-  {
-   "texto": "Moncayo): todos pequeños, de 333 a 1.606 electores. La",
-   "cifra": "333",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['333'])"
-  },
-  {
-   "texto": "todos pequeños, de 333 a 1.606 electores. La Cañada",
-   "cifra": "1.606",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['1.606'])"
-  },
-  {
-   "texto": "Cañada de Verich (Teruel), con 78 electores, empata entre",
-   "cifra": "78",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['78'])"
-  },
-  {
-   "texto": "En España, el PP sacó el 33,4 % de los votos a candidaturas",
-   "cifra": "33,4",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['ESP_PP']"
-  },
-  {
-   "texto": "candidaturas y el PSOE el 29,2 %, sin el voto exterior:",
-   "cifra": "29,2",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['ESP_PSOE']"
-  },
-  {
-   "texto": "exterior: una ventaja de 4,1 puntos, frente a los",
-   "cifra": "4,1",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['4,1'])"
-  },
-  {
-   "texto": "4,1 puntos, frente a los 1,4 de 2023.",
-   "cifra": "1,4",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['ESP_D23']"
-  },
-  {
-   "texto": "el PP fue el más votado en 4.574 de los 8.131 municipios",
-   "cifra": "4.574",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['acierta_hoy']"
-  },
-  {
-   "texto": "más votado en 4.574 de los 8.131 municipios y el PSOE",
-   "cifra": "8.131",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['N_MUN']"
-  },
-  {
-   "texto": "8.131 municipios y el PSOE en 2.467. Quién ganó en cada",
-   "cifra": "2.467",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"GAN_ESP['PSOE']\"]"
-  },
-  {
-   "texto": "Racha de 17 por un voto",
-   "cifra": "17",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"JACA['vox']\"]"
-  },
-  {
-   "texto": "sobre el PSOE el 29N en los 24 pueblos que siempre",
-   "cifra": "24",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(S)']"
-  }
- ],
- "externas": [
-  {
-   "texto": "cuando en 2023 el PP le sacó 641 al PSOE.",
-   "cifra": "641",
-   "fuente": "https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-29n/"
-  }
- ],
- "ignorar": [
-  {
-   "texto": "al partido ganador en las 16 elecciones generales",
-   "motivo": "constante legal, fecha o artículo, no un dato"
-  },
-  {
-   "texto": "contamos en esta pieza que en seis de los 24 pueblos la",
-   "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
-  },
-  {
-   "texto": "ganado en 2023 por menos de tres puntos. El resultado",
-   "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
-  },
-  {
-   "texto": "puntos. El resultado de esos seis se partió en dos. Ayerbe,",
-   "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
-  },
-  {
-   "texto": "0,3 el 29N. Para el viernes 27, último día de campaña,",
-   "motivo": "constante legal, fecha o artículo, no un dato"
-  },
-  {
-   "texto": "Otros cuatro municipios habían votado",
-   "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
-  },
-  {
-   "texto": "Los cuatro del empate",
-   "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
-  }
- ],
- "permitir_espana": []
+  "cifras": [
+    {
+      "texto": "18 de los 24 pueblos que",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(SI)']"
+    },
+    {
+      "texto": "18 de los 24 pueblos que siempre",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(S)']"
+    },
+    {
+      "texto": "Plasencia, el mayor, acierta por 70 votos.",
+      "cifra": "70",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"PLAS['mg']\"]"
+    },
+    {
+      "texto": "De los 24 municipios que habían",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(S)']"
+    },
+    {
+      "texto": "elecciones generales desde 1977, 18 volvieron a hacerlo",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(SI)']"
+    },
+    {
+      "texto": "conjunto de España. Los otros 6 rompieron la racha.",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(NO)']"
+    },
+    {
+      "texto": "6 rompieron la racha. En 5 ganó el PSOE: Ayerbe",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(FALLA)']"
+    },
+    {
+      "texto": "(Huesca), donde el PSOE gana por 72 votos, Ezcaray (La Rioja),",
+      "cifra": "72",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"AYER['mg']\"]"
+    },
+    {
+      "texto": "Rioja), donde el PSOE gana por 12 votos, Murillo de Río",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['12'])"
+    },
+    {
+      "texto": "Rioja), donde el PSOE gana por 6 votos, Biescas (Huesca),",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(NO)']"
+    },
+    {
+      "texto": "(Huesca), donde el PSOE gana por 2 votos y Jarque de Moncayo",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2'])"
+    },
+    {
+      "texto": "(Zaragoza), donde el PSOE gana por 2 votos. Y en La Cañada",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2'])"
+    },
+    {
+      "texto": "donde el PP y Vox empatan a 18 votos, así que tampoco",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(SI)']"
+    },
+    {
+      "texto": "Jaca (Huesca): el PP sacó 2.743 votos y el PSOE, 2.742.",
+      "cifra": "2.743",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2.743'])"
+    },
+    {
+      "texto": "sacó 2.743 votos y el PSOE, 2.742. Un voto de diferencia",
+      "cifra": "2.742",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2.742'])"
+    },
+    {
+      "texto": "diferencia en un municipio de 10.404 electores. Plasencia",
+      "cifra": "10.404",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"JACA['censo']\"]"
+    },
+    {
+      "texto": "(Cáceres), el mayor de los 24, siguió acertando por",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(S)']"
+    },
+    {
+      "texto": "24, siguió acertando por 70 votos, cuando en 2023",
+      "cifra": "70",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"PLAS['mg']\"]"
+    },
+    {
+      "texto": "pieza que en seis de los 24 pueblos la racha dependía",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(S)']"
+    },
+    {
+      "texto": "donde el PP había ganado por 2 votos, se fue al PSOE",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2'])"
+    },
+    {
+      "texto": "votos, se fue al PSOE por 72 el 29N, y Biescas, por",
+      "cifra": "72",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"AYER['mg']\"]"
+    },
+    {
+      "texto": "72 el 29N, y Biescas, por 2. Los Navalmorales, Villaquilambre,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['2'])"
+    },
+    {
+      "texto": "la ventaja del PP pasó de 2,9 puntos en 2023 a 0,3",
+      "cifra": "2,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"PLAS['d23']\"]"
+    },
+    {
+      "texto": "pasó de 2,9 puntos en 2023 a 0,3 el 29N. Para el viernes",
+      "cifra": "0,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"PLAS['d26']\"]"
+    },
+    {
+      "texto": "es que el PSOE se quedó a 70 votos.",
+      "cifra": "70",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"PLAS['mg']\"]"
+    },
+    {
+      "texto": "Los 5 que fallan están en",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(FALLA)']"
+    },
+    {
+      "texto": "Moncayo): todos pequeños, de 333 a 1.606 electores. La",
+      "cifra": "333",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['333'])"
+    },
+    {
+      "texto": "todos pequeños, de 333 a 1.606 electores. La Cañada",
+      "cifra": "1.606",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['1.606'])"
+    },
+    {
+      "texto": "Cañada de Verich (Teruel), con 78 electores, empata entre",
+      "cifra": "78",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['78'])"
+    },
+    {
+      "texto": "En España, el PP sacó el 33,4 % de los votos a candidaturas",
+      "cifra": "33,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['ESP_PP']"
+    },
+    {
+      "texto": "candidaturas y el PSOE el 29,2 %, sin el voto exterior:",
+      "cifra": "29,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['ESP_PSOE']"
+    },
+    {
+      "texto": "exterior: una ventaja de 4,1 puntos, frente a los",
+      "cifra": "4,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['texto']['4,1'])"
+    },
+    {
+      "texto": "el PP fue el más votado en 4.574 de los 8.131 municipios",
+      "cifra": "4.574",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['acierta_hoy']"
+    },
+    {
+      "texto": "más votado en 4.574 de los 8.131 municipios y el PSOE",
+      "cifra": "8.131",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['N_MUN']"
+    },
+    {
+      "texto": "8.131 municipios y el PSOE en 2.467. Quién ganó en cada",
+      "cifra": "2.467",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"GAN_ESP['PSOE']\"]"
+    },
+    {
+      "texto": "Racha de 17 por un voto",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"JACA['vox']\"]"
+    },
+    {
+      "texto": "sobre el PSOE el 29N en los 24 pueblos que siempre",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables']['len(S)']"
+    },
+    {
+      "texto": "4,1 puntos, frente a los 1,6 de 2023.",
+      "cifra": "1,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/pueblos-que-siempre-aciertan-resultado-29n.json')['variables'][\"ESP_D23\"]"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "cuando en 2023 el PP le sacó 641 al PSOE.",
+      "cifra": "641",
+      "fuente": "https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-29n/"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "al partido ganador en las 16 elecciones generales",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "contamos en esta pieza que en seis de los 24 pueblos la",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "ganado en 2023 por menos de tres puntos. El resultado",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "puntos. El resultado de esos seis se partió en dos. Ayerbe,",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "0,3 el 29N. Para el viernes 27, último día de campaña,",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "Otros cuatro municipios habían votado",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "Los cuatro del empate",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    }
+  ],
+  "permitir_espana": []
 }

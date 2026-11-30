@@ -197,6 +197,7 @@
 "len(CIEN)": 1.0,
 "len(EMP)": 112.0,
 "len(UNO)": 212.0,
+"UNO23": 194.0,
 "len(EMP_PAR)": 11.0,
 "EMP_PAR[('PP', 'PSOE')]": 72.0,
 "EMP_PAR[('ERC', 'PSOE')]": 3.0,

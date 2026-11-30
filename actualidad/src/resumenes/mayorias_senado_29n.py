@@ -22,6 +22,10 @@ ord_ = lambda xs: ', '.join(xs[:-1]) + ' y ' + xs[-1] if len(xs) > 1 else (xs[0]
 EP_DESIG = 'https://www.europapress.es/nacional/noticia-senado-tiene-casi-60-escanos-asignados-margen-elecciones-23-pp-19-psoe-vox-20261026175641.html'
 EP_140 = 'https://www.europapress.es/nacional/noticia-pp-vox-esperan-lograr-140-senadores-gracias-pacto-concurrir-senado-20261026185958.html'
 EP_ABASCAL = 'https://www.europapress.es/nacional/noticia-abascal-ve-renuncia-vox-presentar-candidaturas-senado-gesto-patriotico-todo-espana-20261026203730.html'
+_CI = R.W['senado']['CI']   # Vox sí se presentó al Senado (repaso del 30-11): candidatos y circunscripciones
+VOX_SEN_CAND = sum(1 for o in _CI.values() for c in o['c'] if c[0].upper() == 'VOX')
+VOX_SEN_CIRC = sum(1 for o in _CI.values() if any(c[0].upper() == 'VOX' for c in o['c']))
+assert (VOX_SEN_CAND, VOX_SEN_CIRC) == (106, 46) and not any(c[3] for o in _CI.values() for c in o['c'] if c[0].upper() == 'VOX')
 CE159 = 'https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159'
 DESIG = 58; DESIG_PPVOX = 28
 
@@ -102,7 +106,7 @@ cuerpo = f'''
 {g_bloq}
 <p data-tipo="contexto">Feijóo habló desde el balcón de Génova pasada la medianoche. Prometió gobernar «con serenidad y con firmeza» y «gobernar para todos los españoles, voten a quien hayan votado», según el directo de <a href="https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html">El MIRA</a>. Desde Ferraz, Sánchez reconoció la derrota: «Es nuestro deber democrático reconocerlo». Y avisó de cómo será su oposición: «Cuando enciendan la motosierra para recortar servicios públicos, estaremos enfrente».</p>
 <h2>El Senado</h2>
-<p data-tipo="dato">En el Senado, el PP {"ha sacado" if ESC_S >= 99.9 else "lleva"} {SEN["PP"]} de los {EL} senadores que se eligen en las urnas, con los de UPN-PP en Navarra; en 2023 sacó {SEN23["PP"]}. Senado de Progreso, la lista conjunta del PSOE y el Frente Amplio, {"ha sacado" if ESC_S >= 99.9 else "lleva"} {SEN.get("SDP", 0)}, y el PSOE, donde fue por separado, {SEN.get("PSOE", 0)}. ERC y EH Bildu, juntos, {SEN.get("ERC-EH BILDU", 0)}. Vox no tiene ninguno, tras el pacto con el PP por el que renunció a presentar candidaturas al Senado, que Abascal defendió como un gesto patriótico, según <a href="{EP_ABASCAL}">Europa Press</a>.</p>
+<p data-tipo="dato">En el Senado, el PP {"ha sacado" if ESC_S >= 99.9 else "lleva"} {SEN["PP"]} de los {EL} senadores que se eligen en las urnas, con los de UPN-PP en Navarra; en 2023 sacó {SEN23["PP"]}. Senado de Progreso, la lista conjunta del PSOE y el Frente Amplio, {"ha sacado" if ESC_S >= 99.9 else "lleva"} {SEN.get("SDP", 0)}, y el PSOE, donde fue por separado, {SEN.get("PSOE", 0)}. ERC y EH Bildu, juntos, {SEN.get("ERC-EH BILDU", 0)}. Vox no ha sacado ninguno, aunque presentó {VOX_SEN_CAND} candidatos en {VOX_SEN_CIRC} de las {len(R.W["senado"]["CI"])} circunscripciones. Abascal había defendido como un gesto patriótico la renuncia de Vox a presentar candidaturas al Senado tras su pacto con el PP, según <a href="{EP_ABASCAL}">Europa Press</a>, pero en las papeletas sí estuvo.</p>
 <p data-tipo="dato">{f"La lista conjunta de la izquierda ganó tres de los cuatro senadores en {len(SDP_MAY)} provincias ({ord_(SDP_MAY)}), y el PP en {len(PP_MAY)}." if SDP_MAY else f"El PP ganó tres de los cuatro senadores en {len(PP_MAY)} provincias."} El senador más votado de España es {TOP[0][1]} ({nom(TOP[0][2])}, {TOP[0][3]}), con {n(TOP[0][0])} votos.</p>
 {g_sen}
 <h2>Los tres quintos del Constitucional</h2>

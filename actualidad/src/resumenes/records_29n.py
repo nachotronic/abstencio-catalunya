@@ -64,6 +64,9 @@ EMP = EMP.sort_values('censo', ascending=False)
 UNO = INFO[(mg == 1) & (g26 != 'EMPATE')].copy()
 UNO['g'] = g26[UNO.index]; UNO['s'] = s26[UNO.index]
 UNO = UNO.sort_values('censo', ascending=False)
+_g23, _, _m23 = R.ganador(M23, [k for k in R.C23 if k in M23])
+UNO23 = int(((_m23 == 1) & (_g23 != 'EMPATE')).sum())   # mismo criterio que 2026
+assert UNO23 == 194
 EMP_PAR = collections.Counter(tuple(sorted((a, b))) for a, b, _, _ in EMP.par)
 
 # ---------------------------------------------------------------- gráficos
@@ -136,7 +139,7 @@ cuerpo = f'''
 <p data-tipo="dato">En {n(len(OCH))} municipios, la candidatura más votada pasó del 80 % del voto válido: {ord_([f"{n(v)} del {nom(k)}" if k in ("PP", "PSOE") else f"{n(v)} de {nom(k)}" for k, v in OCH_P.most_common(5)])}. El mayor es {OCH.iloc[0]["n"]} ({OCH.iloc[0]["prov"]}, {n(OCH.iloc[0]["censo"])} electores), donde {nom(OCH.iloc[0]["g"])} sacó el {p(OCH.iloc[0]["pct"])} %. {f"En {len(CIEN)} todos los votos válidos fueron para el mismo partido." if len(CIEN) else ""}</p>
 {g_och}
 <h2>Empates y victorias por un voto</h2>
-<p data-tipo="dato">En {len(EMP)} municipios, los dos primeros sacaron exactamente los mismos votos{f"; el mayor es {EMP.iloc[0]['n']} ({EMP.iloc[0]['prov']}), donde {nom(EMP.iloc[0]['par'][0])} y {nom(EMP.iloc[0]['par'][1])} sacaron {n(EMP.iloc[0]['par'][2])} cada uno" if len(EMP) else ""}. El empate más repetido es entre {" y ".join(nom(x) for x in EMP_PAR.most_common(1)[0][0]) if EMP_PAR else "–"}. En otros {len(UNO)}, el primero ganó por un solo voto{f", el mayor de ellos {UNO.iloc[0]['n']} ({UNO.iloc[0]['prov']}, {n(UNO.iloc[0]['censo'])} electores)" if len(UNO) else ""}. Casi todos son pueblos pequeños: {(UNO["votantes"]<200).sum()} tenían menos de 200 votantes. En 2023 fueron 185 los municipios que se ganaron por un voto, y {L("ganar-por-un-voto-29n", "los contamos aquí")}.</p>
+<p data-tipo="dato">En {len(EMP)} municipios, los dos primeros sacaron exactamente los mismos votos{f"; el mayor es {EMP.iloc[0]['n']} ({EMP.iloc[0]['prov']}), donde {nom(EMP.iloc[0]['par'][0])} y {nom(EMP.iloc[0]['par'][1])} sacaron {n(EMP.iloc[0]['par'][2])} cada uno" if len(EMP) else ""}. El empate más repetido es entre {" y ".join(nom(x) for x in EMP_PAR.most_common(1)[0][0]) if EMP_PAR else "–"}. En otros {len(UNO)}, el primero ganó por un solo voto{f", el mayor de ellos {UNO.iloc[0]['n']} ({UNO.iloc[0]['prov']}, {n(UNO.iloc[0]['censo'])} electores)" if len(UNO) else ""}. Casi todos son pueblos pequeños: {(UNO["votantes"]<200).sum()} tenían menos de 200 votantes. En 2023, con estos mismos datos y el mismo criterio (PP y UPN sumados en Navarra), fueron {UNO23} los municipios que se ganaron por un voto; son 185 con el escrutinio definitivo y las familias de partidos que usamos en {L("ganar-por-un-voto-29n", "esta otra pieza")}.</p>
 {g_emp}
 {g_uno}
 <p data-tipo="contexto">Estos resultados son del escrutinio provisional de la noche. El escrutinio general, que hacen las juntas electorales a partir del miércoles, puede corregir algún voto, y un solo voto basta para deshacer un empate. Cada municipio, con todos sus votos, está en la <a href="{BASE}elecciones/resultados-elecciones-generales-2026/">página de resultados</a>.</p>
