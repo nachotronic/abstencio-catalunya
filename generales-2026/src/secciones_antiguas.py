@@ -12,7 +12,8 @@ dividido, unido y renumerado. Para cada sección de 2023 y cada elección:
 La prueba se ha comprobado en elecciones recientes, en las que casi nada ha cambiado: deja pasar el 96 % del censo de 2023
 en noviembre de 2019 y el 93 % en 2016. Una sección o un distrito no pasan, y bajan de nivel, si el fichero de mesas trae
 algo raro en alguna de sus mesas: censo a cero con votos (Ciudad Real en 1982), censo topado en 9.999 (Madrid en 1982),
-más votantes que censo o votos por candidatura que no suman los de la mesa (falta la mesa en el fichero de Interior).
+más votantes que censo o votos por candidatura que no suman los de la mesa (falta la mesa en el fichero de Interior), o si
+su participación sale a cero o a más de 20 puntos de la de su municipio (mesas que faltan en el fichero).
 
 Escribe data/sec/<provincia>_<elección>.json (las mismas columnas que las demás elecciones aparte, más <elección>_niv con
 el nivel de cada sección) y marca esas elecciones con secciones en data/meta.json. No toca nada más.
@@ -104,6 +105,16 @@ def main(E):
         d = s.groupby(s.index.str[:7]).sum()
         d['rara'] = s.groupby(s.index.str[:7]).rara.any()
         ts, td = tasas(s, fams), tasas(d, fams)
+        # participación imposible: sin dato con censo, o a más de 20 puntos de la del municipio (mesas que faltan
+        # en el fichero, o un censo que no casa con los votos; 0 % en 1101210012 en 1986, 14 % en 3501601044 en 1982).
+        # Esa sección o ese distrito suben al nivel siguiente
+        pm = pd.Series({c: ey[f'{y}_part'][i] for c, i in mi.items()}, dtype=float)
+        for x, tx in ((s, ts), (d, td)):
+            ref = pm.reindex(x.index.str[:5]).values
+            x['rara'] = x.rara | ((x.censo > 0) & (tx.part.isna() | (tx.part.fillna(0) == 0)
+                                                   | (np.abs(tx.part.fillna(0).values - np.nan_to_num(ref, nan=0)) > .20)))
+            print(y, 'participación imposible:', int(((x.censo > 0) & (np.abs(tx.part.fillna(0).values - np.nan_to_num(ref, nan=0)) > .20)).sum()),
+                  'secciones' if x is s else 'distritos')
         ws, wd = peso(s.censo, 10), peso(s.censo, 7)
         rs = (ws.reindex(cod) / w23s.reindex(cod)).values
         rd = wd.reindex(cod.str[:7]).values / w23d.reindex(cod.str[:7]).where(lambda x: x > 0).values
