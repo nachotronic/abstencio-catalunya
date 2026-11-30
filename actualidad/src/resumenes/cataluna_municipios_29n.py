@@ -110,7 +110,7 @@ ERC_PROV = {k: (int(((G26 == 'ERC') & (M.index.str[:2] == k)).sum()), int((M.ind
 ERC_SUBE_BIG = DIF['ERC'][M.censo >= 2000].sort_values(ascending=False)
 ERC_NO_BIG = int(((G26 == 'ERC') & (M.censo >= 20000)).sum())
 assert ERC_NO_BIG == 0
-ERC_BAJA = NMUN - SUBE['ERC']; N20K = int((M.censo >= 20000).sum()); PSC20K = int(((G26 == 'PSOE') & (M.censo >= 20000)).sum())
+ERC_BAJA = int((DIF['ERC'] < 0).sum()); PSC_BAJA = int((DIF['PSOE'] < 0).sum()); ERC_IGUAL = NMUN - SUBE['ERC'] - ERC_BAJA; N20K = int((M.censo >= 20000).sum()); PSC20K = int(((G26 == 'PSOE') & (M.censo >= 20000)).sum())
 ERC_PROV_N = {k: v[0] for k, v in ERC_PROV.items()}; ERC_PROV_T = {k: v[1] for k, v in ERC_PROV.items()}
 ERC_PP = {k: VT(M[M.index.str[:2] == k], 'ERC') for k in CAT}; ERC_PP23 = {k: VT(M23[M23.index.str[:2] == k], 'ERC') for k in CAT}
 D1 = {'M29': {'gan': {'modo': 'ganador', 'solo': CAT, 'etiqueta': 'Candidatura más votada en cada municipio catalán'},
@@ -148,7 +148,7 @@ B1 = f'''<p data-tipo="dato">ERC fue la lista más votada el 29N en {GAN["ERC"]}
 <h2>De dónde vienen</h2>
 <p data-tipo="dato">El vuelco más repetido en Cataluña es del PSC a ERC ({ERC_DE["PSOE"]} municipios), seguido del de Junts a ERC ({ERC_DE["JUNTS"]}). ERC también gana en {ERC_DE["CUP"]} que en 2023 ganó la CUP, que esta vez no se presentaba; en {ERC_DE["FA"]} que ganó Sumar; en {ERC_DE["PP"]} del PP, y en {ERC_DE["EMPATE"]} donde en 2023 hubo empate.</p>
 {g1c}
-<p data-tipo="dato">Donde más sube, entre los municipios de más de 2.000 electores, es en {nm(ERC_SUBE_BIG.index[0])} ({sg(ERC_SUBE_BIG.iloc[0])} puntos), {nm(ERC_SUBE_BIG.index[1])} ({sg(ERC_SUBE_BIG.iloc[1])}) y {nm(ERC_SUBE_BIG.index[2])} ({sg(ERC_SUBE_BIG.iloc[2])}). Solo baja en {NMUN - SUBE["ERC"]} municipios.</p>
+<p data-tipo="dato">Donde más sube, entre los municipios de más de 2.000 electores, es en {nm(ERC_SUBE_BIG.index[0])} ({sg(ERC_SUBE_BIG.iloc[0])} puntos), {nm(ERC_SUBE_BIG.index[1])} ({sg(ERC_SUBE_BIG.iloc[1])}) y {nm(ERC_SUBE_BIG.index[2])} ({sg(ERC_SUBE_BIG.iloc[2])}). Solo baja en {ERC_BAJA} municipios; en otros {ERC_IGUAL} repite el mismo porcentaje que en 2023.</p>
 {g1b}
 {CAVEAT}<h2>Un voto de pueblos y villas</h2>
 <p data-tipo="dato">ERC no gana en ninguno de los {int((M.censo >= 20000).sum())} municipios catalanes de más de 20.000 electores: el PSC gana en {int(((G26 == 'PSOE') & (M.censo >= 20000)).sum())} y el PP, en Sant Cugat del Vallès. Los más grandes que gana ERC son {nm(ERC_TOP[0])} ({n(M.at[ERC_TOP[0], "censo"])} electores), {nm(ERC_TOP[1])} y {nm(ERC_TOP[2])}.</p>
@@ -283,7 +283,7 @@ EXTRA10 = {c: f'PSC: {n(int(M.at[c, "PSOE"]))} votos ({p(V(M, "PSOE")[c])} %), {
 D10 = {'M29': {'dp': {'modo': 'dif:PSOE', 'solo': CAT, 'tramos': [2, 4, 6, 8, 10], 'marca': [SALT], 'extra': EXTRA10, 'etiqueta': 'Cambio del voto al PSC por municipio'},
                'pv': {'modo': 'voto:PSOE', 'solo': CAT, 'tramos': [10, 20, 30, 40], 'extra': EXTRA10, 'etiqueta': 'Voto al PSC por municipio'}},
        'POP': {'prov': PROV_POP}}
-g10a = figura(f'El PSC sube en {SUBE["PSOE"]} municipios y baja en {NMUN - SUBE["PSOE"]}', 'Cambio del voto al PSC entre 2023 y el 29N, en puntos. En rojo, donde sube; en gris, donde baja. Con borde, Salt. Pasa el dedo o el ratón por cada municipio',
+g10a = figura(f'El PSC sube en {SUBE["PSOE"]} municipios y baja en {PSC_BAJA}', 'Cambio del voto al PSC entre 2023 y el 29N, en puntos. En rojo, donde sube; en gris, donde baja. Con borde, Salt. Pasa el dedo o el ratón por cada municipio',
               mapa29n.caja('dp'), 'Fuente: Ministerio del Interior; 29N, escrutinio provisional; 2023, resultados por mesa.')
 g10b = figura(f'El PSC gana en {P_BIG} de las {NBIG} ciudades de más de 20.000 electores', 'Voto al PSC el 29N y cambio desde 2023 en los municipios catalanes de más de 20.000 electores, de mayor a menor',
               barras([(nm(c), V(M, 'PSOE')[c], col('PSOE') if G26[c] == 'PSOE' else col(G26[c]), f'{p(V(M, "PSOE")[c])} % ({sg(DIF["PSOE"][c])})') for c in CIU.index[:20]],
@@ -299,7 +299,7 @@ g10d = figura('El PSC, provincia a provincia', 'Voto al PSC el 29N en cada provi
 T10 = f'El PSC baja {p(PCT23["PSOE"] - PCT["PSOE"])} puntos en Cataluña pero gana en {P_BIG} de las {NBIG} ciudades de más de 20.000 electores; donde más sube es Salt'
 K10 = (f'Pasa del {p(PCT23["PSOE"])} % al {p(PCT["PSOE"])} % y de {E23["PSOE"]} a {E26["PSOE"]} diputados, y sigue siendo la lista más votada en Cataluña. '
        f'Solo se le escapa Sant Cugat, que gana el PP. En Salt sube {p(DIF["PSOE"][SALT])} puntos, hasta el {p(V(M, "PSOE")[SALT])} %.')
-B10 = f'''<p data-tipo="dato">El PSC fue la lista más votada en Cataluña el 29N, con el {p(PCT["PSOE"])} % del voto válido, pero {p(PCT23["PSOE"] - PCT["PSOE"])} puntos por debajo del {p(PCT23["PSOE"])} % de 2023, según el escrutinio provisional de Interior. Saca {E26["PSOE"]} diputados, {E23["PSOE"] - E26["PSOE"]} menos. Baja en {NMUN - SUBE["PSOE"]} de los {NMUN} municipios y gana en {GAN["PSOE"]}, frente a {GAN23["PSOE"]} en 2023.</p>
+B10 = f'''<p data-tipo="dato">El PSC fue la lista más votada en Cataluña el 29N, con el {p(PCT["PSOE"])} % del voto válido, pero {p(PCT23["PSOE"] - PCT["PSOE"])} puntos por debajo del {p(PCT23["PSOE"])} % de 2023, según el escrutinio provisional de Interior. Saca {E26["PSOE"]} diputados, {E23["PSOE"] - E26["PSOE"]} menos. Baja en {PSC_BAJA} de los {NMUN} municipios y gana en {GAN["PSOE"]}, frente a {GAN23["PSOE"]} en 2023.</p>
 {cita('psc')}{g10a}
 <h2>Las ciudades siguen siendo suyas</h2>
 <p data-tipo="dato">Aun así, el PSC es el más votado en {P_BIG} de los {NBIG} municipios catalanes de más de 20.000 electores. La excepción es Sant Cugat del Vallès, donde gana el PP con el {p(V(M, "PP")[STC])} %, frente al {p(V(M, "PSOE")[STC])} % del PSC, que baja {p(-DIF["PSOE"][STC])} puntos. En Barcelona saca el {p(V(M, "PSOE")[CIU.index[0]])} % ({sg(DIF["PSOE"][CIU.index[0]])}), y en L'Hospitalet, el {p(V(M, "PSOE")[next(c for c in CIU.index if nm(c).startswith("L'Hospitalet"))])} %.</p>

@@ -185,16 +185,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"12,4\"]"
     },
     {
-      "texto": "(+12,4) y La Selva del Camp (+12,1). Solo baja en 87 municipios.",
-      "cifra": "12,1",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"12,1\"]"
-    },
-    {
-      "texto": "Camp (+12,1). Solo baja en 87 municipios.",
-      "cifra": "87",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_BAJA\"]"
-    },
-    {
       "texto": "no gana en ninguno de los 51 municipios catalanes",
       "cifra": "51",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"SUBE['FA']\"]"
@@ -273,6 +263,21 @@
       "texto": "ERC sube en 859 de los 946 municipiosCambio del",
       "cifra": "946",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "(+12,4) y La Selva del Camp (+12,1). Solo baja en 85 municipios;",
+      "cifra": "12,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"12,1\"]"
+    },
+    {
+      "texto": "Camp (+12,1). Solo baja en 85 municipios; en otros",
+      "cifra": "85",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_BAJA\"]"
+    },
+    {
+      "texto": "en 85 municipios; en otros 2 repite el mismo porcentaje",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"C23['42']['el']\"]"
     }
   ],
   "externas": [],

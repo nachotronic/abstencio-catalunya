@@ -52,6 +52,7 @@ T26 = M[[k for k in R.P26 if k in M]].sum()
 assert T26.idxmax() == 'PSOE'
 W['2026_11'] = G26.reindex(W.index).replace({'FA': 'SUMAR'}); EM['2026_11'] = (G26.reindex(W.index) == 'EMPATE')
 CW['2026_11'] = 'PSOE'; CWP['2026_11'] = 100 * T26['PSOE'] / M.candidaturas.sum()
+PSC_VAL = 100 * T26['PSOE'] / M.validos.sum()   # % sobre voto válido, como las demás piezas del 29N
 EL = list(W.columns)
 assert len(EL) == 17 and EL[0] == '1977_06' and EL[-1] == '2026_11'
 assert list(CW[EL]) == ['PSOE'] * 10 + ['JUNTS', 'SUMAR', 'SUMAR', 'ERC', 'ERC', 'PSOE', 'PSOE'], list(CW[EL])
@@ -87,13 +88,13 @@ g_tabla = figura('Lo que votó cada uno', 'Partido más votado en cada municipio
                  tabla=(cab, [['Cataluña', ''] + [f'{NOMF.get(CW[e], CW[e])} ({p(CWP[e])} %)' for e in EL]] + [fila(k) for k in SIEMPRE + CASI]))
 g_gan = figura('Quién ganó en Cataluña en cada generales', 'Partido más votado en Cataluña y su porcentaje del voto a candidaturas, sin el voto exterior',
                barras([(YR(e), CWP[e], COLF[CW[e]], f'{NOMF[CW[e]]} {p(CWP[e])} %') for e in EL], max(CWP.values()), 'Ganador de cada generales en Cataluña', W=440, ml=150, separar=True),
-               'Fuente: Ministerio del Interior, suma de los municipios catalanes. Cálculo propio.')
+               'Fuente: Ministerio del Interior, suma de los municipios catalanes. Cálculo propio. Porcentajes sobre los votos a candidaturas, sin blancos, porque la serie desde 1977 no tiene el voto en blanco de cada municipio; sobre el voto válido, el PSC tuvo el 29N el ' + p(PSC_VAL) + ' %.')
 
 TITULO = 'Reus y otros siete municipios catalanes han votado al ganador de Cataluña en las 17 elecciones generales'
 DEK = (f'Montgat, Sant Joan de Vilatorrada, Sant Vicenç de Castellet, Ulldecona, Òdena, Vallmoll y Riba-roja d\'Ebre también acertaron del PSC de 1977 al del 29N, '
        f'pasando por CiU, En Comú Podem y ERC. Lleida solo falló en 1977.')
 cuerpo = f'''<p data-tipo="dato">De los {n(NMUN)} municipios catalanes, ocho han votado al partido que ganó en Cataluña en las 17 elecciones generales desde 1977, incluido el 29N. El mayor es Reus, con {n(CEN[REUS])} electores; los otros siete son Montgat, Sant Joan de Vilatorrada, Sant Vicenç de Castellet, Ulldecona, Òdena, Vallmoll y Riba-roja d'Ebre, de {n(CEN[SIEMPRE[-1]])} a {n(CEN[SIEMPRE[1]])} electores.</p>
-<p data-tipo="dato">Para eso han tenido que cambiar de partido con Cataluña, que ha tenido cuatro ganadores distintos en las generales. El PSC ganó las diez primeras generales, de 1977 a 2008; CiU, la de 2011; En Comú Podem, las de 2015 y 2016; ERC, las dos de 2019, y el PSC volvió a ganar en 2023 y el 29N, con el {p(CWP["2026_11"])} %. Los ocho votaron en cada una al ganador.</p>
+<p data-tipo="dato">Para eso han tenido que cambiar de partido con Cataluña, que ha tenido cuatro ganadores distintos en las generales. El PSC ganó las diez primeras generales, de 1977 a 2008; CiU, la de 2011; En Comú Podem, las de 2015 y 2016; ERC, las dos de 2019, y el PSC volvió a ganar en 2023 y el 29N, con el {p(PSC_VAL)} % del voto válido. Los ocho votaron en cada una al ganador.</p>
 {g_gan}
 <p data-tipo="dato">El 29N, Reus votó al PSC con el {p(V26(REUS, "PSOE"))} %, por delante de ERC ({p(V26(REUS, "ERC"))} %) y el PP ({p(V26(REUS, "PP"))} %).</p>
 {g_mapa}
@@ -107,7 +108,7 @@ preguntas = [('¿Qué municipio catalán siempre vota al ganador de Cataluña?',
 enlaces = f'{L("pueblos-que-siempre-aciertan-29n", "Los pueblos que siempre aciertan")} · {L("pueblos-que-siempre-aciertan-resultado-29n", "Los que siempre aciertan, el 29N")}'
 foot = ('Datos: Ministerio del Interior, resultados por municipio de las generales de 1977 a 2023 y escrutinio provisional del 29N, sin el voto exterior. '
         'Ganador de Cataluña: el partido más votado sumando los municipios catalanes. Partidos agrupados por familias: el PSC con el PSOE, CiU con Junts y En Comú Podem con Sumar. '
-        'Un empate de los dos primeros no cuenta como acierto. Cálculo: cataluna_aciertan_29n.py, en actualidad/src/resumenes.')
+        'Un empate de los dos primeros no cuenta como acierto. Los porcentajes de Cataluña en la serie de ganadores son sobre los votos a candidaturas; los de cada municipio el 29N, sobre el voto válido. Cálculo: cataluna_aciertan_29n.py, en actualidad/src/resumenes.')
 pieza(SLUG, 'Los que siempre aciertan en Cataluña', TITULO, DEK, '30 de noviembre de 2026', mapa29n.ESTILO + POP_ESTILO + cuerpo, preguntas, enlaces, foot,
       scripts='<script>const D=' + json.dumps(D, ensure_ascii=False, separators=(',', ':'), default=float) + ';' + mapa29n.JS + '</script>\n')
 print(TITULO); print(DEK); print(DIST)

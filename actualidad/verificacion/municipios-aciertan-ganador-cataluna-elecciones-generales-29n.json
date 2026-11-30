@@ -50,16 +50,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"9.367\"]"
     },
     {
-      "texto": "en 2023 y el 29N, con el 29,8 %. Los ocho votaron",
-      "cifra": "29,8",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"CWP['1979_03']\"]"
-    },
-    {
-      "texto": "el 29N, con el 29,8 %. Los ocho votaron en cada una",
-      "cifra": "ocho",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
-    },
-    {
       "texto": "29N, Reus votó al PSC con el 29,1 %, por delante de ERC",
       "cifra": "29,1",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"29,1\"]"
@@ -123,6 +113,16 @@
       "texto": "en cada municipio en las 17 generales; ✓ si coincide",
       "cifra": "17",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
+    },
+    {
+      "texto": "en 2023 y el 29N, con el 29,4 % del voto válido. Los",
+      "cifra": "29,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"PSC_VAL\"]"
+    },
+    {
+      "texto": "29,4 % del voto válido. Los ocho votaron en cada una",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
     }
   ],
   "externas": [],
