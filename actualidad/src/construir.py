@@ -4087,7 +4087,7 @@ def indice(todas, sitemap=None):
     todas_es = todas
     todas = [p for p in todas if p['serie'] != 'internacional']   # las internacionales tienen su propia página (Nacho, 2-11-2026)
     url = BASE + '/actualidad/'
-    desc = 'Lee cada día la campaña del 29N con datos: cómo votó cada barrio, qué dicen las encuestas y qué escaños están en juego. Cada cifra, con su fuente.'
+    desc = 'Los resultados del 29N, analizados con datos: quién ganó en cada municipio y barrio, qué cambió desde 2023, la participación y el último escaño. Cada cifra, con su fuente.'
     jsonld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Actualidad', 'url': url, 'description': desc,
               'hasPart': [{'@type': 'AnalysisNewsArticle', 'headline': p['titulo'], 'url': f"{url}{p['slug']}/", 'datePublished': p['fecha']} for p in todas]}
     def bloque(serie):
