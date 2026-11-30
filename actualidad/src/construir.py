@@ -6090,7 +6090,7 @@ ANTETITULOS.update({'renta-voto-secciones-29n': 'Renta y voto', 'abstencion-barr
                     'edad-voto-secciones-29n': 'Edad y voto', 'inmigracion-voto-secciones-29n': 'Inmigración y voto', 'records-secciones-29n': 'Récords por sección'})   # reportajes por sección censal del 29N
 PORTADA_FINAL = ['municipios-aciertan-ganador-cataluna-elecciones-generales-29n', 'erc-gana-municipios-cataluna-elecciones-generales-29n', 'vox-gana-pueblos-cataluna-elecciones-generales-29n', 'junts-baja-municipios-cataluna-elecciones-generales-29n', 'psc-baja-sube-salt-elecciones-generales-29n', 'empates-un-voto-cataluna-elecciones-generales-29n']   # al final del carrusel de Actualidad (Nacho, 30-11-2026 10:55: «Estas catalanas ponlas al final del carrusel»)
 PIEZAS += [dict(
-    slug='izquierda-europa-consejo-europeo-29n', fecha='2026-11-30', actualizado='2026-11-30 21:00',
+    slug='izquierda-europa-consejo-europeo-29n', fecha='2026-11-30',
     titulo='Elecciones generales: con Feijóo, la izquierda se queda con 2 de los 27 líderes de la UE',
     descripcion='Mette Frederiksen y Robert Abela gobiernan Dinamarca y Malta, el 1,5 % de la población de la Unión. Es la menor proporción de líderes de izquierdas desde que existe el Consejo Europeo, en 1975.',
     serie='29n', figura=1,
