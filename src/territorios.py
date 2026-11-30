@@ -37,6 +37,7 @@ BASE = esquema.BASE
 OUT = ROOT / 'elecciones'
 PUBLICADO = '2026-10-13'
 ACTUALIZADO = '2026-11-09'   # cámbiala a mano cuando cambien los datos o el texto
+ACT_MUN = '2026-11-30'   # fichas de municipio y de barrio: 30-11, fuera dónde votar, mesas, voto por correo y encuesta (Nacho)
 LASTMOD = {}   # fecha propia en el sitemap de las páginas que cambian más a menudo que ACTUALIZADO
 BARRIOS_PUBLICADO = '2026-10-22'   # fichas de barrio
 # Noche del 29N: con True, el título, la descripción y la cabecera de cada ficha de municipio pasan a «Resultados del 29N en X».
@@ -272,13 +273,12 @@ def bloque_directo(nombre, cod, r):
     raiz = RAIZ_REL
     n = escape(nombre)
     r23 = json.dumps({'part': round(r['part'], 6) if r['part'] else None}, separators=(',', ':'))
-    aviso = (f'Interior publica el escrutinio desde la noche del domingo 29 de noviembre, después del cierre de los colegios. '
-             f'Enlazaremos aquí los resultados de {n}; debajo, el resultado de 2023 para compararlos. '
-             if not NOCHE_29N else f'El escrutinio de {n} aparece aquí en cuanto se cargan los datos de Interior. ')
+    # 30-11 (Nacho, «quitar lo que ha quedado obsoleto»): pasado el 29N, sin «Enlazaremos aquí…» ni los avances de 2023
+    aviso = f'El escrutinio del 29N en {n}, con los datos del Ministerio del Interior; debajo, el resultado de 2023 para compararlos. '
     return (f'<style>{DIRECTO_CSS}</style><section class="directo29n" id="directo-mun" data-mun="{cod}" data-raiz="{raiz or "./"}" data-r23=\'{escape(r23)}\' aria-labelledby="resultados-29n">'
             f'<h2 id="resultados-29n">Resultados del 29N en {n}</h2>'
             f'<p class="d-aviso">{aviso}<a href="{raiz}elecciones/resultados-elecciones-generales-2026/">Resultados del 29N en toda España</a> · '
-            f'<a href="{raiz}?m={cod}">{n} en el mapa</a></p>' + frase_avances_mun(nombre, cod) + '<div class="d-cuerpo" aria-live="polite"></div>'
+            f'<a href="{raiz}?m={cod}">{n} en el mapa</a></p>' + '<div class="d-cuerpo" aria-live="polite"></div>'
             f'<script src="{raiz}generales-2026/directo-municipio.js" defer></script></section>')
 
 
@@ -551,14 +551,15 @@ def con_alias(nombre, alias):
     return f'{nombre} ({alias})' if alias else nombre
 
 
-def enlace_listas(provs, raiz):
-    """Enlace a las listas del 29N (BOE) de cada circunscripción: listas-electorales-29n/<provincia>/."""
+def enlace_listas(provs, raiz, encuesta=True):
+    """Enlace a las listas del 29N (BOE) de cada circunscripción: listas-electorales-29n/<provincia>/.
+    encuesta=False (fichas de municipio desde el 30-11): sin el enlace a la encuesta, que ya no tiene sentido tras el 29N."""
     if len(provs) == 1:
         p = provs[0]
         return (f'<p class="listas29"><a href="{raiz}listas-electorales-29n/{PROV_SLUG[p]}/">Candidatos del 29N por {escape(PROV_NOMBRE[p])}: '
                 'las listas al Congreso y al Senado, puesto a puesto →</a></p>'
-                f'<p class="listas29"><a href="{raiz}encuestas/{PROV_SLUG[p]}/">Encuesta del 29N en {escape(PROV_NOMBRE[p])}: '
-                'los escaños según la media de encuestas →</a></p>')
+                + ('' if not encuesta else f'<p class="listas29"><a href="{raiz}encuestas/{PROV_SLUG[p]}/">Encuesta del 29N en {escape(PROV_NOMBRE[p])}: '
+                'los escaños según la media de encuestas →</a></p>'))
     orden = sorted(provs, key=lambda p: PROV_NOMBRE[p])
     return ('<p class="listas29">Candidatos del 29N, las listas al Congreso y al Senado de cada provincia: '
             + ' · '.join(f'<a href="{raiz}listas-electorales-29n/{PROV_SLUG[p]}/">listas por {escape(PROV_NOMBRE[p])}</a>' for p in orden) + '.</p>'
@@ -835,8 +836,7 @@ def pagina_ciudad(cod):
     b_sec = bloque_secciones(nombre, sec)
     b_renta = bloque_renta(nombre, f'en {nombre}', sec, ciudad=True)
     b_censo, q_censo = bloque_censo(nombre, cod)
-    b_mesas, q_mesas = bloque_mesas(nombre, cod)
-    q_mesas = q_mesas + preguntas_mesa_lugar(nombre) + preguntas_correo_lugar(nombre, cod)
+    # 30-11 (Nacho): pasado el 29N salen dónde votar, la mesa, el voto por correo y la encuesta; queda el censo
     # Lo que se busca antes y durante la noche electoral es «resultados elecciones generales 2026 <municipio>» (así titulan
     # El Español o RTVE sus fichas). El título lo dice desde ya para que Google asocie la URL a esa búsqueda antes del 29N;
     # la provincia entre paréntesis separa los homónimos (Villanueva, Castrillo...) salvo cuando coincide con el nombre.
@@ -852,29 +852,27 @@ def pagina_ciudad(cod):
     # NOCHE_29N no toca title, description, H1 ni canonical: Nacho, 18-11-2026, «no cambiaremos urls ni títulos».
     about = lugar(nombre, lugar(nprov, ESPANA))
     about['@type'] = 'City'
-    faq_html, faq_ld = faq(([q_censo] if q_censo else []) + q_mesas)
-    h = [cabeza(titulo, desc, ruta, [ld_pagina(titulo, desc, ruta, about), faq_ld], nivel, nombre)]
+    faq_html, faq_ld = faq([q_censo]) if q_censo else ('', None)
+    ld = ld_pagina(titulo, desc, ruta, about)
+    ld['dateModified'] = LASTMOD[ruta] = ACT_MUN
+    h = [cabeza(titulo, desc, ruta, [ld, faq_ld], nivel, nombre)]
     raiz = RAIZ_REL
     h.append(migas_html([(raiz, 'Inicio'), (raiz + 'municipio/', 'Municipios'), (raiz + f'municipio/{PROV_SLUG[p]}/', PROV_NOMBRE[p])]))
     h.append(f'<p class="kicker">{"Capital de provincia" if cod in CAPITALES else "Municipio"} · Elecciones generales del 29N de 2026</p>'
              f'<h1 data-miga="{escape(nombre)}">Resultados de las elecciones generales 2026 en {escape(nombre)}</h1>')
     h.append(f'<p class="subtitulo">{"Censo para el 29N, r" if b_censo else "R"}esultados por {"barrio y " if b_sec else ""}sección censal, {"voto por renta, " if b_renta else ""}municipales frente a generales y las 16 generales desde 1977</p>')
-    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACTUALIZADO}">{fecha(ACTUALIZADO)}</time></p>')
+    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_MUN}">{fecha(ACT_MUN)}</time></p>')
     h.append(f'<p class="resumen">{tipo("Dato")}{entradilla(nombre, f"en {nombre}", r, serie, ccaa)}</p>')
     h.append(bloque_directo(nombre, cod, r))   # arriba: es lo que promete el título
     h.append(bloque_resultado(nombre, r))       # y justo debajo, con qué se compara: 2023
-    h.append(bloque_encuesta_prov(p, nombre))
-    h.append(bloque_donde_votar(nombre, cod))
-    h.append(bloque_te_toca_mesa(nombre, cod))
     comp = 'más' if r['part'] > rp['part'] + 0.005 else ('menos' if r['part'] < rp['part'] - 0.005 else 'casi lo mismo')
     conjunto = CCAA[ccaa][1][3:] if uni else f'la provincia de {con_alias(nprov, ALIAS_PROV.get(p))}'
     h.append(p_('Dato', f'{escape(nombre)} votó {comp} que el conjunto de {escape(conjunto)} ({pct(rp["part"])}). '
                 f'Tiene {num(fila.poblacion)} habitantes (padrón municipal del INE, 2023) y {num(len(sec)) + " secciones censales" if len(sec) > 1 else "una sola sección censal"}.'))
     h.append(f'<p><a class="vermapa" href="{raiz}?m={cod}">Ver {escape(nombre)} {"calle a calle " if b_sec else ""}en el mapa por sección censal</a></p>')
     h.append(INS.bloque(cod, nombre, raiz))   # «Inserta el mapa de … en tu web»: insertar/?t=<INE> (Nacho, 30-11)
-    h.append(enlace_listas([p], raiz))
+    h.append(enlace_listas([p], raiz, encuesta=False))
     h.append(b_censo)
-    h.append(b_mesas)
     h.append(b_sec)
     h.append(bloque_barrios(cod, nombre, BARRIOS.get(cod, [])))
     h.append(b_renta)
@@ -904,7 +902,7 @@ def pagina_ciudad(cod):
            f'<li><a href="{raiz}elecciones/mapa-electoral-seccion-censal/">Mapa electoral de España por sección censal</a></li>',
            f'<li><a href="{raiz}elecciones/que-voto-tu-calle/">Resultados calle a calle: qué votó tu sección censal desde 2004</a></li>']
     h.append('<h2>Más datos</h2><ul>' + ''.join(li) + '</ul>')
-    h.append(bloque_metodo())
+    h.append(bloque_metodo(ACT_MUN))
     h.append(PIE)
     return ruta, ''.join(h)
 
@@ -1026,10 +1024,8 @@ def pagina_barrio(cod, b, todos):
     ld['primaryImageOfPage'] = BASE + 'img/elecciones/' + FOTOS_BARRIO.get(cod, FOTO_BARRIO_GENERICA)[0]
     # en las preguntas y recuadros del 29N el barrio lleva su distrito, que es lo que se busca: «mesa electoral Chamberí»
     lugar_b = f'{nombre} ({b["distrito"]})' if b['distrito'] and slug(b['distrito']) != slug(nombre) else nombre
-    faq_b, faq_b_ld = faq([(f'¿Dónde voto en {lugar_b} el 29N?',
-                            f'En el colegio y la mesa que indica la tarjeta censal, que la Oficina del Censo Electoral envía del 2 al 10 de noviembre (<a href="{INE_PLAZOS}">INE</a>). '
-                            f'También se puede consultar en la <a href="{INE_SEDE}">sede electrónica del INE</a> o en el teléfono gratuito {TEL_CENSO}.')]
-                          + preguntas_mesa_lugar(lugar_b) + preguntas_correo_lugar(lugar_b, cod))
+    # 30-11 (Nacho): sin las preguntas de dónde votar, mesa y voto por correo, que caducaron con el 29N
+    faq_b, faq_b_ld = '', None
     h = [cabeza(titulo, desc, ruta, [ld, faq_b_ld], nivel, nombre, imagen='img/elecciones/' + FOTOS_BARRIO.get(cod, FOTO_BARRIO_GENERICA)[0])]   # las migas de pan en JSON-LD las añade esquema.py
     h.append(migas_html(pasos))
     antetitulo = (f'Pedanía de {ciudad}' if zona and zona[1] == 'pedanía' else
@@ -1050,10 +1046,6 @@ def pagina_barrio(cod, b, todos):
     lead += (f': es el {ordinal(p_part)} de los {num(n)} {tipos} de la ciudad con más participación.' if p_part and n >= 5 else '.')
     h.append(f'<p class="resumen">{tipo("Dato")}{lead}</p>')
     h.append(f'<p class="calle">¿Y en tu calle? <a href="{raiz}elecciones/que-voto-tu-calle/">Busca tu dirección</a> y mira qué votó tu sección censal en cada elección desde 2004.</p>')
-    cif_b = f'{num(r["censo"])} electores en las generales de 2023, en {num(len(cods))} {"sección censal" if len(cods) == 1 else "secciones censales"}'
-    h.append(bloque_encuesta_prov(cod[:2], lugar_b))
-    h.append(bloque_donde_votar(lugar_b, cod, cifras_barrio=cif_b))
-    h.append(bloque_te_toca_mesa(lugar_b, cod, cifras_barrio=cif_b))
     if g != gc:
         h.append(p_('Dato', f'En el conjunto de la ciudad ganó {art_partido(gc, ccaa)} ({pct(rc["pct"][gc])}); aquí, {nom_g} le saca a {art_partido(gc, ccaa) if gc != seg else "ese partido"} '
                     f'{puntos(r["pct"][g] - r["pct"][gc])} puntos.'))
@@ -1881,7 +1873,7 @@ def tema_mesa():
                   f'(<a href="{LOREG}">artículo 28 de la LOREG</a>).'))
     top = MESAS.mesas.nlargest(15)
     nom = T.MUN.set_index('mun_code').municipio
-    enl = lambda c: f'<a href="../../{CIUDADES[c]}#te-toca-mesa">{escape(nom[c])}</a>' if c in CIUDADES else escape(nom.get(c, c))
+    enl = lambda c: f'<a href="../../{CIUDADES[c]}">{escape(nom[c])}</a>' if c in CIUDADES else escape(nom.get(c, c))
     h.append('<h2 id="municipios">Cuántas mesas hay en tu municipio</h2>'
              + p_('Dato', 'Cada ficha de municipio dice cuántas mesas tuvo en las generales de 2023 y cuántas personas se sortearon. Estos son los que más tuvieron:')
              + tabla('Municipios con más mesas electorales en las generales de 2023', ['Municipio', 'Mesas', 'Personas sorteadas (titulares y suplentes)'],
