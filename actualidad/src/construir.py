@@ -2784,6 +2784,7 @@ PIEZAS += [
                  ('https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_1936', 'Wikipedia, «Elecciones generales de España de 1936» (consultada el 22-10-2026)')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='lorca-fuente-vaqueros-viznar-1936', fecha='2026-10-23',
@@ -2845,6 +2846,7 @@ PIEZAS += [
         foto=dict(src='img/actualidad/fotos/mujeres-1933-frente-popular-1936.jpg', ancho=1280, alto=720,
                   pie='Mesa electoral en las escuelas del ayuntamiento de Éibar en el referéndum del Estatuto vasco, el 5 de noviembre de 1933, presidida por Pastora Medina Corta.',
                   url='https://commons.wikimedia.org/wiki/File:01_eibar.jpg', credito='Indalecio Ojanguren, CC BY-SA 3.0, Diputación Foral de Gipuzkoa, vía Wikimedia Commons'),
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='fieles-1936-izquierda-derecha', fecha='2026-10-23',
@@ -2861,6 +2863,7 @@ PIEZAS += [
         foto=dict(src='img/actualidad/fotos/fieles-1936-izquierda-derecha.jpg', ancho=1280, alto=720,
                   pie='Cola para votar bajo la lluvia en La Guindalera, Madrid, el 16 de febrero de 1936.',
                   url='https://commons.wikimedia.org/wiki/File:1936_Spanish_general_elections.jpg', credito='Firmada «Videa y Cortés», dominio público, vía Wikimedia Commons'),
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='abstencion-anarquista-cnt-1933-1936', fecha='2026-10-23',
