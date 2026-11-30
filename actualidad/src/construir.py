@@ -2000,6 +2000,8 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.equaltimes.org/los-barrios-pobres-cada-vez-votan', 'María José Carmona, Los barrios pobres cada vez votan menos… y a nadie le importa, Equal Times (26-4-2019)'), ('https://revistas.um.es/sh/article/download/451231/291101/1533611', 'José Manuel Trujillo, Sociología Histórica (2020)')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 08:45',
+        correcciones='30-11-2026: la sección con menor participación de España (22,1 %) es la de la Cañada Real, en el distrito de Villa de Vallecas; aparecía por error como «Casco Histórico de Vallecas». Las cifras no cambian.',
     ),
     dict(
         slug='edad-voto-secciones-29n',
@@ -2070,6 +2072,8 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 08:45',
+        correcciones='30-11-2026: la sección con menor participación de España (22,1 %) es la de la Cañada Real, en el distrito de Villa de Vallecas; aparecía por error como «Casco Histórico de Vallecas». Las cifras no cambian.',
     ),
     dict(
         slug='renta-voto-secciones-29n',
