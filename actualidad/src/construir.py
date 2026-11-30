@@ -5708,7 +5708,8 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['cambios-ganador-municipios-elecciones-generales-29n'] = 'Cambios de ganador'
 PIEZAS += [dict(
-    slug='vuelcos-municipios-elecciones-generales-29n', fecha='2026-11-30',
+    slug='vuelcos-municipios-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 07:00',
+    correcciones='30-11-2026: las subidas y bajadas de cada partido se cuentan solo donde tuvo lista los dos años. Vox no se presentó en Santa Cruz de Tenerife en 2023 y contábamos como subida sus 54 municipios (antes, «Vox sube en 7.073 de 8.065»; el mayor vuelco era Vox en El Tanque); el Frente Amplio no tiene lista en Teruel, Ceuta ni Melilla (antes, «el espacio de Sumar baja en 7.125» y caía más en Melilla, Ceuta y Teruel).',
     titulo=_REP29['vuelcos-municipios-elecciones-generales-29n'][0], descripcion=_REP29['vuelcos-municipios-elecciones-generales-29n'][1],
     serie='29n', figura=0,
     compara='Cuánto subió o bajó cada partido en cada municipio el 29N frente a 2023, en puntos y en votos; los mayores cambios, los municipios que menos se movieron y lo que conserva el espacio de Sumar.',
@@ -5768,7 +5769,8 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['urda-adamuz-trenes-voto-elecciones-generales-29n'] = 'Urda y Adamuz'
 PIEZAS += [dict(
-    slug='ccaa-gobierno-pp-vox-voto-elecciones-generales-29n', fecha='2026-11-30',
+    slug='ccaa-gobierno-pp-vox-voto-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 07:00',
+    correcciones='30-11-2026: Vox no se presentó en Santa Cruz de Tenerife en 2023. Esa provincia queda fuera de la comparación: el resto de España pasa de +3,5 a +3,1 puntos para Vox, y Canarias, que aparecía como donde más subía Vox (+11,7), se mide solo con Las Palmas.',
     titulo=_REP29['ccaa-gobierno-pp-vox-voto-elecciones-generales-29n'][0], descripcion=_REP29['ccaa-gobierno-pp-vox-voto-elecciones-generales-29n'][1],
     serie='29n', figura=0,
     compara='El voto al PP y a Vox el 29N en Andalucía, Aragón, Castilla y León y Extremadura, las cuatro comunidades con gobierno de los dos, frente a 2023 y al resto de España, por comunidad, provincia y municipio.',

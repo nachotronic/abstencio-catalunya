@@ -15,8 +15,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"G['dPP']\"])"
     },
     {
-      "texto": "resto de España, Vox sube 3,5 y el PP se queda igual.",
-      "cifra": "3,5",
+      "texto": "Cruz de Tenerife, Vox sube 3,1 y el PP apenas se mueve.",
+      "cifra": "3,1",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"RESTO['dVOX']\"]"
     },
     {
@@ -35,24 +35,24 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables']['len(C26)']"
     },
     {
-      "texto": "el resto de España subió 3,5. El PP, en cambio, bajó",
-      "cifra": "3,5",
+      "texto": "tuvo lista en 2023, subió 3,1. El PP, en cambio, bajó",
+      "cifra": "3,1",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"RESTO['dVOX']\"]"
     },
     {
-      "texto": "3,5. El PP, en cambio, bajó 1,0 puntos en esas cuatro",
+      "texto": "3,1. El PP, en cambio, bajó 1,0 puntos en esas cuatro",
       "cifra": "1,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"G['dPP']\"])"
     },
     {
-      "texto": "cuatro comunidades, hasta el 36,6 %, mientras en el resto",
+      "texto": "cuatro comunidades, hasta el 36,6 %, mientras en ese resto",
       "cifra": "36,6",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"G['PP']\"]"
     },
     {
-      "texto": "de España se quedó igual (-0,0).",
-      "cifra": "0,0",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"RESTO['dPP']\"])"
+      "texto": "España apenas se movió (+0,2).",
+      "cifra": "0,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"RESTO['dPP']\"]"
     },
     {
       "texto": "las cuatro: allí el PP bajó 2,0 puntos y Vox subió 4,6.",
@@ -142,7 +142,7 @@
     {
       "texto": "tres: +4,0 puntos en Aragón, +3,1 puntos en Castilla y",
       "cifra": "3,1",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['06']['dVOX']\"]"
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"RESTO['dVOX']\"]"
     },
     {
       "texto": "puntos en Castilla y León y +3,4 puntos en Extremadura.",
@@ -150,19 +150,19 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['08']['dPP']\"]"
     },
     {
-      "texto": "España fue en Canarias (+11,7), La Rioja (+7,9) y",
-      "cifra": "11,7",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"CC['canarias']['dVOX']\"]"
-    },
-    {
-      "texto": "Canarias (+11,7), La Rioja (+7,9) y Asturias (+5,3),",
+      "texto": "España fue en La Rioja (+7,9), Asturias (+5,3) y",
       "cifra": "7,9",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['26']['dVOX']\"]"
     },
     {
-      "texto": "Rioja (+7,9) y Asturias (+5,3), ninguna de ellas con",
+      "texto": "Rioja (+7,9), Asturias (+5,3) y Illes Balears (+5,0),",
       "cifra": "5,3",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['17']['dVOX']\"]"
+    },
+    {
+      "texto": "(+5,3) y Illes Balears (+5,0), ninguna de ellas con",
+      "cifra": "5,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables']['len(EG26)']"
     }
   ],
   "externas": [
