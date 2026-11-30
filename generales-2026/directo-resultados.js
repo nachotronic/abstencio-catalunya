@@ -13,6 +13,8 @@
   if (!caja) return;
   const BASE = new URL('generales-2026/', new URL(caja.dataset.raiz || './', location.href));
   const pct = x => (x * 100).toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' %';
+  // escrutado: de 99,95 % a 100 % (sin llegar) con dos decimales, para no poner «100,0 %» antes de tiempo
+  const pctEsc = x => x >= 0.9995 && x < 1 ? Math.min(Math.round(x * 10000) / 100, 99.99).toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' %' : pct(x);
   const nf = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -111,14 +113,14 @@
     caja.querySelector('.d-aviso').hidden = true;
     const vivo = !F.simulacro && ce < ct * 0.999;   // la banda «En directo» solo con datos reales y mientras falte escrutar
     let h = (vivo ? `<p class="d-vivo"><span class="d-punto"></span>En directo · última actualización a las ${hora}</p>` : '')
-      + `<p class="d-estado">${F.simulacro ? '<b>Simulacro con datos del 23J.</b> ' : ''}${esc(nombre)} · escrutado el ${pct(ce / ct)} del censo · actualizado a las ${hora}</p>`;
+      + `<p class="d-estado">${F.simulacro ? '<b>Simulacro con datos del 23J.</b> ' : ''}${esc(nombre)} · escrutado el ${pctEsc(ce / ct)} del censo · actualizado a las ${hora}</p>`;
     const mas = ord.reduce((m, x) => x.v > m.v ? x : m, ord[0]);   // la más votada (ord va por escaños)
-    h += `<p data-tipo="dato">Con el ${pct(ce / ct)} del censo escrutado, ${esc(mas.n)} es la candidatura más votada, con el ${pct(mas.v / val)} del voto válido. `
+    h += `<p data-tipo="dato">Con el ${pctEsc(ce / ct)} del censo escrutado, ${esc(mas.n)} es la candidatura más votada, con el ${pct(mas.v / val)} del voto válido. `
       + `Participación en las mesas escrutadas: ${pct(vot / ce)}.</p>`;
     const mx = Math.max(...ord.map(x => x.v));
     h += '<div class="d-barras">' + ord.slice(0, 12).map(x => `<div class="d-fila"><span class="d-et">${esc(x.n)}</span>`
       + `<span class="d-bar"><i style="width:${(x.v / mx * 100).toFixed(1)}%;background:${x.col}"></i></span><span class="d-va">${pct(x.v / val)}${d23(x.k, v => pct(v / val23))}</span></div>`).join('') + '</div>';
-    h += '<table class="d-tabla"><caption>Votos' + (conEsc ? ' y escaños' : '') + ` del 29N en España (${pct(ce / ct)} escrutado)</caption><thead><tr><th>Candidatura</th><th>Votos</th><th>% voto válido</th>`
+    h += '<table class="d-tabla"><caption>Votos' + (conEsc ? ' y escaños' : '') + ` del 29N en España (${pctEsc(ce / ct)} escrutado)</caption><thead><tr><th>Candidatura</th><th>Votos</th><th>% voto válido</th>`
       + (conEsc ? '<th>Escaños</th>' : '') + '</tr></thead><tbody>'
       + ord.map(x => `<tr><td><i class="d-pt" style="background:${x.col}"></i>${esc(x.n)}</td><td>${nf(x.v)}${d23(x.k, nf)}</td><td>${pct(x.v / val)}${d23(x.k, v => pct(v / val23))}</td>${conEsc ? `<td>${x.e}</td>` : ''}</tr>`).join('')
       + (resto ? `<tr><td>Otras</td><td>${nf(resto)}</td><td>${pct(resto / val)}</td>${conEsc ? '<td>0</td>' : ''}</tr>` : '')

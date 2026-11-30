@@ -39,6 +39,13 @@ def pct(x):
     return f'{x * 100:.1f}'.replace('.', ',') + ' %'
 
 
+def pct_esc(x):
+    # escrutado: con un decimal, 99,95 % o más saldría «100,0 %» sin estar todo escrutado; ahí, dos decimales (tope 99,99)
+    if 0.9995 <= x < 1:
+        return f'{min(round(x * 100, 2), 99.99):.2f}'.replace('.', ',') + ' %'
+    return pct(x)
+
+
 def miles(n):
     return f'{round(n):,}'.replace(',', '.')
 
@@ -150,11 +157,11 @@ def resumen(F, meta):
 def bloque_html(R):
     e = html.escape
     mas = max(R['filas'], key=lambda x: x[1])   # la más votada (las filas van por escaños)
-    p = (f'<p class="d-estado">Escrutado el {pct(R["esc"])} del censo · datos de las {R["hora"]}</p>'
-         f'<p data-tipo="dato">Con el {pct(R["esc"])} del censo escrutado, {e(mas[0])} es la candidatura más votada, '
+    p = (f'<p class="d-estado">Escrutado el {pct_esc(R["esc"])} del censo · datos de las {R["hora"]}</p>'
+         f'<p data-tipo="dato">Con el {pct_esc(R["esc"])} del censo escrutado, {e(mas[0])} es la candidatura más votada, '
          f'con el {pct(mas[1] / R["val"])} del voto válido. Participación en las mesas escrutadas: {pct(R["part"])}.</p>')
     cab = '<th>Escaños</th>' if R['con_esc'] else ''
-    t = (f'<table class="d-tabla"><caption>Votos{" y escaños" if R["con_esc"] else ""} del 29N en España ({pct(R["esc"])} escrutado)</caption>'
+    t = (f'<table class="d-tabla"><caption>Votos{" y escaños" if R["con_esc"] else ""} del 29N en España ({pct_esc(R["esc"])} escrutado)</caption>'
          f'<thead><tr><th>Candidatura</th><th>Votos</th><th>% voto válido</th>{cab}</tr></thead><tbody>')
     for n, v, s in R['filas']:
         t += f'<tr><td>{e(n)}</td><td>{miles(v)}</td><td>{pct(v / R["val"])}</td>' + (f'<td>{s}</td>' if R['con_esc'] else '') + '</tr>'
@@ -170,7 +177,7 @@ def bloque_html(R):
 def linea_llms(R):
     partes = [f'{n} {pct(v / R["val"])}' + (f' y {s} escaños' if R['con_esc'] else '') for n, v, s in R['filas'][:8]]
     return (f'<!--foto29n-->- [Resultados de las elecciones generales del 29N de 2026]({URL_PAGINA}): escrutinio provisional del '
-            f'Ministerio del Interior, {pct(R["esc"])} escrutado a las {R["hora"]} del {R["fecha"].day} de noviembre de 2026 (hora peninsular). '
+            f'Ministerio del Interior, {pct_esc(R["esc"])} escrutado a las {R["hora"]} del {R["fecha"].day} de noviembre de 2026 (hora peninsular). '
             + '; '.join(partes) + '.<!--/foto29n-->')
 
 
@@ -179,7 +186,7 @@ def escribe(R):
     t = PAGINA.read_text(encoding='utf-8')
     previo = re.search(r'<!--foto29n--><p class="d-estado">Escrutado el ([\d,]+) %', t)
     if previo and R['esc'] * 100 < float(previo.group(1).replace(',', '.')) - 0.1:   # nunca hacia atrás (dato viejo o caché)
-        print(f'El escrutado baja de {previo.group(1)} % a {pct(R["esc"])}: no se publica'); return []
+        print(f'El escrutado baja de {previo.group(1)} % a {pct_esc(R["esc"])}: no se publica'); return []
     b = bloque_html(R)
     if '<!--foto29n-->' in t:
         n = re.sub(r'<!--foto29n-->.*?<!--/foto29n-->', lambda m: b, t, count=1, flags=re.S)
@@ -239,7 +246,7 @@ def main():
     if not R:
         print('Sin datos publicables del 29N (simulacro, antes de las 21:00, otro día o sin escrutinio): nada que hacer'); return
     c = escribe(R)
-    print(f'Escrutado {pct(R["esc"])} a las {R["hora"]}:', ', '.join(c) or 'sin cambios')
+    print(f'Escrutado {pct_esc(R["esc"])} a las {R["hora"]}:', ', '.join(c) or 'sin cambios')
 
 
 if __name__ == '__main__':
