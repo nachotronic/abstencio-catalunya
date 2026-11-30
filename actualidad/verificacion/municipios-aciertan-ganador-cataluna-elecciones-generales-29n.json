@@ -1,7 +1,8 @@
 {
   "pieza": "municipios-aciertan-ganador-cataluna-elecciones-generales-29n",
   "_datos_disponibles": {
-    "D": "dict"
+    "D": "dict",
+    "GG": "dict"
   },
   "cifras": [
     {
@@ -55,16 +56,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"29,1\"]"
     },
     {
-      "texto": "29,1 %, por delante de ERC (19,8 %) y el PP (16,9 %).",
-      "cifra": "19,8",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"19,8\"]"
-    },
-    {
-      "texto": "de ERC (19,8 %) y el PP (16,9 %).",
-      "cifra": "16,9",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"16,9\"]"
-    },
-    {
       "texto": "Otros siete acertaron 16 de las",
       "cifra": "siete",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(CASI)']"
@@ -115,19 +106,292 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
     },
     {
-      "texto": "más votado el 29N en los ocho que han votado al ganador",
-      "cifra": "ocho",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
+      "texto": "29,1 %, por delante de ERC (19,8 %), el PP (16,9 %),",
+      "cifra": "19,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"REUS_V['ERC']\"]"
     },
     {
-      "texto": "ganador de Cataluña en las 17 generales, con borde",
+      "texto": "delante de ERC (19,8 %), el PP (16,9 %), Vox (15,7 %) y Junts",
+      "cifra": "16,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"REUS_V['PP']\"]"
+    },
+    {
+      "texto": "%), el PP (16,9 %), Vox (15,7 %) y Junts (9,3 %).",
+      "cifra": "15,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"REUS_V['VOX']\"]"
+    },
+    {
+      "texto": "%), Vox (15,7 %) y Junts (9,3 %). En 2023 el PSC había",
+      "cifra": "9,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"REUS_V['JUNTS']\"]"
+    },
+    {
+      "texto": "PSC había sacado allí el 34,1 % y ERC, el 12,6 %:",
+      "cifra": "34,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"REUS23['PSOE']\"]"
+    },
+    {
+      "texto": "allí el 34,1 % y ERC, el 12,6 %: el PSC baja y ERC",
+      "cifra": "12,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"REUS23['ERC']\"]"
+    },
+    {
+      "texto": "mucho al de Cataluña. En 14 de las 17 generales,",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(fams)\"]"
+    },
+    {
+      "texto": "de Cataluña. En 14 de las 17 generales, la diferencia",
       "cifra": "17",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
     },
     {
-      "texto": "con borde oscuro, y en los siete que fallaron una vez.",
+      "texto": "En Comú Podem sacó en Reus 6,4 puntos menos que en",
+      "cifra": "6,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"DIF_REUS['2015_12']\"])"
+    },
+    {
+      "texto": "29N, la diferencia fue de 0,3 puntos.",
+      "cifra": "0,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"CATP['estudios_sup_2021']\"]"
+    },
+    {
+      "texto": "Para saber si los ocho se parecen de verdad",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']",
+      "_donde": "dato"
+    },
+    {
+      "texto": "Reus está a 6,2 puntos y es el 21.º",
+      "cifra": "6,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"REUS_DIS\"]"
+    },
+    {
+      "texto": "parece a Cataluña de los 946. Sant Joan de Vilatorrada",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "de Vilatorrada es el 12.º. Siete de los ocho están por",
+      "cifra": "Siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['OCHO_MEJOR_MEDIANA']",
+      "_donde": "dato"
+    },
+    {
+      "texto": "es el 12.º. Siete de los ocho están por debajo de",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']",
+      "_donde": "dato"
+    },
+    {
+      "texto": "de la mediana de Cataluña (18,8 puntos). La excepción",
+      "cifra": "18,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"MED_DIS\"]"
+    },
+    {
+      "texto": "pequeño, donde el PSC sacó el 39,8 %: acierta el ganador,",
+      "cifra": "39,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"39,8\"]"
+    },
+    {
+      "texto": "voto mucho más concentrado (20,3 puntos, puesto 533).",
+      "cifra": "20,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"20,3\"]"
+    },
+    {
+      "texto": "concentrado (20,3 puntos, puesto 533).",
+      "cifra": "533",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"PUESTO['43125']\"]"
+    },
+    {
+      "texto": "Joan de Vilatorrada: PSC 28,4 %, ERC 20,5 %, PP 14,3",
+      "cifra": "28,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"28,4\"]"
+    },
+    {
+      "texto": "Vilatorrada: PSC 28,4 %, ERC 20,5 %, PP 14,3 %. Sant Vicenç",
+      "cifra": "20,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"20,5\"]"
+    },
+    {
+      "texto": "PSC 28,4 %, ERC 20,5 %, PP 14,3 %. Sant Vicenç de Castellet:",
+      "cifra": "14,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"14,3\"]"
+    },
+    {
+      "texto": "Vicenç de Castellet: PSC 31,4 %, ERC 21,6 %, Vox 12,6",
+      "cifra": "31,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"HRP['2011_11']\"]"
+    },
+    {
+      "texto": "Castellet: PSC 31,4 %, ERC 21,6 %, Vox 12,6 %. Ulldecona:",
+      "cifra": "21,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"21,6\"]"
+    },
+    {
+      "texto": "PSC 31,4 %, ERC 21,6 %, Vox 12,6 %. Ulldecona: PSC 32,4",
+      "cifra": "12,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"REUS23['ERC']\"]"
+    },
+    {
+      "texto": "Vox 12,6 %. Ulldecona: PSC 32,4 %, ERC 22,7 %, PP 17,0",
+      "cifra": "32,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"32,4\"]"
+    },
+    {
+      "texto": "Ulldecona: PSC 32,4 %, ERC 22,7 %, PP 17,0 %. Òdena:",
+      "cifra": "22,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"CWP['2019_11']\"]"
+    },
+    {
+      "texto": "PSC 32,4 %, ERC 22,7 %, PP 17,0 %. Òdena: PSC 27,5 %,",
+      "cifra": "17,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
+    },
+    {
+      "texto": "%, PP 17,0 %. Òdena: PSC 27,5 %, ERC 21,4 %, PP 13,9",
+      "cifra": "27,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"27,5\"]"
+    },
+    {
+      "texto": "%. Òdena: PSC 27,5 %, ERC 21,4 %, PP 13,9 %. Vallmoll:",
+      "cifra": "21,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"21,4\"]"
+    },
+    {
+      "texto": "PSC 27,5 %, ERC 21,4 %, PP 13,9 %. Vallmoll: PSC 25,5",
+      "cifra": "13,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"13,9\"]"
+    },
+    {
+      "texto": "PP 13,9 %. Vallmoll: PSC 25,5 %, ERC 20,9 %, Vox 18,7",
+      "cifra": "25,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"25,5\"]"
+    },
+    {
+      "texto": "Vallmoll: PSC 25,5 %, ERC 20,9 %, Vox 18,7 %. Riba-roja",
+      "cifra": "20,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"20,9\"]"
+    },
+    {
+      "texto": "PSC 25,5 %, ERC 20,9 %, Vox 18,7 %. Riba-roja d'Ebre:",
+      "cifra": "18,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"18,7\"]"
+    },
+    {
+      "texto": "%. Riba-roja d'Ebre: PSC 39,8 %, ERC 28,0 %, PP 12,5",
+      "cifra": "39,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"39,8\"]"
+    },
+    {
+      "texto": "Riba-roja d'Ebre: PSC 39,8 %, ERC 28,0 %, PP 12,5 %.",
+      "cifra": "28,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"DIST[12]\"]"
+    },
+    {
+      "texto": "PSC 39,8 %, ERC 28,0 %, PP 12,5 %.",
+      "cifra": "12,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"12,5\"]"
+    },
+    {
+      "texto": "Sentmenat llevaba 16 aciertos seguidos. El",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(TOT)\"]"
+    },
+    {
+      "texto": "seguidos. El 29N votó a ERC por 38 votos: 1.425 frente",
+      "cifra": "38",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"HRP['1989_10']\"]"
+    },
+    {
+      "texto": "votó a ERC por 38 votos: 1.425 frente a 1.387 del PSC",
+      "cifra": "1.425",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"SENT_ERC\"]"
+    },
+    {
+      "texto": "38 votos: 1.425 frente a 1.387 del PSC (ERC 24,9 %,",
+      "cifra": "1.387",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"SENT_PSC\"]"
+    },
+    {
+      "texto": "frente a 1.387 del PSC (ERC 24,9 %, PSC 24,2 %, Vox 14,3",
+      "cifra": "24,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"CWP['2015_12']\"]"
+    },
+    {
+      "texto": "del PSC (ERC 24,9 %, PSC 24,2 %, Vox 14,3 %). En El",
+      "cifra": "24,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"HRP['2019_04']\"]"
+    },
+    {
+      "texto": "(ERC 24,9 %, PSC 24,2 %, Vox 14,3 %). En El Papiol y en",
+      "cifra": "14,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"14,3\"]"
+    },
+    {
+      "texto": "Castellbisbal el PSC ganó el 29N por 3 y 4 votos: 703 frente",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto']['703'] - json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto']['700']"
+    },
+    {
+      "texto": "el PSC ganó el 29N por 3 y 4 votos: 703 frente a",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CAT)\"]"
+    },
+    {
+      "texto": "ganó el 29N por 3 y 4 votos: 703 frente a 700 de ERC",
+      "cifra": "703",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"703\"]"
+    },
+    {
+      "texto": "3 y 4 votos: 703 frente a 700 de ERC en El Papiol,",
+      "cifra": "700",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"700\"]"
+    },
+    {
+      "texto": "700 de ERC en El Papiol, y 2.046 frente a 2.042 en Castellbisbal.",
+      "cifra": "2.046",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"2.046\"]"
+    },
+    {
+      "texto": "Papiol, y 2.046 frente a 2.042 en Castellbisbal.",
+      "cifra": "2.042",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"2.042\"]"
+    },
+    {
+      "texto": "Ocho municipios distintos",
+      "cifra": "Ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']",
+      "_donde": "intertítulo"
+    },
+    {
+      "texto": "intenso y con borde, los ocho que han votado al ganador",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']",
+      "_donde": "pie"
+    },
+    {
+      "texto": "ganador de Cataluña en las 17 generales; en rosa claro,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
+    },
+    {
+      "texto": "generales; en rosa claro, los siete que solo fallaron una.",
       "cifra": "siete",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(CASI)']"
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(CASI)']",
+      "_donde": "pie"
+    },
+    {
+      "texto": "Ocho municipios muy distintosPoblación,",
+      "cifra": "Ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']",
+      "_donde": "pie"
+    },
+    {
+      "texto": "extranjeros, estudios y paro de los ocho que siempre aciertan,",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']",
+      "_donde": "pie"
     }
   ],
   "externas": [],
@@ -139,6 +403,14 @@
     {
       "texto": "generales. El PSC ganó las diez primeras generales,",
       "motivo": "número en letra: elementos que se nombran en la misma frase (ganadores PSC, CiU, En Comú Podem y ERC; generales de 1977 a 2008)"
+    },
+    {
+      "texto": "Cataluña fue de menos de 3 puntos. La mayor fue",
+      "motivo": "umbral elegido para describir la diferencia (no es un dato)"
+    },
+    {
+      "texto": "Hace casi cuatro años, en una columna",
+      "motivo": "fecha: la columna de Josep Cruset es del 14-1-2023, casi cuatro años antes del 29N"
     }
   ],
   "permitir_espana": []
