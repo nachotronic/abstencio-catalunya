@@ -98,6 +98,11 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['BLOQ']"
     },
     {
+      "texto": "noes, como dice el artículo 99 de la Constitución.",
+      "cifra": "99",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['ESC_S']"
+    },
+    {
       "texto": "resultados del 29N, PP y Vox suman 186: con el sí de los dos,",
       "cifra": "186",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['DCHA']"
@@ -153,9 +158,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['len(PP_MAY)']"
     },
     {
-      "texto": "Rollán Ojeda (PP, Madrid), con 1.522.255 votos.",
-      "cifra": "1.522.255",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['texto']['1.522.255'])"
+      "texto": "Rollán Ojeda (PP, Madrid), con 1.735.753 votos.",
+      "cifra": "1.735.753",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['texto']['1.735.753'])"
     },
     {
       "texto": "(artículo 159). El Senado tiene 209 senadores elegidos (1",
@@ -213,17 +218,17 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['texto']['75'])"
     },
     {
-      "texto": "provisional del Senado, con el 94,9 % escrutado: un senador",
-      "cifra": "94,9",
+      "texto": "provisional del Senado, con el 99,3 % escrutado: un senador",
+      "cifra": "99,3",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['ESC_S']"
     },
     {
-      "texto": "29NSenadores por candidatura, con el 94,9 % escrutado. Sin los",
-      "cifra": "94,9",
+      "texto": "29NSenadores por candidatura, con el 99,3 % escrutado. Sin los",
+      "cifra": "99,3",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['ESC_S']"
     },
     {
-      "texto": "94,9 % escrutado. Sin los 58 que designan los parlamentos",
+      "texto": "99,3 % escrutado. Sin los 58 que designan los parlamentos",
       "cifra": "58",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['DESIG']"
     }
@@ -259,10 +264,6 @@
     },
     {
       "texto": "diputados, y en la segunda, 48 horas después, basta",
-      "motivo": "constante legal, fecha o artículo, no un dato"
-    },
-    {
-      "texto": "noes, como dice el artículo 99 de la Constitución.",
       "motivo": "constante legal, fecha o artículo, no un dato"
     },
     {

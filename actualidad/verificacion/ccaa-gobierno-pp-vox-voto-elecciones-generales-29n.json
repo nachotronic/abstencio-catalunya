@@ -65,17 +65,17 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"A_['dVOX']\"]"
     },
     {
-      "texto": "tres, el PP subió: Aragón (+0,3), Castilla y León (+1,4)",
+      "texto": "tres, el PP subió: Aragón (+0,3), Castilla y León (+1,3)",
       "cifra": "0,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"ES['dPP']\"])"
     },
     {
-      "texto": "(+0,3), Castilla y León (+1,4) y Extremadura (+0,7).",
-      "cifra": "1,4",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['40']['dPP']\"])"
+      "texto": "(+0,3), Castilla y León (+1,3) y Extremadura (+0,7).",
+      "cifra": "1,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['39']['dPP']\"]"
     },
     {
-      "texto": "León (+1,4) y Extremadura (+0,7).",
+      "texto": "León (+1,3) y Extremadura (+0,7).",
       "cifra": "0,7",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['02']['dPP']\"]"
     },

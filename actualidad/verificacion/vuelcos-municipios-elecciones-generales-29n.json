@@ -5,18 +5,18 @@
   },
   "cifras": [
     {
-      "texto": "Vox sube en 7.071 de 8.063 municipios",
-      "cifra": "7.071",
+      "texto": "Vox sube en 7.073 de 8.065 municipios",
+      "cifra": "7.073",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['VOX']['sube']\"]"
     },
     {
-      "texto": "Vox sube en 7.071 de 8.063 municipios y el espacio",
-      "cifra": "8.063",
+      "texto": "Vox sube en 7.073 de 8.065 municipios y el espacio",
+      "cifra": "8.065",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['VOX']['total']\"]"
     },
     {
-      "texto": "espacio de Sumar baja en 7.123: los vuelcos del 29N,",
-      "cifra": "7.123",
+      "texto": "espacio de Sumar baja en 7.125: los vuelcos del 29N,",
+      "cifra": "7.125",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['SUMAR']['baja']\"]"
     },
     {
@@ -50,13 +50,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['VOX']\"]"
     },
     {
-      "texto": "del voto válido y subió en 7.071 de los 8.063 municipios",
-      "cifra": "7.071",
+      "texto": "del voto válido y subió en 7.073 de los 8.065 municipios",
+      "cifra": "7.073",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['VOX']['sube']\"]"
     },
     {
-      "texto": "válido y subió en 7.071 de los 8.063 municipios donde se",
-      "cifra": "8.063",
+      "texto": "válido y subió en 7.073 de los 8.065 municipios donde se",
+      "cifra": "8.065",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['VOX']['total']\"]"
     },
     {
@@ -65,17 +65,17 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP23['SUMAR']\"]"
     },
     {
-      "texto": "Podemos, cayó del 12,3 % al 7,1 % y bajó en 7.123. El",
+      "texto": "Podemos, cayó del 12,3 % al 7,1 % y bajó en 7.125. El",
       "cifra": "7,1",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['SUMAR']\"]"
     },
     {
-      "texto": "12,3 % al 7,1 % y bajó en 7.123. El PP bajó del 33,3",
-      "cifra": "7.123",
+      "texto": "12,3 % al 7,1 % y bajó en 7.125. El PP bajó del 33,3",
+      "cifra": "7.125",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['SUMAR']['baja']\"]"
     },
     {
-      "texto": "en 7.123. El PP bajó del 33,3 % al 33,0 % y el PSOE,",
+      "texto": "en 7.125. El PP bajó del 33,3 % al 33,0 % y el PSOE,",
       "cifra": "33,3",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP23['PP']\"]"
     },
@@ -95,23 +95,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['PSOE']\"]"
     },
     {
-      "texto": "coincide: el PP sube en votos en 4.818 municipios, pero en",
-      "cifra": "4.818",
+      "texto": "coincide: el PP sube en votos en 4.826 municipios, pero en",
+      "cifra": "4.826",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['PP']['sube_v']\"]"
     },
     {
-      "texto": "pero en porcentaje solo en 3.754; el PSOE, en 4.551 y",
-      "cifra": "3.754",
+      "texto": "pero en porcentaje solo en 3.755; el PSOE, en 4.557 y",
+      "cifra": "3.755",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['PP']['sube']\"]"
     },
     {
-      "texto": "solo en 3.754; el PSOE, en 4.551 y 3.610. Cuando votan",
-      "cifra": "4.551",
+      "texto": "solo en 3.755; el PSOE, en 4.557 y 3.611. Cuando votan",
+      "cifra": "4.557",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['PSOE']['sube_v']\"]"
     },
     {
-      "texto": "3.754; el PSOE, en 4.551 y 3.610. Cuando votan muchos",
-      "cifra": "3.610",
+      "texto": "3.755; el PSOE, en 4.557 y 3.611. Cuando votan muchos",
+      "cifra": "3.611",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['PSOE']['sube']\"]"
     },
     {
@@ -190,32 +190,32 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['12,2'])"
     },
     {
-      "texto": "En 2023, Sumar sacó 3.014.628 votos en España sin",
-      "cifra": "3.014.628",
+      "texto": "En 2023, Sumar sacó 3.014.745 votos en España sin",
+      "cifra": "3.014.745",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"VOT23['SUMAR']\"]"
     },
     {
-      "texto": "listas de cada comunidad suman 1.907.041 (6,7 %) y Podemos, 91.636",
-      "cifra": "1.907.041",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['1.907.041'])"
+      "texto": "listas de cada comunidad suman 1.907.783 (6,7 %) y Podemos, 91.657",
+      "cifra": "1.907.783",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['1.907.783'])"
     },
     {
-      "texto": "comunidad suman 1.907.041 (6,7 %) y Podemos, 91.636",
+      "texto": "comunidad suman 1.907.783 (6,7 %) y Podemos, 91.657",
       "cifra": "6,7",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['ESP_FA']"
     },
     {
-      "texto": "1.907.041 (6,7 %) y Podemos, 91.636 (0,3 %): juntos, 66",
-      "cifra": "91.636",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['91.636'])"
+      "texto": "1.907.783 (6,7 %) y Podemos, 91.657 (0,3 %): juntos, 66",
+      "cifra": "91.657",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['91.657'])"
     },
     {
-      "texto": "(6,7 %) y Podemos, 91.636 (0,3 %): juntos, 66 votos",
+      "texto": "(6,7 %) y Podemos, 91.657 (0,3 %): juntos, 66 votos",
       "cifra": "0,3",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['ESP_POD']"
     },
     {
-      "texto": "Podemos, 91.636 (0,3 %): juntos, 66 votos por cada 100 de",
+      "texto": "Podemos, 91.657 (0,3 %): juntos, 66 votos por cada 100 de",
       "cifra": "66",
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['66'])"
     },
@@ -285,12 +285,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['ESP_SALF']"
     },
     {
-      "texto": "Vox sube en 7.071 municipios; el espacio",
-      "cifra": "7.071",
+      "texto": "Vox sube en 7.073 municipios; el espacio",
+      "cifra": "7.073",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['VOX']['sube']\"]"
     },
     {
-      "texto": "espacio de Sumar baja en 7.123Municipios donde",
+      "texto": "espacio de Sumar baja en 7.125Municipios donde",
       "cifra": "7",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['ESP_FA']"
     },

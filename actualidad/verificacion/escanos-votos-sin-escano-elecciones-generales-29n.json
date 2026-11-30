@@ -3,24 +3,24 @@
   "_datos_disponibles": {},
   "cifras": [
     {
-      "texto": "de Asturias se decidió por 122 votos, y 2.380.169 votos",
+      "texto": "de Asturias se decidió por 122 votos, y 2.381.183 votos",
       "cifra": "122",
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['122'])"
     },
     {
-      "texto": "decidió por 122 votos, y 2.380.169 votos se quedaron sin",
-      "cifra": "2.380.169",
+      "texto": "decidió por 122 votos, y 2.381.183 votos se quedaron sin",
+      "cifra": "2.381.183",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['PERD_TOT']"
     },
     {
-      "texto": "Canaria cada escaño le costó 64.301 votos y al Frente Amplio,",
-      "cifra": "64.301",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['64.301'])"
+      "texto": "Canaria cada escaño le costó 64.533 votos y al Frente Amplio,",
+      "cifra": "64.533",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['64.533'])"
     },
     {
-      "texto": "votos y al Frente Amplio, 146.701. Con una sola circunscripción,",
-      "cifra": "146.701",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['146.701'])"
+      "texto": "votos y al Frente Amplio, 146.758. Con una sola circunscripción,",
+      "cifra": "146.758",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['146.758'])"
     },
     {
       "texto": "circunscripción, PP y Vox tendrían 178 escaños. Y falta el",
@@ -133,17 +133,7 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['1.478'])"
     },
     {
-      "texto": "fuera en 2023), A Coruña (1.514 votos de margen; 10.243",
-      "cifra": "1.514",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['1.514'])"
-    },
-    {
-      "texto": "Coruña (1.514 votos de margen; 10.243 votos válidos desde",
-      "cifra": "10.243",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['10.243'])"
-    },
-    {
-      "texto": "2023) y València/Valencia (1.558 votos de margen; 7.377",
+      "texto": "2023), València/Valencia (1.558 votos de margen; 7.377",
       "cifra": "1.558",
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['1.558'])"
     },
@@ -153,68 +143,78 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['7.377'])"
     },
     {
+      "texto": "fuera en 2023) y A Coruña (1.619 votos de margen; 10.243",
+      "cifra": "1.619",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['1.619'])"
+    },
+    {
+      "texto": "Coruña (1.619 votos de margen; 10.243 votos válidos desde",
+      "cifra": "10.243",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['10.243'])"
+    },
+    {
       "texto": "Repartidos los 350 escaños, a Coalición",
       "cifra": "350",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['ESC_TOT']"
     },
     {
-      "texto": "cada diputado le salió por 64.301 votos, el precio más",
-      "cifra": "64.301",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['64.301'])"
+      "texto": "cada diputado le salió por 64.533 votos, el precio más",
+      "cifra": "64.533",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['64.533'])"
     },
     {
-      "texto": "al Frente Amplio le costó 146.701 votos cada uno y a Adelante",
-      "cifra": "146.701",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['146.701'])"
+      "texto": "al Frente Amplio le costó 146.758 votos cada uno y a Adelante",
+      "cifra": "146.758",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['146.758'])"
     },
     {
-      "texto": "uno y a Adelante Andalucía, 135.264. Al PP, 69.540; al PSOE,",
-      "cifra": "135.264",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['135.264'])"
+      "texto": "uno y a Adelante Andalucía, 135.357. Al PP, 69.568; al PSOE,",
+      "cifra": "135.357",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['135.357'])"
     },
     {
-      "texto": "Andalucía, 135.264. Al PP, 69.540; al PSOE, 70.391; a",
-      "cifra": "69.540",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['69.540'])"
+      "texto": "Andalucía, 135.357. Al PP, 69.568; al PSOE, 70.422; a",
+      "cifra": "69.568",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['69.568'])"
     },
     {
-      "texto": "135.264. Al PP, 69.540; al PSOE, 70.391; a Vox, 87.560.",
-      "cifra": "70.391",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['70.391'])"
+      "texto": "135.357. Al PP, 69.568; al PSOE, 70.422; a Vox, 87.600.",
+      "cifra": "70.422",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['70.422'])"
     },
     {
-      "texto": "69.540; al PSOE, 70.391; a Vox, 87.560.",
-      "cifra": "87.560",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['87.560'])"
+      "texto": "69.568; al PSOE, 70.422; a Vox, 87.600.",
+      "cifra": "87.600",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['87.600'])"
     },
     {
-      "texto": "escaño: Se Acabó La Fiesta, con 462.368, Podemos, con 91.650,",
-      "cifra": "462.368",
+      "texto": "escaño: Se Acabó La Fiesta, con 462.618, Podemos, con 91.671,",
+      "cifra": "462.618",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['SALF']\"]"
     },
     {
-      "texto": "con 462.368, Podemos, con 91.650, Frente Obrero, con",
-      "cifra": "91.650",
+      "texto": "con 462.618, Podemos, con 91.671, Frente Obrero, con",
+      "cifra": "91.671",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['PODEMOS']\"]"
     },
     {
-      "texto": "91.650, Frente Obrero, con 89.630, PACMA, con 83.723,",
-      "cifra": "89.630",
+      "texto": "91.671, Frente Obrero, con 89.676, PACMA, con 83.764,",
+      "cifra": "89.676",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['FO']\"]"
     },
     {
-      "texto": "Obrero, con 89.630, PACMA, con 83.723, Alhora, con 54.111",
-      "cifra": "83.723",
+      "texto": "Obrero, con 89.676, PACMA, con 83.764, Alhora, con 54.128",
+      "cifra": "83.764",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['PACMA']\"]"
     },
     {
-      "texto": "PACMA, con 83.723, Alhora, con 54.111 y Democracia21, con",
-      "cifra": "54.111",
+      "texto": "PACMA, con 83.764, Alhora, con 54.128 y Democracia21, con",
+      "cifra": "54.128",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['ALHORA']\"]"
     },
     {
-      "texto": "54.111 y Democracia21, con 53.243.",
-      "cifra": "53.243",
+      "texto": "54.128 y Democracia21, con 53.262.",
+      "cifra": "53.262",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['D21']\"]"
     },
     {
@@ -253,8 +253,8 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['AA']\"]"
     },
     {
-      "texto": "El 29N, 2.380.169 votos fueron a candidaturas",
-      "cifra": "2.380.169",
+      "texto": "El 29N, 2.381.183 votos fueron a candidaturas",
+      "cifra": "2.381.183",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['PERD_TOT']"
     },
     {
@@ -273,8 +273,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['7,8'])"
     },
     {
-      "texto": "7,8 %. A ellos se suman los 359.086 votos en blanco, que",
-      "cifra": "359.086",
+      "texto": "7,8 %. A ellos se suman los 359.236 votos en blanco, que",
+      "cifra": "359.236",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"TO['bl']\"]"
     },
     {
@@ -303,23 +303,23 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['2,9'])"
     },
     {
-      "texto": "fueron el Frente Amplio (572.270), Vox (503.609), Se",
-      "cifra": "572.270",
+      "texto": "fueron el Frente Amplio (572.621), Vox (503.804), Se",
+      "cifra": "572.621",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['FA']\"]"
     },
     {
-      "texto": "Frente Amplio (572.270), Vox (503.609), Se Acabó La Fiesta",
-      "cifra": "503.609",
+      "texto": "Frente Amplio (572.621), Vox (503.804), Se Acabó La Fiesta",
+      "cifra": "503.804",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['VOX']\"]"
     },
     {
-      "texto": "(503.609), Se Acabó La Fiesta (462.368) y Adelante Andalucía",
-      "cifra": "462.368",
+      "texto": "(503.804), Se Acabó La Fiesta (462.618) y Adelante Andalucía",
+      "cifra": "462.618",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['SALF']\"]"
     },
     {
-      "texto": "(462.368) y Adelante Andalucía (139.542).",
-      "cifra": "139.542",
+      "texto": "(462.618) y Adelante Andalucía (139.543).",
+      "cifra": "139.543",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['AA']\"]"
     },
     {
