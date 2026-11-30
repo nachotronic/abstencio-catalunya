@@ -1,0 +1,3333 @@
+{
+ "actualizado": "2026-11-30T03:12:00+01:00",
+ "escrutado": 99.99,
+ "fuente_boe": "BOE-A-2026-23103",
+ "provincias": {
+  "01": {
+   "nombre": "Araba/Álava",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PSOE",
+     "interior": "PSE-EE (PSOE)",
+     "escanos": 2,
+     "votos": 59970,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Javier Hurtado Domínguez",
+       "ficha": "alava/javier-hurtado-dominguez"
+      },
+      {
+       "n": 2,
+       "nombre": "Ana López de Uralde Gómez",
+       "ficha": "alava/ana-lopez-de-uralde-gomez"
+      }
+     ]
+    },
+    {
+     "siglas": "EH BILDU",
+     "interior": "EH BILDU",
+     "escanos": 1,
+     "votos": 54179,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Mikel Otero Gabirondo",
+       "ficha": "alava/mikel-otero-gabirondo"
+      }
+     ]
+    },
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 1,
+     "votos": 40739,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Iñaki Oyarzábal De Miguel",
+       "ficha": "alava/inaki-oyarzabal-de-miguel"
+      }
+     ]
+    }
+   ]
+  },
+  "02": {
+   "nombre": "Albacete",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 98758,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Francisco Navarro Cebrián",
+       "ficha": "albacete/francisco-navarro-cebrian"
+      },
+      {
+       "n": 2,
+       "nombre": "María Carmen Navarro Lacoba",
+       "ficha": "albacete/maria-carmen-navarro-lacoba"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 77440,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Amparo Torres Valencoso",
+       "ficha": "albacete/amparo-torres-valencoso"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 50556,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Rubén Herrero de Castro",
+       "ficha": "albacete/ruben-herrero-de-castro"
+      }
+     ]
+    }
+   ]
+  },
+  "03": {
+   "nombre": "Alacant/Alicante",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 5,
+     "votos": 372744,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Macarena Montesinos De Miguel",
+       "ficha": "alicante/macarena-montesinos-de-miguel"
+      },
+      {
+       "n": 2,
+       "nombre": "César Sánchez Pérez",
+       "ficha": "alicante/cesar-sanchez-perez"
+      },
+      {
+       "n": 3,
+       "nombre": "María Gómez García",
+       "ficha": "alicante/maria-gomez-garcia"
+      },
+      {
+       "n": 4,
+       "nombre": "Joaquín Melgarejo Moreno",
+       "ficha": "alicante/joaquin-melgarejo-moreno"
+      },
+      {
+       "n": 5,
+       "nombre": "Celia María Lastra Díaz",
+       "ficha": "alicante/celia-maria-lastra-diaz"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 3,
+     "votos": 283722,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Antonio Alfonso Francés Pérez",
+       "ficha": "alicante/antonio-alfonso-frances-perez"
+      },
+      {
+       "n": 2,
+       "nombre": "María del Pilar Gay Bódalo",
+       "ficha": "alicante/maria-del-pilar-gay-bodalo"
+      },
+      {
+       "n": 3,
+       "nombre": "Fulgencio José Cerdán Barceló",
+       "ficha": "alicante/fulgencio-jose-cerdan-barcelo"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 3,
+     "votos": 215610,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "David García Gomis",
+       "ficha": "alicante/david-garcia-gomis"
+      },
+      {
+       "n": 2,
+       "nombre": "Ana María Cerdán Martínez",
+       "ficha": "alicante/ana-maria-cerdan-martinez"
+      },
+      {
+       "n": 3,
+       "nombre": "José María Sánchez García",
+       "ficha": "alicante/jose-maria-sanchez-garcia"
+      }
+     ]
+    },
+    {
+     "siglas": "COMPROMIS-EUPV-PODEM-ERPV",
+     "interior": "COMPROMIS-EUPV-PODEM-ERPV",
+     "escanos": 1,
+     "votos": 101615,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Teresa Pérez Díaz",
+       "ficha": "alicante/maria-teresa-perez-diaz"
+      }
+     ]
+    }
+   ]
+  },
+  "04": {
+   "nombre": "Almería",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 146997,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Carmen Crespo Díaz",
+       "ficha": "almeria/maria-carmen-crespo-diaz"
+      },
+      {
+       "n": 2,
+       "nombre": "Rafael Antonio Hernando Fraile",
+       "ficha": "almeria/rafael-antonio-hernando-fraile"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 103836,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Anabel Mateos Sánchez",
+       "ficha": "almeria/anabel-mateos-sanchez"
+      },
+      {
+       "n": 2,
+       "nombre": "Juan Antonio Lorenzo Cazorla",
+       "ficha": "almeria/juan-antonio-lorenzo-cazorla"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 2,
+     "votos": 98326,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Rocío de Meer Méndez",
+       "ficha": "almeria/rocio-de-meer-mendez"
+      },
+      {
+       "n": 2,
+       "nombre": "Rodrigo Javier Alonso Fernández",
+       "ficha": "almeria/rodrigo-javier-alonso-fernandez"
+      }
+     ]
+    }
+   ]
+  },
+  "05": {
+   "nombre": "Ávila",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 46088,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Héctor Palencia Rubio",
+       "ficha": "avila/hector-palencia-rubio"
+      },
+      {
+       "n": 2,
+       "nombre": "Piedad Sánchez García",
+       "ficha": "avila/piedad-sanchez-garcia"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 29989,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Manuel Arribas Maroto",
+       "ficha": "avila/manuel-arribas-maroto"
+      }
+     ]
+    }
+   ]
+  },
+  "06": {
+   "nombre": "Badajoz",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 164729,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Teresa Tortonda Gordillo",
+       "ficha": "badajoz/maria-teresa-tortonda-gordillo"
+      },
+      {
+       "n": 2,
+       "nombre": "Antonio Cavacasillas Rodríguez",
+       "ficha": "badajoz/antonio-cavacasillas-rodriguez"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 158903,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Yolanda García Seco",
+       "ficha": "badajoz/maria-yolanda-garcia-seco"
+      },
+      {
+       "n": 2,
+       "nombre": "Ángel Caballero Fernández",
+       "ficha": "badajoz/angel-caballero-fernandez"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 70863,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ignacio Hoces Íñiguez",
+       "ficha": "badajoz/ignacio-hoces-iniguez"
+      }
+     ]
+    }
+   ]
+  },
+  "07": {
+   "nombre": "Illes Balears",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 3,
+     "votos": 205728,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "José Vicente Marí Bosó",
+       "ficha": "illes-balears/jose-vicente-mari-boso"
+      },
+      {
+       "n": 2,
+       "nombre": "Antònia Roca Bellinfante",
+       "ficha": "illes-balears/antonia-roca-bellinfante"
+      },
+      {
+       "n": 3,
+       "nombre": "Joan Mesquida Mayans",
+       "ficha": "illes-balears/joan-mesquida-mayans"
+      }
+     ]
+    },
+    {
+     "siglas": "PSIB-PSOE",
+     "interior": "PSIB-PSOE",
+     "escanos": 2,
+     "votos": 163370,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Francesca Lluch Armengol Socias",
+       "ficha": "illes-balears/francesca-lluch-armengol-socias"
+      },
+      {
+       "n": 2,
+       "nombre": "Marc Isaac Pons Pons",
+       "ficha": "illes-balears/marc-isaac-pons-pons"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 2,
+     "votos": 120627,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Isabel Cerezo Sánchez",
+       "ficha": "illes-balears/maria-isabel-cerezo-sanchez"
+      },
+      {
+       "n": 2,
+       "nombre": "Antonio Salvá Verd",
+       "ficha": "illes-balears/antonio-salva-verd"
+      }
+     ]
+    },
+    {
+     "siglas": "ARAMÉS-EU-MS",
+     "interior": "ARAMÉS-EU-MS",
+     "escanos": 1,
+     "votos": 76139,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Carme Gomila Domínguez (ARAMÉS-EU-MS)",
+       "ficha": "illes-balears/carme-gomila-dominguez-arames-eu-ms"
+      }
+     ]
+    }
+   ]
+  },
+  "08": {
+   "nombre": "Barcelona",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PSC",
+     "interior": "PSC",
+     "escanos": 10,
+     "votos": 951757,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Jordi Hereu Boher",
+       "ficha": "barcelona/jordi-hereu-boher"
+      },
+      {
+       "n": 2,
+       "nombre": "Eva Granados Galiano",
+       "ficha": "barcelona/eva-granados-galiano"
+      },
+      {
+       "n": 3,
+       "nombre": "José Zaragoza Alonso",
+       "ficha": "barcelona/jose-zaragoza-alonso"
+      },
+      {
+       "n": 4,
+       "nombre": "Belinda Morillo Carretero",
+       "ficha": "barcelona/belinda-morillo-carretero"
+      },
+      {
+       "n": 5,
+       "nombre": "Francisco Aranda Vargas",
+       "ficha": "barcelona/francisco-aranda-vargas"
+      },
+      {
+       "n": 6,
+       "nombre": "Rosa Sanz Sánchez",
+       "ficha": "barcelona/rosa-sanz-sanchez"
+      },
+      {
+       "n": 7,
+       "nombre": "Carlos Prieto Gómez",
+       "ficha": "barcelona/carlos-prieto-gomez"
+      },
+      {
+       "n": 8,
+       "nombre": "M. Carmen García-Calvillo Moreno",
+       "ficha": "barcelona/m-carmen-garcia-calvillo-moreno"
+      },
+      {
+       "n": 9,
+       "nombre": "Arnau Ramírez Carner",
+       "ficha": "barcelona/arnau-ramirez-carner"
+      },
+      {
+       "n": 10,
+       "nombre": "Andrea Canelo Matito",
+       "ficha": "barcelona/andrea-canelo-matito"
+      }
+     ]
+    },
+    {
+     "siglas": "ERC",
+     "interior": "ERC",
+     "escanos": 7,
+     "votos": 621012,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Gabriel Rufián Romero",
+       "ficha": "barcelona/gabriel-rufian-romero"
+      },
+      {
+       "n": 2,
+       "nombre": "Mireia Ingla Mas",
+       "ficha": "barcelona/mireia-ingla-mas"
+      },
+      {
+       "n": 3,
+       "nombre": "Jordi Albert Caballero",
+       "ficha": "barcelona/jordi-albert-caballero"
+      },
+      {
+       "n": 4,
+       "nombre": "Laura Pelay Bargalló",
+       "ficha": "barcelona/laura-pelay-bargallo"
+      },
+      {
+       "n": 5,
+       "nombre": "David Minoves Llucià",
+       "ficha": "barcelona/david-minoves-llucia"
+      },
+      {
+       "n": 6,
+       "nombre": "Alejandra Sandoval Villalobos",
+       "ficha": "barcelona/alejandra-sandoval-villalobos"
+      },
+      {
+       "n": 7,
+       "nombre": "Àlex Ramon Sierra",
+       "ficha": "barcelona/alex-ramon-sierra"
+      }
+     ]
+    },
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 6,
+     "votos": 550894,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Xavier García Albiol",
+       "ficha": "barcelona/xavier-garcia-albiol"
+      },
+      {
+       "n": 2,
+       "nombre": "Marta Urgellés Gil de Solá",
+       "ficha": "barcelona/marta-urgelles-gil-de-sola"
+      },
+      {
+       "n": 3,
+       "nombre": "Juan Bautista Milián Querol",
+       "ficha": "barcelona/juan-bautista-milian-querol"
+      },
+      {
+       "n": 4,
+       "nombre": "Belén Marrón Reigosa",
+       "ficha": "barcelona/belen-marron-reigosa"
+      },
+      {
+       "n": 5,
+       "nombre": "Ignacio de Loyola (Nacho) Martín Blanco",
+       "ficha": "barcelona/ignacio-de-loyola-nacho-martin-blanco"
+      },
+      {
+       "n": 6,
+       "nombre": "Cristina Agüera Gago",
+       "ficha": "barcelona/cristina-aguera-gago"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 3,
+     "votos": 328180,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Juan José Aizcorbe Torra",
+       "ficha": "barcelona/juan-jose-aizcorbe-torra"
+      },
+      {
+       "n": 2,
+       "nombre": "Carina Mejías Sánchez",
+       "ficha": "barcelona/carina-mejias-sanchez"
+      },
+      {
+       "n": 3,
+       "nombre": "Ignacio Fontcuberta Fernández",
+       "ficha": "barcelona/ignacio-fontcuberta-fernandez"
+      }
+     ]
+    },
+    {
+     "siglas": "COMUNS-FRONT AMPLI",
+     "interior": "COMUNS-FRONT AMPLI",
+     "escanos": 3,
+     "votos": 312642,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ada Colau Ballano",
+       "ficha": "barcelona/ada-colau-ballano"
+      },
+      {
+       "n": 2,
+       "nombre": "Ernest Urtasun Domènech",
+       "ficha": "barcelona/ernest-urtasun-domenech"
+      },
+      {
+       "n": 3,
+       "nombre": "Júlia Miralles de Imperial Pujol",
+       "ficha": "barcelona/julia-miralles-de-imperial-pujol"
+      }
+     ]
+    },
+    {
+     "siglas": "JxCat",
+     "interior": "JxCat",
+     "escanos": 3,
+     "votos": 282308,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Míriam Nogueras i Camero",
+       "ficha": "barcelona/miriam-nogueras-i-camero"
+      },
+      {
+       "n": 2,
+       "nombre": "Josep Pagès i Massó",
+       "ficha": "barcelona/josep-pages-i-masso"
+      },
+      {
+       "n": 3,
+       "nombre": "Pilar Calvo i Gómez",
+       "ficha": "barcelona/pilar-calvo-i-gomez"
+      }
+     ]
+    }
+   ]
+  },
+  "09": {
+   "nombre": "Burgos",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 88831,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ángel Mariano Ibáñez Hernando",
+       "ficha": "burgos/angel-mariano-ibanez-hernando"
+      },
+      {
+       "n": 2,
+       "nombre": "Andrea Ballesteros Palacios",
+       "ficha": "burgos/andrea-ballesteros-palacios"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 77382,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Esther Peña Camarero",
+       "ficha": "burgos/esther-pena-camarero"
+      },
+      {
+       "n": 2,
+       "nombre": "Álvaro Morales Álvarez",
+       "ficha": "burgos/alvaro-morales-alvarez"
+      }
+     ]
+    }
+   ]
+  },
+  "10": {
+   "nombre": "Cáceres",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 96047,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Irene Pozas García",
+       "ficha": "caceres/irene-pozas-garcia"
+      },
+      {
+       "n": 2,
+       "nombre": "Antonio Díaz Alías",
+       "ficha": "caceres/antonio-diaz-alias"
+      }
+     ]
+    },
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 95708,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Cristina Elena Teniente Sánchez",
+       "ficha": "caceres/cristina-elena-teniente-sanchez"
+      },
+      {
+       "n": 2,
+       "nombre": "Carlos Javier Floriano Corrales",
+       "ficha": "caceres/carlos-javier-floriano-corrales"
+      }
+     ]
+    }
+   ]
+  },
+  "11": {
+   "nombre": "Cádiz",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 3,
+     "votos": 241889,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María José García-Pelayo Jurado",
+       "ficha": "cadiz/maria-jose-garcia-pelayo-jurado"
+      },
+      {
+       "n": 2,
+       "nombre": "Miguel Ángel Sastre Uya",
+       "ficha": "cadiz/miguel-angel-sastre-uya"
+      },
+      {
+       "n": 3,
+       "nombre": "Macarena Lorente Anaya",
+       "ficha": "cadiz/macarena-lorente-anaya"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 195205,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "José Manuel Albares Bueno",
+       "ficha": "cadiz/jose-manuel-albares-bueno"
+      },
+      {
+       "n": 2,
+       "nombre": "María del Carmen Sánchez Díaz",
+       "ficha": "cadiz/maria-del-carmen-sanchez-diaz"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 2,
+     "votos": 149781,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Blanca Armario González",
+       "ficha": "cadiz/blanca-armario-gonzalez"
+      },
+      {
+       "n": 2,
+       "nombre": "Alfonso Benito Carreto Pérez Barbadillo",
+       "ficha": "cadiz/alfonso-benito-carreto-perez-barbadillo"
+      }
+     ]
+    },
+    {
+     "siglas": "ADELANTE ANDALUCÍA",
+     "interior": "ADELANTE ANDALUCÍA",
+     "escanos": 1,
+     "votos": 117288,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Sánchez Barrada",
+       "ficha": "cadiz/maria-sanchez-barrada"
+      }
+     ]
+    }
+   ]
+  },
+  "12": {
+   "nombre": "Castelló/Castellón",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 117506,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Elena Albalat Aguilella",
+       "ficha": "castellon/elena-albalat-aguilella"
+      },
+      {
+       "n": 2,
+       "nombre": "Óscar Clavell López",
+       "ficha": "castellon/oscar-clavell-lopez"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 103030,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Jiménez Román",
+       "ficha": "castellon/maria-jimenez-roman"
+      },
+      {
+       "n": 2,
+       "nombre": "Sergio Bou Ayza",
+       "ficha": "castellon/sergio-bou-ayza"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 70908,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Alberto Teófilo Asarta Cuevas",
+       "ficha": "castellon/alberto-teofilo-asarta-cuevas"
+      }
+     ]
+    }
+   ]
+  },
+  "13": {
+   "nombre": "Ciudad Real",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 130827,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Del Carmen Fúnez de Gregorio",
+       "ficha": "ciudad-real/maria-del-carmen-funez-de-gregorio"
+      },
+      {
+       "n": 2,
+       "nombre": "Enrique Belda Pérez Pedrero",
+       "ficha": "ciudad-real/enrique-belda-perez-pedrero"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 100872,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Isabel Rodríguez García",
+       "ficha": "ciudad-real/isabel-rodriguez-garcia"
+      },
+      {
+       "n": 2,
+       "nombre": "Julián Nieva Delgado",
+       "ficha": "ciudad-real/julian-nieva-delgado"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 60371,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ricardo Chamorro Delmo",
+       "ficha": "ciudad-real/ricardo-chamorro-delmo"
+      }
+     ]
+    }
+   ]
+  },
+  "14": {
+   "nombre": "Córdoba",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 3,
+     "votos": 183775,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Lorena Guerra Sánchez",
+       "ficha": "cordoba/lorena-guerra-sanchez"
+      },
+      {
+       "n": 2,
+       "nombre": "Fernando Priego Chacón",
+       "ficha": "cordoba/fernando-priego-chacon"
+      },
+      {
+       "n": 3,
+       "nombre": "Cristina Casanueva Jiménez",
+       "ficha": "cordoba/cristina-casanueva-jimenez"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 138949,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Alberto Mayoral de Lamo",
+       "ficha": "cordoba/alberto-mayoral-de-lamo"
+      },
+      {
+       "n": 2,
+       "nombre": "Carmen Lara Estepa",
+       "ficha": "cordoba/carmen-lara-estepa"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 89237,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "José Ramírez del Río",
+       "ficha": "cordoba/jose-ramirez-del-rio"
+      }
+     ]
+    }
+   ]
+  },
+  "15": {
+   "nombre": "A Coruña",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 4,
+     "votos": 304829,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Miguel Ángel Tellado Filgueira",
+       "ficha": "a-coruna/miguel-angel-tellado-filgueira"
+      },
+      {
+       "n": 2,
+       "nombre": "Fabiola García Martínez",
+       "ficha": "a-coruna/fabiola-garcia-martinez"
+      },
+      {
+       "n": 3,
+       "nombre": "Álvaro Pérez López",
+       "ficha": "a-coruna/alvaro-perez-lopez"
+      },
+      {
+       "n": 4,
+       "nombre": "Olaya Otero Sanjurjo",
+       "ficha": "a-coruna/olaya-otero-sanjurjo"
+      }
+     ]
+    },
+    {
+     "siglas": "PSdeG-PSOE",
+     "interior": "PSdeG-PSOE",
+     "escanos": 2,
+     "votos": 201429,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Obdulia Taboadela Álvarez",
+       "ficha": "a-coruna/obdulia-taboadela-alvarez"
+      },
+      {
+       "n": 2,
+       "nombre": "Julián Reina Villalón",
+       "ficha": "a-coruna/julian-reina-villalon"
+      }
+     ]
+    },
+    {
+     "siglas": "B.N.G.",
+     "interior": "B.N.G.",
+     "escanos": 2,
+     "votos": 135365,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Néstor Rego Candamil",
+       "ficha": "a-coruna/nestor-rego-candamil"
+      },
+      {
+       "n": 2,
+       "nombre": "Rosana Pérez Fernández",
+       "ficha": "a-coruna/rosana-perez-fernandez"
+      }
+     ]
+    }
+   ]
+  },
+  "16": {
+   "nombre": "Cuenca",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 1,
+     "votos": 47174,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Raquel Oliver Chico",
+       "ficha": "cuenca/raquel-oliver-chico"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 41932,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Luis Carlos Sahuquillo García",
+       "ficha": "cuenca/luis-carlos-sahuquillo-garcia"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 23917,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ismael Iván Vélez Cipriano",
+       "ficha": "cuenca/ismael-ivan-velez-cipriano"
+      }
+     ]
+    }
+   ]
+  },
+  "17": {
+   "nombre": "Girona",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PSC",
+     "interior": "PSC",
+     "escanos": 2,
+     "votos": 113122,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Marc Lamuà Estañol",
+       "ficha": "girona/marc-lamua-estanol"
+      },
+      {
+       "n": 2,
+       "nombre": "Maria Blanca Cercas Mena",
+       "ficha": "girona/maria-blanca-cercas-mena"
+      }
+     ]
+    },
+    {
+     "siglas": "ERC",
+     "interior": "ERC",
+     "escanos": 1,
+     "votos": 81338,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Teresa Jordà Roura",
+       "ficha": "girona/teresa-jorda-roura"
+      }
+     ]
+    },
+    {
+     "siglas": "JxCat",
+     "interior": "JxCat",
+     "escanos": 1,
+     "votos": 70905,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Marta Madrenas i Mir",
+       "ficha": "girona/marta-madrenas-i-mir"
+      }
+     ]
+    },
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 1,
+     "votos": 49878,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Diana Moya Redondo",
+       "ficha": "girona/diana-moya-redondo"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 49119,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ignasi Mulleras Vinzia",
+       "ficha": "girona/ignasi-mulleras-vinzia"
+      }
+     ]
+    }
+   ]
+  },
+  "18": {
+   "nombre": "Granada",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 3,
+     "votos": 201709,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Jorge Saavedra Requena",
+       "ficha": "granada/jorge-saavedra-requena"
+      },
+      {
+       "n": 2,
+       "nombre": "María Lourdes Ramírez Martín",
+       "ficha": "granada/maria-lourdes-ramirez-martin"
+      },
+      {
+       "n": 3,
+       "nombre": "Francisco Joaquín Camacho Borrego",
+       "ficha": "granada/francisco-joaquin-camacho-borrego"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 172788,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María José Sánchez Sánchez",
+       "ficha": "granada/maria-jose-sanchez-sanchez"
+      },
+      {
+       "n": 2,
+       "nombre": "José Antonio Rodríguez Salas",
+       "ficha": "granada/jose-antonio-rodriguez-salas"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 2,
+     "votos": 121281,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Jacobo González-Robatto Perote",
+       "ficha": "granada/jacobo-gonzalez-robatto-perote"
+      },
+      {
+       "n": 2,
+       "nombre": "Elisa Gómez-Caminero González",
+       "ficha": "granada/elisa-gomez-caminero-gonzalez"
+      }
+     ]
+    }
+   ]
+  },
+  "19": {
+   "nombre": "Guadalajara",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 1,
+     "votos": 59291,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Itziar Asenjo Domínguez",
+       "ficha": "guadalajara/itziar-asenjo-dominguez"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 52797,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Jesús Merino Poyo",
+       "ficha": "guadalajara/maria-jesus-merino-poyo"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 37405,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ángel López Maraver",
+       "ficha": "guadalajara/angel-lopez-maraver"
+      }
+     ]
+    }
+   ]
+  },
+  "20": {
+   "nombre": "Gipuzkoa",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "EH BILDU",
+     "interior": "EH BILDU",
+     "escanos": 3,
+     "votos": 170527,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Oihana Etxebarrieta Legrand",
+       "ficha": "gipuzkoa/oihana-etxebarrieta-legrand"
+      },
+      {
+       "n": 2,
+       "nombre": "Gorka Elejabarrieta Diaz",
+       "ficha": "gipuzkoa/gorka-elejabarrieta-diaz"
+      },
+      {
+       "n": 3,
+       "nombre": "Aizpea Otaegi Mitxelena",
+       "ficha": "gipuzkoa/aizpea-otaegi-mitxelena"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSE-EE (PSOE)",
+     "escanos": 2,
+     "votos": 111646,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Rafaela Romero Pozo",
+       "ficha": "gipuzkoa/rafaela-romero-pozo"
+      },
+      {
+       "n": 2,
+       "nombre": "José Ignacio Asensio Bazterra",
+       "ficha": "gipuzkoa/jose-ignacio-asensio-bazterra"
+      }
+     ]
+    },
+    {
+     "siglas": "EAJ-PNV",
+     "interior": "EAJ-PNV",
+     "escanos": 1,
+     "votos": 80427,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Maribel Vaquero Montero",
+       "ficha": "gipuzkoa/maribel-vaquero-montero"
+      }
+     ]
+    }
+   ]
+  },
+  "21": {
+   "nombre": "Huelva",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 103287,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María del Pilar Miranda Plata",
+       "ficha": "huelva/maria-del-pilar-miranda-plata"
+      },
+      {
+       "n": 2,
+       "nombre": "Manuel García Félix",
+       "ficha": "huelva/manuel-garcia-felix"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 97525,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Gabriel Cruz Santana",
+       "ficha": "huelva/gabriel-cruz-santana"
+      },
+      {
+       "n": 2,
+       "nombre": "María Luisa Faneca López",
+       "ficha": "huelva/maria-luisa-faneca-lopez"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 61988,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Tomás Fernández Ríos",
+       "ficha": "huelva/tomas-fernandez-rios"
+      }
+     ]
+    }
+   ]
+  },
+  "22": {
+   "nombre": "Huesca",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 49058,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ana Isabel Alós López",
+       "ficha": "huesca/ana-isabel-alos-lopez"
+      },
+      {
+       "n": 2,
+       "nombre": "José Ignacio Gramún Castillo",
+       "ficha": "huesca/jose-ignacio-gramun-castillo"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 44357,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Begoña Nasarre Oliva",
+       "ficha": "huesca/begona-nasarre-oliva"
+      }
+     ]
+    }
+   ]
+  },
+  "23": {
+   "nombre": "Jaén",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 145634,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Luis Mariano Camacho Nuñez (Chiqui)",
+       "ficha": "jaen/luis-mariano-camacho-nunez-chiqui"
+      },
+      {
+       "n": 2,
+       "nombre": "Mariola Aranda García",
+       "ficha": "jaen/mariola-aranda-garcia"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 136908,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Isabel Uceda Cantero",
+       "ficha": "jaen/isabel-uceda-cantero"
+      },
+      {
+       "n": 2,
+       "nombre": "Juan Francisco Serrano Martínez",
+       "ficha": "jaen/juan-francisco-serrano-martinez"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 80313,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Francisco José Alcaraz Martos",
+       "ficha": "jaen/francisco-jose-alcaraz-martos"
+      }
+     ]
+    }
+   ]
+  },
+  "24": {
+   "nombre": "León",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 115155,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ester Muñoz de la Iglesia",
+       "ficha": "leon/ester-munoz-de-la-iglesia"
+      },
+      {
+       "n": 2,
+       "nombre": "Ricardo Gavilanes Fernández Llamazares",
+       "ficha": "leon/ricardo-gavilanes-fernandez-llamazares"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 106084,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Javier Alfonso Cendón",
+       "ficha": "leon/javier-alfonso-cendon"
+      },
+      {
+       "n": 2,
+       "nombre": "Lorena Valle Alba",
+       "ficha": "leon/lorena-valle-alba"
+      }
+     ]
+    }
+   ]
+  },
+  "25": {
+   "nombre": "Lleida",
+   "escrutado": 99.95,
+   "listas": [
+    {
+     "siglas": "PSC",
+     "interior": "PSC",
+     "escanos": 1,
+     "votos": 60244,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Cristina Morón Molina",
+       "ficha": "lleida/cristina-moron-molina"
+      }
+     ]
+    },
+    {
+     "siglas": "ERC",
+     "interior": "ERC",
+     "escanos": 1,
+     "votos": 51467,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Inés Granollers i Cunillera",
+       "ficha": "lleida/ines-granollers-i-cunillera"
+      }
+     ]
+    },
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 1,
+     "votos": 37510,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Roger Melero Serra",
+       "ficha": "lleida/roger-melero-serra"
+      }
+     ]
+    },
+    {
+     "siglas": "JxCat",
+     "interior": "JxCat",
+     "escanos": 1,
+     "votos": 34823,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Isidre Gavín i Valls",
+       "ficha": "lleida/isidre-gavin-i-valls"
+      }
+     ]
+    }
+   ]
+  },
+  "26": {
+   "nombre": "La Rioja",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 75654,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Concepción Gamarra Ruiz Clavijo",
+       "ficha": "la-rioja/maria-concepcion-gamarra-ruiz-clavijo"
+      },
+      {
+       "n": 2,
+       "nombre": "Alberto Galiana García",
+       "ficha": "la-rioja/alberto-galiana-garcia"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 71070,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Elisa Garrido Jiménez",
+       "ficha": "la-rioja/elisa-garrido-jimenez"
+      },
+      {
+       "n": 2,
+       "nombre": "Raúl Díaz Marín",
+       "ficha": "la-rioja/raul-diaz-marin"
+      }
+     ]
+    }
+   ]
+  },
+  "27": {
+   "nombre": "Lugo",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 3,
+     "votos": 102807,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Francisco José Conde López",
+       "ficha": "lugo/francisco-jose-conde-lopez"
+      },
+      {
+       "n": 2,
+       "nombre": "María Cristina Abades Martínez",
+       "ficha": "lugo/maria-cristina-abades-martinez"
+      },
+      {
+       "n": 3,
+       "nombre": "Jaime de Olano Vela",
+       "ficha": "lugo/jaime-de-olano-vela"
+      }
+     ]
+    },
+    {
+     "siglas": "PSdeG-PSOE",
+     "interior": "PSdeG-PSOE",
+     "escanos": 1,
+     "votos": 61268,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Patricia Otero Rodríguez",
+       "ficha": "lugo/patricia-otero-rodriguez"
+      }
+     ]
+    }
+   ]
+  },
+  "28": {
+   "nombre": "Madrid",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 17,
+     "votos": 1660453,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Alberto Núñez Feijóo",
+       "ficha": "madrid/alberto-nunez-feijoo"
+      },
+      {
+       "n": 2,
+       "nombre": "Cayetana Álvarez de Toledo Peralta Ramos",
+       "ficha": "madrid/cayetana-alvarez-de-toledo-peralta-ramos"
+      },
+      {
+       "n": 3,
+       "nombre": "Borja Sémper Pascual",
+       "ficha": "madrid/borja-semper-pascual"
+      },
+      {
+       "n": 4,
+       "nombre": "Alma Lucía Ezcurra Almansa",
+       "ficha": "madrid/alma-lucia-ezcurra-almansa"
+      },
+      {
+       "n": 5,
+       "nombre": "Jaime Miguel de los Santos González",
+       "ficha": "madrid/jaime-miguel-de-los-santos-gonzalez"
+      },
+      {
+       "n": 6,
+       "nombre": "Marta Varela Pazos",
+       "ficha": "madrid/marta-varela-pazos"
+      },
+      {
+       "n": 7,
+       "nombre": "Carlos Novillo Piris",
+       "ficha": "madrid/carlos-novillo-piris"
+      },
+      {
+       "n": 8,
+       "nombre": "María del Mar Sánchez Sierra",
+       "ficha": "madrid/maria-del-mar-sanchez-sierra"
+      },
+      {
+       "n": 9,
+       "nombre": "Alberto Nadal Belda",
+       "ficha": "madrid/alberto-nadal-belda"
+      },
+      {
+       "n": 10,
+       "nombre": "Paloma Martín Martín",
+       "ficha": "madrid/paloma-martin-martin"
+      },
+      {
+       "n": 11,
+       "nombre": "Ildefonso Castro López",
+       "ficha": "madrid/ildefonso-castro-lopez"
+      },
+      {
+       "n": 12,
+       "nombre": "María Martín Revuelta",
+       "ficha": "madrid/maria-martin-revuelta"
+      },
+      {
+       "n": 13,
+       "nombre": "José Enrique Núñez Guijarro",
+       "ficha": "madrid/jose-enrique-nunez-guijarro"
+      },
+      {
+       "n": 14,
+       "nombre": "Lucía Soledad Fernández Alonso",
+       "ficha": "madrid/lucia-soledad-fernandez-alonso"
+      },
+      {
+       "n": 15,
+       "nombre": "Manuel Cobo Vega",
+       "ficha": "madrid/manuel-cobo-vega"
+      },
+      {
+       "n": 16,
+       "nombre": "Rocío García Alcántara",
+       "ficha": "madrid/rocio-garcia-alcantara"
+      },
+      {
+       "n": 17,
+       "nombre": "Pedro Muñoz Abrines",
+       "ficha": "madrid/pedro-munoz-abrines"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 10,
+     "votos": 1044641,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Pedro Sánchez Pérez-Castejón",
+       "ficha": "madrid/pedro-sanchez-perez-castejon"
+      },
+      {
+       "n": 2,
+       "nombre": "María Margarita Robles Fernández",
+       "ficha": "madrid/maria-margarita-robles-fernandez"
+      },
+      {
+       "n": 3,
+       "nombre": "Félix Bolaños García",
+       "ficha": "madrid/felix-bolanos-garcia"
+      },
+      {
+       "n": 4,
+       "nombre": "Pilar Sánchez Acera",
+       "ficha": "madrid/pilar-sanchez-acera"
+      },
+      {
+       "n": 5,
+       "nombre": "Fernando Grande-Marlaska Gómez",
+       "ficha": "madrid/fernando-grande-marlaska-gomez"
+      },
+      {
+       "n": 6,
+       "nombre": "Manuela Villa Acosta",
+       "ficha": "madrid/manuela-villa-acosta"
+      },
+      {
+       "n": 7,
+       "nombre": "Rafael Simancas Simancas",
+       "ficha": "madrid/rafael-simancas-simancas"
+      },
+      {
+       "n": 8,
+       "nombre": "Aránzazu Figueroa Toledo",
+       "ficha": "madrid/aranzazu-figueroa-toledo"
+      },
+      {
+       "n": 9,
+       "nombre": "Borja Luis Cabezón Royo",
+       "ficha": "madrid/borja-luis-cabezon-royo"
+      },
+      {
+       "n": 10,
+       "nombre": "Lorena Morales Porro",
+       "ficha": "madrid/lorena-morales-porro"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 6,
+     "votos": 669480,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Santiago Abascal Conde",
+       "ficha": "madrid/santiago-abascal-conde"
+      },
+      {
+       "n": 2,
+       "nombre": "Montserrat Lluís Serret",
+       "ficha": "madrid/montserrat-lluis-serret"
+      },
+      {
+       "n": 3,
+       "nombre": "Juan Sergio Redondo Pacheco",
+       "ficha": "madrid/juan-sergio-redondo-pacheco"
+      },
+      {
+       "n": 4,
+       "nombre": "María José Rodríguez de Millán Parro",
+       "ficha": "madrid/maria-jose-rodriguez-de-millan-parro"
+      },
+      {
+       "n": 5,
+       "nombre": "Cristian Isaac Toro Carballo",
+       "ficha": "madrid/cristian-isaac-toro-carballo"
+      },
+      {
+       "n": 6,
+       "nombre": "María de la Cabeza Ruiz Solás",
+       "ficha": "madrid/maria-de-la-cabeza-ruiz-solas"
+      }
+     ]
+    },
+    {
+     "siglas": "FA",
+     "interior": "FA",
+     "escanos": 5,
+     "votos": 513897,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Emilio Delgado Orgaz",
+       "ficha": "madrid/emilio-delgado-orgaz"
+      },
+      {
+       "n": 2,
+       "nombre": "Teslem Andala Ubbi",
+       "ficha": "madrid/teslem-andala-ubbi"
+      },
+      {
+       "n": 3,
+       "nombre": "Juan Antonio Valero Morales",
+       "ficha": "madrid/juan-antonio-valero-morales"
+      },
+      {
+       "n": 4,
+       "nombre": "Verónica Martínez Barbero",
+       "ficha": "madrid/veronica-martinez-barbero"
+      },
+      {
+       "n": 5,
+       "nombre": "Eduardo Fernández Rubiño",
+       "ficha": "madrid/eduardo-fernandez-rubino"
+      }
+     ]
+    }
+   ]
+  },
+  "29": {
+   "nombre": "Málaga",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 4,
+     "votos": 332746,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Elías Bendodo Benasayag",
+       "ficha": "malaga/elias-bendodo-benasayag"
+      },
+      {
+       "n": 2,
+       "nombre": "María Paloma Saborido Sánchez",
+       "ficha": "malaga/maria-paloma-saborido-sanchez"
+      },
+      {
+       "n": 3,
+       "nombre": "Ángel Luis González Muñoz",
+       "ficha": "malaga/angel-luis-gonzalez-munoz"
+      },
+      {
+       "n": 4,
+       "nombre": "María Francisca Caracuel García",
+       "ficha": "malaga/maria-francisca-caracuel-garcia"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 3,
+     "votos": 219759,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "José Bernal Gutiérrez",
+       "ficha": "malaga/jose-bernal-gutierrez"
+      },
+      {
+       "n": 2,
+       "nombre": "Desiree Flores Cortés Rodríguez",
+       "ficha": "malaga/desiree-flores-cortes-rodriguez"
+      },
+      {
+       "n": 3,
+       "nombre": "Francisco Javier Salas Ruiz",
+       "ficha": "malaga/francisco-javier-salas-ruiz"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 3,
+     "votos": 204825,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Carlos Hernández Quero",
+       "ficha": "malaga/carlos-hernandez-quero"
+      },
+      {
+       "n": 2,
+       "nombre": "Patricia Rueda Perelló",
+       "ficha": "malaga/patricia-rueda-perello"
+      },
+      {
+       "n": 3,
+       "nombre": "Juan Jesús Ruiz Ballesteros",
+       "ficha": "malaga/juan-jesus-ruiz-ballesteros"
+      }
+     ]
+    },
+    {
+     "siglas": "ADELANTE ANDALUCÍA",
+     "interior": "ADELANTE ANDALUCÍA",
+     "escanos": 1,
+     "votos": 103562,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ana María Jiménez Navarro",
+       "ficha": "malaga/ana-maria-jimenez-navarro"
+      }
+     ]
+    }
+   ]
+  },
+  "30": {
+   "nombre": "Murcia",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 4,
+     "votos": 352523,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Mirian Guardiola Salmerón",
+       "ficha": "murcia/mirian-guardiola-salmeron"
+      },
+      {
+       "n": 2,
+       "nombre": "Diego Avilés Correas",
+       "ficha": "murcia/diego-aviles-correas"
+      },
+      {
+       "n": 3,
+       "nombre": "Carmen María Conesa Nieto",
+       "ficha": "murcia/carmen-maria-conesa-nieto"
+      },
+      {
+       "n": 4,
+       "nombre": "Juan Luis Pedreño Molina",
+       "ficha": "murcia/juan-luis-pedreno-molina"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 3,
+     "votos": 229612,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María González Veracruz",
+       "ficha": "murcia/maria-gonzalez-veracruz"
+      },
+      {
+       "n": 2,
+       "nombre": "Miguel Ángel Ortega Pérez",
+       "ficha": "murcia/miguel-angel-ortega-perez"
+      },
+      {
+       "n": 3,
+       "nombre": "Caridad Rives Arcayna",
+       "ficha": "murcia/caridad-rives-arcayna"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 3,
+     "votos": 217539,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Joaquín Robles López",
+       "ficha": "murcia/joaquin-robles-lopez"
+      },
+      {
+       "n": 2,
+       "nombre": "Ascensión María Gómez Lorente",
+       "ficha": "murcia/ascension-maria-gomez-lorente"
+      },
+      {
+       "n": 3,
+       "nombre": "Luis Gestoso de Miguel",
+       "ficha": "murcia/luis-gestoso-de-miguel"
+      }
+     ]
+    }
+   ]
+  },
+  "31": {
+   "nombre": "Navarra",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PSN-PSOE",
+     "interior": "PSN-PSOE",
+     "escanos": 2,
+     "votos": 125518,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Elma Saiz Delgado",
+       "ficha": "navarra/elma-saiz-delgado"
+      },
+      {
+       "n": 2,
+       "nombre": "Juán Cruz Cigudosa García",
+       "ficha": "navarra/juan-cruz-cigudosa-garcia"
+      }
+     ]
+    },
+    {
+     "siglas": "UPN-PP",
+     "interior": "UPN-PP",
+     "escanos": 2,
+     "votos": 118540,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Leticia San Martín Rodríguez (UPN)",
+       "ficha": "navarra/leticia-san-martin-rodriguez-upn"
+      },
+      {
+       "n": 2,
+       "nombre": "Sergio Sayas López (PP)",
+       "ficha": "navarra/sergio-sayas-lopez-pp"
+      }
+     ]
+    },
+    {
+     "siglas": "EH BILDU-ERC",
+     "interior": "EH BILDU",
+     "escanos": 1,
+     "votos": 85558,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Eneka Maiz Ulaiar (EH BILDU)",
+       "ficha": "navarra/eneka-maiz-ulaiar-eh-bildu"
+      }
+     ]
+    }
+   ]
+  },
+  "32": {
+   "nombre": "Ourense",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 3,
+     "votos": 96775,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ana Belén Vázquez Blanco",
+       "ficha": "ourense/ana-belen-vazquez-blanco"
+      },
+      {
+       "n": 2,
+       "nombre": "Roberto González Rodríguez",
+       "ficha": "ourense/roberto-gonzalez-rodriguez"
+      },
+      {
+       "n": 3,
+       "nombre": "Rosa María Quintana Carballo",
+       "ficha": "ourense/rosa-maria-quintana-carballo"
+      }
+     ]
+    },
+    {
+     "siglas": "PSdeG-PSOE",
+     "interior": "PSdeG-PSOE",
+     "escanos": 1,
+     "votos": 56507,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María del Carmen Rodríguez Dacosta",
+       "ficha": "ourense/maria-del-carmen-rodriguez-dacosta"
+      }
+     ]
+    }
+   ]
+  },
+  "33": {
+   "nombre": "Asturias",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 3,
+     "votos": 220870,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ángela Pumariega Menéndez",
+       "ficha": "asturias/angela-pumariega-menendez"
+      },
+      {
+       "n": 2,
+       "nombre": "Mario Arias Navia",
+       "ficha": "asturias/mario-arias-navia"
+      },
+      {
+       "n": 3,
+       "nombre": "María Mercedes Fernández González",
+       "ficha": "asturias/maria-mercedes-fernandez-gonzalez"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 3,
+     "votos": 214851,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Adriana Lastra Fernández",
+       "ficha": "asturias/adriana-lastra-fernandez"
+      },
+      {
+       "n": 2,
+       "nombre": "Roberto García Morís",
+       "ficha": "asturias/roberto-garcia-moris"
+      },
+      {
+       "n": 3,
+       "nombre": "María Álvarez Collada",
+       "ficha": "asturias/maria-alvarez-collada"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 115804,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "José María Figaredo Álvarez-Sala",
+       "ficha": "asturias/jose-maria-figaredo-alvarez-sala"
+      }
+     ]
+    }
+   ]
+  },
+  "34": {
+   "nombre": "Palencia",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 43753,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Milagros Marcos Ortega",
+       "ficha": "palencia/milagros-marcos-ortega"
+      },
+      {
+       "n": 2,
+       "nombre": "Luis Miguel Cárcel Cárcel",
+       "ficha": "palencia/luis-miguel-carcel-carcel"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 35412,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Luz Martínez Seijo",
+       "ficha": "palencia/maria-luz-martinez-seijo"
+      }
+     ]
+    }
+   ]
+  },
+  "35": {
+   "nombre": "Las Palmas",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 3,
+     "votos": 183235,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Dolores Corujo Berriel",
+       "ficha": "las-palmas/maria-dolores-corujo-berriel"
+      },
+      {
+       "n": 2,
+       "nombre": "Luc Andre Diouf Dioh",
+       "ficha": "las-palmas/luc-andre-diouf-dioh"
+      },
+      {
+       "n": 3,
+       "nombre": "Vanesa María Cabrera Ramos",
+       "ficha": "las-palmas/vanesa-maria-cabrera-ramos"
+      }
+     ]
+    },
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 178195,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Sergio Ramos Acosta",
+       "ficha": "las-palmas/sergio-ramos-acosta"
+      },
+      {
+       "n": 2,
+       "nombre": "María Teresa Ortega Granados",
+       "ficha": "las-palmas/maria-teresa-ortega-granados"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 2,
+     "votos": 121091,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Andrés Alberto Rodríguez Almeida",
+       "ficha": "las-palmas/andres-alberto-rodriguez-almeida"
+      },
+      {
+       "n": 2,
+       "nombre": "Inés Lucía Cuartero Lorenzo",
+       "ficha": "las-palmas/ines-lucia-cuartero-lorenzo"
+      }
+     ]
+    },
+    {
+     "siglas": "1.ºCAN-CCa",
+     "interior": "1.ºCAN-CCa",
+     "escanos": 1,
+     "votos": 69624,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Teodoro Claret Sosa Monzón",
+       "ficha": "las-palmas/teodoro-claret-sosa-monzon"
+      }
+     ]
+    }
+   ]
+  },
+  "36": {
+   "nombre": "Pontevedra",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 3,
+     "votos": 240551,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Julio García Comesaña",
+       "ficha": "pontevedra/julio-garcia-comesana"
+      },
+      {
+       "n": 2,
+       "nombre": "María José Pardo Pumar «Pepa»",
+       "ficha": "pontevedra/maria-jose-pardo-pumar-pepa"
+      },
+      {
+       "n": 3,
+       "nombre": "Pedro Puy Fraga",
+       "ficha": "pontevedra/pedro-puy-fraga"
+      }
+     ]
+    },
+    {
+     "siglas": "PSdeG-PSOE",
+     "interior": "PSdeG-PSOE",
+     "escanos": 3,
+     "votos": 195824,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Abel Fermín Losada Álvarez",
+       "ficha": "pontevedra/abel-fermin-losada-alvarez"
+      },
+      {
+       "n": 2,
+       "nombre": "María Margarita Peregrina «Marica» Adrio Taracido",
+       "ficha": "pontevedra/maria-margarita-peregrina-marica-adrio-taracido"
+      },
+      {
+       "n": 3,
+       "nombre": "Manuel Ángel Pazos Lamoso",
+       "ficha": "pontevedra/manuel-angel-pazos-lamoso"
+      }
+     ]
+    },
+    {
+     "siglas": "BNG",
+     "interior": "BNG",
+     "escanos": 1,
+     "votos": 105141,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Carme da Silva Méndez",
+       "ficha": "pontevedra/maria-carme-da-silva-mendez"
+      }
+     ]
+    }
+   ]
+  },
+  "37": {
+   "nombre": "Salamanca",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 101267,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María del Carmen Seguín Kattán",
+       "ficha": "salamanca/maria-del-carmen-seguin-kattan"
+      },
+      {
+       "n": 2,
+       "nombre": "José Antonio Bermúdez de Castro Fernández",
+       "ficha": "salamanca/jose-antonio-bermudez-de-castro-fernandez"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 64277,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "David Serrada Pariente",
+       "ficha": "salamanca/david-serrada-pariente"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 37424,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Laura Magdalena Miguel",
+       "ficha": "salamanca/laura-magdalena-miguel"
+      }
+     ]
+    }
+   ]
+  },
+  "38": {
+   "nombre": "Santa Cruz de Tenerife",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 3,
+     "votos": 176703,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "José Antonio Valbuena Alonso",
+       "ficha": "santa-cruz-de-tenerife/jose-antonio-valbuena-alonso"
+      },
+      {
+       "n": 2,
+       "nombre": "Marta Arocha Correa",
+       "ficha": "santa-cruz-de-tenerife/marta-arocha-correa"
+      },
+      {
+       "n": 3,
+       "nombre": "Sergio Matos Castro",
+       "ficha": "santa-cruz-de-tenerife/sergio-matos-castro"
+      }
+     ]
+    },
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 175015,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Gustavo González De Vega",
+       "ficha": "santa-cruz-de-tenerife/gustavo-gonzalez-de-vega"
+      },
+      {
+       "n": 2,
+       "nombre": "María Noelia González Daza",
+       "ficha": "santa-cruz-de-tenerife/maria-noelia-gonzalez-daza"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 114649,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Alejandro Santiago Gómez Rodríguez",
+       "ficha": "santa-cruz-de-tenerife/alejandro-santiago-gomez-rodriguez"
+      }
+     ]
+    },
+    {
+     "siglas": "CCa-1.ºCAN",
+     "interior": "CCa-1ºCAN",
+     "escanos": 1,
+     "votos": 59442,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Cristina Valido García",
+       "ficha": "santa-cruz-de-tenerife/cristina-valido-garcia"
+      }
+     ]
+    }
+   ]
+  },
+  "39": {
+   "nombre": "Cantabria",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 164195,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Isabel Urrutía de los Mozos",
+       "ficha": "cantabria/maria-isabel-urrutia-de-los-mozos"
+      },
+      {
+       "n": 2,
+       "nombre": "Félix de las Cuevas Cortés",
+       "ficha": "cantabria/felix-de-las-cuevas-cortes"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 131289,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Susana Herrán Martín",
+       "ficha": "cantabria/susana-herran-martin"
+      },
+      {
+       "n": 2,
+       "nombre": "Eduardo Magaldi González",
+       "ficha": "cantabria/eduardo-magaldi-gonzalez"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 62788,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Emilio Jesús Del Valle Rodríguez",
+       "ficha": "cantabria/emilio-jesus-del-valle-rodriguez"
+      }
+     ]
+    }
+   ]
+  },
+  "40": {
+   "nombre": "Segovia",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 41541,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Pablo Pérez Coronado",
+       "ficha": "segovia/pablo-perez-coronado"
+      },
+      {
+       "n": 2,
+       "nombre": "Marta Puertas Paniagua",
+       "ficha": "segovia/marta-puertas-paniagua"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 30262,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "José Luis Aceves Galindo",
+       "ficha": "segovia/jose-luis-aceves-galindo"
+      }
+     ]
+    }
+   ]
+  },
+  "41": {
+   "nombre": "Sevilla",
+   "escrutado": 99.93,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 4,
+     "votos": 398405,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Juan Bravo Baena",
+       "ficha": "sevilla/juan-bravo-baena"
+      },
+      {
+       "n": 2,
+       "nombre": "María Soledad Cruz-Guzmán García",
+       "ficha": "sevilla/maria-soledad-cruz-guzman-garcia"
+      },
+      {
+       "n": 3,
+       "nombre": "Ricardo Tarno Blanco",
+       "ficha": "sevilla/ricardo-tarno-blanco"
+      },
+      {
+       "n": 4,
+       "nombre": "Lourdes Fuster Martínez",
+       "ficha": "sevilla/lourdes-fuster-martinez"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 4,
+     "votos": 359476,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Alfonso Rodríguez Gómez de Celis",
+       "ficha": "sevilla/alfonso-rodriguez-gomez-de-celis"
+      },
+      {
+       "n": 2,
+       "nombre": "María Carmen Castilla Álvarez",
+       "ficha": "sevilla/maria-carmen-castilla-alvarez"
+      },
+      {
+       "n": 3,
+       "nombre": "Francisco Toscano Rodero",
+       "ficha": "sevilla/francisco-toscano-rodero"
+      },
+      {
+       "n": 4,
+       "nombre": "Trinidad Carmen Argota Castro",
+       "ficha": "sevilla/trinidad-carmen-argota-castro"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 2,
+     "votos": 209966,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María de los Reyes Romero Vilches",
+       "ficha": "sevilla/maria-de-los-reyes-romero-vilches"
+      },
+      {
+       "n": 2,
+       "nombre": "Fernando Rodríguez Galisteo",
+       "ficha": "sevilla/fernando-rodriguez-galisteo"
+      }
+     ]
+    },
+    {
+     "siglas": "ADELANTE ANDALUCÍA",
+     "interior": "ADELANTE ANDALUCÍA",
+     "escanos": 2,
+     "votos": 181034,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Luis María de los Santos Castillo",
+       "ficha": "sevilla/luis-maria-de-los-santos-castillo"
+      },
+      {
+       "n": 2,
+       "nombre": "Inmaculada Martínez Vargas",
+       "ficha": "sevilla/inmaculada-martinez-vargas"
+      }
+     ]
+    }
+   ]
+  },
+  "42": {
+   "nombre": "Soria",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 1,
+     "votos": 23794,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Tomás Cabezón Casas",
+       "ficha": "soria/tomas-cabezon-casas"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 17191,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Luis Alfonso Rey de las Heras",
+       "ficha": "soria/luis-alfonso-rey-de-las-heras"
+      }
+     ]
+    }
+   ]
+  },
+  "43": {
+   "nombre": "Tarragona",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PSC",
+     "interior": "PSC",
+     "escanos": 2,
+     "votos": 131612,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ione Montalvo Aguirrezabala",
+       "ficha": "tarragona/ione-montalvo-aguirrezabala"
+      },
+      {
+       "n": 2,
+       "nombre": "Andreu Martín Martinez",
+       "ficha": "tarragona/andreu-martin-martinez"
+      }
+     ]
+    },
+    {
+     "siglas": "ERC",
+     "interior": "ERC",
+     "escanos": 2,
+     "votos": 95703,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Norma Pujol Farré",
+       "ficha": "tarragona/norma-pujol-farre"
+      },
+      {
+       "n": 2,
+       "nombre": "Eduard Rovira Gual",
+       "ficha": "tarragona/eduard-rovira-gual"
+      }
+     ]
+    },
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 1,
+     "votos": 69946,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Mónica Landete Oliva",
+       "ficha": "tarragona/monica-landete-oliva"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 65835,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Jordi Albert de la Fuente i Miró",
+       "ficha": "tarragona/jordi-albert-de-la-fuente-i-miro"
+      }
+     ]
+    }
+   ]
+  },
+  "44": {
+   "nombre": "Teruel",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 1,
+     "votos": 28983,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "José Alberto Herrero Bono",
+       "ficha": "teruel/jose-alberto-herrero-bono"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 26138,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Herminio Rufino Sancho Íniguez",
+       "ficha": "teruel/herminio-rufino-sancho-iniguez"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 15196,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Daniel Alda Chercoles",
+       "ficha": "teruel/daniel-alda-chercoles"
+      }
+     ]
+    }
+   ]
+  },
+  "45": {
+   "nombre": "Toledo",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 3,
+     "votos": 166392,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Carlos Velázquez Romo",
+       "ficha": "toledo/carlos-velazquez-romo"
+      },
+      {
+       "n": 2,
+       "nombre": "Carolina Agudo Alonso",
+       "ficha": "toledo/carolina-agudo-alonso"
+      },
+      {
+       "n": 3,
+       "nombre": "José Manuel Velasco Retamosa",
+       "ficha": "toledo/jose-manuel-velasco-retamosa"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 140454,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Milagros Tolón Jaime",
+       "ficha": "toledo/milagros-tolon-jaime"
+      },
+      {
+       "n": 2,
+       "nombre": "Sergio Gutiérrez Prieto",
+       "ficha": "toledo/sergio-gutierrez-prieto"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 104622,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Manuel Mariscal Zabala",
+       "ficha": "toledo/manuel-mariscal-zabala"
+      }
+     ]
+    }
+   ]
+  },
+  "46": {
+   "nombre": "València/Valencia",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 6,
+     "votos": 531535,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María José Catalá Verdet",
+       "ficha": "valencia/maria-jose-catala-verdet"
+      },
+      {
+       "n": 2,
+       "nombre": "Ricardo Gabaldón Gabaldón",
+       "ficha": "valencia/ricardo-gabaldon-gabaldon"
+      },
+      {
+       "n": 3,
+       "nombre": "Belén Hoyo Juliá",
+       "ficha": "valencia/belen-hoyo-julia"
+      },
+      {
+       "n": 4,
+       "nombre": "Fernando De Rosa Torner",
+       "ficha": "valencia/fernando-de-rosa-torner"
+      },
+      {
+       "n": 5,
+       "nombre": "Esperanza Reynal Reillo",
+       "ficha": "valencia/esperanza-reynal-reillo"
+      },
+      {
+       "n": 6,
+       "nombre": "Luís Javier Santamaría Ruíz",
+       "ficha": "valencia/luis-javier-santamaria-ruiz"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 5,
+     "votos": 425685,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Pilar Bernabé García",
+       "ficha": "valencia/pilar-bernabe-garcia"
+      },
+      {
+       "n": 2,
+       "nombre": "Arcadi España García",
+       "ficha": "valencia/arcadi-espana-garcia"
+      },
+      {
+       "n": 3,
+       "nombre": "Rebeca Torró Soler",
+       "ficha": "valencia/rebeca-torro-soler"
+      },
+      {
+       "n": 4,
+       "nombre": "José Enrique Muñoz Lladró",
+       "ficha": "valencia/jose-enrique-munoz-lladro"
+      },
+      {
+       "n": 5,
+       "nombre": "Carmen Martínez Ramírez",
+       "ficha": "valencia/carmen-martinez-ramirez"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 3,
+     "votos": 317072,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Ignacio Gil Lázaro",
+       "ficha": "valencia/ignacio-gil-lazaro"
+      },
+      {
+       "n": 2,
+       "nombre": "Ana María Bellver Alcántara",
+       "ficha": "valencia/ana-maria-bellver-alcantara"
+      },
+      {
+       "n": 3,
+       "nombre": "Carlos Flores Juberías",
+       "ficha": "valencia/carlos-flores-juberias"
+      }
+     ]
+    },
+    {
+     "siglas": "COMPROMIS-EUPV-PODEM-ERPV",
+     "interior": "COMPROMIS-EUPV-PODEM-ERPV",
+     "escanos": 2,
+     "votos": 253854,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Àgueda Micó Micó",
+       "ficha": "valencia/agueda-mico-mico"
+      },
+      {
+       "n": 2,
+       "nombre": "Alberto Ibáñez Mezquita",
+       "ficha": "valencia/alberto-ibanez-mezquita"
+      }
+     ]
+    }
+   ]
+  },
+  "47": {
+   "nombre": "Valladolid",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 151515,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Pardo Álvarez",
+       "ficha": "valladolid/maria-pardo-alvarez"
+      },
+      {
+       "n": 2,
+       "nombre": "Eduardo Carazo Hermoso",
+       "ficha": "valladolid/eduardo-carazo-hermoso"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 114075,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Óscar Puente Santiago",
+       "ficha": "valladolid/oscar-puente-santiago"
+      },
+      {
+       "n": 2,
+       "nombre": "Ana María Carmen Redondo García",
+       "ficha": "valladolid/ana-maria-carmen-redondo-garcia"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 55915,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Pablo Sáez Alonso-Muñumer",
+       "ficha": "valladolid/pablo-saez-alonso-munumer"
+      }
+     ]
+    }
+   ]
+  },
+  "48": {
+   "nombre": "Bizkaia",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PSOE",
+     "interior": "PSE-EE (PSOE)",
+     "escanos": 3,
+     "votos": 205995,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Patxi López Alvarez",
+       "ficha": "bizkaia/patxi-lopez-alvarez"
+      },
+      {
+       "n": 2,
+       "nombre": "Maria Guijarro Ceballos",
+       "ficha": "bizkaia/maria-guijarro-ceballos"
+      },
+      {
+       "n": 3,
+       "nombre": "Gabriel Blanco Arrue",
+       "ficha": "bizkaia/gabriel-blanco-arrue"
+      }
+     ]
+    },
+    {
+     "siglas": "EH Bildu",
+     "interior": "EH Bildu",
+     "escanos": 2,
+     "votos": 204017,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Oskar Matute Garcia de Jalón",
+       "ficha": "bizkaia/oskar-matute-garcia-de-jalon"
+      },
+      {
+       "n": 2,
+       "nombre": "Marije Fullaondo La Cruz",
+       "ficha": "bizkaia/marije-fullaondo-la-cruz"
+      }
+     ]
+    },
+    {
+     "siglas": "EAJ-PNV",
+     "interior": "EAJ-PNV",
+     "escanos": 2,
+     "votos": 149914,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Idoia Sagastizabal Unzetabarrenetxea",
+       "ficha": "bizkaia/idoia-sagastizabal-unzetabarrenetxea"
+      },
+      {
+       "n": 2,
+       "nombre": "Igotz López Torre",
+       "ficha": "bizkaia/igotz-lopez-torre"
+      }
+     ]
+    },
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 1,
+     "votos": 103256,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Esther Martínez Fernández",
+       "ficha": "bizkaia/esther-martinez-fernandez"
+      }
+     ]
+    }
+   ]
+  },
+  "49": {
+   "nombre": "Zamora",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 2,
+     "votos": 47724,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Montserrat Chimeno Viñas",
+       "ficha": "zamora/maria-montserrat-chimeno-vinas"
+      },
+      {
+       "n": 2,
+       "nombre": "Fernando Martínez-Maillo Toribio",
+       "ficha": "zamora/fernando-martinez-maillo-toribio"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 35018,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Antidio Fagúndez Campo",
+       "ficha": "zamora/antidio-fagundez-campo"
+      }
+     ]
+    }
+   ]
+  },
+  "50": {
+   "nombre": "Zaragoza",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 3,
+     "votos": 212539,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María del Rocío Dívar Conde",
+       "ficha": "zaragoza/maria-del-rocio-divar-conde"
+      },
+      {
+       "n": 2,
+       "nombre": "Javier Campoy Monreal",
+       "ficha": "zaragoza/javier-campoy-monreal"
+      },
+      {
+       "n": 3,
+       "nombre": "Susana Cobos Barrio",
+       "ficha": "zaragoza/susana-cobos-barrio"
+      }
+     ]
+    },
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 2,
+     "votos": 156554,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Fernando Ángel Beltrán Blázquez",
+       "ficha": "zaragoza/fernando-angel-beltran-blazquez"
+      },
+      {
+       "n": 2,
+       "nombre": "Marta Gracia Blanco",
+       "ficha": "zaragoza/marta-gracia-blanco"
+      }
+     ]
+    },
+    {
+     "siglas": "VOX",
+     "interior": "VOX",
+     "escanos": 1,
+     "votos": 110733,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "María Carmen Rouco Laliena",
+       "ficha": "zaragoza/maria-carmen-rouco-laliena"
+      }
+     ]
+    },
+    {
+     "siglas": "CHA-IU-MS-FRENTE AMPLIO",
+     "interior": "CHA-IU-MS-FRENTE AMPLIO",
+     "escanos": 1,
+     "votos": 77083,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Marina Rodríguez Hernando (CHA)",
+       "ficha": "zaragoza/marina-rodriguez-hernando-cha"
+      }
+     ]
+    }
+   ]
+  },
+  "51": {
+   "nombre": "Ceuta",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PP",
+     "interior": "PP",
+     "escanos": 1,
+     "votos": 20407,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Rafael Martínez Peñalver Mateos",
+       "ficha": "ceuta/rafael-martinez-penalver-mateos"
+      }
+     ]
+    }
+   ]
+  },
+  "52": {
+   "nombre": "Melilla",
+   "escrutado": 100,
+   "listas": [
+    {
+     "siglas": "PSOE",
+     "interior": "PSOE",
+     "escanos": 1,
+     "votos": 19990,
+     "electos": [
+      {
+       "n": 1,
+       "nombre": "Riduan Moh Abdelkader",
+       "ficha": "melilla/riduan-moh-abdelkader"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1465,5 +1465,161 @@
     "url": "https://www.aragondigital.es/articulo/politica/son-candidatos-aragon-congreso-elecciones-generales-29n/202610301108441018904.html"
    }
   ]
+ },
+ "girona/teresa-jorda-roura": {
+  "nombre": "Teresa Jordà Roura",
+  "prov": "17",
+  "siglas": "ERC",
+  "n": 1,
+  "texto": "Ha sido alcaldesa de Ripoll y diputada de ERC en el Congreso en la X, XI y XV legislaturas.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Teresa_Jordà"
+   }
+  ]
+ },
+ "gipuzkoa/aizpea-otaegi-mitxelena": {
+  "nombre": "Aizpea Otaegi Mitxelena",
+  "prov": "20",
+  "siglas": "EH BILDU",
+  "n": 3,
+  "texto": "Licenciada en Sociología y Ciencias Políticas, fue coordinadora principal en el Servicio de Asesoramiento de la Fundación Elhuyar y en junio de 2019 fue elegida alcaldesa de Rentería.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Aizpea_Otaegi"
+   }
+  ]
+ },
+ "madrid/pilar-sanchez-acera": {
+  "nombre": "Pilar Sánchez Acera",
+  "prov": "28",
+  "siglas": "PSOE",
+  "n": 4,
+  "texto": "Ha sido diputada del PSOE en la Asamblea de Madrid en la VIII y la X legislaturas y secretaria de Organización del PSOE de Madrid.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Pilar_Sánchez_Acera"
+   }
+  ]
+ },
+ "madrid/manuela-villa-acosta": {
+  "nombre": "Manuela Villa Acosta",
+  "prov": "28",
+  "siglas": "PSOE",
+  "n": 6,
+  "texto": "Gestora cultural especializada en arte contemporáneo, fue diputada en la Asamblea de Madrid entre 2021 y 2024 y es secretaria de Cultura y Deporte de la Ejecutiva Federal del PSOE. Desde febrero de 2024 es directora general de Asuntos Culturales de Presidencia del Gobierno.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Manuela_Villa"
+   }
+  ]
+ },
+ "madrid/lorena-morales-porro": {
+  "nombre": "Lorena Morales Porro",
+  "prov": "28",
+  "siglas": "PSOE",
+  "n": 10,
+  "texto": "Fue concejala del Ayuntamiento de Pinto entre 2011 y 2019 y asesora de la vicepresidenta Carmen Calvo; ha sido diputada en la Asamblea de Madrid y secretaria de Igualdad del PSOE de Madrid.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Lorena_Morales_Porro"
+   }
+  ]
+ },
+ "madrid/emilio-delgado-orgaz": {
+  "nombre": "Emilio Delgado Orgaz",
+  "prov": "28",
+  "siglas": "FA",
+  "n": 1,
+  "texto": "Integrador social, es coportavoz de Más Madrid y ha sido diputado en la Asamblea de Madrid.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Emilio_Delgado_Orgaz"
+   }
+  ]
+ },
+ "madrid/eduardo-fernandez-rubino": {
+  "nombre": "Eduardo Fernández Rubiño",
+  "prov": "28",
+  "siglas": "FA",
+  "n": 5,
+  "texto": "Conocido como Eduardo Rubiño, es activista LGTBI y ha sido concejal y portavoz adjunto de Más Madrid en el Ayuntamiento de Madrid.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Eduardo_Fernández_Rubiño"
+   }
+  ]
+ },
+ "asturias/mario-arias-navia": {
+  "nombre": "Mario Arias Navia",
+  "prov": "33",
+  "siglas": "PP",
+  "n": 2,
+  "texto": "Ha sido primer teniente de alcalde del Ayuntamiento de Oviedo.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Mario_Arias"
+   }
+  ]
+ },
+ "palencia/luis-miguel-carcel-carcel": {
+  "nombre": "Luis Miguel Cárcel Cárcel",
+  "prov": "34",
+  "siglas": "PP",
+  "n": 2,
+  "texto": "Doctor en Ingeniería Agrónoma, ha sido profesor titular, secretario y vicerrector en el campus de La Yutera de la Universidad de Valladolid, en Palencia.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Luis_Miguel_Cárcel"
+   }
+  ]
+ },
+ "cantabria/susana-herran-martin": {
+  "nombre": "Susana Herrán Martín",
+  "prov": "39",
+  "siglas": "PSOE",
+  "n": 1,
+  "texto": "Es alcaldesa de Castro-Urdiales desde 2019.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Susana_Herrán"
+   }
+  ]
+ },
+ "melilla/riduan-moh-abdelkader": {
+  "nombre": "Riduan Moh Abdelkader",
+  "prov": "52",
+  "siglas": "PSOE",
+  "n": 1,
+  "texto": "Es diputado del PSOE en la Asamblea de Melilla desde enero de 2025. También es músico.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Riduan_Moh_Abdelkader"
+   }
+  ]
+ },
+ "barcelona/ada-colau-ballano": {
+  "nombre": "Ada Colau Ballano",
+  "prov": "08",
+  "siglas": "COMUNS-FRONT AMPLI",
+  "n": 1,
+  "texto": "Fue una de las fundadoras de la Plataforma de Afectados por la Hipoteca en Barcelona y su portavoz hasta 2014, y alcaldesa de Barcelona entre 2015 y 2023, la primera mujer en el cargo.",
+  "fuentes": [
+   {
+    "medio": "Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Ada_Colau"
+   }
+  ]
  }
 }
