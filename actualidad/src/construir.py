@@ -4106,6 +4106,16 @@ def sin_index(html):
     return re.sub(r'href="((?:\.\./|[\w-]+/)*)index\.html', lambda m: f'href="{m.group(1) or "./"}', html)
 
 
+# Páginas de Actualidad que no salen de PIEZAS (se generan aparte), para el listado de /actualidad/ y los sitemaps.
+# Nacho, 30-11-2026 15:02, de la pieza 3D de Vox: «publica venga».
+LISTADO_EXTERNAS = [
+    dict(slug='vox-3d-secciones-29n', fecha='2026-11-30', serie='29n', lugar='España',
+         titulo='Vox, sección a sección: un viaje en 3D por los barrios que explican su 29N',
+         descripcion='Del techo de Vox en El Ejido a los barrios de Madrid donde más creció, La Rioja y el PP, y el País Vasco de los nuevos votantes: cinco casos en un mapa 3D de 4.400 secciones censales, con los votos del 29N y del 23J.',
+         imagen='img/portada/vox-3d-secciones-29n.jpg', alt='Mapa en 3D de España con la altura y el color de cada provincia según su voto a Vox el 29N'),
+]
+
+
 def indice(todas, sitemap=None):
     todas_es = todas
     todas = [p for p in todas if p['serie'] != 'internacional']   # las internacionales tienen su propia página (Nacho, 2-11-2026)
@@ -4114,7 +4124,7 @@ def indice(todas, sitemap=None):
     jsonld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Actualidad', 'url': url, 'description': desc,
               'hasPart': [{'@type': 'AnalysisNewsArticle', 'headline': p['titulo'], 'url': f"{url}{p['slug']}/", 'datePublished': p['fecha']} for p in todas]}
     def bloque(serie):
-        qs = [q for q in todas if q['serie'] == serie]
+        qs = [q for q in todas if q['serie'] == serie] + [x for x in LISTADO_EXTERNAS if x['serie'] == serie]
         fo = SERIES_FOTO.get(serie)
         img = (f'<figure class="foto"><img src="../{fo["src"]}" alt="{html.escape(fo["pie"])}" width="{fo["ancho"]}" height="{fo["alto"]}" loading="lazy">'
                f'<figcaption>Ilustración generada con IA para Mapa Electoral. <a href="../atlas/politica-editorial/#ia">Uso de IA</a>.</figcaption></figure>') if fo else ''
@@ -4123,6 +4133,8 @@ def indice(todas, sitemap=None):
                         for q in sorted(qs, key=lambda q: q['fecha'], reverse=True)) + '</ul>')
 
     def imagen_tarjeta(q):
+        if q.get('imagen'):   # página de LISTADO_EXTERNAS
+            return f'<img class="graf" src="../{q["imagen"]}" alt="{html.escape(q["alt"])}" width="600" height="400" loading="lazy">'
         # la ilustración propia de la pieza o, si no tiene, la miniatura de su primer gráfico
         fo = q.get('foto') or SERIES_FOTO.get(q['serie'])
         if fo:
@@ -4160,13 +4172,14 @@ a{color:var(--fg)}
     if intl:
         urls.append(f'  <url><loc>{BASE}/internacional/</loc><lastmod>{max(p.get("actualizado", p["fecha"])[:10] for p in intl)}</lastmod></url>')
     urls += [f'  <url><loc>{url}{p["slug"]}/</loc><lastmod>{p.get("actualizado", p["fecha"])[:10]}</lastmod></url>' for p in (sitemap or todas_es)]
+    urls += [f'  <url><loc>{url}{x["slug"]}/</loc><lastmod>{x["fecha"]}</lastmod></url>' for x in LISTADO_EXTERNAS]
     open(os.path.join(RAIZ, 'actualidad', 'sitemap.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(urls) + '\n</urlset>\n')
     # Google News: solo piezas de los dos últimos días (norma de Google), como atlas/sitemap-noticias.xml
     lim = (datetime.date.today() - datetime.timedelta(days=2)).isoformat()
     noticias = ''.join(f'  <url>\n    <loc>{url}{p["slug"]}/</loc>\n    <news:news>\n      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>\n'
                        f'      <news:publication_date>{p["fecha"]}</news:publication_date>\n      <news:title>{html.escape(p["titulo"])}</news:title>\n    </news:news>\n  </url>\n'
-                       for p in todas_es if p['fecha'] >= lim)
+                       for p in todas_es + LISTADO_EXTERNAS if p['fecha'] >= lim)
     open(os.path.join(RAIZ, 'actualidad', 'sitemap-noticias.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n' + noticias + '</urlset>\n')
     feed(todas_es)
