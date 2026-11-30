@@ -6070,6 +6070,10 @@ PORTADA_N = 30
 PORTADA_FUERA_TRAS_VOTAR = {'mesas-constituidas-elecciones-generales-29n', 'a-que-hora-resultados-elecciones-generales-29n', 'como-votar-elecciones-generales-29n', 'voto-correo-29n', 'voto-correo-plazo-jueves-29n'}
 
 PORTADA_EXTERNAS = [
+    dict(url='actualidad/vox-3d-secciones-29n/', antetitulo='Vox, sección a sección · 3D',
+         titulo='Vox, sección a sección: un viaje en 3D por los barrios que explican su 29N',
+         imagen='img/portada/vox-3d-secciones-29n.jpg', alt='Mapa en 3D de España con la altura y el color de cada provincia según su voto a Vox el 29N',
+         dias=('2026-11-30', '2026-12-01'), primera=True),   # pieza 3D independiente (Nacho, 30-11-2026 15:02: «publica venga»), la primera del carrusel
     dict(url='elecciones/voto-util-29n/', antetitulo='Voto útil · 52 circunscripciones',
          titulo='Voto útil el 29N: qué escaños estaban en juego en cada provincia',
          imagen='img/portada/voto-util-29n.jpg', alt='Un cuadrado por escaño en cada provincia, con los seguros, los probables y los que estaban en juego',
@@ -6081,6 +6085,12 @@ PORTADA_EXTERNAS = [
 INTER_DESTACADAS = ['cabo-verde-presidenciales-neves-rosa-mapa', 'paraguay-pena-destituido-mapa-departamentos', 'nueva-zelanda-resultados-mapa', 'eeuu-elecciones-medio-mandato-mapa', 'eeuu-resultados-medio-mandato-2026']
 INTER_FUERA_CARRUSEL = {'nueva-zelanda-elecciones-mapa-circunscripciones', 'eeuu-noche-electoral-guia-horarios'}   # coordinador, 7-11-2026: con los resultados publicados, la previa sale del carrusel Internacional de la portada (sigue en /internacional/)
 INTER_EN_ACTUALIDAD = {'eeuu-resultados-medio-mandato-2026'}   # editor, 4-11-2026 8.20: la de la Cámara sale, para no repetir cifras distintas seguidas   # Nacho, 4-11-2026 6.18: la guía fuera del carrusel de Actualidad   # internacionales que sí van en el carrusel de Actualidad mientras estén fijas (Nacho, 3-11-2026)
+
+
+def externa(x, pre=''):
+    """Tarjeta del carrusel de Actualidad para una página que no es una pieza de PIEZAS (PORTADA_EXTERNAS)."""
+    return (f'<li><a href="{pre}{x["url"]}"><img src="{pre}{x["imagen"]}" alt="{html.escape(x["alt"])}" loading="lazy" width="300" height="200">'
+            f'<span class="atlas-k">{html.escape(x["antetitulo"])}</span><b>{html.escape(x["titulo"])}</b></a></li>')
 
 
 def franja_portada(todas, pre=''):
@@ -6114,11 +6124,10 @@ def franja_portada(todas, pre=''):
     return (f'<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-actualidad"><div class="da-cab"><h2 id="h-del-actualidad"><a href="{pre}actualidad/">Actualidad</a></h2>'
             '<span class="da-nav"><button type="button" class="da-prev" aria-label="Piezas anteriores">←</button><button type="button" class="da-next" aria-label="Más piezas">→</button></span></div>'
             '<ul class="carrusel">' +
+            ''.join(externa(x, pre) for x in PORTADA_EXTERNAS if x['dias'][0] <= hoy <= x['dias'][1] and x.get('primera')) +
             ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
                     f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in delante) +
-            ''.join(f'<li><a href="{pre}{x["url"]}"><img src="{pre}{x["imagen"]}" alt="{html.escape(x["alt"])}" loading="lazy" width="300" height="200">'
-                    f'<span class="atlas-k">{html.escape(x["antetitulo"])}</span><b>{html.escape(x["titulo"])}</b></a></li>'
-                    for x in PORTADA_EXTERNAS if x['dias'][0] <= hoy <= x['dias'][1]) +
+            ''.join(externa(x, pre) for x in PORTADA_EXTERNAS if x['dias'][0] <= hoy <= x['dias'][1] and not x.get('primera')) +
             ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
                     f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in ult if q not in delante) +
             f'<li class="todas"><a href="{pre}actualidad/"><b>Todas las piezas de actualidad →</b><span>{" · ".join(SERIES[k] for k in SERIES if k not in NOMES_ENLLACADES and k != 'internacional')}</span></a></li></ul>'
