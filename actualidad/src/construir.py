@@ -2810,6 +2810,7 @@ PIEZAS += [
         foto=dict(src='img/actualidad/fotos/lorca-fuente-vaqueros-viznar-1936.jpg', ancho=1280, alto=720,
                   pie='Federico García Lorca en la Huerta de San Vicente, Granada, en 1932 (autor anónimo, Museo Reina Sofía, dominio público), y cola de votantes en Granada el 16 de febrero de 1936.',
                   url='https://commons.wikimedia.org/wiki/File:Granada,_general_elections_of_1936.jpg', credito='Torres y Chinchilla (derecha), dominio público, vía Wikimedia Commons'),
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='pueblos-guerra-civil-voto-1936', fecha='2026-10-23',
