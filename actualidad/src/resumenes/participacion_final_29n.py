@@ -231,7 +231,7 @@ cuerpo = f'''
 <p data-tipo="dato">De una elección a la siguiente, la participación ha subido {"más que ahora solo una vez" if sorted(SUBIDAS.values(), reverse=True).index(SUBIDAS["2026_11"]) == 1 else "como ahora nunca" if MAYOR_SUBIDA == "2026_11" else f"más que ahora {sorted(SUBIDAS.values(), reverse=True).index(SUBIDAS['2026_11'])} veces"}: {sg(SUBIDAS["2026_11"])} puntos frente a 2023. La mayor subida de la serie es la de {R.ANIO[max(SUBIDAS, key=SUBIDAS.get)]} ({sg(max(SUBIDAS.values()))} puntos).</p>
 <p data-tipo="dato">Los {n(ABST26)} electores que no votaron siguen siendo muchos: más que los votos de cualquier partido. Pero son {n(R.T23.censo - VOTANTES23 - ABST26)} menos que en 2023, aunque el censo ha crecido en {n(R.T26.censo - R.T23.censo)} personas.</p>
 <h2>Subió en todas partes, y más en la periferia</h2>
-<p data-tipo="dato">La participación subió en las {SUBEN_PR} provincias. Donde más, en {ord_([f"{f['n']} ({sg(f['d'])})" for _, f in PRo.head(4).iterrows()])}; donde menos, en {ord_([f"{f['n']} ({sg(f['d'])})" for _, f in PRo.tail(3).iterrows()])}. Las provincias del País Vasco, Cataluña y Canarias, que suelen votar menos en las generales, son las que más acortan distancias.</p>
+<p data-tipo="dato">La participación subió en las {SUBEN_PR} provincias. Donde más, en {ord_([f"{f['n']} ({sg(f['d'])})" for _, f in PRo.head(4).iterrows()])}; donde menos, en {ord_([f"{f['n']} ({sg(f['d'])})" for _, f in PRo.tail(3).iterrows()])}. Después de Ceuta y Melilla, entre las ocho que más suben están las tres provincias vascas, las cuatro catalanas y Huelva, que suelen votar menos que la media en las generales.{"" if set(PRo.index[2:10]) == {"01", "48", "20", "08", "17", "25", "43", "21"} else 1/0}</p>
 <p data-tipo="dato">Por comunidades, la que más votó fue {CCo.iloc[0]["n"]} ({p(CCo.iloc[0]["p26"])} %) y la que menos, {CCo.iloc[-1]["n"]} ({p(CCo.iloc[-1]["p26"])} %). La Comunidad de Madrid, la que más diputados elige, pasa del {p(CC.at["madrid", "p23"])} % al {p(CC.at["madrid", "p26"])} %.</p>
 {g_ccaa}
 {g_prov}
@@ -282,7 +282,7 @@ DATOS = {'SERIE': SERIE, 'TAM': TAM, 'QG': QG, 'BN': {y: [float(f.bl), float(f.n
 datos_js = ('<script>const D=' + json.dumps(DATOS, ensure_ascii=False, separators=(',', ':'), default=float) + ';' + mapa29n.JS + POP_JS + '</script>\n')
 titulo = (f'La participación del 29N, {p(P26)} %, la más alta de la democracia: {n(MAS_VOT / 1e6, 1)} millones de votantes más que en 2023' if PUESTO == 1 else
           f'La participación del 29N sube {p(D_PART)} puntos, hasta el {p(P26)} %: la más alta desde {R.ANIO[POR_ENCIMA[0]] if len(POR_ENCIMA) == 1 else R.ANIO[max(POR_ENCIMA)]}')
-dek = (f'Votó el {p(P26)} % del censo de residentes, {p(P26 - PREVISION)} puntos más de lo que preveían las encuestas. Subió en las 52 provincias, más en Canarias, '
+dek = (f'Votó el {p(P26)} % del censo de residentes, {p(P26 - PREVISION)} puntos más de lo que preveían las encuestas. Subió en las 52 provincias, más en Ceuta, Melilla, '
        f'el País Vasco y Cataluña. En {TOP_MAS.iloc[0]["n"]} votó el {p(TOP_MAS.iloc[0]["p26"])} %.') if SUBEN_PR == 52 else \
       f'Votó el {p(P26)} % del censo de residentes, {p(P26 - PREVISION)} puntos más de lo que preveían las encuestas.'
 pieza(SLUG, 'Participación final del 29N', titulo, dek, '30 de noviembre de 2026', mapa29n.ESTILO + POP_ESTILO + cuerpo, preguntas, enlaces, foot, scripts=datos_js)
