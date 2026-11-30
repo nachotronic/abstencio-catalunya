@@ -663,7 +663,7 @@ def pagina_territorio(nombre, en, provs, ruta, nivel, pasos, hijos=(), extra=(),
     h.append(bloque_relacionadas(provs, nivel, extra))
     vu = (f'<li><a href="{raiz}{ruta_provincia(provs[0])}voto-util-29n/">Voto útil en {escape(nombre)}: a cuántos votos quedó cada escaño en 2023</a></li>' if len(provs) == 1
           else f'<li><a href="{raiz}elecciones/voto-util-29n/">Voto útil el 29N: qué escaños estaban en juego en cada provincia</a></li>')
-    h.append(f'<h2>Más datos</h2><ul>{vu}<li><a href="{raiz}elecciones/elecciones-29n-2026/">Elecciones generales del 29N de 2026: diputados por provincia</a></li>'
+    h.append(f'<h2>Más datos</h2><ul>{vu}<li><a href="{raiz}elecciones/resultados-elecciones-por-municipio/">Resultados por pueblos y municipios desde 1977</a></li><li><a href="{raiz}elecciones/elecciones-29n-2026/">Elecciones generales del 29N de 2026: diputados por provincia</a></li>'
              f'<li><a href="{raiz}elecciones/censo-electoral-2026/">Censo electoral de 2026 en toda España</a></li>'
              f'<li><a href="{raiz}elecciones/">Elecciones por comunidad autónoma y provincia</a></li>'
              f'<li><a href="{raiz}elecciones/participacion-electoral-por-barrio/">Participación electoral por barrio</a></li>'
@@ -3025,7 +3025,7 @@ def franja_portada():
             '<a href="elecciones/">Todas las provincias</a>.</p>'
             '<p>Por tema: <a href="elecciones/elecciones-29n-2026/">elecciones generales del 29N de 2026</a> · '
             '<a href="elecciones/resultados-elecciones-generales-2026/">resultados de las elecciones generales de 2026</a> · '
-            '<a href="elecciones/resultados-elecciones-por-municipio/">resultados de las elecciones por municipio</a> · '
+            '<a href="elecciones/resultados-elecciones-por-municipio/">resultados por pueblos y municipios</a> · '
             '<a href="elecciones/censo-electoral-2026/">censo electoral de 2026</a> · '
             '<a href="elecciones/participacion-electoral-por-barrio/">participación electoral por barrio</a> · '
             '<a href="elecciones/voto-y-renta-por-barrios/">voto y renta por barrios</a> · '
