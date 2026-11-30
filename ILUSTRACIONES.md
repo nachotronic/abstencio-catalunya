@@ -20,7 +20,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (188)
+## Pendientes (193)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
@@ -41,6 +41,11 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 | 2026-11-30 | [`escanos-votos-sin-escano-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/escanos-votos-sin-escano-elecciones-generales-29n/) | El último escaño de Asturias se decidió por 122 votos, y 2.381.183 votos se quedaron sin diputado | primer gráfico de la pieza |
 | 2026-11-30 | [`adelante-andalucia-diputados-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/adelante-andalucia-diputados-elecciones-generales-29n/) | Adelante Andalucía entra en el Congreso con 4 diputados y el 10,6 % en Andalucía: el andalucismo no tenía tantos desde 1979 | primer gráfico de la pieza |
 | 2026-11-30 | [`municipios-aciertan-ganador-cataluna-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/municipios-aciertan-ganador-cataluna-elecciones-generales-29n/) | Reus y otros siete municipios catalanes han votado al ganador de Cataluña en las 17 elecciones generales | primer gráfico de la pieza |
+| 2026-11-30 | [`erc-gana-municipios-cataluna-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/erc-gana-municipios-cataluna-elecciones-generales-29n/) | ERC vuelve a ganar en 390 municipios catalanes, frente a 159 en 2023: le quita 119 al PSC y 108 a Junts | primer gráfico de la pieza |
+| 2026-11-30 | [`vox-gana-pueblos-cataluna-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/vox-gana-pueblos-cataluna-elecciones-generales-29n/) | Vox gana por primera vez en tres pueblos catalanes: La Pobla de Mafumet, Vilamalla y Sant Climent Sescebes, que en 2023 votaron al PSC | primer gráfico de la pieza |
+| 2026-11-30 | [`junts-baja-municipios-cataluna-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/junts-baja-municipios-cataluna-elecciones-generales-29n/) | Junts baja en 764 de los 946 municipios catalanes y ya no gana en ninguno de más de 8.000 electores | primer gráfico de la pieza |
+| 2026-11-30 | [`psc-baja-sube-salt-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/psc-baja-sube-salt-elecciones-generales-29n/) | El PSC baja 5,1 puntos en Cataluña pero gana en 50 de las 51 ciudades de más de 20.000 electores; donde más sube es Salt | primer gráfico de la pieza |
+| 2026-11-30 | [`empates-un-voto-cataluna-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/empates-un-voto-cataluna-elecciones-generales-29n/) | Doce empates y 31 pueblos decididos por un solo voto: los municipios catalanes más ajustados del 29N | primer gráfico de la pieza |
 | 2026-11-30 | [`izquierda-dividida-escanos-resultado-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/izquierda-dividida-escanos-resultado-elecciones-generales-29n/) | Juntos, Frente Amplio y Podemos solo habrían sacado un diputado más el 29N: la izquierda del PSOE perdió un millón de votos | primer gráfico de la pieza |
 | 2026-11-30 | [`pueblos-que-siempre-aciertan-resultado-29n`](https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-resultado-29n/) | 18 de los 24 pueblos que siempre acertaban vuelven a votar al ganador; Jaca, por un voto | primer gráfico de la pieza |
 | 2026-11-30 | [`dana-pueblos-voto-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/dana-pueblos-voto-elecciones-generales-29n/) | Los pueblos de la DANA dan la victoria al PP y suben a Vox al 22,1 %, pero cambian casi igual que el resto de Valencia | primer gráfico de la pieza |

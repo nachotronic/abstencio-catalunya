@@ -1,0 +1,218 @@
+{
+  "pieza": "junts-baja-municipios-cataluna-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Junts baja en 764 de los 946 municipios",
+      "cifra": "764",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"J_BAJA\"]"
+    },
+    {
+      "texto": "Junts baja en 764 de los 946 municipios catalanes",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "Pasa del 11,2 % al 10,0 % y de 7 a",
+      "cifra": "11,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT23['JUNTS']\"]"
+    },
+    {
+      "texto": "Pasa del 11,2 % al 10,0 % y de 7 a 5 diputados.",
+      "cifra": "10,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT['JUNTS']\"]"
+    },
+    {
+      "texto": "del 11,2 % al 10,0 % y de 7 a 5 diputados. Gana",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"C23['18']['el']\"]"
+    },
+    {
+      "texto": "11,2 % al 10,0 % y de 7 a 5 diputados. Gana en 159",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"C23['06']['el']\"]"
+    },
+    {
+      "texto": "7 a 5 diputados. Gana en 159 municipios, frente a",
+      "cifra": "159",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['JUNTS']\"]"
+    },
+    {
+      "texto": "159 municipios, frente a 295 en 2023; el mayor es",
+      "cifra": "295",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN23['JUNTS']\"]"
+    },
+    {
+      "texto": "pueblo de Puigdemont, baja del 44,8 % al 32,7 %, pero sigue",
+      "cifra": "44,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"44,8\"]"
+    },
+    {
+      "texto": "Puigdemont, baja del 44,8 % al 32,7 %, pero sigue ganando.",
+      "cifra": "32,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"32,7\"]"
+    },
+    {
+      "texto": "Junts bajó el 29N en 764 de los 946 municipios",
+      "cifra": "764",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"J_BAJA\"]"
+    },
+    {
+      "texto": "bajó el 29N en 764 de los 946 municipios catalanes",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "En toda Cataluña pasó del 11,2 % del voto válido al",
+      "cifra": "11,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT23['JUNTS']\"]"
+    },
+    {
+      "texto": "11,2 % del voto válido al 10,0 % y de 7 a 5 diputados.",
+      "cifra": "10,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT['JUNTS']\"]"
+    },
+    {
+      "texto": "voto válido al 10,0 % y de 7 a 5 diputados.",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"C23['18']['el']\"]"
+    },
+    {
+      "texto": "válido al 10,0 % y de 7 a 5 diputados.",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"C23['06']['el']\"]"
+    },
+    {
+      "texto": "es la lista más votada en 159 municipios, frente a",
+      "cifra": "159",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['JUNTS']\"]"
+    },
+    {
+      "texto": "159 municipios, frente a 295 en 2023. De los que",
+      "cifra": "295",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN23['JUNTS']\"]"
+    },
+    {
+      "texto": "De los que ganó entonces, 108 son ahora de ERC y 29",
+      "cifra": "108",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_DE['JUNTS']\"]"
+    },
+    {
+      "texto": "entonces, 108 son ahora de ERC y 29 del PSC; 3 pasan al",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT['PSOE']\"]"
+    },
+    {
+      "texto": "ahora de ERC y 29 del PSC; 3 pasan al PP. El mayor",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['VOX']\"]"
+    },
+    {
+      "texto": "que gana es Matadepera, con 7.696 electores, seguido de",
+      "cifra": "7.696",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"J_MAX\"]"
+    },
+    {
+      "texto": "de los suyos era Vic, con 27.521.",
+      "cifra": "27.521",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"27.521\"]"
+    },
+    {
+      "texto": "electores, es en L'Aldea (−12,9 puntos), Alfarràs (−9,5)",
+      "cifra": "12,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"12,9\"]"
+    },
+    {
+      "texto": "(−12,9 puntos), Alfarràs (−9,5) y Santa Coloma de Queralt",
+      "cifra": "9,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"9,5\"]"
+    },
+    {
+      "texto": "Santa Coloma de Queralt (−7,2). En L'Aldea, donde",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"7,2\"]"
+    },
+    {
+      "texto": "L'Aldea, donde más cae, Vox sube 8,9 puntos. Sube en 182",
+      "cifra": "8,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"8,9\"]"
+    },
+    {
+      "texto": "sube 8,9 puntos. Sube en 182 municipios; donde más,",
+      "cifra": "182",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"SUBE['JUNTS']\"]"
+    },
+    {
+      "texto": "electores, en Matadepera (+3,9).",
+      "cifra": "3,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"3,9\"]"
+    },
+    {
+      "texto": "más votada, pero baja del 44,8 % al 32,7 %. ERC sube",
+      "cifra": "44,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"44,8\"]"
+    },
+    {
+      "texto": "votada, pero baja del 44,8 % al 32,7 %. ERC sube allí del",
+      "cifra": "32,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"32,7\"]"
+    },
+    {
+      "texto": "32,7 %. ERC sube allí del 12,2 % al 18,8 %.",
+      "cifra": "12,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"12,2\"]"
+    },
+    {
+      "texto": "ERC sube allí del 12,2 % al 18,8 %.",
+      "cifra": "18,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"18,8\"]"
+    },
+    {
+      "texto": "Junts baja en 764 de los 946 municipiosCambio",
+      "cifra": "764",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"J_BAJA\"]"
+    },
+    {
+      "texto": "Junts baja en 764 de los 946 municipiosCambio del",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "pierde Junts sus municipiosLos 295 municipios que ganó",
+      "cifra": "295",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN23['JUNTS']\"]"
+    },
+    {
+      "texto": "Los 159 municipios que gana",
+      "cifra": "159",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['JUNTS']\"]"
+    },
+    {
+      "texto": "votada el 29N; en 2023 ganó en 295",
+      "cifra": "295",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/junts-baja-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN23['JUNTS']\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "gana en ninguno de más de 8.000 electores",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "gana en ninguno de más de 8.000. En 2023, el mayor de",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "los municipios de más de 2.000 electores, es en L'Aldea",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "más, entre los de más de 2.000 electores, en Matadepera",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    }
+  ],
+  "permitir_espana": []
+}

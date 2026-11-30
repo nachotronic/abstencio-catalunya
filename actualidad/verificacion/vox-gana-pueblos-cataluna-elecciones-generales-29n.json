@@ -1,0 +1,200 @@
+{
+  "pieza": "vox-gana-pueblos-cataluna-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Vox gana por primera vez en tres pueblos catalanes: La",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables']['len(VOXW)']"
+    },
+    {
+      "texto": "Sube en 881 de los 946 municipios",
+      "cifra": "881",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"SUBE['VOX']\"]"
+    },
+    {
+      "texto": "Sube en 881 de los 946 municipios de Cataluña",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "municipios de Cataluña y pasa del 7,8 % al 10,9 %, con 5 diputados.",
+      "cifra": "7,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"PCT23['VOX']\"]"
+    },
+    {
+      "texto": "Cataluña y pasa del 7,8 % al 10,9 %, con 5 diputados.",
+      "cifra": "10,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"PCT['VOX']\"]"
+    },
+    {
+      "texto": "del 7,8 % al 10,9 %, con 5 diputados. En cambio,",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"C23['06']['el']\"]"
+    },
+    {
+      "texto": "lista más votada el 29N en tres municipios catalanes:",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables']['len(VOXW)']"
+    },
+    {
+      "texto": "Mafumet (Tarragona), con el 28,0 %; Vilamalla (Girona),",
+      "cifra": "28,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"VOX_SEG\"]"
+    },
+    {
+      "texto": "Vilamalla (Girona), con el 30,6 %, y Sant Climent Sescebes",
+      "cifra": "30,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['texto'][\"30,6\"]"
+    },
+    {
+      "texto": "Sescebes (Girona), con el 28,5 %, según el escrutinio",
+      "cifra": "28,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['texto'][\"28,5\"]"
+    },
+    {
+      "texto": "provisional de Interior. Los tres los ganó el PSC en 2023,",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables']['len(VOXW)']"
+    },
+    {
+      "texto": "La Pobla de Mafumet tiene 2.862 electores; Vilamalla,",
+      "cifra": "2.862",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['texto'][\"2.862\"]"
+    },
+    {
+      "texto": "2.862 electores; Vilamalla, 940, y Sant Climent Sescebes,",
+      "cifra": "940",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['texto'][\"940\"]"
+    },
+    {
+      "texto": "y Sant Climent Sescebes, 515. Vox le sacó al PSC",
+      "cifra": "515",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['texto'][\"515\"]"
+    },
+    {
+      "texto": "Sescebes, 515. Vox le sacó al PSC 119, 76 y 21 votos.",
+      "cifra": "119",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_DE['PSOE']\"]"
+    },
+    {
+      "texto": "515. Vox le sacó al PSC 119, 76 y 21 votos.",
+      "cifra": "76",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['texto'][\"76\"]"
+    },
+    {
+      "texto": "le sacó al PSC 119, 76 y 21 votos.",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_PP['43']\"]"
+    },
+    {
+      "texto": "Los tres tienen gobiernos municipales",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables']['len(VOXW)']"
+    },
+    {
+      "texto": "catalán que ganó en 2023, con 23 electores; el 29N ganó",
+      "cifra": "23",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_PP['25']\"]"
+    },
+    {
+      "texto": "toda Cataluña, Vox pasó del 7,8 % del voto válido al",
+      "cifra": "7,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"PCT23['VOX']\"]"
+    },
+    {
+      "texto": "7,8 % del voto válido al 10,9 % y subió en 881 de",
+      "cifra": "10,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"PCT['VOX']\"]"
+    },
+    {
+      "texto": "válido al 10,9 % y subió en 881 de los 946 municipios.",
+      "cifra": "881",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"SUBE['VOX']\"]"
+    },
+    {
+      "texto": "10,9 % y subió en 881 de los 946 municipios. Saca 5 diputados,",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "los 946 municipios. Saca 5 diputados, frente a",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"C23['06']['el']\"]"
+    },
+    {
+      "texto": "Saca 5 diputados, frente a 2 en 2023. Es la segunda",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"C23['42']['el']\"]"
+    },
+    {
+      "texto": "2023. Es la segunda lista en 28 municipios.",
+      "cifra": "28",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"VOX_SEG\"]"
+    },
+    {
+      "texto": "electores, es en L'Aldea (+8,9 puntos), Riells i Viabrea",
+      "cifra": "8,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['texto'][\"8,9\"]"
+    },
+    {
+      "texto": "puntos), Riells i Viabrea (+8,5) y Maçanet de la Selva",
+      "cifra": "8,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['texto'][\"8,5\"]"
+    },
+    {
+      "texto": "(+8,5) y Maçanet de la Selva (+8,5). Su porcentaje más",
+      "cifra": "8,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['texto'][\"8,5\"]"
+    },
+    {
+      "texto": "el de La Pobla de Mafumet (28,0 %).",
+      "cifra": "28,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"VOX_SEG\"]"
+    },
+    {
+      "texto": "Los tres pueblos donde gana VoxLas",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables']['len(VOXW)']"
+    },
+    {
+      "texto": "pueblos donde gana VoxLas tres listas más votadas el",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables']['len(VOXW)']"
+    },
+    {
+      "texto": "más votadas el 29N en los tres municipios catalanes",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables']['len(VOXW)']"
+    },
+    {
+      "texto": "Vox sube en 881 de los 946 municipiosVoto",
+      "cifra": "881",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"SUBE['VOX']\"]"
+    },
+    {
+      "texto": "Vox sube en 881 de los 946 municipiosVoto a Vox",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "voto. Con borde oscuro, los tres donde gana. Pasa el",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gana-pueblos-cataluna-elecciones-generales-29n.json')['variables']['len(VOXW)']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "los municipios de más de 2.000 electores, es en L'Aldea",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "alto entre los de más de 1.000 electores es el de La",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    }
+  ],
+  "permitir_espana": []
+}

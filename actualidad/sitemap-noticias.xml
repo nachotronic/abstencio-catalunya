@@ -337,6 +337,46 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/erc-gana-municipios-cataluna-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>ERC vuelve a ganar en 390 municipios catalanes, frente a 159 en 2023: le quita 119 al PSC y 108 a Junts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/vox-gana-pueblos-cataluna-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Vox gana por primera vez en tres pueblos catalanes: La Pobla de Mafumet, Vilamalla y Sant Climent Sescebes, que en 2023 votaron al PSC</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/junts-baja-municipios-cataluna-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Junts baja en 764 de los 946 municipios catalanes y ya no gana en ninguno de más de 8.000 electores</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/psc-baja-sube-salt-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>El PSC baja 5,1 puntos en Cataluña pero gana en 50 de las 51 ciudades de más de 20.000 electores; donde más sube es Salt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/empates-un-voto-cataluna-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Doce empates y 31 pueblos decididos por un solo voto: los municipios catalanes más ajustados del 29N</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/izquierda-dividida-escanos-resultado-elecciones-generales-29n/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
