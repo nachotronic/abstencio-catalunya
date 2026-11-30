@@ -584,7 +584,7 @@ def nos_citan():
              '<p>El <a href="../../insertar/">mapa de resultados</a> se puede poner gratis en cualquier web con un iframe, con el municipio que quieras. '
              'Elige el municipio y la elección en el <a href="../../#mapa">mapa de la portada</a> y pulsa «Insertar en tu web»: te da el código listo para pegar. Este es el de toda España:</p>'
              '<textarea rows="4" readonly onclick="this.select()" aria-label="Código para insertar el mapa" style="width:100%;font:13px/1.4 var(--mono);padding:8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--fg)">'
-             '&lt;iframe src="https://mapaelectoral.es/insertar/" width="100%" height="620" style="border:0;max-width:100%" loading="lazy" title="Mapa electoral de España por municipio y sección censal"&gt;&lt;/iframe&gt;</textarea>'
+             '&lt;iframe src="https://mapaelectoral.es/insertar/" width="100%" height="900" style="border:0;max-width:100%" loading="lazy" title="Mapa electoral de España por municipio y sección censal"&gt;&lt;/iframe&gt;</textarea>'
              f'<p>Si nos has citado y no apareces aquí, <a href="{CONTACTO}">escríbeme</a>.</p>')
     h.append(PIE)
     return 'nos-citan/index.html', ''.join(h)
