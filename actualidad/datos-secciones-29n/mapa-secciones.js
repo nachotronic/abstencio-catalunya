@@ -20,10 +20,10 @@
   .mapa-sec .m-zoom{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:4px}
   .mapa-sec .m-zoom button{width:30px;height:30px;font-size:18px;line-height:1;border:1px solid var(--rule,#ddd);background:var(--bg,#fff);color:var(--fg,#1a1a1a);border-radius:6px;cursor:pointer}
   .mapa-sec .m-ficha{position:absolute;pointer-events:none;background:var(--bg,#fff);border:1px solid var(--rule,#ddd);border-radius:6px;padding:.45rem .6rem;
-    font-size:.8rem;line-height:1.35;box-shadow:0 4px 14px rgba(0,0,0,.14);min-width:190px;max-width:250px;opacity:0;transition:opacity .1s;z-index:3}
+    font-size:.78rem;line-height:1.35;box-shadow:0 4px 14px rgba(0,0,0,.14);min-width:190px;max-width:min(310px,calc(100% - 8px));opacity:0;transition:opacity .1s;z-index:3}
   .mapa-sec .m-ficha b{display:block;font-size:.86rem;margin-bottom:.15rem}.mapa-sec .m-ficha .g{color:var(--muted,#767676)}
   .mapa-sec .m-ficha table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin-top:.2rem}
-  .mapa-sec .m-ficha td{padding:.05rem .15rem;border:0;text-align:right}.mapa-sec .m-ficha td:first-child{text-align:left}
+  .mapa-sec .m-ficha td{padding:.05rem .15rem;border:0;text-align:right;white-space:nowrap}.mapa-sec .m-ficha td:first-child{text-align:left}
   .mapa-sec .m-ficha i{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:.3rem}
   .mapa-sec figcaption{color:var(--muted,#767676);font-size:.78rem;margin-top:.5rem;line-height:1.4}
   .mapa-sec .m-carga{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted,#767676);font-size:.85rem}`;
@@ -122,7 +122,8 @@
       const fw = ficha.offsetWidth || 220, fh = ficha.offsetHeight || 150;
       ficha.style.left = Math.min(Math.max(px + 12, 4), W - fw - 4) + 'px'; ficha.style.top = (py + fh + 16 > H ? Math.max(4, py - fh - 12) : py + 12) + 'px'; ficha.style.opacity = 1;
     }
-    ir(G.total); let to; new ResizeObserver(() => { clearTimeout(to); to = setTimeout(dibuja, 100); }).observe(caja);
+    const vb = M.vista && [...bot.querySelectorAll('button')].find(x => x.textContent === M.vista);   // "vista": "Madrid" abre el mapa en esa ciudad
+    if (vb) vb.click(); else ir(G.total); let to; new ResizeObserver(() => { clearTimeout(to); to = setTimeout(dibuja, 100); }).observe(caja);
   }
   const carga = f => { f.innerHTML = '<div class="m-carga" style="position:relative;height:300px">Cargando el mapa…</div>';
     const base = new URL(f.dataset.src, location.href).href;

@@ -2000,7 +2000,7 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.equaltimes.org/los-barrios-pobres-cada-vez-votan', 'María José Carmona, Los barrios pobres cada vez votan menos… y a nadie le importa, Equal Times (26-4-2019)'), ('https://revistas.um.es/sh/article/download/451231/291101/1533611', 'José Manuel Trujillo, Sociología Histórica (2020)')],
         enlaces=[],
         lugar='España',
-        actualizado='2026-11-30 08:45',
+        actualizado='2026-11-30 09:15',
         correcciones='30-11-2026: la sección con menor participación de España (22,1 %) es la de la Cañada Real, en el distrito de Villa de Vallecas; aparecía por error como «Casco Histórico de Vallecas». Las cifras no cambian.',
     ),
     dict(
@@ -2030,6 +2030,7 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://doi.org/10.21308/recp.66.01', 'León-Ranero y Cheddadi El Haddad, Revista Española de Ciencia Política, 66 (2024)')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 09:15',
     ),
     dict(
         slug='inmigracion-voto-secciones-29n',
@@ -2044,6 +2045,7 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.eldiario.es/piedrasdepapel/Vox-derecha-populista-escision-PP_6_850474947.html', 'Héctor Meleiro, Piedras de Papel, elDiario.es (26-12-2018)'), ('https://blogs.lse.ac.uk/europpblog/2018/12/07/does-immigration-explain-the-comeback-of-the-radical-right-in-spain', 'Dimiter Toshkov, LSE EUROPP (7-12-2018)'), ('https://www.cidob.org/publicaciones/actitudes-ante-inmigracion-comportamiento-electoral-espana', 'Sebastian Rinken, Anuario CIDOB de la Inmigración 2019')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 09:15',
     ),
     dict(
         slug='izquierda-psoe-secciones-29n',
@@ -2058,6 +2060,7 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 09:15',
     ),
     dict(
         slug='records-secciones-29n',
@@ -2072,7 +2075,7 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal')],
         enlaces=[],
         lugar='España',
-        actualizado='2026-11-30 08:45',
+        actualizado='2026-11-30 09:15',
         correcciones='30-11-2026: la sección con menor participación de España (22,1 %) es la de la Cañada Real, en el distrito de Villa de Vallecas; aparecía por error como «Casco Histórico de Vallecas». Las cifras no cambian.',
     ),
     dict(
@@ -2088,6 +2091,7 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.foessa.es/main-files/uploads/sites/16/2019/05/3.4.pdf', 'José Manuel Trujillo y Braulio Gómez, VIII Informe FOESSA (2019), capítulo 3.4'), ('https://www.equaltimes.org/los-barrios-pobres-cada-vez-votan', 'María José Carmona, Los barrios pobres cada vez votan menos… y a nadie le importa, Equal Times (26-4-2019)'), ('https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2025.1717586/full', 'Roig, Espinosa y Pavía, Frontiers in Political Science (11-12-2025)')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 09:15',
     ),
     dict(
         slug='vox-cambio-secciones-29n',
@@ -2102,6 +2106,7 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://doi.org/10.21308/recp.66.01', 'León-Ranero y Cheddadi El Haddad, Revista Española de Ciencia Política, 66 (2024)'), ('https://blogs.lse.ac.uk/europpblog/2018/12/07/does-immigration-explain-the-comeback-of-the-radical-right-in-spain', 'Dimiter Toshkov, LSE EUROPP (7-12-2018)'), ('https://www.cidob.org/publicaciones/actitudes-ante-inmigracion-comportamiento-electoral-espana', 'Sebastian Rinken, Anuario CIDOB de la Inmigración 2019')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 09:15',
     ),
     dict(
         slug='vuelcos-secciones-29n',
