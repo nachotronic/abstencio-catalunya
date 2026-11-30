@@ -130,7 +130,17 @@ def resultados(E):
         s = m.groupby('tract_code').agg(censo=('census_INE', 'sum'), blancos=('blank_ballots', 'sum'),
                                         nulos=('invalid_ballots', 'sum'), candidaturas=('party_ballots', 'sum'))
         s = s.join(pv, how='left').fillna(0)
+        if y == '2015_12':
+            # en el fichero de mesas de Interior de 2015 la casilla «votos a candidaturas» no coincide con la suma de las
+            # listas en 26.356 mesas (43.292 votos de menos en total); la suma de las listas da el total oficial
+            # (25.023.181 = 25.211.313 válidos - 188.132 en blanco) y los nulos también cuadran: la base es la suma
+            s['candidaturas'] = s[CODIGOS].sum(axis=1)
         s['votantes'] = s.blancos + s.nulos + s.candidaturas
+        if y == '2015_12':
+            # unas pocas mesas de Barcelona traen los votos de las listas cambiados de mesa (más votos que censo): sin reparto
+            imp = s.votantes > s.censo
+            print(y, 'secciones con más votos que censo, sin reparto:', ', '.join(s.index[imp]))
+            s.loc[imp, CODIGOS] = np.nan
         s['eleccion'] = y
         filas.append(s.reset_index())
         tot = s[CODIGOS].sum()
