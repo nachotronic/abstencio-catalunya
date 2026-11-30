@@ -113,6 +113,7 @@
 "E23['+RDS+']": 0.0,
 "E23['CCD']": 0.0,
 "E23['FUERZA CÍVICA']": 0.0,
+"UPN_C": 2.0,
 "DCHA": 186.0,
 "DCHA23": 171.0,
 "len(IZQ)": 10.0,
@@ -156,6 +157,6 @@
 "len(no)": 2.0,
 "len(ORDEN)": 11.0,
 "len(SEN_ORD)": 8.0,
-"len(preguntas)": 3.0
+"len(preguntas)": 4.0
 }
 }
