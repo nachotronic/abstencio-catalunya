@@ -998,11 +998,12 @@
   // Diputados y senadores que salen por provincia. Interior da los escaños de cada lista, no los nombres: los diputados son
   // los primeros de cada lista del BOE (data/candidatos-congreso-29n.json, src/candidatos_directo.py) según esos escaños.
   // Los senadores sí los da Interior (candidato a candidato, en las circunscripciones del Senado).
-  let LISTAS = null, LISTASP = null, PROVE = '28';
+  // Cada nombre enlaza a su ficha (data/fichas-electos-29n.json, listas-electorales-29n/src/electos_29n.py; Nacho, 30-11).
+  let LISTAS = null, LISTASP = null, PROVE = '28', FICHAS = {};
   function electos(F) {
     const sec = $('#electos-29n'), c = $('#electos-cuerpo'); if (!sec || !c) return;
     const A = F && F.ambitos && F.ambitos.PR; if (!A || !Object.values(A).some(o => o.c.some(x => x[2]))) { sec.hidden = true; return; }
-    if (!LISTAS) { LISTASP = LISTASP || get('candidatos-congreso-29n.json').then(j => { LISTAS = j; electos(F); }).catch(() => {}); return; }
+    if (!LISTAS) { LISTASP = LISTASP || Promise.all([get('candidatos-congreso-29n.json'), get('fichas-electos-29n.json').catch(() => ({}))]).then(([j, f]) => { LISTAS = j; FICHAS = f; electos(F); }).catch(() => {}); return; }
     sec.hidden = false;
     const nor = t => String(t || '').normalize('NFD').replace(/[^A-Za-z0-9]/g, '').toUpperCase();
     const pp = A[PROVE] ? PROVE : '28', X = A[pp], LP = LISTAS[pp] || {};
@@ -1017,7 +1018,7 @@
     h += `<p class="mut" style="font:14px/1.4 var(--sans);margin:8px 0">${escH(X.n)}, ${pct(X.esc / 100)} escrutado. Congreso: los primeros de cada lista según los escaños provisionales de Interior; pueden cambiar hasta el final del recuento.</p>`;
     const fila = (s, nombres) => `<div style="display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--line);font:15px/1.35 var(--sans)"><b style="flex:0 0 auto;min-width:3.5em"><i style="display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:${col(s)}"></i>${escH(NOMBRE_CORTO(s))}</b><span>${nombres}</span></div>`;
     h += '<h3 style="font:700 14px var(--sans);margin:12px 0 4px">Diputados (' + dip.reduce((t, x) => t + x[2], 0) + ')</h3>'
-      + dip.map(([s, , e]) => { const L = lista(s); return fila(s, L ? L.slice(0, e).map(escH).join(', ') : `${e} escaño${e > 1 ? 's' : ''} (no encuentro la lista en el BOE)`); }).join('');
+      + dip.map(([s, , e]) => { const L = lista(s); return fila(s, L ? L.slice(0, e).map(n => { const f = (FICHAS[pp] || {})[n]; return f ? `<a href="${new URL('../listas-electorales-29n/' + f + '/', RAIZ).href}">${escH(n)}</a>` : escH(n); }).join(', ') : `${e} escaño${e > 1 ? 's' : ''} (no encuentro la lista en el BOE)`); }).join('');
     if (S.length) {
       const sen = S.flatMap(([, o]) => o.c.filter(x => x[3]).map(x => [x[0], x[1], o.n]));
       const g = {}; sen.forEach(([s, nom, ci]) => (g[s] ||= []).push(escH(nom) + (S.length > 1 ? ` <span class="mut">(${escH(ci)})</span>` : '')));
