@@ -94,6 +94,8 @@ header{padding-block:28px 8px;display:grid;gap:16px}
 .explore label{display:grid;gap:3px;color:var(--muted);flex:1 1 150px;min-width:0}
 select,button{font:inherit;font-family:var(--mono);font-size:.8rem;color:var(--fg);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:6px 8px;max-width:100%}
 .zoombtns{display:flex;gap:4px;align-items:end}
+#vall{align-self:end}
+.attr{position:absolute;left:8px;bottom:6px;z-index:3;font-family:var(--mono);font-size:.6rem;color:var(--muted);background:var(--card);padding:1px 5px;border-radius:3px}.attr a{color:inherit}
 .zoombtns button{width:34px;padding:6px 0;font-size:1rem;line-height:1;cursor:pointer}
 .fallback{position:absolute;inset:auto 16px 50% 16px;z-index:3;text-align:center;font-family:var(--mono);font-size:.85rem;color:var(--muted)}
 .loading{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--mono);font-size:.8rem;color:var(--muted)}
@@ -134,9 +136,11 @@ select,button{font:inherit;font-family:var(--mono);font-size:.8rem;color:var(--f
     <p class="loading" id="loading">Cargando el mapa…</p>
     <div class="placelabel" id="placelabel" hidden aria-hidden="true"><span></span></div>
     <div class="maplegend" id="maplegend"></div>
+    <div class="attr" id="attr" hidden>Callejero: <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></div>
     <div class="fallback" id="fallback" hidden>Tu navegador no puede mostrar el mapa 3D (WebGL desactivado). El texto recoge los mismos datos.</div>
     <div class="explore" id="explore" hidden>
       <label for="vz">Ir a <select id="vz"></select></label>
+      <button type="button" id="vall">Toda España</button>
       <label for="vc">Color <select id="vc"></select></label>
       <div class="zoombtns"><button type="button" id="zin" aria-label="Acercar">+</button><button type="button" id="zout" aria-label="Alejar">−</button></div>
     </div>
@@ -144,7 +148,7 @@ select,button{font:inherit;font-family:var(--mono);font-size:.8rem;color:var(--f
   <div class="steps">
     <div class="step" data-step="espana"><div class="card">
       <div class="kicker">España · 52 provincias</div>
-      <p>La altura de cada provincia es su voto a Vox el 29N; el color, cuánto subió desde julio de 2023. Las torres más altas están en el sureste: <b>Almería</b> (26,1 %) y <b>Murcia</b> (24,9 %). Donde más subió fue <b>La Rioja</b>, +7,9 puntos.</p>
+      <p>La altura y el color de cada provincia son su voto a Vox el 29N: cuanto más alta y más oscura, más voto. Las torres más altas están en el sureste: <b>Almería</b> (26,1 %) y <b>Murcia</b> (24,9 %). Donde más subió fue <b>La Rioja</b>, +7,9 puntos.</p>
       <p>En las 31.269 secciones censales que se pueden comparar con 2023, Vox pasó del 12,5 % al 15,8 % y subió en 28.740. Pero no creció igual en todas. Bajamos a cinco lugares.</p>
       <blockquote class="q"><div class="qt">«¡Misión cumplida: se va, se va, se va, se va porque le hemos echado todos juntos, ya es el pasado!»</div><cite><b>Santiago Abascal</b>, en la sede de Vox la noche del 29N, según <a href="https://www.infobae.com/espana/agencias/2026/11/29/abascal-tras-el-escrutinio-del-29n-mision-cumplida-se-va/" target="_blank" rel="noopener">Europa Press</a></cite></blockquote>
     </div></div>
@@ -160,14 +164,14 @@ select,button{font:inherit;font-family:var(--mono);font-size:.8rem;color:var(--f
 
     <div class="step" data-step="madrid"><div class="card">
       <div class="kicker">Madrid · dónde vota</div>
-      <p>En la ciudad de Madrid, Vox sacó el 13,7 %. La altura es su voto y el color, la renta por unidad de consumo (más oscuro, más renta). Sus mejores distritos son Salamanca (16,1 %), Hortaleza (15,6 %) y Villa de Vallecas (15,4 %); el peor, Centro (10,0 %).</p>
-      <p>En el 20 % del censo que vive en las secciones con más renta, Vox sacó el 15,6 %; en el 20 % con menos, el 13,4 %. En Madrid, Vox vota algo más en los barrios ricos.</p>
+      <p>En la ciudad de Madrid, Vox sacó el 13,7 %. La altura y el color son su voto en cada sección. Sus mejores distritos son Salamanca (16,1 %), Hortaleza (15,6 %) y Villa de Vallecas (15,4 %); el peor, Centro (10,0 %).</p>
+      <p>El gráfico ordena las secciones por renta: en el 20 % del censo que vive en las que tienen más renta, Vox sacó el 15,6 %; en el 20 % con menos, el 13,4 %. En Madrid, Vox vota algo más en los barrios ricos.</p>
       <figure class="g"><figcaption class="tit">Madrid: voto a Vox el 29N por quinto de renta</figcaption><svg viewBox="0 0 360 100" role="img" aria-label="Voto a Vox por quinto de renta en Madrid"><text x="0.0" y="13" class="" text-anchor="start">1.º (menos)</text><rect x="92.0" y="4" width="171.8" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="267.8" y="13" class="lab" text-anchor="start">13,4 %</text><text x="0.0" y="32" class="" text-anchor="start">2.º</text><rect x="92.0" y="23" width="166.3" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="262.3" y="32" class="lab" text-anchor="start">13,0 %</text><text x="0.0" y="51" class="" text-anchor="start">3.º</text><rect x="92.0" y="42" width="158.6" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="254.6" y="51" class="lab" text-anchor="start">12,4 %</text><text x="0.0" y="70" class="" text-anchor="start">4.º</text><rect x="92.0" y="61" width="168.6" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="264.6" y="70" class="lab" text-anchor="start">13,2 %</text><text x="0.0" y="89" class="" text-anchor="start">5.º (más)</text><rect x="92.0" y="80" width="200.0" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="296.0" y="89" class="lab" text-anchor="start">15,6 %</text></svg></figure>
     </div></div>
 
     <div class="step" data-step="madridcambio"><div class="card">
       <div class="kicker">Madrid · dónde creció</div>
-      <p>Pero si la altura es lo que subió desde 2023, el mapa se da la vuelta. En el 20 % del censo con menos renta, Vox pasó del 11,2 % al 13,4 %: <b>+2,2 puntos</b>. En el 20 % con más, del 15,7 % al 15,6 %: no creció.</p>
+      <p>Pero si la altura y el color son lo que subió desde 2023 (verde, sube; marrón, baja), el mapa se da la vuelta. En el 20 % del censo con menos renta, Vox pasó del 11,2 % al 13,4 %: <b>+2,2 puntos</b>. En el 20 % con más, del 15,7 % al 15,6 %: no creció.</p>
       <p>Donde más subió fue en el sureste: <span class="place" data-place="Villa de Vallecas">Villa de Vallecas</span> (+2,9 puntos), <span class="place" data-place="Puente de Vallecas">Puente de Vallecas</span> (+2,7 puntos) y Vicálvaro (+2,5 puntos). En <span class="place" data-place="Chamartín">Chamartín</span>, Moncloa-Aravaca, Chamberí y Retiro subió menos de un cuarto de punto.</p>
       <figure class="g"><figcaption class="tit">Madrid: voto a Vox por quinto de renta, 23J y 29N</figcaption><svg viewBox="0 0 360 112" role="img" aria-label="Voto a Vox en 2023 y el 29N por quinto de renta en Madrid"><text x="0.0" y="13" class="" text-anchor="start">1.º (menos)</text><line x1="133.1" x2="209.6" y1="9" y2="9" stroke="var(--accent)" stroke-width="2"/><circle cx="133.1" cy="9" r="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.6"/><circle cx="209.6" cy="9" r="4" fill="var(--accent)"/><text x="217.6" y="13" class="lab" text-anchor="start">+2,2</text><text x="0.0" y="32" class="" text-anchor="start">2.º</text><line x1="127.6" x2="194.9" y1="28" y2="28" stroke="var(--accent)" stroke-width="2"/><circle cx="127.6" cy="28" r="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.6"/><circle cx="194.9" cy="28" r="4" fill="var(--accent)"/><text x="202.9" y="32" class="lab" text-anchor="start">+2,0</text><text x="0.0" y="51" class="" text-anchor="start">3.º</text><line x1="123.6" x2="174.4" y1="47" y2="47" stroke="var(--accent)" stroke-width="2"/><circle cx="123.6" cy="47" r="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.6"/><circle cx="174.4" cy="47" r="4" fill="var(--accent)"/><text x="182.4" y="51" class="lab" text-anchor="start">+1,5</text><text x="0.0" y="70" class="" text-anchor="start">4.º</text><line x1="165.5" x2="201.3" y1="66" y2="66" stroke="var(--accent)" stroke-width="2"/><circle cx="165.5" cy="66" r="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.6"/><circle cx="201.3" cy="66" r="4" fill="var(--accent)"/><text x="209.3" y="70" class="lab" text-anchor="start">+1,0</text><text x="0.0" y="89" class="" text-anchor="start">5.º (más)</text><line x1="286.8" x2="285.3" y1="85" y2="85" stroke="var(--accent)" stroke-width="2"/><circle cx="286.8" cy="85" r="4" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.6"/><circle cx="285.3" cy="85" r="4" fill="var(--accent)"/><text x="294.8" y="89" class="lab" text-anchor="start">0,0</text><text x="92.0" y="108" class="" text-anchor="start">○ 23J   ● 29N · voto a Vox en cada grupo</text></svg></figure>
       <p>Es lo mismo que pasa en toda España: el cambio de Vox sección a sección se asocia sobre todo con los estudios, la ocupación y la renta. En Madrid, la correlación entre la renta y la subida de Vox es de −0,43; entre la renta y su voto, de 0,31.</p>
@@ -176,7 +180,7 @@ select,button{font:inherit;font-family:var(--mono);font-size:.8rem;color:var(--f
     <div class="step" data-step="rioja"><div class="card">
       <div class="kicker">La Rioja · Vox y el PP</div>
       <p>La Rioja es la provincia donde Vox subió en más secciones: en las 219 que se pueden comparar. Pasó del 9,7 % al 17,6 %. El PP bajó del 45,6 % al 39,2 %.</p>
-      <p>La altura es lo que subió Vox; el color, lo que cambió el PP (naranja, baja). En el 20 % del censo donde más subió Vox (+11,6 puntos), el PP perdió 9,6 puntos. Donde menos subió (+4,5 puntos), el PP perdió 4,5 puntos. La correlación es de −0,64.</p>
+      <p>En el mapa, la altura y el color son lo que subió Vox. El gráfico lo compara con el PP: en el 20 % del censo donde más subió Vox (+11,6 puntos), el PP perdió 9,6 puntos. Donde menos subió (+4,5 puntos), el PP perdió 4,5 puntos. La correlación es de −0,64.</p>
       <figure class="g"><figcaption class="tit">La Rioja: grupos de secciones según cuánto subió Vox</figcaption><svg viewBox="0 0 360 112" role="img" aria-label="Subida de Vox y bajada del PP por quinto de subida de Vox en La Rioja"><text x="169.0" y="9" class="" text-anchor="end">← PP pierde</text><text x="181.0" y="9" class="" text-anchor="start">Vox sube →</text><text x="0.0" y="25" class="" text-anchor="start">1.º (−)</text><rect x="175.0" y="16" width="44.8" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="223.8" y="25" class="lab" text-anchor="start">+4,5</text><rect x="129.8" y="16" width="45.2" height="11" rx="2" fill="#2f6db5" opacity="1"/><text x="125.8" y="25" class="lab" text-anchor="end">−4,5</text><text x="0.0" y="44" class="" text-anchor="start">2.º</text><rect x="175.0" y="35" width="65.6" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="244.6" y="44" class="lab" text-anchor="start">+6,6</text><rect x="120.6" y="35" width="54.4" height="11" rx="2" fill="#2f6db5" opacity="1"/><text x="116.6" y="44" class="lab" text-anchor="end">−5,4</text><text x="0.0" y="63" class="" text-anchor="start">3.º</text><rect x="175.0" y="54" width="76.5" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="255.5" y="63" class="lab" text-anchor="start">+7,7</text><rect x="113.1" y="54" width="61.9" height="11" rx="2" fill="#2f6db5" opacity="1"/><text x="109.1" y="63" class="lab" text-anchor="end">−6,2</text><text x="0.0" y="82" class="" text-anchor="start">4.º</text><rect x="175.0" y="73" width="88.9" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="267.9" y="82" class="lab" text-anchor="start">+8,9</text><rect x="110.8" y="73" width="64.2" height="11" rx="2" fill="#2f6db5" opacity="1"/><text x="106.8" y="82" class="lab" text-anchor="end">−6,4</text><text x="0.0" y="101" class="" text-anchor="start">5.º (+)</text><rect x="175.0" y="92" width="116.0" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="295.0" y="101" class="lab" text-anchor="start">+11,6</text><rect x="78.7" y="92" width="96.3" height="11" rx="2" fill="#2f6db5" opacity="1"/><text x="74.7" y="101" class="lab" text-anchor="end">−9,6</text></svg></figure>
       <p>Es compatible con que votantes del PP se pasaran a Vox, y también con que los dos se disputaran a otros electores. Los datos agregados no permiten distinguirlo. En toda España, la correlación entre los dos cambios es de −0,40 dentro de cada provincia, y los métodos discrepan: la inferencia ecológica ve un saldo casi nulo entre PP y Vox; la encuesta del CIS, unos 380.000 votos netos hacia Vox.</p>
     </div></div>
@@ -184,14 +188,15 @@ select,button{font:inherit;font-family:var(--mono);font-size:.8rem;color:var(--f
     <div class="step" data-step="euskadi"><div class="card">
       <div class="kicker">Bizkaia y Álava · los que no votaron</div>
       <p>Donde Vox era más débil, la abstención le aportó más votantes que su propio electorado de 2023. Sacó el 3,5 % en <span class="place" data-place="Bilbao">Bizkaia</span> y el 5,2 % en <span class="place" data-place="Vitoria-Gasteiz">Álava</span>, pero según la inferencia ecológica el 55 % y el 56 % de sus votantes del 29N no habían votado en 2023.</p>
-      <p>La participación se disparó: en Bizkaia, del 68,0 % al 80,1 % en las secciones comparables. La altura es lo que subió Vox y el color, lo que subió la participación. En el 20 % del censo donde más subió la participación, Vox subió 1,5 puntos; donde menos, 0,4 puntos. Correlación: 0,30.</p>
+      <p>La participación se disparó: en Bizkaia, del 68,0 % al 80,1 % en las secciones comparables. En el mapa, la altura y el color son lo que subió Vox; el gráfico lo cruza con la participación. En el 20 % del censo donde más subió la participación, Vox subió 1,5 puntos; donde menos, 0,4 puntos. Correlación: 0,30.</p>
       <figure class="g"><figcaption class="tit">Bizkaia y Álava: subida de Vox según cuánto subió la participación</figcaption><svg viewBox="0 0 360 100" role="img" aria-label="Subida de Vox por quinto de subida de la participación"><text x="0.0" y="13" class="" text-anchor="start">1.º (menos)</text><rect x="92.0" y="4" width="54.1" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="150.1" y="13" class="lab" text-anchor="start">+0,4</text><text x="0.0" y="32" class="" text-anchor="start">2.º</text><rect x="92.0" y="23" width="104.4" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="200.4" y="32" class="lab" text-anchor="start">+0,8</text><text x="0.0" y="51" class="" text-anchor="start">3.º</text><rect x="92.0" y="42" width="120.1" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="216.1" y="51" class="lab" text-anchor="start">+0,9</text><text x="0.0" y="70" class="" text-anchor="start">4.º</text><rect x="92.0" y="61" width="143.6" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="239.6" y="70" class="lab" text-anchor="start">+1,1</text><text x="0.0" y="89" class="" text-anchor="start">5.º (más)</text><rect x="92.0" y="80" width="200.0" height="11" rx="2" fill="var(--accent)" opacity="1"/><text x="296.0" y="89" class="lab" text-anchor="start">+1,5</text></svg></figure>
       <p>En esa categoría entran quienes se quedaron en casa en 2023 y quienes no podían votar entonces, como los jóvenes que han cumplido 18 años. Los datos por sección no los separan.</p>
     </div></div>
 
     <div class="step" data-step="explore"><div class="card">
       <div class="kicker">Tu turno</div>
-      <p>El mapa vuelve a ser plano. Elige una zona y qué pintar, arrástralo para moverlo y pasa el cursor (o toca) una sección para ver su ficha.</p>
+      <p>Ahora el mapa es tuyo, con toda España. <b>Toca una provincia</b> (o elígela en «Ir a», arriba a la derecha) y se cargan sus secciones del 29N en 3D.</p>
+      <p>Con «Color» cambias entre el voto a Vox y lo que subió desde 2023. Usa + y − para acercarte, arrastra para moverte (en el ordenador) y pasa el cursor o toca una sección para ver su ficha. «Toda España» te devuelve al principio.</p>
     </div></div>
   </div>
 </section>
@@ -237,6 +242,8 @@ const CV = {
   v:     { name: 'Voto a Vox, 29N', ramp: 'vox', dom: [0, .4], fmt: fmtPct, f: i => D.v[i] },
   dv:    { name: 'Cambio de Vox desde el 23J', ramp: 'dvox', dom: [-.06, .06], fmt: fmtPt, f: i => D.dv[i], div: true },
   dvr:   { name: 'Cambio de Vox desde el 23J', ramp: 'dvox', dom: [-.16, .16], fmt: fmtPt, f: i => D.dv[i], div: true },
+  vm:    { name: 'Voto a Vox, 29N', ramp: 'vox', dom: [.06, .22], fmt: fmtPct, f: i => D.v[i] },
+  dve:   { name: 'Cambio de Vox desde el 23J', ramp: 'dvox', dom: [-.04, .04], fmt: fmtPt, f: i => D.dv[i], div: true },
   dpp:   { name: 'Cambio del PP desde el 23J', ramp: 'dpp', dom: [-.16, .16], fmt: fmtPt, f: i => D.dpp[i], div: true },
   dpa:   { name: 'Cambio de la participación', ramp: 'part', dom: [0, .24], fmt: fmtPt, f: i => D.dpa[i] },
   renta: { name: 'Renta por unidad de consumo', ramp: 'renta', dom: [10000, 50000], fmt: x => x == null ? '—' : Math.round(x / 1000) + '.000 €', f: i => D.renta[i] }
@@ -253,15 +260,12 @@ const HV = {
 const SCENES = {
   espana:       { view: { longitude: -3.6, latitude: 39.6, zoom: 5.25, pitch: 48, bearing: -8 }, prov: true },
   ejido:        { view: { longitude: -2.55, latitude: 36.95, zoom: 9.2, pitch: 52, bearing: -15 }, c: 'v', h: 'v', mark: '0490201013', z: ['almeria'] },
-  madrid:       { view: { longitude: -3.68, latitude: 40.42, zoom: 10.7, pitch: 52, bearing: -12 }, c: 'renta', h: 'vm', hs: 2.4, z: ['madrid'] },
+  madrid:       { view: { longitude: -3.68, latitude: 40.42, zoom: 10.7, pitch: 52, bearing: -12 }, c: 'vm', h: 'vm', hs: 2.4, z: ['madrid'] },
   madridcambio: { view: { longitude: -3.68, latitude: 40.42, zoom: 10.7, pitch: 52, bearing: 10 }, c: 'dv', h: 'dv', hs: 2, z: ['madrid'] },
-  rioja:        { view: { longitude: -2.45, latitude: 42.27, zoom: 8.35, pitch: 50, bearing: -10 }, c: 'dpp', h: 'dvr', z: ['rioja'] },
-  euskadi:      { view: { longitude: -2.82, latitude: 43.05, zoom: 8.55, pitch: 50, bearing: 8 }, c: 'dpa', h: 'dve', z: ['bizkaia', 'alava'] },
-  explore:      { view: { longitude: -3.68, latitude: 40.43, zoom: 10.3, pitch: 0, bearing: 0 }, c: 'v', h: 'none' }
+  rioja:        { view: { longitude: -2.45, latitude: 42.27, zoom: 8.35, pitch: 50, bearing: -10 }, c: 'dvr', h: 'dvr', z: ['rioja'] },
+  euskadi:      { view: { longitude: -2.82, latitude: 43.05, zoom: 8.55, pitch: 50, bearing: 8 }, c: 'dve', h: 'dve', z: ['bizkaia', 'alava'] },
+  explore:      { view: { longitude: -3.6, latitude: 39.9, zoom: 5.3, pitch: 0, bearing: 0 }, c: 'v', h: 'none' }
 };
-const ZONES = [['Madrid (ciudad)', { longitude: -3.68, latitude: 40.43, zoom: 10.3 }], ['Poniente de Almería', { longitude: -2.6, latitude: 36.85, zoom: 9.6 }],
-  ['Provincia de Almería', { longitude: -2.35, latitude: 37.2, zoom: 8.3 }], ['La Rioja', { longitude: -2.45, latitude: 42.27, zoom: 8.3 }],
-  ['Bizkaia y Álava', { longitude: -2.75, latitude: 43.0, zoom: 8.4 }]];
 // lugares que nombra el texto (centro calculado de sus secciones)
 const PLACEZOOM = { 'El Ejido': 10.4, 'Adra': 11.6, 'Níjar': 10.4, 'Villa de Vallecas': 12.3, 'Puente de Vallecas': 12.6, 'Chamartín': 12.6, 'Bilbao': 10.2, 'Vitoria-Gasteiz': 10.2 };
 const CENTKEY = { 'Villa de Vallecas': 'Madrid · Villa de Vallecas', 'Puente de Vallecas': 'Madrid · Puente de Vallecas', 'Chamartín': 'Madrid · Chamartín' };
@@ -288,32 +292,86 @@ function elevOf(d) {
   if (x == null || isNaN(x) || x <= 0) return 0;
   return Math.max(0, Math.min(1, (x - v.dom[0]) / (v.dom[1] - v.dom[0]))) * HMAX * (state.hs || 1);
 }
-const PCV = { name: 'Cambio de Vox desde el 23J', ramp: 'dvox', dom: [-.08, .08], fmt: fmtPt, div: true };
+const PCV = { name: 'Voto a Vox, 29N', ramp: 'vox', dom: [0, .28], fmt: fmtPct };
+// «Tu turno»: color de las provincias y de las secciones cargadas
+const XV = { v: { name: 'Voto a Vox, 29N', ramp: 'vox', dom: [0, .4], fmt: fmtPct, f: r => r[1] },
+             dv: { name: 'Cambio de Vox desde el 23J', ramp: 'dvox', dom: [-.08, .08], fmt: fmtPt, f: r => r[3], div: true } };
+let xc = 'v';
+const isEx = () => curScene === 'explore';
 function provColor(p) {
+  if (isEx()) return xc === 'v' ? rampColor(XV.v, p.v, LOADED.has(p.cod) ? 40 : 215) : rampColor(XV.dv, p.v0 == null ? null : p.v - p.v0, LOADED.has(p.cod) ? 40 : 215);
   if (!state.prov) return [140, 145, 160, 40];
-  return rampColor(PCV, p.v0 == null ? null : p.v - p.v0, 235);
+  return rampColor(PCV, p.v, 235);
 }
 const esOf = z => Math.max(.02, Math.min(5, Math.pow(2, BASEZ - z)));
-function layers() {
-  const es = esOf(camView.zoom);
+// ---- callejero (OpenFreeMap, teselas vectoriales de OpenStreetMap sin clave, como el mapa de resultados)
+let OFM = null;
+const dark = () => (matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme !== 'light') || document.documentElement.dataset.theme === 'dark';
+const VIA = { motorway: [1.6, 7], trunk: [1.4, 8], primary: [1.2, 9], secondary: [1, 10.5], tertiary: [.8, 12], minor: [.6, 13], residential: [.6, 13] };
+const PLACE = { city: 4, town: 8, village: 10, suburb: 11, quarter: 12, neighbourhood: 13 };
+function callesLayers() {
+  if (!OFM || (state.prov && !isEx())) return [];
+  const dk = dark(), road = dk ? [120, 126, 150, 200] : [255, 255, 255, 235], casing = dk ? [20, 22, 32, 0] : [170, 175, 190, 255], water = dk ? [26, 40, 60, 255] : [196, 214, 232, 255];
+  const fg = dk ? [235, 237, 245, 255] : [22, 26, 43, 255], halo = dk ? [16, 18, 28, 230] : [255, 255, 255, 235];
+  const base = { data: OFM, minZoom: 4, maxZoom: 14, binary: false, loadOptions: { mvt: { shape: 'geojson' } } };
   return [
-    new deck.PolygonLayer({ id: 'provs', data: PROVS, getPolygon: d => d.polygon, extruded: state.prov, filled: true, stroked: !state.prov,
+    new deck.MVTLayer({ ...base, id: 'calles', filled: true, stroked: true, pointType: 'circle', getPointRadius: 0, pointRadiusMinPixels: 0,
+      getFillColor: f => f.properties.layerName === 'water' ? water : [0, 0, 0, 0],
+      lineWidthUnits: 'pixels', lineWidthMinPixels: 0,
+      getLineWidth: f => { const P = f.properties, v = P.layerName === 'transportation' && P.brunnel !== 'tunnel' && VIA[P.class]; return v && camView.zoom >= v[1] ? v[0] * (camView.zoom > 12 ? 2 : 1) : 0; },
+      getLineColor: f => f.properties.layerName === 'transportation' ? road : [0, 0, 0, 0], pickable: false,
+      updateTriggers: { getLineWidth: [Math.floor(camView.zoom)], getLineColor: [dk], getFillColor: [dk] } }),
+    new deck.MVTLayer({ ...base, id: 'rotulos', parameters: { depthCompare: 'always', depthWriteEnabled: false }, filled: false, stroked: false,
+      pointType: 'text', getText: f => { const P = f.properties; return P.layerName === 'place' && P.name && PLACE[P.class] !== undefined && camView.zoom >= PLACE[P.class] ? (P['name:es'] || P['name:latin'] || P.name) : ''; },
+      getTextSize: f => f.properties.class === 'city' ? 14 : 12, getTextColor: fg,
+      textCharacterSet: 'auto', textFontFamily: 'IBM Plex Mono, monospace', textFontWeight: 500, textFontSettings: { sdf: true },
+      textOutlineWidth: 4, textOutlineColor: halo, pickable: false, updateTriggers: { getText: [Math.floor(camView.zoom)] } })
+  ];
+}
+// ---- «Tu turno»: secciones de toda España, provincia a provincia (geometría del mapa de resultados, valores del 29N)
+const LOADED = new Map(); let EXS = [], LOADING = null;
+async function loadProv(cod) {
+  if (LOADED.has(cod)) return;
+  LOADING = cod; legend();
+  const [g, v] = await Promise.all([fetch(`../../generales-2026/data/sec/${cod}.json`).then(r => r.json()), fetch(`prov/${cod}.json`).then(r => r.json())]);
+  const add = [];
+  g.cod.forEach((c, k) => { const rec = v.c[c] || null; g.poly[k].forEach(f => add.push({ c, rec, m: v.m, polygon: ring(f, g.S) })); });
+  LOADED.set(cod, true); EXS = EXS.concat(add); LOADING = null;
+  deckgl.setProps({ layers: layers() }); legend();
+}
+function exColor(d) { return d.rec ? rampColor(XV[xc], XV[xc].f(d.rec), 235) : [150, 150, 160, 90]; }
+function exElev(d) { const x = d.rec && d.rec[1]; return x ? Math.min(1, x / .45) * HMAX : 0; }
+function layers() {
+  const es = esOf(camView.zoom), ex = isEx();
+  return [
+    new deck.PolygonLayer({ id: 'provs', data: PROVS, getPolygon: d => d.polygon, extruded: state.prov && !ex, filled: true, stroked: !state.prov || ex,
       getLineColor: [120, 125, 140, 120], lineWidthMinPixels: .6, getFillColor: d => provColor(d.p), getElevation: d => state.prov ? d.p.v / .3 * HMAX : 0,
-      elevationScale: es, pickable: state.prov, autoHighlight: state.prov, highlightColor: [255, 255, 255, 90],
+      elevationScale: es, pickable: state.prov || ex, autoHighlight: state.prov || ex, highlightColor: [255, 255, 255, 90],
       material: { ambient: .55, diffuse: .55, shininess: 20, specularColor: [40, 40, 40] },
-      updateTriggers: { getFillColor: [state.prov], getElevation: [state.prov] }, transitions: { getElevation: 600 } }),
-    new deck.PolygonLayer({ id: 'secs', data: SECS, visible: !state.prov, getPolygon: d => d.polygon, extruded: true, filled: true, stroked: false,
-      getFillColor: colorOf, getElevation: elevOf, elevationScale: es, pickable: true, autoHighlight: true, highlightColor: [255, 255, 255, 110],
+      updateTriggers: { getFillColor: [state.prov, ex, xc, LOADED.size], getElevation: [state.prov, ex] }, transitions: { getElevation: 600 } }),
+    ...callesLayers().slice(0, 1),
+    new deck.PolygonLayer({ id: 'exsecs', data: EXS, visible: ex, getPolygon: d => d.polygon, extruded: true, filled: true, stroked: false,
+      getFillColor: exColor, getElevation: exElev, elevationScale: es * 0.6, pickable: true, autoHighlight: true, highlightColor: [255, 255, 255, 110],
+      material: { ambient: .55, diffuse: .55, shininess: 20, specularColor: [40, 40, 40] }, updateTriggers: { getFillColor: [xc] } }),
+    new deck.PolygonLayer({ id: 'secs', data: SECS, visible: !state.prov && !ex, getPolygon: d => d.polygon, extruded: true, filled: true, stroked: false,
+      getFillColor: colorOf, getElevation: elevOf, opacity: 0.92, elevationScale: es, pickable: true, autoHighlight: true, highlightColor: [255, 255, 255, 110],
       material: { ambient: .55, diffuse: .55, shininess: 20, specularColor: [40, 40, 40] },
       updateTriggers: { getFillColor: [state.c, state.mark, String(state.z)], getElevation: [state.h, state.hs, String(state.z)] },
-      transitions: { getElevation: { duration: 600 }, getFillColor: { duration: 700 } } })
+      transitions: { getElevation: { duration: 600 }, getFillColor: { duration: 700 } } }),
+    ...callesLayers().slice(1)
   ];
 }
 function tooltip({ object, layer }) {
   if (!object) return null;
+  if (layer.id === 'exsecs' || (layer.parent && layer.parent.id === 'exsecs')) {
+    const r = object.rec, c = object.c;
+    return { html: `<div class="tt"><b>${r ? object.m[r[0]] || '' : ''}</b><span class="muted">sección ${c.slice(5, 7)}-${c.slice(7)}</span>${!r ? '<span class="muted">Sin datos con este código el 29N</span>' : `
+      <div class="row"><span>Vox 29N</span><b>${fmtPct(r[1])} · ${fmtN(r[4])} votos</b></div><div class="row"><span>Vox 23J</span><span>${fmtPct(r[2])}</span></div>
+      <div class="row"><span>Cambio de Vox</span><span>${fmtPt(r[3])}</span></div>${r[3] == null ? '<span class="muted">Sin comparación con 2023</span>' : ''}`}</div>`, style: { background: 'transparent', padding: 0 } };
+  }
   if (layer.id === 'provs') {
     const p = object.p;
-    return { html: `<div class="tt"><b>${p.n}</b><div class="row"><span>Vox 29N</span><b>${fmtPct(p.v)}</b></div><div class="row"><span>Vox 23J</span><span>${p.v0 == null ? 'sin lista' : fmtPct(p.v0)}</span></div><div class="row"><span>Cambio</span><span>${p.v0 == null ? '—' : fmtPt(p.v - p.v0)}</span></div></div>`, style: { background: 'transparent', padding: 0 } };
+    return { html: `<div class="tt"><b>${p.n}</b>${isEx() && !LOADED.has(p.cod) ? '<span class="muted">Toca para ver sus secciones</span>' : ''}<div class="row"><span>Vox 29N</span><b>${fmtPct(p.v)}</b></div><div class="row"><span>Vox 23J</span><span>${p.v0 == null ? 'sin lista' : fmtPct(p.v0)}</span></div><div class="row"><span>Cambio</span><span>${p.v0 == null ? '—' : fmtPt(p.v - p.v0)}</span></div></div>`, style: { background: 'transparent', padding: 0 } };
   }
   const i = object.i, c = D.cod[i];
   const nodata = D.v[i] == null;
@@ -329,8 +387,8 @@ function tooltip({ object, layer }) {
     ${D.dv[i] == null ? '<span class="muted">Sin comparación con 2023 (código o censo distintos)</span>' : ''}`}</div>`, style: { background: 'transparent', padding: 0 } };
 }
 function legend() {
-  const v = state.prov ? PCV : CV[state.c], r = RAMPS[v.ramp];
-  const h = state.prov ? 'Altura: voto a Vox, 29N' : state.h === 'none' ? '' : 'Altura: ' + HV[state.h].name.replace(/^./, c => c.toLowerCase());
+  const ex = isEx(), v = ex ? XV[xc] : state.prov ? PCV : CV[state.c], r = RAMPS[v.ramp];
+  const h = ex ? (LOADING ? 'Cargando secciones…' : 'Altura de las secciones: voto a Vox') : 'Altura y color' + (v.div ? '<br>Gris: sin comparación con 2023' : '');
   const mk = state.mark ? '<div><b style="display:inline-block;width:10px;height:10px;background:#d62828;margin-right:5px"></b>Sección 01-013 de El Ejido</div>' : '';
   $('#maplegend').innerHTML = `<div class="lgname">${v.name}</div><div class="ramp"><span>${v.fmt(v.dom[0])}</span><span class="sw">${r.map(c => `<span style="background:rgb(${c.join(',')})"></span>`).join('')}</span><span>${v.div ? '+' : ''}${v.fmt(v.dom[1]).replace(/^\+/, '')}</span></div>${h ? `<div>${h}</div>` : ''}${mk}`;
 }
@@ -400,7 +458,8 @@ function setScene(name) {
   state = { ...state, prov: !!s.prov, c: s.c || state.c, h: s.h || 'none', mark: s.mark || null, z: s.z || null, hs: s.hs || 1 };
   const ex = name === 'explore';
   $('#explore').hidden = !ex;
-  if (ex) $('#vc').value = state.c; else exploreTouched = false;
+  $('#attr').hidden = !!(s.prov && !ex);
+  if (ex) $('#vc').value = xc; else exploreTouched = false;
   deckgl.setProps({ controller: ex ? { scrollZoom: false, dragPan: !narrow(), dragRotate: false, doubleClickZoom: true, touchZoom: false, touchRotate: false, keyboard: true } : false, layers: layers() });
   legend();
 }
@@ -431,6 +490,15 @@ function animateTo(target, ms) {
   const tick = now => { if (my !== anim) return; const t = Math.min(1, (now - t0) / ms); applyView(interp(from, target, reduceMotion ? 1 : bezierEase(t))); if (t < 1) requestAnimationFrame(tick); };
   requestAnimationFrame(tick);
 }
+// «Tu turno»: ir a una provincia y cargar sus secciones
+const BB = new Map();
+function goProv(cod) {
+  const b = BB.get(cod); if (!b) return; $('#vz').value = cod;
+  const s = size(), span = Math.max((b.e - b.w) / s.width, (b.nn - b.s) / s.height * 1.3);
+  const zoom = Math.max(6.5, Math.min(11, Math.log2(360 / 512 / span) - 0.2 + (narrow() ? 0 : -0.3)));
+  animateTo({ longitude: (b.w + b.e) / 2, latitude: (b.s + b.nn) / 2, zoom, pitch: 45, bearing: 0 }, 1600);
+  loadProv(cod).catch(e => console.error(e));
+}
 // ---- datos: polígonos con deltas enteros (como generales-2026/data/sec)
 function ring(flat, S) { const out = []; let x = 0, y = 0; for (let k = 0; k < flat.length; k += 2) { x += flat[k]; y += flat[k + 1]; out.push([x / S, y / S]); } return out; }
 function supportsGL() { try { return !!document.createElement('canvas').getContext('webgl2'); } catch (e) { return false; } }
@@ -440,16 +508,22 @@ async function init() {
   D = { ...j.cols, muns: j.muns, cent: j.cent };
   SECS = j.polys.map(([i, f]) => ({ i, polygon: ring(f, j.S) }));
   PROVS = []; j.provs.forEach(p => p.r.forEach(f => PROVS.push({ p, polygon: ring(f, j.S) })));
+  PROVS.forEach(({ p, polygon }) => { const b = BB.get(p.cod) || { cod: p.cod, n: p.n, w: 180, e: -180, s: 90, nn: -90 };
+    polygon.forEach(([x, y]) => { b.w = Math.min(b.w, x); b.e = Math.max(b.e, x); b.s = Math.min(b.s, y); b.nn = Math.max(b.nn, y); }); BB.set(p.cod, b); });
   flyI = new deck.FlyToInterpolator({ curve: 1.42, speed: 1.2 });
   camView = fit(SCENES.espana.view); state.prov = true;
   deckgl = new deck.Deck({ parent: $('#deck'), viewState: camView, controller: false, touchAction: 'pan-y',
-    onViewStateChange: ({ viewState }) => { if (curScene !== 'explore') return; anim++; flyId++; exploreTouched = true; applyView({ longitude: viewState.longitude, latitude: viewState.latitude, zoom: viewState.zoom, pitch: 0, bearing: 0 }); },
+    onViewStateChange: ({ viewState }) => { if (curScene !== 'explore') return; anim++; flyId++; exploreTouched = true; applyView({ longitude: viewState.longitude, latitude: viewState.latitude, zoom: viewState.zoom, pitch: viewState.pitch, bearing: viewState.bearing }); },
+    onClick: ({ object, layer }) => { if (isEx() && object && layer && layer.id === 'provs') goProv(object.p.cod); },
     layers: layers(), getTooltip: tooltip, useDevicePixels: Math.min(devicePixelRatio || 1, 2) });
   $('#loading').hidden = true; curScene = null; setScene('espana');
-  ['v', 'dv', 'dpp', 'dpa', 'renta'].forEach(k => $('#vc').add(new Option(CV[k].name, k)));
-  ZONES.forEach(([n], k) => $('#vz').add(new Option(n, k)));
-  $('#vc').addEventListener('change', e => { state.c = e.target.value; deckgl.setProps({ layers: layers() }); legend(); });
-  $('#vz').addEventListener('change', e => animateTo(fit({ ...ZONES[+e.target.value][1], pitch: 0, bearing: 0 }), 1600));
+  Object.entries(XV).forEach(([k, v]) => $('#vc').add(new Option(v.name, k)));
+  $('#vz').add(new Option('Elige una provincia', ''));
+  [...BB.values()].sort((a, b) => a.n.localeCompare(b.n, 'es')).forEach(b => $('#vz').add(new Option(b.n, b.cod)));
+  $('#vc').addEventListener('change', e => { xc = e.target.value; deckgl.setProps({ layers: layers() }); legend(); });
+  $('#vz').addEventListener('change', e => { if (e.target.value) goProv(e.target.value); });
+  $('#vall').addEventListener('click', () => { $('#vz').value = ''; animateTo(fit(SCENES.explore.view), 1600); });
+  fetch('https://tiles.openfreemap.org/planet').then(r => r.json()).then(x => { OFM = x.tiles[0]; deckgl.setProps({ layers: layers() }); }).catch(() => {});
   $('#zin').addEventListener('click', () => animateTo({ ...camView, zoom: Math.min(15, camView.zoom + 1) }, 400));
   $('#zout').addEventListener('click', () => animateTo({ ...camView, zoom: Math.max(5, camView.zoom - 1) }, 400));
   addEventListener('scroll', requestTick, { passive: true }); addEventListener('resize', requestTick);

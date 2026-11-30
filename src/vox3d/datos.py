@@ -107,6 +107,17 @@ for cod, partes in zip(pv['cod'], pv['poly']):
 OUT.write_text(json.dumps({'S': S, 'muns': muns, 'cent': cent, 'cols': cols, 'polys': polys, 'provs': provs}, separators=(',', ':'), ensure_ascii=False))
 print(OUT, f'{OUT.stat().st_size / 1e6:.2f} MB', len(cols['cod']), 'secciones')
 
+
+# ---- valores de todas las secciones, un fichero por provincia, para el paso «Tu turno» (la geometría la pone el sitio:
+# generales-2026/data/sec/<pp>.json). Por código: [municipio, voto Vox 29N, voto Vox 23J, cambio, votos Vox 29N]
+PD = OUT.parent / 'prov'; PD.mkdir(exist_ok=True)
+for pr, e in P.groupby('prov'):
+    ms = sorted(e.municipio.dropna().unique().tolist()); im = {m: k for k, m in enumerate(ms)}
+    cod = {r.tract_code: [im.get(r.municipio, -1), r1(r.VOX), r1(r.VOX_0), r1(r.d_VOX), None if pd.isna(r.vVOX) else int(r.vVOX)]
+           for r in e.itertuples() if r.valido}
+    (PD / f'{pr}.json').write_text(json.dumps({'m': ms, 'c': cod}, separators=(',', ':'), ensure_ascii=False))
+print('prov/', len(list(PD.glob('*.json'))), 'ficheros', sum(f.stat().st_size for f in PD.glob('*.json')) // 1000, 'kB')
+
 # ---- cifras de la pieza (todas desde los votos brutos; se comprueban con verificar.py)
 def wr(d, a, b):
     d = d[[a, b, 'censo']].dropna(); w = d.censo; x = d[a]; y = d[b]
