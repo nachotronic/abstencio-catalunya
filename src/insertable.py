@@ -27,7 +27,7 @@ body{margin:0;font-size:16px}
 #mapa #legend{top:12px;bottom:auto}
 .firma{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:13px/1.3 var(--sans);color:var(--muted);padding:6px 0 8px}
 .firma a{color:var(--ink);font-weight:600}
-/* En directo: recuadro compacto (escaños en una línea que se desliza) para que al mapa le quede sitio en un iframe de 620 px */
+/* En directo: recuadro compacto (escaños en una línea que se desliza) para que al mapa le quede sitio en un iframe de 620 px (el código de «Insertar» da 900, y 800 el de un municipio, desde el 30-11) */
 #directo{padding:6px 10px;margin:4px 0 0;font-size:12px}
 #directo .d-seats{height:14px;margin:18px 0 2px}
 #directo .d-leg{flex-wrap:nowrap;overflow-x:auto;gap:4px 12px;margin-top:6px;white-space:nowrap;scrollbar-width:thin;padding-bottom:2px}
