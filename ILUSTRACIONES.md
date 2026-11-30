@@ -20,10 +20,11 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (175)
+## Pendientes (176)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
+| 2026-11-30 | [`acierto-encuestas-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/acierto-encuestas-elecciones-generales-29n/) | Elecciones generales: GESOP fue la encuestadora que más acertó el 29N | primer gráfico de la pieza |
 | 2026-11-30 | [`participacion-final-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/participacion-final-elecciones-generales-29n/) | La participación del 29N sube 9,1 puntos, hasta el 79,5 %: la más alta desde 1982 | primer gráfico de la pieza |
 | 2026-11-30 | [`cambios-ganador-municipios-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/cambios-ganador-municipios-elecciones-generales-29n/) | 1.279 municipios cambian de ganador el 29N: el PSOE pierde 159 y ERC gana 219 | primer gráfico de la pieza |
 | 2026-11-30 | [`vuelcos-municipios-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/vuelcos-municipios-elecciones-generales-29n/) | Vox sube en 7.073 de 8.065 municipios y el espacio de Sumar baja en 7.125: los vuelcos del 29N, pueblo a pueblo | primer gráfico de la pieza |
