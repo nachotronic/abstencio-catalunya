@@ -94,7 +94,13 @@ PIERDE_MIN = min(SUP[i - 1] - SUP[i] for i in range(1, 16))
 assert PIERDE_MIN >= 1
 
 ord_ = lambda xs: ', '.join(xs[:-1]) + ' y ' + xs[-1]
+import pueblos_aciertan_resultado_29n as RES  # noqa: E402  (actualización del 30-11, con el escrutinio del 29N)
+ACT = (f'<p data-tipo="dato"><strong>Actualización del 30 de noviembre.</strong> El 29N, {len(RES.SI)} de los 24 volvieron a votar al PP, el más votado en España, '
+       f'y {len(RES.NO)} rompieron la racha: {ord_([f["municipio"] for f in RES.NO])}. Jaca siguió acertando por '
+       f'{"un voto" if RES.JACA["mg"] == 1 else str(RES.JACA["mg"]) + " votos"} y Plasencia, por {n(RES.PLAS["mg"])}. Lo contamos en '
+       f'{L(RES.SLUG, "los pueblos que siempre acertaban, después del 29N")}.</p>')
 cuerpo = f'''
+{ACT}
 <p data-tipo="dato">De los 7.870 municipios con resultados en las 16 elecciones generales desde 1977, solo <strong>24</strong> han votado siempre como primera fuerza al partido que ganó en España, como contamos en {L("plasencia-acierta-siempre", "la pieza de Plasencia")}. El domingo 29 votan por decimoséptima vez. Y en varios de ellos la racha depende de muy pocos votos: en 2023, el PP ganó en <strong>Ayerbe</strong> (Huesca) por {n(dif(M["Ayerbe"]))} votos, en Biescas (Huesca) por {n(dif(M["Biescas"]))}, en Los Navalmorales (Toledo) por {n(dif(M["Los Navalmorales"]))} y en Jaca (Huesca) por {n(dif(JA))}.</p>
 {g_margen}
 <h2>Los seis que están en el filo</h2>

@@ -7,6 +7,7 @@ import html
 import json
 import math
 import pathlib
+import re
 
 RAIZ = pathlib.Path(__file__).resolve().parents[3]
 SRC = RAIZ / 'actualidad' / 'src'
@@ -72,10 +73,18 @@ def esc(t):
     return html.escape(str(t), quote=True)
 
 
+CIFRAS = []   # (texto, valor) de cada número formateado: registro para la verificación de los reportajes del 29N
+
+
 def n(v, dec=0):
     """Número con punto de miles y coma decimal, como en el resto de piezas."""
     s = f'{v:,.{dec}f}'
-    return s.replace(',', 'X').replace('.', ',').replace('X', '.')
+    s = s.replace(',', 'X').replace('.', ',').replace('X', '.')
+    try:
+        CIFRAS.append((s, float(v)))
+    except (TypeError, ValueError):
+        pass
+    return s
 
 
 def figura(titulo, sub, cuerpo, fuente, leyenda=None, tabla=None):
@@ -85,6 +94,8 @@ def figura(titulo, sub, cuerpo, fuente, leyenda=None, tabla=None):
     tab = ''
     if tabla:
         cab, filas = tabla
+        if cab and cab[0] == 'Comunidad':   # numeradas: si no, «Cataluña» o «Comunitat…» parecen filas de total para la verificación
+            cab, filas = ['N.º'] + list(cab), [[str(i + 1)] + list(f) for i, f in enumerate(filas)]
         tab = ('<details><summary>Ver la tabla</summary><div class="tbl"><table><thead><tr>'
                + ''.join(f'<th{" class=\"n\"" if i else ""}>{esc(h)}</th>' for i, h in enumerate(cab)) + '</tr></thead><tbody>'
                + ''.join('<tr>' + ''.join(f'<td{" class=\"n\"" if i else ""}>{esc(c)}</td>' for i, c in enumerate(f)) + '</tr>' for f in filas)
@@ -204,6 +215,42 @@ def pieza(slug, titulo_corto, h1, dek, fecha_larga, cuerpo, preguntas, enlaces, 
              + cuerpo + faq + f'<p>{enlaces}</p>' + f'<div class="foot">{foot}</div>\n</main>\n' + scripts
              + '<script>/* Gráficos en SVG estático: sin interacción */</script>\n')
     (SRC / f'{slug}.html').write_text(htmlp, encoding='utf-8')
+    if slug.endswith('-29n') and fecha_larga == '30 de noviembre de 2026':   # reportajes del 30-11: título y entradilla para construir.py
+        f = SRC / 'resumenes' / 'datos' / 'reportajes_29n.json'
+        REP29 = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
+        REP29[slug] = [re.sub(r'<[^>]+>', '', h1), re.sub(r'<[^>]+>', '', dek)]
+        f.write_text(json.dumps(REP29, ensure_ascii=False, indent=1), encoding='utf-8')
+        # registro de cifras: cada número que el script formateó, con su valor sin redondear (verificación)
+        d = SRC / 'resumenes' / 'datos' / 'cifras_29n'; d.mkdir(exist_ok=True)
+        vistos = {}
+        for t, v in CIFRAS:
+            vistos.setdefault(t, v)
+        # y las variables numéricas del script (escalares y diccionarios de uno o dos niveles), con su nombre
+        import sys as _sys
+        var = {}
+
+        def _num(x):
+            return isinstance(x, (int, float)) and not isinstance(x, bool) or type(x).__module__ == 'numpy' and getattr(x, 'ndim', 1) == 0
+
+        for k, v in _sys._getframe(1).f_globals.items():
+            if k.startswith('_') or k.isupper() is False and len(k) < 2:
+                continue
+            if _num(v):
+                var[k] = float(v)
+            elif isinstance(v, (list, tuple, set)) or type(v).__name__ in ('DataFrame', 'Series', 'Counter'):
+                try:
+                    var[f'len({k})'] = float(len(v))
+                except TypeError:
+                    pass
+            if isinstance(v, dict):
+                for k2, v2 in list(v.items())[:400]:
+                    if _num(v2):
+                        var[f'{k}[{k2!r}]'] = float(v2)
+                    elif isinstance(v2, dict):
+                        for k3, v3 in list(v2.items())[:60]:
+                            if _num(v3):
+                                var[f'{k}[{k2!r}][{k3!r}]'] = float(v3)
+        (d / f'{slug}.json').write_text(json.dumps({'texto': vistos, 'variables': var}, ensure_ascii=False, indent=0, default=str), encoding='utf-8')
     print('escrito', slug, len(htmlp))
 
 
@@ -211,7 +258,9 @@ def pieza(slug, titulo_corto, h1, dek, fecha_larga, cuerpo, preguntas, enlaces, 
 # D.POP[<clave>][<código>] es el HTML de la ventana. Va dentro del <script> de datos de la pieza, después de «const D=...;».
 POP_ESTILO = ('<style>\n.tip{position:absolute;pointer-events:none;background:var(--fg);color:var(--bg);font-family:var(--ui);font-size:.9rem;'
               'line-height:1.3;padding:.35rem .55rem;border-radius:4px;white-space:nowrap;z-index:5;transform:translate(-50%,-115%)}\n'
-              '[data-pop] [data-k]{cursor:pointer}\n</style>\n')
+              '[data-pop] [data-k]{cursor:pointer}\n'
+              '.tip table{border-collapse:collapse;margin-top:.25rem;font-variant-numeric:tabular-nums;width:auto}.tip td{padding:.05rem .25rem;border:0;color:inherit;background:none}'
+              '.tip td.n{text-align:right}.tip td.s{opacity:.75}.tip i{display:inline-block;width:.65em;height:.65em;border-radius:2px;margin-right:.3em;vertical-align:baseline}\n</style>\n')
 POP_JS = """
 (()=>{document.querySelectorAll('[data-pop]').forEach(box=>{box.style.position='relative';const t=document.createElement('div');t.className='tip';t.hidden=true;box.appendChild(t);
  const ver=ev=>{const e=ev.target.closest&&ev.target.closest('[data-k]'),h=e&&(D.POP[box.dataset.pop]||{})[e.dataset.k];if(!h){t.hidden=true;return}

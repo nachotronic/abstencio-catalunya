@@ -1,0 +1,312 @@
+{
+  "pieza": "cambios-ganador-municipios-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "1.279 municipios cambian de",
+      "cifra": "1.279",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['NCAM']"
+    },
+    {
+      "texto": "ganador el 29N: el PSOE pierde 159 y ERC gana 219",
+      "cifra": "159",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN23['ERC']\"]"
+    },
+    {
+      "texto": "PSOE pierde 159 y ERC gana 219",
+      "cifra": "219",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GANA_NETO['ERC']\"]"
+    },
+    {
+      "texto": "repetido es de PSOE a PP, en 426 municipios. 6 provincias",
+      "cifra": "426",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"FLUJO[('PSOE', 'PP')]\"]"
+    },
+    {
+      "texto": "a PP, en 426 municipios. 6 provincias cambian de",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PR_CAM)']"
+    },
+    {
+      "texto": "Sevilla, Bizkaia y Melilla. Y 2.904 municipios votan distinto",
+      "cifra": "2.904",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(DIST)']"
+    },
+    {
+      "texto": "El 29N, 1.279 municipios eligieron",
+      "cifra": "1.279",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['NCAM']"
+    },
+    {
+      "texto": "julio de 2023: uno de cada 6 de los 7.927 que tuvieron",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PR_CAM)']"
+    },
+    {
+      "texto": "2023: uno de cada 6 de los 7.927 que tuvieron ganador",
+      "cifra": "7.927",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['NVAL']"
+    },
+    {
+      "texto": "elecciones. Viven en ellos el 13,2 % de los electores.",
+      "cifra": "13,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['CENSO_CAM']"
+    },
+    {
+      "texto": "repetido es el de PSOE a PP, en 426 municipios, seguido",
+      "cifra": "426",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"FLUJO[('PSOE', 'PP')]\"]"
+    },
+    {
+      "texto": "seguido del de PP a PSOE, en 336.",
+      "cifra": "336",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"FLUJO[('PP', 'PSOE')]\"]"
+    },
+    {
+      "texto": "municipios suma es ERC (+219) y quien más pierde,",
+      "cifra": "219",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GANA_NETO['ERC']\"]"
+    },
+    {
+      "texto": "quien más pierde, PSOE (-159). El PP es el más votado",
+      "cifra": "159",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN23['ERC']\"]"
+    },
+    {
+      "texto": "El PP es el más votado en 4.574 municipios (+35 desde",
+      "cifra": "4.574",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['PP']\"]"
+    },
+    {
+      "texto": "votado en 4.574 municipios (+35 desde 2023) y el PSOE,",
+      "cifra": "35",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"DIF_GAN['PP']\"]"
+    },
+    {
+      "texto": "desde 2023) y el PSOE, en 2.467 (-151). Vox gana en",
+      "cifra": "2.467",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['PSOE']\"]"
+    },
+    {
+      "texto": "2023) y el PSOE, en 2.467 (-151). Vox gana en 78, frente",
+      "cifra": "151",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"DIF_GAN['PSOE']\"])"
+    },
+    {
+      "texto": "2.467 (-151). Vox gana en 78, frente a 36 en 2023.",
+      "cifra": "78",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['VOX']\"]"
+    },
+    {
+      "texto": "Vox gana en 78, frente a 36 en 2023.",
+      "cifra": "36",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN23['VOX']\"]"
+    },
+    {
+      "texto": "electores, cambian de ganador 51. Los mayores son Las",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(GRANDES)']"
+    },
+    {
+      "texto": "El PP es el más votado en 43 de las 52 capitales",
+      "cifra": "43",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"CAP26['PP']\"]"
+    },
+    {
+      "texto": "el más votado en 43 de las 52 capitales de provincia",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PR)']"
+    },
+    {
+      "texto": "autónomas, y el PSOE, en 8, EH Bildu en 1. En 2023,",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PRINC)']"
+    },
+    {
+      "texto": "el PSOE, en 8, EH Bildu en 1. En 2023, el PP ganaba",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['FO']\"]"
+    },
+    {
+      "texto": "En 2023, el PP ganaba en 42 y el PSOE en 10. Cambian",
+      "cifra": "42",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"CAP23['PP']\"]"
+    },
+    {
+      "texto": "ganaba en 42 y el PSOE en 10. Cambian 6: Cádiz (PSOE",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"CAP23['PSOE']\"]"
+    },
+    {
+      "texto": "y el PSOE en 10. Cambian 6: Cádiz (PSOE → PP),",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PR_CAM)']"
+    },
+    {
+      "texto": "donde PP supera a PSOE por 0,2 puntos (529 votos),",
+      "cifra": "0,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['texto']['0,2'])"
+    },
+    {
+      "texto": "supera a PSOE por 0,2 puntos (529 votos), seguida de Santa",
+      "cifra": "529",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['texto']['529'])"
+    },
+    {
+      "texto": "de Santa Cruz de Tenerife (0,5 puntos) y Logroño (0,9).",
+      "cifra": "0,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['texto']['0,5'])"
+    },
+    {
+      "texto": "Tenerife (0,5 puntos) y Logroño (0,9).",
+      "cifra": "0,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['texto']['0,9'])"
+    },
+    {
+      "texto": "el PP es el más votado en 40 provincias y el PSOE",
+      "cifra": "40",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"PR26['PP']\"]"
+    },
+    {
+      "texto": "40 provincias y el PSOE en 11; EH Bildu, en 1. En",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"PR26['PSOE']\"]"
+    },
+    {
+      "texto": "PSOE en 11; EH Bildu, en 1. En 2023 fueron 41 y",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['FO']\"]"
+    },
+    {
+      "texto": "Bildu, en 1. En 2023 fueron 41 y 9. Cambian de color",
+      "cifra": "41",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(FLUJO)']"
+    },
+    {
+      "texto": "en 1. En 2023 fueron 41 y 9. Cambian de color 6:",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(LEY_G)']"
+    },
+    {
+      "texto": "41 y 9. Cambian de color 6: Badajoz (PSOE → PP),",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PR_CAM)']"
+    },
+    {
+      "texto": "comunidades, el PP gana en 14 de las 19 y el PSOE",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(GAN26)']"
+    },
+    {
+      "texto": "comunidades, el PP gana en 14 de las 19 y el PSOE en 4; EH Bildu,",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(CC)']"
+    },
+    {
+      "texto": "14 de las 19 y el PSOE en 4; EH Bildu, en 1. Dan",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PR23c)']"
+    },
+    {
+      "texto": "el PSOE en 4; EH Bildu, en 1. Dan la vuelta 4: Extremadura",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['FO']\"]"
+    },
+    {
+      "texto": "Bildu, en 1. Dan la vuelta 4: Extremadura (PSOE →",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PR23c)']"
+    },
+    {
+      "texto": "2.904 municipios eligieron",
+      "cifra": "2.904",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(DIST)']"
+    },
+    {
+      "texto": "provincia. Por partido: PSOE en 1.803, ERC en 390, EH Bildu",
+      "cifra": "1.803",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"DIST_P['PSOE']\"]"
+    },
+    {
+      "texto": "partido: PSOE en 1.803, ERC en 390, EH Bildu en 228, PP",
+      "cifra": "390",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN26['ERC']\"]"
+    },
+    {
+      "texto": "1.803, ERC en 390, EH Bildu en 228, PP en 208 y Junts en",
+      "cifra": "228",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"DIST_P['BILDU']\"]"
+    },
+    {
+      "texto": "390, EH Bildu en 228, PP en 208 y Junts en 159. Entre",
+      "cifra": "208",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"DIST_P['PP']\"]"
+    },
+    {
+      "texto": "228, PP en 208 y Junts en 159. Entre los de más de",
+      "cifra": "159",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables'][\"GAN23['ERC']\"]"
+    },
+    {
+      "texto": "de 20.000 electores, son 45; los mayores, Las Palmas",
+      "cifra": "45",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(DIST_G)']"
+    },
+    {
+      "texto": "1.279 municipios cambiaron",
+      "cifra": "1.279",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['NCAM']"
+    },
+    {
+      "texto": "51 municipios de más de",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(GRANDES)']"
+    },
+    {
+      "texto": "Las capitales de provincia: 6 cambian de ganadorPartido",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PR_CAM)']"
+    },
+    {
+      "texto": "6 provincias cambian de",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PR_CAM)']"
+    },
+    {
+      "texto": "Por comunidades: 4 cambian de ganadorPartido",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(PR23c)']"
+    },
+    {
+      "texto": "2.904 municipios votaron distinto",
+      "cifra": "2.904",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/cambios-ganador-municipios-elecciones-generales-29n.json')['variables']['len(DIST)']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "los municipios de más de 20.000 electores, cambian de",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "159. Entre los de más de 20.000 electores, son 45; los",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "51 municipios de más de 20.000 electores cambiaron",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "ganadorPartido más votado en las 50 capitales y en Ceuta",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "provinciaMunicipios de más de 20.000 electores cuyo ganador",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    }
+  ],
+  "permitir_espana": []
+}
