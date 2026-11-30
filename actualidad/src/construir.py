@@ -5765,7 +5765,8 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['ccaa-gobierno-pp-vox-voto-elecciones-generales-29n'] = 'Las comunidades de PP y Vox'
 PIEZAS += [dict(
-    slug='mayorias-congreso-senado-elecciones-generales-29n', fecha='2026-11-30',
+    slug='mayorias-congreso-senado-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 06:30',
+    correcciones='30-11-2026: se aclara que los 134 diputados del PP incluyen los 2 de UPN-PP, la lista conjunta con UPN en Navarra.',
     titulo=_REP29['mayorias-congreso-senado-elecciones-generales-29n'][0], descripcion=_REP29['mayorias-congreso-senado-elecciones-generales-29n'][1],
     serie='29n', figura=0,
     compara='Las mayorías que salen del 29N en el Congreso (investidura, mayoría absoluta, tres quintos) y en el Senado, con los senadores elegidos y los designados por los parlamentos autonómicos.',

@@ -33,6 +33,7 @@ for s, _, e in W['ant23']['ambitos']['TO']['c']:
     k = R.familia(s); k = 'PP' if s in ('U.P.N.', 'UPN') else ('FA' if s == 'SUMAR' else k)
     E23[k] += e
 assert sum(E.values()) == 350 and sum(E23.values()) == 350
+UPN_C = sum(e for s_, _, e in W['ambitos']['TO']['c'] if 'UPN' in s_.upper())   # escaños de UPN-PP en Navarra, contados en el PP
 DCHA = E['PP'] + E['VOX']; DCHA23 = E23['PP'] + E23['VOX']
 IZQ = ['PSOE', 'FA', 'ERC', 'BILDU', 'PNV', 'BNG', 'JUNTS', 'CC', 'AA', 'PODEMOS']
 RESTO = 350 - DCHA
@@ -68,7 +69,7 @@ AJ.sort()
 
 # ---------------------------------------------------------------- gráficos
 ORDEN = sorted([k for k in E if E[k]], key=lambda k: -E[k])
-g_cong = figura('El Congreso del 29N', 'Escaños por partido y cambio desde 2023',
+g_cong = figura('El Congreso del 29N', 'Escaños por partido y cambio desde 2023. El PP incluye los escaños de UPN-PP en Navarra (en 2023, el de UPN)',
                 barras([(nom(k), E[k], col(k), f'{E[k]} ({E[k] - E23.get(k, 0):+d})') for k in ORDEN], max(E.values()) * 1.25, 'Escaños en el Congreso', W=430, ml=150, linea=None),
                 'Fuente: Ministerio del Interior, escrutinio provisional sin voto exterior; 2023, resultados definitivos. Frente Amplio frente a Sumar en 2023.')
 g_bloq = figura('Las cuentas de la investidura', 'Escaños de cada suma posible; la línea marca la mayoría absoluta, 176',
@@ -85,10 +86,10 @@ g_sen = figura('Los senadores elegidos el 29N', f'Senadores por candidatura, con
 
 # ---------------------------------------------------------------- texto
 cuerpo = f'''
-<p data-tipo="dato">El PP y Vox suman {DCHA} escaños en el Congreso que sale del 29N, {DCHA - 176} por encima de la mayoría absoluta de 176. El PP tiene {E["PP"]} y Vox, {E["VOX"]}; en 2023 sumaban {DCHA23}. El PSOE se queda en {E["PSOE"]} ({E["PSOE"] - E23["PSOE"]:+d}), y todos los partidos que apoyaron o podrían apoyar a Pedro Sánchez juntos suman {BLOQ}, lejos de los 176.</p>
+<p data-tipo="dato">El PP y Vox suman {DCHA} escaños en el Congreso que sale del 29N, {DCHA - 176} por encima de la mayoría absoluta de 176. El PP tiene {E["PP"]} (con los {UPN_C} de UPN-PP en Navarra) y Vox, {E["VOX"]}; en 2023 sumaban {DCHA23}, contando el escaño de UPN. El PSOE se queda en {E["PSOE"]} ({E["PSOE"] - E23["PSOE"]:+d}), y todos los partidos que apoyaron o podrían apoyar a Pedro Sánchez juntos suman {BLOQ}, lejos de los 176.</p>
 <p data-tipo="dato">Para la investidura, a Alberto Núñez Feijóo le bastaría el sí de Vox en la primera votación. Con la abstención de Vox no le llegaría en la segunda: el PP solo tiene {E["PP"]} escaños y los demás partidos, sin Vox, suman {350 - E["PP"] - E["VOX"]}.</p>
 <div class="resumen"><b>En corto</b><ul>
-<li>Congreso: PP {E["PP"]} y Vox {E["VOX"]}, {DCHA} juntos; mayoría absoluta, 176.</li>
+<li>Congreso: PP {E["PP"]} (con los {UPN_C} de UPN-PP) y Vox {E["VOX"]}, {DCHA} juntos; mayoría absoluta, 176.</li>
 <li>El PSOE y todos sus posibles socios suman {BLOQ}.</li>
 <li>Senado: el PP {"saca" if ESC_S >= 99.9 else "lleva"} {SEN["PP"]} de los {EL} senadores elegidos, con UPN-PP; la lista conjunta de PSOE y Frente Amplio, {SEN.get("SDP", 0)}.</li>
 <li>Con sus designados, PP y Vox {"llegan a" if FALTAN <= 0 else "se quedan en"} {PPVOX_S} senadores; los tres quintos que hacen falta para el Constitucional son {TRES5}.</li>
@@ -112,6 +113,7 @@ cuerpo = f'''
 '''
 preguntas = [
     ('¿Tienen mayoría absoluta PP y Vox tras el 29N?', f'Sí: suman {DCHA} escaños en el Congreso, {DCHA - 176} más que los 176 de la mayoría absoluta.'),
+    ('¿Cuántos diputados tiene el PP?', f'{E["PP"]}, contando los {UPN_C} de UPN-PP, la lista conjunta con UPN en Navarra. Con los {E["VOX"]} de Vox suman {DCHA}.'),
     ('¿Cuántos senadores tiene el PP?', f'{SEN["PP"]} de los {EL} elegidos el 29N, con UPN-PP, más sus {23} designados por los parlamentos autonómicos.'),
     ('¿Tienen PP y Vox los tres quintos del Senado?', f'{"Sí" if FALTAN <= 0 else "No"}: con sus designados suman {PPVOX_S}, y los tres quintos son {TRES5}.'),
 ]
