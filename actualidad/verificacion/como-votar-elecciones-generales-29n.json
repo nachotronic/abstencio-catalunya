@@ -97,12 +97,12 @@
   {
    "texto": "la urna del consulado del 21 al 26. Su peso cambia",
    "cifra": "21",
-   "fuente": "https://www.ine.es/dyngs/CEL/index.htm?cid=1702"
+   "fuente": "https://www.ine.es/oficina_censo/"
   },
   {
    "texto": "urna del consulado del 21 al 26. Su peso cambia mucho",
    "cifra": "26",
-   "fuente": "https://www.ine.es/dyngs/CEL/index.htm?cid=1702"
+   "fuente": "https://www.ine.es/oficina_censo/"
   }
  ],
  "ignorar": [

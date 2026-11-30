@@ -22,7 +22,7 @@ A = BASE + 'actualidad/'
 L = lambda s, t: f'<a href="{A}{s}/">{t}</a>'
 p = lambda v: n(v, 1)
 INE_NOTA = 'https://www.ine.es/dyngs/Prensa/es/EG2026.htm'
-INE_CAL = 'https://www.ine.es/dyngs/CEL/index.htm?cid=1702'
+INE_CAL = 'https://www.ine.es/oficina_censo/'
 INE_SEDE = 'https://sede.ine.gob.es/'
 LOREG = 'https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672'
 L80 = LOREG + '#aochenta'
