@@ -1358,7 +1358,7 @@ PIEZAS = [
     ),
     dict(
         slug='casas-vacias-segundas-residencias', fecha='2026-10-22',
-        actualizado='2026-11-06 10:55',
+        actualizado='2026-11-30 10:00',
         titulo='En 4.441 municipios hay más casas sin vecinos que con ellos', serie='vivienda',
         descripcion='En 4.441 de los 8.131 municipios, más de la mitad de las viviendas no son residencia habitual. Mapas de las casas vacías (Galicia) y de temporada (costa y sierras). Ávila (59,4%), Teruel y Soria encabezan el interior; Oropesa del Mar (85%) y Peníscola, la costa. El PP saca más donde hay más casas vacías, pero por edad y provincia. Los pueblos de segunda residencia votan cuatro puntos menos.',
         compara='El porcentaje de viviendas no principales de cada municipio (Censo 2021) y, en los municipios con datos de consumo eléctrico, el de viviendas vacías y de uso esporádico, con el voto y la participación de cada municipio en las generales de julio de 2023: en cinco grupos con el mismo número de votantes, en toda España y dentro de cada provincia; una regresión con provincia, edad media, renta y tamaño; y, por sección censal, la comparación dentro de cada municipio con renta, edad y población extranjera.',
@@ -1415,6 +1415,7 @@ PIEZAS = [
         lugar='España',
         foto=dict(src='img/actualidad/fotos/oficios-y-voto-municipios-29n.jpg', ancho=1280, alto=720, ia=True,
                   pie='Un obrero con casco y planos, una sanitaria que vota en una urna transparente y una tendera tras el mostrador.'),
+        actualizado='2026-11-30 10:30',
     ),
     dict(
         slug='vivienda-preocupa-voto-sumar-29n', fecha='2026-10-22',
@@ -2789,6 +2790,7 @@ PIEZAS += [
                  ('https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_1936', 'Wikipedia, «Elecciones generales de España de 1936» (consultada el 22-10-2026)')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='lorca-fuente-vaqueros-viznar-1936', fecha='2026-10-23',
@@ -2809,6 +2811,7 @@ PIEZAS += [
         foto=dict(src='img/actualidad/fotos/lorca-fuente-vaqueros-viznar-1936.jpg', ancho=1280, alto=720,
                   pie='Federico García Lorca en la Huerta de San Vicente, Granada, en 1932 (autor anónimo, Museo Reina Sofía, dominio público), y cola de votantes en Granada el 16 de febrero de 1936.',
                   url='https://commons.wikimedia.org/wiki/File:Granada,_general_elections_of_1936.jpg', credito='Torres y Chinchilla (derecha), dominio público, vía Wikimedia Commons'),
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='pueblos-guerra-civil-voto-1936', fecha='2026-10-23',
@@ -2850,6 +2853,7 @@ PIEZAS += [
         foto=dict(src='img/actualidad/fotos/mujeres-1933-frente-popular-1936.jpg', ancho=1280, alto=720,
                   pie='Mesa electoral en las escuelas del ayuntamiento de Éibar en el referéndum del Estatuto vasco, el 5 de noviembre de 1933, presidida por Pastora Medina Corta.',
                   url='https://commons.wikimedia.org/wiki/File:01_eibar.jpg', credito='Indalecio Ojanguren, CC BY-SA 3.0, Diputación Foral de Gipuzkoa, vía Wikimedia Commons'),
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='fieles-1936-izquierda-derecha', fecha='2026-10-23',
@@ -2866,6 +2870,7 @@ PIEZAS += [
         foto=dict(src='img/actualidad/fotos/fieles-1936-izquierda-derecha.jpg', ancho=1280, alto=720,
                   pie='Cola para votar bajo la lluvia en La Guindalera, Madrid, el 16 de febrero de 1936.',
                   url='https://commons.wikimedia.org/wiki/File:1936_Spanish_general_elections.jpg', credito='Firmada «Videa y Cortés», dominio público, vía Wikimedia Commons'),
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='abstencion-anarquista-cnt-1933-1936', fecha='2026-10-23',
@@ -4127,7 +4132,7 @@ a{color:var(--fg)}
 .tarjetas img.graf{object-fit:contain;background:#fff}
 @media (max-width:560px){.sigue.tarjetas a{grid-template-columns:1fr;gap:10px}}
 </style>"""
-    out = (cabecera('Elecciones 29N: la campaña contada con el mapa de cada barrio', desc, url, BASE + '/img/compartir/atlas.jpg', jsonld) + css + CSS_SITIO + '\n</head>\n<body>\n'
+    out = (cabecera('Elecciones 29N: la campaña contada con el mapa de cada barrio', desc, url, BASE + '/img/compartir/atlas.jpg', jsonld, desc_seo=desc) + css + CSS_SITIO + '\n</head>\n<body>\n'
            + nav('../', 'Actualidad')
            + f'\n<main><p class="kicker">Mapa Electoral</p><h1>Actualidad</h1><p>{desc} Para las piezas de fondo, el <a href="../atlas/index.html">Atlas de las anomalías electorales</a>; para seguir la campaña, <a href="../encuestas/">todas las encuestas de las elecciones generales</a>, actualizadas cada día. Las elecciones de otros países están en <a href="../internacional/">Internacional</a>.</p>'
            + f'{items}<footer>Mapa Electoral · Datos con licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/nachotronic/abstencio-catalunya">Código y datos</a>'
