@@ -6151,7 +6151,7 @@ def franja_portada(todas, pre=''):
             '.del-actualidad .carrusel a>picture,.del-actualidad .carrusel a>img,.del-actualidad .carrusel a>.sinfoto{grid-column:1;grid-row:1/3;align-self:start;display:block;width:var(--mini)}'
             '.del-actualidad .carrusel a>.atlas-k,.del-actualidad .carrusel a>b{grid-column:2}'
             '.del-actualidad .carrusel a img,.del-actualidad .carrusel a .sinfoto{width:100%;height:auto;margin:0}'
-            '.del-actualidad .carrusel b{font-size:15px;line-height:1.25;max-height:5em;overflow:hidden}'
+            '.del-actualidad .carrusel b{font-size:15px;line-height:1.25}'
             '.del-actualidad .carrusel li.todas a{display:flex}'
             '@media(max-width:760px){.del-actualidad .carrusel{grid-auto-columns:88%}.del-actualidad .carrusel a{--mini:104px}.del-actualidad .carrusel b{font-size:14.5px}}</style>'
             '<script>document.querySelectorAll(".del-actualidad").forEach(s=>{const u=s.querySelector(".carrusel"),m=d=>()=>u.scrollBy({left:d*u.querySelector("li").offsetWidth*1.05,behavior:"smooth"});'
