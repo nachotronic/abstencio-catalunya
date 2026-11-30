@@ -148,6 +148,7 @@ cuerpo = f'''
 <li>Con una sola circunscripción, PP y Vox sumarían {pp_vox_u} escaños, frente a los {pp_vox} que tienen.</li>
 </ul></div>
 {g_ult}
+<p data-tipo="contexto">A las 21.30, con el recuento a medias, el secretario general del PP, Miguel Tellado, describía la noche como «de infarto, con muchos escaños decidiéndose en foto-finish», según el directo de <a href="https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html">El MIRA</a>.</p>
 {g_mapa}
 <h2>Falta el voto de fuera</h2>
 <p data-tipo="contexto">Estos márgenes no son todavía los definitivos. El voto de los españoles inscritos en el censo de residentes en el extranjero (CERA) se cuenta en el escrutinio general, que este año empieza el viernes 4 de diciembre, como explicamos en {L("voto-exterior-cera-loreg-29n", "la pieza sobre el voto desde el extranjero")}. Y puede cambiar escaños: en 2023 le dio uno al PP en Madrid, que pasó de 15 a 16 diputados mientras el PSOE bajaba de 11 a 10, una historia que contamos en {L("ley-nietos-voto-exterior-29n", "esta pieza")}.</p>

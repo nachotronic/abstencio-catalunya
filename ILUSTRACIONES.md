@@ -20,10 +20,20 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (165)
+## Pendientes (175)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
+| 2026-11-30 | [`participacion-final-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/participacion-final-elecciones-generales-29n/) | La participación del 29N sube 9,1 puntos, hasta el 79,5 %: la más alta desde 1982 | primer gráfico de la pieza |
+| 2026-11-30 | [`cambios-ganador-municipios-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/cambios-ganador-municipios-elecciones-generales-29n/) | 1.276 municipios cambian de ganador el 29N: el PSOE pierde 156 y ERC gana 218 | primer gráfico de la pieza |
+| 2026-11-30 | [`vuelcos-municipios-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/vuelcos-municipios-elecciones-generales-29n/) | Vox sube en 7.071 de 8.063 municipios y el espacio de Sumar baja en 7.123: los vuelcos del 29N, pueblo a pueblo | primer gráfico de la pieza |
+| 2026-11-30 | [`records-municipios-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/records-municipios-elecciones-generales-29n/) | Del 82,4 % del PP en Avión al 39,3 % de Vox en Balanegra: dónde arrasó cada partido el 29N | primer gráfico de la pieza |
+| 2026-11-30 | [`escanos-votos-sin-escano-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/escanos-votos-sin-escano-elecciones-generales-29n/) | El último escaño de Asturias se decidió por 122 votos, y 2.380.169 votos se quedaron sin diputado | primer gráfico de la pieza |
+| 2026-11-30 | [`pueblos-que-siempre-aciertan-resultado-29n`](https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-resultado-29n/) | 18 de los 24 pueblos que siempre acertaban vuelven a votar al ganador; Jaca, por un voto | primer gráfico de la pieza |
+| 2026-11-30 | [`dana-pueblos-voto-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/dana-pueblos-voto-elecciones-generales-29n/) | Los pueblos de la DANA dan la victoria al PP y suben a Vox al 22,1 %, pero cambian casi igual que el resto de Valencia | primer gráfico de la pieza |
+| 2026-11-30 | [`urda-adamuz-trenes-voto-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/urda-adamuz-trenes-voto-elecciones-generales-29n/) | El PSOE baja 3,4 puntos en Urda y 6,1 en Adamuz, y sube en la Valladolid de Óscar Puente | primer gráfico de la pieza |
+| 2026-11-30 | [`ccaa-gobierno-pp-vox-voto-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n/) | Donde gobiernan juntos, Vox sube 4,2 puntos y el PP baja 1,0: el 29N en Andalucía, Aragón, Castilla y León y Extremadura | primer gráfico de la pieza |
+| 2026-11-30 | [`mayorias-congreso-senado-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/mayorias-congreso-senado-elecciones-generales-29n/) | PP y Vox suman 186 escaños, 10 por encima de la mayoría absoluta, y se quedan a 5 senadores de los tres quintos | primer gráfico de la pieza |
 | 2026-11-29 | [`partidos-29n-valencia-coruna-vigo-donostia`](https://mapaelectoral.es/actualidad/partidos-29n-valencia-coruna-vigo-donostia/) | Fútbol el 29N: 3 de las 4 ciudades que juegan hoy en casa cambiaron de ganador entre 2019 y 2023, y en Donostia el PNV pasó de 99 secciones a 29 | primer gráfico de la pieza |
 | 2026-11-29 | [`participacion-elecciones-generales-2026`](https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026/) | Participación en las elecciones generales 2026: a las 14.00 y a las 18.00, municipio a municipio | primer gráfico de la pieza |
 | 2026-11-29 | [`participacion-elecciones-generales-2026-andalucia`](https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-andalucia/) | Participación en Andalucía en las elecciones generales 2026: a las 14.00 y a las 18.00 | primer gráfico de la pieza |

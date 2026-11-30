@@ -170,7 +170,8 @@ DATOS = {'CAM': {c: [f['g23'], f['g26']] for c, f in CAM.iterrows()}, 'GAN26': d
          'DIST': len(DIST), 'NVAL': NVAL, **D}
 from comun import POP_ESTILO, POP_JS  # noqa: E402
 datos_js = '<script>const D=' + json.dumps(DATOS, ensure_ascii=False, separators=(',', ':'), default=float) + ';' + mapa29n.JS + POP_JS + '</script>\n'
-titulo = f'{n(NCAM)} municipios cambian de ganador el 29N: {"el PP" if neto[0][0] == "PP" else nom(neto[0][0])} suma {neto[0][1]} y {len(CAP_CAM)} capitales de provincia cambian de manos'
+_el = lambda k: ('el ' + nom(k)) if k in ('PP', 'PSOE', 'PNV', 'BNG') else nom(k)
+titulo = f'{n(NCAM)} municipios cambian de ganador el 29N: {_el(neto[-1][0])} pierde {-neto[-1][1]} y {_el(neto[0][0])} gana {neto[0][1]}'
 dek = (f'El cambio más repetido es de {nom(top_fl[0][0])} a {nom(top_fl[0][1])}, en {n(top_fl[1])} municipios. {len(PR_CAM)} provincias cambian de color'
        + (f': {ord_([f["n"] for _, f in PR_CAM.iterrows()])}' if len(PR_CAM) else '') + f'. Y {n(len(DIST))} municipios votan distinto de su provincia.')
 pieza(SLUG, 'Cambios de ganador del 29N', titulo, dek, '30 de noviembre de 2026', mapa29n.ESTILO + POP_ESTILO + cuerpo, preguntas, enlaces, foot, scripts=datos_js)
