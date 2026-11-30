@@ -63,20 +63,36 @@
     const escala = () => Math.min(W / (vista[2] - vista[0]), H / (vista[3] - vista[1]));
     const tr = () => { const s = escala(), ox = (W - (vista[2] - vista[0]) * s) / 2, oy = (H - (vista[3] - vista[1]) * s) / 2;
       return [x => ox + (x - vista[0]) * s, y => H - oy - (y - vista[1]) * s, s, ox, oy]; };
+    // El mapa base se pinta una vez por vista y tamaño en un lienzo aparte; tocar una sección solo repinta su contorno.
+    // En vista amplia los vértices se ajustan a una rejilla de una fracción de píxel y se quitan los repetidos (igual en las dos secciones de
+    // cada frontera, así que no se abren grietas), y las secciones de menos de un píxel van como un punto
+    // (la geometría completa son 600.000 vértices: pintarlos todos tardaba segundos en un móvil).
+    let lienzo = null, clave = '';
     const dibuja = () => {
       W = caja.clientWidth; const t0 = ajusta(G.total), asp = (t0[3] - t0[1]) / (t0[2] - t0[0]); H = Math.round(Math.min(W * Math.max(.7, Math.min(1.05, asp)), 620)); caja.style.height = H + 'px';
-      const dpr = window.devicePixelRatio || 1; cv.width = W * dpr; cv.height = H * dpr; cv.style.height = H + 'px';
-      const c = cv.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.fillStyle = fondo; c.fillRect(0, 0, W, H);
-      const [fx, fy, s] = tr(), v0 = [vista[0], vista[1], vista[2], vista[3]];
-      const grupos = new Map();
-      G.secs.forEach((an, i) => { const b = G.caja[i]; if (b[2] < v0[0] || b[0] > v0[2] || b[3] < v0[1] || b[1] > v0[3]) return;
-        const k = M.v[i]; (grupos.get(k) || grupos.set(k, []).get(k)).push(i); });
-      const borde = s > 900; c.lineJoin = 'round'; c.strokeStyle = fondo; c.lineWidth = s > 4000 ? 1 : .5;
-      for (const [k, lista] of grupos) {
-        c.fillStyle = k >= 0 ? PAL[k] : nd; c.beginPath();
-        for (const i of lista) for (const a of G.secs[i]) { c.moveTo(fx(a[0]), fy(a[1])); for (let p = 2; p < a.length; p += 2) c.lineTo(fx(a[p]), fy(a[p + 1])); c.closePath(); }
-        c.fill(); if (borde) c.stroke();
+      const dpr = window.devicePixelRatio || 1, k0 = [W, H, dpr, ...vista].join();
+      if (cv.width !== W * dpr || cv.height !== H * dpr) { cv.width = W * dpr; cv.height = H * dpr; } cv.style.height = H + 'px';
+      const [fx, fy, s] = tr();
+      if (k0 !== clave || !lienzo) {
+        lienzo = lienzo || document.createElement('canvas'); lienzo.width = W * dpr; lienzo.height = H * dpr;
+        const c = lienzo.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.fillStyle = fondo; c.fillRect(0, 0, W, H);
+        const v0 = [vista[0], vista[1], vista[2], vista[3]], grupos = new Map(), fina = s < 900, Q = 2;
+        G.secs.forEach((an, i) => { const b = G.caja[i]; if (b[2] < v0[0] || b[0] > v0[2] || b[3] < v0[1] || b[1] > v0[3]) return;
+          const k = M.v[i]; (grupos.get(k) || grupos.set(k, []).get(k)).push(i); });
+        const borde = s > 900; c.lineJoin = 'round'; c.strokeStyle = fondo; c.lineWidth = s > 4000 ? 1 : .5;
+        for (const [k, lista] of grupos) {
+          c.fillStyle = k >= 0 ? PAL[k] : nd; c.beginPath();
+          for (const i of lista) { const b = G.caja[i];
+            if (fina && (b[2] - b[0]) * s < 1 && (b[3] - b[1]) * s < 1) { c.rect(Math.round(fx(b[0])), Math.round(fy(b[3])), 1, 1); continue; }
+            for (const a of G.secs[i]) { if (!fina) { c.moveTo(fx(a[0]), fy(a[1])); for (let p = 2; p < a.length; p += 2) c.lineTo(fx(a[p]), fy(a[p + 1])); c.closePath(); continue; }
+              let lx = Math.round(fx(a[0]) * Q) / Q, ly = Math.round(fy(a[1]) * Q) / Q; c.moveTo(lx, ly);
+              for (let p = 2; p < a.length; p += 2) { const x = Math.round(fx(a[p]) * Q) / Q, y = Math.round(fy(a[p + 1]) * Q) / Q; if (x === lx && y === ly) continue; c.lineTo(x, y); lx = x; ly = y; }
+              c.closePath(); } }
+          c.fill(); if (borde) c.stroke();
+        }
+        clave = k0;
       }
+      const c = cv.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.drawImage(lienzo, 0, 0); c.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (sel >= 0) { c.strokeStyle = getComputedStyle(fig).getPropertyValue('--fg').trim() || '#1a1a1a'; c.lineWidth = 2; c.beginPath();
         for (const a of G.secs[sel]) { c.moveTo(fx(a[0]), fy(a[1])); for (let p = 2; p < a.length; p += 2) c.lineTo(fx(a[p]), fy(a[p + 1])); c.closePath(); } c.stroke(); }
     };
@@ -127,10 +143,11 @@
   }
   const carga = f => { f.innerHTML = '<div class="m-carga" style="position:relative;height:300px">Cargando el mapa…</div>';
     const base = new URL(f.dataset.src, location.href).href;
-    json(base).then(M => json(new URL(M.geo, base).href).then(g => { GEO ||= prepara(g); pinta(f, M, base); })); };
+    json(base).then(M => json(new URL(M.geo, base).href).then(g => { GEO ||= prepara(g); pinta(f, M, base);
+      setTimeout(() => json(new URL(M.pop, base).href), 300); })); };   // los resultados de cada sección, ya pedidos antes del primer toque
   const todas = () => { const figs = document.querySelectorAll('figure.mapa-sec[data-src]');
     if (!('IntersectionObserver' in window)) return figs.forEach(carga);
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.unobserve(e.target); carga(e.target); } }), { rootMargin: '400px 0px' });
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.unobserve(e.target); carga(e.target); } }), { rootMargin: '1200px 0px' });
     figs.forEach(f => { f.style.minHeight = '440px'; io.observe(f); }); };
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', todas) : todas();
 })();
