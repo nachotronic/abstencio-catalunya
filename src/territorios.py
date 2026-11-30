@@ -852,7 +852,9 @@ def pagina_ciudad(cod):
     # NOCHE_29N no toca title, description, H1 ni canonical: Nacho, 18-11-2026, «no cambiaremos urls ni títulos».
     about = lugar(nombre, lugar(nprov, ESPANA))
     about['@type'] = 'City'
-    faq_html, faq_ld = faq([q_censo]) if q_censo else ('', None)
+    # 30-11 (Nacho, «¿por qué quitar preguntas? Quizás se podrían actualizar»): las del 29N, con el resultado; luego el censo
+    qs_faq = preguntas_29n(nombre, cod) + ([q_censo] if q_censo else [])
+    faq_html, faq_ld = faq(qs_faq) if qs_faq else ('', None)
     ld = ld_pagina(titulo, desc, ruta, about)
     ld['dateModified'] = LASTMOD[ruta] = ACT_MUN
     h = [cabeza(titulo, desc, ruta, [ld, faq_ld], nivel, nombre)]
@@ -1402,6 +1404,80 @@ UH_MESA = 'https://www.ultimahora.es/noticias/elecciones-29n/2026/10/25/2732623/
 # mesas de cada municipio en las generales de 2023 (resultados por mesa de Interior, vía pollspaindata; sin las mesas CERA)
 MESAS = pd.read_csv(ROOT / 'data' / 'censo' / 'mesas_congreso_2023.csv', dtype={'mun_code': str}).set_index('mun_code')
 TEL_CENSO = '900 343 232'
+
+
+# ---------- preguntas del 29N con el resultado (Nacho, 30-11: «¿Quién ha ganado? Porcentajes, etc.») ----------
+# Sustituyen a las de dónde votar, mesa y voto por correo. Datos: el escrutinio provisional del Worker guardado al terminar
+# (actualidad/src/resumenes/datos/worker_29n_final.json), con las mismas familias y la misma base de 2023 (resultados por
+# mesa) que los reportajes del 30-11 (resultados_29n.py). Sin voto exterior (CERA); porcentajes sobre voto válido.
+_R29 = None
+
+
+def r29():
+    global _R29
+    if _R29 is None:
+        sys.path.insert(0, str(ROOT / 'actualidad' / 'src' / 'resumenes'))
+        import resultados_29n as R
+        _R29 = R
+    return _R29
+
+
+def preguntas_29n(nombre, cod):
+    R = r29()
+    if cod not in R.M26.index or cod not in R.M23.index or not R.M26.at[cod, 'votantes'] or R.M26.at[cod, 'censo_esc'] < 0.99 * R.M26.at[cod, 'censo']:
+        return []
+    m, m23 = R.M26.loc[cod], R.M23.loc[cod]
+    # Sevilla quedó con el 99,8 % escrutado en el provisional: se dice
+    esc = '' if R.ESC_OK.get(cod, False) else f', con el {pct(m.censo_esc / m.censo)} del censo escrutado'
+    cat = cod[:2] in ('08', '17', '25', '43')
+    nm = lambda k: 'PSC' if (k == 'PSOE' and cat) else R.nom(k)
+    val, val23 = m.validos, m23.validos
+    ps = sorted([k for k in R.P26 if m[k] > 0], key=lambda k: -m[k])
+    pc = lambda k: pct(m[k] / val)
+    # 1. quién ganó
+    g23 = R.ganadores(R.M26.loc[[cod]], R.M23.loc[[cod]])[1].iloc[0]
+    if len(ps) > 1 and m[ps[0]] == m[ps[1]]:
+        quien = f'Hubo empate: {escape(nm(ps[0]))} y {escape(nm(ps[1]))} sacaron {num(m[ps[0]])} votos cada uno ({pc(ps[0])} del voto válido). '
+    else:
+        sig = ps[1:3]
+        quien = (f'{escape(nm(ps[0]))}, con el {pc(ps[0])} del voto válido ({num(m[ps[0]])} votos)'
+                 + (', por delante de ' + ' y '.join(f'{escape(nm(k))} ({pc(k)})' for k in sig) if sig else '') + '. ')
+    if g23 == 'EMPATE':
+        quien += 'En 2023 hubo empate en cabeza.'
+    else:
+        quien += f'En 2023 también ganó {escape(nm(g23))}.' if g23 == ps[0] and not quien.startswith('Hubo') else f'En 2023 ganó {escape(nm(g23))}.'
+    qs = [(f'¿Quién ganó las elecciones generales del 29N en {nombre}?',
+           quien + f' Escrutinio provisional del Ministerio del Interior{esc}, sin el voto desde el extranjero; <a href="{RAIZ_REL}elecciones/resultados-elecciones-generales-2026/">resultados en toda España</a>.')]
+    # 2. votos de cada candidatura
+    grandes = [k for k in ps if m[k] / val >= 0.01]
+    resto = sum(m[k] for k in ps if k not in grandes)
+    lista = '; '.join(f'{escape(nm(k))}, {num(m[k])} ({pc(k)})' for k in grandes)
+    if resto:
+        lista += f'; otras candidaturas, {num(resto)} ({pct(resto / val)})'
+    lista += f'; en blanco, {num(m.blancos)} ({pct(m.blancos / val)}). Nulos: {num(m.nulos)}.'
+    qs.append((f'¿Cuántos votos sacó cada partido en {nombre} el 29N?', f'Votos y porcentaje sobre el voto válido: {lista}'))
+    # 3. participación (censo de residentes, como en 2023)
+    part, part23, esp = m.votantes / m.censo_esc, m23.votantes / m23.censo, R.T26.votantes / R.T26.censo   # municipio: sobre el censo de las mesas escrutadas (Sevilla, 99,8 %); España, 79,5 % como en las piezas
+    dif = lambda a, b: (float(f'{a * 100:.1f}') - float(f'{b * 100:.1f}')) / 100   # la resta de los dos porcentajes tal como se ven   # con los porcentajes ya redondeados, para que la resta cuadre a la vista
+    d = dif(part, part23)
+    cmp23 = (f'{puntos(d)} puntos {"más" if d > 0 else "menos"} que en las generales de 2023 ({pct(part23)})' if d
+             else f'lo mismo que en las generales de 2023 ({pct(part23)})')
+    cmpes = 'más' if part > esp + 0.0005 else ('menos' if part < esp - 0.0005 else 'lo mismo')
+    qs.append((f'¿Cuánta gente votó en {nombre} el 29N?',
+               f'Votó el {pct(part)} del censo de residentes: {num(m.votantes)} de {num(m.censo_esc)} electores' + (' de las mesas escrutadas' if esc else '') + f'. Es {cmp23}, y {cmpes} que en el conjunto de España ({pct(esp)}).'))
+    # 4. cambio frente a 2023, solo en los partidos que se pueden comparar
+    cam = []
+    for k in ps[:6]:
+        k23 = R.COMP23.get(k)
+        if not k23 or k23 not in m23.index or not m23[k23]:
+            continue
+        dd = dif(m[k] / val, m23[k23] / val23)
+        et = 'Frente Amplio (frente a Sumar en 2023, que iba con Podemos)' if k == 'FA' else escape(nm(k))
+        cam.append(f'{et}, {pc(k)}: ' + (f'{"sube" if dd > 0 else "baja"} {puntos(dd)} puntos ({pct(m23[k23] / val23)} en 2023)' if dd
+                                          else f'igual que en 2023 ({pct(m23[k23] / val23)})'))
+    if len(cam) >= 2:
+        qs.append((f'¿Qué partidos subieron y bajaron en {nombre} respecto a 2023?', '; '.join(cam) + '.'))
+    return qs
 
 
 def bloque_mesas(nombre, cod):
