@@ -1,0 +1,427 @@
+{
+ "pieza": "edad-voto-secciones-29n",
+ "cifras": [
+  {
+   "texto": "barrios más jóvenes, Vox saca 8,0 puntos",
+   "cifra": "8,0",
+   "calculo": "abs(RES['tj_dif'])*100"
+  },
+  {
+   "texto": "los más envejecidos; el PP, 6,0 puntos",
+   "cifra": "6,0",
+   "calculo": "abs(RES['tv_dif'])*100"
+  },
+  {
+   "texto": "El voto del 29N en las 36.027 secciones",
+   "cifra": "36.027",
+   "calculo": "RES['n_sec']"
+  },
+  {
+   "texto": "con una edad media de menos de 39,1 años",
+   "cifra": "39,1",
+   "calculo": "abs(RES['ej_max'])"
+  },
+  {
+   "texto": "de 39,1 años, el PP sacó el 34,4 %, el",
+   "cifra": "34,4",
+   "calculo": "abs(RES['pp_j'])*100"
+  },
+  {
+   "texto": "PP sacó el 34,4 %, el PSOE el 26,0 %, Vox",
+   "cifra": "26,0",
+   "calculo": "abs(RES['ps_j'])*100"
+  },
+  {
+   "texto": "%, el PSOE el 26,0 %, Vox el 20,9 % y Frente",
+   "cifra": "20,9",
+   "calculo": "abs(RES['vx_j'])*100"
+  },
+  {
+   "texto": "y Frente Amplio y Podemos el 7,0 %. En",
+   "cifra": "7,0",
+   "calculo": "abs(RES['ed_FA_PODEMOS_1'])*100"
+  },
+  {
+   "texto": "parte más envejecida, con más de 49,7 años de",
+   "cifra": "49,7",
+   "calculo": "abs(RES['ev_min'])"
+  },
+  {
+   "texto": "años de media, el PP llegó al 40,4 %, el",
+   "cifra": "40,4",
+   "calculo": "abs(RES['pp_v'])*100"
+  },
+  {
+   "texto": "llegó al 40,4 %, el PSOE al 31,0 %, Vox",
+   "cifra": "31,0",
+   "calculo": "abs(RES['ps_v'])*100"
+  },
+  {
+   "texto": "%, el PSOE al 31,0 %, Vox al 12,9 % y Frente",
+   "cifra": "12,9",
+   "calculo": "abs(RES['vx_v'])*100"
+  },
+  {
+   "texto": "y Frente Amplio y Podemos al 5,0 %",
+   "cifra": "5,0",
+   "calculo": "abs(RES['fa_v'])*100"
+  },
+  {
+   "texto": "De las 2.857 secciones",
+   "cifra": "2.857",
+   "calculo": "RES['tj']"
+  },
+  {
+   "texto": "grupo más joven, el PP ganó en 1.714. De las",
+   "cifra": "1.714",
+   "calculo": "RES['nj']"
+  },
+  {
+   "texto": "el PP ganó en 1.714. De las 6.232 del más",
+   "cifra": "6.232",
+   "calculo": "RES['tv']"
+  },
+  {
+   "texto": "más envejecido, el PP ganó en 4.231",
+   "cifra": "4.231",
+   "calculo": "RES['nv']"
+  },
+  {
+   "texto": "de la sección y el voto es de 0,20 para el",
+   "cifra": "0,20",
+   "calculo": "abs(RES['r_pp'])"
+  },
+  {
+   "texto": "voto es de 0,20 para el PP, 0,02 para el",
+   "cifra": "0,02",
+   "calculo": "abs(RES['r_ps'])"
+  },
+  {
+   "texto": "para el PP, 0,02 para el PSOE, −0,37 para Vox",
+   "cifra": "0,37",
+   "calculo": "abs(RES['r_vx'])"
+  },
+  {
+   "texto": "para el PSOE, −0,37 para Vox y 0,01 para Frente",
+   "cifra": "0,01",
+   "calculo": "abs(RES['r_fa'])"
+  },
+  {
+   "texto": "Podemos. Con la participación, de 0,09: los barrios",
+   "cifra": "0,09",
+   "calculo": "abs(RES['r_pa'])"
+  },
+  {
+   "texto": "mayores de 65 años, el PP sacó el 33,1 %, el",
+   "cifra": "33,1",
+   "calculo": "abs(RES['m65_PP_1'])*100"
+  },
+  {
+   "texto": "PP sacó el 33,1 %, el PSOE el 26,8 %, Vox",
+   "cifra": "26,8",
+   "calculo": "abs(RES['m65_PSOE_1'])*100"
+  },
+  {
+   "texto": "%, el PSOE el 26,8 %, Vox el 19,8 %, Frente",
+   "cifra": "19,8",
+   "calculo": "abs(RES['m65_VOX_1'])*100"
+  },
+  {
+   "texto": "%, Frente Amplio y Podemos el 7,6 % y Se",
+   "cifra": "7,6",
+   "calculo": "abs(RES['m65_FA_PODEMOS_1'])*100"
+  },
+  {
+   "texto": "7,6 % y Se Acabó La Fiesta el 2,2 %. En",
+   "cifra": "2,2",
+   "calculo": "abs(RES['ed_SALF_1'])*100"
+  },
+  {
+   "texto": "20 % con más, el PP sacó el 38,4 %, el",
+   "cifra": "38,4",
+   "calculo": "abs(RES['m65_PP_5'])*100"
+  },
+  {
+   "texto": "PP sacó el 38,4 %, el PSOE el 29,9 %, Vox",
+   "cifra": "29,9",
+   "calculo": "abs(RES['m65_PSOE_5'])*100"
+  },
+  {
+   "texto": "%, el PSOE el 29,9 %, Vox el 13,0 %, Frente",
+   "cifra": "13,0",
+   "calculo": "abs(RES['ed_VOX_5'])*100"
+  },
+  {
+   "texto": "%, Frente Amplio y Podemos el 5,6 % y Se",
+   "cifra": "5,6",
+   "calculo": "abs(RES['m65_FA_PODEMOS_5'])*100"
+  },
+  {
+   "texto": "5,6 % y Se Acabó La Fiesta el 1,0 %. El",
+   "cifra": "1,0",
+   "calculo": "abs(RES['ed_SALF_5'])*100"
+  },
+  {
+   "texto": "de un extremo a otro es Vox: −6,8 puntos",
+   "cifra": "6,8",
+   "calculo": "abs(RES['m65_VOX_dif'])*100"
+  },
+  {
+   "texto": "puntos. La participación pasa del 79,9 % al 80,9",
+   "cifra": "79,9",
+   "calculo": "abs(RES['m65_part_1'])*100"
+  },
+  {
+   "texto": "participación pasa del 79,9 % al 80,9 %",
+   "cifra": "80,9",
+   "calculo": "abs(RES['m65_part_5'])*100"
+  },
+  {
+   "texto": "pensiones en la renta, el PP sacó el 36,2 %, el",
+   "cifra": "36,2",
+   "calculo": "abs(RES['pen_PP_1'])*100"
+  },
+  {
+   "texto": "PP sacó el 36,2 %, el PSOE el 23,5 %, Vox",
+   "cifra": "23,5",
+   "calculo": "abs(RES['pen_PSOE_1'])*100"
+  },
+  {
+   "texto": "%, el PSOE el 23,5 %, Vox el 19,1 %, Frente",
+   "cifra": "19,1",
+   "calculo": "abs(RES['pen_VOX_1'])*100"
+  },
+  {
+   "texto": "%, Frente Amplio y Podemos el 8,4 % y Se",
+   "cifra": "8,4",
+   "calculo": "abs(RES['pen_FA_PODEMOS_1'])*100"
+  },
+  {
+   "texto": "8,4 % y Se Acabó La Fiesta el 2,0 %. En",
+   "cifra": "2,0",
+   "calculo": "abs(RES['pen_SALF_1'])*100"
+  },
+  {
+   "texto": "20 % con más, el PP sacó el 37,2 %, el",
+   "cifra": "37,2",
+   "calculo": "abs(RES['pen_PP_5'])*100"
+  },
+  {
+   "texto": "PP sacó el 37,2 %, el PSOE el 33,0 %, Vox",
+   "cifra": "33,0",
+   "calculo": "abs(RES['pen_PSOE_5'])*100"
+  },
+  {
+   "texto": "%, el PSOE el 33,0 %, Vox el 14,4 %, Frente",
+   "cifra": "14,4",
+   "calculo": "abs(RES['pen_VOX_5'])*100"
+  },
+  {
+   "texto": "%, Frente Amplio y Podemos el 5,5 % y Se",
+   "cifra": "5,5",
+   "calculo": "abs(RES['ed_FA_PODEMOS_5'])*100"
+  },
+  {
+   "texto": "5,5 % y Se Acabó La Fiesta el 1,3 %. El",
+   "cifra": "1,3",
+   "calculo": "abs(RES['pen_SALF_5'])*100"
+  },
+  {
+   "texto": "extremo a otro es el PSOE: +9,5 puntos",
+   "cifra": "9,5",
+   "calculo": "abs(RES['pen_PSOE_dif'])*100"
+  },
+  {
+   "texto": "puntos. La participación pasa del 81,5 % al 79,3",
+   "cifra": "81,5",
+   "calculo": "abs(RES['pen_part_1'])*100"
+  },
+  {
+   "texto": "participación pasa del 81,5 % al 79,3 %",
+   "cifra": "79,3",
+   "calculo": "abs(RES['ed_part_1'])*100"
+  },
+  {
+   "texto": "sola persona, el PP sacó el 34,3 %, el",
+   "cifra": "34,3",
+   "calculo": "abs(RES['uni_PP_1'])*100"
+  },
+  {
+   "texto": "PP sacó el 34,3 %, el PSOE el 25,7 %, Vox",
+   "cifra": "25,7",
+   "calculo": "abs(RES['uni_PSOE_1'])*100"
+  },
+  {
+   "texto": "%, el PSOE el 25,7 %, Vox el 18,4 %, Frente",
+   "cifra": "18,4",
+   "calculo": "abs(RES['uni_VOX_1'])*100"
+  },
+  {
+   "texto": "%, Frente Amplio y Podemos el 7,3 % y Se",
+   "cifra": "7,3",
+   "calculo": "abs(RES['ed_VOX_dif'])*100"
+  },
+  {
+   "texto": "7,3 % y Se Acabó La Fiesta el 2,0 %. En",
+   "cifra": "2,0",
+   "calculo": "abs(RES['pen_SALF_1'])*100"
+  },
+  {
+   "texto": "20 % con más, el PP sacó el 36,2 %, el",
+   "cifra": "36,2",
+   "calculo": "abs(RES['pen_PP_1'])*100"
+  },
+  {
+   "texto": "PP sacó el 36,2 %, el PSOE el 29,6 %, Vox",
+   "cifra": "29,6",
+   "calculo": "abs(RES['uni_PSOE_5'])*100"
+  },
+  {
+   "texto": "%, el PSOE el 29,6 %, Vox el 14,4 %, Frente",
+   "cifra": "14,4",
+   "calculo": "abs(RES['pen_VOX_5'])*100"
+  },
+  {
+   "texto": "%, Frente Amplio y Podemos el 6,6 % y Se",
+   "cifra": "6,6",
+   "calculo": "abs(RES['uni_FA_PODEMOS_5'])*100"
+  },
+  {
+   "texto": "6,6 % y Se Acabó La Fiesta el 1,1 %. El",
+   "cifra": "1,1",
+   "calculo": "abs(RES['uni_SALF_5'])*100"
+  },
+  {
+   "texto": "de un extremo a otro es Vox: −4,0 puntos",
+   "cifra": "4,0",
+   "calculo": "abs(RES['uni_VOX_dif'])*100"
+  },
+  {
+   "texto": "puntos. La participación pasa del 82,0 % al 78,6",
+   "cifra": "82,0",
+   "calculo": "abs(RES['uni_part_1'])*100"
+  },
+  {
+   "texto": "participación pasa del 82,0 % al 78,6 %",
+   "cifra": "78,6",
+   "calculo": "abs(RES['uni_part_5'])*100"
+  },
+  {
+   "texto": "pasó en el grupo más joven del 34,0 % al 33,2",
+   "cifra": "34,0",
+   "calculo": "abs(RES['pp0_j'])*100"
+  },
+  {
+   "texto": "grupo más joven del 34,0 % al 33,2 % y en",
+   "cifra": "33,2",
+   "calculo": "abs(RES['pp1_j'])*100"
+  },
+  {
+   "texto": "% y en el más envejecido del 41,0 % al 40,4",
+   "cifra": "41,0",
+   "calculo": "abs(RES['pp0_v'])*100"
+  },
+  {
+   "texto": "más envejecido del 41,0 % al 40,4 %. El",
+   "cifra": "40,4",
+   "calculo": "abs(RES['pp_v'])*100"
+  },
+  {
+   "texto": "41,0 % al 40,4 %. El PSOE, del 30,0 % al 27,2",
+   "cifra": "30,0",
+   "calculo": "abs(RES['ps0_j'])*100"
+  },
+  {
+   "texto": "40,4 %. El PSOE, del 30,0 % al 27,2 % entre",
+   "cifra": "27,2",
+   "calculo": "abs(RES['ps1_j'])*100"
+  },
+  {
+   "texto": "27,2 % entre los jóvenes y del 31,5 % al 31,0",
+   "cifra": "31,5",
+   "calculo": "abs(RES['ps0_v'])*100"
+  },
+  {
+   "texto": "los jóvenes y del 31,5 % al 31,0 % entre",
+   "cifra": "31,0",
+   "calculo": "abs(RES['ps_v'])*100"
+  },
+  {
+   "texto": "entre los mayores. Vox, del 17,4 % al 20,9",
+   "cifra": "17,4",
+   "calculo": "abs(RES['vx0_j'])*100"
+  },
+  {
+   "texto": "mayores. Vox, del 17,4 % al 20,9 % y del",
+   "cifra": "20,9",
+   "calculo": "abs(RES['vx_j'])*100"
+  },
+  {
+   "texto": "Vox, del 17,4 % al 20,9 % y del 10,0 % al 12,8",
+   "cifra": "10,0",
+   "calculo": "abs(RES['vx0_v'])*100"
+  },
+  {
+   "texto": "% al 20,9 % y del 10,0 % al 12,8 %",
+   "cifra": "12,8",
+   "calculo": "abs(RES['vx1_v'])*100"
+  },
+  {
+   "texto": "tamaño de su municipio es de −0,15, y con",
+   "cifra": "0,15",
+   "calculo": "abs(RES['r_em'])"
+  },
+  {
+   "texto": "de −0,15, y con la renta, de 0,03. Y son",
+   "cifra": "0,03",
+   "calculo": "abs(RES['r_er'])"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "mayores de 65 años",
+   "motivo": "definición de la variable"
+  },
+  {
+   "texto": "Entre la población mayor de 65 años",
+   "motivo": "cita literal de Luis Miller"
+  },
+  {
+   "texto": "Los mayores de 65",
+   "motivo": "definición de la variable"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "en diez grupos con el mismo censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % del censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % con más",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "la décima parte",
+   "motivo": "definición del grupo o del umbral"
+  }
+ ]
+}

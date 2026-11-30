@@ -1,0 +1,268 @@
+{
+ "pieza": "estudios-ocupacion-voto-29n",
+ "cifras": [
+  {
+   "texto": "universitarios hay, el PP saca el 44,8 % y el",
+   "cifra": "44,8",
+   "calculo": "abs(RES['pp_u'])*100"
+  },
+  {
+   "texto": "saca el 44,8 % y el PSOE el 18,2 %; donde",
+   "cifra": "18,2",
+   "calculo": "abs(RES['ps_u'])*100"
+  },
+  {
+   "texto": "18,2 %; donde menos, el PSOE el 36,7 % y el",
+   "cifra": "36,7",
+   "calculo": "abs(RES['ps_b'])*100"
+  },
+  {
+   "texto": "el PSOE el 36,7 % y el PP el 29,6 %",
+   "cifra": "29,6",
+   "calculo": "abs(RES['pp_b'])*100"
+  },
+  {
+   "texto": "estudios superiores (más del 56,2 % de los",
+   "cifra": "56,2",
+   "calculo": "abs(RES['u_min'])*100"
+  },
+  {
+   "texto": "mayores de 15 años), el PP sacó el 44,8 % del",
+   "cifra": "44,8",
+   "calculo": "abs(RES['pp_u'])*100"
+  },
+  {
+   "texto": "del voto válido, el PSOE el 18,2 %, Vox",
+   "cifra": "18,2",
+   "calculo": "abs(RES['ps_u'])*100"
+  },
+  {
+   "texto": "válido, el PSOE el 18,2 %, Vox el 13,6 % y Frente",
+   "cifra": "13,6",
+   "calculo": "abs(RES['vx_u'])*100"
+  },
+  {
+   "texto": "y Frente Amplio y Podemos el 8,7 %. En",
+   "cifra": "8,7",
+   "calculo": "abs(RES['fa_u'])*100"
+  },
+  {
+   "texto": "universitarios (por debajo del 17,3 %), el",
+   "cifra": "17,3",
+   "calculo": "abs(RES['b_max'])*100"
+  },
+  {
+   "texto": "del 17,3 %), el PSOE sacó el 36,7 %, el",
+   "cifra": "36,7",
+   "calculo": "abs(RES['ps_b'])*100"
+  },
+  {
+   "texto": "PSOE sacó el 36,7 %, el PP el 29,6 %, Vox",
+   "cifra": "29,6",
+   "calculo": "abs(RES['pp_b'])*100"
+  },
+  {
+   "texto": "36,7 %, el PP el 29,6 %, Vox el 20,3 % y Frente",
+   "cifra": "20,3",
+   "calculo": "abs(RES['vx_b'])*100"
+  },
+  {
+   "texto": "y Frente Amplio y Podemos el 3,9 %",
+   "cifra": "3,9",
+   "calculo": "abs(RES['fa_b'])*100"
+  },
+  {
+   "texto": "una sección y su voto es de 0,60 para el",
+   "cifra": "0,60",
+   "calculo": "abs(RES['r_es_pp'])"
+  },
+  {
+   "texto": "voto es de 0,60 para el PP, −0,63 para el",
+   "cifra": "0,63",
+   "calculo": "abs(RES['r_es_ps'])"
+  },
+  {
+   "texto": "el PP, −0,63 para el PSOE, −0,27 para Vox",
+   "cifra": "0,27",
+   "calculo": "abs(RES['r_es_vx'])"
+  },
+  {
+   "texto": "para el PSOE, −0,27 para Vox y 0,08 para Frente",
+   "cifra": "0,08",
+   "calculo": "abs(RES['r_es_fa'])"
+  },
+  {
+   "texto": "(peones, limpieza, reparto, más del 21,8 % de los",
+   "cifra": "21,8",
+   "calculo": "abs(RES['oc_min'])*100"
+  },
+  {
+   "texto": "los ocupados), el PSOE sacó el 37,3 %, el",
+   "cifra": "37,3",
+   "calculo": "abs(RES['ps_oc'])*100"
+  },
+  {
+   "texto": "PSOE sacó el 37,3 %, el PP el 27,5 % y Vox",
+   "cifra": "27,5",
+   "calculo": "abs(RES['pp_oc'])*100"
+  },
+  {
+   "texto": "%, el PP el 27,5 % y Vox el 19,5 %. En",
+   "cifra": "19,5",
+   "calculo": "abs(RES['vx_oc'])*100"
+  },
+  {
+   "texto": "profesionales, el PP sacó el 47,1 %, el",
+   "cifra": "47,1",
+   "calculo": "abs(RES['pp_oa'])*100"
+  },
+  {
+   "texto": "PP sacó el 47,1 %, el PSOE el 17,9 % y Vox",
+   "cifra": "17,9",
+   "calculo": "abs(RES['ps_oa'])*100"
+  },
+  {
+   "texto": "%, el PSOE el 17,9 % y Vox el 13,8 %",
+   "cifra": "13,8",
+   "calculo": "abs(RES['vx_oa'])*100"
+  },
+  {
+   "texto": "negocios propios), el PP sacó el 40,7 % en el",
+   "cifra": "40,7",
+   "calculo": "abs(RES['pp_ca'])*100"
+  },
+  {
+   "texto": "20 % del censo con más y el 26,0 % en el",
+   "cifra": "26,0",
+   "calculo": "abs(RES['pp_ca1'])*100"
+  },
+  {
+   "texto": "por desempleo, el PSOE sacó el 34,1 %, frente",
+   "cifra": "34,1",
+   "calculo": "abs(RES['ps_de'])*100"
+  },
+  {
+   "texto": "PSOE sacó el 34,1 %, frente al 21,6 % donde",
+   "cifra": "21,6",
+   "calculo": "abs(RES['ps_de1'])*100"
+  },
+  {
+   "texto": "Con los salarios, Vox pasa del 15,0 % al 18,1",
+   "cifra": "15,0",
+   "calculo": "abs(RES['vx_sa1'])*100"
+  },
+  {
+   "texto": "salarios, Vox pasa del 15,0 % al 18,1 %",
+   "cifra": "18,1",
+   "calculo": "abs(RES['vx_sa5'])*100"
+  },
+  {
+   "texto": "grupo con más universitarios del 44,0 % al 44,6",
+   "cifra": "44,0",
+   "calculo": "abs(RES['pp0_u'])*100"
+  },
+  {
+   "texto": "universitarios del 44,0 % al 44,6 %, y en",
+   "cifra": "44,6",
+   "calculo": "abs(RES['pp1_u'])*100"
+  },
+  {
+   "texto": "44,6 %, y en el de menos, del 31,2 % al 29,4",
+   "cifra": "31,2",
+   "calculo": "abs(RES['pp0_b'])*100"
+  },
+  {
+   "texto": "en el de menos, del 31,2 % al 29,4 %. El",
+   "cifra": "29,4",
+   "calculo": "abs(RES['pp1_b'])*100"
+  },
+  {
+   "texto": "31,2 % al 29,4 %. El PSOE, del 20,8 % al 18,3",
+   "cifra": "20,8",
+   "calculo": "abs(RES['ps0_u'])*100"
+  },
+  {
+   "texto": "29,4 %. El PSOE, del 20,8 % al 18,3 % y del",
+   "cifra": "18,3",
+   "calculo": "abs(RES['ps1_u'])*100"
+  },
+  {
+   "texto": "PSOE, del 20,8 % al 18,3 % y del 40,2 % al 36,9",
+   "cifra": "40,2",
+   "calculo": "abs(RES['ps0_b'])*100"
+  },
+  {
+   "texto": "% al 18,3 % y del 40,2 % al 36,9 %. Vox",
+   "cifra": "36,9",
+   "calculo": "abs(RES['ps1_b'])*100"
+  },
+  {
+   "texto": "del 40,2 % al 36,9 %. Vox, del 12,0 % al 13,2",
+   "cifra": "12,0",
+   "calculo": "abs(RES['vx0_u'])*100"
+  },
+  {
+   "texto": "al 36,9 %. Vox, del 12,0 % al 13,2 % y del",
+   "cifra": "13,2",
+   "calculo": "abs(RES['vx1_u'])*100"
+  },
+  {
+   "texto": "Vox, del 12,0 % al 13,2 % y del 15,5 % al 20,2",
+   "cifra": "15,5",
+   "calculo": "abs(RES['vx0_b'])*100"
+  },
+  {
+   "texto": "% al 13,2 % y del 15,5 % al 20,2 %",
+   "cifra": "20,2",
+   "calculo": "abs(RES['vx1_b'])*100"
+  },
+  {
+   "texto": "universitarios y renta por sección es de 0,86. Son datos",
+   "cifra": "0,86",
+   "calculo": "abs(RES['r_er'])"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "de los mayores de 15 años",
+   "motivo": "definición de la variable"
+  },
+  {
+   "texto": "mayores de 15 años con estudios superiores",
+   "motivo": "definición de la variable"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "en diez grupos con el mismo censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % del censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % con menos",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "la décima parte",
+   "motivo": "definición del grupo o del umbral"
+  }
+ ]
+}

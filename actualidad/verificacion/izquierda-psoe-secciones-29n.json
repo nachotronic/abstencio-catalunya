@@ -1,0 +1,212 @@
+{
+ "pieza": "izquierda-psoe-secciones-29n",
+ "cifras": [
+  {
+   "texto": "Amplio y Podemos sacaron el 7,1 % donde",
+   "cifra": "7,1",
+   "calculo": "abs(RES['f1'])*100"
+  },
+  {
+   "texto": "donde Sumar había sacado el 12,3 %: la",
+   "cifra": "12,3",
+   "calculo": "abs(RES['f0'])*100"
+  },
+  {
+   "texto": "la izquierda del PSOE baja en 31.389 de 33.643",
+   "cifra": "31.389",
+   "calculo": "RES['n_dir']"
+  },
+  {
+   "texto": "izquierda del PSOE baja en 31.389 de 33.643 secciones",
+   "cifra": "33.643",
+   "calculo": "RES['n_k']"
+  },
+  {
+   "texto": "territoriales, y Podemos. En las 33.643 secciones",
+   "cifra": "33.643",
+   "calculo": "RES['n_k']"
+  },
+  {
+   "texto": "Amplio y Podemos sumaron el 7,1 % del",
+   "cifra": "7,1",
+   "calculo": "abs(RES['f1'])*100"
+  },
+  {
+   "texto": "% del voto válido, frente al 12,3 % de Sumar",
+   "cifra": "12,3",
+   "calculo": "abs(RES['f0'])*100"
+  },
+  {
+   "texto": "12,3 % de Sumar. Subieron en 2.159 secciones",
+   "cifra": "2.159",
+   "calculo": "RES['sube']"
+  },
+  {
+   "texto": "2.159 secciones y bajaron en 31.389",
+   "cifra": "31.389",
+   "calculo": "RES['n_dir']"
+  },
+  {
+   "texto": "separado, Frente Amplio sacó el 6,7 % en el",
+   "cifra": "6,7",
+   "calculo": "abs(RES['fa'])*100"
+  },
+  {
+   "texto": "las secciones y Podemos, el 0,3 %. Podemos",
+   "cifra": "0,3",
+   "calculo": "abs(RES['po'])*100"
+  },
+  {
+   "texto": "Podemos superó a Frente Amplio en 450 de las",
+   "cifra": "450",
+   "calculo": "RES['po_gana']"
+  },
+  {
+   "texto": "Frente Amplio en 450 de las 36.027 secciones",
+   "cifra": "36.027",
+   "calculo": "RES['n_sec']"
+  },
+  {
+   "texto": "más bajó fueron Pontevedra (−10,8 puntos",
+   "cifra": "10,8",
+   "calculo": "abs(RES['pv_Pontevedra'])*100"
+  },
+  {
+   "texto": "Pontevedra (−10,8 puntos), Cádiz (−10,7 puntos",
+   "cifra": "10,7",
+   "calculo": "abs(RES['pv_Cádiz'])*100"
+  },
+  {
+   "texto": "Cádiz (−10,7 puntos), Sevilla (−10,5 puntos",
+   "cifra": "10,5",
+   "calculo": "abs(RES['pv_Sevilla'])*100"
+  },
+  {
+   "texto": "Sevilla (−10,5 puntos), A Coruña (−10,3 puntos",
+   "cifra": "10,3",
+   "calculo": "abs(RES['pv_A Coruña'])*100"
+  },
+  {
+   "texto": "Coruña (−10,3 puntos) y Córdoba (−10,0 puntos",
+   "cifra": "10,0",
+   "calculo": "abs(RES['pv_Córdoba'])*100"
+  },
+  {
+   "texto": "censo con menos renta, pasó del 10,9 % al 4,8",
+   "cifra": "10,9",
+   "calculo": "abs(RES['r0_1'])*100"
+  },
+  {
+   "texto": "menos renta, pasó del 10,9 % al 4,8 %; en",
+   "cifra": "4,8",
+   "calculo": "abs(RES['r1_1'])*100"
+  },
+  {
+   "texto": "4,8 %; en el 20 % con más, del 12,3 % al 8,4",
+   "cifra": "12,3",
+   "calculo": "abs(RES['f0'])*100"
+  },
+  {
+   "texto": "20 % con más, del 12,3 % al 8,4 %. Con",
+   "cifra": "8,4",
+   "calculo": "abs(RES['r1_5'])*100"
+  },
+  {
+   "texto": "8,4 %. Con los estudios: del 9,9 % al 4,6",
+   "cifra": "9,9",
+   "calculo": "abs(RES['e0_1'])*100"
+  },
+  {
+   "texto": "Con los estudios: del 9,9 % al 4,6 % donde",
+   "cifra": "4,6",
+   "calculo": "abs(RES['e1_1'])*100"
+  },
+  {
+   "texto": "menos universitarios hay y del 12,8 % al 8,6",
+   "cifra": "12,8",
+   "calculo": "abs(RES['e0_5'])*100"
+  },
+  {
+   "texto": "universitarios hay y del 12,8 % al 8,6 % donde",
+   "cifra": "8,6",
+   "calculo": "abs(RES['e1_5'])*100"
+  },
+  {
+   "texto": "Por tamaño de municipio: del 9,8 % al 4,9",
+   "cifra": "9,8",
+   "calculo": "abs(RES['m0_1'])*100"
+  },
+  {
+   "texto": "tamaño de municipio: del 9,8 % al 4,9 % en los",
+   "cifra": "4,9",
+   "calculo": "abs(RES['m1_1'])*100"
+  },
+  {
+   "texto": "% en los más pequeños y del 15,4 % al 11,7",
+   "cifra": "15,4",
+   "calculo": "abs(RES['m0_5'])*100"
+  },
+  {
+   "texto": "más pequeños y del 15,4 % al 11,7 % en las",
+   "cifra": "11,7",
+   "calculo": "abs(RES['m1_5'])*100"
+  },
+  {
+   "texto": "capital y de los autónomos (0,30) y el",
+   "cifra": "0,30",
+   "calculo": "abs(RES['rkd0'])"
+  },
+  {
+   "texto": "de los salarios en la renta (−0,28",
+   "cifra": "0,28",
+   "calculo": "abs(RES['rkd1'])"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "menos del 15 %",
+   "motivo": "criterio de comparación"
+  },
+  {
+   "texto": "Las doce provincias",
+   "motivo": "número de filas"
+  },
+  {
+   "texto": "al menos 100 secciones comparables",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "el 20 % del censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % con más",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "al menos 100 secciones",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "Las ocho características",
+   "motivo": "definición del grupo o del umbral"
+  }
+ ]
+}

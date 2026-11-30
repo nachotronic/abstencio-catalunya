@@ -1,0 +1,84 @@
+<title>Edad y voto por sección censal en el 29N</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+/* Layout: una columna de lectura de ~65ch; los gráficos se abren algo más anchos */
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8;
+  --comuns:#a2275f; --muni:#1b8fa8; --other:#d9d4d6; --tipbg:#1d1a1c; --tipfg:#fbfaf8;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+ul{padding-left:1.2rem;margin:0 0 1rem} li{margin-bottom:.35rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{position:relative;margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.maps h3{font-family:var(--ui);font-size:1rem;margin:0 0 .3rem;font-weight:600}
+.maps h3 b{color:var(--comuns)}
+.tip{position:absolute;pointer-events:none;background:var(--tipbg);color:var(--tipfg);font-family:var(--ui);font-size:.9rem;line-height:1.3;padding:.35rem .55rem;border-radius:4px;white-space:nowrap;z-index:5;transform:translate(-50%,-115%)}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--comuns)} a:focus-visible,summary:focus-visible{outline:2px solid var(--comuns);outline-offset:2px}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}.maps{gap:8px}}
+</style>
+
+<style>blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}.disp{--ink:var(--fg);--line:var(--grid);--surface:var(--bg);--sans:var(--ui);--mono:var(--ui)}.disp .d-tit{font-size:1.1rem}.caja{border-left:3px solid var(--rule);background:color-mix(in srgb,var(--fg) 4%,transparent);padding:.8em 1em;margin:1.4em 0;border-radius:0 4px 4px 0}.caja p{margin:0}</style>
+
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>En los barrios más jóvenes, Vox saca 8,0 puntos más que en los más envejecidos; el PP, 6,0 puntos más en los mayores</h1>
+<p class="dek">El voto del 29N en las 36.027 secciones censales, ordenadas por la edad media de sus vecinos. Los barrios más jóvenes votan menos. Y el peso de los jubilados, de las pensiones y de los hogares de una sola persona.</p>
+<div class="byline">Nacho G. del Álamo · 30 de noviembre de 2026</div>
+<div style="margin-top:1.4rem"></div>
+<p data-tipo="dato">En la décima parte del censo que vive en las secciones más jóvenes, con una edad media de menos de 39,1 años, el PP sacó el 34,4 %, el PSOE el 26,0 %, Vox el 20,9 % y Frente Amplio y Podemos el 7,0 %. En la décima parte más envejecida, con más de 49,7 años de media, el PP llegó al 40,4 %, el PSOE al 31,0 %, Vox al 12,9 % y Frente Amplio y Podemos al 5,0 %.</p>
+<p data-tipo="dato">De las 2.857 secciones del grupo más joven, el PP ganó en 1.714. De las 6.232 del más envejecido, el PP ganó en 4.231.</p>
+<figure><figcaption><span class="t">Voto en el 29N por edad media de la sección</span><span class="s">Secciones ordenadas por la edad media de sus residentes, en diez grupos con el mismo censo. % sobre voto válido.</span></figcaption><div class="tbl"><table><thead><tr><th>Grupo</th><th class="n">Edad media</th><th class="n">PP</th><th class="n">PSOE</th><th class="n">Vox</th><th class="n">Frente Amplio y Podemos</th><th class="n">Participación</th></tr></thead><tbody><tr><td>1 (más jóvenes)</td><td class="n">28,5–39,1</td><td class="n">34,4 %</td><td class="n">26,0 %</td><td class="n">20,9 %</td><td class="n">7,0 %</td><td class="n">80,6 %</td></tr><tr><td>2</td><td class="n">39,1–41,0</td><td class="n">31,2 %</td><td class="n">28,2 %</td><td class="n">19,7 %</td><td class="n">7,0 %</td><td class="n">78,0 %</td></tr><tr><td>3</td><td class="n">41,0–42,3</td><td class="n">30,0 %</td><td class="n">28,6 %</td><td class="n">18,0 %</td><td class="n">7,7 %</td><td class="n">78,2 %</td></tr><tr><td>4</td><td class="n">42,3–43,3</td><td class="n">30,0 %</td><td class="n">28,4 %</td><td class="n">16,7 %</td><td class="n">8,0 %</td><td class="n">78,6 %</td></tr><tr><td>5</td><td class="n">43,3–44,2</td><td class="n">30,3 %</td><td class="n">28,6 %</td><td class="n">15,9 %</td><td class="n">7,9 %</td><td class="n">79,2 %</td></tr><tr><td>6</td><td class="n">44,2–45,2</td><td class="n">30,8 %</td><td class="n">29,2 %</td><td class="n">15,2 %</td><td class="n">7,8 %</td><td class="n">79,3 %</td></tr><tr><td>7</td><td class="n">45,2–46,3</td><td class="n">32,4 %</td><td class="n">29,2 %</td><td class="n">14,6 %</td><td class="n">7,4 %</td><td class="n">79,9 %</td></tr><tr><td>8</td><td class="n">46,3–47,6</td><td class="n">33,5 %</td><td class="n">29,9 %</td><td class="n">13,7 %</td><td class="n">6,8 %</td><td class="n">80,1 %</td></tr><tr><td>9</td><td class="n">47,6–49,7</td><td class="n">36,1 %</td><td class="n">30,1 %</td><td class="n">13,2 %</td><td class="n">6,1 %</td><td class="n">80,7 %</td></tr><tr><td>10 (más mayores)</td><td class="n">49,7–73,1</td><td class="n">40,4 %</td><td class="n">31,0 %</td><td class="n">12,9 %</td><td class="n">5,0 %</td><td class="n">80,6 %</td></tr></tbody></table></div><p class="src">Fuente: Ministerio del Interior (sin voto exterior) e INE, Atlas de Distribución de Renta (indicadores demográficos). Cálculo de mapaelectoral.es.</p></figure>
+<figure class="disp" data-src="../datos-secciones-29n/edad-voto-secciones__VOX__edad_media.json"></figure>
+<h2>Las correlaciones</h2>
+<p data-tipo="dato">Dentro de cada provincia, la correlación entre la edad media de la sección y el voto es de 0,20 para el PP, 0,02 para el PSOE, −0,37 para Vox y 0,01 para Frente Amplio y Podemos. Con la participación, de 0,09: los barrios más envejecidos votan algo más.</p>
+<figure class="disp" data-src="../datos-secciones-29n/edad-voto-secciones__PP__edad_media.json"></figure>
+<h2>Los mayores de 65</h2>
+<p data-tipo="dato">En el 20 % del censo que vive en las secciones con menos mayores de 65 años, el PP sacó el 33,1 %, el PSOE el 26,8 %, Vox el 19,8 %, Frente Amplio y Podemos el 7,6 % y Se Acabó La Fiesta el 2,2 %. En el 20 % con más, el PP sacó el 38,4 %, el PSOE el 29,9 %, Vox el 13,0 %, Frente Amplio y Podemos el 5,6 % y Se Acabó La Fiesta el 1,0 %. El que más cambia de un extremo a otro es Vox: −6,8 puntos. La participación pasa del 79,9 % al 80,9 %.</p>
+<blockquote class="cita"><p>Entre la población mayor de 65 años el voto está completamente dividido entre el PSOE y el PP</p><footer>Luis Miller, sociólogo del CSIC, en <a href="https://www.articulo14.es/economia/el-voto-del-miedo-los-ingresos-de-casi-la-mitad-del-censo-depende-del-gobierno-20261013.html">Artículo 14</a> (13 de octubre de 2026)</footer></blockquote>
+<h2>Donde la renta es la pensión</h2>
+<p data-tipo="dato">En el 20 % del censo que vive en las secciones con menos peso de las pensiones en la renta, el PP sacó el 36,2 %, el PSOE el 23,5 %, Vox el 19,1 %, Frente Amplio y Podemos el 8,4 % y Se Acabó La Fiesta el 2,0 %. En el 20 % con más, el PP sacó el 37,2 %, el PSOE el 33,0 %, Vox el 14,4 %, Frente Amplio y Podemos el 5,5 % y Se Acabó La Fiesta el 1,3 %. El que más cambia de un extremo a otro es el PSOE: +9,5 puntos. La participación pasa del 81,5 % al 79,3 %.</p>
+<figure class="disp" data-src="../datos-secciones-29n/edad-voto-secciones__PSOE__ing_pensiones.json"></figure>
+<p data-tipo="contexto">José Ignacio Conde-Ruiz y Vincenzo Galasso lo explicaban en un informe para <a href="https://documentos.fedea.net/pubs/fpp/2023/06/FPP2023-03.pdf">Fedea</a>: «El envejecimiento de la población no hace más que aumentar esta edad mediana, haciendo que la opción política sobre políticas redistributivas esté cada vez más diseñada para satisfacer a los ancianos, alejándose cada vez más de las preferencias de los jóvenes».</p>
+<h2>Los que viven solos</h2>
+<p data-tipo="dato">En el 20 % del censo que vive en las secciones con menos hogares de una sola persona, el PP sacó el 34,3 %, el PSOE el 25,7 %, Vox el 18,4 %, Frente Amplio y Podemos el 7,3 % y Se Acabó La Fiesta el 2,0 %. En el 20 % con más, el PP sacó el 36,2 %, el PSOE el 29,6 %, Vox el 14,4 %, Frente Amplio y Podemos el 6,6 % y Se Acabó La Fiesta el 1,1 %. El que más cambia de un extremo a otro es Vox: −4,0 puntos. La participación pasa del 82,0 % al 78,6 %.</p>
+<h2>Qué cambió desde el 23J</h2>
+<p data-tipo="dato">En las secciones comparables, el PP pasó en el grupo más joven del 34,0 % al 33,2 % y en el más envejecido del 41,0 % al 40,4 %. El PSOE, del 30,0 % al 27,2 % entre los jóvenes y del 31,5 % al 31,0 % entre los mayores. Vox, del 17,4 % al 20,9 % y del 10,0 % al 12,8 %.</p>
+<figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__ganador.json"></figure>
+<h2>Lo que no dicen los datos</h2>
+<p data-tipo="contexto">La edad media de una sección no es la de sus votantes: incluye a los menores, que no votan, y a los extranjeros que no tienen derecho a voto en unas generales. La edad apenas va unida a otras dos variables que pesan en el voto: la correlación entre la edad media de la sección y el tamaño de su municipio es de −0,15, y con la renta, de 0,03. Y son datos por sección, no por persona: no dicen cómo vota cada joven ni cada jubilado.</p>
+<p data-tipo="contexto">Con los datos de 2023 contamos <a href="../voto-jubilados-secciones-29n/">cómo votan los barrios de jubilados</a> y <a href="../quien-vota-barrios-renta-edad-inmigracion/">quién vota en España según la renta, la edad y la inmigración</a>.</p>
+
+<div class="foot">Datos: Ministerio del Interior, voto por sección censal de las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 (sin voto exterior); INE, Atlas de Distribución de Renta de los Hogares (edad media, población de 65 años o más, hogares unipersonales, fuentes de ingresos). Cálculo de mapaelectoral.es. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.</div>
+
+</main>
+
+<script>const RES = {"ed_PP_1":0.3281476453002984,"ed_PSOE_1":0.27074591315512797,"ed_VOX_1":0.2031692058627553,"ed_FA_PODEMOS_1":0.06992421417564934,"ed_SALF_1":0.022329943523851172,"ed_PP_5":0.3826008843693417,"ed_PSOE_5":0.30530491467932114,"ed_VOX_5":0.13048861898538103,"ed_FA_PODEMOS_5":0.055350638515790196,"ed_SALF_5":0.00953904745290093,"ed_VOX_dif":-0.07268058687737428,"ed_part_1":0.7925726855863789,"ed_part_5":0.8064200191671683,"m65_PP_1":0.33065589231324766,"m65_PSOE_1":0.26751076415043284,"m65_VOX_1":0.19837461993876435,"m65_FA_PODEMOS_1":0.07550901810896966,"m65_SALF_1":0.02215822436100472,"m65_PP_5":0.38449035252352237,"m65_PSOE_5":0.29941120234446894,"m65_VOX_5":0.13045102962067934,"m65_FA_PODEMOS_5":0.0562133665774772,"m65_SALF_5":0.009583619550766082,"m65_VOX_dif":-0.06792359031808501,"m65_part_1":0.7990804050551339,"m65_part_5":0.8091793343949099,"pen_PP_1":0.36197580549356756,"pen_PSOE_1":0.23491864190558695,"pen_VOX_1":0.19087122520556557,"pen_FA_PODEMOS_1":0.08442069710444504,"pen_SALF_1":0.020126327563424223,"pen_PP_5":0.37216107018996797,"pen_PSOE_5":0.3296977377086048,"pen_VOX_5":0.1438316391559431,"pen_FA_PODEMOS_5":0.05546438366304325,"pen_SALF_5":0.012595345154308612,"pen_PSOE_dif":0.09477909580301783,"pen_part_1":0.8148724309931491,"pen_part_5":0.7925936309830349,"uni_PP_1":0.3433332192326696,"uni_PSOE_1":0.2572364888390534,"uni_VOX_1":0.18366455372982968,"uni_FA_PODEMOS_1":0.07332316108627981,"uni_SALF_1":0.020443554228760766,"uni_PP_5":0.36229601185501326,"uni_PSOE_5":0.29561697666481923,"uni_VOX_5":0.14398351039993704,"uni_FA_PODEMOS_5":0.0660210249258836,"uni_SALF_5":0.011455983968083434,"uni_VOX_dif":-0.03968104332989264,"uni_part_1":0.8198084691919604,"uni_part_5":0.7855608334717664,"tj_dif":0.08040937027428152,"tv_dif":0.059714458013162774,"n_sec":36027.0,"ej_max":39.1,"pp_j":0.3441356965724306,"ps_j":0.2598120205103085,"vx_j":0.2091425780335877,"fa_j":0.06996392643399552,"ev_min":49.7,"pp_v":0.40385015458559337,"ps_v":0.3095020770404049,"vx_v":0.1287332077593062,"fa_v":0.04985636194607122,"tj":2857.0,"nj":1714.0,"tv":6232.0,"nv":4231.0,"r_pp":0.1984162839335841,"r_ps":0.0238368160790016,"r_vx":-0.3710267543646779,"r_fa":0.0086908106634736,"r_pa":0.0870566493241115,"pp0_j":0.3399706005919357,"pp1_j":0.3321348599899576,"pp0_v":0.40955697243786476,"pp1_v":0.40399097909362225,"ps0_j":0.3001004730409872,"ps1_j":0.2721583581257291,"ps0_v":0.31520200041583274,"ps1_v":0.30952029404137504,"vx0_j":0.17421209825653775,"vx1_j":0.20925233941267932,"vx0_v":0.10042203710336732,"vx1_v":0.12844795544293863,"r_em":-0.15032988409306233,"r_er":0.02875628715264741};;["../datos-secciones-29n/dispersion.js", "../datos-secciones-29n/mapa-secciones.js"].forEach(u=>{const s=document.createElement("script");s.src=u;s.defer=true;document.head.appendChild(s)});</script>
