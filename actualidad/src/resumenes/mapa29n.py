@@ -86,7 +86,7 @@ const carga=()=>G?Promise.resolve():Promise.all([fetch(BASE+'geo.json').then(r=>
 const iF=k=>U.fams.indexOf(k);
 function pop(c,extra){const m=U.mun[c];if(!m)return'';let h=`<b>${m[0]}</b> <span class="s">· ${m[1]}</span><br>`;
  h+=`Participación: ${m[3]!=null?fmt(m[3])+' %':'–'}${m[3]!=null&&m[4]!=null?` <span class="s">(${sg(m[3]-m[4])} desde 2023)</span>`:''}`;
- h+='<table>'+m[5].slice(0,6).map(([i,v,a,b])=>`<tr><td><i style="background:${U.colores[i]}"></i>${U.nombres[i]}</td><td class="n">${fmn(v)}</td><td class="n">${fmt(a)} %</td><td class="n s">${b==null?'':sg(a-b)}</td></tr>`).join('')+'</table>';
+ h+='<table>'+m[5].slice(0,6).map(([i,v,a,b])=>`<tr><td><i style="background:${U.colores[i]}"></i>${/^(08|17|25|43)/.test(c)&&U.fams[i]==='PSOE'?'PSC':U.nombres[i]}</td><td class="n">${fmn(v)}</td><td class="n">${fmt(a)} %</td><td class="n s">${b==null?'':sg(a-b)}</td></tr>`).join('')+'</table>';
  if(extra)h+=`<div class="s" style="margin-top:.25rem">${extra}</div>`;return h}
 function color(c,o){const m=U.mun[c];if(!m||!m[5].length)return'var(--grid)';const md=o.modo;
  if(md==='ganador'||md==='cambio'||md==='lista'){if(md==='lista'&&!(o.cods||[]).includes(c))return'var(--grid)';
