@@ -5752,7 +5752,7 @@ _PART_LIM = ('Los avances solo cuentan a quienes han votado en la mesa hasta esa
              'de solicitudes aceptadas. En Canarias, el primer avance es a las 13.00, hora de las islas. Comparar el voto de 2023 de los sitios donde la participación '
              'sube o baja es una relación entre territorios, no una previsión del resultado. En municipios y secciones pequeños, unos pocos votantes mueven mucho el porcentaje.')
 PIEZAS += [dict(
-    slug='participacion-elecciones-generales-2026', fecha=_PART_FECHA, actualizado=_PART_ACT,
+    slug='participacion-elecciones-generales-2026', fecha=_PART_FECHA, actualizado='2026-11-30 10:30',
     titulo='Participación en las elecciones generales 2026: a las 14.00 y a las 18.00, municipio a municipio', serie='29n', figura=0,
     descripcion='Busca cuánto ha votado tu municipio en los avances de Interior y compáralo con la misma hora de 2023. En las generales desde 2008, el avance de las 14.00 anticipó en 6 de 7 si la participación final subía o bajaba.',
     compara='La participación a las 14.00 y a las 18.00 del 29N, en España y en cada municipio (buscador con los datos de Interior en directo), frente a la misma hora de las ocho generales de 2004 a 2023; si el avance anticipó el cambio de la participación final; provincia a provincia, y lo que votaron en 2023 los municipios donde más sube y más baja.',
