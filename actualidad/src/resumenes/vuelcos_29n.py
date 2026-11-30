@@ -11,6 +11,7 @@ import json
 
 import numpy as np
 import pandas as pd
+from pathlib import Path
 
 import mapa29n
 import resultados_29n as R
@@ -100,6 +101,12 @@ VOX_PR = prov_tab('VOX').dropna(subset=['d']).sort_values('d', ascending=False)
 N_PR_VOX = len(VOX_PR)
 VOX_SUBE_PR = int((VOX_PR.d > 0).sum())
 
+# ---------------------------------------------------------------- barrio a barrio (secciones censales comparables; cálculo del hilo de secciones, /mnt/project-files/cruces-29n)
+SEC = pd.read_csv(Path(__file__).resolve().parent / 'datos' / 'suben_bajan_secciones_29n.csv').set_index('familia')
+SECF = {k: {c: int(SEC.at[k, c]) for c in SEC.columns} for k in ('PP', 'PSOE', 'VOX', 'IZQ', 'ERC', 'JUNTS', 'PNV', 'BILDU', 'BNG', 'CC', 'part')}
+SEC_N = SECF['PP']['secciones']
+NOMSEC = {'IZQ': 'Frente Amplio y Podemos (Sumar en 2023)', 'part': 'Participación'}
+
 # ---------------------------------------------------------------- gráficos
 D = {'M29': {'vox': {'modo': 'dif:VOX', 'tramos': [1, 3, 5, 8], 'etiqueta': 'Cambio del voto a Vox desde 2023, municipio a municipio'},
              'pp': {'modo': 'dif:PP', 'tramos': [1, 3, 5, 8], 'etiqueta': 'Cambio del voto al PP desde 2023'},
@@ -131,6 +138,14 @@ def sb_svg():
     return ''.join(s)
 
 
+g_sec = figura(f'Vox sube en {n(SECF["VOX"]["suben_pt"])} secciones censales y el espacio de Sumar baja en {n(SECF["IZQ"]["bajan_pt"])}',
+               'Secciones censales donde cada partido sube y baja en porcentaje del voto válido entre 2023 y el 29N',
+               barras([({'IZQ': 'FA + Podemos'}.get(k, nomp(k)), SECF[k]['suben_pt'], R.col('FA' if k == 'IZQ' else k), f'{n(SECF[k]["suben_pt"])} suben · {n(SECF[k]["bajan_pt"])} bajan')
+                       for k in ('VOX', 'PP', 'PSOE', 'IZQ')], SEC_N * 2.1, 'Secciones donde sube cada partido', W=440, ml=110),
+               'Fuente: Ministerio del Interior, resultados por mesa de 2023 y del 29N, agregados por sección. Secciones con el mismo código los dos años, al menos 200 electores y censo dentro de ±15 %; fuera, las pocas con errores aparentes en las actas. Sin Santa Cruz de Tenerife para Vox (sin lista en 2023) ni Teruel, Ceuta y Melilla para el espacio de Sumar (sin lista del Frente Amplio). Cálculo propio.',
+               tabla=(['Partido', 'Secciones comparables', 'Sube', 'Baja', 'Sube en votos', 'Baja en votos'],
+                      [[NOMSEC.get(k, nomp(k)), n(SECF[k]['secciones']), n(SECF[k]['suben_pt']), n(SECF[k]['bajan_pt']), n(SECF[k]['suben_votos']), n(SECF[k]['bajan_votos'])]
+                       for k in ('VOX', 'PP', 'PSOE', 'IZQ', 'ERC', 'JUNTS', 'PNV', 'BILDU', 'BNG', 'CC', 'part')]))
 g_sb = figura(f'Vox sube en {n(SB["VOX"]["sube"])} municipios; el espacio de Sumar baja en {n(SB["SUMAR"]["baja"])}',
               'Municipios donde cada partido sube y baja en porcentaje del voto válido entre 2023 y el 29N',
               sb_svg(), 'Fuente: Ministerio del Interior. Solo los municipios donde el partido se presentó en alguna de las dos elecciones. * Sumar en 2023; Frente Amplio y Podemos el 29N. Cálculo propio.',
@@ -199,6 +214,9 @@ cuerpo = f'''
 <p data-tipo="dato">Con tanta participación, la cuenta en votos y en porcentaje no coincide: el PP sube en votos en {n(SB["PP"]["sube_v"])} municipios, pero en porcentaje solo en {n(SB["PP"]["sube"])}; el PSOE, en {n(SB["PSOE"]["sube_v"])} y {n(SB["PSOE"]["sube"])}. Cuando votan muchos más, un partido puede ganar votos y perder peso a la vez.</p>
 {g_esp}
 {g_sb}
+<h2>Barrio a barrio</h2>
+<p data-tipo="dato">Bajando a las secciones censales, los barrios en que el INE divide cada municipio, el patrón se repite. De las {n(SEC_N)} secciones que se pueden comparar con 2023 (las que conservan el mismo código, tienen al menos 200 electores y un censo parecido), Vox sube en <strong>{n(SECF["VOX"]["suben_pt"])}</strong> de {n(SECF["VOX"]["secciones"])}, sin Santa Cruz de Tenerife, y baja en {n(SECF["VOX"]["bajan_pt"])}. El espacio de Sumar baja en <strong>{n(SECF["IZQ"]["bajan_pt"])}</strong> de {n(SECF["IZQ"]["secciones"])}, sin Teruel, Ceuta ni Melilla. El PSOE baja en {n(SECF["PSOE"]["bajan_pt"])} y sube en {n(SECF["PSOE"]["suben_pt"])}, y el PP queda casi a la par: sube en {n(SECF["PP"]["suben_pt"])} y baja en {n(SECF["PP"]["bajan_pt"])}, aunque gana votos en {n(SECF["PP"]["suben_votos"])}. La participación sube en {n(SECF["part"]["suben_pt"])} secciones y baja solo en {n(SECF["part"]["bajan_pt"])}.</p>
+{g_sec}
 <h2>El mapa de Vox</h2>
 <p data-tipo="dato">Vox crece en {VOX_SUBE_PR} de las {N_PR_VOX} provincias donde se presentó en 2023 y el 29N; en Santa Cruz de Tenerife no tuvo lista en 2023, y sus {N_SIN_VOX} municipios quedan fuera de estas cuentas. Donde más, en {ord_([f"{f['n']} ({sg(f['d'])})" for _, f in VOX_PR.head(4).iterrows()])}; donde menos, en {ord_([f"{f['n']} ({sg(f['d'])})" for _, f in VOX_PR.tail(3).iterrows()])}. Entre los municipios de más de 1.000 electores, su mayor subida es la de {INFO.at[TOP["VOX"][0].index[0], "n"]} ({INFO.at[TOP["VOX"][0].index[0], "prov"]}), {sg(TOP["VOX"][0].iloc[0])} puntos.</p>
 {g_mvox}
@@ -217,7 +235,7 @@ cuerpo = f'''
 {g_quietos}
 {g_movidos}
 <p data-tipo="contexto">Que el voto se mueva tanto era previsible para algunos académicos. Tras las generales de 2023, los politólogos Sebastian Contin Trillo-Figueroa y James F. Downes anticipaban en el blog de la ECPR que aquellas elecciones llevarían probablemente a «further volatility and fragmentation on the left and right of the political spectrum» (más volatilidad y fragmentación a la izquierda y a la derecha; <a href="{CONTIN}">The Loop</a>, 28-7-2023, traducción propia). La división del espacio de Sumar y la entrada de Se Acabó la Fiesta ({p(ESP_SALF)} %) apuntan en esa dirección.</p>
-<p data-tipo="contexto">Estos cambios son entre territorios: que un partido suba en un municipio no dice qué votantes cambiaron de papeleta. En cuántos barrios sube o baja cada partido está en las piezas por secciones censales, y los municipios que cambiaron de ganador, en {L("cambios-ganador-municipios-elecciones-generales-29n", "la pieza de los cambios de ganador")}.</p>
+<p data-tipo="contexto">Estos cambios son entre territorios: que un partido suba en un municipio no dice qué votantes cambiaron de papeleta. Lo mismo vale para las secciones: que un partido suba en un barrio no quiere decir que los mismos vecinos cambiaran de voto. Los municipios que cambiaron de ganador están en {L("cambios-ganador-municipios-elecciones-generales-29n", "la pieza de los cambios de ganador")}.</p>
 '''
 preguntas = [
     ('¿En cuántos municipios subió Vox el 29N?', f'En {n(SB["VOX"]["sube"])} de {n(SB["VOX"]["total"])}, en porcentaje del voto válido. Pasó del {p(ESP23["VOX"])} % al {p(ESP26["VOX"])} % en España, sin el voto exterior.'),
