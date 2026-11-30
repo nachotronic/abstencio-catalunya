@@ -59,7 +59,7 @@ PARLAMENT = ('https://analisi.transparenciacatalunya.cat/d/ntc4-rnwr',
              'Generalitat de Catalunya, Transparència Catalunya: resultados de las elecciones al Parlament por sección censal (votos por candidatura, ntc4-rnwr, y participación, irrv-2mfc)')
 
 # Series: agrupan las piezas en el índice, en la portada y en «Sigue leyendo»
-SERIES = {'29n': 'Camino al 29N', 'vivienda': 'Vivienda y voto'}
+SERIES = {'29n': 'Elecciones del 29N', 'vivienda': 'Vivienda y voto'}
 # Ilustración de cada serie: cabecera de las piezas que no tienen una propia y del bloque de la serie en el índice
 SERIES_FOTO = {'vivienda': dict(src='img/actualidad/fotos/serie-vivienda.jpg', ancho=1280, alto=720, ia=True,
                                 pie='Una urna llena de edificios y unas llaves: la serie «Vivienda y voto».')}
