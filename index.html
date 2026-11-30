@@ -217,7 +217,7 @@ header h1{font-size:clamp(22px,2.4vw,32px);margin:2px 0 0}
   /* controles compactos: sin rótulos visibles (los selectores ya dicen qué muestran), dos por fila */
   #mapa .controls{gap:6px 8px;font-size:0;padding:6px 0}
   #mapa .controls label{flex:1 1 40%;gap:0}
-  #mapa .controls label.q{flex:1 1 50%}
+  #mapa .controls label.q{flex:1 1 100%}
   #mapa .controls select,#mapa .controls input{font-size:14px;padding:5px 6px}
   #mapa .controls button{font-size:13px;padding:6px 8px}
   /* el mapa a todo el ancho de la pantalla y la leyenda debajo, para que España ocupe todo el ancho */
@@ -242,16 +242,11 @@ header h1{font-size:clamp(22px,2.4vw,32px);margin:2px 0 0}
 <main>
 <section class="wide" id="mapa" aria-labelledby="h-mapa">
   <h2 class="sr" id="h-mapa">Explora el mapa</h2>
-  <div class="directo" id="directo" hidden aria-live="polite">
-    <div class="d-top"><span class="d-live">En directo</span> <span id="d-nombre"></span> · Escrutado <b id="d-esc">–</b> · <span id="d-estado"></span></div>
-    <div class="d-seats" id="d-seats"></div>
-    <div class="d-leg" id="d-leg"></div>
-  </div>
   <div class="controls">
+    <label class="q">Busca tu municipio o calle <input id="q" list="munlist" placeholder="Busca tu municipio, o calle y número" autocomplete="off"><datalist id="munlist"></datalist></label>
     <label>Qué ver <select id="sel-var"></select></label>
     <label hidden>Partido <select id="sel-party"></select></label>
     <label>Elección <select id="sel-elec"></select></label>
-    <label class="q">Buscar municipio o calle <input id="q" list="munlist" placeholder="Municipio, o calle y número" autocomplete="off"><datalist id="munlist"></datalist></label>
     <button type="button" id="home">Ver toda España</button>
     <button type="button" id="insertar" aria-controls="insertar-caja">Insertar en tu web</button>
   </div>
@@ -260,6 +255,11 @@ header h1{font-size:clamp(22px,2.4vw,32px);margin:2px 0 0}
     <div id="legend"></div>
     <div id="tip" hidden></div>
     <div class="fallback" id="fallback" hidden>No se ha podido cargar el mapa. Las cifras y tablas de esta página recogen los mismos datos.</div>
+  </div>
+  <div class="directo" id="directo" hidden aria-live="polite">
+    <div class="d-top"><span class="d-live">En directo</span> <span id="d-nombre"></span> · Escrutado <b id="d-esc">–</b> · <span id="d-estado"></span></div>
+    <div class="d-seats" id="d-seats"></div>
+    <div class="d-leg" id="d-leg"></div>
   </div>
   <div class="insertar" id="insertar-caja" hidden>
     <p>Copia este código y pégalo en tu web: se verá el mapa con la elección y el municipio que tienes elegidos, con la firma de Mapa Electoral y un enlace a esta página. Los datos tienen licencia CC BY 4.0.</p>
