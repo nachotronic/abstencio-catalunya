@@ -28,12 +28,17 @@ des = lista('descargas/'); print('descargas/', len(des), 'objetos', sum(o['size'
 with gzip.open('salida/indice_descargas.json.gz', 'wt') as f: json.dump(des, f)
 with gzip.open('salida/indice_registro.json.gz', 'wt') as f: json.dump(reg, f)
 
+import time
 def uno(o):
-    try: return o['key'], json.loads(get(base + '/' + urllib.parse.quote(o['key'], safe=''), raw=True))
-    except Exception as e: return o['key'], {'error': str(e)}
+    for i in range(8):   # la API de Cloudflare corta con 429 si se pide deprisa: reintento con espera creciente
+        try: return o['key'], json.loads(get(base + '/' + urllib.parse.quote(o['key'], safe=''), raw=True))
+        except Exception as e:
+            err = str(e)
+            time.sleep(2 * 2 ** i if '429' in err or '50' in err else 1)
+    return o['key'], {'error': err}
 
 n = err = 0
-with cf.ThreadPoolExecutor(16) as ex, gzip.open('salida/registro.jsonl.gz', 'wt') as f:
+with cf.ThreadPoolExecutor(4) as ex, gzip.open('salida/registro.jsonl.gz', 'wt') as f:
     for k, v in ex.map(uno, reg):
         if isinstance(v, dict) and 'error' in v: err += 1
         f.write(json.dumps({'lectura': k, 'peticiones': v}) + '\n'); n += 1
