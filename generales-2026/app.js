@@ -408,7 +408,8 @@
   }
   async function loadVisible() {
     if (!secVisible()) return;
-    const vp = dk.getViewports()[0]; if (!vp && !TMUN) return;   // un municipio solo: sus secciones se piden siempre, sin esperar al mapa
+    let vp = null; try { vp = dk.getViewports()[0]; } catch (e) { /* deck.gl aún no ha montado el mapa */ }
+    if (!vp && !TMUN) return;   // un municipio solo: sus secciones se piden siempre, sin esperar al mapa
     const [w, s] = vp ? vp.unproject([0, vp.height]) : [-180, -90], [e, n] = vp ? vp.unproject([vp.width, 0]) : [180, 90];
     for (const [p, b] of Object.entries(PROVBOX)) {
       if ((!TMUN && (b[0] > e || b[2] < w || b[1] > n || b[3] < s)) || loading.has(p)) continue;
