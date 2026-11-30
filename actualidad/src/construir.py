@@ -1415,6 +1415,7 @@ PIEZAS = [
         lugar='España',
         foto=dict(src='img/actualidad/fotos/oficios-y-voto-municipios-29n.jpg', ancho=1280, alto=720, ia=True,
                   pie='Un obrero con casco y planos, una sanitaria que vota en una urna transparente y una tendera tras el mostrador.'),
+        actualizado='2026-11-30 10:30',
     ),
     dict(
         slug='vivienda-preocupa-voto-sumar-29n', fecha='2026-10-22',
@@ -4131,7 +4132,7 @@ a{color:var(--fg)}
 .tarjetas img.graf{object-fit:contain;background:#fff}
 @media (max-width:560px){.sigue.tarjetas a{grid-template-columns:1fr;gap:10px}}
 </style>"""
-    out = (cabecera('Elecciones 29N: la campaña contada con el mapa de cada barrio', desc, url, BASE + '/img/compartir/atlas.jpg', jsonld) + css + CSS_SITIO + '\n</head>\n<body>\n'
+    out = (cabecera('Elecciones 29N: la campaña contada con el mapa de cada barrio', desc, url, BASE + '/img/compartir/atlas.jpg', jsonld, desc_seo=desc) + css + CSS_SITIO + '\n</head>\n<body>\n'
            + nav('../', 'Actualidad')
            + f'\n<main><p class="kicker">Mapa Electoral</p><h1>Actualidad</h1><p>{desc} Para las piezas de fondo, el <a href="../atlas/index.html">Atlas de las anomalías electorales</a>; para seguir la campaña, <a href="../encuestas/">todas las encuestas de las elecciones generales</a>, actualizadas cada día. Las elecciones de otros países están en <a href="../internacional/">Internacional</a>.</p>'
            + f'{items}<footer>Mapa Electoral · Datos con licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/nachotronic/abstencio-catalunya">Código y datos</a>'

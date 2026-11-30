@@ -87,3 +87,50 @@
   const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.unobserve(e.target); pinta(e.target).catch(() => {}); } }), { rootMargin: '400px' }) : null;
   figs.forEach(f => io ? io.observe(f) : pinta(f).catch(() => {}));
 })();
+
+// Ficha sobre un mapa municipal que es una imagen (SVG estático con sus colores de siempre): al tocar, se pasa el punto a
+// longitud y latitud con la proyección del dibujo y se busca el municipio. Uso:
+//   <img class="mapa-img" src="mapa.svg" data-pop="datos.json" data-proy='{"W":800,"pen":[a,b,c,d],"can":[a,b,c,d],"caja":[x0,y0,x1,y1]}'>
+// con x = a·lon + b, y = c·lat + d (y «can», dentro de «caja», para el recuadro de Canarias). JSON: {t:{"28079":"texto"}}
+(function () {
+  const imgs = document.querySelectorAll('img[data-pop][data-proy]'); if (!imgs.length) return;
+  let G = null;
+  const geo = () => G || (G = fetch('/generales-2026/data/municipios-ligero.json').then(r => r.json()).then(d => {
+    const P = d.poly.map(parts => parts.map(f => { const r = [[f[0] / d.S, f[1] / d.S]]; let x = f[0], y = f[1];
+      for (let k = 2; k < f.length; k += 2) { x += f[k]; y += f[k + 1]; r.push([x / d.S, y / d.S]); } return r; }));
+    const B = P.map(rs => { let a = 1e9, b = -1e9, c = 1e9, e = -1e9; rs.forEach(r => r.forEach(([x, y]) => { if (x < a) a = x; if (x > b) b = x; if (y < c) c = y; if (y > e) e = y; })); return [a, b, c, e]; });
+    return { cod: d.cod, nombre: d.nombre, prov: d.prov, provs: d.provs, P, B };
+  }));
+  const dentro = (x, y, r) => { let s = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j];
+    if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) s = !s; } return s; };
+  imgs.forEach(img => {
+    const pr = JSON.parse(img.dataset.proy); let D = null;
+    const caja = document.createElement('div'); caja.style.cssText = 'position:relative'; img.parentNode.insertBefore(caja, img); caja.appendChild(img);
+    img.style.cursor = 'pointer';
+    const fi = document.createElement('div'); fi.hidden = true;
+    fi.style.cssText = 'position:absolute;z-index:5;pointer-events:none;max-width:250px;padding:6px 9px;border-radius:6px;font:14px/1.35 var(--sans,system-ui);background:var(--ink,#1a1a1a);color:var(--bg,#fff);box-shadow:0 2px 8px rgba(0,0,0,.25);white-space:pre-line';
+    caja.appendChild(fi);
+    const av = document.createElement('p'); av.textContent = 'Toca o pasa el ratón por un municipio para ver su dato.';
+    av.style.cssText = 'font:13px var(--sans,system-ui);color:var(--muted,#767676);margin:.3rem 0 0'; caja.after(av);
+    let toque = 0;
+    const ver = async ev => {
+      const q = ev.touches ? ev.touches[0] : ev, b = img.getBoundingClientRect(), px = q.clientX - b.left, py = q.clientY - b.top;
+      const [g, dat] = await Promise.all([geo(), D || (D = fetch(img.dataset.pop).then(r => r.json()))]);
+      const k = pr.W / b.width, X = px * k, Y = py * k, cj = pr.caja && X >= pr.caja[0] && X <= pr.caja[2] && Y >= pr.caja[1] && Y <= pr.caja[3];
+      const [a, bb, c, d] = cj && pr.can ? pr.can : pr.pen, lon = (X - bb) / a, lat = (Y - d) / c;
+      let i = -1;
+      for (let n = 0; n < g.P.length && i < 0; n++) { const B = g.B[n]; if (lon < B[0] || lon > B[1] || lat < B[2] || lat > B[3]) continue;
+        if (g.P[n].some(r => dentro(lon, lat, r))) i = n; }
+      if (i < 0) { fi.hidden = true; return; }
+      const t = dat.t[g.cod[i]];
+      fi.innerHTML = `<b>${g.nombre[i]}</b> (${g.provs[g.prov[i]] || ''})\n` + (t == null ? (dat.sin || 'Sin datos') : t.replace(/&/g, '&amp;').replace(/</g, '&lt;'));
+      fi.hidden = false; const w = fi.offsetWidth, h = fi.offsetHeight;
+      fi.style.left = Math.min(Math.max(0, px - w / 2), b.width - w) + 'px'; fi.style.top = (py - h - 12 < 0 ? py + 16 : py - h - 12) + 'px';
+    };
+    img.addEventListener('touchstart', ev => { toque = Date.now(); ver(ev); }, { passive: true });
+    img.addEventListener('click', ev => { if (Date.now() - toque > 800) ver(ev); });
+    let ult = 0; img.addEventListener('mousemove', ev => { const t = Date.now(); if (t - toque > 800 && t - ult > 60) { ult = t; ver(ev); } });
+    img.addEventListener('mouseleave', () => { if (Date.now() - toque > 1500) fi.hidden = true; });
+    document.addEventListener('touchstart', ev => { if (!caja.contains(ev.target)) fi.hidden = true; }, { passive: true });
+  });
+})();
