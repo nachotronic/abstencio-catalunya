@@ -69,7 +69,7 @@ ESTILO = '''<style>
 .m29 .rot{font-family:var(--ui);font-size:.9rem;color:var(--muted);margin:.2rem 0}
 .m29 .cargando{font-family:var(--ui);color:var(--muted);font-size:.95rem}
 .m29tip{position:absolute;z-index:6;pointer-events:none;background:var(--bg);color:var(--fg);border:1px solid var(--rule);border-radius:6px;
- box-shadow:0 4px 14px rgba(0,0,0,.18);font-family:var(--ui);font-size:.88rem;line-height:1.3;padding:.45rem .6rem;width:15.5rem;max-width:80vw}
+ box-shadow:0 4px 14px rgba(0,0,0,.18);font-family:var(--ui);font-size:.88rem;line-height:1.3;padding:.45rem .6rem;width:max-content;min-width:15.5rem;max-width:calc(100vw - 1.5rem)}
 .m29tip b{font-size:1rem}.m29tip table{width:100%;border-collapse:collapse;margin-top:.3rem;font-variant-numeric:tabular-nums}
 .m29tip td{padding:.08rem .15rem;border:0;white-space:nowrap}.m29tip td.n{text-align:right}.m29tip i{display:inline-block;width:.65em;height:.65em;border-radius:2px;margin-right:.3em}
 .m29tip .s{color:var(--muted)}
@@ -86,7 +86,7 @@ const carga=()=>G?Promise.resolve():Promise.all([fetch(BASE+'geo.json').then(r=>
 const iF=k=>U.fams.indexOf(k);
 function pop(c,extra){const m=U.mun[c];if(!m)return'';let h=`<b>${m[0]}</b> <span class="s">· ${m[1]}</span><br>`;
  h+=`Participación: ${m[3]!=null?fmt(m[3])+' %':'–'}${m[3]!=null&&m[4]!=null?` <span class="s">(${sg(m[3]-m[4])} desde 2023)</span>`:''}`;
- h+='<table>'+m[5].slice(0,6).map(([i,v,a,b])=>`<tr><td><i style="background:${U.colores[i]}"></i>${U.nombres[i]}</td><td class="n">${fmn(v)}</td><td class="n">${fmt(a)} %</td><td class="n s">${b==null?'':sg(a-b)}</td></tr>`).join('')+'</table>';
+ h+='<table>'+m[5].slice(0,6).map(([i,v,a,b])=>`<tr><td><i style="background:${U.colores[i]}"></i>${/^(08|17|25|43)/.test(c)&&U.fams[i]==='PSOE'?'PSC':U.nombres[i]}</td><td class="n">${fmn(v)}</td><td class="n">${fmt(a)} %</td><td class="n s">${b==null?'':sg(a-b)}</td></tr>`).join('')+'</table>';
  if(extra)h+=`<div class="s" style="margin-top:.25rem">${extra}</div>`;return h}
 function color(c,o){const m=U.mun[c];if(!m||!m[5].length)return'var(--grid)';const md=o.modo;
  if(md==='ganador'||md==='cambio'||md==='lista'){if(md==='lista'&&!(o.cods||[]).includes(c))return'var(--grid)';

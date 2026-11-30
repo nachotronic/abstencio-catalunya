@@ -508,7 +508,23 @@
     }
     if (g === EMPATE) h += '<p class="t-na">Empate: los dos primeros tuvieron los mismos votos.</p>';
     if (!rows.length) h += `<p class="t-na">Sin resultados para esta elección con estos límites${isSec ? ' de sección' : ''}.</p>`;
-    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td>${conV ? `<td class="n" style="width:auto;padding-left:8px">${votos(vo(r))}</td>` : ''}</tr>`).join('') + '</table>';
+    // sección del 29N: diferencia con el 23J en puntos y en votos (Nacho, 30-11), con los criterios de las piezas por sección:
+    // solo si el censo de la sección no cambió más de un 15 %, y sin Frente Amplio/Sumar, Podemos ni SALF (no son la misma lista
+    // que en 2023) ni el PP y UPN en Navarra (en 2023 fueron por separado; el 29N, juntos)
+    const s29 = isSec && META.directo && y === META.directo.eleccion && d[y + '_censo'] && d[y + '_censo'][i];
+    const rc = s29 && d['2023_07_censo'] && d['2023_07_censo'][i] ? d['2023_07_censo'][i] / d[y + '_censo'][i] : null;
+    const cmp = rc != null && rc >= 1 / 1.15 && rc <= 1.15, k23 = isSec ? 'sec/' + d.cod[i].slice(0, 2) + '_2023_07' : '';
+    if (cmp) pideVotos(k23);
+    const V23 = cmp ? VOTOS[k23] : null, sg = x => (x > 0 ? '+' : x < 0 ? '−' : '±');
+    const dif = r => {
+      if (!cmp || r.a || r.b || ['SUMAR', 'PODEMOS', 'SALF'].includes(r.f.cod) || (d.cod[i].startsWith('31') && ['PP', 'UPN'].includes(r.f.cod))) return null;
+      const b = d['2023_07_' + r.f.cod], b0 = b ? b[i] || 0 : 0, dp = (r.v - b0) * 100;
+      const v23 = V23 ? (V23[r.f.cod] ? V23[r.f.cod][i] : 0) : null, dv = val != null && v23 != null ? Math.round(r.v * val) - v23 : null;
+      return `${sg(Math.round(dp * 10))}${Math.abs(dp).toFixed(1).replace('.', ',')} pts` + (dv != null ? `<br>${sg(dv)}${votos(Math.abs(dv))} votos` : '');
+    };
+    if (s29 && cmp) h += '<p class="t-na" style="margin:4px 0 2px">A la derecha, la diferencia con el 23J en puntos y en votos.</p>';
+    if (s29 && !cmp) h += `<p class="t-na">${rc == null ? 'Sección sin datos del 23J con estos límites' : 'El censo de esta sección cambió más de un 15 % desde el 23J'}: no se compara con 2023.</p>`;
+    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td>${conV ? `<td class="n" style="width:auto;padding-left:8px">${votos(vo(r))}</td>` : ''}${s29 && cmp ? `<td class="n mut" style="width:auto;padding-left:8px;font-size:11px;line-height:1.15;white-space:nowrap">${dif(r) || ''}</td>` : ''}</tr>`).join('') + '</table>';
     if (d[y + '_SUMAR_B'] && d[y + '_SUMAR_B'][i] && SEGUNDA[y]) h +=   // aunque la segunda lista no quepa entre las seis filas
       '<p class="t-na">En esta elección el espacio de Sumar / Podemos / IU fue en dos listas: van por separado, y el más votado se calcula lista a lista.</p>';
     if (niv === 1) h += '<p class="t-na">Resultado de todo su distrito censal: la sección de entonces no se corresponde con la de ahora.</p>';
@@ -1131,7 +1147,7 @@
         const i = idx[c]; if (i == null) continue;
         const [ce, vot, bl, , ...v] = a, val = v.reduce((s, x) => s + x, 0) + bl;
         if (!ce || !val) continue;
-        o.part[i] = vot / ce; (o.val || (o.val = new Array(n).fill(null)))[i] = val;
+        o.part[i] = vot / ce; (o.val || (o.val = new Array(n).fill(null)))[i] = val; (o.censo || (o.censo = new Array(n).fill(null)))[i] = ce;
         const f = new Array(FCOD.length).fill(0); v.forEach((x, k) => { if (fk[k] >= 0) f[fk[k]] += x; });
         FCOD.forEach((cc, k) => { o[cc][i] = f[k] / val; });
         let m = -1; v.forEach((x, k) => { if (m < 0 || x > v[m]) m = k; });
@@ -1359,9 +1375,10 @@
     const [a, b] = ord.filter(k => seats[k]);
     const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
     const ix = c => FCOD.indexOf(c), dv = ['PP', 'VOX', 'UPN'].reduce((s, c) => s + (ix(c) >= 0 ? seats[ix(c)] : 0), 0);   // como el bloque de pactos: UPN con el PP
+    // con todo escrutado, en indicativo; los escaños del PP incluyen los 2 de UPN-PP en Navarra y se dice (Nacho, 30-11)
     // con todo escrutado, en indicativo: el resultado ya está cerrado (Nacho, 30-11: «el condicional de ese titular es ridículo»)
     const fin = esc >= 0.9995, may = x => x.charAt(0).toUpperCase() + x.slice(1);
-    let s = fin ? `${may(nom(a))} gana las elecciones con ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`
+    let s = fin ? `${may(nom(a))}${FCOD[a] === 'PP' ? ' (con UPN en Navarra)' : ''} gana las elecciones con ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`
       : `Con el ${f1(esc * 100)} % escrutado, ${nom(a)} obtendría ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`;
     if (b != null) s += fin ? `; ${nom(b)}, ${seats[b]}` : ` y ${nom(b)}, ${seats[b]}`;
     if (tot >= 350) s += `. PP y Vox ${fin ? 'suman' : 'sumarían'} ${dv}: ${dv >= 176 ? 'mayoría absoluta' : `a ${176 - dv} de la mayoría absoluta`}`;
