@@ -2140,6 +2140,21 @@ PIEZAS = [
         enlaces=[],
         lugar='España',
     ),
+    dict(
+        slug='vox-renta-estudios-29n',
+        fecha='2026-11-30',
+        titulo='Vox subió entre 4,1 y 4,3 puntos en los barrios con menos universitarios, fuera cual fuera su renta, y 2,3 en los ricos y con más estudios',
+        serie='29n',
+        figura=0,
+        descripcion='Renta y estudios van de la mano, pero no pesan lo mismo. A igual renta, Vox saca menos votos cuanto más universitarios hay en el barrio; y su subida desde 2023 depende de los estudios, no de la renta. El cruce, sección a sección, de las 34.822 secciones censales de España.',
+        compara='El voto a Vox en las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 en cada sección censal, clasificada a la vez por su renta por unidad de consumo y por el porcentaje de mayores de 15 años con estudios superiores (INE).',
+        limites='Son datos por sección, no por persona (falacia ecológica). Renta y estudios están muy relacionados y las casillas de los extremos tienen pocas secciones. Renta: Atlas de Distribución de Renta de los Hogares, 2024; estudios: Censo anual de población a 1-1-2024. El cambio desde 2023 solo usa secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores. Sin voto exterior. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Tercios: cada sección se ordena por renta y por estudios dentro de su provincia (dentro de su municipio en la tabla de ciudades); voto de cada grupo, suma de votos entre suma de válidos. Modelo: MCO ponderado por censo con las dos variables estandarizadas tras restar la media de cada provincia. Scripts: cruces-29n (piezas/vox-renta-estudios-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.ine.es/jaxiT3/Tabla.htm?t=66592', 'INE, Censo anual de población: nivel de estudios por sección'), ('https://doi.org/10.3389/fpos.2025.1717586', 'Roig, Espinosa y Pavía, Frontiers in Political Science (2025)'), ('https://doi.org/10.3389/fpos.2021.688130', 'Rama, Cordero y Zagórski, Frontiers in Political Science (2021)')],
+        enlaces=[],
+        lugar='España',
+        actualizado='2026-11-30 20:00',
+    ),
 ]
 
 # Enlaces a las fuentes dentro del texto: (texto exacto, url)
