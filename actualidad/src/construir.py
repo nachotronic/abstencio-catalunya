@@ -6153,8 +6153,47 @@ FRANJAS = (('mapa', 'El mapa electoral de…', 'Comunidad a comunidad, municipio
            ('comunidades', 'Las comunidades en las urnas', 'Un reportaje por comunidad, con su mapa municipal'))
 
 
+# Anomalías del 29N en la portada, en el sitio del carrusel «El mapa electoral de…» (Nacho, 30-11-2026 13:15: «En portada
+# tenemos que cambiar lo de el mapa electoral de... por las anomalias... Por ahora no muchas piezas»). Las 18 piezas
+# «El mapa electoral de…» siguen publicadas. Fichas del Atlas (url, imagen del mapa de la ficha, serie, titular) y piezas de Actualidad (slug).
+ANOMALIAS_PORTADA = [
+    ('atlas/ohios/tias/', 'img/portada/anomalias/tias.jpg', 'Los Ohios', 'Tías, el municipio que vota como España',
+     'Mapa de Lanzarote y Fuerteventura con Tías destacada'),
+    ('atlas/contra-su-provincia/caceres/', 'img/portada/anomalias/caceres.jpg', 'Contra su provincia', 'Cáceres, la capital del PP en la provincia del PSOE',
+     'Mapa de la provincia de Cáceres con el partido más votado en cada municipio el 29N'),
+    ('atlas/fronteras/trebujena-jerez/', 'img/portada/anomalias/trebujena-jerez.jpg', 'Fronteras que votan distinto', 'Trebujena y Jerez: vecinos a 38 puntos',
+     'Mapa de Trebujena y los municipios con los que linda'),
+    'records-secciones-29n',
+    'municipios-aciertan-ganador-cataluna-elecciones-generales-29n',
+    'empates-un-voto-cataluna-elecciones-generales-29n',
+]
+
+
+def franja_anomalias(todas, pre=''):
+    por = {q['slug']: q for q in todas}
+    li = []
+    for a in ANOMALIAS_PORTADA:
+        if isinstance(a, str):
+            q = por[a]
+            li.append(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
+                      f'<span class="atlas-k">{html.escape(ANTETITULOS.get(q["slug"]) or q["lugar"])}</span><b>{html.escape(q["titulo"])}</b></a></li>')
+        else:
+            url, img, serie, tit, alt = a
+            li.append(f'<li><a href="{pre}{url}"><img src="{pre}{img}" alt="{html.escape(alt)}" loading="lazy" width="300" height="200">'
+                      f'<span class="atlas-k">{html.escape(serie)}</span><b>{html.escape(tit)}</b></a></li>')
+    return ('<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-anomalias"><div class="da-cab"><h2 id="h-del-anomalias">'
+            f'<a href="{pre}atlas/">Las anomalías del 29N</a></h2>'
+            '<span class="da-nav"><button type="button" class="da-prev" aria-label="Piezas anteriores">←</button><button type="button" class="da-next" aria-label="Más piezas">→</button></span></div>'
+            '<ul class="carrusel">' + ''.join(li) +
+            f'<li class="todas"><a href="{pre}atlas/"><b>Todo el Atlas de las anomalías →</b><span>Los lugares que votan distinto de lo que cabría esperar</span></a></li></ul>'
+            '<script>(s=>{const u=s.querySelector(".carrusel"),m=d=>()=>u.scrollBy({left:d*u.querySelector("li").offsetWidth*1.05,behavior:"smooth"});'
+            's.querySelector(".da-prev").onclick=m(-1);s.querySelector(".da-next").onclick=m(1)})(document.currentScript.parentNode)</script></section>')
+
+
 def franja_serie(todas, clave, cabecera, sub, pre=''):
     """Carrusel de una serie en la portada, debajo del de Actualidad: la serie entera, en su orden."""
+    if clave == 'mapa':   # el hueco de «El mapa electoral de…» lo ocupan ahora las anomalías del 29N
+        return franja_anomalias(todas, pre)
     todas_url = f'{pre}internacional/' if clave == 'internacional' else f'{pre}actualidad/#{"29n" if clave == "mapa" else clave}'   # Internacional tiene página propia (Nacho, 2-11-2026)
     serie = [q for q in todas if (es_mapa_ccaa(q) if clave == 'mapa' else q['serie'] == clave)]
     if clave == 'mapa':   # la última publicada delante
