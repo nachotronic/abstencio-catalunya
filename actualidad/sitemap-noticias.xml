@@ -432,4 +432,12 @@
       <news:title>PP y Vox suman 186 escaños, 10 por encima de la mayoría absoluta, y se quedan a 5 senadores de los tres quintos</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/vox-3d-secciones-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Vox, sección a sección: un viaje en 3D por los barrios que explican su 29N</news:title>
+    </news:news>
+  </url>
 </urlset>
