@@ -45,7 +45,7 @@ PR26 = M2.groupby(M2.index.str[:2]).sum(numeric_only=True)
 T26 = M2.sum(numeric_only=True)
 Z = {'Urda': fila(M2.loc[URDA], M23.loc[URDA]), 'Los Yébenes': fila(M2.loc[YEB], M23.loc[YEB]), 'Adamuz': fila(M2.loc[ADA], M23.loc[ADA]),
      'Provincia de Toledo': fila(PR26.loc['45'], R.PR23.loc['45']), 'Provincia de Córdoba': fila(PR26.loc['14'], R.PR23.loc['14']),
-     'Provincia de Valladolid': fila(PR26.loc['47'], R.PR23.loc['47']), 'España': fila(T26, R.T23)}
+     'Provincia de Valladolid': fila(PR26.loc['47'], R.PR23.loc['47']), 'Toda España': fila(T26, R.T23)}
 d = lambda z, k: Z[z][k] - Z[z][k + '23']
 ESC_OK = {c: bool(R.ESC_OK[c]) for c in (URDA, YEB, ADA)}
 # Valladolid: escaños
@@ -58,7 +58,7 @@ SUBE_PSOE = sorted([c for c, v in DPSOE_PR.items() if v > 0], key=lambda c: -DPS
 RANK_VA = sorted(DPSOE_PR, key=lambda c: -DPSOE_PR[c]).index('47') + 1
 
 # ---------------------------------------------------------------- gráficos
-ZS = ['Urda', 'Los Yébenes', 'Provincia de Toledo', 'Adamuz', 'Provincia de Córdoba', 'Provincia de Valladolid', 'España']
+ZS = ['Urda', 'Los Yébenes', 'Provincia de Toledo', 'Adamuz', 'Provincia de Córdoba', 'Provincia de Valladolid', 'Toda España']
 
 
 def g_par(k, t):
@@ -83,14 +83,14 @@ g_co = figura('Córdoba, municipio a municipio', 'Cambio del voto al PSOE entre 
               mapa29n.caja('co'), 'Fuente: Ministerio del Interior. Cálculo propio.')
 
 # ---------------------------------------------------------------- texto
-U, Y, Ad, ES, VAz = Z['Urda'], Z['Los Yébenes'], Z['Adamuz'], Z['España'], Z['Provincia de Valladolid']
+U, Y, Ad, ES, VAz = Z['Urda'], Z['Los Yébenes'], Z['Adamuz'], Z['Toda España'], Z['Provincia de Valladolid']
 cuerpo = f'''
-<p data-tipo="dato">En Urda (Toledo), el municipio en el que chocaron dos trenes de alta velocidad el 28 de octubre, el PSOE sacó el 29N el {p(U["PSOE"])} % de los votos a candidaturas, {p(-d("Urda", "PSOE"))} puntos menos que en 2023. Vox subió {p(d("Urda", "VOX"))} puntos, hasta el {p(U["VOX"])} %, y el PP se quedó {"igual" if abs(d("Urda", "PP")) < 0.5 else ("arriba" if d("Urda", "PP") > 0 else "abajo")}, con el {p(U["PP"])} %. En el conjunto de España, el PSOE bajó {p(-d("España", "PSOE"))} puntos y Vox subió {p(d("España", "VOX"))}.</p>
+<p data-tipo="dato">En Urda (Toledo), el municipio en el que chocaron dos trenes de alta velocidad el 28 de octubre, el PSOE sacó el 29N el {p(U["PSOE"])} % de los votos a candidaturas, {p(-d("Urda", "PSOE"))} puntos menos que en 2023. Vox subió {p(d("Urda", "VOX"))} puntos, hasta el {p(U["VOX"])} %, y el PP se quedó {"igual" if abs(d("Urda", "PP")) < 0.5 else ("arriba" if d("Urda", "PP") > 0 else "abajo")}, con el {p(U["PP"])} %. En el conjunto de España, el PSOE bajó {p(-d("Toda España", "PSOE"))} puntos y Vox subió {p(d("Toda España", "VOX"))}.</p>
 <p data-tipo="dato">En Adamuz (Córdoba), donde descarrilaron dos trenes el 18 de enero, el PSOE bajó {p(-d("Adamuz", "PSOE"))} puntos, hasta el {p(Ad["PSOE"])} %, y el PP fue el más votado con el {p(Ad["PP"])} %. Y en la provincia de Valladolid, por la que se presentaba el ministro de Transportes, Óscar Puente, el PSOE {"subió" if d("Provincia de Valladolid", "PSOE") > 0 else "bajó"} {p(abs(d("Provincia de Valladolid", "PSOE")))} puntos: {f"es una de las {len(SUBE_PSOE)} provincias donde el PSOE mejora su porcentaje de 2023" if d("Provincia de Valladolid", "PSOE") > 0 else f"la {RANK_VA}.ª provincia que mejor le fue"}.</p>
 <div class="resumen"><b>En corto</b><ul>
 <li>Urda: el PSOE baja {p(-d("Urda", "PSOE"))} puntos y Vox sube {p(d("Urda", "VOX"))}.</li>
 <li>Adamuz: el PSOE baja {p(-d("Adamuz", "PSOE"))} puntos y el PP gana con el {p(Ad["PP"])} %.</li>
-<li>En España, el PSOE baja {p(-d("España", "PSOE"))} puntos; en la provincia de Toledo, {p(-d("Provincia de Toledo", "PSOE"))}, y en la de Córdoba, {p(-d("Provincia de Córdoba", "PSOE"))}.</li>
+<li>En España, el PSOE baja {p(-d("Toda España", "PSOE"))} puntos; en la provincia de Toledo, {p(-d("Provincia de Toledo", "PSOE"))}, y en la de Córdoba, {p(-d("Provincia de Córdoba", "PSOE"))}.</li>
 <li>En Valladolid, la provincia de Óscar Puente, el PSOE {"sube" if d("Provincia de Valladolid", "PSOE") > 0 else "baja"} {p(abs(d("Provincia de Valladolid", "PSOE")))} puntos.</li>
 </ul></div>
 {g_psoe}
@@ -115,7 +115,7 @@ cuerpo = f'''
 preguntas = [
     ('¿Cómo votó Urda el 29N?', f'El PP fue el más votado con el {p(U["PP"])} %, el PSOE sacó el {p(U["PSOE"])} % ({sg(d("Urda", "PSOE"))} puntos desde 2023) y Vox, el {p(U["VOX"])} % ({sg(d("Urda", "VOX"))}).'),
     ('¿Cómo votó Adamuz el 29N?', f'El PP sacó el {p(Ad["PP"])} %, el PSOE el {p(Ad["PSOE"])} % ({sg(d("Adamuz", "PSOE"))} puntos) y Vox el {p(Ad["VOX"])} %.'),
-    ('¿Cómo le fue al PSOE en Valladolid, la provincia de Óscar Puente?', f'Sacó el {p(VAz["PSOE"])} %, {sg(d("Provincia de Valladolid", "PSOE"))} puntos desde 2023, cuando en España bajó {p(-d("España", "PSOE"))}.'),
+    ('¿Cómo le fue al PSOE en Valladolid, la provincia de Óscar Puente?', f'Sacó el {p(VAz["PSOE"])} %, {sg(d("Provincia de Valladolid", "PSOE"))} puntos desde 2023, cuando en España bajó {p(-d("Toda España", "PSOE"))}.'),
 ]
 enlaces = (f'{L("encuestas-antes-despues-urda-29n", "Las encuestas antes y después de Urda")} · '
            f'<a href="{BASE}elecciones/resultados-elecciones-generales-2026/">Resultados de las elecciones generales 2026</a>')

@@ -1,0 +1,314 @@
+{
+  "pieza": "mayorias-congreso-senado-elecciones-generales-29n",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "PP y Vox suman 186 escaños, 10 por encima",
+      "cifra": "186",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['DCHA']"
+    },
+    {
+      "texto": "y Vox suman 186 escaños, 10 por encima de la mayoría",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['len(IZQ)']"
+    },
+    {
+      "texto": "mayoría absoluta, y se quedan a 5 senadores de los tres",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['FALTAN']"
+    },
+    {
+      "texto": "El PP saca 134 diputados y Vox, 52.",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['MAY_S']"
+    },
+    {
+      "texto": "saca 134 diputados y Vox, 52. En el Senado, el PP",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"E['VOX']\"]"
+    },
+    {
+      "texto": "En el Senado, el PP tiene 128 de los 209 elegidos;",
+      "cifra": "128",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"SEN['PP']\"]"
+    },
+    {
+      "texto": "Senado, el PP tiene 128 de los 209 elegidos; con los designados,",
+      "cifra": "209",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['EL']"
+    },
+    {
+      "texto": "designados, PP y Vox suman 156, y para proponer magistrados",
+      "cifra": "156",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['PPVOX_S']"
+    },
+    {
+      "texto": "Constitucional hacen falta 161.",
+      "cifra": "161",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['TRES5']"
+    },
+    {
+      "texto": "El PP y Vox suman 186 escaños en el Congreso",
+      "cifra": "186",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['DCHA']"
+    },
+    {
+      "texto": "Congreso que sale del 29N, 10 por encima de la mayoría",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['len(IZQ)']"
+    },
+    {
+      "texto": "absoluta de 176. El PP tiene 134 y Vox, 52; en 2023 sumaban",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['MAY_S']"
+    },
+    {
+      "texto": "176. El PP tiene 134 y Vox, 52; en 2023 sumaban 171.",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"E['VOX']\"]"
+    },
+    {
+      "texto": "Vox, 52; en 2023 sumaban 171. El PSOE se queda en",
+      "cifra": "171",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['DCHA23']"
+    },
+    {
+      "texto": "171. El PSOE se queda en 116 (-5), y todos los partidos",
+      "cifra": "116",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"E['PSOE']\"]"
+    },
+    {
+      "texto": "El PSOE se queda en 116 (-5), y todos los partidos",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['FALTAN']"
+    },
+    {
+      "texto": "Pedro Sánchez juntos suman 164, lejos de los 176.",
+      "cifra": "164",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['BLOQ']"
+    },
+    {
+      "texto": "segunda: el PP solo tiene 134 escaños y los demás",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['MAY_S']"
+    },
+    {
+      "texto": "partidos, sin Vox, suman 164.",
+      "cifra": "164",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['BLOQ']"
+    },
+    {
+      "texto": "resultados del 29N, PP y Vox suman 186: con el sí de los dos,",
+      "cifra": "186",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['DCHA']"
+    },
+    {
+      "texto": "PP y PSOE juntos tendrían 250, más que los tres quintos",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['GRAN']"
+    },
+    {
+      "texto": "más que los tres quintos (210) que exige una reforma",
+      "cifra": "210",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['F3']"
+    },
+    {
+      "texto": "En el Senado, el PP lleva 128 de los 209 senadores",
+      "cifra": "128",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"SEN['PP']\"]"
+    },
+    {
+      "texto": "Senado, el PP lleva 128 de los 209 senadores que se eligen",
+      "cifra": "209",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['EL']"
+    },
+    {
+      "texto": "en Navarra; en 2023 sacó 121. Senado de Progreso,",
+      "cifra": "121",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"E23['PSOE']\"]"
+    },
+    {
+      "texto": "y el Frente Amplio, lleva 54, y el PSOE, donde fue",
+      "cifra": "54",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"SEN['SDP']\"]"
+    },
+    {
+      "texto": "PSOE, donde fue por separado, 14. ERC y EH Bildu, juntos,",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"SEN['PSOE']\"]"
+    },
+    {
+      "texto": "14. ERC y EH Bildu, juntos, 9. Vox no tiene ninguno,",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"SEN['ERC-EH BILDU']\"]"
+    },
+    {
+      "texto": "de los cuatro senadores en 2 provincias (Bizkaia",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"E['CC']\"]"
+    },
+    {
+      "texto": "Araba/Álava), y el PP en 35. El senador más votado",
+      "cifra": "35",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['len(PP_MAY)']"
+    },
+    {
+      "texto": "Rollán Ojeda (PP, Madrid), con 1.522.255 votos.",
+      "cifra": "1.522.255",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['texto']['1.522.255'])"
+    },
+    {
+      "texto": "(artículo 159). El Senado tiene 209 senadores elegidos (1",
+      "cifra": "209",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['EL']"
+    },
+    {
+      "texto": "tiene 209 senadores elegidos (1 más que en 2023, porque",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['len(el)']"
+    },
+    {
+      "texto": "eligen ahora uno cada una) y 58 designados por los parlamentos",
+      "cifra": "58",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['DESIG']"
+    },
+    {
+      "texto": "autonómicos; de esos designados, 28 son del PP y de Vox,",
+      "cifra": "28",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['DESIG_PPVOX']"
+    },
+    {
+      "texto": "Con 128 elegidos y 28 designados,",
+      "cifra": "128",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables'][\"SEN['PP']\"]"
+    },
+    {
+      "texto": "Con 128 elegidos y 28 designados, PP y Vox",
+      "cifra": "28",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['DESIG_PPVOX']"
+    },
+    {
+      "texto": "designados, PP y Vox se quedan en 156 senadores, 5 por debajo",
+      "cifra": "156",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['PPVOX_S']"
+    },
+    {
+      "texto": "quedan en 156 senadores, 5 por debajo de los 161",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['FALTAN']"
+    },
+    {
+      "texto": "senadores, 5 por debajo de los 161 de los tres quintos.",
+      "cifra": "161",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['TRES5']"
+    },
+    {
+      "texto": "mayoría absoluta del Senado, 134, la tiene el PP solo.",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['MAY_S']"
+    },
+    {
+      "texto": "Formentera), que supera por 75 votos a Vicente Tur",
+      "cifra": "75",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['texto']['75'])"
+    },
+    {
+      "texto": "provisional del Senado, con el 94,9 % escrutado: un senador",
+      "cifra": "94,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['ESC_S']"
+    },
+    {
+      "texto": "29NSenadores por candidatura, con el 94,9 % escrutado. Sin los",
+      "cifra": "94,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['ESC_S']"
+    },
+    {
+      "texto": "94,9 % escrutado. Sin los 58 que designan los parlamentos",
+      "cifra": "58",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/mayorias-congreso-senado-elecciones-generales-29n.json')['variables']['DESIG']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "designados, 28 son del PP y de Vox, 23 de ellos del PP, según",
+      "cifra": "23",
+      "fuente": "https://www.europapress.es/nacional/noticia-senado-tiene-casi-60-escanos-asignados-margen-elecciones-23-pp-19-psoe-vox-20261026175641.html"
+    },
+    {
+      "texto": "PP y Vox esperaban «lograr 140 senadores» gracias al",
+      "cifra": "140",
+      "fuente": "https://www.europapress.es/nacional/noticia-pp-vox-esperan-lograr-140-senadores-gracias-pacto-concurrir-senado-20261026185958.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "quedan a 5 senadores de los tres quintos",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "de la mayoría absoluta de 176. El PP tiene 134 y Vox,",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "juntos suman 164, lejos de los 176.",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "absoluta de sus miembros», 176 diputados, y en la segunda,",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "diputados, y en la segunda, 48 horas después, basta",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "noes, como dice el artículo 99 de la Constitución.",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "tendrían 250, más que los tres quintos (210) que exige",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "suma de dos partidos llega a 176.",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "conjunta de la izquierda ganó tres de los cuatro senadores",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "izquierda ganó tres de los cuatro senadores en 2 provincias",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "una mayoría concreta: la de tres quintos, la que hace",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "que el Senado proponga a cuatro de los doce magistrados",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "proponga a cuatro de los doce magistrados del Tribunal",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "Constitucional (artículo 159). El Senado tiene 209",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "debajo de los 161 de los tres quintos. La mayoría",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "Los tres quintos del Constitucional",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "marca la mayoría absoluta, 176",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,372 @@
+{
+  "pieza": "vuelcos-municipios-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Vox sube en 7.071 de 8.063 municipios",
+      "cifra": "7.071",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['VOX']['sube']\"]"
+    },
+    {
+      "texto": "Vox sube en 7.071 de 8.063 municipios y el espacio",
+      "cifra": "8.063",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['VOX']['total']\"]"
+    },
+    {
+      "texto": "espacio de Sumar baja en 7.123: los vuelcos del 29N,",
+      "cifra": "7.123",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['SUMAR']['baja']\"]"
+    },
+    {
+      "texto": "Vox pasa del 12,4 % al 16,1 %. Frente",
+      "cifra": "12,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP23['VOX']\"]"
+    },
+    {
+      "texto": "Vox pasa del 12,4 % al 16,1 %. Frente Amplio y Podemos",
+      "cifra": "16,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['VOX']\"]"
+    },
+    {
+      "texto": "Amplio y Podemos conservan 66 votos de cada 100 de",
+      "cifra": "66",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['66'])"
+    },
+    {
+      "texto": "vuelco, Vox en El Tanque: +33,0 puntos. Y Avión votó",
+      "cifra": "33,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['PP']\"]"
+    },
+    {
+      "texto": "2023 y el 29N, Vox pasó del 12,4 % al 16,1 % del voto",
+      "cifra": "12,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP23['VOX']\"]"
+    },
+    {
+      "texto": "29N, Vox pasó del 12,4 % al 16,1 % del voto válido y",
+      "cifra": "16,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['VOX']\"]"
+    },
+    {
+      "texto": "del voto válido y subió en 7.071 de los 8.063 municipios",
+      "cifra": "7.071",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['VOX']['sube']\"]"
+    },
+    {
+      "texto": "válido y subió en 7.071 de los 8.063 municipios donde se",
+      "cifra": "8.063",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['VOX']['total']\"]"
+    },
+    {
+      "texto": "Amplio y Podemos, cayó del 12,3 % al 7,1 % y bajó en",
+      "cifra": "12,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP23['SUMAR']\"]"
+    },
+    {
+      "texto": "Podemos, cayó del 12,3 % al 7,1 % y bajó en 7.123. El",
+      "cifra": "7,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['SUMAR']\"]"
+    },
+    {
+      "texto": "12,3 % al 7,1 % y bajó en 7.123. El PP bajó del 33,3",
+      "cifra": "7.123",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['SUMAR']['baja']\"]"
+    },
+    {
+      "texto": "en 7.123. El PP bajó del 33,3 % al 33,0 % y el PSOE,",
+      "cifra": "33,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP23['PP']\"]"
+    },
+    {
+      "texto": "El PP bajó del 33,3 % al 33,0 % y el PSOE, del 31,7",
+      "cifra": "33,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['PP']\"]"
+    },
+    {
+      "texto": "al 33,0 % y el PSOE, del 31,7 % al 28,9 %, con el",
+      "cifra": "31,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP23['PSOE']\"]"
+    },
+    {
+      "texto": "y el PSOE, del 31,7 % al 28,9 %, con el voto exterior",
+      "cifra": "28,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['PSOE']\"]"
+    },
+    {
+      "texto": "coincide: el PP sube en votos en 4.818 municipios, pero en",
+      "cifra": "4.818",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['PP']['sube_v']\"]"
+    },
+    {
+      "texto": "pero en porcentaje solo en 3.754; el PSOE, en 4.551 y",
+      "cifra": "3.754",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['PP']['sube']\"]"
+    },
+    {
+      "texto": "solo en 3.754; el PSOE, en 4.551 y 3.610. Cuando votan",
+      "cifra": "4.551",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['PSOE']['sube_v']\"]"
+    },
+    {
+      "texto": "3.754; el PSOE, en 4.551 y 3.610. Cuando votan muchos",
+      "cifra": "3.610",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['PSOE']['sube']\"]"
+    },
+    {
+      "texto": "Vox crece en 50 de las 52 provincias.",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['VOX_SUBE_PR']"
+    },
+    {
+      "texto": "Vox crece en 50 de las 52 provincias. Donde más,",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['len(SUM_PR)']"
+    },
+    {
+      "texto": "Santa Cruz de Tenerife (+19,5), La Rioja (+7,9), Teruel",
+      "cifra": "19,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['19,5'])"
+    },
+    {
+      "texto": "Tenerife (+19,5), La Rioja (+7,9), Teruel (+5,8) y Huelva",
+      "cifra": "7,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['7,9'])"
+    },
+    {
+      "texto": "La Rioja (+7,9), Teruel (+5,8) y Huelva (+5,8); donde",
+      "cifra": "5,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['5,8'])"
+    },
+    {
+      "texto": "Teruel (+5,8) y Huelva (+5,8); donde menos, en Gipuzkoa",
+      "cifra": "5,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['5,8'])"
+    },
+    {
+      "texto": "donde menos, en Gipuzkoa (+0,6), Melilla (−6,8) y Ceuta",
+      "cifra": "0,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP23['BNG']\"]"
+    },
+    {
+      "texto": "Gipuzkoa (+0,6), Melilla (−6,8) y Ceuta (−8,2). Entre",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['6,8'])"
+    },
+    {
+      "texto": "Melilla (−6,8) y Ceuta (−8,2). Entre los municipios",
+      "cifra": "8,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['8,2'])"
+    },
+    {
+      "texto": "(Santa Cruz de Tenerife), +33,0 puntos.",
+      "cifra": "33,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['PP']\"]"
+    },
+    {
+      "texto": "Cruz de Tenerife): pasa del 0,0 % al 33,0 %, +33,0 puntos.",
+      "cifra": "0,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['PNV']['igual']\"]"
+    },
+    {
+      "texto": "Tenerife): pasa del 0,0 % al 33,0 %, +33,0 puntos. La",
+      "cifra": "33,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['PP']\"]"
+    },
+    {
+      "texto": "pasa del 0,0 % al 33,0 %, +33,0 puntos. La mayor caída,",
+      "cifra": "33,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP26['PP']\"]"
+    },
+    {
+      "texto": "de la Jara (Sevilla): del 39,3 % al 12,2 %.",
+      "cifra": "39,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['39,3'])"
+    },
+    {
+      "texto": "(Sevilla): del 39,3 % al 12,2 %.",
+      "cifra": "12,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['12,2'])"
+    },
+    {
+      "texto": "En 2023, Sumar sacó 3.014.628 votos en España sin",
+      "cifra": "3.014.628",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"VOT23['SUMAR']\"]"
+    },
+    {
+      "texto": "listas de cada comunidad suman 1.907.041 (6,7 %) y Podemos, 91.636",
+      "cifra": "1.907.041",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['1.907.041'])"
+    },
+    {
+      "texto": "comunidad suman 1.907.041 (6,7 %) y Podemos, 91.636",
+      "cifra": "6,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['ESP_FA']"
+    },
+    {
+      "texto": "1.907.041 (6,7 %) y Podemos, 91.636 (0,3 %): juntos, 66",
+      "cifra": "91.636",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['91.636'])"
+    },
+    {
+      "texto": "(6,7 %) y Podemos, 91.636 (0,3 %): juntos, 66 votos",
+      "cifra": "0,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['ESP_POD']"
+    },
+    {
+      "texto": "Podemos, 91.636 (0,3 %): juntos, 66 votos por cada 100 de",
+      "cifra": "66",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['66'])"
+    },
+    {
+      "texto": "mejor resiste es en Zaragoza (115), Valencia/València",
+      "cifra": "115",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['115'])"
+    },
+    {
+      "texto": "(115), Valencia/València (105) y Madrid (101); donde",
+      "cifra": "105",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['105'])"
+    },
+    {
+      "texto": "Valencia/València (105) y Madrid (101); donde más cae, en",
+      "cifra": "101",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['texto']['101'])"
+    },
+    {
+      "texto": "donde más cae, en Melilla (0), Ceuta (0) y Teruel",
+      "cifra": "0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['ESP_POD']"
+    },
+    {
+      "texto": "cae, en Melilla (0), Ceuta (0) y Teruel (10).",
+      "cifra": "0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['ESP_POD']"
+    },
+    {
+      "texto": "(0), Ceuta (0) y Teruel (10).",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['len(PARES)']"
+    },
+    {
+      "texto": "España, sin el exterior, es de 8,7 puntos; en el municipio",
+      "cifra": "8,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['PED_ESP']"
+    },
+    {
+      "texto": "medio, ponderado por censo, de 10,8. Entre los de más de",
+      "cifra": "10,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['PED_MED']"
+    },
+    {
+      "texto": "fue Avión (Ourense), con 1,9 puntos, seguido de Selaya",
+      "cifra": "1,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"ESP23['ERC']\"]"
+    },
+    {
+      "texto": "puntos, seguido de Selaya (2,1) y Bolaños de Calatrava",
+      "cifra": "2,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"DATOS['QUIETOS']['39082']\"]"
+    },
+    {
+      "texto": "(2,1) y Bolaños de Calatrava (2,6). Solo 150 se movieron",
+      "cifra": "2,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"DATOS['QUIETOS']['13023']\"]"
+    },
+    {
+      "texto": "de Calatrava (2,6). Solo 150 se movieron menos de",
+      "cifra": "150",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['MEN5']"
+    },
+    {
+      "texto": "entrada de Se Acabó la Fiesta (1,6 %) apuntan en esa dirección.",
+      "cifra": "1,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['ESP_SALF']"
+    },
+    {
+      "texto": "Vox sube en 7.071 municipios; el espacio",
+      "cifra": "7.071",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables'][\"SB['VOX']['sube']\"]"
+    },
+    {
+      "texto": "espacio de Sumar baja en 7.123Municipios donde",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['ESP_FA']"
+    },
+    {
+      "texto": "Vox crece en 50 de las 52 provinciasCambio",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['VOX_SUBE_PR']"
+    },
+    {
+      "texto": "Vox crece en 50 de las 52 provinciasCambio del",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vuelcos-municipios-elecciones-generales-29n.json')['variables']['len(SUM_PR)']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "conservan 66 votos de cada 100 de Sumar. El mayor vuelco,",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "los municipios de más de 1.000 electores, su mayor",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "en un municipio de más de 1.000 electores es el de Vox",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "juntos, 66 votos por cada 100 de entonces. Donde mejor",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "política institucional». Las tres frases, según el directo",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "10,8. Entre los de más de 1.000 electores, el que menos",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "150 se movieron menos de cinco puntos.",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "subeMunicipios de más de 1.000 electores: voto a Vox",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "bajaMunicipios de más de 1.000 electores con el mayor",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "bajaMunicipios de más de 1.000 electores con el mayor",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "bajaMunicipios de más de 1.000 electores con el mayor",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "bajaMunicipios de más de 1.000 electores con el mayor",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "y Podemos el 29N por cada 100 de Sumar en 2023, por",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "2023Municipios de más de 1.000 electores con menos",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "movieronMunicipios de más de 1.000 electores con más volatilidad",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    }
+  ],
+  "permitir_espana": []
+}

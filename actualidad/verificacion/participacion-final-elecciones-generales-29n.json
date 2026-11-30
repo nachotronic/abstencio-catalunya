@@ -1,0 +1,525 @@
+{
+  "pieza": "participacion-final-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "participación del 29N sube 9,1 puntos, hasta el 79,5",
+      "cifra": "9,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['D_PART']"
+    },
+    {
+      "texto": "sube 9,1 puntos, hasta el 79,5 %: la más alta desde",
+      "cifra": "79,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['P26']"
+    },
+    {
+      "texto": "Votó el 79,5 % del censo de residentes,",
+      "cifra": "79,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['P26']"
+    },
+    {
+      "texto": "del censo de residentes, 6,4 puntos más de lo que",
+      "cifra": "6,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['6,4'])"
+    },
+    {
+      "texto": "las encuestas. Subió en las 52 provincias, más en Ceuta,",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['len(PR)']"
+    },
+    {
+      "texto": "Boadilla del Monte votó el 88,8 %.",
+      "cifra": "88,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['88,8'])"
+    },
+    {
+      "texto": "Votaron 28.581.605 personas de las 35.958.964",
+      "cifra": "28.581.605",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['VOTANTES26']"
+    },
+    {
+      "texto": "28.581.605 personas de las 35.958.964 inscritas en el censo",
+      "cifra": "35.958.964",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['35.958.964'])"
+    },
+    {
+      "texto": "residentes en España: el 79,5 %, 9,1 puntos más que",
+      "cifra": "79,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['P26']"
+    },
+    {
+      "texto": "residentes en España: el 79,5 %, 9,1 puntos más que en julio",
+      "cifra": "9,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['D_PART']"
+    },
+    {
+      "texto": "que en julio de 2023. Son 3.837.383 votantes más que entonces.",
+      "cifra": "3.837.383",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['MAS_VOT']"
+    },
+    {
+      "texto": "Es la 2.ª más alta de las 17 generales, solo por",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['len(ORDEN)']"
+    },
+    {
+      "texto": "realidad la ha superado en 6,4 puntos. Y el 29N caía",
+      "cifra": "6,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['6,4'])"
+    },
+    {
+      "texto": "la democracia, la de 2019 (69,9 %).",
+      "cifra": "69,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"SERIE['1989_10']\"]"
+    },
+    {
+      "texto": "que ahora solo una vez: +9,1 puntos frente a 2023.",
+      "cifra": "9,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['D_PART']"
+    },
+    {
+      "texto": "la serie es la de 1982 (+12,6 puntos).",
+      "cifra": "12,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"SUBIDAS['1982_10']\"]"
+    },
+    {
+      "texto": "Los 7.377.359 electores que no votaron",
+      "cifra": "7.377.359",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['ABST26']"
+    },
+    {
+      "texto": "cualquier partido. Pero son 3.017.139 menos que en 2023, aunque",
+      "cifra": "3.017.139",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['3.017.139'])"
+    },
+    {
+      "texto": "aunque el censo ha crecido en 820.244 personas.",
+      "cifra": "820.244",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['820.244'])"
+    },
+    {
+      "texto": "participación subió en las 52 provincias. Donde más,",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['len(PR)']"
+    },
+    {
+      "texto": "provincias. Donde más, en Melilla (+20,8), Ceuta (+18,4), Araba/Álava",
+      "cifra": "20,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['20,8'])"
+    },
+    {
+      "texto": "Melilla (+20,8), Ceuta (+18,4), Araba/Álava (+12,8)",
+      "cifra": "18,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['18,4'])"
+    },
+    {
+      "texto": "Ceuta (+18,4), Araba/Álava (+12,8) y Bizkaia (+12,2);",
+      "cifra": "12,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['12,8'])"
+    },
+    {
+      "texto": "Araba/Álava (+12,8) y Bizkaia (+12,2); donde menos, en Cuenca",
+      "cifra": "12,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['12,2'])"
+    },
+    {
+      "texto": "donde menos, en Cuenca (+5,3), Ávila (+5,2) y Segovia",
+      "cifra": "5,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['5,3'])"
+    },
+    {
+      "texto": "en Cuenca (+5,3), Ávila (+5,2) y Segovia (+4,7). Después",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['5,2'])"
+    },
+    {
+      "texto": "Ávila (+5,2) y Segovia (+4,7). Después de Ceuta y",
+      "cifra": "4,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['4,7'])"
+    },
+    {
+      "texto": "fue Comunidad de Madrid (83,0 %) y la que menos, Melilla",
+      "cifra": "83,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['83,0'])"
+    },
+    {
+      "texto": "y la que menos, Melilla (70,6 %). La Comunidad de",
+      "cifra": "70,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['70,6'])"
+    },
+    {
+      "texto": "diputados elige, pasa del 74,1 % al 83,0 %.",
+      "cifra": "74,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['74,1'])"
+    },
+    {
+      "texto": "elige, pasa del 74,1 % al 83,0 %.",
+      "cifra": "83,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['83,0'])"
+    },
+    {
+      "texto": "del Monte (Madrid), con el 88,8 %, seguido de Dos Torres",
+      "cifra": "88,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['88,8'])"
+    },
+    {
+      "texto": "%, seguido de Dos Torres (88,7 %) y Campanario (88,7",
+      "cifra": "88,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['88,7'])"
+    },
+    {
+      "texto": "Torres (88,7 %) y Campanario (88,7 %). En el otro extremo,",
+      "cifra": "88,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['88,7'])"
+    },
+    {
+      "texto": "(Sevilla) se quedó en el 38,0 % y Avión (Ourense),",
+      "cifra": "38,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['38,0'])"
+    },
+    {
+      "texto": "y Avión (Ourense), en el 58,2 %.",
+      "cifra": "58,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['58,2'])"
+    },
+    {
+      "texto": "menos votaron fueron Arona (65,1 %), La Línea de la Concepción",
+      "cifra": "65,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['65,1'])"
+    },
+    {
+      "texto": "La Línea de la Concepción (65,8 %), Arrecife (66,4 %),",
+      "cifra": "65,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['65,8'])"
+    },
+    {
+      "texto": "Concepción (65,8 %), Arrecife (66,4 %), Granadilla de Abona",
+      "cifra": "66,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['66,4'])"
+    },
+    {
+      "texto": "%), Granadilla de Abona (67,0 %) y Adeje (67,8 %).",
+      "cifra": "67,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['67,0'])"
+    },
+    {
+      "texto": "de Abona (67,0 %) y Adeje (67,8 %). La participación",
+      "cifra": "67,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['67,8'])"
+    },
+    {
+      "texto": "La participación bajó en 21 de los 2.818 municipios",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['len(BAJA)']"
+    },
+    {
+      "texto": "participación bajó en 21 de los 2.818 municipios de más de",
+      "cifra": "2.818",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['len(G1000)']"
+    },
+    {
+      "texto": "Los 4.982 municipios de menos",
+      "cifra": "4.982",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"PEQ['nmun']\"]"
+    },
+    {
+      "texto": "1.000 habitantes votaron un 80,4 % (+4,4 puntos desde",
+      "cifra": "80,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"PEQ['p26']\"]"
+    },
+    {
+      "texto": "habitantes votaron un 80,4 % (+4,4 puntos desde 2023),",
+      "cifra": "4,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['4,4'])"
+    },
+    {
+      "texto": "ciudades de más de 100.000, un 79,9 % (+9,6). La subida",
+      "cifra": "79,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"GRAN['p26']\"]"
+    },
+    {
+      "texto": "más de 100.000, un 79,9 % (+9,6). La subida ha sido",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['9,6'])"
+    },
+    {
+      "texto": "habitantes, el PP sacó el 35,2 % y el PSOE el 31,2",
+      "cifra": "35,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"PEQ['PP']\"]"
+    },
+    {
+      "texto": "sacó el 35,2 % y el PSOE el 31,2 %; en las ciudades de",
+      "cifra": "31,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"PEQ['PSOE']\"]"
+    },
+    {
+      "texto": "ciudades de más de 100.000, el 34,0 % y el 28,2 %. Vox sacó",
+      "cifra": "34,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"GRAN['PP']\"]"
+    },
+    {
+      "texto": "de 100.000, el 34,0 % y el 28,2 %. Vox sacó el 15,9",
+      "cifra": "28,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"GRAN['PSOE']\"]"
+    },
+    {
+      "texto": "y el 28,2 %. Vox sacó el 15,9 % en los pueblos más",
+      "cifra": "15,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"PEQ['VOX']\"]"
+    },
+    {
+      "texto": "pueblos más pequeños y el 15,0 % en las ciudades grandes,",
+      "cifra": "15,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"GRAN['VOX']\"]"
+    },
+    {
+      "texto": "grandes, y el Frente Amplio, el 3,5 % y el 8,5 %.",
+      "cifra": "3,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"PEQ['FA']\"]"
+    },
+    {
+      "texto": "Frente Amplio, el 3,5 % y el 8,5 %.",
+      "cifra": "8,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"GRAN['FA']\"]"
+    },
+    {
+      "texto": "En los 1.081 municipios de más de",
+      "cifra": "1.081",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['len(V)']"
+    },
+    {
+      "texto": "ponderada por censo, es de -0,00 con Vox, 0,19 con el",
+      "cifra": "0,00",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['R_VOX'])"
+    },
+    {
+      "texto": "censo, es de -0,00 con Vox, 0,19 con el PP y -0,14 con",
+      "cifra": "0,19",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['R_PP']"
+    },
+    {
+      "texto": "con Vox, 0,19 con el PP y -0,14 con el PSOE. En el grupo",
+      "cifra": "0,14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['R_PSOE'])"
+    },
+    {
+      "texto": "participación subió menos (+6,7 puntos), Vox cambió",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['6,7'])"
+    },
+    {
+      "texto": "(+6,7 puntos), Vox cambió +3,3 puntos; en el que más",
+      "cifra": "3,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['3,3'])"
+    },
+    {
+      "texto": "puntos; en el que más subió (+12,8), +3,5.",
+      "cifra": "12,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['12,8'])"
+    },
+    {
+      "texto": "el que más subió (+12,8), +3,5.",
+      "cifra": "3,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"PEQ['FA']\"]"
+    },
+    {
+      "texto": "El voto en blanco fue el 1,3 % del voto válido (359.086",
+      "cifra": "1,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['BL26']"
+    },
+    {
+      "texto": "el 1,3 % del voto válido (359.086 papeletas) y el nulo,",
+      "cifra": "359.086",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['359.086'])"
+    },
+    {
+      "texto": "papeletas) y el nulo, el 1,1 % de los votantes (303.158).",
+      "cifra": "1,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['NU26']"
+    },
+    {
+      "texto": "el 1,1 % de los votantes (303.158). En 2023 fueron el",
+      "cifra": "303.158",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['303.158'])"
+    },
+    {
+      "texto": "(303.158). En 2023 fueron el 0,8 % y el 1,1 %. Entre",
+      "cifra": "0,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['0,8'])"
+    },
+    {
+      "texto": "2023 fueron el 0,8 % y el 1,1 %. Entre las nueve generales",
+      "cifra": "1,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['NU26']"
+    },
+    {
+      "texto": "más alto fue el de 2004 (1,6 %). Qué cuenta como",
+      "cifra": "1,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['1,6'])"
+    },
+    {
+      "texto": "y en 2023 votó menos del 10 % de ese censo, así",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['len(TOP_MAS)']"
+    },
+    {
+      "texto": "La participación del 29N, 79,5 %, es la 2.ª más alta",
+      "cifra": "79,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['P26']"
+    },
+    {
+      "texto": "es la 2.ª más alta de las 17 elecciones generalesVotantes",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['len(ORDEN)']"
+    },
+    {
+      "texto": "participación subió en las 19 comunidades y ciudades",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['len(CC)']"
+    },
+    {
+      "texto": "Donde más subió, Melilla: +20,8 puntosCambio de la participación",
+      "cifra": "20,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['20,8'])"
+    },
+    {
+      "texto": "La participación subió en 6.916 de los 8.131 municipiosCambio",
+      "cifra": "6.916",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['N_SUBE']"
+    },
+    {
+      "texto": "participación subió en 6.916 de los 8.131 municipiosCambio de",
+      "cifra": "8.131",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['N_MUN']"
+    },
+    {
+      "texto": "1.000 electores que más votó: 88,8 %Participación del 29N",
+      "cifra": "88,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['88,8'])"
+    },
+    {
+      "texto": "Castillo de las Guardas: 38,0 %Participación del 29N",
+      "cifra": "38,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['texto']['38,0'])"
+    },
+    {
+      "texto": "1.000 habitantes votaron un 80,4 %; las ciudades de más",
+      "cifra": "80,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"PEQ['p26']\"]"
+    },
+    {
+      "texto": "ciudades de más de 100.000, un 79,9 %Participación en 2023",
+      "cifra": "79,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables'][\"GRAN['p26']\"]"
+    },
+    {
+      "texto": "El voto en blanco, 1,3 % del voto válidoVoto",
+      "cifra": "1,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/participacion-final-elecciones-generales-29n.json')['variables']['BL26']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "antes de la veda daba un 73,1 %, como contamos en",
+      "cifra": "73,1",
+      "fuente": "https://mapaelectoral.es/actualidad/participacion-elecciones-generales-29n-prevision/"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "Ceuta y Melilla, entre las ocho que más suben están",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "ocho que más suben están las tres provincias vascas, las",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "tres provincias vascas, las cuatro catalanas y Huelva,",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "los municipios de más de 1.000 electores, donde unos",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "Entre las ciudades de más de 20.000 electores, las que menos",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "2.818 municipios de más de 1.000 electores.",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "4.982 municipios de menos de 1.000 habitantes votaron un",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "y las ciudades de más de 100.000, un 79,9 % (+9,6). La",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "En los pueblos de menos de 1.000 habitantes, el PP sacó",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "en las ciudades de más de 100.000, el 34,0 % y el 28,2",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "1.081 municipios de más de 5.000 electores, la relación",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "0,8 % y el 1,1 %. Entre las nueve generales desde 2004,",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "Monte, el municipio de más de 1.000 electores que más votó:",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "%Participación del 29N en los diez municipios con más de",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "diez municipios con más de 1.000 electores que más votaron,",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "%Participación del 29N en los diez municipios con más de",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "diez municipios con más de 1.000 electores que menos",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "Los pueblos de menos de 1.000 habitantes votaron un",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "%; las ciudades de más de 100.000, un 79,9 %Participación",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "Vox?Municipios de más de 5.000 electores: cambio de",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "Los municipios grandes, en cinco grupos según cuánto",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "participaciónMunicipios de más de 5.000 electores en cinco grupos",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "más de 5.000 electores en cinco grupos con el mismo",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    }
+  ],
+  "permitir_espana": []
+}

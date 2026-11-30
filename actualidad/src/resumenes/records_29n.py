@@ -122,6 +122,7 @@ def frase(k):
 
 
 rp, rs, rv = REC['PP']['mil'], REC['PSOE']['mil'], REC['VOX']['mil']
+N_UNO_200 = int((UNO["votantes"] < 200).sum())
 cuerpo = f'''
 <p data-tipo="dato">El municipio de más de 1.000 electores que más votó al PP el 29N fue <strong>{INFO.at[rp[0], "n"]}</strong> ({INFO.at[rp[0], "prov"]}): el {p(rp[1])} % del voto válido, más del doble que en el conjunto de España ({p(ESP["PP"])} %). El del PSOE fue {INFO.at[rs[0], "n"]} ({INFO.at[rs[0], "prov"]}), con el {p(rs[1])} %, y el de Vox, {INFO.at[rv[0], "n"]} ({INFO.at[rv[0], "prov"]}), con el {p(rv[1])} %.</p>
 <p data-tipo="dato">El resto de récords, entre los municipios de más de 1.000 electores: {ord_([frase(k) for k in PARTIDOS if k not in ("PP", "PSOE", "VOX") and "mil" in REC[k]])}.</p>

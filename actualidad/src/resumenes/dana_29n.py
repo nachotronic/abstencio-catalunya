@@ -109,6 +109,9 @@ g_big = figura('Los mayores municipios de la DANA', 'Voto el 29N y cambio desde 
 # ---------------------------------------------------------------- texto
 dd = lambda k: d('dana', k) - d('resto', k)
 camb_txt = ord_([f'{f["n"]} ({nom(f["g23"])} → {nom(f["g26"])})' for _, f in CAMB.sort_values('censo', ascending=False).head(6).iterrows()])
+G26d, G23d = G26.to_dict(), G23.to_dict()
+N_SUBE_VOX, N_BAJA_PSOE = int((XD.dVOX > 0).sum()), int((XD.dPSOE < 0).sum())
+SOT_CHERA_2023 = int(M23.loc["46234", "PP"])
 cuerpo = f'''
 <p data-tipo="dato">Los 74 municipios valencianos que la DANA del 29 de octubre de 2024 dejó en el anexo del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2024-22928">Real Decreto-ley 6/2024</a> votaron el 29N por primera vez en unas generales desde la riada. El PP fue el partido más votado en su conjunto, con el {p(T["dana"]["PP"])} % de los votos a candidaturas, por delante del PSOE ({p(T["dana"]["PSOE"])} %), Vox ({p(T["dana"]["VOX"])} %) y el Frente Amplio, con Compromís dentro ({p(T["dana"]["FA"])} %). En 2023, el PSOE iba primero, con el {p(T["dana"]["PSOE23"])} %, y el PP sacaba el {p(T["dana"]["PP23"])} %.</p>
 <p data-tipo="dato">Pero el cambio se parece mucho al del resto de la provincia. En los 74 pueblos, el PSOE baja {p(-d("dana", "PSOE"))} puntos; en el resto de la provincia de Valencia, sin la capital, {p(-d("resto", "PSOE"))}. Vox sube {p(d("dana", "VOX"))} en la zona de la DANA y {p(d("resto", "VOX"))} fuera de ella. El PP {"baja" if d("dana", "PP") < 0 else "sube"} {p(abs(d("dana", "PP")))} puntos en la zona de la DANA y {"baja" if d("resto", "PP") < 0 else "sube"} {p(abs(d("resto", "PP")))} en el resto.</p>

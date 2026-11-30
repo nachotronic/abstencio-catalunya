@@ -1,0 +1,427 @@
+{
+  "pieza": "escanos-votos-sin-escano-elecciones-generales-29n",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "de Asturias se decidió por 122 votos, y 2.380.169 votos",
+      "cifra": "122",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['122'])"
+    },
+    {
+      "texto": "decidió por 122 votos, y 2.380.169 votos se quedaron sin",
+      "cifra": "2.380.169",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['PERD_TOT']"
+    },
+    {
+      "texto": "Canaria cada escaño le costó 64.301 votos y al Frente Amplio,",
+      "cifra": "64.301",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['64.301'])"
+    },
+    {
+      "texto": "votos y al Frente Amplio, 146.701. Con una sola circunscripción,",
+      "cifra": "146.701",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['146.701'])"
+    },
+    {
+      "texto": "circunscripción, PP y Vox tendrían 178 escaños. Y falta el",
+      "cifra": "178",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['pp_vox_u']"
+    },
+    {
+      "texto": "El último de los 350 escaños que se repartieron",
+      "cifra": "350",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['ESC_TOT']"
+    },
+    {
+      "texto": "Frente Amplio le faltaron 122 votos para quitárselo,",
+      "cifra": "122",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['122'])"
+    },
+    {
+      "texto": "votos para quitárselo, el 0,02 % del voto válido de",
+      "cifra": "0,02",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['0,02'])"
+    },
+    {
+      "texto": "Almería, donde el PP se quedó a 493 votos de arrebatar el",
+      "cifra": "493",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['493'])"
+    },
+    {
+      "texto": "escaño a Vox, y Cuenca, a 661 votos (el PP frente",
+      "cifra": "661",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['661'])"
+    },
+    {
+      "texto": "(el PP frente a Vox). En 4 provincias el último",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['RATIO']"
+    },
+    {
+      "texto": "escrutinio provisional terminado (100,0 % de las mesas), estos",
+      "cifra": "100,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"TO['esc']\"]"
+    },
+    {
+      "texto": "d’Hondt con la barrera del 3 % coincide, provincia",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['AA']\"]"
+    },
+    {
+      "texto": "PP en Madrid, que pasó de 15 a 16 diputados mientras",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['len(ORDEN)']"
+    },
+    {
+      "texto": "Madrid, que pasó de 15 a 16 diputados mientras el",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"PR['46']['el']\"]"
+    },
+    {
+      "texto": "mientras el PSOE bajaba de 11 a 10, una historia que",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['FA']\"]"
+    },
+    {
+      "texto": "mientras el PSOE bajaba de 11 a 10, una historia que contamos",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"UNICA0['ERC']\"]"
+    },
+    {
+      "texto": "Hay 11 provincias donde el",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['FA']\"]"
+    },
+    {
+      "texto": "más ajustadas: Asturias (122 votos de margen; 8.673",
+      "cifra": "122",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['122'])"
+    },
+    {
+      "texto": "Asturias (122 votos de margen; 8.673 votos válidos desde",
+      "cifra": "8.673",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['8.673'])"
+    },
+    {
+      "texto": "fuera en 2023), Almería (493 votos de margen; 2.796",
+      "cifra": "493",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['493'])"
+    },
+    {
+      "texto": "Almería (493 votos de margen; 2.796 votos válidos desde",
+      "cifra": "2.796",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['2.796'])"
+    },
+    {
+      "texto": "desde fuera en 2023), Burgos (873 votos de margen; 2.118",
+      "cifra": "873",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['873'])"
+    },
+    {
+      "texto": "Burgos (873 votos de margen; 2.118 votos válidos desde",
+      "cifra": "2.118",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['2.118'])"
+    },
+    {
+      "texto": "fuera en 2023), La Rioja (1.464 votos de margen; 1.478",
+      "cifra": "1.464",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['1.464'])"
+    },
+    {
+      "texto": "Rioja (1.464 votos de margen; 1.478 votos válidos desde",
+      "cifra": "1.478",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['1.478'])"
+    },
+    {
+      "texto": "fuera en 2023), A Coruña (1.514 votos de margen; 10.243",
+      "cifra": "1.514",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['1.514'])"
+    },
+    {
+      "texto": "Coruña (1.514 votos de margen; 10.243 votos válidos desde",
+      "cifra": "10.243",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['10.243'])"
+    },
+    {
+      "texto": "2023) y València/Valencia (1.558 votos de margen; 7.377",
+      "cifra": "1.558",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['1.558'])"
+    },
+    {
+      "texto": "València/Valencia (1.558 votos de margen; 7.377 votos válidos desde",
+      "cifra": "7.377",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['7.377'])"
+    },
+    {
+      "texto": "Repartidos los 350 escaños, a Coalición",
+      "cifra": "350",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['ESC_TOT']"
+    },
+    {
+      "texto": "cada diputado le salió por 64.301 votos, el precio más",
+      "cifra": "64.301",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['64.301'])"
+    },
+    {
+      "texto": "al Frente Amplio le costó 146.701 votos cada uno y a Adelante",
+      "cifra": "146.701",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['146.701'])"
+    },
+    {
+      "texto": "uno y a Adelante Andalucía, 135.264. Al PP, 69.540; al PSOE,",
+      "cifra": "135.264",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['135.264'])"
+    },
+    {
+      "texto": "Andalucía, 135.264. Al PP, 69.540; al PSOE, 70.391; a",
+      "cifra": "69.540",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['69.540'])"
+    },
+    {
+      "texto": "135.264. Al PP, 69.540; al PSOE, 70.391; a Vox, 87.560.",
+      "cifra": "70.391",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['70.391'])"
+    },
+    {
+      "texto": "69.540; al PSOE, 70.391; a Vox, 87.560.",
+      "cifra": "87.560",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['87.560'])"
+    },
+    {
+      "texto": "escaño: Se Acabó La Fiesta, con 462.368, Podemos, con 91.650,",
+      "cifra": "462.368",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['SALF']\"]"
+    },
+    {
+      "texto": "con 462.368, Podemos, con 91.650, Frente Obrero, con",
+      "cifra": "91.650",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['PODEMOS']\"]"
+    },
+    {
+      "texto": "91.650, Frente Obrero, con 89.630, PACMA, con 83.723,",
+      "cifra": "89.630",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['FO']\"]"
+    },
+    {
+      "texto": "Obrero, con 89.630, PACMA, con 83.723, Alhora, con 54.111",
+      "cifra": "83.723",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['PACMA']\"]"
+    },
+    {
+      "texto": "PACMA, con 83.723, Alhora, con 54.111 y Democracia21, con",
+      "cifra": "54.111",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['ALHORA']\"]"
+    },
+    {
+      "texto": "54.111 y Democracia21, con 53.243.",
+      "cifra": "53.243",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['D21']\"]"
+    },
+    {
+      "texto": "cada diputado de Soria hay 34.006 electores; detrás de",
+      "cifra": "34.006",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['34.006'])"
+    },
+    {
+      "texto": "detrás de cada uno de Madrid, 132.551, 3,9 veces más. La provincia",
+      "cifra": "132.551",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['132.551'])"
+    },
+    {
+      "texto": "cada uno de Madrid, 132.551, 3,9 veces más. La provincia",
+      "cifra": "3,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['RATIO']"
+    },
+    {
+      "texto": "electores por escaño es Teruel (33.452) y la que más, Madrid",
+      "cifra": "33.452",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['33.452'])"
+    },
+    {
+      "texto": "(33.452) y la que más, Madrid (132.551).",
+      "cifra": "132.551",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['132.551'])"
+    },
+    {
+      "texto": "entre Soria y Madrid es de 3,9 veces en electores por",
+      "cifra": "3,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['RATIO']"
+    },
+    {
+      "texto": "entrar está muy por encima del 3 % que fija la ley.",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['AA']\"]"
+    },
+    {
+      "texto": "El 29N, 2.380.169 votos fueron a candidaturas",
+      "cifra": "2.380.169",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['PERD_TOT']"
+    },
+    {
+      "texto": "escaño en su provincia: el 8,4 % del voto válido. En",
+      "cifra": "8,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['8,4'])"
+    },
+    {
+      "texto": "exterior ya contado, fueron 1.930.424, el 7,8 %. A ellos se",
+      "cifra": "1.930.424",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['PERD23']"
+    },
+    {
+      "texto": "contado, fueron 1.930.424, el 7,8 %. A ellos se suman",
+      "cifra": "7,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['7,8'])"
+    },
+    {
+      "texto": "7,8 %. A ellos se suman los 359.086 votos en blanco, que",
+      "cifra": "359.086",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"TO['bl']\"]"
+    },
+    {
+      "texto": "para calcular la barrera del 3 % pero no van a nadie.",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['AA']\"]"
+    },
+    {
+      "texto": "Melilla, elige un solo diputado; 54,3 % del voto válido, sin",
+      "cifra": "54,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['54,3'])"
+    },
+    {
+      "texto": "contar los blancos), Melilla (48,9 %) y Huesca (26,0 %).",
+      "cifra": "48,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['48,9'])"
+    },
+    {
+      "texto": "Melilla (48,9 %) y Huesca (26,0 %). Donde menos, en",
+      "cifra": "26,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['26,0'])"
+    },
+    {
+      "texto": "Donde menos, en Zaragoza (2,9 %). Por partidos, los",
+      "cifra": "2,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['texto']['2,9'])"
+    },
+    {
+      "texto": "fueron el Frente Amplio (572.270), Vox (503.609), Se",
+      "cifra": "572.270",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['FA']\"]"
+    },
+    {
+      "texto": "Frente Amplio (572.270), Vox (503.609), Se Acabó La Fiesta",
+      "cifra": "503.609",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['VOX']\"]"
+    },
+    {
+      "texto": "(503.609), Se Acabó La Fiesta (462.368) y Adelante Andalucía",
+      "cifra": "462.368",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['SALF']\"]"
+    },
+    {
+      "texto": "(462.368) y Adelante Andalucía (139.542).",
+      "cifra": "139.542",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"SIN['AA']\"]"
+    },
+    {
+      "texto": "repartidos por d’Hondt entre los 350 escaños de una sola",
+      "cifra": "350",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['ESC_TOT']"
+    },
+    {
+      "texto": "sin barrera, el PP tendría 120 (-14), el PSOE tendría",
+      "cifra": "120",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"UNICA0['PP']\"]"
+    },
+    {
+      "texto": "barrera, el PP tendría 120 (-14), el PSOE tendría 105",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['PP']\"])"
+    },
+    {
+      "texto": "120 (-14), el PSOE tendría 105 (-11), Vox tendría 58",
+      "cifra": "105",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"UNICA0['PSOE']\"]"
+    },
+    {
+      "texto": "(-14), el PSOE tendría 105 (-11), Vox tendría 58 (+6)",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['FA']\"]"
+    },
+    {
+      "texto": "tendría 105 (-11), Vox tendría 58 (+6) y el Frente Amplio",
+      "cifra": "58",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"UNICA0['VOX']\"]"
+    },
+    {
+      "texto": "105 (-11), Vox tendría 58 (+6) y el Frente Amplio",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['VOX']\"]"
+    },
+    {
+      "texto": "el Frente Amplio tendría 24 (+11).",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"UNICA0['FA']\"]"
+    },
+    {
+      "texto": "Frente Amplio tendría 24 (+11).",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['FA']\"]"
+    },
+    {
+      "texto": "Canaria. PP y Vox, que suman 186 escaños con el sistema",
+      "cifra": "186",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['pp_vox']"
+    },
+    {
+      "texto": "sistema actual, tendrían 178; con una barrera del",
+      "cifra": "178",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['pp_vox_u']"
+    },
+    {
+      "texto": "178; con una barrera del 3 % en toda España, 196.",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables'][\"DIF['AA']\"]"
+    },
+    {
+      "texto": "barrera del 3 % en toda España, 196. La mayoría absoluta",
+      "cifra": "196",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/escanos-votos-sin-escano-elecciones-generales-29n.json')['variables']['pp_vox_u3']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "el extranjero en 2023. Las seis más ajustadas: Asturias",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "población, y en las que eligen tres, cuatro o cinco diputados",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "y en las que eligen tres, cuatro o cinco diputados la",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "que eligen tres, cuatro o cinco diputados la barrera",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "mayoría absoluta está en 176.",
+      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
+    },
+    {
+      "texto": "cada provincia el 29N. Las diez más ajustadas; el color",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "cada provincia el 29N: las cinco con menos y las cinco",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "las cinco con menos y las cinco con más",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    }
+  ],
+  "permitir_espana": []
+}

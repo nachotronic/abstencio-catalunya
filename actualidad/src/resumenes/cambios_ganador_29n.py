@@ -114,9 +114,9 @@ g_prov = figura(f'{len(PR_CAM)} provincias cambian de color', 'Partido más vota
                 [(nom(k), col(k)) for k, _ in PR26.most_common()])
 
 g_ccaa = figura(f'Por comunidades: {len(CC_CAM)} {"cambia" if len(CC_CAM) == 1 else "cambian"} de ganador', 'Partido más votado en cada comunidad y ciudad autónoma, en 2023 y el 29N',
-                '<div class="tbl"><table><thead><tr><th>Comunidad</th><th>2023</th><th>29N</th><th class="n">Ventaja (puntos)</th></tr></thead><tbody>'
-                + ''.join(f'<tr{" style=\"font-weight:600\"" if c in CC_CAM.index else ""}><td>{esc(f["n"])}</td><td><i class="sw" style="background:{col(f["g23"])}"></i> {nom(f["g23"])}</td>'
-                          f'<td><i class="sw" style="background:{col(f["g26"])}"></i> {nom(f["g26"])}</td><td class="n">{p(f["pct_m"])}</td></tr>' for c, f in CC.sort_values('n').iterrows())
+                '<div class="tbl"><table><thead><tr><th class="n">N.º</th><th>Comunidad</th><th>2023</th><th>29N</th><th class="n">Ventaja (puntos)</th></tr></thead><tbody>'
+                + ''.join(f'<tr{" style=\"font-weight:600\"" if c in CC_CAM.index else ""}><td class="n">{i}</td><td>{esc(f["n"])}</td><td><i class="sw" style="background:{col(f["g23"])}"></i> {nom(f["g23"])}</td>'
+                          f'<td><i class="sw" style="background:{col(f["g26"])}"></i> {nom(f["g26"])}</td><td class="n">{p(f["pct_m"])}</td></tr>' for i, (c, f) in enumerate(CC.sort_values('n').iterrows(), 1))
                 + '</tbody></table></div>', 'Fuente: Ministerio del Interior. Sin voto exterior. Cálculo propio.')
 
 g_dist = figura(f'{n(len(DIST))} municipios votaron distinto de su provincia', 'Municipios de más de 20.000 electores cuyo ganador no es el de su provincia, de más a menos electores',
@@ -128,6 +128,7 @@ g_dist = figura(f'{n(len(DIST))} municipios votaron distinto de su provincia', '
 top_fl = FLUJOS[0]; seg_fl = FLUJOS[1] if len(FLUJOS) > 1 else None
 neto = sorted(GANA_NETO.items(), key=lambda x: -x[1])
 cap_txt = ord_([f'{f["n"]} ({nom(f["g23"])} → {nom(f["g26"])})' for _, f in CAP_CAM.iterrows()])
+DIF_GAN = {k: GAN26[k] - GAN23.get(k, 0) for k in GAN26}
 cuerpo = f'''
 <p data-tipo="dato">El 29N, <strong>{n(NCAM)} municipios</strong> eligieron un partido más votado distinto del de julio de 2023: uno de cada {round(NVAL / NCAM) if NCAM else 0} de los {n(NVAL)} que tuvieron ganador claro en las dos elecciones. Viven en ellos el {p(CENSO_CAM)} % de los electores. El cambio más repetido es el de {nom(top_fl[0][0])} a {nom(top_fl[0][1])}, en {n(top_fl[1])} municipios{f", seguido del de {nom(seg_fl[0][0])} a {nom(seg_fl[0][1])}, en {n(seg_fl[1])}" if seg_fl else ""}.</p>
 <p data-tipo="dato">Haciendo cuentas, quien más municipios suma es {nom(neto[0][0])} ({neto[0][1]:+d}) y quien más pierde, {nom(neto[-1][0])} ({neto[-1][1]:+d}). El PP es el más votado en {n(GAN26["PP"])} municipios ({GAN26["PP"] - GAN23.get("PP", 0):+d} desde 2023) y el PSOE, en {n(GAN26["PSOE"])} ({GAN26["PSOE"] - GAN23.get("PSOE", 0):+d}). Vox gana en {n(GAN26.get("VOX", 0))}, frente a {n(GAN23.get("VOX", 0))} en 2023.</p>
