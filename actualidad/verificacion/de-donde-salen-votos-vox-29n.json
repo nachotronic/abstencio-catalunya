@@ -1,0 +1,498 @@
+{
+ "pieza": "de-donde-salen-votos-vox-29n",
+ "cifras": [
+  {
+   "texto": "Vox sumó el 29N 1.521.108 votos",
+   "cifra": "1.521.108",
+   "calculo": "RES['vdif']"
+  },
+  {
+   "texto": "resultado coinciden en que entre el 21 % y el",
+   "cifra": "21",
+   "calculo": "abs(RES['ab_min'])*100"
+  },
+  {
+   "texto": "coinciden en que entre el 21 % y el 25 % de sus",
+   "cifra": "25",
+   "calculo": "abs(RES['ab_max'])*100"
+  },
+  {
+   "texto": "Vox pasó de 3.034.117 votos",
+   "cifra": "3.034.117",
+   "calculo": "RES['v23']"
+  },
+  {
+   "texto": "votos en las generales de 2023 a 4.555.225 el 29N",
+   "cifra": "4.555.225",
+   "calculo": "RES['v26']"
+  },
+  {
+   "texto": "contar el voto exterior: del 12,4 % al 16,1",
+   "cifra": "12,4",
+   "calculo": "abs(RES['p23'])*100"
+  },
+  {
+   "texto": "voto exterior: del 12,4 % al 16,1 % del",
+   "cifra": "16,1",
+   "calculo": "abs(RES['p26'])*100"
+  },
+  {
+   "texto": "válido. En la misma noche votaron 3.849.626 personas",
+   "cifra": "3.849.626",
+   "calculo": "RES['dvot']"
+  },
+  {
+   "texto": "programación lineal lphom estima que 889.423 de los",
+   "cifra": "889.423",
+   "calculo": "RES['lp_ab']"
+  },
+  {
+   "texto": "del 29N no votaron en 2023: el 22,2 % (intervalo",
+   "cifra": "22,2",
+   "calculo": "abs(RES['lp_ab_sh'])*100"
+  },
+  {
+   "texto": "22,2 % (intervalo del 95 %: 20,3–24,0 %",
+   "cifra": "20,3",
+   "calculo": "abs(RES['lphom_ABST_lo'])*100"
+  },
+  {
+   "texto": "% (intervalo del 95 %: 20,3–24,0 %). La",
+   "cifra": "24,0",
+   "calculo": "abs(RES['lphom_ABST_hi'])*100"
+  },
+  {
+   "texto": "%). La regresión ecológica da 830.686, el 20,7",
+   "cifra": "830.686",
+   "calculo": "RES['er_ab']"
+  },
+  {
+   "texto": "regresión ecológica da 830.686, el 20,7 %. La",
+   "cifra": "20,7",
+   "calculo": "abs(RES['er_ab_sh'])*100"
+  },
+  {
+   "texto": "resultado, eleva la cifra a 1.022.537, el 25,4",
+   "cifra": "1.022.537",
+   "calculo": "RES['ci_ab']"
+  },
+  {
+   "texto": "eleva la cifra a 1.022.537, el 25,4 %",
+   "cifra": "25,4",
+   "calculo": "abs(RES['ci_ab_sh'])*100"
+  },
+  {
+   "texto": "Según lphom, el PSOE recibió 1.392.701 votos",
+   "cifra": "1.392.701",
+   "calculo": "RES['lp_ab_psoe']"
+  },
+  {
+   "texto": "ningún otro partido; el PP, 246.918. La subida",
+   "cifra": "246.918",
+   "calculo": "RES['lp_ab_pp']"
+  },
+  {
+   "texto": "2023 y el cambio de Vox es de −0,21. Es negativa",
+   "cifra": "0,21",
+   "calculo": "abs(RES['r_part0'])"
+  },
+  {
+   "texto": "trasvase del PP a Vox: lphom, 101.190 votos",
+   "cifra": "101.190",
+   "calculo": "RES['lp_ppvox']"
+  },
+  {
+   "texto": "Vox: lphom, 101.190 votos, el 1,4 % de los",
+   "cifra": "1,4",
+   "calculo": "abs(RES['lp_ppvox_p'])*100"
+  },
+  {
+   "texto": "del PP de 2023; la regresión, 116.220. Y algo",
+   "cifra": "116.220",
+   "calculo": "RES['er_ppvox']"
+  },
+  {
+   "texto": "sentido contrario, de Vox al PP: 122.706 según",
+   "cifra": "122.706",
+   "calculo": "RES['lp_voxpp']"
+  },
+  {
+   "texto": "al PP: 122.706 según lphom y 145.441 según",
+   "cifra": "145.441",
+   "calculo": "RES['er_voxpp']"
+  },
+  {
+   "texto": "haber votado al PP en 2023, el 21,5 % decía",
+   "cifra": "21,5",
+   "calculo": "abs(RES['cis_ppvox_raw'])*100"
+  },
+  {
+   "texto": "real, la matriz del CIS estima 849.990 votos",
+   "cifra": "849.990",
+   "calculo": "RES['ci_ppvox']"
+  },
+  {
+   "texto": "849.990 votos del PP a Vox y 468.394 de Vox",
+   "cifra": "468.394",
+   "calculo": "RES['ci_voxpp']"
+  },
+  {
+   "texto": "468.394 de Vox al PP: un saldo de 381.596 a favor",
+   "cifra": "381.596",
+   "calculo": "RES['ci_neto']"
+  },
+  {
+   "texto": "favor de Vox. Con esa cuenta, el 21,1 % de los",
+   "cifra": "21,1",
+   "calculo": "abs(RES['ci_pp_sh'])*100"
+  },
+  {
+   "texto": "dos, sección a sección, era de 0,51. Si muchos",
+   "cifra": "0,51",
+   "calculo": "abs(RES['r_pp_vox23'])"
+  },
+  {
+   "texto": "la muestra del CIS, solo el 23,5 % de quienes",
+   "cifra": "23,5",
+   "calculo": "abs(RES['rec_pp'])*100"
+  },
+  {
+   "texto": "al PP, cuando el PP sacó el 32,6 % de los",
+   "cifra": "32,6",
+   "calculo": "abs(RES['real_pp'])*100"
+  },
+  {
+   "texto": "secciones; el PSOE aparece con el 41,5 %, frente",
+   "cifra": "41,5",
+   "calculo": "abs(RES['rec_psoe'])*100"
+  },
+  {
+   "texto": "aparece con el 41,5 %, frente a un 31,5 % real",
+   "cifra": "31,5",
+   "calculo": "abs(RES['real_psoe'])*100"
+  },
+  {
+   "texto": "entre los dos cambios es de −0,44, y de",
+   "cifra": "0,44",
+   "calculo": "abs(RES['r_dvox_dpp'])"
+  },
+  {
+   "texto": "dos cambios es de −0,44, y de −0,40 comparando",
+   "cifra": "0,40",
+   "calculo": "abs(RES['r_dvox_dpp_d'])"
+  },
+  {
+   "texto": "la regresión estiman que unos 236.837 votantes",
+   "cifra": "236.837",
+   "calculo": "RES['ps_eco']"
+  },
+  {
+   "texto": "2023 votaron a Vox el 29N, el 3,3 % de los",
+   "cifra": "3,3",
+   "calculo": "abs(RES['ps_p'])*100"
+  },
+  {
+   "texto": "la encuesta del CIS ajustada, 164.453. Es poco",
+   "cifra": "164.453",
+   "calculo": "RES['ps_cis']"
+  },
+  {
+   "texto": "votantes de Sumar: según lphom, 294.157 de ellos",
+   "cifra": "294.157",
+   "calculo": "RES['lp_izq_psoe']"
+  },
+  {
+   "texto": "electorado: en Araba/Álava (56 % de exabstencionistas",
+   "cifra": "56",
+   "calculo": "abs(RES['ab_01'])*100"
+  },
+  {
+   "texto": "(56 % de exabstencionistas, 31 % de votantes",
+   "cifra": "31",
+   "calculo": "abs(RES['vv_01'])*100"
+  },
+  {
+   "texto": "votantes de Vox de 2023), Bizkaia (55 % de exabstencionistas",
+   "cifra": "55",
+   "calculo": "abs(RES['ab_48'])*100"
+  },
+  {
+   "texto": "(55 % de exabstencionistas, 27 % de votantes",
+   "cifra": "27",
+   "calculo": "abs(RES['vv_48'])*100"
+  },
+  {
+   "texto": "votantes de Vox de 2023) y Ourense (47 % de exabstencionistas",
+   "cifra": "47",
+   "calculo": "abs(RES['ab_32'])*100"
+  },
+  {
+   "texto": "(47 % de exabstencionistas, 29 % de votantes",
+   "cifra": "29",
+   "calculo": "abs(RES['vv_32'])*100"
+  },
+  {
+   "texto": "la mayoría repite: en Murcia (74 %), Salamanca",
+   "cifra": "74",
+   "calculo": "abs(RES['vv_30'])*100"
+  },
+  {
+   "texto": "en Murcia (74 %), Salamanca (74 %), Segovia",
+   "cifra": "74",
+   "calculo": "abs(RES['vv_30'])*100"
+  },
+  {
+   "texto": "%), Salamanca (74 %), Segovia (74 %) y Zaragoza",
+   "cifra": "74",
+   "calculo": "abs(RES['vv_30'])*100"
+  },
+  {
+   "texto": "%), Segovia (74 %) y Zaragoza (74 %), casi",
+   "cifra": "74",
+   "calculo": "abs(RES['vv_30'])*100"
+  },
+  {
+   "texto": "el preelectoral del CIS, con 45.074 entrevistas",
+   "cifra": "45.074",
+   "calculo": "RES['cis_n']"
+  },
+  {
+   "texto": "codo con codo con el PSOE: el 25,2 % de los",
+   "cifra": "25,2",
+   "calculo": "abs(RES['e1824_vox'])*100"
+  },
+  {
+   "texto": "votarían lo elegían, frente al 23,9 % del",
+   "cifra": "23,9",
+   "calculo": "abs(RES['e1824_psoe'])*100"
+  },
+  {
+   "texto": "frente al 23,9 % del PSOE y el 15,9 % del",
+   "cifra": "15,9",
+   "calculo": "abs(RES['e1824_pp'])*100"
+  },
+  {
+   "texto": "PP. Entre los de 25 a 34, el 24,6 %. A partir",
+   "cifra": "24,6",
+   "calculo": "abs(RES['e2534_vox'])*100"
+  },
+  {
+   "texto": "partir de los 65 años, solo el 7,0 %. La",
+   "cifra": "7,0",
+   "calculo": "abs(RES['e65_vox'])*100"
+  },
+  {
+   "texto": "Entre los hombres de 18 a 24, el 31,4 % elegía",
+   "cifra": "31,4",
+   "calculo": "abs(RES['h1824'])*100"
+  },
+  {
+   "texto": "mujeres de la misma edad, el 18,5 %",
+   "cifra": "18,5",
+   "calculo": "abs(RES['m1824'])*100"
+  },
+  {
+   "texto": "la mitad estrenaba voto: el 46,3 % de los",
+   "cifra": "46,3",
+   "calculo": "abs(RES['o1824_nuevo'])*100"
+  },
+  {
+   "texto": "votar en 2023. Del resto, el 21,1 % ya había",
+   "cifra": "21,1",
+   "calculo": "abs(RES['ci_pp_sh'])*100"
+  },
+  {
+   "texto": "% ya había votado a Vox, el 13,9 % al PP",
+   "cifra": "13,9",
+   "calculo": "abs(RES['o1824_pp'])*100"
+  },
+  {
+   "texto": "a Vox, el 13,9 % al PP y el 13,7 % se había",
+   "cifra": "13,7",
+   "calculo": "abs(RES['o1824_abst'])*100"
+  },
+  {
+   "texto": "años votarán por primera vez el 29-N», y",
+   "cifra": "29",
+   "calculo": "abs(RES['vv_32'])*100"
+  },
+  {
+   "texto": "a toda España de una vez. Da 19 de 56",
+   "cifra": "19",
+   "calculo": "RES['gm_fuera']"
+  },
+  {
+   "texto": "España de una vez. Da 19 de 56 proporciones",
+   "cifra": "56",
+   "calculo": "abs(RES['ab_01'])*100"
+  },
+  {
+   "texto": "ejemplo, Vox habría retenido al 116 % de sus",
+   "cifra": "116",
+   "calculo": "abs(RES['gm_vv'])*100"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "23 de julio de 2023",
+   "motivo": "fecha"
+  },
+  {
+   "texto": "29 de noviembre de 2026",
+   "motivo": "fecha"
+  },
+  {
+   "texto": "estudio 3584",
+   "motivo": "número de estudio"
+  },
+  {
+   "texto": "2020",
+   "motivo": "año del método"
+  },
+  {
+   "texto": "Goodman (1953)",
+   "motivo": "año"
+  },
+  {
+   "texto": "en 1997",
+   "motivo": "año"
+  },
+  {
+   "texto": "del 22 al 28 de octubre",
+   "motivo": "fechas de campo"
+  },
+  {
+   "texto": "21 de noviembre",
+   "motivo": "fecha"
+  },
+  {
+   "texto": "Un 13,5% de quienes",
+   "motivo": "cita literal de Vozpópuli"
+  },
+  {
+   "texto": "apenas el 4,6% de los antiguos",
+   "motivo": "cita literal de Vozpópuli"
+  },
+  {
+   "texto": "Más de 1,6 millones de jóvenes de entre 18 y 21 años",
+   "motivo": "cita literal de Infobae"
+  },
+  {
+   "texto": "con un 22,1%",
+   "motivo": "cita literal de Infobae"
+  },
+  {
+   "texto": "el 37 % de las intenciones",
+   "motivo": "cita literal de El Grand Continent"
+  },
+  {
+   "texto": "de 18 a 24",
+   "motivo": "tramo de edad"
+  },
+  {
+   "texto": "entre 18 y 24",
+   "motivo": "tramo de edad"
+  },
+  {
+   "texto": "de 25 a 34",
+   "motivo": "tramo de edad"
+  },
+  {
+   "texto": "los 65 años",
+   "motivo": "tramo de edad"
+  },
+  {
+   "texto": "menores de 35",
+   "motivo": "tramo de edad"
+  },
+  {
+   "texto": "cumplido 18 años",
+   "motivo": "edad de voto"
+  },
+  {
+   "texto": "tres de cada cuatro",
+   "motivo": "redondeo de los porcentajes citados"
+  },
+  {
+   "texto": "entre los jóvenes de 18 a 24 años, con un 22,1%",
+   "motivo": "cita literal de Infobae"
+  },
+  {
+   "texto": "Cluster 17",
+   "motivo": "nombre de la empresa"
+  },
+  {
+   "texto": "31.064 secciones",
+   "motivo": "número de secciones"
+  },
+  {
+   "texto": "100 %",
+   "motivo": "límite de una proporción"
+  },
+  {
+   "texto": "del 95 %",
+   "motivo": "nivel del intervalo"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "tres años",
+   "motivo": "tiempo entre elecciones"
+  },
+  {
+   "texto": "Tres métodos",
+   "motivo": "número de métodos"
+  },
+  {
+   "texto": "cuatro maneras",
+   "motivo": "número de métodos"
+  },
+  {
+   "texto": "Cuatro métodos",
+   "motivo": "número de métodos"
+  },
+  {
+   "texto": "uno de cada cinco",
+   "motivo": "redondeo de los porcentajes del texto"
+  },
+  {
+   "texto": "millón y medio",
+   "motivo": "redondeo de la diferencia de votos"
+  },
+  {
+   "texto": "Un millón de electores",
+   "motivo": "redondeo de las estimaciones de abstención"
+  },
+  {
+   "texto": "menos de dos puntos",
+   "motivo": "diferencia Vox-PSOE en el CIS"
+  },
+  {
+   "texto": "casi la mitad",
+   "motivo": "redondeo del porcentaje"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  }
+ ]
+}
