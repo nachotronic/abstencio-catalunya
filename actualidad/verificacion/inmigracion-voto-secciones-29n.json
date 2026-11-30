@@ -1,0 +1,252 @@
+{
+ "pieza": "inmigracion-voto-secciones-29n",
+ "cifras": [
+  {
+   "texto": "extranjeros, la participación fue del 73,3 %, y en",
+   "cifra": "73,3",
+   "calculo": "abs(RES['pa_10'])*100"
+  },
+  {
+   "texto": "y en el 10 % con menos, del 80,6 %: así",
+   "cifra": "80,6",
+   "calculo": "abs(RES['pa_1'])*100"
+  },
+  {
+   "texto": "entre unos y otros barrios (−7,9 puntos",
+   "cifra": "7,9",
+   "calculo": "abs(RES['mx_dif'])*100"
+  },
+  {
+   "texto": "población extranjera (más del 24,4 % de los",
+   "cifra": "24,4",
+   "calculo": "abs(RES['ex10_min'])*100"
+  },
+  {
+   "texto": "los residentes), el PP sacó el 28,3 %, el",
+   "cifra": "28,3",
+   "calculo": "abs(RES['pp_10'])*100"
+  },
+  {
+   "texto": "PP sacó el 28,3 %, el PSOE el 32,1 %, Vox",
+   "cifra": "32,1",
+   "calculo": "abs(RES['ps_10'])*100"
+  },
+  {
+   "texto": "%, el PSOE el 32,1 %, Vox el 17,3 % y Frente",
+   "cifra": "17,3",
+   "calculo": "abs(RES['vx_10'])*100"
+  },
+  {
+   "texto": "y Frente Amplio y Podemos el 9,5 %. En",
+   "cifra": "9,5",
+   "calculo": "abs(RES['ext_FA_PODEMOS_5'])*100"
+  },
+  {
+   "texto": "parte con menos (por debajo del 2,6 %), el",
+   "cifra": "2,6",
+   "calculo": "abs(RES['ex1_max'])*100"
+  },
+  {
+   "texto": "debajo del 2,6 %), el PP sacó el 36,2 %, el",
+   "cifra": "36,2",
+   "calculo": "abs(RES['pp_1'])*100"
+  },
+  {
+   "texto": "PP sacó el 36,2 %, el PSOE el 30,5 %, Vox",
+   "cifra": "30,5",
+   "calculo": "abs(RES['ps_1'])*100"
+  },
+  {
+   "texto": "%, el PSOE el 30,5 %, Vox el 16,0 % y Frente",
+   "cifra": "16,0",
+   "calculo": "abs(RES['vx_1'])*100"
+  },
+  {
+   "texto": "y Frente Amplio y Podemos el 3,5 %",
+   "cifra": "3,5",
+   "calculo": "abs(RES['fa_1'])*100"
+  },
+  {
+   "texto": "cuánto. La participación cae 7,3 puntos",
+   "cifra": "7,3",
+   "calculo": "abs(RES['pa_dif'])*100"
+  },
+  {
+   "texto": "extranjera y participación es de −0,49. Y no",
+   "cifra": "0,49",
+   "calculo": "abs(RES['r_pa'])"
+  },
+  {
+   "texto": "extranjera y renta es de apenas −0,15",
+   "cifra": "0,15",
+   "calculo": "abs(RES['r_er'])"
+  },
+  {
+   "texto": "dentro de cada provincia es de 0,17 con el",
+   "cifra": "0,17",
+   "calculo": "abs(RES['vx_nac_africa'])"
+  },
+  {
+   "texto": "de 0,17 con el voto a Vox, −0,20 con el",
+   "cifra": "0,20",
+   "calculo": "abs(RES['pp_nac_africa'])"
+  },
+  {
+   "texto": "voto a Vox, −0,20 con el PP y 0,27 con el",
+   "cifra": "0,27",
+   "calculo": "abs(RES['ps_nac_africa'])"
+  },
+  {
+   "texto": "nacidos en América Latina, −0,15, −0,14",
+   "cifra": "0,15",
+   "calculo": "abs(RES['r_er'])"
+  },
+  {
+   "texto": "nacidos en América Latina, −0,15, −0,14 y 0,28",
+   "cifra": "0,14",
+   "calculo": "abs(RES['pp_nac_latam'])"
+  },
+  {
+   "texto": "América Latina, −0,15, −0,14 y 0,28; con los",
+   "cifra": "0,28",
+   "calculo": "abs(RES['ps_nac_latam'])"
+  },
+  {
+   "texto": "nacidos en otro país de Europa, 0,05, 0,05",
+   "cifra": "0,05",
+   "calculo": "abs(RES['vx_nac_europa'])"
+  },
+  {
+   "texto": "en otro país de Europa, 0,05, 0,05 y −0,06",
+   "cifra": "0,05",
+   "calculo": "abs(RES['vx_nac_europa'])"
+  },
+  {
+   "texto": "país de Europa, 0,05, 0,05 y −0,06; con los",
+   "cifra": "0,06",
+   "calculo": "abs(RES['ps_nac_europa'])"
+  },
+  {
+   "texto": "−0,06; con los nacidos en Asia, −0,10, 0,01",
+   "cifra": "0,10",
+   "calculo": "abs(RES['vx_nac_asia'])"
+  },
+  {
+   "texto": "los nacidos en Asia, −0,10, 0,01 y 0,14",
+   "cifra": "0,01",
+   "calculo": "abs(RES['pp_nac_asia'])"
+  },
+  {
+   "texto": "nacidos en Asia, −0,10, 0,01 y 0,14",
+   "cifra": "0,14",
+   "calculo": "abs(RES['pp_nac_latam'])"
+  },
+  {
+   "texto": "grupo con más extranjeros del 13,2 % al 16,6",
+   "cifra": "13,2",
+   "calculo": "abs(RES['vx0_10'])*100"
+  },
+  {
+   "texto": "más extranjeros del 13,2 % al 16,6 %, y en",
+   "cifra": "16,6",
+   "calculo": "abs(RES['vx1_10'])*100"
+  },
+  {
+   "texto": "16,6 %, y en el de menos, del 12,1 % al 15,9",
+   "cifra": "12,1",
+   "calculo": "abs(RES['vx0_1'])*100"
+  },
+  {
+   "texto": "en el de menos, del 12,1 % al 15,9 %. El",
+   "cifra": "15,9",
+   "calculo": "abs(RES['ext_VOX_1'])*100"
+  },
+  {
+   "texto": "12,1 % al 15,9 %. El PSOE, del 33,9 % al 32,4",
+   "cifra": "33,9",
+   "calculo": "abs(RES['ps0_10'])*100"
+  },
+  {
+   "texto": "15,9 %. El PSOE, del 33,9 % al 32,4 % y del",
+   "cifra": "32,4",
+   "calculo": "abs(RES['ps1_10'])*100"
+  },
+  {
+   "texto": "PSOE, del 33,9 % al 32,4 % y del 34,4 % al 30,7",
+   "cifra": "34,4",
+   "calculo": "abs(RES['ps0_1'])*100"
+  },
+  {
+   "texto": "% al 32,4 % y del 34,4 % al 30,7 %. El",
+   "cifra": "30,7",
+   "calculo": "abs(RES['ps1_1'])*100"
+  },
+  {
+   "texto": "34,4 % al 30,7 %. El PP, del 29,2 % al 28,1",
+   "cifra": "29,2",
+   "calculo": "abs(RES['pp0_10'])*100"
+  },
+  {
+   "texto": "30,7 %. El PP, del 29,2 % al 28,1 % y del",
+   "cifra": "28,1",
+   "calculo": "abs(RES['pp1_10'])*100"
+  },
+  {
+   "texto": "PP, del 29,2 % al 28,1 % y del 36,7 % al 36,0",
+   "cifra": "36,7",
+   "calculo": "abs(RES['pp0_1'])*100"
+  },
+  {
+   "texto": "% al 28,1 % y del 36,7 % al 36,0 %",
+   "cifra": "36,0",
+   "calculo": "abs(RES['ext_PP_1'])*100"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "Las cuatro grandes procedencias",
+   "motivo": "número de categorías del INE"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "en diez grupos con el mismo censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % del censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % con menos",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "la décima parte",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 10 % del censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 10 % con menos",
+   "motivo": "definición del grupo o del umbral"
+  }
+ ]
+}

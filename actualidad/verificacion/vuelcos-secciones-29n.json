@@ -1,0 +1,225 @@
+{
+ "pieza": "vuelcos-secciones-29n",
+ "cifras": [
+  {
+   "texto": "4.396 de las",
+   "cifra": "4.396",
+   "calculo": "RES['n_cambio']"
+  },
+  {
+   "texto": "4.396 de las 31.916 secciones",
+   "cifra": "31.916",
+   "calculo": "RES['n_comp']"
+  },
+  {
+   "texto": "repetido, del PSOE al PP, en 2.174",
+   "cifra": "2.174",
+   "calculo": "RES['f1']"
+  },
+  {
+   "texto": "más divididas de España, con 226 empates",
+   "cifra": "226",
+   "calculo": "RES['empates']"
+  },
+  {
+   "texto": "Cumplen esas dos condiciones 31.916 secciones",
+   "cifra": "31.916",
+   "calculo": "RES['n_comp']"
+  },
+  {
+   "texto": "condiciones 31.916 secciones. En 4.396 de ellas",
+   "cifra": "4.396",
+   "calculo": "RES['n_cambio']"
+  },
+  {
+   "texto": "frecuente fue del PSOE al PP, en 2.174 secciones",
+   "cifra": "2.174",
+   "calculo": "RES['f1']"
+  },
+  {
+   "texto": "segundo, del PP al PSOE, en 711",
+   "cifra": "711",
+   "calculo": "RES['f2']"
+  },
+  {
+   "texto": "29N, el PP fue el más votado en 19.830, el PSOE",
+   "cifra": "19.830",
+   "calculo": "RES['g_PP']"
+  },
+  {
+   "texto": "votado en 19.830, el PSOE en 14.044, EH Bildu",
+   "cifra": "14.044",
+   "calculo": "RES['g_PSOE']"
+  },
+  {
+   "texto": "PSOE en 14.044, EH Bildu en 902, ERC en",
+   "cifra": "902",
+   "calculo": "RES['g_BILDU']"
+  },
+  {
+   "texto": "14.044, EH Bildu en 902, ERC en 794 y Vox",
+   "cifra": "794",
+   "calculo": "RES['g_ERC']"
+  },
+  {
+   "texto": "en 902, ERC en 794 y Vox en 455 secciones",
+   "cifra": "455",
+   "calculo": "RES['g_VOX']"
+  },
+  {
+   "texto": "Vox en 455 secciones. En otras 226 los dos",
+   "cifra": "226",
+   "calculo": "RES['empates']"
+  },
+  {
+   "texto": "Con las mismas 31.916 secciones",
+   "cifra": "31.916",
+   "calculo": "RES['n_comp']"
+  },
+  {
+   "texto": "comparables: el PP subió en 16.818 y bajó",
+   "cifra": "16.818",
+   "calculo": "RES['sube_PP']"
+  },
+  {
+   "texto": "PP subió en 16.818 y bajó en 15.091; el PSOE",
+   "cifra": "15.091",
+   "calculo": "RES['baja_PP']"
+  },
+  {
+   "texto": "en 15.091; el PSOE subió en 8.674 y bajó",
+   "cifra": "8.674",
+   "calculo": "RES['sube_PSOE']"
+  },
+  {
+   "texto": "PSOE subió en 8.674 y bajó en 23.238; Vox subió",
+   "cifra": "23.238",
+   "calculo": "RES['baja_PSOE']"
+  },
+  {
+   "texto": "bajó en 23.238; Vox subió en 28.740 y bajó",
+   "cifra": "28.740",
+   "calculo": "RES['sube_VOX']"
+  },
+  {
+   "texto": "Vox subió en 28.740 y bajó en 2.522; Frente",
+   "cifra": "2.522",
+   "calculo": "RES['baja_VOX']"
+  },
+  {
+   "texto": "Amplio y Podemos subieron en 1.846 y bajaron",
+   "cifra": "1.846",
+   "calculo": "RES['sube_IZQ']"
+  },
+  {
+   "texto": "subieron en 1.846 y bajaron en 29.974. El porcentaje",
+   "cifra": "29.974",
+   "calculo": "RES['baja_IZQ']"
+  },
+  {
+   "texto": "el PP: una sección de Ceuta, +29,5 puntos",
+   "cifra": "29,5",
+   "calculo": "abs(RES['vu_PP_0'])*100"
+  },
+  {
+   "texto": "puntos; una sección de Badajoz, +22,6 puntos",
+   "cifra": "22,6",
+   "calculo": "abs(RES['vu_PP_1'])*100"
+  },
+  {
+   "texto": "puntos; una sección de Ceuta, +19,9 puntos",
+   "cifra": "19,9",
+   "calculo": "abs(RES['vu_PP_2'])*100"
+  },
+  {
+   "texto": "PSOE: una sección de Melilla, +50,2 puntos",
+   "cifra": "50,2",
+   "calculo": "abs(RES['vu_PSOE_0'])*100"
+  },
+  {
+   "texto": "puntos; una sección de Melilla, +49,5 puntos",
+   "cifra": "49,5",
+   "calculo": "abs(RES['vu_PSOE_1'])*100"
+  },
+  {
+   "texto": "puntos; una sección de Melilla, +48,6 puntos",
+   "cifra": "48,6",
+   "calculo": "abs(RES['vu_PSOE_2'])*100"
+  },
+  {
+   "texto": "sección de Lucena del Puerto, +18,5 puntos",
+   "cifra": "18,5",
+   "calculo": "abs(RES['vu_VOX_0'])*100"
+  },
+  {
+   "texto": "una sección de Las Valeras, +17,2 puntos",
+   "cifra": "17,2",
+   "calculo": "abs(RES['vu_VOX_1'])*100"
+  },
+  {
+   "texto": "puntos; una sección de Tarragona, +17,0 puntos",
+   "cifra": "17,0",
+   "calculo": "abs(RES['vu_VOX_2'])*100"
+  },
+  {
+   "texto": "En 1.944 secciones",
+   "cifra": "1.944",
+   "calculo": "RES['cerradas']"
+  },
+  {
+   "texto": "quedaron a menos de un punto. En 226, empataron",
+   "cifra": "226",
+   "calculo": "RES['empates']"
+  },
+  {
+   "texto": "de Manresa (ganó Junts con el 19,4 %), una",
+   "cifra": "19,4",
+   "calculo": "abs(RES['fr_0'])*100"
+  },
+  {
+   "texto": "Montclús (ganó Junts con el 24,9 %) y una",
+   "cifra": "24,9",
+   "calculo": "abs(RES['fr_1'])*100"
+  },
+  {
+   "texto": "de Guardiola (ganó ERC con el 22,1 %",
+   "cifra": "22,1",
+   "calculo": "abs(RES['fr_2'])*100"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "al menos 150 votos válidos",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "a menos de un punto",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "menos del 15 %",
+   "motivo": "criterio de comparación"
+  },
+  {
+   "texto": "Los diez cambios más frecuentes",
+   "motivo": "número de filas de la tabla"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  }
+ ]
+}

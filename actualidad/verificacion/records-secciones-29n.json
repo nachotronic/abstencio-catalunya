@@ -1,0 +1,120 @@
+{
+ "pieza": "records-secciones-29n",
+ "cifras": [
+  {
+   "texto": "El PP llegó al 82,5 % en una",
+   "cifra": "82,5",
+   "calculo": "abs(RES['pp1'])*100"
+  },
+  {
+   "texto": "sección de Beariz, el PSOE al 97,5 % en una",
+   "cifra": "97,5",
+   "calculo": "abs(RES['ps1'])*100"
+  },
+  {
+   "texto": "sección de Melilla y Vox al 51,3 % en Bellavista",
+   "cifra": "51,3",
+   "calculo": "abs(RES['vx1'])*100"
+  },
+  {
+   "texto": "oficiales: la mitad tiene entre 720 y 1.279",
+   "cifra": "720",
+   "calculo": "RES['c25']"
+  },
+  {
+   "texto": "oficiales: la mitad tiene entre 720 y 1.279 electores",
+   "cifra": "1.279",
+   "calculo": "RES['c75']"
+  },
+  {
+   "texto": "sección de Beariz (Ourense): el 82,5 % del",
+   "cifra": "82,5",
+   "calculo": "abs(RES['pp1'])*100"
+  },
+  {
+   "texto": "(Ourense): el 82,5 % del voto válido, 392 votos",
+   "cifra": "392",
+   "calculo": "RES['PP_max_v']"
+  },
+  {
+   "texto": "una sección de Altzo, con el 0,4 %",
+   "cifra": "0,4",
+   "calculo": "abs(RES['PP_min'])*100"
+  },
+  {
+   "texto": "en una sección de Melilla: el 97,5 % del",
+   "cifra": "97,5",
+   "calculo": "abs(RES['ps1'])*100"
+  },
+  {
+   "texto": "Melilla: el 97,5 % del voto válido, 738 votos",
+   "cifra": "738",
+   "calculo": "RES['PSOE_max_v']"
+  },
+  {
+   "texto": "Norte Sierra (Córdoba), con el 2,2 %",
+   "cifra": "2,2",
+   "calculo": "abs(RES['PSOE_min'])*100"
+  },
+  {
+   "texto": "en Bellavista (Sevilla): el 51,3 % del",
+   "cifra": "51,3",
+   "calculo": "abs(RES['vx1'])*100"
+  },
+  {
+   "texto": "(Sevilla): el 51,3 % del voto válido, 234 votos",
+   "cifra": "234",
+   "calculo": "RES['VOX_max_v']"
+  },
+  {
+   "texto": "una sección de Bergara, con el 0,2 %",
+   "cifra": "0,2",
+   "calculo": "abs(RES['VOX_min'])*100"
+  },
+  {
+   "texto": "Valdefuentes (Madrid), con el 94,4 %. La",
+   "cifra": "94,4",
+   "calculo": "abs(RES['hi'])*100"
+  },
+  {
+   "texto": "de Vallecas (Madrid), con el 22,1 %",
+   "cifra": "22,1",
+   "calculo": "abs(RES['lo'])*100"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "al menos 200 electores",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en una sección de 200 electores, diez votos mueven el porcentaje cinco puntos",
+   "motivo": "ejemplo aritmético"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "Secciones con al menos 200 electores",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "Las diez secciones",
+   "motivo": "definición del grupo o del umbral"
+  }
+ ]
+}

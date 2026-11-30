@@ -1,0 +1,83 @@
+<title>Vuelcos por sección censal del 29N</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+/* Layout: una columna de lectura de ~65ch; los gráficos se abren algo más anchos */
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8;
+  --comuns:#a2275f; --muni:#1b8fa8; --other:#d9d4d6; --tipbg:#1d1a1c; --tipfg:#fbfaf8;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+ul{padding-left:1.2rem;margin:0 0 1rem} li{margin-bottom:.35rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{position:relative;margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.maps h3{font-family:var(--ui);font-size:1rem;margin:0 0 .3rem;font-weight:600}
+.maps h3 b{color:var(--comuns)}
+.tip{position:absolute;pointer-events:none;background:var(--tipbg);color:var(--tipfg);font-family:var(--ui);font-size:.9rem;line-height:1.3;padding:.35rem .55rem;border-radius:4px;white-space:nowrap;z-index:5;transform:translate(-50%,-115%)}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--comuns)} a:focus-visible,summary:focus-visible{outline:2px solid var(--comuns);outline-offset:2px}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}.maps{gap:8px}}
+</style>
+
+<style>blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}.disp{--ink:var(--fg);--line:var(--grid);--surface:var(--bg);--sans:var(--ui);--mono:var(--ui)}.disp .d-tit{font-size:1.1rem}.caja{border-left:3px solid var(--rule);background:color-mix(in srgb,var(--fg) 4%,transparent);padding:.8em 1em;margin:1.4em 0;border-radius:0 4px 4px 0}.caja p{margin:0}</style>
+
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>4.396 de las 31.916 secciones comparables cambiaron de ganador desde el 23J; el vuelco más repetido, del PSOE al PP, en 2.174</h1>
+<p class="dek">En cuántos barrios sube y baja cada partido, dónde cambió el más votado y cuáles son las secciones más divididas de España, con 226 empates exactos entre los dos primeros.</p>
+<div class="byline">Nacho G. del Álamo · 30 de noviembre de 2026</div>
+<div style="margin-top:1.4rem"></div>
+<p data-tipo="dato">Para comparar el 29N con el 23J sección a sección hace falta que la sección siga siendo la misma: el mismo código y un censo parecido. Cumplen esas dos condiciones 31.916 secciones. En 4.396 de ellas el partido más votado ya no es el mismo. El cambio más frecuente fue del PSOE al PP, en 2.174 secciones; el segundo, del PP al PSOE, en 711.</p>
+<figure><figcaption><span class="t">Cambios de ganador por sección entre el 23J y el 29N</span><span class="s">Secciones comparables (mismo código y censo parecido) donde cambió el partido más votado. Los diez cambios más frecuentes.</span></figcaption><div class="tbl"><table><thead><tr><th>Antes</th><th class="n">Ahora</th><th class="n">Secciones</th></tr></thead><tbody><tr><td>PSOE</td><td class="n">PP</td><td class="n">2.174</td></tr><tr><td>PP</td><td class="n">PSOE</td><td class="n">711</td></tr><tr><td>PSOE</td><td class="n">ERC</td><td class="n">417</td></tr><tr><td>PNV</td><td class="n">EH Bildu</td><td class="n">196</td></tr><tr><td>PP</td><td class="n">Vox</td><td class="n">169</td></tr><tr><td>PSOE</td><td class="n">Vox</td><td class="n">128</td></tr><tr><td>Junts</td><td class="n">ERC</td><td class="n">112</td></tr><tr><td>PSOE</td><td class="n">EH Bildu</td><td class="n">73</td></tr><tr><td>PNV</td><td class="n">PSOE</td><td class="n">70</td></tr><tr><td>Frente Amplio</td><td class="n">PSOE</td><td class="n">59</td></tr></tbody></table></div><p class="src">Sin las secciones con empate entre los dos primeros en alguna de las dos elecciones. Fuente: Ministerio del Interior. Cálculo de mapaelectoral.es.</p></figure>
+<figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__ganador.json"></figure>
+<p data-tipo="contexto">«Además de volver a ganar las elecciones, hemos conseguido derribar el muro», dijo Feijóo en Génova, según el <a href="https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html">directo de elDiario.es</a>.</p>
+<h2>Quién gana en cuántas secciones</h2>
+<p data-tipo="dato">En el 29N, el PP fue el más votado en 19.830, el PSOE en 14.044, EH Bildu en 902, ERC en 794 y Vox en 455 secciones. En otras 226 los dos primeros empataron a votos.</p>
+<h2>En cuántos barrios sube y baja cada partido</h2>
+<p data-tipo="dato">Con las mismas 31.916 secciones comparables: el PP subió en 16.818 y bajó en 15.091; el PSOE subió en 8.674 y bajó en 23.238; Vox subió en 28.740 y bajó en 2.522; Frente Amplio y Podemos subieron en 1.846 y bajaron en 29.974. El porcentaje es sobre el voto válido de la sección: un partido puede ganar votos y bajar en porcentaje si sube más la participación.</p>
+<figure><figcaption><span class="t">Secciones en que sube y baja cada partido desde el 23J</span><span class="s">En porcentaje del voto válido y en votos. Secciones comparables; los partidos de comunidad, en su territorio.</span></figcaption><div class="tbl"><table><thead><tr><th>Partido</th><th class="n">Secciones</th><th class="n">Sube (%)</th><th class="n">Baja (%)</th><th class="n">Gana votos</th><th class="n">Pierde votos</th></tr></thead><tbody><tr><td>PP</td><td class="n">31.916</td><td class="n">16.818</td><td class="n">15.091</td><td class="n">27.424</td><td class="n">4.171</td></tr><tr><td>PSOE</td><td class="n">31.916</td><td class="n">8.674</td><td class="n">23.238</td><td class="n">18.960</td><td class="n">12.567</td></tr><tr><td>Vox</td><td class="n">31.269</td><td class="n">28.740</td><td class="n">2.522</td><td class="n">29.970</td><td class="n">1.103</td></tr><tr><td>Frente Amplio y Podemos</td><td class="n">31.823</td><td class="n">1.846</td><td class="n">29.974</td><td class="n">4.729</td><td class="n">26.742</td></tr><tr><td>ERC</td><td class="n">4.755</td><td class="n">4.620</td><td class="n">135</td><td class="n">4.729</td><td class="n">21</td></tr><tr><td>Junts</td><td class="n">4.755</td><td class="n">1.385</td><td class="n">3.369</td><td class="n">3.005</td><td class="n">1.560</td></tr><tr><td>PNV</td><td class="n">1.590</td><td class="n">29</td><td class="n">1.561</td><td class="n">369</td><td class="n">1.194</td></tr><tr><td>EH Bildu</td><td class="n">2.028</td><td class="n">2.009</td><td class="n">19</td><td class="n">2.027</td><td class="n">1</td></tr><tr><td>BNG</td><td class="n">2.053</td><td class="n">2.010</td><td class="n">43</td><td class="n">2.014</td><td class="n">37</td></tr><tr><td>Coalición Canaria</td><td class="n">1.307</td><td class="n">550</td><td class="n">757</td><td class="n">613</td><td class="n">686</td></tr></tbody></table></div><p class="src">Frente Amplio y Podemos se comparan, sumados, con Sumar en 2023. El PP de 2023 incluye UPN en Navarra. Fuente: Ministerio del Interior. Cálculo de mapaelectoral.es.</p></figure>
+<figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__d_PP.json"></figure>
+<figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__d_PSOE.json"></figure>
+<h2>Los mayores vuelcos</h2>
+<p data-tipo="dato">Donde más subió el PP: una sección de Ceuta, +29,5 puntos; una sección de Badajoz, +22,6 puntos; una sección de Ceuta, +19,9 puntos.</p>
+<p data-tipo="dato">Donde más subió el PSOE: una sección de Melilla, +50,2 puntos; una sección de Melilla, +49,5 puntos; una sección de Melilla, +48,6 puntos.</p>
+<p data-tipo="dato">Donde más subió Vox: una sección de Lucena del Puerto, +18,5 puntos; una sección de Las Valeras, +17,2 puntos; una sección de Tarragona, +17,0 puntos.</p>
+<p data-tipo="contexto">Algunos vuelcos tan grandes pueden deberse a cambios en la propia sección, como una residencia que abre o un cuartel que se vacía, aunque aquí solo se comparan secciones cuyo censo cambió menos del 15 %. Hemos comprobado, lista a lista, los votos de estas secciones en las dos elecciones: son los que da Interior. En Melilla, el PSOE sube en barrios donde en 2023 se votó a Coalición por Melilla, que esta vez no se presentó.</p>
+<h2>Las secciones más divididas</h2>
+<p data-tipo="dato">En 1.944 secciones con al menos 150 votos válidos, los dos primeros quedaron a menos de un punto. En 226, empataron. Las más repartidas entre muchos partidos fueron una sección de Manresa (ganó Junts con el 19,4 %), una sección de Fogars de Montclús (ganó Junts con el 24,9 %) y una sección de Sant Salvador de Guardiola (ganó ERC con el 22,1 %).</p>
+<h2>Lo que no dicen los datos</h2>
+<p data-tipo="contexto">Ganar una sección no da escaños: los diputados se reparten por provincia, con todos sus votos. Una sección pequeña cuenta lo mismo que una grande en estos recuentos. Y quedan fuera las secciones que cambiaron de límites o de censo desde el 23J.</p>
+<p data-tipo="contexto">Con los datos de 2023 contamos <a href="../secciones-cambian-ganador-29n/">cuántas secciones cambiaron de ganador entre 2019 y 2023</a>.</p>
+
+<div class="foot">Datos: Ministerio del Interior, voto por sección censal de las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 (sin voto exterior). Cálculo de mapaelectoral.es. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.</div>
+
+</main>
+
+<script>const RES = {"n_cambio":4396.0,"n_comp":31916.0,"f1":2174.0,"empates":226.0,"f2":711.0,"g_PP":19830.0,"g_PSOE":14044.0,"g_BILDU":902.0,"g_ERC":794.0,"g_VOX":455.0,"sube_PP":16818.0,"baja_PP":15091.0,"sube_PSOE":8674.0,"baja_PSOE":23238.0,"sube_VOX":28740.0,"baja_VOX":2522.0,"sube_IZQ":1846.0,"baja_IZQ":29974.0,"vu_PP_0":0.2946196403872752,"vu_PP_1":0.2255612230874043,"vu_PP_2":0.1994268278143063,"vu_PSOE_0":0.5016498958961897,"vu_PSOE_1":0.4947981852315394,"vu_PSOE_2":0.4860814972755271,"vu_VOX_0":0.1847253230545992,"vu_VOX_1":0.1723223859825237,"vu_VOX_2":0.1704113752306523,"cerradas":1944.0,"fr_0":0.1937046004842615,"fr_1":0.2490842490842491,"fr_2":0.22085385878489328};;["../datos-secciones-29n/dispersion.js", "../datos-secciones-29n/mapa-secciones.js"].forEach(u=>{const s=document.createElement("script");s.src=u;s.defer=true;document.head.appendChild(s)});</script>
