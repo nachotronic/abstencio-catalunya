@@ -52,7 +52,7 @@ def exporta():
                 continue
             a = round(1000 * f[k] / f.validos) if f.validos else 0
             b = None
-            if v23 is not None and k in COMP23 and COMP23[k] in M23.columns and v23.validos:
+            if v23 is not None and k in COMP23 and COMP23[k] in M23.columns and v23.validos and R.PR23.at[c[:2], COMP23[k]] > 0:   # sin lista en la provincia en 2023 (Vox en Santa Cruz de Tenerife): sin comparación
                 b = round(1000 * v23[COMP23[k]] / v23.validos)
             cand.append([i, int(f[k]), a, b])
         cand = sorted(cand, key=lambda x: -x[1])[:6]

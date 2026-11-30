@@ -39,13 +39,16 @@ def bloque(c26, c23):
     return o
 
 
+# Vox no tuvo lista en Santa Cruz de Tenerife en 2023: esa provincia queda fuera de las comparaciones (Canarias, solo Las Palmas; el resto de España, sin ella)
+SIN = '38'
 CC = {c: bloque(C26.loc[c], C23.loc[c]) for c in C26.index}
+CC['canarias'] = bloque(R.PR26.loc['35'], R.PR23.loc['35'])
 G = bloque(C26.loc[GOB].sum(), C23.loc[GOB].sum())
-RESTO = bloque(C26.drop(GOB).sum(), C23.drop(GOB).sum())
+RESTO = bloque(C26.drop(GOB).sum() - R.PR26.loc[SIN], C23.drop(GOB).sum() - R.PR23.loc[SIN])
 ES = bloque(R.T26, R.T23)
 # provincias
 PR26, PR23 = R.PR26, R.PR23
-PRV = {c: bloque(PR26.loc[c], PR23.loc[c]) | {'n': R.PROV_NOMBRE[c], 'cc': R.PROV_CCAA[c], 'gob': R.PROV_CCAA[c] in GOB, 'censo': PR26.loc[c].censo} for c in PR26.index}
+PRV = {c: bloque(PR26.loc[c], PR23.loc[c]) | {'n': R.PROV_NOMBRE[c], 'cc': R.PROV_CCAA[c], 'gob': R.PROV_CCAA[c] in GOB, 'censo': PR26.loc[c].censo} for c in PR26.index if c != SIN}
 # escaños por comunidad
 esc26 = collections.defaultdict(collections.Counter); esc23 = collections.defaultdict(collections.Counter)
 for cp, o in R.W['ambitos']['PR'].items():
@@ -75,13 +78,13 @@ g_pp = figura('Y el PP baja, sobre todo en Andalucía', 'Cambio del voto al PP e
                      'Cambio del PP', W=430, ml=150),
               'Fuente: Ministerio del Interior, escrutinio provisional sin voto exterior. Barras en valor absoluto. Cálculo propio.',
               tabla=(['Comunidad', 'PP 29N', 'PP 2023', 'Vox 29N', 'Vox 2023', 'PSOE 29N', 'PSOE 2023', 'PP + Vox 29N', 'PP + Vox 2023'],
-                     [[NOMC[c] + (' *' if c in GOB else ''), p(CC[c]['PP']), p(CC[c]['PP23']), p(CC[c]['VOX']), p(CC[c]['VOX23']), p(CC[c]['PSOE']), p(CC[c]['PSOE23']),
+                     [[NOMC[c] + (' *' if c in GOB else '') + (' (solo Las Palmas)' if c == 'canarias' else ''), p(CC[c]['PP']), p(CC[c]['PP23']), p(CC[c]['VOX']), p(CC[c]['VOX23']), p(CC[c]['PSOE']), p(CC[c]['PSOE23']),
                        p(CC[c]['suma']), p(CC[c]['suma23'])] for c in sorted(CC, key=lambda c: -CC[c]['dVOX'])]))
 mx = max(abs(PRV[c]['dVOX']) for c in PRV)
 g_mapa = figura('Cuánto sube Vox en cada provincia', 'Cambio del voto a Vox entre 2023 y el 29N; más intenso, más sube. Pasa el dedo o el ratón por cada provincia',
                 '<div data-pop="vp">' + mapa_provincias({c: col('VOX') for c in PRV}, {},
                                 'Mapa del cambio de Vox por provincia', opacidad={c: max(0.1, min(1, PRV[c]['dVOX'] / 8)) for c in PRV}, claves=True) + '</div>',
-                'Fuente: Ministerio del Interior. Cálculo propio.')
+                'Fuente: Ministerio del Interior. En gris, Santa Cruz de Tenerife, donde Vox no tuvo lista en 2023. Cálculo propio.')
 pts = [(f['dPP'], f['dVOX'], 'var(--vox)' if f['gob'] else 'var(--otros)', c, f['censo'], f['n']) for c, f in PRV.items() if c not in ('51', '52')]
 POP = {c: R.pop_prov(c, f'<b>{f["n"]}</b> · {NOMC[f["cc"]]}<br>PP {sg(f["dPP"])} · Vox {sg(f["dVOX"])} puntos') for c, f in PRV.items()}   # votos y % (Nacho, 30-11)
 g_disp = figura('Provincia a provincia: lo que pierde el PP y lo que gana Vox', 'Cambio del PP (horizontal) y de Vox (vertical) entre 2023 y el 29N, en puntos. En verde, las provincias de las cuatro comunidades con Vox en el gobierno. Sin Ceuta ni Melilla',
@@ -97,12 +100,12 @@ g_mun = figura('Municipio a municipio', 'Cambio del voto a Vox entre 2023 y el 2
 # ---------------------------------------------------------------- texto
 A_ = CC['andalucia']
 cuerpo = f'''
-<p data-tipo="dato">En las cuatro comunidades donde el PP gobierna con Vox, Andalucía, Aragón, Castilla y León y Extremadura, Vox subió el 29N {p(G["dVOX"])} puntos sobre las generales de 2023, hasta el {p(G["VOX"])} % de los votos válidos. En el resto de España subió {p(RESTO["dVOX"])}. El PP, en cambio, {"bajó" if G["dPP"] < 0 else "subió"} {p(abs(G["dPP"]))} puntos en esas cuatro comunidades, hasta el {p(G["PP"])} %, mientras en el resto de España se quedó {"igual" if abs(RESTO["dPP"]) < 0.1 else ("arriba" if RESTO["dPP"] > 0 else "abajo")} ({sg(RESTO["dPP"])}).</p>
+<p data-tipo="dato">En las cuatro comunidades donde el PP gobierna con Vox, Andalucía, Aragón, Castilla y León y Extremadura, Vox subió el 29N {p(G["dVOX"])} puntos sobre las generales de 2023, hasta el {p(G["VOX"])} % de los votos válidos. En el resto de España, sin Santa Cruz de Tenerife, donde Vox no tuvo lista en 2023, subió {p(RESTO["dVOX"])}. El PP, en cambio, {"bajó" if G["dPP"] < 0 else "subió"} {p(abs(G["dPP"]))} puntos en esas cuatro comunidades, hasta el {p(G["PP"])} %, mientras en ese resto de España {"apenas se movió" if abs(RESTO["dPP"]) < 0.25 else ("subió" if RESTO["dPP"] > 0 else "bajó")} ({sg(RESTO["dPP"])}).</p>
 <p data-tipo="dato">La diferencia en el PP la marca Andalucía, la mayor de las cuatro: allí el PP bajó {p(-A_["dPP"])} puntos y Vox subió {p(A_["dVOX"])}. En las otras tres, el PP subió: {ord_([f"{NOMC[c]} ({sg(CC[c]['dPP'])})" for c in GOB if c != "andalucia"])}.</p>
 <div class="resumen"><b>En corto</b><ul>
-<li>Vox sube {p(G["dVOX"])} puntos en las cuatro comunidades con gobierno PP-Vox y {p(RESTO["dVOX"])} en el resto.</li>
+<li>Vox sube {p(G["dVOX"])} puntos en las cuatro comunidades con gobierno PP-Vox y {p(RESTO["dVOX"])} en el resto (sin Santa Cruz de Tenerife).</li>
 <li>El PP baja {p(-G["dPP"]) if G["dPP"] < 0 else "–"} puntos en las cuatro, por Andalucía ({sg(A_["dPP"])}); sube en Aragón, Castilla y León y Extremadura.</li>
-<li>Juntos, PP y Vox suman el {p(G["suma"])} % en las cuatro ({sg(G["suma"] - G["suma23"])} puntos) y el {p(RESTO["suma"])} % en el resto.</li>
+<li>Juntos, PP y Vox suman el {p(G["suma"])} % en las cuatro ({sg(G["suma"] - G["suma23"])} puntos) y el {p(RESTO["suma"])} % en el resto, sin Santa Cruz de Tenerife.</li>
 <li>En escaños, las cuatro eligen {sum(EG26.values())} diputados: el PP saca {EG26["PP"]} ({EG23["PP"]} en 2023) y Vox, {EG26["VOX"]} ({EG23["VOX"]}).</li>
 </ul></div>
 {g_vox}
@@ -125,7 +128,7 @@ cuerpo = f'''
 if set(VOX_MAS[:3]) & set(GOB):
     raise SystemExit('Revisar la frase de las comunidades donde más sube Vox')
 preguntas = [
-    ('¿Cómo le fue a Vox en las comunidades donde gobierna con el PP?', f'Subió {p(G["dVOX"])} puntos sobre 2023 en Andalucía, Aragón, Castilla y León y Extremadura juntas, hasta el {p(G["VOX"])} %; en el resto de España subió {p(RESTO["dVOX"])}.'),
+    ('¿Cómo le fue a Vox en las comunidades donde gobierna con el PP?', f'Subió {p(G["dVOX"])} puntos sobre 2023 en Andalucía, Aragón, Castilla y León y Extremadura juntas, hasta el {p(G["VOX"])} %; en el resto de España, sin Santa Cruz de Tenerife (donde no tuvo lista en 2023), subió {p(RESTO["dVOX"])}.'),
     ('¿Y al PP?', f'Bajó {p(-G["dPP"])} puntos en esas cuatro comunidades, por Andalucía ({sg(A_["dPP"])}); en Aragón, Castilla y León y Extremadura subió.'),
     ('¿En qué comunidades gobierna Vox con el PP?', 'En Andalucía, Aragón, Castilla y León y Extremadura, tras las autonómicas de 2025 y 2026.'),
 ]
@@ -135,7 +138,7 @@ foot = ('Datos: Ministerio del Interior, escrutinio provisional del 29N y result
         'Script: actualidad/src/resumenes/ccaa_vox_gobierno_29n.py.')
 titulo = (f'Donde gobiernan juntos, Vox sube {p(G["dVOX"])} puntos y el PP baja {p(-G["dPP"])}: '
           f'el 29N en Andalucía, Aragón, Castilla y León y Extremadura')
-dek = (f'En el resto de España, Vox sube {p(RESTO["dVOX"])} y el PP se queda {"igual" if abs(RESTO["dPP"]) < 0.1 else ("arriba" if RESTO["dPP"] > 0 else "abajo")}. '
+dek = (f'En el resto de España, sin Santa Cruz de Tenerife, Vox sube {p(RESTO["dVOX"])} y el PP {"apenas se mueve" if abs(RESTO["dPP"]) < 0.25 else ("sube" if RESTO["dPP"] > 0 else "baja")}. '
        f'La bajada del PP se concentra en Andalucía ({sg(A_["dPP"])}); en las otras tres comunidades, sube.')
 datos_js = '<script>const D=' + json.dumps(D, ensure_ascii=False, separators=(',', ':'), default=float) + ';' + mapa29n.JS + POP_JS + '</script>\n'
 pieza(SLUG, 'Las comunidades de PP y Vox, el 29N', titulo, dek, '30 de noviembre de 2026', mapa29n.ESTILO + POP_ESTILO + cuerpo, preguntas, enlaces, foot, scripts=datos_js)

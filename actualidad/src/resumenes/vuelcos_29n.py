@@ -40,7 +40,17 @@ P26 = 100 * S26.div(M.validos, axis=0); P23 = 100 * S23.div(M23.validos, axis=0)
 P26['RESTO'] = 100 - P26.sum(axis=1); P23['RESTO'] = 100 - P23.sum(axis=1)
 DP = P26 - P23
 DV = S26 - S23
-PED = DP.abs().sum(axis=1) / 2
+PED = DP.abs().sum(axis=1) / 2   # el índice de Pedersen sí cuenta a quien no tuvo lista uno de los dos años
+# Sin comparación donde un partido no tuvo lista en la provincia uno de los dos años: Vox no se presentó en Santa Cruz de Tenerife
+# en 2023; el Frente Amplio no tiene lista en Teruel, Ceuta ni Melilla el 29N (en Teruel, solo Podemos)
+_pv = S26.index.str[:2]
+SIN_LISTA = {k: sorted(set(S26[k].groupby(_pv).sum().loc[lambda x: x == 0].index) | set(S23[k].groupby(_pv).sum().loc[lambda x: x == 0].index)) for k in S26}
+SIN_LISTA['SUMAR'] = sorted(set(SIN_LISTA['SUMAR']) | set(M.FA.groupby(_pv).sum().loc[lambda x: x == 0].index))   # sin lista del Frente Amplio (Teruel, solo Podemos)
+for k, provs in SIN_LISTA.items():
+    if provs:
+        m = pd.Series(_pv, index=S26.index).isin(provs)
+        DP.loc[m, k] = np.nan; DV.loc[m, k] = np.nan
+N_SIN_VOX = int(pd.Series(_pv).isin(SIN_LISTA['VOX']).sum())
 INFO = pd.DataFrame({'n': MU.municipio.reindex(M.index), 'prov': [R.prov(c) for c in M.index], 'censo': M.censo})
 G1 = M.censo >= 1000
 
@@ -54,7 +64,7 @@ ESP_SALF = 100 * M.SALF.sum() / M.validos.sum() if 'SALF' in M else 0
 # ---------------------------------------------------------------- sube / baja
 SB = {}
 for k in PRIN + ['ERC', 'JUNTS', 'PNV', 'BILDU', 'BNG']:
-    pres = (S26[k] > 0) | (S23[k] > 0)
+    pres = ((S26[k] > 0) | (S23[k] > 0)) & DP[k].notna()
     SB[k] = dict(sube=int((DP[k][pres] > 0).sum()), baja=int((DP[k][pres] < 0).sum()), igual=int((DP[k][pres] == 0).sum()),
                  sube_v=int((DV[k][pres] > 0).sum()), baja_v=int((DV[k][pres] < 0).sum()), total=int(pres.sum()))
 
@@ -81,11 +91,13 @@ def prov_tab(k):
     va = M.validos.groupby(M.index.str[:2]).sum(); vb = M23.validos.groupby(M23.index.str[:2]).sum()
     t = pd.DataFrame({'p26': 100 * a / va, 'p23': 100 * b / vb}); t['d'] = t.p26 - t.p23; t['n'] = [R.PROV_NOMBRE[c] for c in t.index]
     t['ret'] = 100 * a / b.replace(0, np.nan)
+    t.loc[(a == 0) | (b == 0), 'd'] = np.nan   # sin lista uno de los dos años: no se compara
     return t
 
 
-SUM_PR = prov_tab('SUMAR').sort_values('ret')
-VOX_PR = prov_tab('VOX').sort_values('d', ascending=False)
+SUM_PR = prov_tab('SUMAR').drop(SIN_LISTA['SUMAR'], errors='ignore').sort_values('ret')   # sin las provincias sin lista del Frente Amplio
+VOX_PR = prov_tab('VOX').dropna(subset=['d']).sort_values('d', ascending=False)
+N_PR_VOX = len(VOX_PR)
 VOX_SUBE_PR = int((VOX_PR.d > 0).sum())
 
 # ---------------------------------------------------------------- gráficos
@@ -125,7 +137,7 @@ g_sb = figura(f'Vox sube en {n(SB["VOX"]["sube"])} municipios; el espacio de Sum
               tabla=(['Partido', 'Sube (puntos)', 'Baja (puntos)', 'Sube (votos)', 'Baja (votos)', 'Municipios'],
                      [[nomp(k), n(v['sube']), n(v['baja']), n(v['sube_v']), n(v['baja_v']), n(v['total'])] for k, v in SB.items()]))
 
-g_mvox = figura(f'Vox crece en {VOX_SUBE_PR} de las 52 provincias', 'Cambio del voto a Vox entre 2023 y el 29N, en puntos, en cada municipio. Toca o pasa por encima para ver los datos',
+g_mvox = figura(f'Vox crece en {VOX_SUBE_PR} de las {N_PR_VOX} provincias donde se puede comparar', 'Cambio del voto a Vox entre 2023 y el 29N, en puntos, en cada municipio. Toca o pasa por encima para ver los datos',
                 mapa29n.caja('vox'), 'Fuente: Ministerio del Interior. En gris, donde baja. Cálculo propio.',
                 [('Sube 8 puntos o más', 'var(--vox)'), ('De 3 a 5', 'color-mix(in srgb,var(--vox) 50%,var(--bg))'), ('Menos de 1', 'var(--grid)'), ('Baja de 3 a 5', 'color-mix(in srgb,#6b6b6b 50%,var(--bg))')])
 g_mpp = figura('El PP, municipio a municipio', 'Cambio del voto al PP entre 2023 y el 29N, en puntos', mapa29n.caja('pp'), 'Fuente: Ministerio del Interior. En gris, donde baja. Cálculo propio.',
@@ -171,7 +183,7 @@ g_movidos = figura('Y los que más se movieron', 'Municipios de más de 1.000 el
                    'Fuente: Ministerio del Interior. Cálculo propio.',
                    tabla=(['Municipio', 'Provincia', 'Electores', 'Volatilidad'], [[INFO.at[c, 'n'], INFO.at[c, 'prov'], n(INFO.at[c, 'censo']), p(v)] for c, v in MOVIDOS.items()]))
 
-g_sumar = figura('Dónde resiste y dónde se hunde el espacio de Sumar', 'Votos de Frente Amplio y Podemos el 29N por cada 100 de Sumar en 2023, por provincia',
+g_sumar = figura('Dónde resiste y dónde se hunde el espacio de Sumar', 'Votos de Frente Amplio y Podemos el 29N por cada 100 de Sumar en 2023, por provincia. Sin Teruel, Ceuta ni Melilla, donde el Frente Amplio no tiene lista',
                  barras([(f['n'].split('/')[0], f['ret'], 'var(--sumar)', n(f['ret'], 0)) for _, f in SUM_PR.sort_values('ret', ascending=False).iterrows()],
                         float(SUM_PR.ret.max()) * 1.05, 'Votos conservados por el espacio de Sumar por provincia', W=440, ml=130, alto=19, fmt=lambda v: n(v, 0)),
                  'Fuente: Ministerio del Interior. Frente Amplio con sus listas de cada comunidad (Comuns, Compromís-EUPV-Podem, CHA-IU…). Cálculo propio.',
@@ -182,12 +194,13 @@ g_sumar = figura('Dónde resiste y dónde se hunde el espacio de Sumar', 'Votos 
 CONTIN = 'https://theloop.ecpr.eu/spains-electoral-maze-winners-trends-and-the-road-ahead'
 mx_c, mx_k = MAX; mn_c, mn_k = MIN
 cuerpo = f'''
-<p data-tipo="dato">Entre julio de 2023 y el 29N, Vox pasó del {p(ESP23["VOX"])} % al <strong>{p(ESP26["VOX"])} %</strong> del voto válido y subió en {n(SB["VOX"]["sube"])} de los {n(SB["VOX"]["total"])} municipios donde se presentó. El espacio que en 2023 fue Sumar, hoy partido en el Frente Amplio y Podemos, cayó del {p(ESP23["SUMAR"])} % al {p(ESP26["SUMAR"])} % y bajó en {n(SB["SUMAR"]["baja"])}. El PP {"subió" if ESP26["PP"] > ESP23["PP"] else "bajó"} del {p(ESP23["PP"])} % al {p(ESP26["PP"])} % y el PSOE, del {p(ESP23["PSOE"])} % al {p(ESP26["PSOE"])} %, con el voto exterior todavía por contar.</p>
+<p data-tipo="dato">Entre julio de 2023 y el 29N, Vox pasó del {p(ESP23["VOX"])} % al <strong>{p(ESP26["VOX"])} %</strong> del voto válido y subió en {n(SB["VOX"]["sube"])} de los {n(SB["VOX"]["total"])} municipios donde se presentó. El espacio que en 2023 fue Sumar, hoy partido en el Frente Amplio y Podemos, cayó del {p(ESP23["SUMAR"])} % al {p(ESP26["SUMAR"])} % y bajó en {n(SB["SUMAR"]["baja"])} de {n(SB["SUMAR"]["total"])}. El PP {"subió" if ESP26["PP"] > ESP23["PP"] else "bajó"} del {p(ESP23["PP"])} % al {p(ESP26["PP"])} % y el PSOE, del {p(ESP23["PSOE"])} % al {p(ESP26["PSOE"])} %, con el voto exterior todavía por contar.</p>
+<p data-tipo="contexto">Estas cuentas comparan solo donde el partido tuvo lista los dos años. Vox no se presentó en Santa Cruz de Tenerife en 2023, así que sus {n(N_SIN_VOX)} municipios quedan fuera de sus subidas y bajadas; el Frente Amplio no tiene lista el 29N en Teruel, Ceuta ni Melilla, que quedan fuera de las del espacio de Sumar.</p>
 <p data-tipo="dato">Con tanta participación, la cuenta en votos y en porcentaje no coincide: el PP sube en votos en {n(SB["PP"]["sube_v"])} municipios, pero en porcentaje solo en {n(SB["PP"]["sube"])}; el PSOE, en {n(SB["PSOE"]["sube_v"])} y {n(SB["PSOE"]["sube"])}. Cuando votan muchos más, un partido puede ganar votos y perder peso a la vez.</p>
 {g_esp}
 {g_sb}
 <h2>El mapa de Vox</h2>
-<p data-tipo="dato">Vox crece en {VOX_SUBE_PR} de las 52 provincias. Donde más, en {ord_([f"{f['n']} ({sg(f['d'])})" for _, f in VOX_PR.head(4).iterrows()])}; donde menos, en {ord_([f"{f['n']} ({sg(f['d'])})" for _, f in VOX_PR.tail(3).iterrows()])}. Entre los municipios de más de 1.000 electores, su mayor subida es la de {INFO.at[TOP["VOX"][0].index[0], "n"]} ({INFO.at[TOP["VOX"][0].index[0], "prov"]}), {sg(TOP["VOX"][0].iloc[0])} puntos.</p>
+<p data-tipo="dato">Vox crece en {VOX_SUBE_PR} de las {N_PR_VOX} provincias donde se presentó en 2023 y el 29N; en Santa Cruz de Tenerife no tuvo lista en 2023, y sus {N_SIN_VOX} municipios quedan fuera de estas cuentas. Donde más, en {ord_([f"{f['n']} ({sg(f['d'])})" for _, f in VOX_PR.head(4).iterrows()])}; donde menos, en {ord_([f"{f['n']} ({sg(f['d'])})" for _, f in VOX_PR.tail(3).iterrows()])}. Entre los municipios de más de 1.000 electores, su mayor subida es la de {INFO.at[TOP["VOX"][0].index[0], "n"]} ({INFO.at[TOP["VOX"][0].index[0], "prov"]}), {sg(TOP["VOX"][0].iloc[0])} puntos.</p>
 {g_mvox}
 {g_dvox}
 <h2>El mayor vuelco de España</h2>
