@@ -24,6 +24,7 @@
   .mapa-sec .m-ficha b{display:block;font-size:.86rem;margin-bottom:.15rem}.mapa-sec .m-ficha .g{color:var(--muted,#767676)}
   .mapa-sec .m-ficha table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin-top:.2rem}
   .mapa-sec .m-ficha td{padding:.05rem .15rem;border:0;text-align:right;white-space:nowrap}.mapa-sec .m-ficha td:first-child{text-align:left}
+  .mapa-sec .m-ficha .m-pie{display:block;white-space:normal;margin-top:.15rem}
   .mapa-sec .m-ficha i{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:.3rem}
   .mapa-sec figcaption{color:var(--muted,#767676);font-size:.78rem;margin-top:.5rem;line-height:1.4}
   .mapa-sec .m-carga{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted,#767676);font-size:.85rem}`;
@@ -128,11 +129,17 @@
       else {
         const f = POP.f[i]; if (!f) { ficha.innerHTML = '<b>Sin resultados</b>'; }
         else {
-          const [n, ce, vo, va] = f, filas = [];
-          for (let k = 4; k < f.length; k += 3) { const fam = POP.fam[f[k]], v = f[k + 1], d = f[k + 2];
-            filas.push(`<tr><td><i style="background:${POP.colores[fam]}"></i>${POP.nombres[fam]}</td><td>${nf(0).format(v)}</td><td>${nf(1).format(v / va * 100)} %</td><td class="g">${d == null ? '' : (d > 0 ? '+' : d < 0 ? '−' : '') + nf(1).format(Math.abs(d) / 10)}</td></tr>`); }
+          const [n, ce, vo, va] = f, cab = POP.cab || 4, paso = POP.paso || 3, nc = cab > 4 ? f[4] : 0, filas = [], an = POP.anterior;
+          const sg = (d, k) => d == null ? '' : (d > 0 ? '+' : d < 0 ? '−' : '') + nf(k).format(Math.abs(k ? d / 10 : d));
+          for (let k = cab; k < f.length; k += paso) { const fam = POP.fam[f[k]], v = f[k + 1], d = f[k + 2], dv = paso > 3 ? f[k + 3] : null;
+            filas.push(`<tr><td><i style="background:${POP.colores[fam]}"></i>${POP.nombres[fam]}</td><td>${nf(0).format(v)}</td><td>${nf(1).format(v / va * 100)} %</td>` +
+              (nc ? '' : `<td class="g">${sg(d, 1)}</td>` + (paso > 3 ? `<td class="g">${sg(dv, 0)}</td>` : '')) + '</tr>'); }
+          const cabDif = nc ? '' : (paso > 3 ? '<td>± pts</td><td>± votos</td>' : `<td>${an ? 'Dif. ' + an : ''}</td>`);
+          const pieF = nc === 1 ? `Sin comparación con el ${an}: la sección cambió de límites o su censo varió más de un 15 %.`
+            : nc === 2 ? `Sin comparación con el ${an}: el acta de esta sección en una de las dos elecciones parece tener un error de anotación.`
+            : paso > 3 ? `Diferencia con el ${an}, en puntos de % y en votos. En blanco, las candidaturas que no se presentaron así en el ${an}.` : `Dif.: puntos de diferencia con el ${an}`;
           ficha.innerHTML = `<b>${n}</b><span class="g">${nf(0).format(ce)} electores · participación ${nf(1).format(vo / ce * 100)} %</span>` +
-            `<table><tr class="g"><td></td><td>Votos</td><td>%</td><td>${POP.anterior ? 'Dif. ' + POP.anterior : ''}</td></tr>${filas.join('')}</table><span class="g">Dif.: puntos de diferencia con el ${POP.anterior}</span>`;
+            `<table><tr class="g"><td></td><td>Votos</td><td>%</td>${cabDif}</tr>${filas.join('')}</table><span class="g m-pie">${pieF}</span>`;
         }
       }
       const fw = ficha.offsetWidth || 220, fh = ficha.offsetHeight || 150;
