@@ -1359,9 +1359,10 @@
     const [a, b] = ord.filter(k => seats[k]);
     const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
     const ix = c => FCOD.indexOf(c), dv = ['PP', 'VOX', 'UPN'].reduce((s, c) => s + (ix(c) >= 0 ? seats[ix(c)] : 0), 0);   // como el bloque de pactos: UPN con el PP
+    // con todo escrutado, en indicativo; los escaños del PP incluyen los 2 de UPN-PP en Navarra y se dice (Nacho, 30-11)
     // con todo escrutado, en indicativo: el resultado ya está cerrado (Nacho, 30-11: «el condicional de ese titular es ridículo»)
     const fin = esc >= 0.9995, may = x => x.charAt(0).toUpperCase() + x.slice(1);
-    let s = fin ? `${may(nom(a))} gana las elecciones con ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`
+    let s = fin ? `${may(nom(a))}${FCOD[a] === 'PP' ? ' (con UPN en Navarra)' : ''} gana las elecciones con ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`
       : `Con el ${f1(esc * 100)} % escrutado, ${nom(a)} obtendría ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`;
     if (b != null) s += fin ? `; ${nom(b)}, ${seats[b]}` : ` y ${nom(b)}, ${seats[b]}`;
     if (tot >= 350) s += `. PP y Vox ${fin ? 'suman' : 'sumarían'} ${dv}: ${dv >= 176 ? 'mayoría absoluta' : `a ${176 - dv} de la mayoría absoluta`}`;
