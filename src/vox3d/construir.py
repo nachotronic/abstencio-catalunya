@@ -12,7 +12,8 @@ def d(x, k=1):
     return ('−' if x < 0 and float(s.replace('.', '').replace(',', '.')) else '') + s
 def pct(x, k=1): return d(x * 100, k) + ' %'
 def pt(x, k=1):
-    v = x * 100; s = d(abs(v), k); return ('+' if v > 0 else '−' if v < 0 else '') + s + (' punto' if s == '1,0' else ' puntos')
+    v = x * 100; s = d(abs(v), k); z = float(s.replace('.', '').replace(',', '.')) == 0
+    return ('' if z else '+' if v > 0 else '−') + s + (' punto' if s == '1,0' else ' puntos')
 def n(x): return f'{round(x):,}'.replace(',', '.')
 def r(x): return d(x, 2)
 
@@ -46,9 +47,62 @@ assert C['rioja']['n'] == C['rioja']['suben']
 ps = sorted([p for p in D['provs'] if p['v0'] is not None], key=lambda p: -(p['v'] - p['v0'])); assert ps[0]['n'] == 'La Rioja'
 assert sorted(D['provs'], key=lambda p: -p['v'])[0]['n'] == 'Almería' and sorted(D['provs'], key=lambda p: -p['v'])[1]['n'] == 'Murcia'
 assert ej['censo'] / ej['poblacion'] < 0.4 and ej['censo'] / ej['poblacion'] > 1 / 3
+
+# ---- gráficos pequeños de las tarjetas (SVG en línea, mismas cifras de cifras.json)
+VOXC, PPC, GR = 'var(--accent)', '#2f6db5', 'color-mix(in srgb,var(--muted) 45%,transparent)'
+QL = ['1.º (menos)', '2.º', '3.º', '4.º', '5.º (más)']
+def fig(titulo, cuerpo, h, alt):
+    return f'<figure class="g"><figcaption class="tit">{titulo}</figcaption><svg viewBox="0 0 360 {h}" role="img" aria-label="{alt}">{cuerpo}</svg></figure>'
+def hbar(y, x0, w, color, op=1): return f'<rect x="{x0:.1f}" y="{y}" width="{max(w, 0):.1f}" height="11" rx="2" fill="{color}" opacity="{op}"/>'
+def txt(x, y, s, cls='', anchor='start'): return f'<text x="{x:.1f}" y="{y}" class="{cls}" text-anchor="{anchor}">{s}</text>'
+
+def g_ejido():
+    filas = [('Voto a Vox', ej['VOX_0'], ej['VOX'], pct), ('Participación', ej['part_0'], ej['part'], pct), ('Votos a Vox', ej['vVOX_0'] / 400, ej['vVOX'] / 400, None)]
+    out, y = '', 4
+    for nom, a, b, f in filas:
+        out += txt(0, y + 9, nom, 'lab')
+        for k, (v, lab, op) in enumerate([(a, '2023', .45), (b, '29N', 1)]):
+            yy = y + 16 + k * 15; w = v * 220 if f else v * 220
+            val = f(v) if f else n(v * 400)
+            out += txt(0, yy + 9, lab) + hbar(yy, 40, w, VOXC, op) + txt(44 + w, yy + 9, val, 'lab')
+        y += 50
+    return fig('Sección 01-013 de El Ejido', out, y, 'Voto a Vox, participación y votos en 2023 y el 29N')
+
+def quint_bars(q, campo, titulo, alt, fmt=pct, esc=1.0):
+    out = ''; mx = max(q[str(g)][campo] if isinstance(campo, str) else campo(q[str(g)]) for g in range(1, 6))
+    for g in range(1, 6):
+        v = q[str(g)][campo] if isinstance(campo, str) else campo(q[str(g)]); y = 4 + (g - 1) * 19; w = v / mx * 200 * esc
+        out += txt(0, y + 9, QL[g - 1]) + hbar(y, 92, w, VOXC) + txt(96 + w, y + 9, fmt(v), 'lab')
+    return fig(titulo, out, 100, alt)
+
+def g_madcambio():
+    lo, hi = .10, .17; X = lambda v: 92 + (v - lo) / (hi - lo) * 240; out = ''
+    for g in range(1, 6):
+        a, b = mq[str(g)]['VOX_0'], mq[str(g)]['VOX']; y = 4 + (g - 1) * 19
+        out += txt(0, y + 9, QL[g - 1]) + f'<line x1="{X(a):.1f}" x2="{X(b):.1f}" y1="{y + 5}" y2="{y + 5}" stroke="{VOXC}" stroke-width="2"/>'
+        out += f'<circle cx="{X(a):.1f}" cy="{y + 5}" r="4" fill="var(--surface)" stroke="{VOXC}" stroke-width="1.6"/><circle cx="{X(b):.1f}" cy="{y + 5}" r="4" fill="{VOXC}"/>'
+        out += txt(max(X(a), X(b)) + 8, y + 9, pt(b - a).replace(' puntos', '').replace(' punto', ''), 'lab')
+    out += txt(92, 108, '○ 23J   ● 29N · voto a Vox en cada grupo')
+    return fig('Madrid: voto a Vox por quinto de renta, 23J y 29N', out, 112, 'Voto a Vox en 2023 y el 29N por quinto de renta en Madrid')
+
+def g_rioja():
+    out = ''; c = 175
+    out += txt(c - 6, 9, '← PP pierde', '', 'end') + txt(c + 6, 9, 'Vox sube →')
+    for g in range(1, 6):
+        e = rq[str(g)]; dv = e['VOX'] - e['VOX_0']; dp = e['PP'] - e['PP_0']; y = 16 + (g - 1) * 19
+        out += txt(0, y + 9, QL[g - 1].replace(' (menos)', ' (−)').replace(' (más)', ' (+)'))
+        out += hbar(y, c, dv * 1000, VOXC) + txt(c + dv * 1000 + 4, y + 9, pt(dv).replace(' puntos', ''), 'lab')
+        out += hbar(y, c + dp * 1000, -dp * 1000, PPC) + txt(c + dp * 1000 - 4, y + 9, pt(dp).replace(' puntos', ''), 'lab', 'end')
+    return fig('La Rioja: grupos de secciones según cuánto subió Vox', out, 112, 'Subida de Vox y bajada del PP por quinto de subida de Vox en La Rioja')
+
+V['G_EJIDO'] = g_ejido()
+V['G_MADRID'] = quint_bars(mq, 'VOX', 'Madrid: voto a Vox el 29N por quinto de renta', 'Voto a Vox por quinto de renta en Madrid')
+V['G_MADCAMBIO'] = g_madcambio()
+V['G_RIOJA'] = g_rioja()
+V['G_EUSKADI'] = quint_bars(eq, lambda e: e['VOX'] - e['VOX_0'], 'Bizkaia y Álava: subida de Vox según cuánto subió la participación', 'Subida de Vox por quinto de subida de la participación', fmt=lambda v: pt(v).replace(' puntos', ''))
 t = (R / 'src/vox3d/plantilla.html').read_text()
 t = re.sub(r'__([A-Z0-9_]+)__', lambda m: V[m.group(1)], t)
 assert '__' not in re.sub(r'<script.*?</script>', '', t, flags=re.S)
 out = R / 'actualidad/vox-3d-secciones-29n/index.html'; out.write_text(t)
 print(out, len(t))
-for k, v in V.items(): print(f'  {k:14} {v}')
+for k, v in V.items(): print(f'  {k:14} {v[:60]}')
