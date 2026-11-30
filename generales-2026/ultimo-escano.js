@@ -17,6 +17,8 @@
   const parte = s => { const a = (s || '').toUpperCase().trim(); for (const [r, c, n] of COL) if (r.test(a)) return { c, n: NOM[a] || n || s }; return { c: '#9a9a9a', n: NOM[a] || s }; };
   const nf = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  // escrutado (en %): de 99,95 a 100 (sin llegar) con dos decimales, para no poner «100,0 %» antes de tiempo
+  const f1e = x => x >= 99.95 && x < 100 ? Math.min(Math.round(x * 100) / 100, 99.99).toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : f1(x);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const chip = p => `<span class="ue-p"><i style="background:${p.c}"></i>${esc(p.n)}</span>`;
 
@@ -102,12 +104,12 @@
     filas.sort((a, b) => a.riv.need - b.riv.need);
     const TO = F.ambitos.TO, hora = new Date(F.actualizado || Date.now()).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
     const mil = filas.filter(x => x.riv.need < 1000).length, diezmil = filas.filter(x => x.riv.need < 10000).length;
-    est.innerHTML = `<b>Escrutado el ${f1(TO && TO.esc != null ? TO.esc : 0)} % en España</b> · actualizado a las ${esc(hora)}. `
+    est.innerHTML = `<b>Escrutado el ${f1e(TO && TO.esc != null ? TO.esc : 0)} % en España</b> · actualizado a las ${esc(hora)}. `
       + `Con estos votos, ${mil === 0 ? 'ningún último escaño se decide' : mil === 1 ? 'un último escaño se decide' : mil + ' últimos escaños se deciden'} por menos de 1.000 votos y ${diezmil === 0 ? 'ninguno' : diezmil} por menos de 10.000.`;
     mapita(filas);
     cuerpo.innerHTML = '<ol class="ue-lista">' + filas.map(x => {
       const u = parte(x.ult.p), v = parte(x.riv.p);
-      return `<li id="ue-${x.pp}" style="scroll-margin-top:12px"><div class="ue-c"><b>${esc(x.n)}</b> <span class="ue-m">${x.el} ${x.el === 1 ? 'escaño' : 'escaños'} · ${f1(x.esc)} % escrutado</span></div>`
+      return `<li id="ue-${x.pp}" style="scroll-margin-top:12px"><div class="ue-c"><b>${esc(x.n)}</b> <span class="ue-m">${x.el} ${x.el === 1 ? 'escaño' : 'escaños'} · ${f1e(x.esc)} % escrutado</span></div>`
         + `<div class="ue-d">${x.el === 1 ? 'El escaño' : 'El último'}: ${chip(u)} <span class="ue-m">(su ${x.s.get(x.ult.p)}.º escaño)</span></div>`
         + `<div class="ue-d">Se lo quitaría ${chip(v)} con <b>${nf(x.riv.need)}</b> votos más <span class="ue-m">(${f1(x.riv.need / x.V * 100)} % del voto válido)</span></div></li>`;
     }).join('') + '</ol>';

@@ -1,0 +1,303 @@
+{
+ "pieza": "vox-cambio-secciones-29n",
+ "cifras": [
+  {
+   "texto": "Vox subió en 28.740 de las",
+   "cifra": "28.740",
+   "calculo": "RES['n_sube']"
+  },
+  {
+   "texto": "Vox subió en 28.740 de las 31.269 secciones",
+   "cifra": "31.269",
+   "calculo": "RES['n_comp']"
+  },
+  {
+   "texto": "Del 12,5 % al 15,8",
+   "cifra": "12,5",
+   "calculo": "abs(RES['v0k'])*100"
+  },
+  {
+   "texto": "Del 12,5 % al 15,8 % en esas",
+   "cifra": "15,8",
+   "calculo": "abs(RES['v1k'])*100"
+  },
+  {
+   "texto": "Vox sacó el 29N el 16,1 % del",
+   "cifra": "16,1",
+   "calculo": "abs(RES['v1'])*100"
+  },
+  {
+   "texto": "16,1 % del voto válido en las 36.027 secciones",
+   "cifra": "36.027",
+   "calculo": "RES['n_sec']"
+  },
+  {
+   "texto": "se asigna a ninguna). En las 31.269 que tienen",
+   "cifra": "31.269",
+   "calculo": "RES['n_comp']"
+  },
+  {
+   "texto": "las dos elecciones, pasó del 12,5 % del",
+   "cifra": "12,5",
+   "calculo": "abs(RES['v0k'])*100"
+  },
+  {
+   "texto": "elecciones, pasó del 12,5 % del 23J al 15,8 %: subió",
+   "cifra": "15,8",
+   "calculo": "abs(RES['v1k'])*100"
+  },
+  {
+   "texto": "del 23J al 15,8 %: subió en 28.740 y bajó",
+   "cifra": "28.740",
+   "calculo": "RES['n_sube']"
+  },
+  {
+   "texto": "%: subió en 28.740 y bajó en 2.522. En votos",
+   "cifra": "2.522",
+   "calculo": "RES['n_baja_s']"
+  },
+  {
+   "texto": "en 2.522. En votos, ganó en 29.970 secciones",
+   "cifra": "29.970",
+   "calculo": "RES['n_sube_v']"
+  },
+  {
+   "texto": "29.970 secciones y perdió en 1.103",
+   "cifra": "1.103",
+   "calculo": "RES['n_baja_v']"
+  },
+  {
+   "texto": "sus secciones fueron La Rioja (100 %), Asturias",
+   "cifra": "100",
+   "calculo": "abs(RES['pv_La Rioja'])*100"
+  },
+  {
+   "texto": "La Rioja (100 %), Asturias (99 %), Girona",
+   "cifra": "99",
+   "calculo": "abs(RES['pv_Asturias'])*100"
+  },
+  {
+   "texto": "%), Asturias (99 %), Girona (99 %), Jaén",
+   "cifra": "99",
+   "calculo": "abs(RES['pv_Asturias'])*100"
+  },
+  {
+   "texto": "(99 %), Girona (99 %), Jaén (99 %), A",
+   "cifra": "99",
+   "calculo": "abs(RES['pv_Asturias'])*100"
+  },
+  {
+   "texto": "(99 %), Jaén (99 %), A Coruña (99 %). Donde",
+   "cifra": "99",
+   "calculo": "abs(RES['pv_Asturias'])*100"
+  },
+  {
+   "texto": "(99 %). Donde menos, Ourense (76 %), Gipuzkoa",
+   "cifra": "76",
+   "calculo": "abs(RES['pv_Ourense'])*100"
+  },
+  {
+   "texto": "menos, Ourense (76 %), Gipuzkoa (74 %), Valladolid",
+   "cifra": "74",
+   "calculo": "abs(RES['pv_Gipuzkoa'])*100"
+  },
+  {
+   "texto": "Gipuzkoa (74 %), Valladolid (63 %",
+   "cifra": "63",
+   "calculo": "abs(RES['pv_Valladolid'])*100"
+  },
+  {
+   "texto": "De las 30 características",
+   "cifra": "30",
+   "calculo": "RES['n_vars']"
+  },
+  {
+   "texto": "menores de edad (correlación de 0,38), la edad",
+   "cifra": "0,38",
+   "calculo": "abs(RES['rk0'])"
+  },
+  {
+   "texto": "(correlación de 0,38), la edad media (−0,37) y la",
+   "cifra": "0,37",
+   "calculo": "abs(RES['rk1'])"
+  },
+  {
+   "texto": "proporción de mayores de 65 años (−0,35). Ninguna",
+   "cifra": "0,35",
+   "calculo": "abs(RES['rk2'])"
+  },
+  {
+   "texto": "años (−0,35). Ninguna pasa de 0,4: el voto",
+   "cifra": "0,4",
+   "calculo": "abs(RES['rk_tope'])"
+  },
+  {
+   "texto": "menores de 18 años, Vox sacó el 13,2 %; en",
+   "cifra": "13,2",
+   "calculo": "abs(RES['vx_e1'])*100"
+  },
+  {
+   "texto": "más niños y adolescentes, el 19,8 %",
+   "cifra": "19,8",
+   "calculo": "abs(RES['vx_e5'])*100"
+  },
+  {
+   "texto": "es casi nula: correlación de 0,02 dentro",
+   "cifra": "0,02",
+   "calculo": "abs(RES['r_ext'])"
+  },
+  {
+   "texto": "Con los nacidos en África, de 0,17: en el",
+   "cifra": "0,17",
+   "calculo": "abs(RES['r_afr'])"
+  },
+  {
+   "texto": "nacidos en África, Vox sacó el 15,2 %; en",
+   "cifra": "15,2",
+   "calculo": "abs(RES['vx_a1'])*100"
+  },
+  {
+   "texto": "15,2 %; en el 20 % con más, el 17,9 %",
+   "cifra": "17,9",
+   "calculo": "abs(RES['vx_a5'])*100"
+  },
+  {
+   "texto": "barrios con menos renta: el 20,1 % en el",
+   "cifra": "20,1",
+   "calculo": "abs(RES['vx_r1'])*100"
+  },
+  {
+   "texto": "del censo con menos renta y el 12,9 % en el",
+   "cifra": "12,9",
+   "calculo": "abs(RES['vx_r5'])*100"
+  },
+  {
+   "texto": "entre renta y voto a Vox es de −0,14, y con",
+   "cifra": "0,14",
+   "calculo": "abs(RES['r_ren'])"
+  },
+  {
+   "texto": "de −0,14, y con el PSOE, de −0,67",
+   "cifra": "0,67",
+   "calculo": "abs(RES['r_ren_ps'])"
+  },
+  {
+   "texto": "dirección y puestos técnicos (−0,36), la población",
+   "cifra": "0,36",
+   "calculo": "abs(RES['rkd0'])"
+  },
+  {
+   "texto": "población con estudios superiores (−0,36) y la",
+   "cifra": "0,36",
+   "calculo": "abs(RES['rkd0'])"
+  },
+  {
+   "texto": "renta por unidad de consumo (−0,30). En el",
+   "cifra": "0,30",
+   "calculo": "abs(RES['rkd2'])"
+  },
+  {
+   "texto": "limpieza, reparto), Vox pasó del 14,3 % al 18,4",
+   "cifra": "14,3",
+   "calculo": "abs(RES['vx0_o5'])*100"
+  },
+  {
+   "texto": "reparto), Vox pasó del 14,3 % al 18,4 %; en",
+   "cifra": "18,4",
+   "calculo": "abs(RES['vx1_o5'])*100"
+  },
+  {
+   "texto": "%; en el 20 % con menos, del 12,2 % al 14,2",
+   "cifra": "12,2",
+   "calculo": "abs(RES['vx0_o1'])*100"
+  },
+  {
+   "texto": "20 % con menos, del 12,2 % al 14,2 %",
+   "cifra": "14,2",
+   "calculo": "abs(RES['vx1_o1'])*100"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "mayores de 65 años",
+   "motivo": "nombre de la variable"
+  },
+  {
+   "texto": "el 20 % del censo",
+   "motivo": "definición del quintil"
+  },
+  {
+   "texto": "en el 20 % con más",
+   "motivo": "definición del quintil"
+  },
+  {
+   "texto": "en el 20 % con menos",
+   "motivo": "definición del quintil"
+  },
+  {
+   "texto": "al menos 100 secciones comparables",
+   "motivo": "umbral de la tabla"
+  },
+  {
+   "texto": "al menos 200 electores",
+   "motivo": "umbral de la tabla"
+  },
+  {
+   "texto": "un censo parecido (±15 %)",
+   "motivo": "criterio de comparación"
+  },
+  {
+   "texto": "Las ocho características",
+   "motivo": "número de filas de la tabla"
+  },
+  {
+   "texto": "Las diez secciones",
+   "motivo": "número de filas de la tabla"
+  },
+  {
+   "texto": "a doubling of the foreign-born population share is associated with a 1.3 percentage point",
+   "motivo": "cita literal de Toshkov (LSE)"
+  },
+  {
+   "texto": "se asocia con 1,3 puntos más de voto a Vox",
+   "motivo": "traducción de la cita de Toshkov"
+  },
+  {
+   "texto": "menos menores de 18 años",
+   "motivo": "definición de la variable (menores de edad)"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "el 20 % con más",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % con menos",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "al menos 100 secciones",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "Secciones con al menos 200 electores",
+   "motivo": "definición del grupo o del umbral"
+  }
+ ]
+}

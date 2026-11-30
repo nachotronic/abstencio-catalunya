@@ -1,0 +1,280 @@
+{
+  "pieza": "dana-pueblos-voto-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "victoria al PP y suben a Vox al 22,1 %, pero cambian casi",
+      "cifra": "22,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"T['dana']['VOX']\"]"
+    },
+    {
+      "texto": "la riada, el PSOE pierde 6,3 puntos en los 74 municipios",
+      "cifra": "6,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['6,3'])"
+    },
+    {
+      "texto": "pierde 6,3 puntos en los 74 municipios afectados",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    },
+    {
+      "texto": "74 municipios afectados y 5,8 en el resto de la provincia.",
+      "cifra": "5,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['5,8'])"
+    },
+    {
+      "texto": "provincia. La participación sube 8,1 puntos.",
+      "cifra": "8,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['8,1'])"
+    },
+    {
+      "texto": "Los 74 municipios valencianos",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    },
+    {
+      "texto": "votado en su conjunto, con el 31,6 % de los votos a candidaturas,",
+      "cifra": "31,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"T['dana']['PP']\"]"
+    },
+    {
+      "texto": "candidaturas, por delante del PSOE (27,5 %), Vox (22,1 %) y el",
+      "cifra": "27,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"T['dana']['PSOE']\"]"
+    },
+    {
+      "texto": "delante del PSOE (27,5 %), Vox (22,1 %) y el Frente Amplio,",
+      "cifra": "22,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"T['dana']['VOX']\"]"
+    },
+    {
+      "texto": "Amplio, con Compromís dentro (14,4 %). En 2023, el PSOE",
+      "cifra": "14,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"T['dana']['FA']\"]"
+    },
+    {
+      "texto": "PSOE iba primero, con el 33,8 %, y el PP sacaba el",
+      "cifra": "33,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"T['dana']['PSOE23']\"]"
+    },
+    {
+      "texto": "33,8 %, y el PP sacaba el 32,3 %.",
+      "cifra": "32,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"T['dana']['PP23']\"]"
+    },
+    {
+      "texto": "resto de la provincia. En los 74 pueblos, el PSOE baja",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    },
+    {
+      "texto": "74 pueblos, el PSOE baja 6,3 puntos; en el resto",
+      "cifra": "6,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['6,3'])"
+    },
+    {
+      "texto": "Valencia, sin la capital, 5,8. Vox sube 5,4 en la",
+      "cifra": "5,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['5,8'])"
+    },
+    {
+      "texto": "la capital, 5,8. Vox sube 5,4 en la zona de la DANA",
+      "cifra": "5,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['5,4'])"
+    },
+    {
+      "texto": "5,4 en la zona de la DANA y 5,1 fuera de ella. El PP",
+      "cifra": "5,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['5,1'])"
+    },
+    {
+      "texto": "fuera de ella. El PP baja 0,6 puntos en la zona de",
+      "cifra": "0,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['0,6'])"
+    },
+    {
+      "texto": "la zona de la DANA y baja 0,6 en el resto.",
+      "cifra": "0,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['0,6'])"
+    },
+    {
+      "texto": "diferencias en el cambio son de 0,0 puntos para el PP, 0,5",
+      "cifra": "0,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['0,0'])"
+    },
+    {
+      "texto": "de 0,0 puntos para el PP, 0,5 para el PSOE y 0,3 para",
+      "cifra": "0,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['0,5'])"
+    },
+    {
+      "texto": "el PP, 0,5 para el PSOE y 0,3 para Vox. Es una comparación",
+      "cifra": "0,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['0,3'])"
+    },
+    {
+      "texto": "fue el más votado el 29N en 51 de los 74 municipios",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"G26d['PP']\"]"
+    },
+    {
+      "texto": "votado el 29N en 51 de los 74 municipios de la DANA",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    },
+    {
+      "texto": "municipios de la DANA y el PSOE en 22, Vox en 1. En 2023 eran",
+      "cifra": "22",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"G26d['PSOE']\"]"
+    },
+    {
+      "texto": "DANA y el PSOE en 22, Vox en 1. En 2023 eran 38 del",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"G26d['VOX']\"]"
+    },
+    {
+      "texto": "22, Vox en 1. En 2023 eran 38 del PSOE y 35 del PP,",
+      "cifra": "38",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"G23d['PSOE']\"]"
+    },
+    {
+      "texto": "En 2023 eran 38 del PSOE y 35 del PP, más Sot de Chera,",
+      "cifra": "35",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"G23d['PP']\"]"
+    },
+    {
+      "texto": "donde los dos empataron a 108 votos. Cambian de ganador",
+      "cifra": "108",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['SOT_CHERA_2023']"
+    },
+    {
+      "texto": "votos. Cambian de ganador 18; los mayores, Paterna",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(CAMB)']"
+    },
+    {
+      "texto": "Vox sube en 73 de los 74. Donde más",
+      "cifra": "73",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['N_SUBE_VOX']"
+    },
+    {
+      "texto": "Vox sube en 73 de los 74. Donde más votos saca",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    },
+    {
+      "texto": "votos saca es Montserrat (29,0 %), Montroi/Montroy",
+      "cifra": "29,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['29,0'])"
+    },
+    {
+      "texto": "(29,0 %), Montroi/Montroy (28,6 %) y Turís (27,3 %),",
+      "cifra": "28,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['28,6'])"
+    },
+    {
+      "texto": "Montroi/Montroy (28,6 %) y Turís (27,3 %), y donde más crece,",
+      "cifra": "27,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['27,3'])"
+    },
+    {
+      "texto": "donde más crece, Alzira (+8,6 puntos), Macastre (+8,5",
+      "cifra": "8,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['8,6'])"
+    },
+    {
+      "texto": "(+8,6 puntos), Macastre (+8,5 puntos) y Llocnou de",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['8,5'])"
+    },
+    {
+      "texto": "y Llocnou de la Corona (+8,3 puntos).",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['8,3'])"
+    },
+    {
+      "texto": "El PSOE baja en 69 de los 74. En la mediana",
+      "cifra": "69",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['N_BAJA_PSOE']"
+    },
+    {
+      "texto": "El PSOE baja en 69 de los 74. En la mediana de los",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    },
+    {
+      "texto": "municipios de la DANA pierde 5,2 puntos, y en la del",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['5,2'])"
+    },
+    {
+      "texto": "del resto de la provincia, 5,1.",
+      "cifra": "5,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['5,1'])"
+    },
+    {
+      "texto": "La participación en los 74 municipios fue del 81,4",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    },
+    {
+      "texto": "los 74 municipios fue del 81,4 %, 8,1 puntos más que",
+      "cifra": "81,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables'][\"T['dana']['part']\"]"
+    },
+    {
+      "texto": "municipios fue del 81,4 %, 8,1 puntos más que en 2023.",
+      "cifra": "8,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['8,1'])"
+    },
+    {
+      "texto": "resto de la provincia subió 6,6 puntos y en la capital,",
+      "cifra": "6,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['6,6'])"
+    },
+    {
+      "texto": "6,6 puntos y en la capital, 6,8. En toda España, sin",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['6,8'])"
+    },
+    {
+      "texto": "sin el voto exterior, subió 9,1, como contamos en la",
+      "cifra": "9,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['texto']['9,1'])"
+    },
+    {
+      "texto": "candidaturas. Color fuerte, los 74 municipios de la DANA",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    },
+    {
+      "texto": "en puntos. En color, los 74 de la DANA",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    },
+    {
+      "texto": "Valencia. Con borde oscuro, los 74 de la DANA; pasa el",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    },
+    {
+      "texto": "puntos. Con borde oscuro, los 74 de la DANA",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/dana-pueblos-voto-elecciones-generales-29n.json')['variables']['len(XD)']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "anexo del Real Decreto-ley 6/2024 votaron el 29N",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "desde 2023, en puntos, en los doce con más electores",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    }
+  ],
+  "permitir_espana": []
+}

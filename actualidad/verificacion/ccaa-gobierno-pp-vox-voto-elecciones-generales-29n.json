@@ -1,0 +1,231 @@
+{
+  "pieza": "ccaa-gobierno-pp-vox-voto-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "gobiernan juntos, Vox sube 4,2 puntos y el PP baja",
+      "cifra": "4,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"G['dVOX']\"]"
+    },
+    {
+      "texto": "sube 4,2 puntos y el PP baja 1,0: el 29N en Andalucía,",
+      "cifra": "1,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"G['dPP']\"])"
+    },
+    {
+      "texto": "Cruz de Tenerife, Vox sube 3,1 y el PP apenas se mueve.",
+      "cifra": "3,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"RESTO['dVOX']\"]"
+    },
+    {
+      "texto": "concentra en Andalucía (-2,0); en las otras tres",
+      "cifra": "2,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"A_['dPP']\"])"
+    },
+    {
+      "texto": "Extremadura, Vox subió el 29N 4,2 puntos sobre las generales",
+      "cifra": "4,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"G['dVOX']\"]"
+    },
+    {
+      "texto": "generales de 2023, hasta el 19,0 % de los votos válidos.",
+      "cifra": "19,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables']['len(C26)']"
+    },
+    {
+      "texto": "tuvo lista en 2023, subió 3,1. El PP, en cambio, bajó",
+      "cifra": "3,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"RESTO['dVOX']\"]"
+    },
+    {
+      "texto": "3,1. El PP, en cambio, bajó 1,0 puntos en esas cuatro",
+      "cifra": "1,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"G['dPP']\"])"
+    },
+    {
+      "texto": "cuatro comunidades, hasta el 36,6 %, mientras en ese resto",
+      "cifra": "36,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"G['PP']\"]"
+    },
+    {
+      "texto": "España apenas se movió (+0,2).",
+      "cifra": "0,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"RESTO['dPP']\"]"
+    },
+    {
+      "texto": "las cuatro: allí el PP bajó 2,0 puntos y Vox subió 4,6.",
+      "cifra": "2,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"A_['dPP']\"])"
+    },
+    {
+      "texto": "bajó 2,0 puntos y Vox subió 4,6. En las otras tres,",
+      "cifra": "4,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"A_['dVOX']\"]"
+    },
+    {
+      "texto": "tres, el PP subió: Aragón (+0,3), Castilla y León (+1,3)",
+      "cifra": "0,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"ES['dPP']\"])"
+    },
+    {
+      "texto": "(+0,3), Castilla y León (+1,3) y Extremadura (+0,7).",
+      "cifra": "1,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['39']['dPP']\"]"
+    },
+    {
+      "texto": "León (+1,3) y Extremadura (+0,7).",
+      "cifra": "0,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['02']['dPP']\"]"
+    },
+    {
+      "texto": "Andalucía, el PP sacó el 34,4 % de los votos válidos,",
+      "cifra": "34,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"A_['PP']\"]"
+    },
+    {
+      "texto": "votos válidos, frente al 36,5 % de 2023, y Vox pasó",
+      "cifra": "36,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"A_['PP23']\"]"
+    },
+    {
+      "texto": "% de 2023, y Vox pasó del 15,3 % al 19,9 %. El PSOE",
+      "cifra": "15,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"A_['VOX23']\"]"
+    },
+    {
+      "texto": "y Vox pasó del 15,3 % al 19,9 %. El PSOE bajó 5,5",
+      "cifra": "19,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"A_['VOX']\"]"
+    },
+    {
+      "texto": "% al 19,9 %. El PSOE bajó 5,5 puntos. Es la 2.ª comunidad",
+      "cifra": "5,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"A_['dPSOE']\"])"
+    },
+    {
+      "texto": "mejoró: en Aragón pasó del 36,3 % al 36,6 %, en Castilla",
+      "cifra": "36,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['03']['PP']\"]"
+    },
+    {
+      "texto": "Aragón pasó del 36,3 % al 36,6 %, en Castilla y León",
+      "cifra": "36,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"G['PP']\"]"
+    },
+    {
+      "texto": "Castilla y León pasó del 41,6 % al 43,0 % y en Extremadura",
+      "cifra": "41,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['15']['PP']\"]"
+    },
+    {
+      "texto": "y León pasó del 41,6 % al 43,0 % y en Extremadura pasó",
+      "cifra": "43,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"CC['castilla-y-leon']['PP']\"]"
+    },
+    {
+      "texto": "y en Extremadura pasó del 37,9 % al 38,7 %. Vox también",
+      "cifra": "37,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['06']['PP23']\"]"
+    },
+    {
+      "texto": "Extremadura pasó del 37,9 % al 38,7 %. Vox también subió",
+      "cifra": "38,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"CC['extremadura']['PP']\"]"
+    },
+    {
+      "texto": "también subió en las tres: +4,0 puntos en Aragón, +3,1",
+      "cifra": "4,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables']['len(GOB)']"
+    },
+    {
+      "texto": "tres: +4,0 puntos en Aragón, +3,1 puntos en Castilla y",
+      "cifra": "3,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"RESTO['dVOX']\"]"
+    },
+    {
+      "texto": "puntos en Castilla y León y +3,4 puntos en Extremadura.",
+      "cifra": "3,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['08']['dPP']\"]"
+    },
+    {
+      "texto": "España fue en La Rioja (+7,9), Asturias (+5,3) y",
+      "cifra": "7,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['26']['dVOX']\"]"
+    },
+    {
+      "texto": "Rioja (+7,9), Asturias (+5,3) y Illes Balears (+5,0),",
+      "cifra": "5,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables'][\"PRV['17']['dVOX']\"]"
+    },
+    {
+      "texto": "(+5,3) y Illes Balears (+5,0), ninguna de ellas con",
+      "cifra": "5,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n.json')['variables']['len(EG26)']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "de esa «maratón electoral» cuatro vicepresidencias y nueve",
+      "cifra": "cuatro",
+      "fuente": "https://www.infobae.com/espana/2026/07/05/cuatro-vicepresidencias-nueve-consejerias-y-puestos-clave-en-medioambiente-cultura-y-ayudas-sociales-todo-lo-que-ha-sacado-vox-de-la-maraton-electoral-de-2026/"
+    },
+    {
+      "texto": "cuatro vicepresidencias y nueve consejerías, en Extremadura,",
+      "cifra": "nueve",
+      "fuente": "https://www.infobae.com/espana/2026/07/05/cuatro-vicepresidencias-nueve-consejerias-y-puestos-clave-en-medioambiente-cultura-y-ayudas-sociales-todo-lo-que-ha-sacado-vox-de-la-maraton-electoral-de-2026/"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "Andalucía (-2,0); en las otras tres comunidades, sube.",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "En las cuatro comunidades donde el",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "cambio, bajó 1,0 puntos en esas cuatro comunidades, hasta el",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "Andalucía, la mayor de las cuatro: allí el PP bajó 2,0",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "Vox subió 4,6. En las otras tres, el PP subió: Aragón",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "terminaron con Vox dentro de cuatro gobiernos del PP. Según",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "como socio de gobierno en cuatro de las diecisiete comunidades.",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "gobierno en cuatro de las diecisiete comunidades.",
+      "motivo": "constante legal, fecha o artículo, no un dato"
+    },
+    {
+      "texto": "En las otras tres, el PP mejoró: en Aragón",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "Vox también subió en las tres: +4,0 puntos en Aragón,",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "Vox sube algo más en las cuatro comunidades, sobre todo",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "verde, las provincias de las cuatro comunidades con Vox",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    }
+  ],
+  "permitir_espana": []
+}

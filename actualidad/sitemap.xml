@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mapaelectoral.es/actualidad/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/metodologia.html</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://mapaelectoral.es/internacional/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/ceuta-historia-electoral/</loc><lastmod>2026-10-09</lastmod></url>
@@ -134,6 +134,15 @@
   <url><loc>https://mapaelectoral.es/actualidad/cinco-semanas-29n-la-semana-en-el-mapa/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/calle-que-parte-barcelona/</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/quien-vota-que-barrios-29n/</loc><lastmod>2026-10-25</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/abstencion-barrios-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/edad-voto-secciones-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/estudios-ocupacion-voto-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/inmigracion-voto-secciones-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/izquierda-psoe-secciones-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/records-secciones-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/renta-voto-secciones-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/vox-cambio-secciones-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/vuelcos-secciones-29n/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/girona-barri-a-barri-29n/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/girona-esco-285-vots-29n/</loc><lastmod>2026-10-23</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/junts-girona-puigdemont-29n/</loc><lastmod>2026-10-23</lastmod></url>
@@ -273,7 +282,7 @@
   <url><loc>https://mapaelectoral.es/actualidad/derbi-sevillano-nervion-heliopolis-29n/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/una-semana-29n-la-semana-en-el-mapa/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/debate-a-cuatro-sanchez-feijoo-abascal-colau-29n/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-29n/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-29n/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/encuestas-fallos-elecciones-espana-29n/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/voto-exterior-cera-loreg-29n/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/</loc><lastmod>2026-11-28</lastmod></url>
@@ -299,4 +308,15 @@
   <url><loc>https://mapaelectoral.es/actualidad/mesas-constituidas-elecciones-generales-29n/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/sondeos-pie-de-urna-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://mapaelectoral.es/actualidad/ultimo-escano-provincia-elecciones-generales-29n/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/acierto-encuestas-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/participacion-final-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/cambios-ganador-municipios-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/vuelcos-municipios-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/records-municipios-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/escanos-votos-sin-escano-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-resultado-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/dana-pueblos-voto-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/urda-adamuz-trenes-voto-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://mapaelectoral.es/actualidad/mayorias-congreso-senado-elecciones-generales-29n/</loc><lastmod>2026-11-30</lastmod></url>
 </urlset>

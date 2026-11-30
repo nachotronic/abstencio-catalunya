@@ -1,0 +1,374 @@
+{
+ "pieza": "renta-voto-secciones-29n",
+ "cifras": [
+  {
+   "texto": "las grandes ciudades sacó el 57,1 %; en",
+   "cifra": "57,1",
+   "calculo": "abs(RES['pp_d10'])*100"
+  },
+  {
+   "texto": "%; en el 10 % más pobre, el 24,1 %",
+   "cifra": "24,1",
+   "calculo": "abs(RES['pp_d1'])*100"
+  },
+  {
+   "texto": "dibuja la línea contraria: del 38,8 % en los",
+   "cifra": "38,8",
+   "calculo": "abs(RES['ps_d1'])*100"
+  },
+  {
+   "texto": "los barrios de menos renta al 14,2 % en los",
+   "cifra": "14,2",
+   "calculo": "abs(RES['ps_d10'])*100"
+  },
+  {
+   "texto": "En las 10.312 secciones",
+   "cifra": "10.312",
+   "calculo": "RES['n_ciu']"
+  },
+  {
+   "texto": "de las grandes ciudades (los 46 municipios",
+   "cifra": "46",
+   "calculo": "RES['n_mun_ciu']"
+  },
+  {
+   "texto": "secciones más pobres, con menos de 16.754 euros",
+   "cifra": "16.754",
+   "calculo": "RES['x_d1']"
+  },
+  {
+   "texto": "unidad de consumo, el PP sacó el 24,1 % del",
+   "cifra": "24,1",
+   "calculo": "abs(RES['pp_d1'])*100"
+  },
+  {
+   "texto": "del voto válido y el PSOE, el 38,8 %. En",
+   "cifra": "38,8",
+   "calculo": "abs(RES['ps_d1'])*100"
+  },
+  {
+   "texto": "parte más rica, por encima de 36.830 euros",
+   "cifra": "36.830",
+   "calculo": "RES['x_d10']"
+  },
+  {
+   "texto": "36.830 euros, el PP llegó al 57,1 % y el",
+   "cifra": "57,1",
+   "calculo": "abs(RES['pp_d10'])*100"
+  },
+  {
+   "texto": "57,1 % y el PSOE se quedó en el 14,2 %",
+   "cifra": "14,2",
+   "calculo": "abs(RES['ps_d10'])*100"
+  },
+  {
+   "texto": "con los datos del INE. De las 1.003 secciones",
+   "cifra": "1.003",
+   "calculo": "RES['n_rico']"
+  },
+  {
+   "texto": "grupo más rico, el PP ganó en 1.002; de las",
+   "cifra": "1.002",
+   "calculo": "RES['pp_gana_rico']"
+  },
+  {
+   "texto": "el PP ganó en 1.002; de las 1.189 del más",
+   "cifra": "1.189",
+   "calculo": "RES['n_pobre']"
+  },
+  {
+   "texto": "del más pobre, el PSOE ganó en 1.028",
+   "cifra": "1.028",
+   "calculo": "RES['ps_gana_pobre']"
+  },
+  {
+   "texto": "sección y el voto al PSOE es de −0,60 (ponderada",
+   "cifra": "0,60",
+   "calculo": "abs(RES['r_ps'])"
+  },
+  {
+   "texto": "secciones de la misma provincia, de −0,67. Con el",
+   "cifra": "0,67",
+   "calculo": "abs(RES['rd_ps'])"
+  },
+  {
+   "texto": "correlación en toda España es solo de 0,31, y sube",
+   "cifra": "0,31",
+   "calculo": "abs(RES['r_pp'])"
+  },
+  {
+   "texto": "España es solo de 0,31, y sube a 0,70 cuando",
+   "cifra": "0,70",
+   "calculo": "abs(RES['rd_pp'])"
+  },
+  {
+   "texto": "con menos renta el PP sacó el 29,3 % y en",
+   "cifra": "29,3",
+   "calculo": "abs(RES['pp_q1e'])*100"
+  },
+  {
+   "texto": "29,3 % y en el 20 % con más, el 47,5 %. Con",
+   "cifra": "47,5",
+   "calculo": "abs(RES['pp_q5e'])*100"
+  },
+  {
+   "texto": "España, la línea se tuerce: 29,5 % en el",
+   "cifra": "29,5",
+   "calculo": "abs(RES['pp_q1t'])*100"
+  },
+  {
+   "texto": "29,5 % en el quintil más pobre, 30,6 % en el",
+   "cifra": "30,6",
+   "calculo": "abs(RES['pp_q4t'])*100"
+  },
+  {
+   "texto": "pobre, 30,6 % en el cuarto y 38,3 % en el",
+   "cifra": "38,3",
+   "calculo": "abs(RES['pp_q5t'])*100"
+  },
+  {
+   "texto": "secciones más ricas: a partir de 63.712 euros",
+   "cifra": "63.712",
+   "calculo": "RES['tope']"
+  },
+  {
+   "texto": "pueda identificar a nadie. Son 163 secciones",
+   "cifra": "163",
+   "calculo": "RES['n_tope']"
+  },
+  {
+   "texto": "a nadie. Son 163 secciones: 95 en la",
+   "cifra": "95",
+   "calculo": "RES['tope_mad']"
+  },
+  {
+   "texto": "secciones: 95 en la ciudad de Madrid, 23 en Barcelona",
+   "cifra": "23",
+   "calculo": "RES['tope_bcn']"
+  },
+  {
+   "texto": "del Monte. Allí el PP sacó el 65,1 %, Vox",
+   "cifra": "65,1",
+   "calculo": "abs(RES['pp_tope'])*100"
+  },
+  {
+   "texto": "el PP sacó el 65,1 %, Vox el 16,7 % y el",
+   "cifra": "16,7",
+   "calculo": "abs(RES['vx_tope'])*100"
+  },
+  {
+   "texto": "%, Vox el 16,7 % y el PSOE el 7,8 %. La",
+   "cifra": "7,8",
+   "calculo": "abs(RES['ps_tope'])*100"
+  },
+  {
+   "texto": "%. La participación fue del 86,5 %",
+   "cifra": "86,5",
+   "calculo": "abs(RES['pa_tope'])*100"
+  },
+  {
+   "texto": "ciudades, la participación pasó del 68,9 % en el",
+   "cifra": "68,9",
+   "calculo": "abs(RES['pa_d1'])*100"
+  },
+  {
+   "texto": "en el grupo de menos renta al 87,2 % en el",
+   "cifra": "87,2",
+   "calculo": "abs(RES['pa_d10'])*100"
+  },
+  {
+   "texto": "renta al 87,2 % en el de más, 18,4 puntos",
+   "cifra": "18,4",
+   "calculo": "abs(RES['pa_dif'])*100"
+  },
+  {
+   "texto": "renta y participación es de 0,49, y de",
+   "cifra": "0,49",
+   "calculo": "abs(RES['r_pa'])"
+  },
+  {
+   "texto": "participación es de 0,49, y de 0,57 dentro",
+   "cifra": "0,57",
+   "calculo": "abs(RES['rd_pa'])"
+  },
+  {
+   "texto": "de las grandes ciudades del 56,8 % al 57,1",
+   "cifra": "56,8",
+   "calculo": "abs(RES['pp0_d10'])*100"
+  },
+  {
+   "texto": "grandes ciudades del 56,8 % al 57,1 %, y en",
+   "cifra": "57,1",
+   "calculo": "abs(RES['pp_d10'])*100"
+  },
+  {
+   "texto": "57,1 %, y en el más pobre, del 25,0 % al 23,9",
+   "cifra": "25,0",
+   "calculo": "abs(RES['pp0_d1'])*100"
+  },
+  {
+   "texto": "el más pobre, del 25,0 % al 23,9 %. El",
+   "cifra": "23,9",
+   "calculo": "abs(RES['pp1_d1'])*100"
+  },
+  {
+   "texto": "25,0 % al 23,9 %. El PSOE, del 16,9 % al 14,4",
+   "cifra": "16,9",
+   "calculo": "abs(RES['ps0_d10'])*100"
+  },
+  {
+   "texto": "23,9 %. El PSOE, del 16,9 % al 14,4 % arriba",
+   "cifra": "14,4",
+   "calculo": "abs(RES['ps1_d10'])*100"
+  },
+  {
+   "texto": "16,9 % al 14,4 % arriba y del 43,3 % al 39,1",
+   "cifra": "43,3",
+   "calculo": "abs(RES['ps0_d1'])*100"
+  },
+  {
+   "texto": "14,4 % arriba y del 43,3 % al 39,1 % abajo",
+   "cifra": "39,1",
+   "calculo": "abs(RES['ps1_d1'])*100"
+  },
+  {
+   "texto": "dentro de cada provincia era de −0,64 en el",
+   "cifra": "0,64",
+   "calculo": "abs(RES['rd0_ps'])"
+  },
+  {
+   "texto": "de −0,64 en el 23J y es de −0,67 ahora",
+   "cifra": "0,67",
+   "calculo": "abs(RES['rd_ps'])"
+  },
+  {
+   "texto": "de −0,67 ahora; la del PP, de 0,63 a 0,70",
+   "cifra": "0,63",
+   "calculo": "abs(RES['rd0_pp'])"
+  },
+  {
+   "texto": "ahora; la del PP, de 0,63 a 0,70",
+   "cifra": "0,70",
+   "calculo": "abs(RES['rd_pp'])"
+  },
+  {
+   "texto": "las grandes ciudades sacó el 19,8 % en el",
+   "cifra": "19,8",
+   "calculo": "abs(RES['vx_d1'])*100"
+  },
+  {
+   "texto": "% en el grupo más pobre y el 16,3 % en el",
+   "cifra": "16,3",
+   "calculo": "abs(RES['vx_d10'])*100"
+  },
+  {
+   "texto": "y Podemos, sumados, van del 6,1 % abajo",
+   "cifra": "6,1",
+   "calculo": "abs(RES['fa_d1'])*100"
+  },
+  {
+   "texto": "sumados, van del 6,1 % abajo al 7,9 % arriba",
+   "cifra": "7,9",
+   "calculo": "abs(RES['fa_d10'])*100"
+  },
+  {
+   "texto": "arriba, con su máximo en el grupo 7 (11,4",
+   "cifra": "7",
+   "calculo": "RES['fa_max_g']"
+  },
+  {
+   "texto": "con su máximo en el grupo 7 (11,4 %",
+   "cifra": "11,4",
+   "calculo": "abs(RES['fa_max'])*100"
+  },
+  {
+   "texto": "Vasco, Navarra y Galicia, el 32,9 % en el",
+   "cifra": "32,9",
+   "calculo": "abs(RES['pp_g1'])*100"
+  },
+  {
+   "texto": "censo con menos desigualdad y el 42,4 % en el",
+   "cifra": "42,4",
+   "calculo": "abs(RES['pp_g5'])*100"
+  },
+  {
+   "texto": "renta y Gini por sección es de 0,39. En un",
+   "cifra": "0,39",
+   "calculo": "abs(RES['r_rg'])"
+  },
+  {
+   "texto": "de desigualdad se asocia con 0,3 puntos",
+   "cifra": "0,3",
+   "calculo": "abs(RES['b_gini'])*100"
+  },
+  {
+   "texto": "censal (la mitad tienen entre 720 y 1.279",
+   "cifra": "720",
+   "calculo": "RES['c25']"
+  },
+  {
+   "texto": "(la mitad tienen entre 720 y 1.279 electores",
+   "cifra": "1.279",
+   "calculo": "RES['c75']"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "más de 100.000 habitantes",
+   "motivo": "umbral de tamaño de municipio, definición del grupo"
+  },
+  {
+   "texto": "el 10 % de secciones más ricas",
+   "motivo": "definición del grupo (décima parte del censo)"
+  },
+  {
+   "texto": "en el 10 % más pobre",
+   "motivo": "definición del grupo"
+  },
+  {
+   "texto": "en el 20 % del censo con menos renta",
+   "motivo": "definición del quintil"
+  },
+  {
+   "texto": "en el 20 % con más",
+   "motivo": "definición del quintil"
+  },
+  {
+   "texto": "20 % del censo con menos desigualdad",
+   "motivo": "definición del quintil"
+  },
+  {
+   "texto": "en diez grupos con el mismo censo",
+   "motivo": "definición de los grupos"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "el 20 % del censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % con más",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "la décima parte",
+   "motivo": "definición del grupo o del umbral"
+  }
+ ]
+}

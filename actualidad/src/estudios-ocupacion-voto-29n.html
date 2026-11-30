@@ -1,0 +1,81 @@
+<title>Estudios, oficio y voto por sección censal en el 29N</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+/* Layout: una columna de lectura de ~65ch; los gráficos se abren algo más anchos */
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8;
+  --comuns:#a2275f; --muni:#1b8fa8; --other:#d9d4d6; --tipbg:#1d1a1c; --tipfg:#fbfaf8;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+ul{padding-left:1.2rem;margin:0 0 1rem} li{margin-bottom:.35rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{position:relative;margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.maps h3{font-family:var(--ui);font-size:1rem;margin:0 0 .3rem;font-weight:600}
+.maps h3 b{color:var(--comuns)}
+.tip{position:absolute;pointer-events:none;background:var(--tipbg);color:var(--tipfg);font-family:var(--ui);font-size:.9rem;line-height:1.3;padding:.35rem .55rem;border-radius:4px;white-space:nowrap;z-index:5;transform:translate(-50%,-115%)}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--comuns)} a:focus-visible,summary:focus-visible{outline:2px solid var(--comuns);outline-offset:2px}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}.maps{gap:8px}}
+</style>
+
+<style>blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}.disp{--ink:var(--fg);--line:var(--grid);--surface:var(--bg);--sans:var(--ui);--mono:var(--ui)}.disp .d-tit{font-size:1.1rem}.caja{border-left:3px solid var(--rule);background:color-mix(in srgb,var(--fg) 4%,transparent);padding:.8em 1em;margin:1.4em 0;border-radius:0 4px 4px 0}.caja p{margin:0}</style>
+
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>Donde más universitarios hay, el PP saca el 44,8 % y el PSOE el 18,2 %; donde menos, el PSOE el 36,7 % y el PP el 29,6 %</h1>
+<p class="dek">El voto del 29N en las secciones censales ordenadas por estudios, oficio y de dónde sale la renta de los hogares: salarios, pensiones, paro o rentas del capital. El PSOE es el que más cambia entre barrios.</p>
+<div class="byline">Nacho G. del Álamo · 30 de noviembre de 2026</div>
+<div style="margin-top:1.4rem"></div>
+<p data-tipo="dato">En la décima parte del censo que vive en las secciones con más población con estudios superiores (más del 56,2 % de los mayores de 15 años), el PP sacó el 44,8 % del voto válido, el PSOE el 18,2 %, Vox el 13,6 % y Frente Amplio y Podemos el 8,7 %. En la décima parte con menos universitarios (por debajo del 17,3 %), el PSOE sacó el 36,7 %, el PP el 29,6 %, Vox el 20,3 % y Frente Amplio y Podemos el 3,9 %.</p>
+<figure class="estatico"><picture><source srcset="../datos-secciones-29n/PSOE__Madrid-oscuro.png" media="(prefers-color-scheme: dark)"><img src="../datos-secciones-29n/PSOE__Madrid.png" alt="Mapa de la ciudad de Madrid por secciones con el voto al PSOE en el 29N" loading="lazy" style="width:100%;height:auto"></picture><figcaption><span class="s">Voto al PSOE por sección en la ciudad de Madrid, 29N.</span></figcaption></figure>
+<figure><figcaption><span class="t">Voto en el 29N por estudios de la sección</span><span class="s">Secciones ordenadas por el porcentaje de mayores de 15 años con estudios superiores, en diez grupos con el mismo censo. % sobre voto válido.</span></figcaption><div class="tbl"><table><thead><tr><th>Grupo</th><th class="n">Estudios superiores</th><th class="n">PP</th><th class="n">PSOE</th><th class="n">Vox</th><th class="n">Frente Amplio y Podemos</th><th class="n">Participación</th></tr></thead><tbody><tr><td>1 (menos)</td><td class="n">0,6 %–17,3 %</td><td class="n">29,6 %</td><td class="n">36,7 %</td><td class="n">20,3 %</td><td class="n">3,9 %</td><td class="n">73,5 %</td></tr><tr><td>2</td><td class="n">17,3 %–21,1 %</td><td class="n">31,9 %</td><td class="n">33,4 %</td><td class="n">19,1 %</td><td class="n">5,3 %</td><td class="n">76,9 %</td></tr><tr><td>3</td><td class="n">21,1 %–24,4 %</td><td class="n">31,9 %</td><td class="n">32,1 %</td><td class="n">18,1 %</td><td class="n">6,2 %</td><td class="n">77,6 %</td></tr><tr><td>4</td><td class="n">24,4 %–27,6 %</td><td class="n">31,5 %</td><td class="n">31,4 %</td><td class="n">17,4 %</td><td class="n">6,8 %</td><td class="n">78,2 %</td></tr><tr><td>5</td><td class="n">27,6 %–31,0 %</td><td class="n">30,6 %</td><td class="n">30,6 %</td><td class="n">16,5 %</td><td class="n">7,2 %</td><td class="n">78,7 %</td></tr><tr><td>6</td><td class="n">31,0 %–34,9 %</td><td class="n">30,7 %</td><td class="n">29,7 %</td><td class="n">15,5 %</td><td class="n">7,6 %</td><td class="n">79,4 %</td></tr><tr><td>7</td><td class="n">34,9 %–39,7 %</td><td class="n">30,8 %</td><td class="n">28,6 %</td><td class="n">14,6 %</td><td class="n">7,7 %</td><td class="n">80,3 %</td></tr><tr><td>8</td><td class="n">39,7 %–46,5 %</td><td class="n">31,5 %</td><td class="n">26,8 %</td><td class="n">13,4 %</td><td class="n">8,0 %</td><td class="n">81,6 %</td></tr><tr><td>9</td><td class="n">46,5 %–56,2 %</td><td class="n">34,6 %</td><td class="n">24,1 %</td><td class="n">13,0 %</td><td class="n">8,6 %</td><td class="n">83,3 %</td></tr><tr><td>10 (más)</td><td class="n">56,2 %–82,0 %</td><td class="n">44,8 %</td><td class="n">18,2 %</td><td class="n">13,6 %</td><td class="n">8,7 %</td><td class="n">85,6 %</td></tr></tbody></table></div><p class="src">Fuente: Ministerio del Interior (sin voto exterior) e INE, Censo anual de población por sección. Cálculo de mapaelectoral.es.</p></figure>
+<figure class="disp" data-src="../datos-secciones-29n/estudios-ocupacion-voto__PSOE__est_superior.json"></figure>
+<p data-tipo="dato">Dentro de cada provincia, la correlación entre el porcentaje de universitarios de una sección y su voto es de 0,60 para el PP, −0,63 para el PSOE, −0,27 para Vox y 0,08 para Frente Amplio y Podemos.</p>
+<h2>Peones y directivos</h2>
+<p data-tipo="dato">El oficio dibuja casi la misma línea. En la décima parte del censo con más ocupados en trabajos elementales (peones, limpieza, reparto, más del 21,8 % de los ocupados), el PSOE sacó el 37,3 %, el PP el 27,5 % y Vox el 19,5 %. En la décima parte con más directivos, técnicos y profesionales, el PP sacó el 47,1 %, el PSOE el 17,9 % y Vox el 13,8 %.</p>
+<figure><figcaption><span class="t">Voto en el 29N por oficio de los vecinos</span><span class="s">Secciones ordenadas por el porcentaje de ocupados en trabajos elementales, en diez grupos con el mismo censo.</span></figcaption><div class="tbl"><table><thead><tr><th>Grupo</th><th class="n">Ocupados en trabajos elementales</th><th class="n">PP</th><th class="n">PSOE</th><th class="n">Vox</th><th class="n">Frente Amplio y Podemos</th><th class="n">Participación</th></tr></thead><tbody><tr><td>1 (menos)</td><td class="n">0,0 %–5,2 %</td><td class="n">45,6 %</td><td class="n">18,6 %</td><td class="n">14,6 %</td><td class="n">7,9 %</td><td class="n">85,7 %</td></tr><tr><td>2</td><td class="n">5,2 %–7,5 %</td><td class="n">37,0 %</td><td class="n">23,9 %</td><td class="n">14,4 %</td><td class="n">8,3 %</td><td class="n">82,7 %</td></tr><tr><td>3</td><td class="n">7,5 %–9,3 %</td><td class="n">33,8 %</td><td class="n">26,7 %</td><td class="n">14,4 %</td><td class="n">7,6 %</td><td class="n">80,8 %</td></tr><tr><td>4</td><td class="n">9,3 %–10,8 %</td><td class="n">32,7 %</td><td class="n">28,2 %</td><td class="n">14,7 %</td><td class="n">7,0 %</td><td class="n">80,1 %</td></tr><tr><td>5</td><td class="n">10,8 %–12,3 %</td><td class="n">32,1 %</td><td class="n">29,1 %</td><td class="n">15,6 %</td><td class="n">6,9 %</td><td class="n">79,6 %</td></tr><tr><td>6</td><td class="n">12,3 %–13,9 %</td><td class="n">30,8 %</td><td class="n">30,2 %</td><td class="n">15,9 %</td><td class="n">6,8 %</td><td class="n">79,2 %</td></tr><tr><td>7</td><td class="n">13,9 %–15,7 %</td><td class="n">30,3 %</td><td class="n">31,0 %</td><td class="n">16,8 %</td><td class="n">6,6 %</td><td class="n">78,7 %</td></tr><tr><td>8</td><td class="n">15,7 %–18,0 %</td><td class="n">29,1 %</td><td class="n">32,2 %</td><td class="n">17,2 %</td><td class="n">6,7 %</td><td class="n">77,8 %</td></tr><tr><td>9</td><td class="n">18,0 %–21,8 %</td><td class="n">28,3 %</td><td class="n">34,4 %</td><td class="n">17,7 %</td><td class="n">6,9 %</td><td class="n">76,4 %</td></tr><tr><td>10 (más)</td><td class="n">21,8 %–80,8 %</td><td class="n">27,5 %</td><td class="n">37,3 %</td><td class="n">19,5 %</td><td class="n">5,6 %</td><td class="n">73,9 %</td></tr></tbody></table></div><p class="src">Fuente: Ministerio del Interior e INE, Censo anual de población (ocupados por grupo de ocupación). Cálculo de mapaelectoral.es.</p></figure>
+<figure class="disp" data-src="../datos-secciones-29n/estudios-ocupacion-voto__VOX__ocup_elemental.json"></figure>
+<h2>De dónde sale la renta</h2>
+<p data-tipo="dato">El INE separa la renta de cada sección según su origen. Donde más pesan las rentas del capital y de los autónomos (alquileres, dividendos, negocios propios), el PP sacó el 40,7 % en el 20 % del censo con más y el 26,0 % en el 20 % con menos. Donde más pesa la prestación por desempleo, el PSOE sacó el 34,1 %, frente al 21,6 % donde menos. Con los salarios, Vox pasa del 15,0 % al 18,1 %.</p>
+<figure class="disp" data-src="../datos-secciones-29n/estudios-ocupacion-voto__PP__ing_otros.json"></figure>
+<p data-tipo="contexto">Los barrios donde viven más trabajadores manuales votan más al PSOE, y los de profesionales y rentistas, más al PP. Las encuestas permiten mirar dentro de cada electorado. Eduardo León-Ranero y Hamza Cheddadi El Haddad, de la Universidad del País Vasco, describen así a los votantes más jóvenes de Vox en la <a href="https://doi.org/10.21308/recp.66.01">Revista Española de Ciencia Política</a> (2024): «En términos sociodemográficos, la franja de menor edad de la derecha radical en España está más masculinizada, tiene una distribución de clase más diversa, tiene menos estudios, hay más trabajadores y menos estudiantes y hay menos católicos practicantes y culturales.»</p>
+<h2>Qué cambió desde el 23J</h2>
+<p data-tipo="dato">En las secciones comparables, el PP pasó en el grupo con más universitarios del 44,0 % al 44,7 %, y en el de menos, del 31,1 % al 29,3 %. El PSOE, del 20,7 % al 18,3 % y del 40,3 % al 36,9 %. Vox, del 12,0 % al 13,2 % y del 15,5 % al 20,2 %.</p>
+<figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__PSOE.json"></figure>
+<h2>Lo que no dicen los datos</h2>
+<p data-tipo="contexto">Estudios, oficio y renta van juntos: los barrios con más universitarios son también los de más directivos y más renta, y no se puede separar del todo el peso de cada cosa. La correlación entre universitarios y renta por sección es de 0,86. Son datos por sección, no por persona.</p>
+<p data-tipo="contexto">Con los datos de 2023 contamos <a href="../vox-barrios-obreros-clase-29n/">por qué Vox no gana en los barrios obreros</a> y <a href="../barrios-rentistas-pp-psoe-29n/">cómo votan los barrios de rentistas</a>.</p>
+
+<div class="foot">Datos: Ministerio del Interior, voto por sección censal de las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 (sin voto exterior); INE, Censo anual de población (estudios y ocupación) y Atlas de Distribución de Renta de los Hogares (fuentes de ingresos). Cálculo de mapaelectoral.es. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.</div>
+
+</main>
+
+<script>const RES = {"pp_u":0.44829936905269174,"ps_u":0.1820066289694108,"ps_b":0.3669388879301042,"pp_b":0.2956468621574525,"u_min":0.5622775800711743,"vx_u":0.135913737977916,"fa_u":0.08652589625341721,"b_max":0.173076923076923,"vx_b":0.20310669611326004,"fa_b":0.0390497201495808,"r_es_pp":0.5966190688441658,"r_es_ps":-0.6297616458981697,"r_es_vx":-0.2681440158706457,"r_es_fa":0.084629818709345,"oc_min":0.2184300341296928,"ps_oc":0.3730769066638528,"pp_oc":0.27494226404100114,"vx_oc":0.1947093572017971,"pp_oa":0.4712362024748221,"ps_oa":0.17894681270693796,"vx_oa":0.13786833797511897,"pp_ca":0.40718042327338977,"pp_ca1":0.26022923818159643,"ps_de":0.34124049209957497,"ps_de1":0.21606090607892176,"vx_sa1":0.15018527630413583,"vx_sa5":0.1807390229304409,"pp0_u":0.4402625225499087,"pp1_u":0.4468735676527999,"pp0_b":0.31063862246294566,"pp1_b":0.2928298149279874,"ps0_u":0.20738453098729626,"ps1_u":0.18300101403545407,"ps0_b":0.40341535878309254,"ps1_b":0.3693102103066503,"vx0_u":0.12024864942758533,"vx1_u":0.13216806971064257,"vx0_b":0.15450658939014714,"vx1_b":0.20202191001380207,"r_er":0.8573670076663781};;["../datos-secciones-29n/dispersion.js", "../datos-secciones-29n/mapa-secciones.js"].forEach(u=>{const s=document.createElement("script");s.src=u;s.defer=true;document.head.appendChild(s)});</script>

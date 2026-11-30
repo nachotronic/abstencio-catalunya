@@ -1,6 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://mapaelectoral.es/actualidad/abstencion-barrios-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>En la décima parte de España con más pobreza votó el 72,1 %; en la de menos, el 85,7 %: la abstención del 29N, barrio a barrio</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/edad-voto-secciones-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>En los barrios más jóvenes, Vox saca 8,0 puntos más que en los más envejecidos; el PP, 6,0 puntos más en los mayores</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/estudios-ocupacion-voto-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Donde más universitarios hay, el PP saca el 44,8 % y el PSOE el 18,2 %; donde menos, el PSOE el 36,7 % y el PP el 29,6 %</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/inmigracion-voto-secciones-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>En el 10 % del censo que vive en los barrios con más extranjeros, la participación fue del 73,3 %, y en el 10 % con menos, del 80,6 %: así votan los barrios según la inmigración</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/izquierda-psoe-secciones-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Frente Amplio y Podemos sacaron el 7,1 % donde Sumar había sacado el 12,4 %: la izquierda del PSOE baja en 29.974 de 31.823 secciones</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/records-secciones-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>El PP llegó al 82,5 % en una sección de Beariz, el PSOE al 97,5 % en una sección de Melilla y Vox al 51,3 % en Bellavista (Sevilla): los récords del 29N, sección a sección</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/renta-voto-secciones-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Cuanta más renta, más PP: en el 10 % de secciones más ricas de las grandes ciudades sacó el 57,1 %; en el 10 % más pobre, el 24,1 %</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/vox-cambio-secciones-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Vox subió en 28.740 de las 31.269 secciones que se pueden comparar con el 23J: el mapa barrio a barrio</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/vuelcos-secciones-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>4.396 de las 31.916 secciones comparables cambiaron de ganador desde el 23J; el vuelco más repetido, del PSOE al PP, en 2.174</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/real-madrid-alaves-chamartin-vitoria-29n/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -22,14 +94,6 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Fútbol el 29N: 3 de las 4 ciudades que juegan hoy en casa cambiaron de ganador entre 2019 y 2023, y en Donostia el PNV pasó de 99 secciones a 29</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>El debate a cuatro, comprobado con datos: de cinco frases de Sánchez, Feijóo, Abascal y Colau, solo una es exacta</news:title>
     </news:news>
   </url>
   <url>
@@ -206,6 +270,94 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-11-29</news:publication_date>
       <news:title>El último escaño de cada provincia en las elecciones generales del 29N: cuántos votos faltan para que cambie de manos, en directo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/acierto-encuestas-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Elecciones generales: GESOP fue la encuestadora que más acertó el 29N</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/participacion-final-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>La participación del 29N sube 9,1 puntos, hasta el 79,5 %: la más alta desde 1982</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/cambios-ganador-municipios-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>1.279 municipios cambian de ganador el 29N: el PSOE pierde 159 y ERC gana 219</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/vuelcos-municipios-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Vox sube en 7.019 de 8.011 municipios y el espacio de Sumar baja en 6.927: los vuelcos del 29N, pueblo a pueblo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/records-municipios-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Del 82,4 % del PP en Avión al 39,3 % de Vox en Balanegra: dónde arrasó cada partido el 29N</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/escanos-votos-sin-escano-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>El último escaño de Asturias se decidió por 122 votos, y 2.381.183 votos se quedaron sin diputado</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-resultado-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>18 de los 24 pueblos que siempre acertaban vuelven a votar al ganador; Jaca, por un voto</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/dana-pueblos-voto-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Los pueblos de la DANA dan la victoria al PP y suben a Vox al 22,1 %, pero cambian casi igual que el resto de Valencia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/urda-adamuz-trenes-voto-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>El PSOE baja 3,4 puntos en Urda y 6,1 en Adamuz, y sube en la Valladolid de Óscar Puente</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Donde gobiernan juntos, Vox sube 4,2 puntos y el PP baja 1,0: el 29N en Andalucía, Aragón, Castilla y León y Extremadura</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/mayorias-congreso-senado-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>PP y Vox suman 186 escaños, 10 por encima de la mayoría absoluta, y se quedan a 5 senadores de los tres quintos</news:title>
     </news:news>
   </url>
 </urlset>

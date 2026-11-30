@@ -1,0 +1,294 @@
+{
+  "pieza": "urda-adamuz-trenes-voto-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "El PSOE baja 3,4 puntos en Urda y 6,1",
+      "cifra": "3,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"DPSOE_PR['43']\"])"
+    },
+    {
+      "texto": "baja 3,4 puntos en Urda y 6,1 en Adamuz, y sube en",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['6,1'])"
+    },
+    {
+      "texto": "de tren del año, Vox sube 6,7 y 4,7 puntos. En la",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['6,7'])"
+    },
+    {
+      "texto": "tren del año, Vox sube 6,7 y 4,7 puntos. En la provincia",
+      "cifra": "4,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['4,7'])"
+    },
+    {
+      "texto": "octubre, el PSOE sacó el 29N el 31,9 % de los votos a candidaturas,",
+      "cifra": "31,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"U['PSOE']\"]"
+    },
+    {
+      "texto": "los votos a candidaturas, 3,4 puntos menos que en",
+      "cifra": "3,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"DPSOE_PR['43']\"])"
+    },
+    {
+      "texto": "menos que en 2023. Vox subió 6,7 puntos, hasta el 25,7",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['6,7'])"
+    },
+    {
+      "texto": "subió 6,7 puntos, hasta el 25,7 %, y el PP se quedó",
+      "cifra": "25,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"U['VOX']\"]"
+    },
+    {
+      "texto": "PP se quedó igual, con el 38,6 %. En el conjunto de",
+      "cifra": "38,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"U['PP']\"]"
+    },
+    {
+      "texto": "conjunto de España, el PSOE bajó 2,7 puntos y Vox subió 3,8.",
+      "cifra": "2,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['2,7'])"
+    },
+    {
+      "texto": "bajó 2,7 puntos y Vox subió 3,8.",
+      "cifra": "3,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Ad['FA']\"]"
+    },
+    {
+      "texto": "18 de enero, el PSOE bajó 6,1 puntos, hasta el 30,8",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['6,1'])"
+    },
+    {
+      "texto": "bajó 6,1 puntos, hasta el 30,8 %, y el PP fue el más",
+      "cifra": "30,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Ad['PSOE']\"]"
+    },
+    {
+      "texto": "fue el más votado con el 41,5 %. Y en la provincia",
+      "cifra": "41,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Ad['PP']\"]"
+    },
+    {
+      "texto": "Óscar Puente, el PSOE subió 0,4 puntos: es una de las",
+      "cifra": "0,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"DPSOE_PR['10']\"])"
+    },
+    {
+      "texto": "0,4 puntos: es una de las 19 provincias donde el",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables']['RANK_VA']"
+    },
+    {
+      "texto": "balance llegó al menos a 41 muertos, según Europa",
+      "cifra": "41",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Ad['PP23']\"]"
+    },
+    {
+      "texto": "votan sus vecinos. Urda tiene 1.897 electores; Adamuz, 3.320;",
+      "cifra": "1.897",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"U['censo']\"]"
+    },
+    {
+      "texto": "1.897 electores; Adamuz, 3.320; y en pueblos de ese",
+      "cifra": "3.320",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Ad['censo']\"]"
+    },
+    {
+      "texto": "provincia de Toledo, el PSOE bajó 0,6 puntos y Vox subió 4,2.",
+      "cifra": "0,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"DPSOE_PR['15']\"])"
+    },
+    {
+      "texto": "bajó 0,6 puntos y Vox subió 4,2. En Urda, el PSOE bajó",
+      "cifra": "4,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"DPSOE_PR['03']\"])"
+    },
+    {
+      "texto": "4,2. En Urda, el PSOE bajó 3,4 y Vox subió 6,7: más",
+      "cifra": "3,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"DPSOE_PR['43']\"])"
+    },
+    {
+      "texto": "PSOE bajó 3,4 y Vox subió 6,7: más que en su provincia",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['6,7'])"
+    },
+    {
+      "texto": "a las vías, el PSOE bajó 4,6 puntos, Vox subió 0,4",
+      "cifra": "4,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['4,6'])"
+    },
+    {
+      "texto": "bajó 4,6 puntos, Vox subió 0,4 y el PP subió 5,7.",
+      "cifra": "0,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"DPSOE_PR['10']\"])"
+    },
+    {
+      "texto": "Vox subió 0,4 y el PP subió 5,7.",
+      "cifra": "5,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['5,7'])"
+    },
+    {
+      "texto": "participación en Urda fue del 86,2 %, +4,8 puntos sobre",
+      "cifra": "86,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"U['part']\"]"
+    },
+    {
+      "texto": "en Urda fue del 86,2 %, +4,8 puntos sobre 2023, y",
+      "cifra": "4,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['4,8'])"
+    },
+    {
+      "texto": "2023, y en Los Yébenes, del 84,9 % (+4,8).",
+      "cifra": "84,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Y['part']\"]"
+    },
+    {
+      "texto": "Los Yébenes, del 84,9 % (+4,8).",
+      "cifra": "4,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['4,8'])"
+    },
+    {
+      "texto": "En Adamuz, el PP sacó el 41,5 %, +0,6 puntos; el PSOE,",
+      "cifra": "41,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Ad['PP']\"]"
+    },
+    {
+      "texto": "Adamuz, el PP sacó el 41,5 %, +0,6 puntos; el PSOE, el",
+      "cifra": "0,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"DPSOE_PR['15']\"])"
+    },
+    {
+      "texto": "+0,6 puntos; el PSOE, el 30,8 % (-6,1); y Vox, el",
+      "cifra": "30,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Ad['PSOE']\"]"
+    },
+    {
+      "texto": "puntos; el PSOE, el 30,8 % (-6,1); y Vox, el 14,7 % (+4,7).",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['6,1'])"
+    },
+    {
+      "texto": "30,8 % (-6,1); y Vox, el 14,7 % (+4,7). En la provincia",
+      "cifra": "14,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Ad['VOX']\"]"
+    },
+    {
+      "texto": "(-6,1); y Vox, el 14,7 % (+4,7). En la provincia de",
+      "cifra": "4,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['4,7'])"
+    },
+    {
+      "texto": "de Córdoba, el PSOE bajó 4,3 puntos y Vox subió 4,0.",
+      "cifra": "4,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"DPSOE_PR['14']\"])"
+    },
+    {
+      "texto": "bajó 4,3 puntos y Vox subió 4,0. La participación en",
+      "cifra": "4,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables']['len(PAR)']"
+    },
+    {
+      "texto": "participación en Adamuz fue del 82,5 % (+6,2 puntos).",
+      "cifra": "82,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Ad['part']\"]"
+    },
+    {
+      "texto": "en Adamuz fue del 82,5 % (+6,2 puntos).",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['6,2'])"
+    },
+    {
+      "texto": "Valladolid, el PSOE sacó el 33,4 %, frente al 33,0 %",
+      "cifra": "33,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"ES['PP']\"]"
+    },
+    {
+      "texto": "sacó el 33,4 %, frente al 33,0 % de 2023, y el PP,",
+      "cifra": "33,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"VAz['PSOE23']\"]"
+    },
+    {
+      "texto": "33,0 % de 2023, y el PP, el 44,3 % (+3,1 puntos). Vox",
+      "cifra": "44,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"VAz['PP']\"]"
+    },
+    {
+      "texto": "2023, y el PP, el 44,3 % (+3,1 puntos). Vox subió 1,1",
+      "cifra": "3,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"DPSOE_PR['18']\"])"
+    },
+    {
+      "texto": "(+3,1 puntos). Vox subió 1,1 puntos, menos que en",
+      "cifra": "1,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['texto']['1,1'])"
+    },
+    {
+      "texto": "provincia, el PSOE se queda con 2 (tenía 2), el PP con",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Y['FA']\"]"
+    },
+    {
+      "texto": "PSOE se queda con 2 (tenía 2), el PP con 2 (2) y",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Y['FA']\"]"
+    },
+    {
+      "texto": "con 2 (tenía 2), el PP con 2 (2) y Vox con 1 (1).",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Y['FA']\"]"
+    },
+    {
+      "texto": "2 (tenía 2), el PP con 2 (2) y Vox con 1 (1).",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"Y['FA']\"]"
+    },
+    {
+      "texto": "el PP con 2 (2) y Vox con 1 (1).",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"U['FA']\"]"
+    },
+    {
+      "texto": "PP con 2 (2) y Vox con 1 (1).",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables'][\"U['FA']\"]"
+    },
+    {
+      "texto": "mayoría: fue la 19.ª de las 52 en la que mejor le fue.",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/urda-adamuz-trenes-voto-elecciones-generales-29n.json')['variables']['len(PR26)']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Yébenes y Urda. Murieron 69 personas, según el balance",
+      "cifra": "69",
+      "fuente": "https://rtvc.es/ultima-hora-accidente-trenes-ave-yryo-sevilla-madrid-toledo-directo-heridos-30-octubre-2026/"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "ministro la descartó. Las cuatro encuestas publicadas",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "conjunto de España. De los cinco escaños de la provincia,",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "Dos accidentes en diez meses",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    },
+    {
+      "texto": "El PSOE baja en los tres pueblos y sube en ValladolidCambio",
+      "motivo": "número en letra: número de grupos o de elementos de la lista que se nombran en la misma frase"
+    }
+  ],
+  "permitir_espana": []
+}
