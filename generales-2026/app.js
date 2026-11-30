@@ -414,6 +414,11 @@
   let tipAbierta = null;   // la ficha a la vista, para rehacerla cuando lleguen los nombres
   const pideNombres = y => NOMB[y] !== undefined ? Promise.resolve() :
     (NOMB[y] = null, get('nombres/' + y + '.json').then(d => { NOMB[y] = d; }).catch(() => {}));
+  // votos exactos de cada familia para la ficha, en las elecciones anteriores al 29N: data/votos/<elección>.json (municipios)
+  // y data/votos/sec/<provincia>_<elección>.json, de src/votos_fichas.py; null donde no dan exactamente el % del mapa
+  const VOTOS = {};
+  const pideVotos = k => { if (VOTOS[k] !== undefined) return; VOTOS[k] = null;
+    get('votos/' + k + '.json').then(d => { VOTOS[k] = d; if (!tip.hidden && tipAbierta) tip.innerHTML = CERRAR + ficha(...tipAbierta); }).catch(() => {}); };
   const nomL = (f, y, mi) => {
     const N = NOMB[y], c = MUN.cod[mi];
     if (N) { const m = N.m[f.cod], p = N.p[f.cod], k = m && c in m ? m[c] : p && p[c.slice(0, 2)]; if (k) return N.n[k]; }
@@ -484,6 +489,12 @@
     const title = isSec ? `${MUN.nombre[mi]} · sección ${d.cod[i].slice(5, 7)}-${d.cod[i].slice(7)}` : MUN.nombre[i];
     const sub = isSec ? MUN.provs[MUN.prov[mi]] : MUN.provs[MUN.prov[i]];
     const max = rows.length ? rows[0].v : 1, val = d[y + '_val'] ? d[y + '_val'][i] : null;   // válidos (solo el 29N, con los votos de Interior)
+    // elecciones anteriores: los votos de data/votos/ (se piden al abrir la ficha; la ficha se rehace cuando llegan)
+    const vk = isSec ? 'sec/' + d.cod[i].slice(0, 2) + '_' + y : y, dir = META.directo && y.startsWith(META.directo.eleccion);
+    if (val == null && !dir && !REPUBLICA(y)) pideVotos(vk);
+    const VV = val == null && !dir ? VOTOS[vk] : null, de = k => VV && VV[k] ? VV[k][i] : null;
+    const vo = r => val != null ? r.v * val : !VV ? null : r.b ? de('SUMAR_B') : r.a ? (de('SUMAR') != null && de('SUMAR_B') != null ? de('SUMAR') - de('SUMAR_B') : null) : de(r.f.cod);
+    const conV = rows.length && rows.every(r => vo(r) != null);
     let h = `<div class="t-h">${title}</div><div class="t-s">${sub || ''} · ${e}</div>`;
     const vivo = !yo && !isSec && META.directo && y === META.directo.eleccion && d['2023_07_part'];
     if (vivo) {
@@ -494,7 +505,7 @@
     }
     if (g === EMPATE) h += '<p class="t-na">Empate: los dos primeros tuvieron los mismos votos.</p>';
     if (!rows.length) h += `<p class="t-na">Sin resultados para esta elección con estos límites${isSec ? ' de sección' : ''}.</p>`;
-    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td>${val ? `<td class="n" style="width:auto;padding-left:8px">${votos(r.v * val)}</td>` : ''}</tr>`).join('') + '</table>';
+    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td>${conV ? `<td class="n" style="width:auto;padding-left:8px">${votos(vo(r))}</td>` : ''}</tr>`).join('') + '</table>';
     if (d[y + '_SUMAR_B'] && d[y + '_SUMAR_B'][i] && SEGUNDA[y]) h +=   // aunque la segunda lista no quepa entre las seis filas
       '<p class="t-na">En esta elección el espacio de Sumar / Podemos / IU fue en dos listas: van por separado, y el más votado se calcula lista a lista.</p>';
     if (REPUBLICA(y)) {
