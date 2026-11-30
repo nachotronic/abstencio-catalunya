@@ -491,7 +491,10 @@
     const max = rows.length ? rows[0].v : 1, val = d[y + '_val'] ? d[y + '_val'][i] : null;   // válidos (solo el 29N, con los votos de Interior)
     // elecciones anteriores: los votos de data/votos/ (se piden al abrir la ficha; la ficha se rehace cuando llegan)
     const vk = isSec ? 'sec/' + d.cod[i].slice(0, 2) + '_' + y : y, dir = META.directo && y.startsWith(META.directo.eleccion);
-    if (val == null && !dir && !REPUBLICA(y)) pideVotos(vk);
+    // 1982-2000 (src/secciones_antiguas.py): la sección de entonces puede no ser la de ahora; si no casa, el resultado es
+    // el de su distrito censal (1) o el de su municipio (2), y sin votos exactos en la ficha
+    const niv = isSec && d[y + '_niv'] ? d[y + '_niv'][i] : 0;
+    if (val == null && !dir && !REPUBLICA(y) && !(isSec && d[y + '_niv'])) pideVotos(vk);
     const VV = val == null && !dir ? VOTOS[vk] : null, de = k => VV && VV[k] ? VV[k][i] : null;
     const vo = r => val != null ? r.v * val : !VV ? null : r.b ? de('SUMAR_B') : r.a ? (de('SUMAR') != null && de('SUMAR_B') != null ? de('SUMAR') - de('SUMAR_B') : null) : de(r.f.cod);
     const conV = rows.length && rows.every(r => vo(r) != null);
@@ -508,6 +511,8 @@
     h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td>${conV ? `<td class="n" style="width:auto;padding-left:8px">${votos(vo(r))}</td>` : ''}</tr>`).join('') + '</table>';
     if (d[y + '_SUMAR_B'] && d[y + '_SUMAR_B'][i] && SEGUNDA[y]) h +=   // aunque la segunda lista no quepa entre las seis filas
       '<p class="t-na">En esta elección el espacio de Sumar / Podemos / IU fue en dos listas: van por separado, y el más votado se calcula lista a lista.</p>';
+    if (niv === 1) h += '<p class="t-na">Resultado de todo su distrito censal: la sección de entonces no se corresponde con la de ahora.</p>';
+    if (niv === 2) h += '<p class="t-na">Resultado de todo el municipio: no se puede saber con seguridad qué sección o distrito de entonces corresponde a la sección de ahora.</p>';
     if (REPUBLICA(y)) {
       const fus = !isSec && d[y + '_fus'] ? d[y + '_fus'][i] : null;
       h += `<p class="t-na">Listas abiertas: peso de cada bloque en los votos a candidatos.${fus ? ' Suma los municipios de entonces: ' + escH(fus) + '.' : ''}</p>`;

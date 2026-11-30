@@ -237,8 +237,10 @@ def cobertura():
     anyo = lambda e: int(e['cod'].lstrip('ME')[:4])
     desde = {t: min(anyo(e) for e in E if e['tipo'] == t) for t in ('generales', 'municipales', 'europeas')}
     txt = (f"En el selector de elección están las generales desde {desde['generales']}, las municipales desde "
-           f"{desde['municipales']} y las europeas desde {desde['europeas']}. Las anteriores a 2004 y las municipales "
-           f"de 2007 se ven solo por municipio.")
+           f"{desde['municipales']} y las europeas desde {desde['europeas']}. Las generales de 1977 y 1979, las "
+           f"municipales y europeas anteriores a 2004 y las municipales de 2007 se ven solo por municipio. Las generales de "
+           f"1982 a 2000 se ven por sección donde la sección de entonces se corresponde con la de ahora; donde no, por "
+           f"distrito censal o por municipio.")
     return txt, desde['generales']
 
 
