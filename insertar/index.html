@@ -232,7 +232,7 @@ body{margin:0;font-size:16px}
 </div>
 <script src="https://unpkg.com/deck.gl@9.4.0/dist.min.js"></script>
 <script src="../generales-2026/app.js"></script>
-<script>(function () { const q = new URLSearchParams(location.search); q.delete('t'); const t = q.toString();   // ?t= (una comunidad o provincia) solo vale aquí: la firma abre el mapa entero
+<script>(function () { const q = new URLSearchParams(location.search), m = q.get('t'); q.delete('t'); if (/^\d{5}$/.test(m || '')) q.set('m', m); const t = q.toString();   // ?t= (una comunidad, provincia o municipio) solo vale aquí: la firma abre el mapa entero (en el municipio, si era uno)
   document.getElementById('firma').href = 'https://mapaelectoral.es/' + (t ? '?' + t : ''); })();</script>
 </body>
 </html>

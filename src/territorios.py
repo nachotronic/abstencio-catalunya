@@ -27,6 +27,7 @@ import territorios_datos as T  # noqa: E402
 import mapas_svg as MS  # noqa: E402
 import territorios_barrios as TB  # noqa: E402
 import esquema  # noqa: E402
+import insertar_municipio as INS  # noqa: E402
 import paginas as atlas  # noqa: E402  (estilos, piezas y titulares del Atlas)
 from piezas import piezas  # noqa: E402
 from piezas2 import piezas2  # noqa: E402
@@ -870,6 +871,7 @@ def pagina_ciudad(cod):
     h.append(p_('Dato', f'{escape(nombre)} votó {comp} que el conjunto de {escape(conjunto)} ({pct(rp["part"])}). '
                 f'Tiene {num(fila.poblacion)} habitantes (padrón municipal del INE, 2023) y {num(len(sec)) + " secciones censales" if len(sec) > 1 else "una sola sección censal"}.'))
     h.append(f'<p><a class="vermapa" href="{raiz}?m={cod}">Ver {escape(nombre)} {"calle a calle " if b_sec else ""}en el mapa por sección censal</a></p>')
+    h.append(INS.bloque(cod, nombre, raiz))   # «Inserta el mapa de … en tu web»: insertar/?t=<INE> (Nacho, 30-11)
     h.append(enlace_listas([p], raiz))
     h.append(b_censo)
     h.append(b_mesas)
