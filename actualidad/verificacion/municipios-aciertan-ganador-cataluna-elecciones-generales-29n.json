@@ -100,16 +100,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(CASI)']"
     },
     {
-      "texto": "29N; con borde oscuro, los ocho que han votado al ganador",
-      "cifra": "ocho",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
-    },
-    {
-      "texto": "ganador de Cataluña en las 17 generales. Pasa el dedo",
-      "cifra": "17",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
-    },
-    {
       "texto": "en cada municipio en las 17 generales; ✓ si coincide",
       "cifra": "17",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
@@ -123,6 +113,21 @@
       "texto": "29,4 % del voto válido. Los ocho votaron en cada una",
       "cifra": "ocho",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
+    },
+    {
+      "texto": "más votado el 29N en los ocho que han votado al ganador",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
+    },
+    {
+      "texto": "ganador de Cataluña en las 17 generales, con borde",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
+    },
+    {
+      "texto": "con borde oscuro, y en los siete que fallaron una vez.",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(CASI)']"
     }
   ],
   "externas": [],
