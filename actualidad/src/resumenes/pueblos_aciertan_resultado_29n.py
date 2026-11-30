@@ -52,7 +52,8 @@ AJUST = sorted(SI, key=lambda f: f['mg'])
 # España, mismo criterio (sobre candidaturas, sin voto exterior)
 T = R.T26
 ESP_PP, ESP_PSOE = 100 * T.PP / T.candidaturas, 100 * T.PSOE / T.candidaturas
-ESP_D23 = 1.4   # pieza del 26-11: «En el conjunto de España, sin el voto exterior, fue de 1,4 puntos»
+ESP_D23 = 100 * (R.T23.PP_NAV - R.T23.PSOE) / R.T23.candidaturas   # mismo criterio que 2026: sin CERA, PP+UPN en Navarra
+assert round(ESP_D23, 1) == 1.6
 GAN_ESP = {k: int((g26 == k).sum()) for k in ('PP', 'PSOE')}
 N_MUN = int((M.validos > 0).sum())
 acierta_hoy = int((g26 == GANA).sum())

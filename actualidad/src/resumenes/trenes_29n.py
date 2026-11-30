@@ -31,6 +31,7 @@ ESPANOL = None   # la cita de SocioMétrica está en encuestas-antes-despues-urd
 def fila(v, v23):
     o = {'censo': v.censo, 'part': 100 * v.votantes / v.censo_part, 'part23': 100 * v23.votantes / v23.censo}
     for k, k23 in PAR:
+        k23 = 'PP_NAV' if k23 == 'PP' and 'PP_NAV' in v23 else k23   # PP+UPN en Navarra, comparable con UPN-PP
         o[k] = 100 * v[k] / v.candidaturas; o[k + '23'] = 100 * v23[k23] / v23.candidaturas
     return o
 

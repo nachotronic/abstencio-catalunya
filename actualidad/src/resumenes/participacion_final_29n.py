@@ -27,6 +27,7 @@ PART = lambda df: 100 * df.votantes / df.censo
 # ---------------------------------------------------------------- España y la serie
 H = R.historico_participacion()
 SERIE = {y: 100 * v / c for y, (c, v) in H.items()}
+assert sorted(SERIE, key=SERIE.get)[:3] == ['1979_03', '2016_06', '2019_11']   # noviembre de 2019, la 3.ª más baja (repaso del 30-11)
 P26, P23 = SERIE['2026_11'], SERIE['2023_07']
 D_PART = P26 - P23
 VOTANTES26, VOTANTES23 = R.T26.votantes, R.T23.votantes
@@ -36,7 +37,12 @@ PUESTO = ORDEN.index('2026_11') + 1
 POR_ENCIMA = [y for y in ORDEN[:PUESTO - 1]]
 SUBIDAS = {y: SERIE[y] - SERIE[x] for x, y in zip(sorted(SERIE)[:-1], sorted(SERIE)[1:])}
 MAYOR_SUBIDA = max(SUBIDAS, key=SUBIDAS.get)
-PREVISION = 73.1   # media de encuestas publicada en la pieza de previsión de participación (antes de la veda)
+# Censo de residentes de 2023 (repaso del 30-11): el de los ficheros por mesa de Interior (pollspaindata, sin el municipio 999 del
+# voto exterior), 35.141.198; a resultados_secciones_largo.csv le faltan 2.478 electores (R.T23.censo = 35.138.720).
+CENSO23 = 35_141_198
+assert CENSO23 - R.T23.censo == 2478, R.T23.censo
+assert R.T26.PSOE > R.T26.censo - R.T26.votantes > R.T26.VOX   # «más que cualquier partido salvo el PP y el PSOE»
+PREVISION = 73.1   # MEDIANA (no media) de encuestas publicada en la pieza de previsión de participación (antes de la veda)
 ABST26 = R.T26.censo - VOTANTES26
 
 # ---------------------------------------------------------------- comunidades y provincias
@@ -220,16 +226,16 @@ g_bn = figura(f'El voto en blanco, {p(BL26)} % del voto válido{"; el más alto 
 
 # ---------------------------------------------------------------- texto
 GOMEZ = 'https://www.equaltimes.org/spip.php?action=converser&redirect=19582&var_lang=es'
-ord_ = lambda xs: ', '.join(xs[:-1]) + ' y ' + xs[-1]
+ord_ = lambda xs: ', '.join(xs[:-1]) + ' y ' + xs[-1] if len(xs) > 1 else (xs[0] if xs else '')
 anios_mas = ord_([R.ANIO[y] for y in POR_ENCIMA]) if POR_ENCIMA else ''
 mas_alta = 'la más alta de la democracia' if PUESTO == 1 else (f'la más alta desde {R.ANIO[POR_ENCIMA[-1]] if False else ""}' if False else f'la {PUESTO}.ª más alta de las 17 generales')
 cuerpo = f'''
 <p data-tipo="dato">Votaron <strong>{n(VOTANTES26)}</strong> personas de las {n(R.T26.censo)} inscritas en el censo de residentes en España: el <strong>{p(P26)} %</strong>, {p(D_PART)} puntos más que en julio de 2023. Son {n(MAS_VOT)} votantes más que entonces. Es {mas_alta}{f", solo por detrás de {anios_mas}" if POR_ENCIMA else ""}, según la serie de Interior desde 1977 contada siempre sin el voto exterior, que no se suma hasta el escrutinio general.</p>
-<p data-tipo="dato">Nadie lo esperaba así. La media de las encuestas que publicaron participación antes de la veda daba un {p(PREVISION)} %, como contamos en {L("participacion-elecciones-generales-29n-prevision", "la previsión de participación")}: la realidad la ha superado en {p(P26 - PREVISION)} puntos. Y el 29N caía en noviembre, el mes de {L("votar-en-noviembre", "la participación más baja de la democracia")}, la de 2019 ({p(SERIE["2019_11"])} %).</p>
+<p data-tipo="dato">Nadie lo esperaba así. La mediana de las encuestas que publicaron participación antes de la veda daba un {p(PREVISION)} %, como contamos en {L("participacion-elecciones-generales-29n-prevision", "la previsión de participación")}: la realidad la ha superado en {p(P26 - PREVISION)} puntos. Y el 29N caía en noviembre, el mes de {L("votar-en-noviembre", "una de las participaciones más bajas de la democracia")}, la de 2019 ({p(SERIE["2019_11"])} %); solo 1979 ({p(SERIE["1979_03"])} %) y 2016 ({p(SERIE["2016_06"])} %) quedaron por debajo.</p>
 {g_serie}
 <h2>Una subida que no se veía desde {R.ANIO[MAYOR_SUBIDA] if MAYOR_SUBIDA != "2026_11" else "nunca"}</h2>
 <p data-tipo="dato">De una elección a la siguiente, la participación ha subido {"más que ahora solo una vez" if sorted(SUBIDAS.values(), reverse=True).index(SUBIDAS["2026_11"]) == 1 else "como ahora nunca" if MAYOR_SUBIDA == "2026_11" else f"más que ahora {sorted(SUBIDAS.values(), reverse=True).index(SUBIDAS['2026_11'])} veces"}: {sg(SUBIDAS["2026_11"])} puntos frente a 2023. La mayor subida de la serie es la de {R.ANIO[max(SUBIDAS, key=SUBIDAS.get)]} ({sg(max(SUBIDAS.values()))} puntos).</p>
-<p data-tipo="dato">Los {n(ABST26)} electores que no votaron siguen siendo muchos: más que los votos de cualquier partido. Pero son {n(R.T23.censo - VOTANTES23 - ABST26)} menos que en 2023, aunque el censo ha crecido en {n(R.T26.censo - R.T23.censo)} personas.</p>
+<p data-tipo="dato">Los {n(ABST26)} electores que no votaron siguen siendo muchos: más que los votos de cualquier partido salvo el PP y el PSOE. Pero son {n(CENSO23 - VOTANTES23 - ABST26)} menos que en 2023, aunque el censo ha crecido en {n(R.T26.censo - CENSO23)} personas.</p>
 <blockquote class="cita"><p>«Me siento satisfecho y orgulloso de que los ciudadanos hayan salido masivamente a votar»</p><footer>Juanma Moreno, presidente de la Junta de Andalucía, según el directo de <a href="https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html">El MIRA</a> (29-11-2026)</footer></blockquote>
 <p data-tipo="contexto">Por la mañana, tras votar, Pedro Sánchez ya lo había notado: «Veo una movilización histórica y tengo buenas sensaciones», según el directo de <a href="https://es.euronews.com/2026/11/29/elecciones-generales-29n-en-directo-ultima-hora-de-las-votaciones-encuestas-y-escrutinio">Euronews</a>.</p>
 <h2>Subió en todas partes, y más en la periferia</h2>

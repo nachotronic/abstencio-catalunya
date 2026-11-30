@@ -268,11 +268,16 @@
       "texto": "Y en 212 ganó uno por un solo",
       "cifra": "212",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/records-municipios-elecciones-generales-29n.json')['variables']['len(UNO)']"
+    },
+    {
+      "texto": "sumados en Navarra), fueron 194 los municipios que se",
+      "cifra": "194",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/records-municipios-elecciones-generales-29n.json')['variables'][\"UNO23\"]"
     }
   ],
   "externas": [
     {
-      "texto": "votantes. En 2023 fueron 185 los municipios que se",
+      "texto": "ganaron por un voto; son 185 con el escrutinio definitivo",
       "cifra": "185",
       "fuente": "https://mapaelectoral.es/actualidad/ganar-por-un-voto-29n/"
     }
@@ -296,10 +301,6 @@
     },
     {
       "texto": "candidatura más votada pasó del 80 % del voto válido: 24",
-      "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
-    },
-    {
-      "texto": "pequeños: 169 tenían menos de 200 votantes. En 2023 fueron",
       "motivo": "umbral del cálculo (tamaño de municipio, mayoría, base de la proporción)"
     },
     {

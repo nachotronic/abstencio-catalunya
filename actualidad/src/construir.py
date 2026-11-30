@@ -5801,7 +5801,8 @@ ANTETITULOS['ultimo-escano-provincia-elecciones-generales-29n'] = 'El último es
 # encuestas. Y que empresa lo ha hecho mejor»; «esperate a que se acabe el recuento»). Escrutinio del Worker al 99,99 %, copiado en
 # resumenes/datos/escrutinio_29n_acierto_encuestas.json. Script: acierto_encuestas_29n.py.
 PIEZAS += [dict(
-    slug='acierto-encuestas-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:00',
+    slug='acierto-encuestas-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: la encuesta de Data10 para OKDiario es ahora su última antes de la veda (1.500 entrevistas, 23-11), no la anterior de 3.000; cambia su error y su puesto en la clasificación. Convergent Opinion pasa a las cifras de nuestra base de encuestas (PP 31,5, PSOE 29,3, Vox 17,4). El título del gráfico de las 20.00 destacaba la de Sigma Dos; la más cercana, por el punto medio de la horquilla, fue la de GESOP. Se indica la fuente de Infortécnica y EM-Analytics.',
     titulo='Elecciones generales: GESOP fue la encuestadora que más acertó el 29N', serie='29n', figura=0,
     descripcion='La última encuesta de GESOP para Prensa Ibérica se equivocó de media en 0,48 puntos con PP, PSOE, Vox y Sumar. Casi todas fallaron en lo mismo: 23 de 25 dieron a Vox más del 16,1 % que sacó. El CIS fue el que más se alejó.',
     compara='La última encuesta nacional de cada empresa publicada antes de la veda (hasta el 23-11-2026) y las publicadas a las 20.00 del 29N, frente al escrutinio provisional de Interior, en votos y en escaños; la media de encuestas de 2019 y 2023 frente a sus resultados, y el voto de Vox por provincia frente al reparto provincial del modelo de mapaelectoral.es/encuestas.',
@@ -5815,7 +5816,8 @@ ANTETITULOS['acierto-encuestas-elecciones-generales-29n'] = 'El acierto de las e
 # actualidad/src/resumenes/datos/worker_29n_final.json; comunes en resultados_29n.py y el mapa municipal en mapa29n.py.
 _REP29 = json.load(open(os.path.join(SRC, 'resumenes', 'datos', 'reportajes_29n.json'), encoding='utf-8'))   # PROVISIONAL: se fijan como texto antes de publicar
 PIEZAS += [dict(
-    slug='participacion-final-elecciones-generales-29n', fecha='2026-11-30',
+    slug='participacion-final-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: la previsión de participación era la mediana de las encuestas, no la media. Noviembre de 2019 no fue la participación más baja de la democracia, sino la tercera, por detrás de 1979 y 2016. La abstención supera los votos de todos los partidos salvo el PP y el PSOE (antes, «de cualquier partido»). El censo de 2023 es el de Interior (35.141.198), por lo que cambian en 2.478 la bajada de la abstención y el crecimiento del censo. Se corrige una frase que había quedado incompleta.',
     titulo=_REP29['participacion-final-elecciones-generales-29n'][0], descripcion=_REP29['participacion-final-elecciones-generales-29n'][1],
     serie='29n', figura=0,
     compara='La participación del 29N en España, cada comunidad, provincia y municipio, frente a las generales de julio de 2023 y a las 16 generales desde 1977; el voto en blanco y nulo desde 2004; la participación y el voto por tamaño de municipio, y la relación entre la subida de la participación y el cambio de voto de cada partido.',
@@ -5826,7 +5828,8 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['participacion-final-elecciones-generales-29n'] = 'Participación final'
 PIEZAS += [dict(
-    slug='cambios-ganador-municipios-elecciones-generales-29n', fecha='2026-11-30',
+    slug='cambios-ganador-municipios-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: los cambios del PP y del PSOE en número de municipios ganados no coincidían con el saldo de vuelcos; se explica que el saldo solo cuenta municipios con un ganador claro los dos años y se dan los recuentos de cada año.',
     titulo=_REP29['cambios-ganador-municipios-elecciones-generales-29n'][0], descripcion=_REP29['cambios-ganador-municipios-elecciones-generales-29n'][1],
     serie='29n', figura=0,
     compara='El partido más votado en cada municipio, provincia, comunidad y capital de provincia el 29N frente a las generales de julio de 2023, y los municipios que votaron distinto de su provincia.',
@@ -5847,7 +5850,8 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['vuelcos-municipios-elecciones-generales-29n'] = 'Los vuelcos'
 PIEZAS += [dict(
-    slug='records-municipios-elecciones-generales-29n', fecha='2026-11-30',
+    slug='records-municipios-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: con los mismos datos y criterio que el 29N, en 2023 fueron 194 los municipios ganados por un voto, no 185 (esa es la cifra con el escrutinio definitivo y otras familias de partidos).',
     titulo=_REP29['records-municipios-elecciones-generales-29n'][0], descripcion=_REP29['records-municipios-elecciones-generales-29n'][1],
     serie='29n', figura=0,
     compara='El municipio donde cada partido sacó su mejor porcentaje el 29N, en todos los tamaños y entre los de más de 1.000 y 20.000 electores; los municipios donde un partido pasó del 80 %, los empates y las victorias por un voto.',
@@ -5888,7 +5892,8 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['izquierda-dividida-escanos-resultado-elecciones-generales-29n'] = 'La izquierda dividida'
 PIEZAS += [dict(
-    slug='pueblos-que-siempre-aciertan-resultado-29n', fecha='2026-11-30',
+    slug='pueblos-que-siempre-aciertan-resultado-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: la ventaja del PP sobre el PSOE en España en 2023, con el mismo criterio que la del 29N (sin voto exterior y con UPN sumado al PP en Navarra), fue de 1,6 puntos, no de 1,4.',
     titulo=_REP29['pueblos-que-siempre-aciertan-resultado-29n'][0], descripcion=_REP29['pueblos-que-siempre-aciertan-resultado-29n'][1],
     serie='29n', figura=0,
     compara='Si los 24 municipios que habían votado al partido ganador en las 16 generales de 1977 a 2023, y los 4 que solo fallaron por un empate, volvieron a votar al PP, el más votado en España el 29N.',
@@ -5908,7 +5913,8 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['dana-pueblos-voto-elecciones-generales-29n'] = 'La DANA'
 PIEZAS += [dict(
-    slug='urda-adamuz-trenes-voto-elecciones-generales-29n', fecha='2026-11-30',
+    slug='urda-adamuz-trenes-voto-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: el PP de 2023 en España suma ahora UPN en Navarra, como la lista conjunta UPN-PP del 29N: 33,5 %, no 33,3 %.',
     titulo=_REP29['urda-adamuz-trenes-voto-elecciones-generales-29n'][0], descripcion=_REP29['urda-adamuz-trenes-voto-elecciones-generales-29n'][1],
     serie='29n', figura=0,
     compara='El voto en Urda y Los Yébenes (Toledo) y en Adamuz (Córdoba), los municipios de los dos accidentes ferroviarios de 2026, frente a 2023, a sus provincias y a España, y en la provincia de Valladolid, la de Óscar Puente.',
@@ -5929,8 +5935,8 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['ccaa-gobierno-pp-vox-voto-elecciones-generales-29n'] = 'Las comunidades de PP y Vox'
 PIEZAS += [dict(
-    slug='mayorias-congreso-senado-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 06:30',
-    correcciones='30-11-2026: se aclara que los 134 diputados del PP incluyen los 2 de UPN-PP, la lista conjunta con UPN en Navarra.',
+    slug='mayorias-congreso-senado-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026: se aclara que los 134 diputados del PP incluyen los 2 de UPN-PP, la lista conjunta con UPN en Navarra. 30-11-2026, 08.15: Vox sí se presentó al Senado, con 106 candidatos en 46 circunscripciones; decíamos que no había presentado candidatos tras su pacto con el PP.',
     titulo=_REP29['mayorias-congreso-senado-elecciones-generales-29n'][0], descripcion=_REP29['mayorias-congreso-senado-elecciones-generales-29n'][1],
     serie='29n', figura=0,
     compara='Las mayorías que salen del 29N en el Congreso (investidura, mayoría absoluta, tres quintos) y en el Senado, con los senadores elegidos y los designados por los parlamentos autonómicos.',

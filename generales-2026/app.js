@@ -1089,7 +1089,10 @@
     ele.className = 'wide'; ele.id = 'electos-29n'; ele.hidden = true;
     ele.innerHTML = '<h2 style="font:700 15px var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px">Quién sale elegido</h2><div id="electos-cuerpo"></div>';
     pac.after(ele); tras = ele;
-    ['h-del-actualidad', 'h-del-mapa', 'h-del-guias'].map(sec).forEach(x => { if (x) { tras.after(x); tras = x; } });
+    // el carrusel de Actualidad, justo debajo del mapa y el recuadro del escrutinio (titular y escaños), antes de los resultados
+    // (Nacho, 30-11 7:19: «Primero caja con busca tu municipio. Luego mapa. Luego titular y luego semicírculo. Luego el carrusel actualidad»)
+    const act = sec('h-del-actualidad'); if (act) mapa.after(act);
+    ['h-del-mapa', 'h-del-guias'].map(sec).forEach(x => { if (x) { tras.after(x); tras = x; } });
   }
   // botones de participación del recuadro del directo: 1.er avance, 2.º avance y final (esta, solo con escrutinio)
   function botonesAvance(y, disp, final) {
