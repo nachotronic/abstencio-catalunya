@@ -20,8 +20,12 @@
   FAM.forEach(f => f.rgb = hex(f.color));
   const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const pct = v => v == null ? '–' : (v * 100).toFixed(1).replace('.', ',') + '%';
+  // escrutado: de 99,95 % a 100 % (sin llegar) con dos decimales, para no poner «100,0%» antes de tiempo
+  const pctEsc = v => v != null && v >= 0.9995 && v < 1 ? Math.min(Math.round(v * 10000) / 100, 99.99).toFixed(2).replace('.', ',') + '%' : pct(v);
   const eur = v => v == null ? '–' : v.toLocaleString('es-ES') + ' €';
   const num = v => v == null ? '–' : v.toLocaleString('es-ES');
+  // votos, con punto de miles también en los de cuatro cifras (toLocaleString no lo pone en es-ES: 1234, no 1.234)
+  const votos = v => v == null ? '–' : String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 
   // ---------- geometría: anillos con coordenadas en deltas enteros
   function decode(d) {
@@ -69,7 +73,7 @@
   });
   const SEC = {};           // prov -> {d, polys}
   let SECC = null, VERD = 0; const SECCV = {};
-  let AGREG = '', AGD = null, AGMANO = false, HAG = null, HAGP = null; const AGUMBRAL = 0.10, HAGN = {};   // mapa por provincias ('PR') o comunidades ('CM') del directo (ver agregados)   // secciones del directo (ver seccDirecto) y versión de los datos del directo
+  const PAGP = {}; let AGREG = '', AGD = null, AGMANO = false, HAG = null, HAGP = null; const AGUMBRAL = 0.10, HAGN = {};   // mapa por provincias ('PR') o comunidades ('CM') del directo (ver agregados)   // secciones del directo (ver seccDirecto) y versión de los datos del directo
   const loading = new Set();
 
   // ---------- estado
@@ -410,6 +414,11 @@
   let tipAbierta = null;   // la ficha a la vista, para rehacerla cuando lleguen los nombres
   const pideNombres = y => NOMB[y] !== undefined ? Promise.resolve() :
     (NOMB[y] = null, get('nombres/' + y + '.json').then(d => { NOMB[y] = d; }).catch(() => {}));
+  // votos exactos de cada familia para la ficha, en las elecciones anteriores al 29N: data/votos/<elección>.json (municipios)
+  // y data/votos/sec/<provincia>_<elección>.json, de src/votos_fichas.py; null donde no dan exactamente el % del mapa
+  const VOTOS = {};
+  const pideVotos = k => { if (VOTOS[k] !== undefined) return; VOTOS[k] = null;
+    get('votos/' + k + '.json').then(d => { VOTOS[k] = d; if (!tip.hidden && tipAbierta) tip.innerHTML = CERRAR + ficha(...tipAbierta); }).catch(() => {}); };
   const nomL = (f, y, mi) => {
     const N = NOMB[y], c = MUN.cod[mi];
     if (N) { const m = N.m[f.cod], p = N.p[f.cod], k = m && c in m ? m[c] : p && p[c.slice(0, 2)]; if (k) return N.n[k]; }
@@ -445,15 +454,17 @@
   // El 29N, una fila por partido con su barra de ahora y, debajo, la de 2023 (más fina y clara): compacto para el móvil
   function compara(d, i, y) {
     const v = (yy, f) => d[yy + '_' + f.cod] ? d[yy + '_' + f.cod][i] : null, ya = y ? [y, '2023_07'] : ['2023_07'];
+    const val = y && d[y + '_val'] ? d[y + '_val'][i] : null;   // votos válidos del 29N: cuota × válidos = votos de la familia
     const rows = FAM.map(f => ({ f, a: y ? v(y, f) : null, b: v('2023_07', f) }))
       .filter(r => (r.a || 0) > .005 || (r.b || 0) > .005).sort((p, q) => ((q.a ?? q.b) || 0) - ((p.a ?? p.b) || 0)).slice(0, 7);
     if (!rows.length) return '<p class="t-na">Sin resultados.</p>';
     const max = Math.max(...rows.map(r => Math.max(r.a || 0, r.b || 0)));
     const bar = (x, col, alto, op) => `<span style="display:block;height:${alto}px;margin:1px 0;border-radius:0 3px 3px 0;width:${x ? Math.max(1.5, x / max * 100) : 0}%;background:${col};opacity:${op}"></span>`;
-    return (y ? '<p class="t-na" style="margin:4px 0 2px">Barra gruesa, 29N; fina, 2023</p>' : '')
+    return (y ? `<p class="t-na" style="margin:4px 0 2px">Barra gruesa, 29N; fina, 2023${val ? '. Votos del 29N' : ''}</p>` : '')
       + '<table class="t-bars">' + rows.map(r => `<tr><th><span style="display:inline-block;max-width:120px;line-height:1.15;white-space:normal">${escH(nomL(r.f, ya[0], i))}</span></th>`
       + `<td>${y ? bar(r.a, r.f.color, 9, 1) : ''}${bar(r.b, r.f.color, y ? 4 : 9, y ? .45 : 1)}</td>`
-      + `<td class="n" style="line-height:1.1">${y ? `${pct(r.a)}<br><span class="mut" style="font-size:11px">${pct(r.b)}</span>` : pct(r.b)}</td></tr>`).join('') + '</table>';
+      + `<td class="n" style="line-height:1.1">${y ? `${pct(r.a)}<br><span class="mut" style="font-size:11px">${pct(r.b)}</span>` : pct(r.b)}</td>`
+      + (val ? `<td class="n" style="width:auto;padding-left:8px;vertical-align:top">${r.a != null ? votos(r.a * val) : '–'}</td>` : '') + '</tr>').join('') + '</table>';
   }
   function ficha(d, i, isSec, yo) {
     const eAv = !yo && !isSec && ELEC.find(x => x.cod === st.y && x.avance);
@@ -477,27 +488,38 @@
     const e = ELEC.find(x => x.cod === y).nombre;
     const title = isSec ? `${MUN.nombre[mi]} · sección ${d.cod[i].slice(5, 7)}-${d.cod[i].slice(7)}` : MUN.nombre[i];
     const sub = isSec ? MUN.provs[MUN.prov[mi]] : MUN.provs[MUN.prov[i]];
-    const max = rows.length ? rows[0].v : 1;
+    const max = rows.length ? rows[0].v : 1, val = d[y + '_val'] ? d[y + '_val'][i] : null;   // válidos (solo el 29N, con los votos de Interior)
+    // elecciones anteriores: los votos de data/votos/ (se piden al abrir la ficha; la ficha se rehace cuando llegan)
+    const vk = isSec ? 'sec/' + d.cod[i].slice(0, 2) + '_' + y : y, dir = META.directo && y.startsWith(META.directo.eleccion);
+    // 1982-2000 (src/secciones_antiguas.py): la sección de entonces puede no ser la de ahora; si no casa, el resultado es
+    // el de su distrito censal (1) o el de su municipio (2), y sin votos exactos en la ficha
+    const niv = isSec && d[y + '_niv'] ? d[y + '_niv'][i] : 0;
+    if (val == null && !dir && !REPUBLICA(y) && !(isSec && d[y + '_niv'])) pideVotos(vk);
+    const VV = val == null && !dir ? VOTOS[vk] : null, de = k => VV && VV[k] ? VV[k][i] : null;
+    const vo = r => val != null ? r.v * val : !VV ? null : r.b ? de('SUMAR_B') : r.a ? (de('SUMAR') != null && de('SUMAR_B') != null ? de('SUMAR') - de('SUMAR_B') : null) : de(r.f.cod);
+    const conV = rows.length && rows.every(r => vo(r) != null);
     let h = `<div class="t-h">${title}</div><div class="t-s">${sub || ''} · ${e}</div>`;
     const vivo = !yo && !isSec && META.directo && y === META.directo.eleccion && d['2023_07_part'];
     if (vivo) {
       const part = d[y + '_part'] ? d[y + '_part'][i] : null, esc = d[y + '_esc'] ? d[y + '_esc'][i] : null;
-      return h + compara(d, i, y) + `<dl class="t-kv">${esc != null ? `<dt>Escrutado</dt><dd>${pct(esc)}</dd>` : ''}`
+      return h + compara(d, i, y) + `<dl class="t-kv">${esc != null ? `<dt>Escrutado</dt><dd>${pctEsc(esc)}</dd>` : ''}`
         + `<dt>Participación</dt><dd>${pct(part)} <span class="mut" style="font-size:11px">(2023: ${pct(d['2023_07_part'][i])})</span></dd>`
         + `<dt>Habitantes</dt><dd>${num(d.poblacion[i])}</dd></dl>`;
     }
     if (g === EMPATE) h += '<p class="t-na">Empate: los dos primeros tuvieron los mismos votos.</p>';
     if (!rows.length) h += `<p class="t-na">Sin resultados para esta elección con estos límites${isSec ? ' de sección' : ''}.</p>`;
-    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td></tr>`).join('') + '</table>';
+    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td>${conV ? `<td class="n" style="width:auto;padding-left:8px">${votos(vo(r))}</td>` : ''}</tr>`).join('') + '</table>';
     if (d[y + '_SUMAR_B'] && d[y + '_SUMAR_B'][i] && SEGUNDA[y]) h +=   // aunque la segunda lista no quepa entre las seis filas
       '<p class="t-na">En esta elección el espacio de Sumar / Podemos / IU fue en dos listas: van por separado, y el más votado se calcula lista a lista.</p>';
+    if (niv === 1) h += '<p class="t-na">Resultado de todo su distrito censal: la sección de entonces no se corresponde con la de ahora.</p>';
+    if (niv === 2) h += '<p class="t-na">Resultado de todo el municipio: no se puede saber con seguridad qué sección o distrito de entonces corresponde a la sección de ahora.</p>';
     if (REPUBLICA(y)) {
       const fus = !isSec && d[y + '_fus'] ? d[y + '_fus'][i] : null;
       h += `<p class="t-na">Listas abiertas: peso de cada bloque en los votos a candidatos.${fus ? ' Suma los municipios de entonces: ' + escH(fus) + '.' : ''}</p>`;
     }
     const part = d[y + '_part'] ? d[y + '_part'][i] : null;
     const esc = d[y + '_esc'] ? d[y + '_esc'][i] : null;
-    h += `<dl class="t-kv">${esc != null ? `<dt>Escrutado</dt><dd>${pct(esc)}</dd>` : ''}<dt>Participación</dt><dd>${pct(part)}</dd>
+    h += `<dl class="t-kv">${esc != null ? `<dt>Escrutado</dt><dd>${pctEsc(esc)}</dd>` : ''}<dt>Participación</dt><dd>${pct(part)}</dd>
       <dt>Renta por u. de consumo</dt><dd>${eur(d.renta_uc[i])}</dd>
       <dt>En riesgo de pobreza</dt><dd>${pct(d.pobreza[i])}</dd>
       <dt>Edad media</dt><dd>${VARS.edad_media.fmt(d.edad_media[i])}</dd>
@@ -566,7 +588,7 @@
       cols = [0, .25, .5, .75, 1].map(t => `rgb(${mix(bg, f.rgb, .06 + .94 * t)})`); lo = 0; hi = mx; fmt = pct; name = 'Voto a ' + nomF(f, st.y) + ' · ' + nomE(st.y);
     } else {
       const V = VARS[st.v]; cols = rampa(V.ramp).map(c => `rgb(${c})`); [lo, hi] = st.v === 'part' ? domPart(st.y) : V.dom; fmt = V.fmt;
-      name = V.name + (st.v === 'part' ? ' · ' + nomE(st.y) : '');
+      name = V.name + (st.v === 'part' ? ' · ' + nomE(st.y) + (agPart() ? ` · por ${AGREG === 'PR' ? 'provincia' : 'comunidad'}` : '') : '');
     }
     el.innerHTML = `<div class="lg-t">${name}</div><div class="lg-g" style="background:linear-gradient(90deg,${cols.join(',')})"></div><div class="lg-x"><span>${fmt(lo)} o menos</span><span>${fmt(hi)} o más</span></div><div class="lg-n"><b class="nd" style="background:rgb(${NODATA()})"></b>sin dato</div>`;
   }
@@ -774,12 +796,33 @@
   const REG = (META.reglas || []).map(([c, p]) => [c, new RegExp(p)]);
   // Como familia() de partidos.py: se prueba con las siglas tal cual y sin puntos (U.P.N. es UPN, con el PP).
   const famDe = s => { const a = (s || '').toUpperCase().trim(); for (const x of [a, a.replace(/\./g, '')]) for (const [c, r] of REG) if (r.test(x)) return c; return 'OTROS'; };
+  // Plan B del 29N: hay redes que bloquean el Worker (workers.dev, de Cloudflare) durante el fútbol. Si no responde en 3 s,
+  // se leen las dos copias, la de mapaelectoral.es (cada avance de participación, hasta las 20:00) y la de
+  // raw.githubusercontent.com (cada 2 minutos, workflow «Directo 29N: copia del Worker»), y se usa la más reciente.
+  // Se sigue con las copias 10 vueltas antes de volver a probar el Worker. Nunca se pinta un dato más viejo que el último.
+  const COPIAS = ['https://mapaelectoral.es/generales-2026/data/directo/', 'https://raw.githubusercontent.com/nachotronic/abstencio-catalunya/directo-espejo/'];
+  let ESPN = 0, ULTJ = null;
+  async function pideDirecto(url) {
+    const q = u => u + (u.includes('?') ? '&' : '?') + 't=' + Date.now(), pu = /\/pieurna\.json/.test(url);
+    if (!/\.workers\.dev\//.test(url)) return fetch(q(url), { cache: 'no-store' });
+    const sale = j => { if (!pu) { if (ULTJ && j && (j.actualizado || '') < (ULTJ.actualizado || '')) j = ULTJ; else ULTJ = j; } return { ok: true, status: 200, json: async () => j }; };
+    if (ESPN <= 0) {
+      const c = new AbortController(), to = setTimeout(() => c.abort(), 3000);
+      try { const r = await fetch(q(url), { cache: 'no-store', signal: c.signal }); clearTimeout(to); if (r.status === 404) return r; if (r.ok) return sale(await r.json()); } catch (e) { clearTimeout(to); }
+      ESPN = 10;
+    }
+    ESPN--;
+    const f = pu ? 'pieurna.json' : 'resultados.json';
+    const v = await Promise.allSettled(COPIAS.map(u => fetch(q(u + f), { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject(r.status))));
+    const js = v.filter(x => x.status === 'fulfilled' && x.value).map(x => x.value).sort((a, b) => (b.actualizado || '').localeCompare(a.actualizado || ''));
+    return js.length ? sale(js[0]) : { ok: false, status: 503, json: async () => null };
+  }
   if (DIRURL) directo(DIRURL);
   async function directo(url) {
     let first = true;
     const tick = async () => {
       try {
-        const r = await fetch(url + (url.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' });
+        const r = await pideDirecto(url);
         if (!r.ok) throw new Error(r.status);
         aplica(await r.json(), first); first = false;
       } catch (e) { $('#d-estado').textContent = 'sin conexión con los resultados, reintentando…'; }
@@ -793,14 +836,15 @@
   const PUURL = new URLSearchParams(location.search).get('pieurna') || (DIRURL && /\/resultados\.json(\?|$)/.test(DIRURL) ? DIRURL.replace(/\/resultados\.json.*$/, '/pieurna.json') : null);
   if (PUURL) {
     const pu = async () => {
-      try { const r = await fetch(PUURL + (PUURL.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' }); pieUrna(r.ok ? await r.json() : null); } catch (e) { /* sin red: se queda como está */ }
+      try { const r = await pideDirecto(PUURL); pieUrna(r.ok ? await r.json() : null); } catch (e) { /* sin red: se queda como está */ }
     };
     pu(); setInterval(pu, 60000);
   }
   function pieUrna(P) {
     let b = document.getElementById('pie-urna');
     PUP = P;
-    if (!(P && P.titular && P.medio) || ESCNAT >= 0.3) { if (b) b.hidden = true; mapaEnEspera(false); return; }
+    if (ULT_ES && ESCNAT === 0) try { titularAvance(ULT_ES); } catch (e) { }
+    if (!(P && P.titular && P.medio) || ESCNAT > 0) { if (b) b.hidden = true; mapaEnEspera(false); return; }
     const mapa = document.getElementById('mapa'); if (!mapa) return;
     if (!b) {
       b = document.createElement('div'); b.id = 'pie-urna'; b.setAttribute('aria-live', 'polite');
@@ -893,15 +937,15 @@
   // filas [familia, votos, escaños] de una lista de candidaturas de Interior: [siglas, votos, escaños]
   const porFamilia = c => { const v = {}, e = {}; for (const [s, x, n] of c) { const k = FCOD.indexOf(famDe(s)); if (k < 0) continue; v[k] = (v[k] || 0) + (x || 0); e[k] = (e[k] || 0) + (n || 0); }
     return Object.keys(v).map(Number).map(k => [k, v[k], e[k]]); };
-  function tablaRes(y, filas, val, conVotos, E23) {   // filas: [k, votos, escaños]; E23: escaños de 2023 por familia
+  function tablaRes(y, filas, val, conVotos, E23, V23) {   // filas: [k, votos, escaños]; E23: escaños de 2023 por familia; V23: {votos: {k: votos}, val} de 2023 (Nacho, 29-11 21:35: «el num de votos en 2023, en más flojito… y el % también»)
     filas = filas.filter(([k, v, e]) => e || (conVotos && v / val >= .005))
       .sort((a, b) => (FCOD[a[0]] === 'OTROS') - (FCOD[b[0]] === 'OTROS') || (conVotos ? b[1] - a[1] : b[2] - a[2]));
     const mx = Math.max(...filas.map(f => conVotos ? f[1] : f[2]), 1);
     return '<table style="width:100%;border-collapse:collapse;font:15px/1.3 var(--sans);margin-top:10px"><thead><tr style="color:var(--muted);font-size:13px;text-align:left"><th style="font-weight:500;padding:4px 0">Partido</th><th></th>'
       + (conVotos ? '<th style="font-weight:500;text-align:right">% voto</th>' : '') + '<th style="font-weight:500;text-align:right;padding-left:8px">Escaños</th>' + (E23 ? '<th style="font-weight:500;text-align:right;padding-left:8px">2023</th>' : '') + '</tr></thead><tbody>'
-      + filas.map(([k, v, e]) => `<tr style="border-top:1px solid var(--line)"><td style="padding:5px 8px 5px 0;white-space:nowrap">${escH(nomF(FAM[k], y))}</td>`
-        + `<td style="width:55%"><span style="display:block;height:12px;border-radius:0 3px 3px 0;width:${Math.max(1, (conVotos ? v : e) / mx * 100).toFixed(1)}%;background:${FAM[k].color}"></span>${conVotos ? `<span class="mut" style="display:block;font-size:11px;line-height:1.2">${num(Math.round(v))} votos</span>` : ''}</td>`
-        + (conVotos ? `<td style="text-align:right;font-family:var(--mono);font-size:13px">${pct(v / val)}</td>` : '') + `<td style="text-align:right;font-weight:700;padding-left:8px">${e}</td>${E23 ? `<td class="mut" style="text-align:right;padding-left:8px">${E23[k] || 0}</td>` : ''}</tr>`).join('')
+      + filas.map(([k, v, e]) => `<tr style="border-top:1px solid var(--line)"><td style="padding:5px 8px 5px 0${V23 ? '' : ';white-space:nowrap'}">${escH(nomF(FAM[k], y))}</td>`
+        + `<td style="width:55%"><span style="display:block;height:12px;border-radius:0 3px 3px 0;width:${Math.max(1, (conVotos ? v : e) / mx * 100).toFixed(1)}%;background:${FAM[k].color}"></span>${conVotos ? `<span class="mut" style="display:block;font-size:11px;line-height:1.2">${num(Math.round(v))} votos</span>${V23 ? `<span class="mut" style="display:block;font-size:11px;line-height:1.2;opacity:.75;white-space:nowrap">2023: ${V23.votos[k] ? num(V23.votos[k]) : '—'}</span>` : ''}` : ''}</td>`
+        + (conVotos ? `<td style="text-align:right;font-family:var(--mono);font-size:13px;white-space:nowrap">${pct(v / val)}${V23 && V23.val ? `<span class="mut" style="display:block;font-size:11px;opacity:.75">2023: ${V23.votos[k] ? pct(V23.votos[k] / V23.val) : '—'}</span>` : ''}</td>` : '') + `<td style="text-align:right;font-weight:700;padding-left:8px">${e}</td>${E23 ? `<td class="mut" style="text-align:right;padding-left:8px">${E23[k] || 0}</td>` : ''}</tr>`).join('')
       + '</tbody></table>';
   }
   function resultados(y, ord, seats, nat, esc, deInterior, F) {
@@ -923,14 +967,16 @@
     const e23 = !X23 ? null : cam === 'S' ? porFamilia(X23.c.map(([s, e]) => [s, 0, e])).map(([k, , e]) => [k, e])
       : porFamilia(X23.c).map(([k, , e]) => [k, e]);
     const E23 = e23 ? Object.fromEntries(e23) : null;
+    let V23 = null;   // votos de 2023 por familia, con el mismo agrupamiento (porFamilia) que los del 29N
+    if (X23 && cam === 'C') { V23 = { votos: {}, val: X23.c.reduce((t, x) => t + (x[1] || 0), X23.bl || 0) }; porFamilia(X23.c).forEach(([k, v]) => { V23.votos[k] = v; }); }
     if (cam === 'C' && !X) {   // sin los totales de Interior: lo calculado con los municipios
       const hem = ord.filter(k => seats[k]).sort(ordIzq).map(k => [FAM[k].color, seats[k], nomF(FAM[k], y)]);
       h += `<p class="mut" style="font:14px/1.4 var(--sans);margin:0 0 6px">Con el ${pct(esc)} escrutado. ${deInterior ? 'Escaños provisionales de Interior' : 'Escaños calculados con el voto escrutado (sin el voto desde el extranjero)'}; la mayoría absoluta, 176.</p>`
-        + donuts(y, ord.filter(k => seats[k]).map(k => [k, seats[k]]), e23) + tablaRes(y, FCOD.map((_, k) => [k, nat.f[k], seats[k]]), nat.val, true, E23);
+        + donuts(y, ord.filter(k => seats[k]).map(k => [k, seats[k]]), e23) + tablaRes(y, FCOD.map((_, k) => [k, nat.f[k], seats[k]]), nat.val, true, E23, V23);
     } else if (cam === 'C') {
       const fil = porFamilia(X.c), val = fil.reduce((t, f) => t + f[1], 0) + (X.bl || 0);
       h += `<p class="mut" style="font:14px/1.4 var(--sans);margin:0 0 6px">${escH(X.n)}: ${pct(X.esc / 100)} escrutado. Escaños provisionales de Interior${SELR.amb === 'TO' ? '; la mayoría absoluta, 176' : ` (${X.el} en juego)`}.</p>`
-        + donuts(y, fil.map(([k, , e]) => [k, e]), e23) + tablaRes(y, fil, val, true, E23);
+        + donuts(y, fil.map(([k, , e]) => [k, e]), e23) + tablaRes(y, fil, val, true, E23, V23);
     } else if (SELR.amb.startsWith('CI')) {   // una circunscripción del Senado: candidatos, votos y electos
       const C = X.c.slice().sort((a, b) => b[2] - a[2]), mx = Math.max(...C.map(x => x[2]), 1);
       const col = s => FAM[FCOD.indexOf(famDe(s))] ? FAM[FCOD.indexOf(famDe(s))].color : '#999';
@@ -952,11 +998,12 @@
   // Diputados y senadores que salen por provincia. Interior da los escaños de cada lista, no los nombres: los diputados son
   // los primeros de cada lista del BOE (data/candidatos-congreso-29n.json, src/candidatos_directo.py) según esos escaños.
   // Los senadores sí los da Interior (candidato a candidato, en las circunscripciones del Senado).
-  let LISTAS = null, LISTASP = null, PROVE = '28';
+  // Cada nombre enlaza a su ficha (data/fichas-electos-29n.json, listas-electorales-29n/src/electos_29n.py; Nacho, 30-11).
+  let LISTAS = null, LISTASP = null, PROVE = '28', FICHAS = {};
   function electos(F) {
     const sec = $('#electos-29n'), c = $('#electos-cuerpo'); if (!sec || !c) return;
     const A = F && F.ambitos && F.ambitos.PR; if (!A || !Object.values(A).some(o => o.c.some(x => x[2]))) { sec.hidden = true; return; }
-    if (!LISTAS) { LISTASP = LISTASP || get('candidatos-congreso-29n.json').then(j => { LISTAS = j; electos(F); }).catch(() => {}); return; }
+    if (!LISTAS) { LISTASP = LISTASP || Promise.all([get('candidatos-congreso-29n.json'), get('fichas-electos-29n.json').catch(() => ({}))]).then(([j, f]) => { LISTAS = j; FICHAS = f; electos(F); }).catch(() => {}); return; }
     sec.hidden = false;
     const nor = t => String(t || '').normalize('NFD').replace(/[^A-Za-z0-9]/g, '').toUpperCase();
     const pp = A[PROVE] ? PROVE : '28', X = A[pp], LP = LISTAS[pp] || {};
@@ -971,7 +1018,7 @@
     h += `<p class="mut" style="font:14px/1.4 var(--sans);margin:8px 0">${escH(X.n)}, ${pct(X.esc / 100)} escrutado. Congreso: los primeros de cada lista según los escaños provisionales de Interior; pueden cambiar hasta el final del recuento.</p>`;
     const fila = (s, nombres) => `<div style="display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--line);font:15px/1.35 var(--sans)"><b style="flex:0 0 auto;min-width:3.5em"><i style="display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:${col(s)}"></i>${escH(NOMBRE_CORTO(s))}</b><span>${nombres}</span></div>`;
     h += '<h3 style="font:700 14px var(--sans);margin:12px 0 4px">Diputados (' + dip.reduce((t, x) => t + x[2], 0) + ')</h3>'
-      + dip.map(([s, , e]) => { const L = lista(s); return fila(s, L ? L.slice(0, e).map(escH).join(', ') : `${e} escaño${e > 1 ? 's' : ''} (no encuentro la lista en el BOE)`); }).join('');
+      + dip.map(([s, , e]) => { const L = lista(s); return fila(s, L ? L.slice(0, e).map(n => { const f = (FICHAS[pp] || {})[n]; return f ? `<a href="${new URL('../listas-electorales-29n/' + f + '/', RAIZ).href}">${escH(n)}</a>` : escH(n); }).join(', ') : `${e} escaño${e > 1 ? 's' : ''} (no encuentro la lista en el BOE)`); }).join('');
     if (S.length) {
       const sen = S.flatMap(([, o]) => o.c.filter(x => x[3]).map(x => [x[0], x[1], o.n]));
       const g = {}; sen.forEach(([s, nom, ci]) => (g[s] ||= []).push(escH(nom) + (S.length > 1 ? ` <span class="mut">(${escH(ci)})</span>` : '')));
@@ -1009,8 +1056,15 @@
     if (jornadaHecha) return; jornadaHecha = true;
     const mapa = document.getElementById('mapa'); if (!mapa || !mapa.parentNode || !document.querySelector('section.votar-29n')) return;
     const sec = id => { const h = document.getElementById(id); return h && h.closest('section'); };
-    [document.querySelector('section.ep'), document.querySelector('section.votar-29n'), sec('h-del-internacional'), sec('h-del-videos'),
-     sec('h-del-historia'), sec('h-del-comunidades'), sec('h-del-atlas')]   // la noche del 29N, solo los carruseles del día
+    // «Votar el 29N» y las listas siguen hasta el cierre de Canarias (21:00 en Madrid): el domingo por la mañana es cuando más se
+    // busca dónde y cómo votar (Nacho, 28-11). A esa hora se ocultan solas, también con la página abierta.
+    const CIERRE = Date.parse('2026-11-29T20:00:00Z'), deDia = [sec('h-del-listas')];
+    // Cerradas las urnas (20:00), fuera «Votar el 29N»: tarjeta censal, mesa, voto por correo (Nacho, 29-11 20:32)
+    if (Date.now() >= Date.parse('2026-11-29T19:00:00Z')) { const v = document.querySelector('section.votar-29n'); if (v) v.hidden = true; }
+    const ocultaDia = () => deDia.forEach(x => { if (x) x.hidden = true; });
+    if (Date.now() >= CIERRE) ocultaDia(); else setTimeout(ocultaDia, Math.min(CIERRE - Date.now(), 2147483647));
+    [document.querySelector('section.ep'), sec('h-del-internacional'), sec('h-del-videos'),
+     sec('h-del-historia'), sec('h-del-comunidades'), sec('h-del-atlas'), sec('h-del-guias')]   // la noche del 29N, solo los carruseles del día; las guías, fuera (Nacho, 29-11 21:30)
       .forEach(x => { if (x) x.hidden = true; });
     document.querySelectorAll('nav.site a[href$="encuestas/"]').forEach(a => { a.hidden = true; });   // y el enlace del menú
     // bajo el titular, solo el enlace a los resultados del 29N (el de la guía previa habla de 2023)
@@ -1031,12 +1085,15 @@
     });
     let tras = pac;
     // las listas, fuera: en su sitio, quién sale elegido en cada provincia (con el escrutinio)
-    const lis = sec('h-del-listas'); if (lis) lis.hidden = true;
+    // (la sección de listas se oculta a las 21:00, arriba)
     const ele = document.createElement('section');
     ele.className = 'wide'; ele.id = 'electos-29n'; ele.hidden = true;
     ele.innerHTML = '<h2 style="font:700 15px var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px">Quién sale elegido</h2><div id="electos-cuerpo"></div>';
     pac.after(ele); tras = ele;
-    ['h-del-actualidad', 'h-del-mapa', 'h-del-guias'].map(sec).forEach(x => { if (x) { tras.after(x); tras = x; } });
+    // el carrusel de Actualidad, justo debajo del mapa y el recuadro del escrutinio (titular y escaños), antes de los resultados
+    // (Nacho, 30-11 7:19: «Primero caja con busca tu municipio. Luego mapa. Luego titular y luego semicírculo. Luego el carrusel actualidad»)
+    const act = sec('h-del-actualidad'); if (act) mapa.after(act);
+    ['h-del-mapa', 'h-del-guias'].map(sec).forEach(x => { if (x) { tras.after(x); tras = x; } });
   }
   // botones de participación del recuadro del directo: 1.er avance, 2.º avance y final (esta, solo con escrutinio)
   function botonesAvance(y, disp, final) {
@@ -1074,7 +1131,7 @@
         const i = idx[c]; if (i == null) continue;
         const [ce, vot, bl, , ...v] = a, val = v.reduce((s, x) => s + x, 0) + bl;
         if (!ce || !val) continue;
-        o.part[i] = vot / ce;
+        o.part[i] = vot / ce; (o.val || (o.val = new Array(n).fill(null)))[i] = val;
         const f = new Array(FCOD.length).fill(0); v.forEach((x, k) => { if (fk[k] >= 0) f[fk[k]] += x; });
         FCOD.forEach((cc, k) => { o[cc][i] = f[k] / val; });
         let m = -1; v.forEach((x, k) => { if (m < 0 || x > v[m]) m = k; });
@@ -1090,7 +1147,7 @@
     if (F.secc && (F.secc.av || []).length + (F.secc.esc || []).length) { const nuevo = !SECC || SECC.t !== F.secc.t; SECC = F.secc; if (nuevo) setTimeout(loadVisible, 0); }
     const y = F.eleccion || META.directo.eleccion, fam = F.siglas.map(famDe), fk = fam.map(c => FCOD.indexOf(c));
     const n = MUN.cod.length, idx = {}; MUN.cod.forEach((c, i) => idx[c] = i);
-    const col = { part: new Array(n).fill(null), gana: new Array(n).fill(-1), esc: new Array(n).fill(null) };
+    const col = { part: new Array(n).fill(null), gana: new Array(n).fill(-1), esc: new Array(n).fill(null), val: new Array(n).fill(null) };
     FCOD.forEach(c => col[c] = new Array(n).fill(null));
     const prov = {}, nat = { ct: 0, ce: 0, val: 0, f: new Array(FCOD.length).fill(0) };
     for (const [c, a] of Object.entries(F.mun)) {
@@ -1103,7 +1160,7 @@
       if (i == null) continue;
       col.esc[i] = ct ? ce / ct : null;
       if (!ce || !val) continue;
-      col.part[i] = vot / ce;
+      col.part[i] = vot / ce; col.val[i] = val;
       FCOD.forEach((c, k) => { col[c][i] = f[k] / val; });
       // el ganador, lista a lista (no la suma de la familia: PP y UPN, o dos listas del espacio de Sumar, van aparte);
       // una lista sin familia que gana se pinta como «Otros», nunca como la familia que quedó segunda
@@ -1121,7 +1178,7 @@
       nat.val = TO.c.reduce((t, x) => t + x[1], 0) + TO.bl;
     }
     ESCNAT = nat.ct ? nat.ce / nat.ct : 0;
-    if (ESCNAT >= 0.3 && document.getElementById('pie-urna')) document.getElementById('pie-urna').hidden = true;   // el sondeo, fuera con el recuento
+    if (ESCNAT > 0 && document.getElementById('pie-urna')) document.getElementById('pie-urna').hidden = true;   // el sondeo, fuera con el primer dato del recuento (Nacho, 29-11 18:48)
     if (ESCNAT > 0) mapaEnEspera(false);   // con los primeros datos, vuelve el mapa
     colocaPU();
     if (!PUF && F.ant23 && PUP) { PUF = F; pieUrna(PUP); } else PUF = F;   // el hemiciclo de 2023 del sondeo, en cuanto llega
@@ -1130,9 +1187,16 @@
       if ((!av.length && !(me && me.constituidas)) || !$('#directo')) return;
       $('#directo').hidden = false; jornada(); soloElectorales();
       $('#d-nombre').textContent = META.directo.nombre || y;
-      $('#d-esc').textContent = pct(0);
-      $('#d-estado').textContent = av.length ? `${TPROVS ? 'en toda España, ' : ''}participación en el ${av.length > 1 ? '2.º' : '1.er'} avance de Interior: ${pct(Math.round(av[av.length - 1] * 10) / 1000)}`
+      verEsc(false);   // antes de las 21:00 (sin escrutinio) no se enseña «Escrutado 0,0 %», solo la participación
+      $('#d-estado').textContent = av.length ? `${av.length > 1 ? '2.º' : '1.er'} avance de Interior, sin voto por correo`
         : `mesas constituidas: ${me.constituidas.toLocaleString('es-ES')} de ${me.total.toLocaleString('es-ES')}`;
+      if (!av.length) {   // antes del 1.er avance, la línea de las mesas enlaza a la pieza de las mesas constituidas (Nacho, 29-11)
+        const a = document.createElement('a'); a.href = 'https://mapaelectoral.es/actualidad/mesas-constituidas-elecciones-generales-29n/';
+        a.textContent = $('#d-estado').textContent + ' →'; a.style.cssText = 'color:var(--ink);text-decoration:underline';
+        $('#d-estado').replaceChildren(a);
+      }
+      titularAvance(F.avances.es);
+      barrasCCAA(F);
       $('#d-seats').innerHTML = ''; $('#d-seats').style.display = 'none'; $('#d-leg').innerHTML = '';
       // con los avances municipio a municipio, el mapa pinta la participación: un botón por avance (y la final, con el escrutinio)
       if (F.avmun && av.length) {
@@ -1147,6 +1211,7 @@
           const e = { cod, nombre: (META.directo.nombre || y) + (k ? ' · 2.º avance' : ' · 1.er avance'), tipo: 'generales', avance: true, secciones: !!(SECC && (SECC.av || []).includes(k + 1)),
             dom: [Math.max(0, ya - .15), Math.min(1, ya + .15)] };   // escala centrada en el dato de España de ese avance
           const i = ELEC.findIndex(x => x.cod === cod); if (i >= 0) ELEC[i] = e; else ELEC.push(e);
+          try { PAGP[cod] = partAgregada(F, k); } catch (x) { delete PAGP[cod]; }
           disp.push(cod);
         });
         if (disp.length) {
@@ -1190,13 +1255,14 @@
     const box = $('#directo'); box.hidden = false; jornada(); soloElectorales();
     const h1 = HOME(); if (enCasa && h1.zoom !== view.zoom) { view = { ...view, ...h1 }; dk.setProps({ initialViewState: view }); }
     $('#d-nombre').textContent = (F.simulacro ? 'Simulacro con datos del 23J · ' : '') + (META.directo.nombre || y);
-    $('#d-esc').textContent = pct(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
+    verEsc(true); titularAvance(null); try { PAGP[y] = partFinal(F); barrasFinal(PAGP[y], F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0)); } catch (x) { delete PAGP[y]; barrasCCAA(null); } $('#d-esc').textContent = pctEsc(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
     const t = F.actualizado ? new Date(F.actualizado) : new Date();
     $('#d-estado').textContent = 'actualizado a las ' + t.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
     const ord = FCOD.map((c, k) => k).filter(k => seats[k] > 0 || nat.f[k] / nat.val > .01)
       .sort((a, b) => (seats[b] - seats[a]) || (nat.f[b] - nat.f[a]));
     const tot = seats.reduce((s, x) => s + x, 0) || 1;
     pactos(F, F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
+    if (!TPROVS) try { titularEscrutinio(ord, seats, F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0), y); } catch (x) { }
     electos(F);
     resultados(y, ord, seats, nat, F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0), !!(F.escanos && Object.keys(F.escanos).length), F);
     $('#d-seats').style.display = ''; $('#d-seats').innerHTML = ord.filter(k => seats[k]).map(k => `<span title="${nomF(FAM[k], y)}: ${seats[k]}" style="flex:${seats[k]};background:${FAM[k].color}"></span>`).join('') +
@@ -1205,6 +1271,143 @@
     $('#d-leg').innerHTML = ord.map(k => `<span><b style="background:${FAM[k].color}"></b>${nomF(FAM[k], y)} <span class="n">${seats[k]}</span> <span class="mut">${pct(nat.val ? nat.f[k] / nat.val : 0)}</span></span>`).join('');
     if (TPROVS) cajaTerritorio(F, y);
     sync();
+  }
+  // titular de cada avance en el recuadro del directo: «A las 14:00 ha votado el 40,5 %, N puntos más/menos que en 2023 a la
+  // misma hora». 2023: avances oficiales de Interior del 23J para toda España, 40,48 % a las 14:00 y 53,12 % a las 18:00
+  // (comprobado con data/avances_2023.json ponderado por censo: 40,48 y 53,13). Mismo ámbito que el 29N: registro TO, censo
+  // de residentes (sin CERA) y sin voto por correo. Con el escrutinio (21:00) se quita.
+  const AV23_ES = [40.48, 53.12], HORA_AV = ['14:00', '18:00'];
+  var SIN_BARRAS = true;   // var: pieUrna() puede llegar antes
+  var ULT_ES = null;
+  // Barras de participación por comunidad debajo del mapa, con el último avance (Nacho, 29-11 17:32). Cada comunidad es la
+  // suma de sus municipios ponderada por censo (comprobado con el 1.er avance: España 45,74 y cada provincia a ±0,01 de Interior).
+  const NOMCM = { '01': 'Andalucía', '02': 'Aragón', '03': 'Asturias', '04': 'Illes Balears', '05': 'Canarias', '06': 'Cantabria', '07': 'Castilla-La Mancha',
+    '08': 'Castilla y León', '09': 'Cataluña', '10': 'Extremadura', '11': 'Galicia', '12': 'C. de Madrid', '13': 'Navarra', '14': 'País Vasco', '15': 'R. de Murcia',
+    '16': 'La Rioja', '17': 'C. Valenciana', '18': 'Ceuta', '19': 'Melilla' };
+  const NOMPR = { '01': 'Araba', '02': 'Albacete', '03': 'Alicante', '04': 'Almería', '05': 'Ávila', '06': 'Badajoz', '07': 'Illes Balears', '08': 'Barcelona', '09': 'Burgos',
+    '10': 'Cáceres', '11': 'Cádiz', '12': 'Castellón', '13': 'Ciudad Real', '14': 'Córdoba', '15': 'A Coruña', '16': 'Cuenca', '17': 'Girona', '18': 'Granada', '19': 'Guadalajara',
+    '20': 'Gipuzkoa', '21': 'Huelva', '22': 'Huesca', '23': 'Jaén', '24': 'León', '25': 'Lleida', '26': 'La Rioja', '27': 'Lugo', '28': 'Madrid', '29': 'Málaga', '30': 'Murcia',
+    '31': 'Navarra', '32': 'Ourense', '33': 'Asturias', '34': 'Palencia', '35': 'Las Palmas', '36': 'Pontevedra', '37': 'Salamanca', '38': 'Santa Cruz de Tenerife', '39': 'Cantabria',
+    '40': 'Segovia', '41': 'Sevilla', '42': 'Soria', '43': 'Tarragona', '44': 'Teruel', '45': 'Toledo', '46': 'Valencia', '47': 'Valladolid', '48': 'Bizkaia', '49': 'Zamora',
+    '50': 'Zaragoza', '51': 'Ceuta', '52': 'Melilla' };
+  // Participación de cada avance por provincia y por comunidad (Nacho, 29-11 18:00: «Ver por» provincias también con la
+  // participación). Misma cuenta que las barras: sus municipios ponderados por censo. Solo los avances, antes del escrutinio.
+  function partAgregada(F, k) {
+    const S = { PR: {}, CM: {} }, C = { PR: {}, CM: {} };
+    for (const [c, v] of Object.entries(F.avmun || {})) {
+      const x = Array.isArray(v) ? v[k] : (k ? null : v), r = (F.mun || {})[c] || (F.mun || {})[c.padStart(5, '0')] || (F.mun || {})[String(+c)], p = c.padStart(5, '0').slice(0, 2), cm = PR2CM[p];
+      if (x == null || !r || !r[0] || !cm) continue;
+      for (const [n, q] of [['PR', p], ['CM', cm]]) { S[n][q] = (S[n][q] || 0) + r[0] * x; C[n][q] = (C[n][q] || 0) + r[0]; }
+    }
+    const out = { PR: {}, CM: {} };
+    for (const n of ['PR', 'CM']) for (const q of Object.keys(S[n])) out[n][q] = S[n][q] / C[n][q] / 100;
+    return out;
+  }
+  function barrasCCAA(F) {
+    let b = document.getElementById('part-ccaa');
+    const es = F && F.avances && F.avances.es, k = es ? (es[1] != null ? 1 : es[0] != null ? 0 : -1) : -1;
+    if (k < 0 || TPROVS || !F.avmun || !F.mun || !$('#legend')) { if (b) b.hidden = true; return; }
+    const S = {}, C = {};
+    for (const [c, v] of Object.entries(F.avmun)) {
+      const x = Array.isArray(v) ? v[k] : (k ? null : v), r = F.mun[c] || F.mun[c.padStart(5, '0')] || F.mun[String(+c)], cm = PR2CM[c.padStart(5, '0').slice(0, 2)];
+      if (x == null || !r || !r[0] || !cm) continue;
+      S[cm] = (S[cm] || 0) + r[0] * x; C[cm] = (C[cm] || 0) + r[0];
+    }
+    const L = Object.keys(S).map(c => [NOMCM[c] || c, S[c] / C[c], false]).sort((a, b) => b[1] - a[1]);
+    if (!L.length) { if (b) b.hidden = true; return; }
+    pintaBarras(`Participación a las ${HORA_AV[k]} en cada comunidad`, es[k], L, `${k ? '2.º' : '1.er'} avance del Ministerio del Interior, sin voto por correo. Cada comunidad, con los datos de todos sus municipios.`);
+  }
+  function pintaBarras(tit, esp, L, nota) {
+    let b = document.getElementById('part-ccaa');
+    if (SIN_BARRAS) { if (b) b.hidden = true; return; }   // Nacho, 29-11 20:09: «quitemos las barras de participación»
+    if (!b) { b = document.createElement('div'); b.id = 'part-ccaa'; b.style.cssText = 'margin:16px 0;font:14px/1.3 var(--sans);max-width:640px'; ($('#legend').closest('.mapwrap') || $('#legend')).after(b); }   // fuera del marco del mapa: en pantalla ancha la leyenda va encima del mapa
+    const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }), mx = Math.max(esp, ...L.map(x => x[1]));
+    b.innerHTML = `<h3 style="font:700 17px/1.3 var(--sans);margin:0 0 8px">${tit}</h3>`
+      + [['España', esp, true], ...L].map(([n, v, e]) => `<div style="display:grid;grid-template-columns:minmax(96px,128px) 1fr 52px;gap:8px;align-items:center;margin:4px 0${e ? ';font-weight:700' : ''}">`
+        + `<span>${n}</span><span style="background:rgba(127,127,127,.15);height:14px;border-radius:2px;overflow:hidden"><span style="display:block;height:100%;width:${(v / mx * 100).toFixed(1)}%;background:${e ? '#08306b' : '#3a78b8'}"></span></span>`
+        + `<span style="text-align:right;font-variant-numeric:tabular-nums">${f1(v)} %</span></div>`).join('')
+      + `<p style="font-size:12px;color:var(--muted);margin:8px 0 0">${nota}</p>`;
+    b.hidden = false;
+  }
+  // Con el escrutinio (desde las 21:00), las barras siguen con la participación de las mesas ya escrutadas: votantes entre
+  // censo escrutado, sumando los municipios de cada comunidad (Nacho, 29-11 18:32: «y la participación»).
+  function partFinal(F) {
+    const S = { PR: {}, CM: {} }, C = { PR: {}, CM: {} }; let sv = 0, sc = 0;
+    for (const [c, a] of Object.entries(F.mun || {})) {
+      const ce = a[1], vot = a[2], p = c.padStart(5, '0').slice(0, 2), cm = PR2CM[p];
+      if (!ce || vot == null || !cm) continue;
+      sv += vot; sc += ce;
+      for (const [n, q] of [['PR', p], ['CM', cm]]) { S[n][q] = (S[n][q] || 0) + vot; C[n][q] = (C[n][q] || 0) + ce; }
+    }
+    const out = { PR: {}, CM: {}, ES: sc ? sv / sc : null };
+    for (const n of ['PR', 'CM']) for (const q of Object.keys(S[n])) out[n][q] = S[n][q] / C[n][q];
+    return out;
+  }
+  function barrasFinal(P, esc) {
+    let b = document.getElementById('part-ccaa');
+    if (!P || P.ES == null || TPROVS || !$('#legend')) { if (b) b.hidden = true; return; }
+    const L = Object.keys(P.CM).map(c => [NOMCM[c] || c, P.CM[c] * 100, false]).sort((a, b) => b[1] - a[1]);
+    const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    pintaBarras(`Participación en cada comunidad, con el ${f1(esc * 100)} % escrutado`, P.ES * 100, L, 'Votantes de las mesas ya escrutadas, sobre su censo (residentes en España), según el escrutinio provisional del Ministerio del Interior. Cada comunidad, con los datos de todos sus municipios.');
+  }
+  // titular del recuadro «En directo» con el escrutinio: los dos primeros en escaños y lo que suman PP y Vox (Nacho, 29-11 21:04)
+  function titularEscrutinio(ord, seats, esc, y) {
+    const tot = seats.reduce((s, x) => s + x, 0); if (!tot || !esc) return;
+    let t = document.getElementById('d-titav');
+    if (!t) { t = document.createElement('p'); t.id = 'd-titav'; t.style.cssText = 'font:700 19px/1.25 var(--sans);margin:8px 0 4px;color:var(--ink)'; $('#directo .d-top').after(t); }
+    const ART = { PP: 'el ', PSOE: 'el ' }, nom = k => (ART[FCOD[k]] || '') + nomF(FAM[k], y);
+    const [a, b] = ord.filter(k => seats[k]);
+    const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    const ix = c => FCOD.indexOf(c), dv = ['PP', 'VOX', 'UPN'].reduce((s, c) => s + (ix(c) >= 0 ? seats[ix(c)] : 0), 0);   // como el bloque de pactos: UPN con el PP
+    // con todo escrutado, en indicativo: el resultado ya está cerrado (Nacho, 30-11: «el condicional de ese titular es ridículo»)
+    const fin = esc >= 0.9995, may = x => x.charAt(0).toUpperCase() + x.slice(1);
+    let s = fin ? `${may(nom(a))} gana las elecciones con ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`
+      : `Con el ${f1(esc * 100)} % escrutado, ${nom(a)} obtendría ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`;
+    if (b != null) s += fin ? `; ${nom(b)}, ${seats[b]}` : ` y ${nom(b)}, ${seats[b]}`;
+    if (tot >= 350) s += `. PP y Vox ${fin ? 'suman' : 'sumarían'} ${dv}: ${dv >= 176 ? 'mayoría absoluta' : `a ${176 - dv} de la mayoría absoluta`}`;
+    const L = document.createElement('a'); L.href = 'https://mapaelectoral.es/elecciones/resultados-elecciones-generales-2026/';
+    L.style.cssText = 'color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px';
+    L.textContent = s + ' (resultados provisionales) →'; t.replaceChildren(L); t.hidden = false;
+  }
+  function titularAvance(es) {
+    let t = document.getElementById('d-titav');
+    if (es) ULT_ES = es;
+    // con el sondeo a pie de urna (20:00) y sin escrutinio, el titular del recuadro «En directo» es el del sondeo (Nacho, 29-11 20:09)
+    if (es && PUP && PUP.titular && ESCNAT === 0) {
+      if (!t) { t = document.createElement('p'); t.id = 'd-titav'; t.style.cssText = 'font:700 19px/1.25 var(--sans);margin:8px 0 4px;color:var(--ink)'; $('#directo .d-top').after(t); }
+      const a = document.createElement('a'); a.href = 'https://mapaelectoral.es/actualidad/sondeos-pie-de-urna-elecciones-generales-29n/';
+      a.style.cssText = 'color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px';
+      a.textContent = 'Sondeo a pie de urna: ' + PUP.titular + ' →'; t.replaceChildren(a); t.hidden = false; return;
+    }
+    const k = es ? (es[1] != null ? 1 : es[0] != null ? 0 : -1) : -1;
+    if (k < 0) { if (t) t.hidden = true; return; }
+    if (!t) {
+      t = document.createElement('p'); t.id = 'd-titav';
+      t.style.cssText = 'font:700 19px/1.25 var(--sans);margin:8px 0 4px;color:var(--ink)';
+      $('#directo .d-top').after(t);
+    }
+    const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    const v = Math.round(es[k] * 10) / 10, r = Math.round(AV23_ES[k] * 10) / 10, d = Math.round((es[k] - AV23_ES[k]) * 10) / 10;   // la diferencia, con los datos sin redondear (45,74 − 40,48 = 5,3)
+    const cmp = d === 0 ? `lo mismo que en 2023 a la misma hora`
+      : `${f1(Math.abs(d))} ${Math.abs(d) === 1 ? 'punto' : 'puntos'} ${d > 0 ? 'más' : 'menos'} que en 2023 a la misma hora (${f1(r)} %)`;
+    // el titular enlaza a la pieza de participación, con el dato de cada municipio (Nacho, 29-11 16:28)
+    const a = document.createElement('a'); a.href = 'https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026/';
+    a.style.cssText = 'color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px';
+    a.textContent = `${TPROVS ? 'En toda España, a' : 'A'} las ${HORA_AV[k]} ha votado el ${f1(v)} % del censo, ${cmp} →`;
+    t.replaceChildren(a);
+    t.hidden = false;
+  }
+  // «· Escrutado X» del recuadro del directo: oculto mientras solo hay avances (antes de las 21:00), visible con el escrutinio
+  function verEsc(si) {
+    const b = $('#d-esc'); if (!b) return;
+    let w = document.getElementById('d-escw');
+    if (!w) {
+      w = document.createElement('span'); w.id = 'd-escw';
+      const t = b.previousSibling; b.parentNode.insertBefore(w, b);
+      if (t && t.nodeType === 3) w.appendChild(t);
+      w.appendChild(b);
+    }
+    w.hidden = !si;
   }
   // en el mapa de una comunidad o una provincia (?t=), el recuadro del directo con las cifras de Interior de ese territorio
   // (ámbito PR o CM: escrutado, votos y escaños), no las de España
@@ -1218,7 +1421,7 @@
     o.c.forEach(([s, v, es]) => { const k = FCOD.indexOf(famDe(s)); if (k >= 0) { f[k] += v || 0; e[k] += es || 0; } });
     const ord = FCOD.map((c, k) => k).filter(k => e[k] > 0 || (val && f[k] / val > .01)).sort((a, b) => (e[b] - e[a]) || (f[b] - f[a]));
     $('#d-nombre').textContent = (F.simulacro ? 'Simulacro con datos del 23J · ' : '') + (META.directo.nombre || y) + ' en ' + (o.n || '');
-    $('#d-esc').textContent = pct((o.esc || 0) / 100);
+    $('#d-esc').textContent = pctEsc((o.esc || 0) / 100);
     $('#d-seats').style.display = ord.some(k => e[k]) ? '' : 'none';
     $('#d-seats').innerHTML = ord.filter(k => e[k]).map(k => `<span title="${nomF(FAM[k], y)}: ${e[k]}" style="flex:${e[k]};background:${FAM[k].color}"></span>`).join('');
     const conE = ord.some(k => e[k]);   // sin escaños aún (Interior los da al avanzar el recuento), solo el porcentaje
@@ -1236,9 +1439,11 @@
   }
   // la vista por provincias automática de los primeros minutos (#703) es solo del 29N: en otra fecha, solo si la elige el lector
   function agNivelVisto() { return AGMANO || (META.directo && st.y === META.directo.eleccion) ? AGREG : ''; }
-  function agActivo() { const D = agNivelVisto() && st.v === 'gana' ? agDatos() : null; return !!(D && D[AGREG]); }   // (funciones: layers() las usa antes de llegar aquí)
+  function agPart() { return st.v === 'part' && !!AGREG && !!PAGP[st.y] && !(TPROVS && (AGREG === 'CM' || TPROVS.length < 2)); }   // participación de un avance por provincia o comunidad
+  function agActivo() { if (agPart()) return true; const D = agNivelVisto() && st.v === 'gana' ? agDatos() : null; return !!(D && D[AGREG]); }   // (funciones: layers() las usa antes de llegar aquí)
   function agKey(o) { const p = PROV.cod[o.i]; return AGREG === 'CM' ? PR2CM[p] : p; }
   function agColor(p) {
+    if (agPart()) { const v = PAGP[st.y][AGREG][AGREG === 'CM' ? PR2CM[p] : p], dom = domPart(st.y); return v == null ? NODATA() : ramp(VARS.part.ramp, (v - dom[0]) / (dom[1] - dom[0])); }
     try {
       const o = agDatos()[AGREG][AGREG === 'CM' ? PR2CM[p] : p];
       if (!o || o.gana == null || o.gana === -1) return NODATA();
@@ -1247,13 +1452,14 @@
     } catch (e) { return NODATA(); }
   }
   function agFicha(k) {
+    if (agPart()) { const v = PAGP[st.y][AGREG][k]; return `<b>${escH((AGREG === 'CM' ? NOMCM : NOMPR)[k] || k)}</b><br><span class="mut">${escH(nomE(st.y))} · ${(ELEC.find(e => e.cod === st.y) || {}).avance ? 'Interior, sin voto por correo' : 'mesas escrutadas (Interior)'}</span><br><b style="font-size:18px">${v == null ? 'sin dato' : pct(v)}</b>`; }
     const D = agDatos(), o = D && D[AGREG] && D[AGREG][k]; if (!o) return '';
     const val = o.c.reduce((t, x) => t + x[1], 0) + (o.bl || 0), hist = D !== AGD;
     const fil = o.c.slice().sort((a, b) => b[1] - a[1]).filter((x, i) => i < 8 && (x[1] || x[2]));
     return `<b>${escH(o.n)}</b><br><span class="mut">${hist ? `${(ELEC.find(e => e.cod === st.y) || {}).nombre || st.y} · votos de cada lista, con el voto desde el extranjero (Interior)` : `${pct(o.esc / 100)} escrutado · ${o.el} escaños · datos de Interior`}</span>`
       + '<table style="border-collapse:collapse;margin-top:6px;font-size:13px">' + fil.map(([s, v, e, fm]) => {
         const k2 = FCOD.indexOf(hist ? fm || 'OTROS' : famDe(s)), col = FAM[k2] ? FAM[k2].color : '#999';
-        return `<tr><td style="padding:2px 8px 2px 0"><span style="color:${col}">●</span> ${escH(hist ? s : NOMBRE_CORTO(s))}</td><td style="text-align:right;font-family:var(--mono)">${pct(val ? v / val : 0)}</td>${hist ? '' : `<td style="text-align:right;padding-left:8px;font-weight:700">${e || 0}</td>`}</tr>`;
+        return `<tr><td style="padding:2px 8px 2px 0"><span style="color:${col}">●</span> ${escH(hist ? s : NOMBRE_CORTO(s))}</td><td style="text-align:right;font-family:var(--mono)">${pct(val ? v / val : 0)}</td><td style="text-align:right;font-family:var(--mono);padding-left:8px">${votos(v)}</td>${hist ? '' : `<td style="text-align:right;padding-left:8px;font-weight:700">${e || 0}</td>`}</tr>`;
       }).join('') + '</table>';
   }
   function agNivel(O) {   // {cod: {n, esc, el, bl, c: [[siglas, votos, escaños]]}} -> con el ganador lista a lista y su porcentaje
@@ -1294,7 +1500,7 @@
       ctl.after(w);
       w.querySelector('select').onchange = async e => {
         const v = e.target.value; AGMANO = true;
-        if (v && !HAG) { try { await cargaHAG(); } catch (x) { e.target.value = ''; return; } }
+        if (v && !HAG && st.v === 'gana') { try { await cargaHAG(); } catch (x) { e.target.value = ''; return; } }
         AGREG = v; tip.hidden = true; hover = null;
         document.querySelectorAll('#d-ver button[data-ag]').forEach(x => { const on = x.dataset.ag === AGREG;
           x.style.background = on ? 'var(--ink, #222)' : 'transparent'; x.style.color = on ? 'var(--bg, #fff)' : 'inherit'; });
@@ -1302,8 +1508,9 @@
       };
     }
     const dir = META.directo && st.y === META.directo.eleccion;
-    const hay = st.v === 'gana' && !(TPROVS && TPROVS.length < 2) && (dir ? !!AGD : /^\d{4}_\d{2}$/.test(st.y) && st.y >= '1982' && st.y <= '2023_12');
-    w.hidden = !hay; w.querySelector('select').value = agNivelVisto();
+    const hayP = st.v === 'part' && !!PAGP[st.y] && !(TPROVS && TPROVS.length < 2);
+    const hay = hayP || st.v === 'gana' && !(TPROVS && TPROVS.length < 2) && (dir ? !!AGD : /^\d{4}_\d{2}$/.test(st.y) && st.y >= '1982' && st.y <= '2023_12');
+    w.hidden = !hay; w.querySelector('select').value = hayP ? AGREG : agNivelVisto();
     if (hay && !dir && AGREG && !HAG) cargaHAG().then(() => { legend(); redraw(); }, () => {});
   }
   function cargaHAG() { return HAGP || (HAGP = get('agregados.json').then(d => { HAG = d; }, e => { HAGP = null; throw e; })); }

@@ -29,7 +29,8 @@ MEDIO = {'@type': 'NewsMediaOrganization', '@id': BASE + '/#medio', 'name': 'Map
 POLITICA = ' · <a href="https://mapaelectoral.es/atlas/politica-editorial/">Política editorial</a>'
 AUTOR = 'Nacho G. del Álamo'
 CF = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
-      "data-cf-beacon='{\"token\": \"cf0453d1d8f247d4a5dd55aff7b685ae\"}'></script><!-- End Cloudflare Web Analytics -->")
+      "data-cf-beacon='{\"token\": \"cf0453d1d8f247d4a5dd55aff7b685ae\"}'></script><!-- End Cloudflare Web Analytics -->"
+      "<script src=\"/actualidad/graficos.js\" defer></script>")
 INTERIOR = ('https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/',
             'Ministerio del Interior, resultados electorales por mesa (Infoelectoral), vía pollspaindata. Sin voto exterior (CERA)')
 INTERIOR_CERA = ('https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/',
@@ -1357,7 +1358,7 @@ PIEZAS = [
     ),
     dict(
         slug='casas-vacias-segundas-residencias', fecha='2026-10-22',
-        actualizado='2026-11-06 10:55',
+        actualizado='2026-11-30 10:00',
         titulo='En 4.441 municipios hay más casas sin vecinos que con ellos', serie='vivienda',
         descripcion='En 4.441 de los 8.131 municipios, más de la mitad de las viviendas no son residencia habitual. Mapas de las casas vacías (Galicia) y de temporada (costa y sierras). Ávila (59,4%), Teruel y Soria encabezan el interior; Oropesa del Mar (85%) y Peníscola, la costa. El PP saca más donde hay más casas vacías, pero por edad y provincia. Los pueblos de segunda residencia votan cuatro puntos menos.',
         compara='El porcentaje de viviendas no principales de cada municipio (Censo 2021) y, en los municipios con datos de consumo eléctrico, el de viviendas vacías y de uso esporádico, con el voto y la participación de cada municipio en las generales de julio de 2023: en cinco grupos con el mismo número de votantes, en toda España y dentro de cada provincia; una regresión con provincia, edad media, renta y tamaño; y, por sección censal, la comparación dentro de cada municipio con renta, edad y población extranjera.',
@@ -1414,6 +1415,7 @@ PIEZAS = [
         lugar='España',
         foto=dict(src='img/actualidad/fotos/oficios-y-voto-municipios-29n.jpg', ancho=1280, alto=720, ia=True,
                   pie='Un obrero con casco y planos, una sanitaria que vota en una urna transparente y una tendera tras el mostrador.'),
+        actualizado='2026-11-30 10:30',
     ),
     dict(
         slug='vivienda-preocupa-voto-sumar-29n', fecha='2026-10-22',
@@ -1891,7 +1893,8 @@ PIEZAS = [
         lugar='Bilbao y Donostia',
     ),
     dict(
-        slug='cuatro-semanas-29n-la-semana-en-el-mapa', fecha='2026-10-31', actualizado='2026-11-06 10:55',
+        slug='cuatro-semanas-29n-la-semana-en-el-mapa', fecha='2026-10-31', actualizado='2026-11-30 02:15',
+        correcciones='30-11-2026: en las generales de 2023, el PSOE y el PP empataron en Sot de Chera, con 108 votos cada uno; se había contado como victoria del PP. El PP fue el más votado en 35 municipios, no en 36.',
         titulo='A cuatro semanas del 29N, 250 escaños están casi decididos y 204 candidatos se juegan los otros 100: la semana en que la campaña se paró', serie='29n', figura=0,
         descripcion='Crónica de la semana del 24 al 30 de octubre desde los mapas: las listas del BOE, el pacto de PP y Vox en el Senado, los disturbios de Barcelona, Puente en Valladolid, los pueblos de la DANA y las encuestas. El choque de trenes de Urda paró la precampaña el miércoles.',
         compara='Las cifras de las 25 piezas de Actualidad publicadas entre el 25 y el 30 de octubre: simulaciones del modelo de encuestas con las listas del BOE, resultados de 2023 por sección y municipio, y barómetros del CIS.',
@@ -1985,6 +1988,141 @@ PIEZAS = [
         actualizado='2026-10-25 10:56',
         foto=dict(src='img/actualidad/fotos/quien-vota-que-barrios-29n.jpg', ancho=1280, alto=720, ia=True,
                   pie='Un despacho, un taller y un banco con dos jubilados en la misma calle, cada uno con su sobre: un collage.'),
+    ),
+    dict(
+        slug='abstencion-barrios-29n',
+        fecha='2026-11-30',
+        titulo='En la décima parte de España con más pobreza votó el 72,1 %; en la de menos, el 85,7 %: la abstención del 29N, barrio a barrio',
+        serie='29n',
+        figura=0,
+        descripcion='La participación subió en 31.609 de las 31.916 secciones comparables con el 23J. La distancia entre barrios pobres y ricos es de 13,6 puntos.',
+        compara='La participación en las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 en cada sección censal, ordenadas por pobreza, paro, renta y estudios (INE), y el cambio entre las dos.',
+        limites='Son datos por sección, no por persona (falacia ecológica). El censo electoral incluye a gente que ya no vive en la sección. Sin voto exterior, que no se asigna a ninguna sección: la participación es la del censo residente en España. El cambio desde 2023 solo usa secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Participación: votantes entre censo electoral de la sección. Grupos: secciones ordenadas por cada característica y cortadas cuando se acumula el mismo censo. Correlación: Pearson ponderada por censo tras restar la media de cada provincia. Scripts: cruces-29n (piezas/abstencion-barrios-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.equaltimes.org/los-barrios-pobres-cada-vez-votan', 'María José Carmona, Los barrios pobres cada vez votan menos… y a nadie le importa, Equal Times (26-4-2019)'), ('https://revistas.um.es/sh/article/download/451231/291101/1533611', 'José Manuel Trujillo, Sociología Histórica (2020)')],
+        enlaces=[],
+        lugar='España',
+        actualizado='2026-11-30 09:15',
+        correcciones='30-11-2026: la sección con menor participación de España (22,1 %) es la de la Cañada Real, en el distrito de Villa de Vallecas; aparecía por error como «Casco Histórico de Vallecas». Las cifras no cambian.',
+    ),
+    dict(
+        slug='edad-voto-secciones-29n',
+        fecha='2026-11-30',
+        titulo='En los barrios más jóvenes, Vox saca 8,0 puntos más que en los más envejecidos; el PP, 6,0 puntos más en los mayores',
+        serie='29n',
+        figura=0,
+        descripcion='El voto del 29N en las 36.027 secciones censales, ordenadas por la edad media de sus vecinos. Los barrios más jóvenes votan menos. Y el peso de los jubilados, de las pensiones y de los hogares de una sola persona.',
+        compara='El voto en las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 en cada sección censal, ordenadas por la edad media de sus residentes, el peso de los mayores de 65 años, el de las pensiones en la renta y el de los hogares unipersonales (INE, Atlas de Distribución de Renta).',
+        limites='Son datos por sección, no por persona (falacia ecológica). La edad media incluye a menores y extranjeros sin voto. El cambio desde 2023 solo usa secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores. Sin voto exterior. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Grupos: secciones ordenadas por cada característica y cortadas cuando se acumula el mismo censo; voto de cada grupo, suma de votos entre suma de válidos. Correlación: Pearson ponderada por censo tras restar la media de cada provincia. Ganador: candidatura con más votos en la sección. Scripts: cruces-29n (piezas/edad-voto-secciones-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.articulo14.es/economia/el-voto-del-miedo-los-ingresos-de-casi-la-mitad-del-censo-depende-del-gobierno-20261013.html', 'Artículo 14, El voto del miedo (13-10-2026)'), ('https://documentos.fedea.net/pubs/fpp/2023/06/FPP2023-03.pdf', 'José Ignacio Conde-Ruiz y Vincenzo Galasso, Efectos económicos de la demografía política, Fedea Policy Paper 2023/03')],
+        enlaces=[],
+        lugar='España',
+    ),
+    dict(
+        slug='estudios-ocupacion-voto-29n',
+        fecha='2026-11-30',
+        titulo='Donde más universitarios hay, el PP saca el 44,8 % y el PSOE el 18,2 %; donde menos, el PSOE el 36,7 % y el PP el 29,6 %',
+        serie='29n',
+        figura=0,
+        descripcion='El voto del 29N en las secciones censales ordenadas por estudios, oficio y de dónde sale la renta de los hogares: salarios, pensiones, paro o rentas del capital. El PSOE es el que más cambia entre barrios.',
+        compara='El voto en las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 en cada sección censal, ordenadas por el porcentaje de universitarios, de ocupados en trabajos elementales y en puestos de dirección, y por el peso de cada fuente de ingresos en la renta (INE).',
+        limites='Son datos por sección, no por persona (falacia ecológica). Estudios, oficio y renta están muy relacionados. Estudios y ocupación son del Censo anual de población; las fuentes de ingresos, del Atlas de Distribución de Renta. El cambio desde 2023 solo usa secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores. Sin voto exterior. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Grupos: secciones ordenadas por cada característica y cortadas cuando se acumula el mismo censo; voto de cada grupo, suma de votos entre suma de válidos. Correlación: Pearson ponderada por censo tras restar la media de cada provincia. Scripts: cruces-29n (piezas/estudios-ocupacion-voto-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://doi.org/10.21308/recp.66.01', 'León-Ranero y Cheddadi El Haddad, Revista Española de Ciencia Política, 66 (2024)')],
+        enlaces=[],
+        lugar='España',
+        actualizado='2026-11-30 09:15',
+    ),
+    dict(
+        slug='inmigracion-voto-secciones-29n',
+        fecha='2026-11-30',
+        titulo='En el 10 % del censo que vive en los barrios con más extranjeros, la participación fue del 73,3 %, y en el 10 % con menos, del 80,6 %: así votan los barrios según la inmigración',
+        serie='29n',
+        figura=0,
+        descripcion='El PP es el partido que más cambia entre unos y otros barrios (−7,9 puntos). El origen importa: no votan igual las secciones con muchos nacidos en América Latina que las que tienen muchos nacidos en África o en el resto de Europa.',
+        compara='El voto y la participación en las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 en cada sección censal, ordenadas por el porcentaje de residentes extranjeros y por el de nacidos en África, América Latina, otro país de Europa y Asia (INE).',
+        limites='Son datos por sección, no por persona (falacia ecológica): los extranjeros residentes no votan en las generales. La inmigración va unida a la renta, la edad y el tamaño del municipio. El cambio desde 2023 solo usa secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores. Sin voto exterior. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Grupos: secciones ordenadas por cada característica y cortadas cuando se acumula el mismo censo; voto de cada grupo, suma de votos entre suma de válidos; participación, votantes entre censo electoral. Correlación: Pearson ponderada por censo tras restar la media de cada provincia. Scripts: cruces-29n (piezas/inmigracion-voto-secciones-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.eldiario.es/piedrasdepapel/Vox-derecha-populista-escision-PP_6_850474947.html', 'Héctor Meleiro, Piedras de Papel, elDiario.es (26-12-2018)'), ('https://blogs.lse.ac.uk/europpblog/2018/12/07/does-immigration-explain-the-comeback-of-the-radical-right-in-spain', 'Dimiter Toshkov, LSE EUROPP (7-12-2018)'), ('https://www.cidob.org/publicaciones/actitudes-ante-inmigracion-comportamiento-electoral-espana', 'Sebastian Rinken, Anuario CIDOB de la Inmigración 2019')],
+        enlaces=[],
+        lugar='España',
+        actualizado='2026-11-30 09:15',
+    ),
+    dict(
+        slug='izquierda-psoe-secciones-29n',
+        fecha='2026-11-30',
+        titulo='Frente Amplio y Podemos sacaron el 7,1 % donde Sumar había sacado el 12,4 %: la izquierda del PSOE baja en 29.974 de 31.823 secciones',
+        serie='29n',
+        figura=0,
+        descripcion='Dónde perdió más votos el espacio a la izquierda del PSOE desde el 23J, sección a sección: por renta, estudios, tamaño del municipio y provincia.',
+        compara='El voto a Frente Amplio y Podemos, sumados, en las generales del 29 de noviembre de 2026 frente al de Sumar en las de julio de 2023, en cada sección censal comparable, por provincia, renta, estudios y tamaño del municipio.',
+        limites='Los espacios no son idénticos: cambian los socios territoriales. En Frente Amplio se cuentan sus listas con socios (Compromís-EUPV-Podem en la Comunitat Valenciana, NC-BC con Podemos, IU y Sumar en Canarias), como en el resto del sitio. Son datos por sección, no por persona. Solo secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores. Sin voto exterior. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Voto: suma de votos de Frente Amplio (y listas asociadas) y Podemos entre votos válidos; Sumar en 2023. Grupos: secciones ordenadas por cada característica y cortadas cuando se acumula el mismo censo. Correlación: Pearson ponderada por censo tras restar la media de cada provincia. Scripts: cruces-29n (piezas/izquierda-psoe-secciones-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares')],
+        enlaces=[],
+        lugar='España',
+        actualizado='2026-11-30 09:15',
+    ),
+    dict(
+        slug='records-secciones-29n',
+        fecha='2026-11-30',
+        titulo='El PP llegó al 82,5 % en una sección de Beariz, el PSOE al 97,5 % en una sección de Melilla y Vox al 51,3 % en Bellavista (Sevilla): los récords del 29N, sección a sección',
+        serie='29n',
+        figura=0,
+        descripcion='El mejor y el peor resultado de cada partido en las secciones censales con al menos 200 electores, y los barrios donde más y menos se votó.',
+        compara='El voto de cada partido en las secciones censales con al menos 200 electores en las generales del 29 de noviembre de 2026: las diez con más voto de cada uno, la peor, y la participación más alta y más baja.',
+        limites='Las secciones pequeñas tienen porcentajes muy volátiles. Los partidos de comunidad (ERC, Junts, PNV, EH Bildu, BNG, CC) se miran solo en su territorio. Sin voto exterior. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Voto: votos de cada candidatura (agrupada por familia: el PP incluye UPN) entre votos válidos de la sección. Participación: votantes entre censo. Script: cruces-29n (destacados.py, piezas/records-secciones-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal')],
+        enlaces=[],
+        lugar='España',
+        actualizado='2026-11-30 09:15',
+        correcciones='30-11-2026: la sección con menor participación de España (22,1 %) es la de la Cañada Real, en el distrito de Villa de Vallecas; aparecía por error como «Casco Histórico de Vallecas». Las cifras no cambian.',
+    ),
+    dict(
+        slug='renta-voto-secciones-29n',
+        fecha='2026-11-30',
+        titulo='Cuanta más renta, más PP: en el 10 % de secciones más ricas de las grandes ciudades sacó el 57,1 %; en el 10 % más pobre, el 24,1 %',
+        serie='29n',
+        figura=0,
+        descripcion='El PSOE dibuja la línea contraria: del 38,8 % en los barrios de menos renta al 14,2 % en los de más. Vox y el espacio a la izquierda del PSOE se mueven mucho menos con la renta. Y en los barrios pobres vota mucha menos gente.',
+        compara='El voto en las generales del 29 de noviembre de 2026 en cada sección censal y la renta neta media por unidad de consumo de la sección (INE, Atlas de Distribución de Renta), en diez grupos con el mismo censo en las grandes ciudades y en cinco en toda España; el cambio desde julio de 2023 en las secciones comparables; el índice de Gini.',
+        limites='Son datos por sección, no por persona (falacia ecológica). La renta es la del último año que publica el INE y tiene un tope: las secciones más ricas figuran todas con el mismo valor. Sin voto exterior (CERA), que no se asigna a ninguna sección. El cambio desde 2023 solo usa secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores. En Cataluña, el País Vasco, Navarra y Galicia compiten partidos propios y se dejan fuera de los grupos de las grandes ciudades. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Grupos: secciones ordenadas por renta y cortadas cuando se acumula el mismo censo; el voto de cada grupo es la suma de sus votos entre la suma de sus votos válidos (candidaturas más blanco). Correlación: Pearson ponderada por censo; «dentro de la provincia», tras restar la media de cada provincia. PP de 2023 incluye UPN en Navarra. Scripts: cruces-29n (cruces.py, graficos.py, piezas/renta-voto-secciones-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.foessa.es/main-files/uploads/sites/16/2019/05/3.4.pdf', 'José Manuel Trujillo y Braulio Gómez, VIII Informe FOESSA (2019), capítulo 3.4'), ('https://www.equaltimes.org/los-barrios-pobres-cada-vez-votan', 'María José Carmona, Los barrios pobres cada vez votan menos… y a nadie le importa, Equal Times (26-4-2019)'), ('https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2025.1717586/full', 'Roig, Espinosa y Pavía, Frontiers in Political Science (11-12-2025)')],
+        enlaces=[],
+        lugar='España',
+        actualizado='2026-11-30 09:15',
+    ),
+    dict(
+        slug='vox-cambio-secciones-29n',
+        fecha='2026-11-30',
+        titulo='Vox subió en 28.740 de las 31.269 secciones que se pueden comparar con el 23J: el mapa barrio a barrio',
+        serie='29n',
+        figura=0,
+        descripcion='Del 12,5 % al 15,8 % en esas secciones. Su voto se asocia sobre todo con la proporción de menores de edad y la edad media; con la renta, mucho menos que el PSOE. Lo que cambió desde el 23J, sección a sección.',
+        compara='El voto a Vox en las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 en cada sección censal, y su relación con las características de la sección (edad, origen, renta, ocupación, estudios, hogares) del INE.',
+        limites='Son datos por sección, no por persona (falacia ecológica). El cambio solo usa secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores. Sin voto exterior. Las características son del último año que publica el INE (renta y edad) y del Censo anual. Muchos residentes extranjeros no votan en las generales. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Voto: votos de Vox entre votos válidos (candidaturas más blanco). Correlación: Pearson ponderada por censo tras restar la media de cada provincia. Grupos: secciones ordenadas por cada característica y cortadas cuando se acumula el mismo censo. Scripts: cruces-29n (cruces.py, destacados.py, piezas/vox-cambio-secciones-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://doi.org/10.21308/recp.66.01', 'León-Ranero y Cheddadi El Haddad, Revista Española de Ciencia Política, 66 (2024)'), ('https://blogs.lse.ac.uk/europpblog/2018/12/07/does-immigration-explain-the-comeback-of-the-radical-right-in-spain', 'Dimiter Toshkov, LSE EUROPP (7-12-2018)'), ('https://www.cidob.org/publicaciones/actitudes-ante-inmigracion-comportamiento-electoral-espana', 'Sebastian Rinken, Anuario CIDOB de la Inmigración 2019')],
+        enlaces=[],
+        lugar='España',
+        actualizado='2026-11-30 09:15',
+    ),
+    dict(
+        slug='vuelcos-secciones-29n',
+        fecha='2026-11-30',
+        titulo='4.396 de las 31.916 secciones comparables cambiaron de ganador desde el 23J; el vuelco más repetido, del PSOE al PP, en 2.174',
+        serie='29n',
+        figura=0,
+        descripcion='En cuántos barrios sube y baja cada partido, dónde cambió el más votado y cuáles son las secciones más divididas de España, con 226 empates exactos entre los dos primeros.',
+        compara='El partido más votado y el voto de cada partido en cada sección censal en las generales del 29 de noviembre de 2026 y del 23 de julio de 2023, en las secciones con el mismo código y un censo parecido; los mayores cambios y las secciones más divididas.',
+        limites='Una sección no es un escaño. Solo se comparan secciones con el mismo código y un censo que cambió menos del 15 %. Las secciones con empate entre los dos primeros en alguna de las dos elecciones no cuentan como cambio. Frente Amplio y Podemos se comparan, sumados, con Sumar de 2023. El PP de 2023 incluye UPN en Navarra. Sin voto exterior. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Ganador: candidatura con más votos en la sección. Sube o baja: diferencia del porcentaje sobre voto válido (candidaturas más blanco) y de los votos. Secciones divididas: margen entre los dos primeros sobre voto válido y número efectivo de partidos (1/Σp²). Scripts: cruces-29n (destacados.py, piezas/vuelcos-secciones-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal')],
+        enlaces=[],
+        lugar='España',
     ),
 ]
 
@@ -2652,6 +2790,7 @@ PIEZAS += [
                  ('https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_1936', 'Wikipedia, «Elecciones generales de España de 1936» (consultada el 22-10-2026)')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='lorca-fuente-vaqueros-viznar-1936', fecha='2026-10-23',
@@ -2672,6 +2811,7 @@ PIEZAS += [
         foto=dict(src='img/actualidad/fotos/lorca-fuente-vaqueros-viznar-1936.jpg', ancho=1280, alto=720,
                   pie='Federico García Lorca en la Huerta de San Vicente, Granada, en 1932 (autor anónimo, Museo Reina Sofía, dominio público), y cola de votantes en Granada el 16 de febrero de 1936.',
                   url='https://commons.wikimedia.org/wiki/File:Granada,_general_elections_of_1936.jpg', credito='Torres y Chinchilla (derecha), dominio público, vía Wikimedia Commons'),
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='pueblos-guerra-civil-voto-1936', fecha='2026-10-23',
@@ -2713,6 +2853,7 @@ PIEZAS += [
         foto=dict(src='img/actualidad/fotos/mujeres-1933-frente-popular-1936.jpg', ancho=1280, alto=720,
                   pie='Mesa electoral en las escuelas del ayuntamiento de Éibar en el referéndum del Estatuto vasco, el 5 de noviembre de 1933, presidida por Pastora Medina Corta.',
                   url='https://commons.wikimedia.org/wiki/File:01_eibar.jpg', credito='Indalecio Ojanguren, CC BY-SA 3.0, Diputación Foral de Gipuzkoa, vía Wikimedia Commons'),
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='fieles-1936-izquierda-derecha', fecha='2026-10-23',
@@ -2729,6 +2870,7 @@ PIEZAS += [
         foto=dict(src='img/actualidad/fotos/fieles-1936-izquierda-derecha.jpg', ancho=1280, alto=720,
                   pie='Cola para votar bajo la lluvia en La Guindalera, Madrid, el 16 de febrero de 1936.',
                   url='https://commons.wikimedia.org/wiki/File:1936_Spanish_general_elections.jpg', credito='Firmada «Videa y Cortés», dominio público, vía Wikimedia Commons'),
+        actualizado='2026-11-30 09:30',
     ),
     dict(
         slug='abstencion-anarquista-cnt-1933-1936', fecha='2026-10-23',
@@ -2986,10 +3128,11 @@ PIEZAS += [
         lugar='Barcelona',
     ),
     dict(
-        slug='dana-pueblos-primeras-generales-29n', fecha='2026-10-29', actualizado='2026-11-06 10:55',
+        slug='dana-pueblos-primeras-generales-29n', fecha='2026-10-29', actualizado='2026-11-30 02:15',
+        correcciones='30-11-2026: en las generales de 2023, el PSOE y el PP empataron en Sot de Chera, con 108 votos cada uno; se había contado como victoria del PP. El PP fue el más votado en 35 municipios, no en 36.',
         foto=dict(src='img/actualidad/fotos/dana-pueblos-primeras-generales-29n.jpg', ancho=1280, alto=720, ia=True,
                   pie='Carlos Mazón, presidente de la Generalitat el día de la riada, entre una urna con sobres y una calle de pueblo con la marca del barro en las fachadas: un collage.'),
-        titulo='Dos años de la DANA: sus 74 pueblos llegan al 29N partidos, 38 del PSOE y 36 del PP', serie='29n',
+        titulo='Dos años de la DANA: sus 74 pueblos llegan al 29N partidos, 38 del PSOE, 35 del PP y un empate', serie='29n',
         descripcion='Hoy se cumplen dos años de la riada que dejó 233 muertos. Los municipios que el Gobierno declaró afectados en la provincia de Valencia votaron por última vez antes de la DANA en las europeas de junio de 2024: el PP ganó en 38 y el PSOE en 36. Su censo ha crecido desde 2023 más que el de España, salvo en seis pueblos del interior.',
         compara='El voto en las generales de 2019 y 2023 y en las europeas de 2019 y 2024 en los 74 municipios de la provincia de Valencia del anexo del Real Decreto-ley 6/2024, frente al resto de la provincia y la capital; y los electores residentes de cada municipio en el censo de 2023 y en el de 2026.',
         limites='No ha habido ninguna elección en estos municipios después de la riada, así que la pieza no mide ningún efecto de la DANA en el voto. La lista del BOE incluye municipios con daños muy distintos y deja fuera de la cuenta las pedanías de la ciudad de Valencia, que no tienen resultados propios. El censo cuenta a los empadronados, no dónde vive cada uno. El estudio alemán citado es de otra inundación, otro país y otro sistema de gobierno.',
@@ -3331,7 +3474,8 @@ PIEZAS += [
                   pie='Partido más votado en cada localidad de Israel, con el recuento provisional del 29 de octubre. El tamaño de cada círculo depende de los votos contados.', fuente='Comité Central Electoral de Israel, vía Kaplan Open Source (recuento provisional)'),
     ),
     dict(
-        slug='me-ha-tocado-mesa-electoral-29n', fecha='2026-11-02',
+        slug='me-ha-tocado-mesa-electoral-29n', fecha='2026-11-02', actualizado='2026-11-28 07:40',
+        correcciones='28-11-2026: se añaden dos preguntas frecuentes, a qué hora hay que estar en la mesa y qué pasa si no vas. No cambia ningún dato.',
         titulo='En los pueblos de menos de 100 electores, la mesa necesita a uno de cada seis vecinos; en las ciudades, a uno de cada setenta', serie='29n',
         descripcion='Los ayuntamientos sortean hasta el 4 de noviembre a las 549.297 personas que formarán las mesas del 29N. Quien recibe la carta tiene siete días para librarse con una excusa que acepte la Junta Electoral de Zona. Si no la tiene, le toca: 75 euros de dieta, cinco horas libres el lunes y, si no se presenta, un delito.',
         compara='Las mesas electorales de las generales de julio de 2023 y sus electores, por tamaño del municipio y por provincia, con las normas del sorteo, las excusas y las obligaciones de los miembros de mesa para el 29N.',
@@ -3439,6 +3583,9 @@ ANTETITULOS = {
     'valencia-madrid-mestalla-barrios-29n': 'Valencia-Real Madrid',
     'derbi-sevillano-nervion-heliopolis-29n': 'Sevilla-Betis',
     'getafe-atletico-sur-madrid-29n': 'Getafe-Atlético',
+    'real-madrid-alaves-chamartin-vitoria-29n': 'Real Madrid-Alavés',
+    'vispera-29n-la-semana-en-el-mapa': 'Crónica del sábado',
+    'partidos-29n-valencia-coruna-vigo-donostia': 'Los partidos del 29N',
     'atletico-barca-metropolitano-camp-nou-29n': 'Atlético-Barça',
     'tres-semanas-29n-la-semana-en-el-mapa': 'Crónica del sábado',
     'dos-semanas-29n-la-semana-en-el-mapa': 'Crónica del sábado',
@@ -3875,7 +4022,7 @@ def pieza(p, todas):
     if len(serie) > len(ventana):
         lista += f'<li class="todas"><a href="{"../../internacional/" if intl else "../index.html#" + p["serie"]}"><b>Ver las {len(serie)} piezas de la serie</b></a></li>'
     # «Sigue leyendo»: seis cards con imagen, las seis piezas más recientes menos la actual (Nacho, 17-11-2026)
-    otras = [q for q in todas if q is not p and (intl or q['serie'] != 'internacional')]   # las piezas españolas no recomiendan las internacionales
+    otras = [q for q in todas if q is not p and (intl or q['serie'] != 'internacional') and not es_participacion_ccaa(q)]   # las piezas españolas no recomiendan las internacionales
     if VEDA_SIGUE:   # veda (LOREG 69.7): las cards no enseñan titulares con cifras de encuestas
         otras = [q for q in otras if not es_de_encuestas(q)]
     otras = [q for _, q in sorted(enumerate(otras), key=lambda iq: (iq[1]['fecha'], iq[0]), reverse=True)][:6]
@@ -3947,7 +4094,7 @@ def indice(todas, sitemap=None):
     todas_es = todas
     todas = [p for p in todas if p['serie'] != 'internacional']   # las internacionales tienen su propia página (Nacho, 2-11-2026)
     url = BASE + '/actualidad/'
-    desc = 'Lee cada día la campaña del 29N con datos: cómo votó cada barrio, qué dicen las encuestas y qué escaños están en juego. Cada cifra, con su fuente.'
+    desc = 'Los resultados del 29N, analizados con datos: quién ganó en cada municipio y barrio, qué cambió desde 2023, la participación y el último escaño. Cada cifra, con su fuente.'
     jsonld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Actualidad', 'url': url, 'description': desc,
               'hasPart': [{'@type': 'AnalysisNewsArticle', 'headline': p['titulo'], 'url': f"{url}{p['slug']}/", 'datePublished': p['fecha']} for p in todas]}
     def bloque(serie):
@@ -3985,7 +4132,7 @@ a{color:var(--fg)}
 .tarjetas img.graf{object-fit:contain;background:#fff}
 @media (max-width:560px){.sigue.tarjetas a{grid-template-columns:1fr;gap:10px}}
 </style>"""
-    out = (cabecera('Elecciones 29N: la campaña contada con el mapa de cada barrio', desc, url, BASE + '/img/compartir/atlas.jpg', jsonld) + css + CSS_SITIO + '\n</head>\n<body>\n'
+    out = (cabecera('Elecciones 29N: la campaña contada con el mapa de cada barrio', desc, url, BASE + '/img/compartir/atlas.jpg', jsonld, desc_seo=desc) + css + CSS_SITIO + '\n</head>\n<body>\n'
            + nav('../', 'Actualidad')
            + f'\n<main><p class="kicker">Mapa Electoral</p><h1>Actualidad</h1><p>{desc} Para las piezas de fondo, el <a href="../atlas/index.html">Atlas de las anomalías electorales</a>; para seguir la campaña, <a href="../encuestas/">todas las encuestas de las elecciones generales</a>, actualizadas cada día. Las elecciones de otros países están en <a href="../internacional/">Internacional</a>.</p>'
            + f'{items}<footer>Mapa Electoral · Datos con licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/nachotronic/abstencio-catalunya">Código y datos</a>'
@@ -4401,7 +4548,8 @@ PIEZAS += [
         lugar='España',
     ),
     dict(
-        slug='a-quien-beneficia-abstencion-29n', fecha='2026-11-08',
+        slug='a-quien-beneficia-abstencion-29n', fecha='2026-11-08', actualizado='2026-11-28 07:40',
+        correcciones='28-11-2026: se añaden dos preguntas frecuentes, si es obligatorio votar y qué pasa con el voto si no votas. No cambia ningún dato.',
         titulo='Si los barrios que menos votan fueran a las urnas como la media, cinco escaños de 2023 habrían cambiado de manos: cuatro, hacia el PSOE', serie='29n', figura=0,
         descripcion='En la quinta parte del censo de cada provincia que menos votó en 2023, el PSOE sacó el 37,3 % y el PP el 27,4 %; en la que más votó, al revés. Una simulación con los resultados por mesa dice cuánto pesa eso en escaños. El voto en blanco, en cambio, no movió ninguno.',
         compara='Las generales de julio de 2023 por sección censal: participación y voto por partido en cinco grupos de secciones de cada provincia, ordenadas de la que menos vota a la que más, y el reparto de escaños por D\'Hondt si las secciones por debajo de la media hubieran votado como la media de España.',
@@ -5301,7 +5449,7 @@ PIEZAS += [
         lugar='España',
     ),
     dict(
-        slug='encuestas-andorra-29n', fecha='2026-11-23', actualizado='2026-11-27 09:50',
+        slug='encuestas-andorra-29n', fecha='2026-11-23', actualizado='2026-11-28 08:31',
         titulo='Encuestas Andorra 29N: qué son las encuestas prohibidas y qué dice la ley', serie='29n', figura=0,
         descripcion='Son encuestas publicadas fuera de España durante la veda, que va del martes 24 hasta que cierren los colegios el domingo 29. En 2023, «encuestas andorra» solo se buscó la semana de la veda, con el máximo en la jornada de reflexión.',
         compara='Lo que dice la ley electoral sobre la publicación de encuestas en los cinco días antes de votar, los casos de encuestas publicadas fuera de España durante la veda desde 2008, la resolución de la Junta Electoral Central sobre encuestas encubiertas y las búsquedas en Google de «encuestas andorra» y «encuestas prohibidas» en la semana de las generales de 2023.',
@@ -5417,6 +5565,49 @@ PIEZAS += [
         lugar='España',
     ),
     dict(
+        slug='real-madrid-alaves-chamartin-vitoria-29n', fecha='2026-11-28',
+        titulo='Real Madrid-Alavés: en Vitoria, el PSOE ganó en 128 de las 166 secciones, pero en Mendizorrotza, el barrio del estadio del Alavés, el PP sacó el 46,5 %', serie='29n', figura=0,
+        descripcion='El día del Real Madrid-Alavés, Vitoria sección a sección en las elecciones generales. El PNV, primero en 41 secciones en 2019, no ganó ninguna en 2023; el Bernabéu está en un barrio donde el PP ganó las 21.',
+        compara='Las generales de 2004 a 2023 en Vitoria-Gasteiz y en Madrid, y las de noviembre de 2019 y julio de 2023 en las 166 secciones de Vitoria, por barrio y por renta, con el barrio del Bernabéu (Hispanoamérica, Chamartín).',
+        limites='Son datos de 2023 y 2019; la pieza no usa encuestas (jornada de reflexión y veda). Los barrios son los de OpenStreetMap. La renta del INE tiene un tope que alcanzan dos de las tres secciones de Mendizorrotza, así que solo se compara el orden. Los quintiles describen dónde se vota qué, no el efecto de la renta, y nada dice cómo vota cada afición.',
+        calculo='Voto de cada partido sobre el voto válido de las secciones del barrio (ponderado por votantes); participación sobre el censo; más votado de cada sección lista a lista. Quintiles: las secciones de Vitoria ordenadas por renta por unidad de consumo y partidas en cinco grupos iguales. Estadios situados en su sección por coordenadas. Script: actualidad/src/resumenes/madrid_alaves.py.',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados de las generales de 2004 a 2023 por municipio y sección censal'),
+                 ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares (renta por unidad de consumo por sección)'),
+                 ('https://www.laliga.com/noticias/horarios-de-la-decimocuarta-jornada-de-laliga-ea-sports-2026-27', 'LaLiga, horarios de la jornada 14 (6-11-2026)'),
+                 ('https://mapaelectoral.es/elecciones/pais-vasco/alava/voto-util-29n/', 'Mapa Electoral, voto útil en Araba/Álava'),
+                 ('https://mapaelectoral.es/elecciones/madrid/voto-util-29n/', 'Mapa Electoral, voto útil en Madrid')],
+        enlaces=[],
+        lugar='España',
+    ),
+    dict(
+        slug='vispera-29n-la-semana-en-el-mapa', fecha='2026-11-28',
+        actualizado='2026-11-29 08:30',
+        correcciones='29-11-2026: decía «otros 2.769.645 electores viven fuera», como si se sumaran a los 38.728.356. Ya están incluidos en esa cifra: 35.958.711 viven en España y 2.769.645 en el extranjero.',
+        titulo='La víspera del 29N: pueden votar 38.728.356 personas y 37 de los 350 escaños de 2023 cambiaban de manos con menos de un 10 % de votos', serie='29n', figura=0,
+        descripcion='La semana del debate a cuatro y del voto útil, contada desde los mapas en la jornada de reflexión de las elecciones generales: qué se elige mañana, qué escaños estuvieron más ajustados y qué pueblos se juegan la racha.',
+        compara='Las cifras de las piezas y páginas de Actualidad publicadas del 22 al 28 de noviembre: el censo y las candidaturas del 29N, el voto útil de las 52 provincias con los votos de 2023, la verificación del debate a cuatro y los pueblos que siempre aciertan.',
+        limites='Es una pieza de resumen: cada cifra procede de una pieza o página ya publicada, enlazada en el texto, donde se explica cómo se calcula. No lleva cifras de encuestas, por la veda. Los escaños en juego se calculan con los votos de 2023, no con una previsión. La crónica no atribuye a ningún hecho de la campaña un efecto en el voto.',
+        calculo='Los dos gráficos leen sus datos de las páginas enlazadas: los escaños más ajustados, de elecciones/voto-util-29n/, y la ventaja del PP en los pueblos que siempre aciertan, de su pieza. Script: actualidad/src/resumenes/vispera.py.',
+        fuentes=[('https://mapaelectoral.es/elecciones/voto-util-29n/', 'Mapa Electoral, voto útil en cada provincia (27-11-2026)'),
+                 ('https://mapaelectoral.es/actualidad/elecciones-generales-29n-cifras/', 'Mapa Electoral, el 29N en cifras (guía de Interior para el 29N)'),
+                 ('https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/', 'Mapa Electoral, el debate a cuatro comprobado con datos'),
+                 ('https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-29n/', 'Mapa Electoral, los pueblos que siempre aciertan')],
+        enlaces=[],
+        lugar='España',
+    ),
+    dict(
+        slug='partidos-29n-valencia-coruna-vigo-donostia', fecha='2026-11-29',
+        titulo='Fútbol el 29N: 3 de las 4 ciudades que juegan hoy en casa cambiaron de ganador entre 2019 y 2023, y en Donostia el PNV pasó de 99 secciones a 29', serie='29n', figura=0,
+        descripcion='Valencia, A Coruña, Vigo y Donostia juegan en casa el día de las elecciones generales. Valencia y A Coruña pasaron del PSOE al PP, Donostia del PNV al PSOE y Vigo siguió con el PSOE.',
+        compara='Las generales de noviembre de 2019 y julio de 2023 en Valencia, A Coruña, Vigo y Donostia-San Sebastián, por municipio y por sección censal, con los barrios de sus estadios y las ciudades de los equipos visitantes.',
+        limites='Son datos de 2019 y 2023; la pieza no usa encuestas (veda hasta que cierren los colegios). Los barrios son los de OpenStreetMap; Vigo no tiene barrios en nuestro mapa. Unidas Podemos en 2019 y Sumar en 2023 no son la misma candidatura. Nada dice cómo vota cada afición.',
+        calculo='Más votado de cada sección lista a lista; voto de cada partido sobre el voto válido (ponderado por votantes en los barrios). Estadios situados en su sección por coordenadas. Script: actualidad/src/resumenes/partidos_29n.py.',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados de las generales de 2019 y 2023 por municipio y sección censal'),
+                 ('https://www.laliga.com/noticias/horarios-de-la-decimocuarta-jornada-de-laliga-ea-sports-2026-27', 'LaLiga, horarios de la jornada 14 (6-11-2026)')],
+        enlaces=[],
+        lugar='España',
+    ),
+    dict(
         slug='getafe-atletico-sur-madrid-29n', fecha='2026-11-22',
         titulo='Getafe-Atlético: en la ciudad del Coliseum, el PSOE pasó de ganar en 112 de las 122 secciones a ganar en 74, y el PP se quedó a 2.182 votos', serie='29n', figura=0,
         descripcion='El día del Getafe-Atlético, Getafe sección a sección en las elecciones generales. El PP pasó del 18,2 % al 32,2 % entre 2019 y 2023; en Getafe Norte, el barrio del estadio, el PSOE ganó en 7 de 9 secciones.',
@@ -5483,7 +5674,7 @@ PIEZAS += [
         lugar='España',
     ),
     dict(
-        slug='pueblos-que-siempre-aciertan-29n', fecha='2026-11-26', actualizado='2026-11-26 15:00',
+        slug='pueblos-que-siempre-aciertan-29n', fecha='2026-11-26', actualizado='2026-11-30 08:00',
         titulo='Los pueblos que siempre aciertan se juegan la racha por un puñado de votos: en Ayerbe, el PP ganó en 2023 por 2', serie='29n', figura=0,
         descripcion='Solo 24 municipios han votado al ganador en las 16 elecciones generales. En seis, el PP ganó en 2023 por menos de tres puntos; en Plasencia, el mayor, por 641 votos.',
         compara='Los 24 municipios que han votado como primera fuerza al partido ganador en España en las 16 elecciones generales de 1977 a 2023, con la ventaja del PP sobre el PSOE en 2023 en cada uno, su perfil (edad, renta, estudios, paro, población extranjera) frente al de España y cuántos siguieron acertando en cada elección.',
@@ -5530,11 +5721,11 @@ PIEZAS += [
         lugar='España',
     ),
     dict(
-        slug='verificacion-debate-a-cuatro-datos-29n', fecha='2026-11-27',
+        slug='verificacion-debate-a-cuatro-datos-29n', fecha='2026-11-27', actualizado='2026-11-28 07:27',
         titulo='El debate a cuatro, comprobado con datos: de cinco frases de Sánchez, Feijóo, Abascal y Colau, solo una es exacta', serie='29n', figura=0,
         descripcion='Las entradas que citó Abascal son verosímiles, pero la población nacida fuera creció 3,2 millones en seis años. España crece un 2,7 %, la 7.ª de la UE, no la primera. La vivienda subió un 69,5 %, no un 76 %.',
         compara='Cinco frases literales del debate a cuatro del 26 de noviembre de 2026, al menos una de cada candidato, frente al último dato oficial: migraciones con el extranjero de 2021 a 2024 y población nacida en el extranjero de 2020 a 2026 (INE), ocupados de la EPA desde 2002, Índice de Precios de Vivienda del INE desde 2018, crecimiento del PIB de los países de la UE en el tercer trimestre de 2026 (Eurostat) y la sentencia firme del caso Gürtel (Tribunal Supremo).',
-        limites='Son cinco frases escogidas entre muchas, no todo el debate: las elegimos porque tienen una cifra o un hecho que se puede contrastar con una fuente oficial. Las frases son las que recogen elDiario.es y Verificat; no hay transcripción de EFE ni de Europa Press. Los datos definitivos de migraciones del INE llegan a 2024 y la serie actual empieza en 2021; de 2025 y 2026 solo hay una primera estimación sin total de llegadas, así que los seis años de entradas de los que habló Abascal son una estimación nuestra al ritmo de 2022 a 2024. El INE cuenta migraciones, no personas. La población nacida en el extranjero es de la Estadística Continua de Población, con datos provisionales. Del crecimiento del PIB aún faltan cinco países de la UE. El índice de vivienda del INE mide compraventas; Feijóo no dijo qué fuente usaba. Sin encuestas: el 29N está en la veda (artículo 69.7 de la LOREG).',
+        limites='Son cinco frases escogidas entre muchas, no todo el debate: las elegimos porque tienen una cifra o un hecho que se puede contrastar con una fuente oficial. Las frases son las que recogen elDiario.es y Verificat; no hay transcripción de EFE ni de Europa Press. Los datos definitivos de migraciones del INE llegan a 2024 y la serie actual empieza en 2021; de 2025 y 2026 solo hay una primera estimación sin total de llegadas, así que los seis años de entradas de los que habló Abascal son una estimación nuestra al ritmo de 2022 a 2024. El INE cuenta migraciones, no personas. La población nacida en el extranjero es de la Estadística Continua de Población, con datos provisionales. Del crecimiento del PIB aún faltan cuatro países de la UE. El índice de vivienda del INE mide compraventas; Feijóo no dijo qué fuente usaba. Sin encuestas: el 29N está en la veda (artículo 69.7 de la LOREG).',
         calculo='Migraciones: suma de 2021 a 2024 de las tablas 69688 y 69703 del INE (Estadística de Migraciones y Cambios de Residencia), todas las nacionalidades. Empleo: ocupados de la EPA (tabla 65109). Vivienda: índice general nacional del IPV (tabla 80270), del segundo trimestre de 2018 al segundo de 2026. PIB: Eurostat namq_10_gdp, variación interanual en volumen corregida de estacionalidad y calendario. Script: actualidad/src/resumenes/debate_cuatro_datos.py, con los datos en actualidad/src/resumenes/datos/debate_cuatro_*.csv.',
         fuentes=[('https://www.eldiario.es/politica/mentiras-debate-cuatro_1_13697433.html', 'elDiario.es, Todas las mentiras del debate a cuatro (26-11-2026)'),
                  ('https://www.eldiario.es/politica/ultima-hora-ultimo-debate-electoral-sanchez-feijoo-colau-abascal_6_13696999_1126925.html', 'elDiario.es, el debate a cuatro, en directo (26-11-2026)'),
@@ -5544,12 +5735,233 @@ PIEZAS += [
                  ('https://www.ine.es/jaxiT3/Tabla.htm?t=59588', 'INE, Estadística Continua de Población: población residente por lugar de nacimiento (datos provisionales)'),
                  ('https://www.ine.es/jaxiT3/Tabla.htm?t=65109', 'INE, Encuesta de Población Activa: ocupados por sexo y grupo de edad'),
                  ('https://www.ine.es/jaxiT3/Tabla.htm?t=80270', 'INE, Índice de Precios de Vivienda: índices trimestrales'),
-                 ('https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table', 'Eurostat, PIB trimestral (namq_10_gdp), datos del 25-11-2026'),
+                 ('https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table', 'Eurostat, PIB trimestral (namq_10_gdp), datos del 27-11-2026'),
                  ('https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-', 'Tribunal Supremo, nota sobre la sentencia del caso Gürtel (14-10-2020)')],
         enlaces=[],
         lugar='España',
     ),
 ]
+
+# Participación del 29N (Nacho, 28-11-2026): la pieza de España, con el buscador por municipio, y una por comunidad (17 y
+# Ceuta y Melilla juntas). Título y entradilla fijos: se publican por la mañana y los avances de las 14.00 y las 18.00 solo
+# cambian el cuerpo (con su «actualizado»). Scripts: participacion_avances_29n.py y participacion_ccaa_29n.py.
+sys.path.insert(0, os.path.join(SRC, 'resumenes'))
+from participacion_territorios import registro as _registro_participacion  # noqa: E402
+_PART_FECHA, _PART_ACT = '2026-11-29', '2026-11-29 18:24'
+_PART_LIM = ('Los avances solo cuentan a quienes han votado en la mesa hasta esa hora: el voto por correo se suma al final, y en julio de 2023 fue de 2,6 millones '
+             'de solicitudes aceptadas. En Canarias, el primer avance es a las 13.00, hora de las islas. Comparar el voto de 2023 de los sitios donde la participación '
+             'sube o baja es una relación entre territorios, no una previsión del resultado. En municipios y secciones pequeños, unos pocos votantes mueven mucho el porcentaje.')
+PIEZAS += [dict(
+    slug='participacion-elecciones-generales-2026', fecha=_PART_FECHA, actualizado=_PART_ACT,
+    titulo='Participación en las elecciones generales 2026: a las 14.00 y a las 18.00, municipio a municipio', serie='29n', figura=0,
+    descripcion='Busca cuánto ha votado tu municipio en los avances de Interior y compáralo con la misma hora de 2023. En las generales desde 2008, el avance de las 14.00 anticipó en 6 de 7 si la participación final subía o bajaba.',
+    compara='La participación a las 14.00 y a las 18.00 del 29N, en España y en cada municipio (buscador con los datos de Interior en directo), frente a la misma hora de las ocho generales de 2004 a 2023; si el avance anticipó el cambio de la participación final; provincia a provincia, y lo que votaron en 2023 los municipios donde más sube y más baja.',
+    limites=_PART_LIM,
+    calculo='Participación de cada avance: votantes en la mesa sobre el censo de residentes en España, sumados por municipio de los ficheros por mesa de Interior (2004-2023, vía pollspaindata) y del avance de Interior del 29N. Grupos de municipios: cinco con el mismo número de electores, ordenados por el cambio frente a 2023; su voto de 2023, la suma de los votos de sus municipios sobre todas las candidaturas. Script: actualidad/src/resumenes/participacion_avances_29n.py.',
+    fuentes=[INTERIOR, ('https://www.ine.es/jaxi/Tabla.htm?tpx=59759', 'INE, solicitudes de voto por correo aceptadas (generales de julio de 2023)')],
+    enlaces=[], lugar='España')]
+for _q in _registro_participacion(_PART_FECHA, _PART_ACT):
+    PIEZAS.append(dict(
+        slug=_q['slug'], fecha=_q['fecha'], actualizado=_q['actualizado'], titulo=_q['titulo'], descripcion=_q['descripcion'], serie='29n', figura=0,
+        compara=f"La participación a las 14.00 y a las 18.00 del 29N {_q['en']}, frente a la misma hora de las generales de 2004 a 2023: "
+                + ('provincia a provincia, ' if _q['pluri'] else '') + 'municipio a municipio y por secciones censales, y lo que votaron en 2023 las secciones donde más sube y más baja.',
+        limites=_PART_LIM,
+        calculo='Participación de cada avance: votantes en la mesa sobre el censo de residentes en España, de los ficheros por mesa y por municipio de Interior (2004-2023, vía pollspaindata) y de los avances del 29N; por sección, la suma de sus mesas. Grupos de secciones: cinco con el mismo número de electores, ordenados por el cambio frente a 2023; su voto de 2023, la suma de los votos de sus secciones sobre todas las candidaturas. Script: actualidad/src/resumenes/participacion_ccaa_29n.py.',
+        fuentes=[INTERIOR], enlaces=[], lugar=_q['lugar']))
+    ANTETITULOS[_q['slug']] = 'Participación'
+ANTETITULOS['participacion-elecciones-generales-2026'] = 'Participación'
+
+# Mesas constituidas el 29N (Nacho, 29-11-2026 9.52: «Haz una pieza de eso»). Título y entradilla con la última lectura del
+# avance de Interior antes de publicar. Script: mesas_constituidas_29n.py.
+PIEZAS += [dict(
+    slug='mesas-constituidas-elecciones-generales-29n', fecha='2026-11-29', actualizado='2026-11-29 11:25',
+    correcciones='29-11-2026, 11.25: actualizada con el último avance de Interior, que da constituidas las 61.033 mesas. El título decía «constituidas 61.031 de 61.033», la lectura de las 10.22.',
+    titulo='Mesas electorales del 29N: constituidas las 61.033, 719 más que en 2023', serie='29n', figura=0,
+    descripcion='A las 10.22 estaban constituidas todas las mesas menos 2, según el Ministerio del Interior, y ninguna suspendida. Si una mesa no se forma una hora después de abrir, la Junta Electoral de Zona convoca otra votación en los dos días siguientes.',
+    compara='Las mesas electorales del Congreso constituidas el 29N en cada lectura del avance de Interior, frente a las mesas y el censo de las mesas de las generales de julio de 2023.',
+    limites='Interior solo da la constitución de mesas para toda España, no por comunidad ni por provincia, y no tenemos la constitución de mesas de 2023 hora a hora, así que no hay comparación a la misma hora. La lectura es cada minuto, pero Interior actualiza el dato cada pocos minutos.',
+    calculo='Porcentaje: mesas constituidas sobre el total de mesas del avance de Interior. Mesas de 2023: suma de las mesas del Congreso de los ficheros por mesa de Interior, en data/censo/mesas_congreso_2023.csv. Electores por mesa: censo de las mesas entre el número de mesas; en 2026, el del avance de constitución de mesas de Interior, y en 2023, la suma del censo de los avances de Interior por municipio, en data/censo/avances_participacion.csv. Ninguno de los dos incluye el censo de residentes en el extranjero. Script: actualidad/src/resumenes/mesas_constituidas_29n.py.',
+    fuentes=[INTERIOR, ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (artículo 80)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['mesas-constituidas-elecciones-generales-29n'] = 'Mesas constituidas'
+
+# Sondeos a pie de urna (aprobada por Nacho el 24-11; 29-11: «todo preparado para la de las 20 horas»). Sin cifras de 2026: el
+# sondeo de las 20.00 lo lee el navegador del Worker (/pieurna.json, que no sirve nada antes de las 20.00). Script: sondeos_pie_urna_29n.py.
+PIEZAS += [dict(
+    slug='sondeos-pie-de-urna-elecciones-generales-29n', fecha='2026-11-29', actualizado='2026-11-30 00:40',
+    correcciones='30-11-2026: la estimación de Sigma Dos para RTVE publicada a las 20.00 del 29N no era un sondeo a pie de urna, sino una encuesta telefónica de 19.500 entrevistas hechas del 13 al 28 de noviembre, según su ficha técnica, publicada por RTVE.',
+    titulo='Sondeos a pie de urna de las elecciones generales del 29N: lo que dicen a las 20.00 y cuánto fallaron en 2023', serie='29n', figura=0,
+    descripcion='A las 20.00, al cerrar los colegios, las televisiones publican sus sondeos a pie de urna. Aquí, el que se publique, con su medio. En 2023, GAD3 dio a las 20.00 150 escaños al PP y 181 al PP y Vox juntos; sacaron 137 y 170.',
+    compara='Los escaños que dieron los sondeos a pie de urna de GAD3 (Telecinco) y Sigma Dos (RTVE) a las 20.00 del 23 de julio de 2023 frente al resultado oficial, y el sondeo del 29N en cuanto se publica.',
+    limites='El sondeo del 29N es el de un medio, citado con su nombre y su enlace, no una estimación propia. Las cifras de 2023 son las que recogió Infobae a las 20.02 de aquella noche. Los resultados oficiales de 2023 incluyen el voto de los residentes en el extranjero.',
+    calculo='Diferencia entre los escaños de cada sondeo (el extremo de la horquilla más cercano) y los del resultado oficial de 2023. Script: actualidad/src/resumenes/sondeos_pie_urna_29n.py.',
+    fuentes=[('https://www.infobae.com/espana/2023/07/23/caos-en-las-encuestas-a-pie-de-urna-gad3-da-la-mayoria-a-feijoo-y-abascal-pero-sigma-dos-lo-pone-en-duda/', 'Infobae, sondeos a pie de urna de GAD3 y Sigma Dos (23-7-2023)'), INTERIOR],
+    enlaces=[], lugar='España')]
+ANTETITULOS['sondeos-pie-de-urna-elecciones-generales-29n'] = 'Sondeos a pie de urna'
+
+# El último escaño de cada provincia (Nacho, 29-11-2026 20.57: «una pieza de el último escaño e cada provincia. De cuántos votos
+# les queda a cada uno»). Sin cifras de 2026: el recuadro lo pinta el navegador con el escrutinio del Worker
+# (generales-2026/ultimo-escano.js). 2023: datos/congreso_2023_provincias.json. Script: ultimo_escano_29n.py.
+PIEZAS += [dict(
+    slug='ultimo-escano-provincia-elecciones-generales-29n', fecha='2026-11-29', actualizado='2026-11-29 21:15',
+    titulo='El último escaño de cada provincia en las elecciones generales del 29N: cuántos votos faltan para que cambie de manos, en directo', serie='29n', figura=0,
+    descripcion='Con el escrutinio de Interior, provincia a provincia: quién se lleva el último diputado y cuántos votos más necesitaría el siguiente para quitárselo. En 2023, el más ajustado fue el de Girona: al PP le faltaron 285 votos para quitárselo a Junts.',
+    compara='El último escaño de las 52 circunscripciones con el escrutinio provisional del 29N, en directo, y con el resultado definitivo de las generales de julio de 2023.',
+    limites='Con el escrutinio a medias, los votos que faltan por contar pueden cambiar el último escaño. El escrutinio provisional no incluye el voto de los residentes en el extranjero. El cálculo supone que el resto de candidaturas no cambia sus votos.',
+    calculo="Ley d'Hondt en cada provincia con la barrera del 3 % del voto válido (candidaturas y blancos). Votos que faltan: los que necesita cada candidatura sin el último escaño para que su siguiente cociente supere al del último escaño (o para pasar el 3 %, si no llega); se da la que menos necesita. Con los datos de 2023, el reparto da los mismos escaños que Interior en las 52 provincias. Scripts: actualidad/src/resumenes/ultimo_escano_29n.py y generales-2026/ultimo-escano.js.",
+    fuentes=[INTERIOR], enlaces=[], lugar='España')]
+ANTETITULOS['ultimo-escano-provincia-elecciones-generales-29n'] = 'El último escaño'
+
+# Cuánto acertaron las encuestas del 29N y qué empresa lo hizo mejor (Nacho, 29-11-2026 21.25: «Otra de como han acertado las
+# encuestas. Y que empresa lo ha hecho mejor»; «esperate a que se acabe el recuento»). Escrutinio del Worker al 99,99 %, copiado en
+# resumenes/datos/escrutinio_29n_acierto_encuestas.json. Script: acierto_encuestas_29n.py.
+PIEZAS += [dict(
+    slug='acierto-encuestas-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: la encuesta de Data10 para OKDiario es ahora su última antes de la veda (1.500 entrevistas, 23-11), no la anterior de 3.000; cambia su error y su puesto en la clasificación. Convergent Opinion pasa a las cifras de nuestra base de encuestas (PP 31,5, PSOE 29,3, Vox 17,4). El título del gráfico de las 20.00 destacaba la de Sigma Dos; la más cercana, por el punto medio de la horquilla, fue la de GESOP. Se indica la fuente de Infortécnica y EM-Analytics.',
+    titulo='Elecciones generales: GESOP fue la encuestadora que más acertó el 29N', serie='29n', figura=0,
+    descripcion='La última encuesta de GESOP para Prensa Ibérica se equivocó de media en 0,48 puntos con PP, PSOE, Vox y Sumar. Casi todas fallaron en lo mismo: 23 de 25 dieron a Vox más del 16,1 % que sacó. El CIS fue el que más se alejó.',
+    compara='La última encuesta nacional de cada empresa publicada antes de la veda (hasta el 23-11-2026) y las publicadas a las 20.00 del 29N, frente al escrutinio provisional de Interior, en votos y en escaños; la media de encuestas de 2019 y 2023 frente a sus resultados, y el voto de Vox por provincia frente al reparto provincial del modelo de mapaelectoral.es/encuestas.',
+    limites='El resultado es el escrutinio provisional al 99,99 %, sin el voto de los residentes en el extranjero, que se cuenta el 4 de diciembre. Cada empresa agrupa a su manera el voto del espacio de Sumar; con solo PP, PSOE y Vox el primer puesto no cambia. Las encuestas son una foto de cuando se hicieron, no una predicción: parte de la diferencia puede ser un cambio de voto en la última semana. Las cifras de las 20.00 de 40dB y NC Report no se han podido comprobar en su medio y no se usan. De SW Demoscopia uso el barómetro n.º 19 (informe en PDF, 13.000 entrevistas) y no la cifra de 12.500 entrevistas difundida en X, que es de la ola anterior. Target Point y Sigma Dos empatan con 0,74 puntos: el escrutinio definitivo podría ordenarlas de otra manera.',
+    calculo='Error absoluto medio: la media, sin signo, de la diferencia en puntos entre la encuesta y el resultado de PP, PSOE, Vox y el espacio de Sumar (Frente Amplio, confluencias, Compromís y UPC), sobre el voto válido. Escaños: suma de los errores absolutos en esos cuatro partidos, con el punto medio de la horquilla; para el PP vale cualquier cifra entre 132 y 134, con o sin UPN-PP. Script: actualidad/src/resumenes/acierto_encuestas_29n.py.',
+    fuentes=[('https://mapaelectoral.es/encuestas/', 'Encuestas de las elecciones generales 2026, cada una con el enlace a su medio'), INTERIOR],
+    enlaces=[], lugar='España')]
+ANTETITULOS['acierto-encuestas-elecciones-generales-29n'] = 'El acierto de las encuestas'
+# Reportajes de datos del 29N (Nacho, 29-11-2026 21.27: «Todas. Las haces con mucha amplitud, como reportajes, buscando citas, enlazando,
+# textos largos y con densidad»). Datos del escrutinio provisional de Interior (copia del Worker al terminar), en
+# actualidad/src/resumenes/datos/worker_29n_final.json; comunes en resultados_29n.py y el mapa municipal en mapa29n.py.
+_REP29 = json.load(open(os.path.join(SRC, 'resumenes', 'datos', 'reportajes_29n.json'), encoding='utf-8'))   # PROVISIONAL: se fijan como texto antes de publicar
+PIEZAS += [dict(
+    slug='participacion-final-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: la previsión de participación era la mediana de las encuestas, no la media. Noviembre de 2019 no fue la participación más baja de la democracia, sino la tercera, por detrás de 1979 y 2016. La abstención supera los votos de todos los partidos salvo el PP y el PSOE (antes, «de cualquier partido»). El censo de 2023 es el de Interior (35.141.198), por lo que cambian en 2.478 la bajada de la abstención y el crecimiento del censo. Se corrige una frase que había quedado incompleta.',
+    titulo=_REP29['participacion-final-elecciones-generales-29n'][0], descripcion=_REP29['participacion-final-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='La participación del 29N en España, cada comunidad, provincia y municipio, frente a las generales de julio de 2023 y a las 16 generales desde 1977; el voto en blanco y nulo desde 2004; la participación y el voto por tamaño de municipio, y la relación entre la subida de la participación y el cambio de voto de cada partido.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general; la serie histórica tampoco lo incluye. En los municipios pequeños, pocos votantes mueven mucho el porcentaje: las listas de municipios solo incluyen los de más de 1.000 electores. La relación entre participación y voto es entre territorios, no entre personas (falacia ecológica).',
+    calculo='Participación: votantes (votos a candidaturas, en blanco y nulos) sobre el censo de residentes en España de cada municipio, sumados. 1977-2000, ficheros por municipio de Interior; 2004-2023, ficheros por mesa (vía pollspaindata). Porcentajes de partidos sobre votos válidos. Correlación de Pearson ponderada por censo. Script: participacion_final_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.ine.es/dynt3/inebase/index.htm?padre=525', 'INE, padrón municipal: cifras oficiales de población a 1 de enero de 2023'),
+             ('https://www.equaltimes.org/spip.php?action=converser&redirect=19582&var_lang=es', 'Equal Times, Los barrios pobres cada vez votan menos… y a nadie le importa (26-4-2019)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['participacion-final-elecciones-generales-29n'] = 'Participación final'
+PIEZAS += [dict(
+    slug='cambios-ganador-municipios-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: los cambios del PP y del PSOE en número de municipios ganados no coincidían con el saldo de vuelcos; se explica que el saldo solo cuenta municipios con un ganador claro los dos años y se dan los recuentos de cada año.',
+    titulo=_REP29['cambios-ganador-municipios-elecciones-generales-29n'][0], descripcion=_REP29['cambios-ganador-municipios-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El partido más votado en cada municipio, provincia, comunidad y capital de provincia el 29N frente a las generales de julio de 2023, y los municipios que votaron distinto de su provincia.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Un empate de los dos primeros no es ganador ni cuenta como cambio. En 2023, el PP de Navarra se suma a UPN para compararlo con UPN-PP, y Sumar se compara con el Frente Amplio.',
+    calculo='Partido más votado por votos a candidaturas, con las candidaturas de cada familia sumadas (PSC con el PSOE, las listas autonómicas del Frente Amplio con este). Script: cambios_ganador_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://es.ara.cat/misc/articulo-pablo-simon-manipulacion-electoral_1_1758559.html', 'Pablo Simón, «Una obra maestra de la manipulación electoral», Ara (30-11-2015)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['cambios-ganador-municipios-elecciones-generales-29n'] = 'Cambios de ganador'
+PIEZAS += [dict(
+    slug='vuelcos-municipios-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 07:15',
+    correcciones='30-11-2026: las subidas y bajadas de cada partido se cuentan solo donde tuvo lista los dos años. Vox no se presentó en Santa Cruz de Tenerife en 2023 y contábamos como subida sus 54 municipios (antes, «Vox sube en 7.073 de 8.065»; el mayor vuelco era Vox en El Tanque); el Frente Amplio no tiene lista en Teruel, Ceuta ni Melilla (antes, «el espacio de Sumar baja en 7.125» y caía más en Melilla, Ceuta y Teruel).',
+    titulo=_REP29['vuelcos-municipios-elecciones-generales-29n'][0], descripcion=_REP29['vuelcos-municipios-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='Cuánto subió o bajó cada partido en cada municipio el 29N frente a 2023, en puntos y en votos; los mayores cambios, los municipios que menos se movieron y lo que conserva el espacio de Sumar.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. En los municipios pequeños, pocos votos mueven muchos puntos: las listas de los mayores cambios solo incluyen los de más de 1.000 electores.',
+    calculo='Porcentajes sobre votos válidos. Volatilidad de Pedersen: la mitad de la suma de los cambios absolutos de todas las candidaturas. Frente Amplio y Podemos frente a Sumar de 2023. Script: vuelcos_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://theloop.ecpr.eu/spains-electoral-maze-winners-trends-and-the-road-ahead', 'Contin Trillo-Figueroa y Downes, The Loop (ECPR, 28-7-2023)'), ('https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html', 'El MIRA, directo de la noche electoral (29-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['vuelcos-municipios-elecciones-generales-29n'] = 'Los vuelcos'
+PIEZAS += [dict(
+    slug='records-municipios-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: con los mismos datos y criterio que el 29N, en 2023 fueron 194 los municipios ganados por un voto, no 185 (esa es la cifra con el escrutinio definitivo y otras familias de partidos).',
+    titulo=_REP29['records-municipios-elecciones-generales-29n'][0], descripcion=_REP29['records-municipios-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El municipio donde cada partido sacó su mejor porcentaje el 29N, en todos los tamaños y entre los de más de 1.000 y 20.000 electores; los municipios donde un partido pasó del 80 %, los empates y las victorias por un voto.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Los empates y las victorias por un voto pueden cambiar en el escrutinio general.',
+    calculo='Porcentajes sobre votos válidos. Ganador y empate, por votos a candidaturas. Script: records_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR],
+    enlaces=[], lugar='España')]
+ANTETITULOS['records-municipios-elecciones-generales-29n'] = 'Los récords'
+PIEZAS += [dict(
+    slug='escanos-votos-sin-escano-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['escanos-votos-sin-escano-elecciones-generales-29n'][0], descripcion=_REP29['escanos-votos-sin-escano-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El margen del último escaño de cada provincia con el escrutinio terminado, los votos por escaño de cada partido, los votos a listas sin escaño y el reparto con una sola circunscripción, frente a 2023.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. En 2023 se usan los resultados definitivos, con el voto exterior. La circunscripción única es un ejercicio con los mismos votos: con otro sistema se votaría distinto.',
+    calculo="Ley d'Hondt con la barrera del 3 % del voto válido por provincia; el reparto coincide con los escaños de Interior en las 52. Votos que faltan: los que necesita la candidatura más cercana para que su siguiente cociente supere al del último escaño. Circunscripción única: d'Hondt con 350 escaños sobre los votos sumados por partido. Script: escanos_votos_29n.py, en actualidad/src/resumenes.",
+    fuentes=[INTERIOR, ('https://es.ara.cat/misc/articulo-pablo-simon-manipulacion-electoral_1_1758559.html', 'Pablo Simón, «Una obra maestra de la manipulación electoral», Ara (30-11-2015)'), ('https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html', 'El MIRA, directo de la noche electoral (29-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['escanos-votos-sin-escano-elecciones-generales-29n'] = 'Escaños y votos'
+# Nacho, 30-11-2026 7:41 («Las cuatro»; dos de las cuatro ya estaban en escanos-votos-sin-escano): Adelante Andalucía y la izquierda dividida
+PIEZAS += [dict(
+    slug='adelante-andalucia-diputados-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:40',
+    correcciones='30-11-2026, 08.40: se amplía con un mapa de Andalucía por provincias y dos por municipios (voto de Adelante Andalucía y partido más votado), con ventanas que dan los votos y el porcentaje de cada candidatura y el cambio desde 2023; los votos que le faltaron para cada escaño; el reparto de los 60 diputados andaluces frente a 2023; el voto por tamaño de municipio y en las capitales, y el antecedente de las autonómicas del 17 de mayo. Las cifras anteriores no cambian.',
+    titulo='Adelante Andalucía entra en el Congreso con 4 diputados y el 10,6 % en Andalucía: el andalucismo no tenía tantos desde 1979', serie='29n', figura=0,
+    descripcion='Sacó 541.427 votos, dos diputados en Sevilla, uno en Cádiz y otro en Málaga. En las tres provincias donde más votos tuvo, el PSOE cayó entre 6,8 y 7,8 puntos; en Almería y Jaén, donde menos, 1,4 y 2,1.',
+    compara='El voto de Adelante Andalucía el 29N en cada provincia y municipio andaluz, frente al del PSOE, el Frente Amplio y Podemos y al de Sumar y el PSOE en 2023, y los diputados andalucistas en el Congreso desde 1979.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general. La coincidencia entre el voto de Adelante Andalucía y la caída del PSOE es entre provincias: no dice que los mismos votantes pasaran de un partido a otro (falacia ecológica).',
+    calculo='Porcentajes sobre voto válido (candidaturas y blancos). 2023: resultados por mesa de Interior sumados por municipio y provincia, sin el voto exterior. Script: adelante_andalucia_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.canalsur.es/noticias/elecciones/elecciones-generales-29n-2026/garcia-andalucismo-historia-llega-congreso_1_1457319.html', 'Canal Sur, «García: El andalucismo hace historia y llega al Congreso cuando más lo necesitamos» (29-11-2026)'), ('https://www.infobae.com/espana/2026/11/29/la-novedad-del-congreso-es-adelante-andalucia-que-consigue-representacion-por-primera-vez-este-29-n-el-andalucismo-ha-llegado-cuando-mas-lo-necesitabamos/', 'Infobae, Adelante Andalucía en el Congreso (29-11-2026)')],
+    enlaces=[], lugar='Andalucía')]
+ANTETITULOS['adelante-andalucia-diputados-elecciones-generales-29n'] = 'Adelante Andalucía'
+PIEZAS += [dict(
+    slug='izquierda-dividida-escanos-resultado-elecciones-generales-29n', fecha='2026-11-30',
+    titulo='Juntos, Frente Amplio y Podemos solo habrían sacado un diputado más el 29N: la izquierda del PSOE perdió un millón de votos', serie='29n', figura=1,
+    descripcion='Con los mismos votos y una sola lista en cada provincia, habrían ganado un escaño en Asturias, a costa del PSOE. Con Adelante Andalucía, tres. Sumar sacó 3.014.755 votos en 2023; el Frente Amplio y Podemos, 1.999.522 el 29N.',
+    compara='Los diputados de la izquierda del PSOE el 29N, tal como fueron y sumando en cada provincia las listas del Frente Amplio, Podemos y Adelante Andalucía, frente a los escaños y los votos de Sumar en 2023.',
+    limites='Ejercicio con los mismos votos: con una sola papeleta, parte de los votantes habrían votado distinto. Escrutinio provisional de Interior, sin el voto exterior; los escaños de 2023 son los definitivos, con él.',
+    calculo="Ley d'Hondt con la barrera del 3 % del voto válido en cada provincia; con los votos reales da los escaños de Interior en las 52. Frente Amplio: sus listas de cada comunidad, con Compromís-EUPV-Podem y NC-BC-Podemos-IU-Sumar. Script: izquierda_dividida_resultado_29n.py, en actualidad/src/resumenes.",
+    fuentes=[INTERIOR, ('https://www.publico.es/politica/elecciones-generales-29n-directo-3.html', 'Público, directo del 29N'), ('https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/', 'La Nación, directo del 29N')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['izquierda-dividida-escanos-resultado-elecciones-generales-29n'] = 'La izquierda dividida'
+PIEZAS += [dict(
+    slug='pueblos-que-siempre-aciertan-resultado-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: la ventaja del PP sobre el PSOE en España en 2023, con el mismo criterio que la del 29N (sin voto exterior y con UPN sumado al PP en Navarra), fue de 1,6 puntos, no de 1,4.',
+    titulo=_REP29['pueblos-que-siempre-aciertan-resultado-29n'][0], descripcion=_REP29['pueblos-que-siempre-aciertan-resultado-29n'][1],
+    serie='29n', figura=0,
+    compara='Si los 24 municipios que habían votado al partido ganador en las 16 generales de 1977 a 2023, y los 4 que solo fallaron por un empate, volvieron a votar al PP, el más votado en España el 29N.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Un empate no cuenta como acierto. Jaca acierta por un voto, que el escrutinio general puede cambiar.',
+    calculo='Partido más votado por votos a candidaturas; porcentajes sobre votos a candidaturas, como en la pieza del 26 de noviembre. Script: pueblos_aciertan_resultado_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.laportadadeextremadura.com/extremadura/pedro-sanchez-participara-este-viernes-en-un-acto-en-plasencia_9984_102.html', 'La Portada de Extremadura, Sánchez en Plasencia')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['pueblos-que-siempre-aciertan-resultado-29n'] = 'Los pueblos que siempre aciertan'
+PIEZAS += [dict(
+    slug='dana-pueblos-voto-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['dana-pueblos-voto-elecciones-generales-29n'][0], descripcion=_REP29['dana-pueblos-voto-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El voto en los 74 municipios valencianos del anexo del Real Decreto-ley 6/2024 en las primeras generales desde la riada, frente a 2023, al resto de la provincia de Valencia y a la capital.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Es una comparación entre zonas, no una medida del efecto de la DANA: los municipios afectados son sobre todo el área metropolitana del sur de la capital.',
+    calculo='Porcentajes sobre votos a candidaturas, como en la pieza del 29 de octubre. Frente Amplio frente a Sumar de 2023 (Compromís fue dentro de los dos). Script: dana_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.boe.es/buscar/act.php?id=BOE-A-2024-22928', 'BOE, Real Decreto-ley 6/2024, anexo'), ('https://ideas.repec.org/a/cup/apsrev/v103y2009i03p387-406_99.html', 'Healy y Malhotra, American Political Science Review (2009)'), ('https://ideas.repec.org/a/wly/amposc/v55y2011i4p852-868.html', 'Bechtel y Hainmueller, American Journal of Political Science (2011)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['dana-pueblos-voto-elecciones-generales-29n'] = 'La DANA'
+PIEZAS += [dict(
+    slug='urda-adamuz-trenes-voto-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026, 08.15: el PP de 2023 en España suma ahora UPN en Navarra, como la lista conjunta UPN-PP del 29N: 33,5 %, no 33,3 %.',
+    titulo=_REP29['urda-adamuz-trenes-voto-elecciones-generales-29n'][0], descripcion=_REP29['urda-adamuz-trenes-voto-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El voto en Urda y Los Yébenes (Toledo) y en Adamuz (Córdoba), los municipios de los dos accidentes ferroviarios de 2026, frente a 2023, a sus provincias y a España, y en la provincia de Valladolid, la de Óscar Puente.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Las víctimas no eran de estos municipios, y en pueblos pequeños pocos votos mueven varios puntos: la comparación no mide el efecto de los accidentes.',
+    calculo='Porcentajes sobre votos a candidaturas; participación sobre el censo escrutado. Script: trenes_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://rtvc.es/ultima-hora-accidente-trenes-ave-yryo-sevilla-madrid-toledo-directo-heridos-30-octubre-2026/', 'RTVC, accidente de Urda'), ('https://maldita.es/desinfo/20261028/preguntas-respuestas-accidente-tren-urda/', 'Maldita, accidente de Urda'), ('https://www.bolsamania.com/noticias_print/empresas/economia--ascienden-a-41-los-fallecidos-por-el-accidente-ferroviario-en-adamuz-cordoba--21521159.html', 'Europa Press, accidente de Adamuz'), ('https://www.democrata.es/politica/pp-exige-dimision-oscar-puente-accidente-tren-urda/', 'Demócrata, el PP pide la dimisión de Puente')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['urda-adamuz-trenes-voto-elecciones-generales-29n'] = 'Urda y Adamuz'
+PIEZAS += [dict(
+    slug='ccaa-gobierno-pp-vox-voto-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 07:00',
+    correcciones='30-11-2026: Vox no se presentó en Santa Cruz de Tenerife en 2023. Esa provincia queda fuera de la comparación: el resto de España pasa de +3,5 a +3,1 puntos para Vox, y Canarias, que aparecía como donde más subía Vox (+11,7), se mide solo con Las Palmas.',
+    titulo=_REP29['ccaa-gobierno-pp-vox-voto-elecciones-generales-29n'][0], descripcion=_REP29['ccaa-gobierno-pp-vox-voto-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='El voto al PP y a Vox el 29N en Andalucía, Aragón, Castilla y León y Extremadura, las cuatro comunidades con gobierno de los dos, frente a 2023 y al resto de España, por comunidad, provincia y municipio.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. La comparación con 2023 mezcla cambios entre muchos partidos y no prueba que los gobiernos de coalición expliquen el voto.',
+    calculo='Porcentajes sobre votos válidos. En 2023, el PP de Navarra se suma a UPN. Script: ccaa_vox_gobierno_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.infobae.com/espana/2026/07/05/cuatro-vicepresidencias-nueve-consejerias-y-puestos-clave-en-medioambiente-cultura-y-ayudas-sociales-todo-lo-que-ha-sacado-vox-de-la-maraton-electoral-de-2026/', 'Infobae, lo que ha sacado Vox de las autonómicas de 2026 (5-7-2026)'), ('https://es.euronews.com/my-europe/2026/06/09/manueco-investido-presidente-de-castilla-y-leon-gracias-al-acuerdo-entre-pp-y-vox', 'Euronews, investidura de Mañueco (9-6-2026)'), ('https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html', 'El MIRA, directo de la noche electoral (29-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['ccaa-gobierno-pp-vox-voto-elecciones-generales-29n'] = 'Las comunidades de PP y Vox'
+PIEZAS += [dict(
+    slug='mayorias-congreso-senado-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:15',
+    correcciones='30-11-2026: se aclara que los 134 diputados del PP incluyen los 2 de UPN-PP, la lista conjunta con UPN en Navarra. 30-11-2026, 08.15: Vox sí se presentó al Senado, con 106 candidatos en 46 circunscripciones; decíamos que no había presentado candidatos tras su pacto con el PP.',
+    titulo=_REP29['mayorias-congreso-senado-elecciones-generales-29n'][0], descripcion=_REP29['mayorias-congreso-senado-elecciones-generales-29n'][1],
+    serie='29n', figura=0,
+    compara='Las mayorías que salen del 29N en el Congreso (investidura, mayoría absoluta, tres quintos) y en el Senado, con los senadores elegidos y los designados por los parlamentos autonómicos.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general a partir del 4 de diciembre. Los senadores designados los renuevan los parlamentos autonómicos tras sus elecciones.',
+    calculo='Escaños y senadores de Interior. Tres quintos del Senado sobre elegidos y designados. Designados de PP y Vox, según Europa Press. Script: mayorias_senado_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.europapress.es/nacional/noticia-senado-tiene-casi-60-escanos-asignados-margen-elecciones-23-pp-19-psoe-vox-20261026175641.html', 'Europa Press, senadores designados (26-10-2026)'), ('https://www.europapress.es/nacional/noticia-pp-vox-esperan-lograr-140-senadores-gracias-pacto-concurrir-senado-20261026185958.html', 'Europa Press, PP y Vox esperan 140 senadores (26-10-2026)'), ('https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html', 'El MIRA, directo de la noche electoral (29-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['mayorias-congreso-senado-elecciones-generales-29n'] = 'Las mayorías'
+
 
 PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio del carrusel de la portada
     # 23-11-2026: la de las encuestas de Andorra, delante durante la veda, detrás solo de la pieza nueva de cada día (Nacho: «Sí, primera»)
@@ -5581,6 +5993,16 @@ PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio 
 
 # Tarjetas de páginas que no son piezas de Actualidad, delante de todo el carrusel de la portada mientras estén en fecha
 # (primer día y último día incluidos). Nacho, 26-11-2026 11.43, del voto útil: «Ponlos en el carrusel»
+ANTETITULOS.update({'renta-voto-secciones-29n': 'Renta y voto', 'abstencion-barrios-29n': 'Abstención', 'vox-cambio-secciones-29n': 'Vox, sección a sección',
+                    'izquierda-psoe-secciones-29n': 'La izquierda del PSOE', 'vuelcos-secciones-29n': 'Vuelcos por sección', 'estudios-ocupacion-voto-29n': 'Estudios y oficio',
+                    'edad-voto-secciones-29n': 'Edad y voto', 'inmigracion-voto-secciones-29n': 'Inmigración y voto', 'records-secciones-29n': 'Récords por sección'})   # reportajes por sección censal del 29N
+PORTADA_DELANTE = {'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
+   # slug: último día en que va la primera del carrusel, delante de las externas
+
+# Carrusel de Actualidad de la portada en tres filas, con las piezas de datos del 29N (Nacho, 29-11-2026 21:29: «Yo pasaría a tres filas el carrusel con todos estos temas»)
+PORTADA_N = 30
+PORTADA_FUERA_TRAS_VOTAR = {'mesas-constituidas-elecciones-generales-29n', 'a-que-hora-resultados-elecciones-generales-29n', 'como-votar-elecciones-generales-29n', 'voto-correo-29n', 'voto-correo-plazo-jueves-29n'}
+
 PORTADA_EXTERNAS = [
     dict(url='elecciones/voto-util-29n/', antetitulo='Voto útil · 52 circunscripciones',
          titulo='Voto útil el 29N: qué escaños estaban en juego en cada provincia',
@@ -5606,7 +6028,7 @@ def franja_portada(todas, pre=''):
     hoy = datetime.datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()   # hora de Madrid, no UTC
     # La pieza nueva del día, siempre la primera, delante de las fijas, sin que haya que pedirlo (Nacho, 5-11-2026)
     # La serie «El mapa electoral de…» tampoco va en el de Actualidad: tiene su propio carrusel debajo (Nacho, 12-11-2026)
-    del_dia = [q['slug'] for q in recientes if q['fecha'] == hoy and q['serie'] not in ('historia', 'internacional') and not es_mapa_ccaa(q)]
+    del_dia = [q['slug'] for q in recientes if q['fecha'] == hoy and q['serie'] not in ('historia', 'internacional') and not es_mapa_ccaa(q) and not es_participacion_ccaa(q)]
     fijas = del_dia + [s for s, dias in PORTADA_FIJAS.items()
                        if (dias[0] <= hoy <= dias[1] if isinstance(dias, tuple) else hoy <= dias) and s not in del_dia]
     recientes = sorted(recientes, key=lambda q: fijas.index(q['slug']) if q['slug'] in fijas else len(fijas))
@@ -5614,19 +6036,41 @@ def franja_portada(todas, pre=''):
     from veda import en_veda, es_pieza_de_encuestas
     if en_veda():
         recientes = [q for q in recientes if not es_pieza_de_encuestas(q['slug'], q['titulo'])]
-    ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:10]
+    # Cerradas las urnas, fuera del carrusel lo que solo servía para votar (Nacho, 29-11-2026 20:32: «Voto por correo y mesa etc se puede quitar»)
+    if hoy >= '2026-11-29':
+        recientes = [q for q in recientes if q['slug'] not in PORTADA_FUERA_TRAS_VOTAR]
+    ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and not es_participacion_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:PORTADA_N]
+    # Las de PORTADA_DELANTE, por delante incluso de las externas (voto útil), hasta su último día (Nacho, 29-11-2026: «Tiene que salir primera»)
+    delante = sorted([q for q in ult if hoy <= PORTADA_DELANTE.get(q['slug'], '')], key=lambda q: list(PORTADA_DELANTE).index(q['slug']))
     return (f'<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-actualidad"><div class="da-cab"><h2 id="h-del-actualidad"><a href="{pre}actualidad/">Actualidad</a></h2>'
             '<span class="da-nav"><button type="button" class="da-prev" aria-label="Piezas anteriores">←</button><button type="button" class="da-next" aria-label="Más piezas">→</button></span></div>'
             '<ul class="carrusel">' +
+            ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
+                    f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in delante) +
             ''.join(f'<li><a href="{pre}{x["url"]}"><img src="{pre}{x["imagen"]}" alt="{html.escape(x["alt"])}" loading="lazy" width="300" height="200">'
                     f'<span class="atlas-k">{html.escape(x["antetitulo"])}</span><b>{html.escape(x["titulo"])}</b></a></li>'
                     for x in PORTADA_EXTERNAS if x['dias'][0] <= hoy <= x['dias'][1]) +
             ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
-                    f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in ult) +
+                    f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in ult if q not in delante) +
             f'<li class="todas"><a href="{pre}actualidad/"><b>Todas las piezas de actualidad →</b><span>{" · ".join(SERIES[k] for k in SERIES if k not in NOMES_ENLLACADES and k != 'internacional')}</span></a></li></ul>'
-            '<style>.del-actualidad .carrusel img{object-fit:contain;background:#fff}.del-actualidad .carrusel img.ilu{background:none}</style>'
+            '<style>.del-actualidad .carrusel img{object-fit:contain;background:#fff}.del-actualidad .carrusel img.ilu{background:none}'
+            # tres filas: tarjetas en horizontal (miniatura a la izquierda, antetítulo y titular a la derecha), se desplazan juntas
+            '.del-actualidad .carrusel{grid-template-rows:repeat(3,auto);grid-auto-columns:minmax(280px,calc((100% - 32px)/3.15));row-gap:14px}'
+            '.del-actualidad .carrusel a{display:grid;--mini:132px;grid-template-columns:var(--mini) 1fr;grid-template-rows:auto 1fr;column-gap:12px;row-gap:3px;align-content:start}'
+            '.del-actualidad .carrusel a>picture,.del-actualidad .carrusel a>img,.del-actualidad .carrusel a>.sinfoto{grid-column:1;grid-row:1/3;align-self:start;display:block;width:var(--mini)}'
+            '.del-actualidad .carrusel a>.atlas-k,.del-actualidad .carrusel a>b{grid-column:2}'
+            '.del-actualidad .carrusel a img,.del-actualidad .carrusel a .sinfoto{width:100%;height:auto;margin:0}'
+            '.del-actualidad .carrusel b{font-size:15px;line-height:1.25;max-height:5em;overflow:hidden}'
+            '.del-actualidad .carrusel li.todas a{display:flex}'
+            '@media(max-width:760px){.del-actualidad .carrusel{grid-auto-columns:88%}.del-actualidad .carrusel a{--mini:104px}.del-actualidad .carrusel b{font-size:14.5px}}</style>'
             '<script>document.querySelectorAll(".del-actualidad").forEach(s=>{const u=s.querySelector(".carrusel"),m=d=>()=>u.scrollBy({left:d*u.querySelector("li").offsetWidth*1.05,behavior:"smooth"});'
             's.querySelector(".da-prev").onclick=m(-1);s.querySelector(".da-next").onclick=m(1)})</script></section>')
+
+
+def es_participacion_ccaa(q):
+    """Una de las 18 piezas de participación del 29N por comunidad: no entran en «Sigue leyendo» ni en las franjas de la
+    portada (serían 18 cards iguales); se llega a ellas desde la de España."""
+    return q['slug'].startswith('participacion-elecciones-generales-2026-')
 
 
 def es_mapa_ccaa(q):

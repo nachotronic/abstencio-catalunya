@@ -1,0 +1,119 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-ceuta-y-melilla",
+  "cifras": [
+    {
+      "texto": "las 18.00 había votado el 58,7 % de los electores residentes",
+      "cifra": "58,7",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 22,9 puntos más que a la",
+      "cifra": "22,9",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (35,8 %). En el conjunto de",
+      "cifra": "35,8",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 36,4 % de los electores residentes",
+      "cifra": "36,4",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 10,9 puntos más que a la",
+      "cifra": "10,9",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (25,5 %). En el conjunto de",
+      "cifra": "25,5",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
+    },
+    {
+      "texto": "más alta es la de Ceuta (60,8 %) y la más baja, la",
+      "cifra": "60,8",
+      "calculo": "D[\"PROV18\"][\"Ceuta\"][\"q26\"]"
+    },
+    {
+      "texto": "más baja, la de Melilla (56,3 %). Frente a las 18.00",
+      "cifra": "56,3",
+      "calculo": "D[\"PROV18\"][\"Melilla\"][\"q26\"]"
+    },
+    {
+      "texto": "las 18.00 de 2023, sube en 2 de 2: Melilla, +24,4",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "18.00 de 2023, sube en 2 de 2: Melilla, +24,4 puntos;",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "sube en 2 de 2: Melilla, +24,4 puntos; Ceuta, +21,5",
+      "cifra": "24,4",
+      "calculo": "D[\"PROV18\"][\"Melilla\"][\"dq\"]"
+    },
+    {
+      "texto": "Melilla, +24,4 puntos; Ceuta, +21,5 puntos.",
+      "cifra": "21,5",
+      "calculo": "D[\"PROV18\"][\"Ceuta\"][\"dq\"]"
+    },
+    {
+      "texto": "14.00 sube frente a 2023 en 2 de 2. Donde más sube",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
+    },
+    {
+      "texto": "sube frente a 2023 en 2 de 2. Donde más sube es en",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
+    },
+    {
+      "texto": "Donde más sube es en Ceuta (+11,0 puntos), y donde menos",
+      "cifra": "11,0",
+      "calculo": "D[\"PROV\"][\"Ceuta\"][\"d\"]"
+    },
+    {
+      "texto": "menos sube, en Melilla (+10,8).",
+      "cifra": "10,8",
+      "calculo": "D[\"PROV\"][\"Melilla\"][\"d\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    }
+  ],
+  "permitir_espana": []
+}

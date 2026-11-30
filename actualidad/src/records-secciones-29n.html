@@ -1,0 +1,79 @@
+<title>Récords por sección censal del 29N</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+/* Layout: una columna de lectura de ~65ch; los gráficos se abren algo más anchos */
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8;
+  --comuns:#a2275f; --muni:#1b8fa8; --other:#d9d4d6; --tipbg:#1d1a1c; --tipfg:#fbfaf8;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+ul{padding-left:1.2rem;margin:0 0 1rem} li{margin-bottom:.35rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{position:relative;margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.maps h3{font-family:var(--ui);font-size:1rem;margin:0 0 .3rem;font-weight:600}
+.maps h3 b{color:var(--comuns)}
+.tip{position:absolute;pointer-events:none;background:var(--tipbg);color:var(--tipfg);font-family:var(--ui);font-size:.9rem;line-height:1.3;padding:.35rem .55rem;border-radius:4px;white-space:nowrap;z-index:5;transform:translate(-50%,-115%)}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--comuns)} a:focus-visible,summary:focus-visible{outline:2px solid var(--comuns);outline-offset:2px}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}.maps{gap:8px}}
+</style>
+
+<style>blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}.disp{--ink:var(--fg);--line:var(--grid);--surface:var(--bg);--sans:var(--ui);--mono:var(--ui)}.disp .d-tit{font-size:1.1rem}.caja{border-left:3px solid var(--rule);background:color-mix(in srgb,var(--fg) 4%,transparent);padding:.8em 1em;margin:1.4em 0;border-radius:0 4px 4px 0}.caja p{margin:0}</style>
+
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>El PP llegó al 82,5 % en una sección de Beariz, el PSOE al 97,5 % en una sección de Melilla y Vox al 51,3 % en Bellavista (Sevilla): los récords del 29N, sección a sección</h1>
+<p class="dek">El mejor y el peor resultado de cada partido en las secciones censales con al menos 200 electores, y los barrios donde más y menos se votó.</p>
+<div class="byline">Nacho G. del Álamo · 30 de noviembre de 2026</div>
+<div style="margin-top:1.4rem"></div>
+<p data-tipo="dato">Las secciones censales son el nivel más pequeño con resultados oficiales: la mitad tiene entre 720 y 1.279 electores, y pueden ser unas pocas manzanas o un pueblo entero. Ahí es donde cada partido marca sus récords. Para que una sección minúscula no los acapare, aquí solo cuentan las que tienen al menos 200 electores.</p>
+<h2>PP</h2>
+<p data-tipo="dato">El PP sacó su mejor resultado en una sección de Beariz (Ourense): el 82,5 % del voto válido, 392 votos. Su peor, en una sección de Altzo, con el 0,4 %.</p>
+<figure><figcaption><span class="t">Las diez secciones con más voto al PP · 29N</span><span class="s">Secciones con al menos 200 electores.</span></figcaption><div class="tbl"><table><thead><tr><th>Sección</th><th class="n">Provincia</th><th class="n">PP</th><th class="n">Votos</th></tr></thead><tbody><tr><td>Beariz, secc. 01-001</td><td class="n">Ourense</td><td class="n">82,5 %</td><td class="n">392</td></tr><tr><td>Avión, secc. 01-001</td><td class="n">Ourense</td><td class="n">82,4 %</td><td class="n">692</td></tr><tr><td>Carballedo, secc. 01-002</td><td class="n">Lugo</td><td class="n">78,5 %</td><td class="n">362</td></tr><tr><td>Valdefuentes (Madrid)</td><td class="n">Madrid</td><td class="n">77,2 %</td><td class="n">1.131</td></tr><tr><td>Nueva España (Madrid)</td><td class="n">Madrid</td><td class="n">76,7 %</td><td class="n">773</td></tr><tr><td>Padrenda, secc. 01-001</td><td class="n">Ourense</td><td class="n">76,1 %</td><td class="n">354</td></tr><tr><td>Getxo, secc. 02-023</td><td class="n">Bizkaia</td><td class="n">76,1 %</td><td class="n">525</td></tr><tr><td>Alcobendas, secc. 01-036</td><td class="n">Madrid</td><td class="n">76,0 %</td><td class="n">1.070</td></tr><tr><td>Pozuelo de Alarcón, secc. 01-031</td><td class="n">Madrid</td><td class="n">75,9 %</td><td class="n">878</td></tr><tr><td>Alcobendas, secc. 01-040</td><td class="n">Madrid</td><td class="n">75,8 %</td><td class="n">859</td></tr></tbody></table></div><p class="src">Fuente: Ministerio del Interior. Cálculo de mapaelectoral.es.</p></figure>
+<h2>PSOE</h2>
+<p data-tipo="dato">El PSOE sacó su mejor resultado en una sección de Melilla: el 97,5 % del voto válido, 738 votos. Su peor, en Norte Sierra (Córdoba), con el 2,2 %.</p>
+<figure><figcaption><span class="t">Las diez secciones con más voto al PSOE · 29N</span><span class="s">Secciones con al menos 200 electores.</span></figcaption><div class="tbl"><table><thead><tr><th>Sección</th><th class="n">Provincia</th><th class="n">PSOE</th><th class="n">Votos</th></tr></thead><tbody><tr><td>Melilla, secc. 05-006</td><td class="n">Melilla</td><td class="n">97,5 %</td><td class="n">738</td></tr><tr><td>Ceuta, secc. 06-004</td><td class="n">Ceuta</td><td class="n">96,3 %</td><td class="n">734</td></tr><tr><td>Ceuta, secc. 06-006</td><td class="n">Ceuta</td><td class="n">95,8 %</td><td class="n">594</td></tr><tr><td>Melilla, secc. 05-003</td><td class="n">Melilla</td><td class="n">95,8 %</td><td class="n">1.044</td></tr><tr><td>Ceuta, secc. 06-002</td><td class="n">Ceuta</td><td class="n">95,8 %</td><td class="n">1.089</td></tr><tr><td>Melilla, secc. 05-002</td><td class="n">Melilla</td><td class="n">94,2 %</td><td class="n">442</td></tr><tr><td>Ceuta, secc. 06-003</td><td class="n">Ceuta</td><td class="n">93,8 %</td><td class="n">960</td></tr><tr><td>Ceuta, secc. 04-010</td><td class="n">Ceuta</td><td class="n">93,1 %</td><td class="n">616</td></tr><tr><td>Melilla, secc. 05-005</td><td class="n">Melilla</td><td class="n">87,1 %</td><td class="n">628</td></tr><tr><td>Melilla, secc. 04-003</td><td class="n">Melilla</td><td class="n">86,3 %</td><td class="n">817</td></tr></tbody></table></div><p class="src">Fuente: Ministerio del Interior. Cálculo de mapaelectoral.es.</p></figure>
+<h2>Vox</h2>
+<p data-tipo="dato">Vox sacó su mejor resultado en Bellavista (Sevilla): el 51,3 % del voto válido, 234 votos. Su peor, en una sección de Bergara, con el 0,2 %.</p>
+<figure><figcaption><span class="t">Las diez secciones con más voto a Vox · 29N</span><span class="s">Secciones con al menos 200 electores.</span></figcaption><div class="tbl"><table><thead><tr><th>Sección</th><th class="n">Provincia</th><th class="n">Vox</th><th class="n">Votos</th></tr></thead><tbody><tr><td>Bellavista (Sevilla)</td><td class="n">Sevilla</td><td class="n">51,3 %</td><td class="n">234</td></tr><tr><td>El Ejido, secc. 01-013</td><td class="n">Almería</td><td class="n">43,7 %</td><td class="n">327</td></tr><tr><td>El Ejido, secc. 01-025</td><td class="n">Almería</td><td class="n">43,1 %</td><td class="n">377</td></tr><tr><td>El Ejido, secc. 01-043</td><td class="n">Almería</td><td class="n">42,4 %</td><td class="n">216</td></tr><tr><td>Adra, secc. 02-003</td><td class="n">Almería</td><td class="n">42,1 %</td><td class="n">165</td></tr><tr><td>Algeciras, secc. 02-021</td><td class="n">nan</td><td class="n">42,1 %</td><td class="n">322</td></tr><tr><td>Adra, secc. 05-002</td><td class="n">Almería</td><td class="n">41,4 %</td><td class="n">470</td></tr><tr><td>Tarragona, secc. 08-012</td><td class="n">Tarragona</td><td class="n">41,4 %</td><td class="n">103</td></tr><tr><td>Níjar, secc. 01-010</td><td class="n">Almería</td><td class="n">41,2 %</td><td class="n">345</td></tr><tr><td>Villaverde y Pasaconsol, secc. 01-001</td><td class="n">Cuenca</td><td class="n">40,7 %</td><td class="n">88</td></tr></tbody></table></div><p class="src">Fuente: Ministerio del Interior. Cálculo de mapaelectoral.es.</p></figure>
+<h2>Los demás partidos</h2>
+<figure><figcaption><span class="t">La mejor sección de cada partido · 29N</span><span class="s">Secciones con al menos 200 electores. Los partidos de comunidad, solo en su territorio.</span></figcaption><div class="tbl"><table><thead><tr><th>Partido</th><th class="n">Sección</th><th class="n">Provincia</th><th class="n">Voto</th></tr></thead><tbody><tr><td>Frente Amplio</td><td class="n">el Carme (València)</td><td class="n">Valencia/València</td><td class="n">40,1 %</td></tr><tr><td>Podemos</td><td class="n">Marinaleda, secc. 01-002</td><td class="n">Sevilla</td><td class="n">41,7 %</td></tr><tr><td>Se Acabó La Fiesta</td><td class="n">La Línea de la Concepción, secc. 04-003</td><td class="n">Cádiz</td><td class="n">19,7 %</td></tr><tr><td>ERC</td><td class="n">Blancafort, secc. 01-001</td><td class="n">Tarragona</td><td class="n">54,8 %</td></tr><tr><td>Junts</td><td class="n">Malla, secc. 01-001</td><td class="n">Barcelona</td><td class="n">43,4 %</td></tr><tr><td>EH Bildu</td><td class="n">Goizueta, secc. 01-001</td><td class="n">Navarra</td><td class="n">79,2 %</td></tr><tr><td>PNV</td><td class="n">Bermeo, secc. 02-006</td><td class="n">Bizkaia</td><td class="n">45,6 %</td></tr><tr><td>BNG</td><td class="n">Vilar de Santos, secc. 01-001</td><td class="n">Ourense</td><td class="n">40,5 %</td></tr><tr><td>Coalición Canaria</td><td class="n">Gáldar, secc. 01-005</td><td class="n">Las Palmas</td><td class="n">47,3 %</td></tr></tbody></table></div><p class="src">Fuente: Ministerio del Interior. Cálculo de mapaelectoral.es.</p></figure>
+<figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__ganador.json"></figure>
+<h2>Donde más y menos se votó</h2>
+<p data-tipo="dato">La participación más alta entre las secciones con al menos 200 electores se dio en Valdefuentes (Madrid), con el 94,4 %. La más baja, en Cañada Real, Villa de Vallecas (Madrid), con el 22,1 %.</p>
+<p data-tipo="contexto">Los récords de secciones pequeñas son frágiles: en una sección de 200 electores, diez votos mueven el porcentaje cinco puntos. Y en algunas secciones el censo cambia mucho de una elección a otra por obras, residencias o cuarteles. Por eso estas listas sirven para mirar, no para sacar conclusiones.</p>
+<p data-tipo="contexto">En el <a href="../../elecciones/resultados-elecciones-generales-2026/">mapa de resultados</a> se puede ver el voto de cada sección y cada municipio.</p>
+
+<div class="foot">Datos: Ministerio del Interior, voto por sección censal de las generales del 29 de noviembre de 2026 (sin voto exterior). Cálculo de mapaelectoral.es. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.</div>
+
+</main>
+
+<script>const RES = {"pp1":0.8252631578947368,"ps1":0.974900924702774,"vx1":0.5131578947368421,"c25":720.0,"c75":1279.0,"PP_max":0.8252631578947368,"PP_max_v":392.0,"PP_min":0.0038910505836575,"PSOE_max":0.974900924702774,"PSOE_max_v":738.0,"PSOE_min":0.0220440881763527,"VOX_max":0.5131578947368421,"VOX_max_v":234.0,"VOX_min":0.0019569471624266,"hi":0.944015444015444,"lo":0.2205651491365777};;["../datos-secciones-29n/dispersion.js", "../datos-secciones-29n/mapa-secciones.js"].forEach(u=>{const s=document.createElement("script");s.src=u;s.defer=true;document.head.appendChild(s)});</script>

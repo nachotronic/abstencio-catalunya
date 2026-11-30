@@ -1,0 +1,157 @@
+{
+  "pieza": "izquierda-dividida-escanos-resultado-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "PSOE. Con Adelante Andalucía, tres. Sumar sacó 3.014.755",
+      "cifra": "tres",
+      "calculo": "D[\"S2\"][\"juntos\"]-D[\"S2\"][\"antes\"]"
+    },
+    {
+      "texto": "Andalucía, tres. Sumar sacó 3.014.755 votos en 2023; el Frente",
+      "cifra": "3.014.755",
+      "calculo": "D[\"V23\"]"
+    },
+    {
+      "texto": "Frente Amplio y Podemos, 1.999.522 el 29N.",
+      "cifra": "1.999.522",
+      "calculo": "D[\"V26\"]"
+    },
+    {
+      "texto": "sus listas sacaron el 29N 13 diputados, frente a",
+      "cifra": "13",
+      "calculo": "D[\"E26\"]"
+    },
+    {
+      "texto": "13 diputados, frente a los 31 de Sumar en 2023, cuando",
+      "cifra": "31",
+      "calculo": "D[\"E23\"]"
+    },
+    {
+      "texto": "presentó por su cuenta en 40 provincias, sacó 91.671",
+      "cifra": "40",
+      "calculo": "D[\"NPOD\"]"
+    },
+    {
+      "texto": "cuenta en 40 provincias, sacó 91.671 votos y ningún escaño.",
+      "cifra": "91.671",
+      "calculo": "D[\"POD\"]"
+    },
+    {
+      "texto": "sino los votos. Sumar sacó 3.014.755 votos en 2023, el 12,3",
+      "cifra": "3.014.755",
+      "calculo": "D[\"V23\"]"
+    },
+    {
+      "texto": "3.014.755 votos en 2023, el 12,3 % del voto válido; el",
+      "cifra": "12,3",
+      "calculo": "D[\"PC23\"]"
+    },
+    {
+      "texto": "Amplio y Podemos sumaron 1.999.522 el 29N, el 7,1 %: 1.015.233",
+      "cifra": "1.999.522",
+      "calculo": "D[\"V26\"]"
+    },
+    {
+      "texto": "sumaron 1.999.522 el 29N, el 7,1 %: 1.015.233 menos,",
+      "cifra": "7,1",
+      "calculo": "D[\"PC26\"]"
+    },
+    {
+      "texto": "1.999.522 el 29N, el 7,1 %: 1.015.233 menos, con más votantes.",
+      "cifra": "1.015.233",
+      "calculo": "D[\"PERD\"]"
+    },
+    {
+      "texto": "Frente Amplio, el espacio suma 2.540.949 votos, el 9,0 %.",
+      "cifra": "2.540.949",
+      "calculo": "D[\"V26AA\"]"
+    },
+    {
+      "texto": "suma 2.540.949 votos, el 9,0 %.",
+      "cifra": "9,0",
+      "calculo": "D[\"PC26AA\"]"
+    },
+    {
+      "texto": "De las 19 provincias donde Sumar",
+      "cifra": "19",
+      "calculo": "D[\"N23\"]"
+    },
+    {
+      "texto": "Amplio se quedó sin ninguno en 13: entre ellas, las cinco",
+      "cifra": "13",
+      "calculo": "D[\"NCERO\"]"
+    },
+    {
+      "texto": "ninguno en 13: entre ellas, las cinco andaluzas donde Sumar",
+      "cifra": "cinco",
+      "calculo": "sum(1 for k in [\"Sevilla\",\"Cádiz\",\"Córdoba\",\"Granada\",\"Málaga\",\"Almería\",\"Huelva\",\"Jaén\"] if D[\"EP\"].get(k,[0,0])[0] and not D[\"EP\"][k][1])"
+    },
+    {
+      "texto": "Bizkaia. En Barcelona bajó de 5 a 3, en Valencia de",
+      "cifra": "5",
+      "calculo": "D[\"EP\"][\"Barcelona\"][0]"
+    },
+    {
+      "texto": "En Barcelona bajó de 5 a 3, en Valencia de 3 a",
+      "cifra": "3",
+      "calculo": "D[\"EP\"][\"Barcelona\"][1]"
+    },
+    {
+      "texto": "de 5 a 3, en Valencia de 3 a 2 y en Madrid de 6",
+      "cifra": "3",
+      "calculo": "D[\"EP\"][\"Barcelona\"][1]"
+    },
+    {
+      "texto": "5 a 3, en Valencia de 3 a 2 y en Madrid de 6 a 5.",
+      "cifra": "2",
+      "calculo": "D[\"EP\"][\"València/Valencia\"][1]"
+    },
+    {
+      "texto": "Valencia de 3 a 2 y en Madrid de 6 a 5.",
+      "cifra": "6",
+      "calculo": "D[\"EP\"][\"Madrid\"][0]"
+    },
+    {
+      "texto": "3 a 2 y en Madrid de 6 a 5.",
+      "cifra": "5",
+      "calculo": "D[\"EP\"][\"Madrid\"][1]"
+    },
+    {
+      "texto": "del PSOE habría pasado de 17 a 20 diputados: el de",
+      "cifra": "17",
+      "calculo": "D[\"S2\"][\"antes\"]"
+    },
+    {
+      "texto": "PSOE habría pasado de 17 a 20 diputados: el de Asturias,",
+      "cifra": "20",
+      "calculo": "D[\"S2\"][\"juntos\"]"
+    },
+    {
+      "texto": "Vox y UPN se quedarían con 184 escaños en lugar de",
+      "cifra": "184",
+      "calculo": "D[\"S2\"][\"der1\"]"
+    },
+    {
+      "texto": "con 184 escaños en lugar de 186, por encima de los 176",
+      "cifra": "186",
+      "calculo": "D[\"S2\"][\"der0\"]"
+    },
+    {
+      "texto": "Sumar tenía diputados en 19 provincias; el Frente",
+      "cifra": "19",
+      "calculo": "D[\"N23\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "de 186, por encima de los 176 de la mayoría absoluta.",
+      "cifra": "176",
+      "motivo": "mayoría absoluta del Congreso"
+    }
+  ],
+  "permitir_espana": []
+}

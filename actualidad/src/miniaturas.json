@@ -524,6 +524,42 @@
   "figura": 0
  },
  {
+  "slug": "abstencion-barrios-29n",
+  "figura": 0
+ },
+ {
+  "slug": "edad-voto-secciones-29n",
+  "figura": 0
+ },
+ {
+  "slug": "estudios-ocupacion-voto-29n",
+  "figura": 0
+ },
+ {
+  "slug": "inmigracion-voto-secciones-29n",
+  "figura": 0
+ },
+ {
+  "slug": "izquierda-psoe-secciones-29n",
+  "figura": 0
+ },
+ {
+  "slug": "records-secciones-29n",
+  "figura": 0
+ },
+ {
+  "slug": "renta-voto-secciones-29n",
+  "figura": 0
+ },
+ {
+  "slug": "vox-cambio-secciones-29n",
+  "figura": 0
+ },
+ {
+  "slug": "vuelcos-secciones-29n",
+  "figura": 0
+ },
+ {
   "slug": "psoe-cinco-barrios-ceuta",
   "figura": 0
  },
@@ -1020,6 +1056,18 @@
   "figura": 0
  },
  {
+  "slug": "real-madrid-alaves-chamartin-vitoria-29n",
+  "figura": 0
+ },
+ {
+  "slug": "vispera-29n-la-semana-en-el-mapa",
+  "figura": 0
+ },
+ {
+  "slug": "partidos-29n-valencia-coruna-vigo-donostia",
+  "figura": 0
+ },
+ {
   "slug": "getafe-atletico-sur-madrid-29n",
   "figura": 0
  },
@@ -1049,6 +1097,146 @@
  },
  {
   "slug": "verificacion-debate-a-cuatro-datos-29n",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-andalucia",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-aragon",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-asturias",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-baleares",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-canarias",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-cantabria",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-castilla-y-leon",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-castilla-la-mancha",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-cataluna",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-comunitat-valenciana",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-extremadura",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-galicia",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-madrid",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-murcia",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-navarra",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-pais-vasco",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-la-rioja",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-elecciones-generales-2026-ceuta-y-melilla",
+  "figura": 0
+ },
+ {
+  "slug": "mesas-constituidas-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "sondeos-pie-de-urna-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "ultimo-escano-provincia-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "acierto-encuestas-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "participacion-final-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "cambios-ganador-municipios-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "vuelcos-municipios-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "records-municipios-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "escanos-votos-sin-escano-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "adelante-andalucia-diputados-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "izquierda-dividida-escanos-resultado-elecciones-generales-29n",
+  "figura": 1
+ },
+ {
+  "slug": "pueblos-que-siempre-aciertan-resultado-29n",
+  "figura": 0
+ },
+ {
+  "slug": "dana-pueblos-voto-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "urda-adamuz-trenes-voto-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "ccaa-gobierno-pp-vox-voto-elecciones-generales-29n",
+  "figura": 0
+ },
+ {
+  "slug": "mayorias-congreso-senado-elecciones-generales-29n",
   "figura": 0
  }
 ]

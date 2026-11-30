@@ -1,0 +1,81 @@
+<title>Inmigración y voto por sección censal en el 29N</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+/* Layout: una columna de lectura de ~65ch; los gráficos se abren algo más anchos */
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8;
+  --comuns:#a2275f; --muni:#1b8fa8; --other:#d9d4d6; --tipbg:#1d1a1c; --tipfg:#fbfaf8;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+ul{padding-left:1.2rem;margin:0 0 1rem} li{margin-bottom:.35rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{position:relative;margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.maps h3{font-family:var(--ui);font-size:1rem;margin:0 0 .3rem;font-weight:600}
+.maps h3 b{color:var(--comuns)}
+.tip{position:absolute;pointer-events:none;background:var(--tipbg);color:var(--tipfg);font-family:var(--ui);font-size:.9rem;line-height:1.3;padding:.35rem .55rem;border-radius:4px;white-space:nowrap;z-index:5;transform:translate(-50%,-115%)}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--comuns)} a:focus-visible,summary:focus-visible{outline:2px solid var(--comuns);outline-offset:2px}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}.maps{gap:8px}}
+</style>
+
+<style>blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}.disp{--ink:var(--fg);--line:var(--grid);--surface:var(--bg);--sans:var(--ui);--mono:var(--ui)}.disp .d-tit{font-size:1.1rem}.caja{border-left:3px solid var(--rule);background:color-mix(in srgb,var(--fg) 4%,transparent);padding:.8em 1em;margin:1.4em 0;border-radius:0 4px 4px 0}.caja p{margin:0}</style>
+
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>En el 10 % del censo que vive en los barrios con más extranjeros, la participación fue del 73,3 %, y en el 10 % con menos, del 80,6 %: así votan los barrios según la inmigración</h1>
+<p class="dek">El PP es el partido que más cambia entre unos y otros barrios (−7,9 puntos). El origen importa: no votan igual las secciones con muchos nacidos en América Latina que las que tienen muchos nacidos en África o en el resto de Europa.</p>
+<div class="byline">Nacho G. del Álamo · 30 de noviembre de 2026</div>
+<div style="margin-top:1.4rem"></div>
+<p data-tipo="dato">En unas generales solo votan los españoles: los extranjeros residentes no tienen derecho a voto. Pero el barrio donde viven sí vota, y lo hace de forma distinta según cuánta inmigración tiene. En la décima parte del censo que vive en las secciones con más población extranjera (más del 24,4 % de los residentes), el PP sacó el 28,3 %, el PSOE el 32,1 %, Vox el 17,3 % y Frente Amplio y Podemos el 9,5 %. En la décima parte con menos (por debajo del 2,6 %), el PP sacó el 36,2 %, el PSOE el 30,5 %, Vox el 16,0 % y Frente Amplio y Podemos el 3,5 %.</p>
+<figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__VOX__Barcelona.json"></figure>
+<figure><figcaption><span class="t">Voto en el 29N por población extranjera de la sección</span><span class="s">Secciones ordenadas por el porcentaje de residentes extranjeros, en diez grupos con el mismo censo. % sobre voto válido.</span></figcaption><div class="tbl"><table><thead><tr><th>Grupo</th><th class="n">Extranjeros</th><th class="n">PP</th><th class="n">PSOE</th><th class="n">Vox</th><th class="n">Frente Amplio y Podemos</th><th class="n">Participación</th></tr></thead><tbody><tr><td>1 (menos)</td><td class="n">0,0 %–2,6 %</td><td class="n">36,2 %</td><td class="n">30,5 %</td><td class="n">16,0 %</td><td class="n">3,5 %</td><td class="n">80,6 %</td></tr><tr><td>2</td><td class="n">2,6 %–4,0 %</td><td class="n">35,8 %</td><td class="n">28,7 %</td><td class="n">15,8 %</td><td class="n">4,9 %</td><td class="n">81,3 %</td></tr><tr><td>3</td><td class="n">4,0 %–5,6 %</td><td class="n">35,3 %</td><td class="n">27,8 %</td><td class="n">15,7 %</td><td class="n">5,6 %</td><td class="n">81,5 %</td></tr><tr><td>4</td><td class="n">5,6 %–7,3 %</td><td class="n">34,4 %</td><td class="n">27,4 %</td><td class="n">15,7 %</td><td class="n">6,4 %</td><td class="n">81,3 %</td></tr><tr><td>5</td><td class="n">7,3 %–9,2 %</td><td class="n">33,6 %</td><td class="n">27,4 %</td><td class="n">15,6 %</td><td class="n">7,1 %</td><td class="n">81,0 %</td></tr><tr><td>6</td><td class="n">9,2 %–11,4 %</td><td class="n">32,4 %</td><td class="n">28,0 %</td><td class="n">15,8 %</td><td class="n">7,6 %</td><td class="n">80,4 %</td></tr><tr><td>7</td><td class="n">11,4 %–14,3 %</td><td class="n">31,5 %</td><td class="n">28,9 %</td><td class="n">15,8 %</td><td class="n">8,0 %</td><td class="n">79,6 %</td></tr><tr><td>8</td><td class="n">14,3 %–18,1 %</td><td class="n">31,0 %</td><td class="n">29,1 %</td><td class="n">16,4 %</td><td class="n">8,9 %</td><td class="n">78,6 %</td></tr><tr><td>9</td><td class="n">18,1 %–24,4 %</td><td class="n">29,9 %</td><td class="n">30,0 %</td><td class="n">16,4 %</td><td class="n">9,6 %</td><td class="n">77,1 %</td></tr><tr><td>10 (más)</td><td class="n">24,4 %–88,0 %</td><td class="n">28,3 %</td><td class="n">32,1 %</td><td class="n">17,3 %</td><td class="n">9,5 %</td><td class="n">73,3 %</td></tr></tbody></table></div><p class="src">Fuente: Ministerio del Interior (sin voto exterior) e INE (población extranjera por sección). Cálculo de mapaelectoral.es.</p></figure>
+<figure class="disp" data-src="../datos-secciones-29n/inmigracion-voto-secciones__VOX__extranjeros.json"></figure>
+<h2>Votan menos</h2>
+<p data-tipo="dato">No solo cambia a quién se vota, también cuánto. La participación cae 7,3 puntos entre los barrios con menos y con más extranjeros. La correlación dentro de cada provincia entre población extranjera y participación es de −0,49. Y no es solo cosa de la renta: entre secciones, la correlación entre población extranjera y renta es de apenas −0,15.</p>
+<h2>El origen importa</h2>
+<p data-tipo="dato">El INE publica el país de nacimiento de los vecinos de cada sección. Las cuatro grandes procedencias en que los agrupa no se asocian igual con el voto: con los nacidos en África, la correlación dentro de cada provincia es de 0,17 con el voto a Vox, −0,20 con el PP y 0,27 con el PSOE; con los nacidos en América Latina, −0,15, −0,14 y 0,28; con los nacidos en otro país de Europa, 0,05, 0,05 y −0,06; con los nacidos en Asia, −0,10, 0,01 y 0,14.</p>
+<figure><figcaption><span class="t">Voto en el 20 % del censo con más vecinos de cada origen</span><span class="s">Comparado con el 20 % con menos · 29N</span></figcaption><div class="tbl"><table><thead><tr><th>Nacidos en</th><th class="n">Grupo</th><th class="n">PP</th><th class="n">PSOE</th><th class="n">Vox</th><th class="n">Frente Amplio y Podemos</th><th class="n">Participación</th></tr></thead><tbody><tr><td>África</td><td class="n">Con menos</td><td class="n">38,5 %</td><td class="n">27,6 %</td><td class="n">15,2 %</td><td class="n">5,7 %</td><td class="n">82,1 %</td></tr><tr><td>África</td><td class="n">Con más</td><td class="n">27,7 %</td><td class="n">32,1 %</td><td class="n">17,9 %</td><td class="n">6,1 %</td><td class="n">75,3 %</td></tr><tr><td>América Latina</td><td class="n">Con menos</td><td class="n">34,9 %</td><td class="n">30,6 %</td><td class="n">17,4 %</td><td class="n">3,6 %</td><td class="n">80,0 %</td></tr><tr><td>América Latina</td><td class="n">Con más</td><td class="n">30,3 %</td><td class="n">31,1 %</td><td class="n">14,4 %</td><td class="n">10,7 %</td><td class="n">76,5 %</td></tr><tr><td>Resto de Europa</td><td class="n">Con menos</td><td class="n">32,3 %</td><td class="n">31,0 %</td><td class="n">15,6 %</td><td class="n">4,0 %</td><td class="n">79,6 %</td></tr><tr><td>Resto de Europa</td><td class="n">Con más</td><td class="n">32,4 %</td><td class="n">27,4 %</td><td class="n">18,0 %</td><td class="n">9,0 %</td><td class="n">77,5 %</td></tr><tr><td>Asia</td><td class="n">Con menos</td><td class="n">34,3 %</td><td class="n">31,5 %</td><td class="n">17,1 %</td><td class="n">4,1 %</td><td class="n">79,0 %</td></tr><tr><td>Asia</td><td class="n">Con más</td><td class="n">29,8 %</td><td class="n">28,9 %</td><td class="n">14,0 %</td><td class="n">10,3 %</td><td class="n">77,9 %</td></tr></tbody></table></div><p class="src">Grupos con el mismo censo. Fuente: Interior e INE (población por país de nacimiento y sección). Cálculo de mapaelectoral.es.</p></figure>
+<figure class="disp" data-src="../datos-secciones-29n/inmigracion-voto-secciones__VOX__nac_africa.json"></figure>
+<h2>La hipótesis del contacto</h2>
+<p data-tipo="contexto">Los politólogos discuten desde hace años si la inmigración empuja el voto a la derecha radical o si es al revés. Héctor Meleiro lo planteaba en <a href="https://www.eldiario.es/piedrasdepapel/Vox-derecha-populista-escision-PP_6_850474947.html">Piedras de Papel</a> tras las andaluzas de 2018: «los datos sugieren que Vox se le ha votado más en los municipios donde hay más migrantes». Y recordaba la hipótesis contraria, la del contacto, «que plantea que el contacto intergrupos tiende a disminuir los prejuicios del grupo mayoritario hacia el minoritario.»</p>
+<blockquote class="cita"><p>We should be careful not to conclude that contact with immigrants makes people more xenophobic</p><footer>Dimiter Toshkov (Universidad de Leiden), en el <a href="https://blogs.lse.ac.uk/europpblog/2018/12/07/does-immigration-explain-the-comeback-of-the-radical-right-in-spain">blog EUROPP de la LSE</a>: «hay que tener cuidado de no concluir que el contacto con inmigrantes hace a la gente más xenófoba» (traducción propia)</footer></blockquote>
+<p data-tipo="contexto">Sebastian Rinken, del IESA-CSIC, añadía en el <a href="https://www.cidob.org/publicaciones/actitudes-ante-inmigracion-comportamiento-electoral-espana">Anuario CIDOB de la Inmigración 2019</a>, sobre los votantes de Vox preocupados por la inmigración: «sin embargo, no queda claro en qué medida estas posturas pudieron ser determinantes para decantar su voto.»</p>
+<h2>Qué cambió desde el 23J</h2>
+<p data-tipo="dato">En las secciones comparables, Vox pasó en el grupo con más extranjeros del 13,2 % al 16,6 %, y en el de menos, del 12,1 % al 15,9 %. El PSOE, del 33,9 % al 32,4 % y del 34,4 % al 30,7 %. El PP, del 29,2 % al 28,1 % y del 36,7 % al 36,0 %.</p>
+<figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__VOX.json"></figure>
+<h2>Lo que no dicen los datos</h2>
+<p data-tipo="contexto">Estos datos no dicen cómo votan los inmigrantes con nacionalidad española ni cómo votan los españoles que viven a su lado: comparan barrios. Y la inmigración va unida a otras cosas, como la renta, la edad o el tamaño de la ciudad, que también se asocian con el voto. Con datos de 2023 contamos <a href="../quien-vota-barrios-renta-edad-inmigracion/">quién vota en España según la renta, la edad y la inmigración</a>.</p>
+
+<div class="foot">Datos: Ministerio del Interior, voto por sección censal de las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 (sin voto exterior); INE, población extranjera y por país de nacimiento en cada sección. Cálculo de mapaelectoral.es. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.</div>
+
+</main>
+
+<script>const RES = {"ext_PP_1":0.35999200752565724,"ext_PSOE_1":0.29583807812820495,"ext_VOX_1":0.15910098809616433,"ext_FA_PODEMOS_1":0.041802585883734256,"ext_SALF_1":0.01674087407962768,"ext_PP_5":0.29139838093964465,"ext_PSOE_5":0.3102508829304172,"ext_VOX_5":0.16862508282221642,"ext_FA_PODEMOS_5":0.09511086779446717,"ext_SALF_5":0.017819503796144893,"ext_PP_dif":-0.06859362658601259,"ext_part_1":0.8097479186053436,"ext_part_5":0.7520800198318676,"pa_10":0.7333248859532986,"pa_1":0.806076476691207,"mx_dif":-0.079239521605452,"ex10_min":0.244,"pp_10":0.2830065553000688,"ps_10":0.32095529882210305,"vx_10":0.17298652240279447,"fa_10":0.09458745555712259,"ex1_max":0.026,"pp_1":0.3622460769055208,"ps_1":0.30454240696092866,"vx_1":0.15972474526814834,"fa_1":0.034656045344438134,"pa_dif":0.07275159073790838,"r_pa":-0.4852029966642285,"r_er":-0.1463316328233736,"vx_nac_africa":0.1741964048128104,"pp_nac_africa":-0.2013282974180407,"ps_nac_africa":0.2749230455649477,"vx_nac_latam":-0.1497282708121287,"pp_nac_latam":-0.137697122278064,"ps_nac_latam":0.281467673611906,"vx_nac_europa":0.0480596956355183,"pp_nac_europa":0.0543545844053024,"ps_nac_europa":-0.0624872206763042,"vx_nac_asia":-0.0977398412862097,"pp_nac_asia":0.0087757416369379,"ps_nac_asia":0.1440704818328486,"vx0_10":0.13249819197518087,"vx1_10":0.16649070274478278,"vx0_1":0.12140387174812965,"vx1_1":0.15877743157087387,"ps0_10":0.3389127932368121,"ps1_10":0.32410193348121913,"ps0_1":0.34370261973148314,"ps1_1":0.3070674910727047,"pp0_10":0.29178729315902086,"pp1_10":0.281216983610198,"pp0_1":0.3674150909680033,"pp1_1":0.35971038371731096};;["../datos-secciones-29n/dispersion.js", "../datos-secciones-29n/mapa-secciones.js"].forEach(u=>{const s=document.createElement("script");s.src=u;s.defer=true;document.head.appendChild(s)});</script>

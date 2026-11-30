@@ -1,0 +1,79 @@
+<title>La izquierda del PSOE por sección censal en el 29N</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+/* Layout: una columna de lectura de ~65ch; los gráficos se abren algo más anchos */
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8;
+  --comuns:#a2275f; --muni:#1b8fa8; --other:#d9d4d6; --tipbg:#1d1a1c; --tipfg:#fbfaf8;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e;
+  --comuns:#d0679a; --muni:#2a9ab4; --other:#3e393f; --tipbg:#f1edef; --tipfg:#18161a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+ul{padding-left:1.2rem;margin:0 0 1rem} li{margin-bottom:.35rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{position:relative;margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.maps h3{font-family:var(--ui);font-size:1rem;margin:0 0 .3rem;font-weight:600}
+.maps h3 b{color:var(--comuns)}
+.tip{position:absolute;pointer-events:none;background:var(--tipbg);color:var(--tipfg);font-family:var(--ui);font-size:.9rem;line-height:1.3;padding:.35rem .55rem;border-radius:4px;white-space:nowrap;z-index:5;transform:translate(-50%,-115%)}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--comuns)} a:focus-visible,summary:focus-visible{outline:2px solid var(--comuns);outline-offset:2px}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}.maps{gap:8px}}
+</style>
+
+<style>blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}.disp{--ink:var(--fg);--line:var(--grid);--surface:var(--bg);--sans:var(--ui);--mono:var(--ui)}.disp .d-tit{font-size:1.1rem}.caja{border-left:3px solid var(--rule);background:color-mix(in srgb,var(--fg) 4%,transparent);padding:.8em 1em;margin:1.4em 0;border-radius:0 4px 4px 0}.caja p{margin:0}</style>
+
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>Frente Amplio y Podemos sacaron el 7,1 % donde Sumar había sacado el 12,4 %: la izquierda del PSOE baja en 29.974 de 31.823 secciones</h1>
+<p class="dek">Dónde perdió más votos el espacio a la izquierda del PSOE desde el 23J, sección a sección: por renta, estudios, tamaño del municipio y provincia.</p>
+<div class="byline">Nacho G. del Álamo · 30 de noviembre de 2026</div>
+<div style="margin-top:1.4rem"></div>
+<p data-tipo="dato">En 2023 la izquierda del PSOE fue unida en Sumar. El 29N se presentó por separado: Frente Amplio, con sus socios territoriales, y Podemos. En las 31.823 secciones que se pueden comparar con el 23J, Frente Amplio y Podemos sumaron el 7,1 % del voto válido, frente al 12,4 % de Sumar. Subieron en 1.846 secciones y bajaron en 29.974.</p>
+<figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__d_FA_PODEMOS.json"></figure>
+<p data-tipo="dato">Por separado, Frente Amplio sacó el 6,7 % en el conjunto de las secciones y Podemos, el 0,3 %. Podemos superó a Frente Amplio en 450 de las 36.027 secciones.</p>
+<blockquote class="cita"><p>Nos ha faltado tiempo para hacer más campaña y más en positivo</p><footer>Ada Colau, candidata de Frente Amplio, en la noche electoral, según <a href="https://www.eldiario.es/politica/frente-amplio-aliados-pierden-mitad-diputados-sumar_1_13703390.html">elDiario.es</a></footer></blockquote>
+<p data-tipo="contexto">Irene Montero anunció que deja la política institucional: «Obviamente cumpliré con el mandato de las urnas, abandonaré la política institucional, seguiré militando por todas las causas», según <a href="https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/30/2760425/irene-montero-abandona-politica-institucional-escano-europa.html">Europa Press</a>. Y Gabriel Rufián, de ERC, resumió así la noche de la izquierda estatal: «Y lo he dicho siempre: el problema son las izquierdas españolas, no es opinable», según <a href="https://www.eldiario.es/catalunya/fiesta-erc-pesar-buenos-resultados-rufian-problema-son-izquierdas-espanolas-no-opinable_1_13703488.html">elDiario.es</a>.</p>
+<h2>Dónde cayó más</h2>
+<p data-tipo="dato">Las provincias donde más bajó fueron Pontevedra (−10,8 puntos), Cádiz (−10,7 puntos), Sevilla (−10,5 puntos), A Coruña (−10,3 puntos) y Córdoba (−10,0 puntos).</p>
+<figure><figcaption><span class="t">Frente Amplio y Podemos frente a Sumar, por provincia</span><span class="s">Voto en las secciones comparables. Las doce provincias donde más cambió, con al menos 100 secciones comparables.</span></figcaption><div class="tbl"><table><thead><tr><th>Provincia</th><th class="n">Sumar 23J</th><th class="n">Frente Amplio y Podemos 29N</th><th class="n">Cambio</th></tr></thead><tbody><tr><td>Pontevedra</td><td class="n">13,2 %</td><td class="n">2,4 %</td><td class="n">−10,8</td></tr><tr><td>Cádiz</td><td class="n">12,8 %</td><td class="n">2,2 %</td><td class="n">−10,7</td></tr><tr><td>Sevilla</td><td class="n">14,0 %</td><td class="n">3,4 %</td><td class="n">−10,5</td></tr><tr><td>A Coruña</td><td class="n">12,2 %</td><td class="n">1,9 %</td><td class="n">−10,3</td></tr><tr><td>Córdoba</td><td class="n">13,7 %</td><td class="n">3,7 %</td><td class="n">−10,0</td></tr><tr><td>Araba/Álava</td><td class="n">12,6 %</td><td class="n">2,8 %</td><td class="n">−9,8</td></tr><tr><td>Málaga</td><td class="n">12,2 %</td><td class="n">3,1 %</td><td class="n">−9,1</td></tr><tr><td>Granada</td><td class="n">11,6 %</td><td class="n">2,6 %</td><td class="n">−9,0</td></tr><tr><td>Navarra</td><td class="n">12,7 %</td><td class="n">3,8 %</td><td class="n">−8,9</td></tr><tr><td>Huelva</td><td class="n">10,3 %</td><td class="n">2,0 %</td><td class="n">−8,3</td></tr><tr><td>Gipuzkoa</td><td class="n">10,6 %</td><td class="n">2,5 %</td><td class="n">−8,1</td></tr><tr><td>Bizkaia</td><td class="n">10,9 %</td><td class="n">3,0 %</td><td class="n">−7,9</td></tr></tbody></table></div><p class="src">Fuente: Ministerio del Interior, voto por sección sin voto exterior. Cálculo de mapaelectoral.es.</p></figure>
+<h2>Por renta y estudios</h2>
+<p data-tipo="dato">En el 20 % del censo con menos renta, pasó del 10,9 % al 4,9 %; en el 20 % con más, del 12,3 % al 8,4 %. Con los estudios: del 9,9 % al 4,7 % donde menos universitarios hay y del 12,8 % al 8,6 % donde más. Por tamaño de municipio: del 9,9 % al 5,0 % en los más pequeños y del 15,4 % al 11,8 % en las grandes ciudades.</p>
+<figure><figcaption><span class="t">Con qué se asocia el voto a Frente Amplio y Podemos, sección a sección</span><span class="s">Las ocho características con mayor correlación dentro de la provincia, y el voto en el 20 % del censo con menos y con más de cada una · 29N</span></figcaption><div class="tbl"><table><thead><tr><th>Característica de la sección</th><th class="n">r</th><th class="n">Voto con menos</th><th class="n">Voto con más</th></tr></thead><tbody><tr><td>Tamaño medio del hogar</td><td class="n">−0,25</td><td class="n">6,3 %</td><td class="n">7,1 %</td></tr><tr><td>Hogares unipersonales</td><td class="n">0,19</td><td class="n">7,3 %</td><td class="n">6,6 %</td></tr><tr><td>Tamaño del municipio (habitantes, escala log)</td><td class="n">0,18</td><td class="n">4,9 %</td><td class="n">11,8 %</td></tr><tr><td>Renta neta media por unidad de consumo</td><td class="n">−0,16</td><td class="n">4,9 %</td><td class="n">8,4 %</td></tr><tr><td>Renta de otros ingresos (capital, alquileres, autónomos)</td><td class="n">−0,16</td><td class="n">7,4 %</td><td class="n">6,4 %</td></tr><tr><td>Población menor de 18 años</td><td class="n">−0,16</td><td class="n">7,7 %</td><td class="n">6,4 %</td></tr><tr><td>Nacidos en América Latina</td><td class="n">0,15</td><td class="n">3,7 %</td><td class="n">10,9 %</td></tr><tr><td>Renta que viene de salarios</td><td class="n">0,13</td><td class="n">4,5 %</td><td class="n">9,1 %</td></tr></tbody></table></div><p class="src">r: correlación ponderada por censo entre secciones de la misma provincia. Fuente: Interior, INE. Cálculo de mapaelectoral.es.</p></figure>
+<p data-tipo="dato">El cambio desde el 23J se asocia sobre todo con el peso de las rentas del capital y de los autónomos (0,30) y el peso de los salarios en la renta (−0,28).</p>
+<figure class="disp" data-src="../datos-secciones-29n/izquierda-psoe-secciones__SUMAR__est_superior.json"></figure>
+<figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__SUMAR.json"></figure>
+<h2>Lo que no dicen los datos</h2>
+<p data-tipo="contexto">Sumar en 2023 y Frente Amplio y Podemos el 29N no son exactamente el mismo espacio: cambian los socios en cada comunidad y no todos los votantes de una lista pasan a la otra. Son datos por sección, no por persona. Solo se comparan secciones con el mismo código y un censo que cambió menos del 15 %, con al menos 200 electores.</p>
+<p data-tipo="contexto">Con datos de las generales desde 2015 contamos <a href="../izquierda-del-psoe-secciones/">la evolución del voto a la izquierda del PSOE sección a sección</a> y <a href="../psoe-barrios-de-alquiler/">cómo el PSOE le ganó los barrios de alquiler</a>.</p>
+
+<div class="foot">Datos: Ministerio del Interior, voto por sección censal de las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 (sin voto exterior); INE, Atlas de Distribución de Renta y Censo anual. Cálculo de mapaelectoral.es. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.</div>
+
+</main>
+
+<script>const RES = {"f1":0.07089045035764505,"f0":0.1236172421199098,"n_dir":29974.0,"n_k":31823.0,"sube":1846.0,"baja":29974.0,"fa":0.06746480692695236,"po":0.0032361169852255455,"po_gana":450.0,"n_sec":36027.0,"pv_Pontevedra":-0.10839555298006717,"pv_Cádiz":-0.10667135861651245,"pv_Sevilla":-0.10546047875021058,"pv_A Coruña":-0.10314522387822661,"pv_Córdoba":-0.0999637310941414,"r0_1":0.10917086445749777,"r1_1":0.04859342642143897,"r0_5":0.12284308516781779,"r1_5":0.0838568310244896,"e0_1":0.09942841439310574,"e1_1":0.04653432841728886,"e0_5":0.1283128336836619,"e1_5":0.08641818832241921,"m0_1":0.09945753943383649,"m1_1":0.05002479777154516,"m0_5":0.15378827258786557,"m1_5":0.11781758783093241,"rkd0":0.3024068325764334,"rkd1":-0.277908572738037};;["../datos-secciones-29n/dispersion.js", "../datos-secciones-29n/mapa-secciones.js"].forEach(u=>{const s=document.createElement("script");s.src=u;s.defer=true;document.head.appendChild(s)});</script>

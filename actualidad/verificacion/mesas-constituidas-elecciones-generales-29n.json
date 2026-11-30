@@ -1,0 +1,122 @@
+{
+  "pieza": "mesas-constituidas-elecciones-generales-29n",
+  "cifras": [
+    {
+      "texto": "del 29N: constituidas las 61.033, 719 más que",
+      "cifra": "61.033",
+      "calculo": "D['TOTAL']"
+    },
+    {
+      "texto": "constituidas las 61.033, 719 más que en 2023",
+      "cifra": "719",
+      "calculo": "D['MAS']"
+    },
+    {
+      "texto": "constituidas todas las mesas menos 2, según el Ministerio",
+      "cifra": "2",
+      "calculo": "D['FALTAN']"
+    },
+    {
+      "texto": "domingo estaban constituidas 61.031 de las 61.033 mesas",
+      "cifra": "61.031",
+      "calculo": "D['CONST']"
+    },
+    {
+      "texto": "constituidas 61.031 de las 61.033 mesas electorales del",
+      "cifra": "61.033",
+      "calculo": "D['TOTAL']"
+    },
+    {
+      "texto": "electorales del Congreso, el 99,997 %, según el avance del",
+      "cifra": "99,997",
+      "calculo": "D['PCT']"
+    },
+    {
+      "texto": "Ministerio del Interior. Faltaban 2, y ninguna estaba suspendida.",
+      "cifra": "2",
+      "calculo": "D['FALTAN']"
+    },
+    {
+      "texto": "mesas constituidas reúnen a 35.952.281 de los 35.953.542 electores",
+      "cifra": "35.952.281",
+      "calculo": "D['CENSO_C']"
+    },
+    {
+      "texto": "reúnen a 35.952.281 de los 35.953.542 electores que",
+      "cifra": "35.953.542",
+      "calculo": "D['CENSO']"
+    },
+    {
+      "texto": "lectura que guardamos, faltaban 81.",
+      "cifra": "81",
+      "calculo": "D['FALTAN0']"
+    },
+    {
+      "texto": "generales de julio de 2023 hubo 60.314 mesas para el Congreso,",
+      "cifra": "60.314",
+      "calculo": "D['MESAS23']"
+    },
+    {
+      "texto": "Interior: este domingo hay 719 más. El censo de las mesas",
+      "cifra": "719",
+      "calculo": "D['MAS']"
+    },
+    {
+      "texto": "también ha crecido: sumaba 35.140.881 electores en 2023",
+      "cifra": "35.140.881",
+      "calculo": "D['CENSO23']"
+    },
+    {
+      "texto": "por municipio, y 35.953.542 este domingo, según",
+      "cifra": "35.953.542",
+      "calculo": "D['CENSO']"
+    },
+    {
+      "texto": "Cada mesa tiene de media 589 electores, frente a",
+      "cifra": "589",
+      "calculo": "D['EPM26']"
+    },
+    {
+      "texto": "media 589 electores, frente a 583 en 2023.",
+      "cifra": "583",
+      "calculo": "D['EPM23']"
+    },
+    {
+      "texto": "avance de Interior, de las 61.033 de toda España",
+      "cifra": "61.033",
+      "calculo": "D['TOTAL']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "A las 10.50, el avance de Interior ya daba constituidas las 61.033 mesas",
+      "cifra": "61.033",
+      "fuente": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+      "nota": "avances.mesas del Worker (Interior): total 61033, constituidas 61033, suspendidas 0, comprobado en vivo a las 10.50 y a las 11.19"
+    },
+    {
+      "texto": "A las 10.50, el avance de Interior ya daba constituidas",
+      "cifra": "10.50",
+      "fuente": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+      "nota": "hora de la comprobación del editor"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "los pasos en su artículo 80. El presidente, los",
+      "cifra": "80",
+      "motivo": "Número del artículo de la LOREG."
+    },
+    {
+      "texto": "suplentes se reúnen a las ocho de la mañana; si falta",
+      "cifra": "ocho",
+      "motivo": "Hora legal de reunión de la mesa, artículo 80.1 de la LOREG (cita)."
+    },
+    {
+      "texto": "por constituir, de 9.55 a 10.22Mesas electorales",
+      "cifra": "10",
+      "motivo": "Hora de la última lectura (10.22)."
+    }
+  ],
+  "permitir_espana": []
+}

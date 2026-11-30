@@ -1,0 +1,144 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-canarias",
+  "cifras": [
+    {
+      "texto": "las 18.00 había votado el 57,6 % de los electores residentes",
+      "cifra": "57,6",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 12,2 puntos más que a la",
+      "cifra": "12,2",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (45,4 %). En el conjunto de",
+      "cifra": "45,4",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 35,4 % de los electores residentes",
+      "cifra": "35,4",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 6,5 puntos más que a la",
+      "cifra": "6,5",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (28,9 %). En el conjunto de",
+      "cifra": "28,9",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
+    },
+    {
+      "texto": "de Santa Cruz de Tenerife (57,7 %) y la más baja, la",
+      "cifra": "57,7",
+      "calculo": "D[\"PROV18\"][\"Santa Cruz de Tenerife\"][\"q26\"]"
+    },
+    {
+      "texto": "más baja, la de Las Palmas (57,5 %). Frente a las 18.00",
+      "cifra": "57,5",
+      "calculo": "D[\"PROV18\"][\"Las Palmas\"][\"q26\"]"
+    },
+    {
+      "texto": "las 18.00 de 2023, sube en 2 de 2: Las Palmas, +12,5",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "18.00 de 2023, sube en 2 de 2: Las Palmas, +12,5 puntos;",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "sube en 2 de 2: Las Palmas, +12,5 puntos; Santa Cruz de",
+      "cifra": "12,5",
+      "calculo": "D[\"PROV18\"][\"Las Palmas\"][\"dq\"]"
+    },
+    {
+      "texto": "Santa Cruz de Tenerife, +11,9 puntos.",
+      "cifra": "11,9",
+      "calculo": "D[\"PROV18\"][\"Santa Cruz de Tenerife\"][\"dq\"]"
+    },
+    {
+      "texto": "14.00 sube frente a 2023 en 2 de 2. Donde más sube",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
+    },
+    {
+      "texto": "sube frente a 2023 en 2 de 2. Donde más sube es en",
+      "cifra": "2",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
+    },
+    {
+      "texto": "más sube es en Las Palmas (+6,7 puntos), y donde menos",
+      "cifra": "6,7",
+      "calculo": "D[\"PROV\"][\"Las Palmas\"][\"d\"]"
+    },
+    {
+      "texto": "Santa Cruz de Tenerife (+6,2).",
+      "cifra": "6,2",
+      "calculo": "D[\"PROV\"][\"Santa Cruz de Tenerife\"][\"d\"]"
+    },
+    {
+      "texto": "Entre los 20 municipios con más de",
+      "cifra": "20",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "las 14.00 es en Arucas (+8,0 puntos), y donde menos",
+      "cifra": "8,0",
+      "calculo": "D[\"MUN20\"][\"Arucas\"][\"d\"]"
+    },
+    {
+      "texto": "menos sube, en Ingenio (+4,6).",
+      "cifra": "4,6",
+      "calculo": "D[\"MUN20\"][\"Ingenio\"][\"d\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "20 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "20 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,199 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-comunitat-valenciana",
+  "cifras": [
+    {
+      "texto": "las 18.00 había votado el 71,2 % de los electores residentes",
+      "cifra": "71,2",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 13,2 puntos más que a la",
+      "cifra": "13,2",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (57,9 %). En el conjunto de",
+      "cifra": "57,9",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 50,9 % de los electores residentes",
+      "cifra": "50,9",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 4,7 puntos más que a la",
+      "cifra": "4,7",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (46,2 %). En el conjunto de",
+      "cifra": "46,2",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
+    },
+    {
+      "texto": "más alta es la de Valencia (72,2 %) y la más baja, la",
+      "cifra": "72,2",
+      "calculo": "D[\"PROV18\"][\"Valencia\"][\"q26\"]"
+    },
+    {
+      "texto": "más baja, la de Alicante (69,5 %). Frente a las 18.00",
+      "cifra": "69,5",
+      "calculo": "D[\"PROV18\"][\"Alicante\"][\"q26\"]"
+    },
+    {
+      "texto": "las 18.00 de 2023, sube en 3 de 3: Valencia, +13,7",
+      "cifra": "3",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "18.00 de 2023, sube en 3 de 3: Valencia, +13,7 puntos;",
+      "cifra": "3",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "sube en 3 de 3: Valencia, +13,7 puntos; Alicante, +12,7",
+      "cifra": "13,7",
+      "calculo": "D[\"PROV18\"][\"Valencia\"][\"dq\"]"
+    },
+    {
+      "texto": "+13,7 puntos; Alicante, +12,7 puntos; Castellón, +12,6",
+      "cifra": "12,7",
+      "calculo": "D[\"PROV18\"][\"Alicante\"][\"dq\"]"
+    },
+    {
+      "texto": "+12,7 puntos; Castellón, +12,6 puntos.",
+      "cifra": "12,6",
+      "calculo": "D[\"PROV18\"][\"Castellón\"][\"dq\"]"
+    },
+    {
+      "texto": "14.00 sube frente a 2023 en 3 de 3. Donde más sube",
+      "cifra": "3",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
+    },
+    {
+      "texto": "sube frente a 2023 en 3 de 3. Donde más sube es en",
+      "cifra": "3",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
+    },
+    {
+      "texto": "más sube es en Castellón (+4,9 puntos), y donde menos",
+      "cifra": "4,9",
+      "calculo": "D[\"PROV\"][\"Castellón\"][\"d\"]"
+    },
+    {
+      "texto": "menos sube, en Alicante (+4,4).",
+      "cifra": "4,4",
+      "calculo": "D[\"PROV\"][\"Alicante\"][\"d\"]"
+    },
+    {
+      "texto": "Entre los 43 municipios con más de",
+      "cifra": "43",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "Raspeig/San Vicente del Raspeig (+9,4 puntos), y donde más",
+      "cifra": "9,4",
+      "calculo": "D[\"MUN20\"][\"Sant Vicent del Raspeig/San Vicente del Raspeig\"][\"d\"]"
+    },
+    {
+      "texto": "más baja, en Ontinyent (−2,4).",
+      "cifra": "2,4",
+      "calculo": "abs(D[\"MUN20\"][\"Ontinyent\"][\"d\"])"
+    },
+    {
+      "texto": "participación a las 14.00, de media +7,6 puntos, el PP sacó en",
+      "cifra": "7,6",
+      "calculo": "D[\"Q\"][4][\"d\"]"
+    },
+    {
+      "texto": "puntos, el PP sacó en 2023 el 33,6 % del voto a candidaturas,",
+      "cifra": "33,6",
+      "calculo": "D[\"Q\"][4][\"PP\"]"
+    },
+    {
+      "texto": "candidaturas, y el PSOE, el 33,9 %. En la quinta parte",
+      "cifra": "33,9",
+      "calculo": "D[\"Q\"][4][\"PSOE\"]"
+    },
+    {
+      "texto": "parte donde menos sube (+1,2 puntos de media), el",
+      "cifra": "1,2",
+      "calculo": "D[\"Q\"][0][\"d\"]"
+    },
+    {
+      "texto": "de media), el PP sacó el 35,3 %, y el PSOE, el 32,2",
+      "cifra": "35,3",
+      "calculo": "D[\"Q\"][0][\"PP\"]"
+    },
+    {
+      "texto": "el 35,3 %, y el PSOE, el 32,2 %.",
+      "cifra": "32,2",
+      "calculo": "D[\"Q\"][0][\"PSOE\"]"
+    },
+    {
+      "texto": "participación a las 14.00Los 542 municipios en la Comunitat",
+      "cifra": "542",
+      "calculo": "D[\"NSEC\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "43 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
+    },
+    {
+      "texto": "43 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Los 542 municipios",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
+    }
+  ],
+  "permitir_espana": []
+}

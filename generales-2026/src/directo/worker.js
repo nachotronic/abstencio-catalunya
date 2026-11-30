@@ -27,13 +27,27 @@
 
 export default {
   async scheduled(event, env, ctx) {
+    // 29-11 13:00: Interior pide no leer tan a menudo -> cron cada 5 minutos (wrangler.toml) y sin la segunda lectura a los 30 s
     // el resultado de cada lectura (ok o el error) queda en KV para verlo en GET /estado, sin datos ni claves
     const lee = () => actualiza(env).then(m => { console.log(m); return env.RESULTADOS.get('mesas').then(ms => env.RESULTADOS.put('estado', JSON.stringify({ t: new Date().toISOString(), m, av: MUESTRA_AV, sen: MUESTRA_SEN, mesas: ms ? JSON.parse(ms) : null }))); });
     // en la primera media hora tras PUBLICA (21:00), otra lectura a los 30 s de cada minuto para no esperar al siguiente:
     // si no hay envío nuevo son solo las dos peticiones de getEnvio (sin ráfagas, como pide Interior); y solo si la
     // primera acabó en menos de 25 s, para no pisar la del minuto siguiente
     const p = env.PUBLICA ? Date.parse(env.PUBLICA) : NaN, ahora = Date.now();
-    ctx.waitUntil(lee().then(() => ahora >= p - 60e3 && ahora < p + 30 * 60e3 && Date.now() - ahora < 25e3 ? new Promise(r => setTimeout(r, Math.max(0, 30e3 - (Date.now() - ahora)))).then(lee) : null));
+    // 29-11 14:15 (Nacho, tras la llamada de Interior): solo las lecturas imprescindibles. Hasta las 14:45 (Madrid), hasta
+    // tener el 1.er avance y sus ficheros por mesa; de 18:10 a 18:40, cada 10 minutos hasta tener el 2.º; desde PUBLICA
+    // (21:00, escrutinio), cada 5 minutos (el cron). El resto del día, ninguna petición a Interior.
+    if (!(ahora >= p)) {
+      const u = new Date(ahora), min = u.getUTCHours() * 60 + u.getUTCMinutes();
+      const ult = await env.RESULTADOS.get('ultimo', 'json').catch(() => null), es = (ult && ult.avances && ult.avances.es) || [];
+      const ms = (await env.RESULTADOS.get('mesas', 'json').catch(() => null)) || {}, avm = ms.av || [];
+      // Nacho 14:17: «hasta las 18h no se llama más» y «luego cuatro o cinco veces hasta las 20 h y luego cada cinco minutos»:
+      // nada hasta las 18:10; a las 18:10, 18:30, 19:00, 19:30 y 19:55 (Madrid), una lectura; desde las 20:00, cada 5 minutos
+      const toca = min >= 19 * 60 || [16 * 60 + 10, 17 * 60 + 10, 17 * 60 + 30, 18 * 60, 18 * 60 + 30, 18 * 60 + 55].includes(min);
+      void es; void avm;   // 17:10 (Madrid): una lectura extra que pidió Nacho a las 16:58 para el 1.er avance de todos los municipios
+      if (!toca) { console.log('sin lectura (horario acordado con Interior)'); return; }
+    }
+    ctx.waitUntil(lee().then(() => false && ahora >= p - 60e3 && ahora < p + 30 * 60e3 && Date.now() - ahora < 25e3 ? new Promise(r => setTimeout(r, Math.max(0, 30e3 - (Date.now() - ahora)))).then(lee) : null));
   },
   async fetch(req, env) {
     const url = new URL(req.url);

@@ -14,8 +14,8 @@ Fuentes
 - Geometría: secciones censales INE 2023 (ineAtlas.data).
 - Municipales 1979-2023, europeas 1987-2024 y Congreso 1977 y 1979: ficheros de Infoelectoral importados con
   otras_elecciones.py (datos/extra/raw_*_M2023.parquet, M2007_municipios.csv...). Congreso 1982-2000: pollspaindata,
-  importado con otras_elecciones.py --pollspaindata. Las anteriores a 2004 van solo por municipio
-  (datos/extra/<cod>_municipios.csv); sus secciones, con el código de la época, en datos/historico/.
+  importado con otras_elecciones.py --pollspaindata. Las anteriores a 2004 van por municipio
+  (datos/extra/<cod>_municipios.csv); sus secciones, con el código de la época, en datos/historico/; en el mapa, 1982-2000 van en las secciones de 2023 con secciones_antiguas.py (sección, distrito o municipio).
   Segunda República (1933_11 y 1936_02): republica.py, del Atlas Electoral de la Segunda República (UPF).
 
 Salidas en ./datos (tablas) y ./web/data (lo que carga la pieza).
@@ -130,7 +130,17 @@ def resultados(E):
         s = m.groupby('tract_code').agg(censo=('census_INE', 'sum'), blancos=('blank_ballots', 'sum'),
                                         nulos=('invalid_ballots', 'sum'), candidaturas=('party_ballots', 'sum'))
         s = s.join(pv, how='left').fillna(0)
+        if y == '2015_12':
+            # en el fichero de mesas de Interior de 2015 la casilla «votos a candidaturas» no coincide con la suma de las
+            # listas en 26.356 mesas (43.292 votos de menos en total); la suma de las listas da el total oficial
+            # (25.023.181 = 25.211.313 válidos - 188.132 en blanco) y los nulos también cuadran: la base es la suma
+            s['candidaturas'] = s[CODIGOS].sum(axis=1)
         s['votantes'] = s.blancos + s.nulos + s.candidaturas
+        if y == '2015_12':
+            # unas pocas mesas de Barcelona traen los votos de las listas cambiados de mesa (más votos que censo): sin reparto
+            imp = s.votantes > s.censo
+            print(y, 'secciones con más votos que censo, sin reparto:', ', '.join(s.index[imp]))
+            s.loc[imp, CODIGOS] = np.nan
         s['eleccion'] = y
         filas.append(s.reset_index())
         tot = s[CODIGOS].sum()
@@ -265,7 +275,7 @@ def main():
     mun.round(6).to_csv(os.path.join(DATOS, 'municipios.csv'), index=False)
 
     resumen(sec, r)
-    web(geo, sec, mun)
+    web(geo, sec, mun, E)
 
 
 # ---------------------------------------------------------------- análisis para los gráficos
@@ -331,7 +341,7 @@ def columnas(df, codigo, elecs=None):
 VACIAS = {}
 
 
-def web(geo, sec, mun):
+def web(geo, sec, mun, E):
     for y in TODAS:
         VACIAS[y] = {k for k in CODIGOS if k != 'OTROS' and not (mun[f'{y}_v{k}'].fillna(0) > 0).any()}
     meta = {'familias': [{'cod': c, 'nombre': n, 'color': col} for c, n, col in FAMILIAS],
@@ -400,6 +410,7 @@ def web(geo, sec, mun):
     import mapa_empates; mapa_empates.main(WEB, DATOS)   # empates a votos en el primer puesto: -2 / EMPATE, en gris
     import mapa_listas_propias; mapa_listas_propias.main(WEB, DATOS)   # 10N 2019 y 23J: listas sin familia y UPN, lista a lista
     import ligero; ligero.DATA = WEB; ligero.main()   # copia ligera para la carga inicial del mapa
+    import secciones_antiguas; secciones_antiguas.WEB = WEB; secciones_antiguas.main(E)   # 1982-2000 en las secciones de 2023: sección, distrito o municipio
     print('web: municipios', os.path.getsize(os.path.join(WEB, 'municipios.json')) // 1024, 'KB; secciones', tam // 1024, 'KB')
 
 

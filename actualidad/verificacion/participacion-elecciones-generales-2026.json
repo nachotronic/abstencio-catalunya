@@ -1,0 +1,414 @@
+{
+  "pieza": "participacion-elecciones-generales-2026",
+  "cifras": [
+    {
+      "texto": "de las 14.00 anticipó en 6 de 7 si la participación",
+      "cifra": "6",
+      "calculo": "D[\"ACIERTA14\"]"
+    },
+    {
+      "texto": "las 14.00 anticipó en 6 de 7 si la participación",
+      "cifra": "7",
+      "calculo": "D[\"NPARES\"]"
+    },
+    {
+      "texto": "las 18.00 había votado el 68,1 % de los electores residentes",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 15,0 puntos más que a la",
+      "cifra": "15,0",
+      "calculo": "D[\"D18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (53,1 %) y 11,3 más que en",
+      "cifra": "53,1",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "julio de 2023 (53,1 %) y 11,3 más que en noviembre",
+      "cifra": "11,3",
+      "calculo": "D[\"D18_19\"]"
+    },
+    {
+      "texto": "que en noviembre de 2019 (56,9 %).",
+      "cifra": "56,9",
+      "calculo": "D[\"H\"][6][\"p18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 45,7 % de los electores residentes",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
+    },
+    {
+      "texto": "Ministerio del Interior. Son 5,3 puntos más que a la",
+      "cifra": "5,3",
+      "calculo": "D[\"D14\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (40,5 %) y 7,8 más que en",
+      "cifra": "40,5",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "julio de 2023 (40,5 %) y 7,8 más que en noviembre",
+      "cifra": "7,8",
+      "calculo": "D[\"D14_19\"]"
+    },
+    {
+      "texto": "que en noviembre de 2019 (37,9 %), las últimas generales",
+      "cifra": "37,9",
+      "calculo": "D[\"H\"][6][\"p14\"]"
+    },
+    {
+      "texto": "participación a las 14.00 ha ido del 36,9 % de 2016 al 41,5 %",
+      "cifra": "36,9",
+      "calculo": "D[\"H\"][4][\"p14\"]"
+    },
+    {
+      "texto": "ido del 36,9 % de 2016 al 41,5 % de abril de 2019.",
+      "cifra": "41,5",
+      "calculo": "D[\"H\"][5][\"p14\"]"
+    },
+    {
+      "texto": "la más baja de la serie (69,8 %, por poco menos que",
+      "cifra": "69,8",
+      "calculo": "D[\"H\"][4][\"pf\"]"
+    },
+    {
+      "texto": "segunda más alta, tras 2004 (75,7 %).",
+      "cifra": "75,7",
+      "calculo": "D[\"H\"][5][\"pf\"]"
+    },
+    {
+      "texto": "En 6 de las 7 elecciones",
+      "cifra": "6",
+      "calculo": "D[\"ACIERTA14\"]"
+    },
+    {
+      "texto": "En 6 de las 7 elecciones generales",
+      "cifra": "7",
+      "calculo": "D[\"NPARES\"]"
+    },
+    {
+      "texto": "2015: a las 14.00 votaba 0,9 puntos menos que en",
+      "cifra": "0,9",
+      "calculo": "abs(D[\"H\"][3][\"d14\"])"
+    },
+    {
+      "texto": "que en 2011 y al final votó 1,4 más. Con el avance de",
+      "cifra": "1,4",
+      "calculo": "D[\"H\"][3][\"df\"]"
+    },
+    {
+      "texto": "las 18.00 pasa lo mismo, 6 de 7, y la excepción",
+      "cifra": "6",
+      "calculo": "D[\"ACIERTA18\"]"
+    },
+    {
+      "texto": "18.00 pasa lo mismo, 6 de 7, y la excepción es 2023:",
+      "cifra": "7",
+      "calculo": "D[\"NPARES\"]"
+    },
+    {
+      "texto": "2023: a las 18.00 votaba 3,7 puntos menos que en",
+      "cifra": "3,7",
+      "calculo": "abs(D[\"H\"][7][\"d18\"])"
+    },
+    {
+      "texto": "noviembre de 2019 y al final votó 0,6 más.",
+      "cifra": "0,6",
+      "calculo": "D[\"H\"][7][\"df\"]"
+    },
+    {
+      "texto": "pleno verano, y el INE aceptó 2.604.386 solicitudes de voto",
+      "cifra": "2.604.386",
+      "calculo": "D[\"CORREO23\"]"
+    },
+    {
+      "texto": "residentes en España, el 7,4 % del censo. Cuánto",
+      "cifra": "7,4",
+      "calculo": "D[\"CORREO23_P\"]"
+    },
+    {
+      "texto": "se ha votado es en Madrid (72,7 %), Valencia (72,2 %)",
+      "cifra": "72,7",
+      "calculo": "D[\"PROV18\"][\"Madrid\"][\"q26\"]"
+    },
+    {
+      "texto": "Madrid (72,7 %), Valencia (72,2 %) y Guadalajara (71,5",
+      "cifra": "72,2",
+      "calculo": "D[\"PROV18\"][\"Valencia\"][\"q26\"]"
+    },
+    {
+      "texto": "Valencia (72,2 %) y Guadalajara (71,5 %), y donde menos, en",
+      "cifra": "71,5",
+      "calculo": "D[\"PROV18\"][\"Guadalajara\"][\"q26\"]"
+    },
+    {
+      "texto": "donde menos, en Melilla (56,3 %), Las Palmas (57,5",
+      "cifra": "56,3",
+      "calculo": "D[\"PROV18\"][\"Melilla\"][\"q26\"]"
+    },
+    {
+      "texto": "Melilla (56,3 %), Las Palmas (57,5 %) y Santa Cruz de Tenerife",
+      "cifra": "57,5",
+      "calculo": "D[\"PROV18\"][\"Las Palmas\"][\"q26\"]"
+    },
+    {
+      "texto": "y Santa Cruz de Tenerife (57,7 %). Entre la provincia",
+      "cifra": "57,7",
+      "calculo": "D[\"PROV18\"][\"Santa Cruz de Tenerife\"][\"q26\"]"
+    },
+    {
+      "texto": "la participación sube en 52 de las 52 provincias.",
+      "cifra": "52",
+      "calculo": "D[\"SUBEN18\"]"
+    },
+    {
+      "texto": "participación sube en 52 de las 52 provincias. Donde más,",
+      "cifra": "52",
+      "calculo": "len(D[\"PROV\"])"
+    },
+    {
+      "texto": "provincias. Donde más, en Melilla (+24,4), Ceuta (+21,5), Araba",
+      "cifra": "24,4",
+      "calculo": "D[\"PROV18\"][\"Melilla\"][\"dq\"]"
+    },
+    {
+      "texto": "Melilla (+24,4), Ceuta (+21,5), Araba (+19,4), Madrid",
+      "cifra": "21,5",
+      "calculo": "D[\"PROV18\"][\"Ceuta\"][\"dq\"]"
+    },
+    {
+      "texto": "(+24,4), Ceuta (+21,5), Araba (+19,4), Madrid (+19,0) y Barcelona",
+      "cifra": "19,4",
+      "calculo": "D[\"PROV18\"][\"Araba\"][\"dq\"]"
+    },
+    {
+      "texto": "(+21,5), Araba (+19,4), Madrid (+19,0) y Barcelona (+18,2);",
+      "cifra": "19,0",
+      "calculo": "D[\"PROV18\"][\"Madrid\"][\"dq\"]"
+    },
+    {
+      "texto": "Madrid (+19,0) y Barcelona (+18,2); donde menos sube es",
+      "cifra": "18,2",
+      "calculo": "D[\"PROV18\"][\"Barcelona\"][\"dq\"]"
+    },
+    {
+      "texto": "menos sube es en Cáceres (+9,7), Ávila (+10,2), Badajoz",
+      "cifra": "9,7",
+      "calculo": "D[\"PROV18\"][\"Cáceres\"][\"dq\"]"
+    },
+    {
+      "texto": "en Cáceres (+9,7), Ávila (+10,2), Badajoz (+10,2), Cantabria",
+      "cifra": "10,2",
+      "calculo": "D[\"PROV18\"][\"Ávila\"][\"dq\"]"
+    },
+    {
+      "texto": "Ávila (+10,2), Badajoz (+10,2), Cantabria (+10,3)",
+      "cifra": "10,2",
+      "calculo": "D[\"PROV18\"][\"Ávila\"][\"dq\"]"
+    },
+    {
+      "texto": "Badajoz (+10,2), Cantabria (+10,3) y Jaén (+10,4).",
+      "cifra": "10,3",
+      "calculo": "D[\"PROV18\"][\"Cantabria\"][\"dq\"]"
+    },
+    {
+      "texto": "Cantabria (+10,3) y Jaén (+10,4).",
+      "cifra": "10,4",
+      "calculo": "D[\"PROV18\"][\"Jaén\"][\"dq\"]"
+    },
+    {
+      "texto": "es más alta que en 2023 en 48 de las 52 provincias.",
+      "cifra": "48",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
+    },
+    {
+      "texto": "que en 2023 en 48 de las 52 provincias. Donde más",
+      "cifra": "52",
+      "calculo": "len(D[\"PROV\"])"
+    },
+    {
+      "texto": "Donde más sube es en Ceuta (+11,0), Melilla (+10,8), Bizkaia",
+      "cifra": "11,0",
+      "calculo": "D[\"PROV\"][\"Ceuta\"][\"d\"]"
+    },
+    {
+      "texto": "Ceuta (+11,0), Melilla (+10,8), Bizkaia (+10,7), Gipuzkoa",
+      "cifra": "10,8",
+      "calculo": "D[\"PROV\"][\"Melilla\"][\"d\"]"
+    },
+    {
+      "texto": "Melilla (+10,8), Bizkaia (+10,7), Gipuzkoa (+9,7) y",
+      "cifra": "10,7",
+      "calculo": "D[\"PROV\"][\"Bizkaia\"][\"d\"]"
+    },
+    {
+      "texto": "Bizkaia (+10,7), Gipuzkoa (+9,7) y Araba (+9,4); baja",
+      "cifra": "9,7",
+      "calculo": "D[\"PROV\"][\"Gipuzkoa\"][\"d\"]"
+    },
+    {
+      "texto": "Gipuzkoa (+9,7) y Araba (+9,4); baja en Jaén (−2,1),",
+      "cifra": "9,4",
+      "calculo": "D[\"PROV\"][\"Araba\"][\"d\"]"
+    },
+    {
+      "texto": "Araba (+9,4); baja en Jaén (−2,1), Córdoba (−1,2), Cáceres",
+      "cifra": "2,1",
+      "calculo": "abs(D[\"PROV\"][\"Jaén\"][\"d\"])"
+    },
+    {
+      "texto": "en Jaén (−2,1), Córdoba (−1,2), Cáceres (−0,3) y Badajoz",
+      "cifra": "1,2",
+      "calculo": "abs(D[\"PROV\"][\"Córdoba\"][\"d\"])"
+    },
+    {
+      "texto": "Córdoba (−1,2), Cáceres (−0,3) y Badajoz (−0,2).",
+      "cifra": "0,3",
+      "calculo": "abs(D[\"PROV\"][\"Cáceres\"][\"d\"])"
+    },
+    {
+      "texto": "Cáceres (−0,3) y Badajoz (−0,2).",
+      "cifra": "0,2",
+      "calculo": "abs(D[\"PROV\"][\"Badajoz\"][\"d\"])"
+    },
+    {
+      "texto": "participación a las 14.00, de media +9,8 puntos, el PP y Vox",
+      "cifra": "9,8",
+      "calculo": "D[\"Q\"][4][\"d\"]"
+    },
+    {
+      "texto": "y Vox sumaron en 2023 el 28,3 % del voto a candidaturas,",
+      "cifra": "28,3",
+      "calculo": "D[\"Q\"][4][\"PP\"] + D[\"Q\"][4][\"VOX\"]"
+    },
+    {
+      "texto": "candidaturas, y el PSOE y Sumar, el 45,4 %. En el quinto donde",
+      "cifra": "45,4",
+      "calculo": "D[\"Q\"][4][\"PSOE\"] + D[\"Q\"][4][\"SUMAR\"]"
+    },
+    {
+      "texto": "quinto donde menos sube (0,0 puntos de media), el",
+      "cifra": "0,0",
+      "calculo": "D[\"Q\"][0][\"d\"]"
+    },
+    {
+      "texto": "media), el PP y Vox sumaron el 52,5 %, y el PSOE y Sumar,",
+      "cifra": "52,5",
+      "calculo": "D[\"Q\"][0][\"PP\"] + D[\"Q\"][0][\"VOX\"]"
+    },
+    {
+      "texto": "%, y el PSOE y Sumar, el 44,2 %.",
+      "cifra": "44,2",
+      "calculo": "D[\"Q\"][0][\"PSOE\"] + D[\"Q\"][0][\"SUMAR\"]"
+    },
+    {
+      "texto": "las 18.00 del 29N votaba el 68,1 %, +15,0 puntos frente",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "del 29N votaba el 68,1 %, +15,0 puntos frente a 2023Participación",
+      "cifra": "15,0",
+      "calculo": "D[\"D18\"]"
+    },
+    {
+      "texto": "las 14.00 del 29N votaba el 45,7 %, +5,3 puntos frente",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
+    },
+    {
+      "texto": "del 29N votaba el 45,7 %, +5,3 puntos frente a 2023Participación",
+      "cifra": "5,3",
+      "calculo": "D[\"D14\"]"
+    },
+    {
+      "texto": "la participación final en 6 de 7 eleccionesCambio",
+      "cifra": "6",
+      "calculo": "D[\"ACIERTA14\"]"
+    },
+    {
+      "texto": "participación final en 6 de 7 eleccionesCambio de",
+      "cifra": "7",
+      "calculo": "D[\"NPARES\"]"
+    },
+    {
+      "texto": "participación sube frente a 2023 en 52 de las 52 provinciasDiferencia",
+      "cifra": "52",
+      "calculo": "D[\"SUBEN18\"]"
+    },
+    {
+      "texto": "frente a 2023 en 52 de las 52 provinciasDiferencia",
+      "cifra": "52",
+      "calculo": "len(D[\"PROV\"])"
+    },
+    {
+      "texto": "18.00 había votado entre el 56,3 % y el 72,7 %, según",
+      "cifra": "56,3",
+      "calculo": "D[\"PROV18\"][\"Melilla\"][\"q26\"]"
+    },
+    {
+      "texto": "votado entre el 56,3 % y el 72,7 %, según la provinciaParticipación",
+      "cifra": "72,7",
+      "calculo": "D[\"PROV18\"][\"Madrid\"][\"q26\"]"
+    },
+    {
+      "texto": "participación sube frente a 2023 en 48 de las 52 provinciasDiferencia",
+      "cifra": "48",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
+    },
+    {
+      "texto": "frente a 2023 en 48 de las 52 provinciasDiferencia",
+      "cifra": "52",
+      "calculo": "len(D[\"PROV\"])"
+    },
+    {
+      "texto": "más vota y la que menos hay 16,4 puntos.",
+      "cifra": "16,4",
+      "calculo": "max(v[\"q26\"] for v in D[\"PROV18\"].values()) - min(v[\"q26\"] for v in D[\"PROV18\"].values())"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "14.00 del 29N y la de las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Municipios ordenados",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con el mismo",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
+    },
+    {
+      "texto": "18.00 del 29N y la de las 18.00 de julio de 2023,",
+      "cifra": "18",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "14.00 del 29N y la de las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Municipios ordenados",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con el mismo",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
+    }
+  ],
+  "permitir_espana": []
+}

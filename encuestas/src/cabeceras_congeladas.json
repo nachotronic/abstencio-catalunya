@@ -1,0 +1,418 @@
+{
+ "encuestas/a-coruna/index.html": {
+  "title": "<title>Encuesta A Coruña elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"A Coruña: el PP, primero en más del 99 % de las simulaciones; el CIS también le da la horquilla más alta. Escaños: PP 4, PSOE 3, BNG 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"A Coruña: el PP, primero en más del 99 % de las simulaciones; el CIS también le da la horquilla más alta\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de A Coruña en las generales del 29N según la media de encuestas: PP 4 (entre 3 y 5), PSOE 3 (entre 2 y 3), BNG 1 (entre 1 y 2), Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de A Coruña en las generales del 29N según la media de encuestas: PP 4 (entre 3 y 5), PSOE 3 (entre 2 y 3), BNG 1 (entre 1 y 2), Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"A Coruña\">A Coruña: el PP, primero en más del 99 % de las simulaciones; el CIS también le da la horquilla más alta</h1>"
+ },
+ "encuestas/alava/index.html": {
+  "title": "<title>Encuesta Álava elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Álava: el PSOE, primero en el 78 % de las simulaciones; el CIS lo empata con EH Bildu. Escaños: PSOE 2, EH Bildu 1, PP 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Álava: el PSOE, primero en el 78 % de las simulaciones; el CIS lo empata con EH Bildu\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Álava en las generales del 29N según la media de encuestas: PSOE 2 (entre 1 y 2), EH Bildu 1 (entre 1 y 2), PP 1, PNV 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Álava en las generales del 29N según la media de encuestas: PSOE 2 (entre 1 y 2), EH Bildu 1 (entre 1 y 2), PP 1, PNV 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Álava\">Álava: el PSOE, primero en el 78 % de las simulaciones; el CIS lo empata con EH Bildu</h1>"
+ },
+ "encuestas/albacete/index.html": {
+  "title": "<title>Encuesta Albacete elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Albacete: el PP, primero en el 88 % de las simulaciones; el CIS da más escaños al PSOE. Escaños: PP 2, PSOE 1, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Albacete: el PP, primero en el 88 % de las simulaciones; el CIS da más escaños al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Albacete en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1 (entre 1 y 2), Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Albacete en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1 (entre 1 y 2), Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Albacete\">Albacete: el PP, primero en el 88 % de las simulaciones; el CIS da más escaños al PSOE</h1>"
+ },
+ "encuestas/alicante/index.html": {
+  "title": "<title>Encuesta Alicante elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Alicante: el PP, primero en el 80 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 4, PSOE 4, Vox 3, Sumar 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Alicante: el PP, primero en el 80 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Alicante en las generales del 29N según la media de encuestas: PP 4 (entre 4 y 5), PSOE 4 (entre 3 y 4), Vox 3 (entre 2 y 3), Sumar 1 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Alicante en las generales del 29N según la media de encuestas: PP 4 (entre 4 y 5), PSOE 4 (entre 3 y 4), Vox 3 (entre 2 y 3), Sumar 1 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Alicante\">Alicante: el PP, primero en el 80 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/almeria/index.html": {
+  "title": "<title>Encuesta Almería elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Almería: el PP, primero en el 92 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 2, Vox 2, PSOE 2. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Almería: el PP, primero en el 92 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Almería en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), Vox 2 (entre 1 y 2), PSOE 2 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Almería en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), Vox 2 (entre 1 y 2), PSOE 2 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Almería\">Almería: el PP, primero en el 92 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/asturias/index.html": {
+  "title": "<title>Encuesta Asturias elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Asturias: el PP, primero en el 58 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 3, PSOE 3, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Asturias: el PP, primero en el 58 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Asturias en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 3 (entre 2 y 3), Vox 1 (entre 1 y 2), Sumar 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Asturias en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 3 (entre 2 y 3), Vox 1 (entre 1 y 2), Sumar 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Asturias\">Asturias: el PP, primero en el 58 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/avila/index.html": {
+  "title": "<title>Encuesta Ávila elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Ávila: el PP, primero en más del 99 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 1, PSOE 1, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Ávila: el PP, primero en más del 99 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Ávila en las generales del 29N según la media de encuestas: PP 1 (entre 1 y 2), PSOE 1, Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Ávila en las generales del 29N según la media de encuestas: PP 1 (entre 1 y 2), PSOE 1, Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Ávila\">Ávila: el PP, primero en más del 99 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/badajoz/index.html": {
+  "title": "<title>Encuesta Badajoz elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Badajoz: el PP, primero en el 57 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 2, PSOE 2, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Badajoz: el PP, primero en el 57 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Badajoz en las generales del 29N según la media de encuestas: PP 2, PSOE 2, Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Badajoz en las generales del 29N según la media de encuestas: PP 2, PSOE 2, Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Badajoz\">Badajoz: el PP, primero en el 57 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/barcelona/index.html": {
+  "title": "<title>Encuesta Barcelona elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Barcelona: el PSOE, primero en el 97 % de las simulaciones; el CIS también lo pone primero. Escaños: PSOE 12, ERC 6, PP 5, Vox 4, Junts 3, Sumar 2.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Barcelona: el PSOE, primero en el 97 % de las simulaciones; el CIS también lo pone primero\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Barcelona en las generales del 29N según la media de encuestas: PSOE 12 (entre 10 y 14), ERC 6 (entre 4 y 9), PP 5 (entre 4 y 6), Vox 4 (entre 3 y 5), Junts 3 (entre 2 y 4), Sumar 2 (entre 1 y 3). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Barcelona en las generales del 29N según la media de encuestas: PSOE 12 (entre 10 y 14), ERC 6 (entre 4 y 9), PP 5 (entre 4 y 6), Vox 4 (entre 3 y 5), Junts 3 (entre 2 y 4), Sumar 2 (entre 1 y 3). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Barcelona\">Barcelona: el PSOE, primero en el 97 % de las simulaciones; el CIS también lo pone primero</h1>"
+ },
+ "encuestas/bizkaia/index.html": {
+  "title": "<title>Encuesta Bizkaia elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Bizkaia: el PSOE, primero en el 51 % de las simulaciones; el CIS también le da la horquilla más alta. Escaños: PSOE 3, EH Bildu 2, PNV 2, PP 1.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Bizkaia: el PSOE, primero en el 51 % de las simulaciones; el CIS también le da la horquilla más alta\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Bizkaia en las generales del 29N según la media de encuestas: PSOE 3 (entre 2 y 3), EH Bildu 2 (entre 2 y 3), PNV 2 (entre 1 y 3), PP 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Bizkaia en las generales del 29N según la media de encuestas: PSOE 3 (entre 2 y 3), EH Bildu 2 (entre 2 y 3), PNV 2 (entre 1 y 3), PP 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Bizkaia\">Bizkaia: el PSOE, primero en el 51 % de las simulaciones; el CIS también le da la horquilla más alta</h1>"
+ },
+ "encuestas/burgos/index.html": {
+  "title": "<title>Encuesta Burgos elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Burgos: el PP, primero en el 90 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 2, PSOE 1, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Burgos: el PP, primero en el 90 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Burgos en las generales del 29N según la media de encuestas: PP 2, PSOE 1 (entre 1 y 2), Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Burgos en las generales del 29N según la media de encuestas: PP 2, PSOE 1 (entre 1 y 2), Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Burgos\">Burgos: el PP, primero en el 90 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/caceres/index.html": {
+  "title": "<title>Encuesta Cáceres elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Cáceres: el PP, primero en el 58 % de las simulaciones; el CIS da más escaños al PSOE. Escaños: PP 2, PSOE 1, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Cáceres: el PP, primero en el 58 % de las simulaciones; el CIS da más escaños al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Cáceres en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1 (entre 1 y 2), Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Cáceres en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1 (entre 1 y 2), Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Cáceres\">Cáceres: el PP, primero en el 58 % de las simulaciones; el CIS da más escaños al PSOE</h1>"
+ },
+ "encuestas/cadiz/index.html": {
+  "title": "<title>Encuesta Cádiz elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Cádiz: el PP, primero en el 70 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 3, PSOE 2, Vox 2, Adelante Andalucía 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Cádiz: el PP, primero en el 70 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Cádiz en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 2 (entre 2 y 3), Vox 2 (entre 1 y 2), Adelante Andalucía 1 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Cádiz en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 2 (entre 2 y 3), Vox 2 (entre 1 y 2), Adelante Andalucía 1 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Cádiz\">Cádiz: el PP, primero en el 70 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/cantabria/index.html": {
+  "title": "<title>Encuesta Cantabria elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Cantabria: el PP, primero en el 93 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 2, PSOE 2, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Cantabria: el PP, primero en el 93 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Cantabria en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2 (entre 1 y 2), Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Cantabria en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2 (entre 1 y 2), Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Cantabria\">Cantabria: el PP, primero en el 93 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/castellon/index.html": {
+  "title": "<title>Encuesta Castellón elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Castellón: el PP, primero en el 67 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 2, PSOE 2, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Castellón: el PP, primero en el 67 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Castellón en las generales del 29N según la media de encuestas: PP 2, PSOE 2 (entre 1 y 2), Vox 1, Sumar 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Castellón en las generales del 29N según la media de encuestas: PP 2, PSOE 2 (entre 1 y 2), Vox 1, Sumar 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Castellón\">Castellón: el PP, primero en el 67 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/ceuta/index.html": {
+  "title": "<title>Encuesta Ceuta elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Ceuta: el PP, primero en el 54 % de las simulaciones; el CIS también le da el escaño. Escaños: PP 1. Mira la horquilla de cada partido; actualizado el 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Ceuta: el PP, primero en el 54 % de las simulaciones; el CIS también le da el escaño\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Ceuta en las generales del 29N según la media de encuestas: PP 1 (entre 0 y 1), Vox 0 (entre 0 y 1), PSOE 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Ceuta en las generales del 29N según la media de encuestas: PP 1 (entre 0 y 1), Vox 0 (entre 0 y 1), PSOE 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Ceuta\">Ceuta: el PP, primero en el 54 % de las simulaciones; el CIS también le da el escaño</h1>"
+ },
+ "encuestas/ciudad-real/index.html": {
+  "title": "<title>Encuesta Ciudad Real elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Ciudad Real: el PP, primero en el 86 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 2, PSOE 2, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Ciudad Real: el PP, primero en el 86 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Ciudad Real en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2 (entre 1 y 2), Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Ciudad Real en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2 (entre 1 y 2), Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Ciudad Real\">Ciudad Real: el PP, primero en el 86 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/cordoba/index.html": {
+  "title": "<title>Encuesta Córdoba elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Córdoba: el PP, primero en el 86 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 3, PSOE 2, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Córdoba: el PP, primero en el 86 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Córdoba en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 2, Vox 1, Adelante Andalucía 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Córdoba en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 2, Vox 1, Adelante Andalucía 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Córdoba\">Córdoba: el PP, primero en el 86 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/cuenca/index.html": {
+  "title": "<title>Encuesta Cuenca elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Cuenca: el PP, primero en el 76 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 1, PSOE 1, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Cuenca: el PP, primero en el 76 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Cuenca en las generales del 29N según la media de encuestas: PP 1 (entre 1 y 2), PSOE 1, Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Cuenca en las generales del 29N según la media de encuestas: PP 1 (entre 1 y 2), PSOE 1, Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Cuenca\">Cuenca: el PP, primero en el 76 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/gipuzkoa/index.html": {
+  "title": "<title>Encuesta Gipuzkoa elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Gipuzkoa: EH Bildu, primero en el 86 % de las simulaciones; el CIS también lo pone primero. Escaños: EH Bildu 3, PSOE 2, PNV 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Gipuzkoa: EH Bildu, primero en el 86 % de las simulaciones; el CIS también lo pone primero\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Gipuzkoa en las generales del 29N según la media de encuestas: EH Bildu 3 (entre 2 y 4), PSOE 2 (entre 1 y 2), PNV 1 (entre 1 y 2), PP 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Gipuzkoa en las generales del 29N según la media de encuestas: EH Bildu 3 (entre 2 y 4), PSOE 2 (entre 1 y 2), PNV 1 (entre 1 y 2), PP 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Gipuzkoa\">Gipuzkoa: EH Bildu, primero en el 86 % de las simulaciones; el CIS también lo pone primero</h1>"
+ },
+ "encuestas/girona/index.html": {
+  "title": "<title>Encuesta Girona elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Girona: el PSOE, primero en el 81 % de las simulaciones; el CIS también le da la horquilla más alta. Escaños: PSOE 2, ERC 1, Junts 1, Vox 1, PP 1.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Girona: el PSOE, primero en el 81 % de las simulaciones; el CIS también le da la horquilla más alta\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Girona en las generales del 29N según la media de encuestas: PSOE 2 (entre 2 y 3), ERC 1 (entre 1 y 2), Junts 1 (entre 1 y 2), Vox 1 (entre 0 y 1), PP 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Girona en las generales del 29N según la media de encuestas: PSOE 2 (entre 2 y 3), ERC 1 (entre 1 y 2), Junts 1 (entre 1 y 2), Vox 1 (entre 0 y 1), PP 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Girona\">Girona: el PSOE, primero en el 81 % de las simulaciones; el CIS también le da la horquilla más alta</h1>"
+ },
+ "encuestas/granada/index.html": {
+  "title": "<title>Encuesta Granada elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Granada: el PP, primero en el 78 % de las simulaciones; el CIS da más escaños al PSOE. Escaños: PP 3, PSOE 2, Vox 2. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Granada: el PP, primero en el 78 % de las simulaciones; el CIS da más escaños al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Granada en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 2 (entre 2 y 3), Vox 2 (entre 1 y 2), Adelante Andalucía 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Granada en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 2 (entre 2 y 3), Vox 2 (entre 1 y 2), Adelante Andalucía 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Granada\">Granada: el PP, primero en el 78 % de las simulaciones; el CIS da más escaños al PSOE</h1>"
+ },
+ "encuestas/guadalajara/index.html": {
+  "title": "<title>Encuesta Guadalajara elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Guadalajara: el PP, primero en el 73 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 1, PSOE 1, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Guadalajara: el PP, primero en el 73 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Guadalajara en las generales del 29N según la media de encuestas: PP 1, PSOE 1, Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Guadalajara en las generales del 29N según la media de encuestas: PP 1, PSOE 1, Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Guadalajara\">Guadalajara: el PP, primero en el 73 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/huelva/index.html": {
+  "title": "<title>Encuesta Huelva elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Huelva: el PP, primero en el 58 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 2, PSOE 2, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Huelva: el PP, primero en el 58 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Huelva en las generales del 29N según la media de encuestas: PP 2, PSOE 2, Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Huelva en las generales del 29N según la media de encuestas: PP 2, PSOE 2, Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Huelva\">Huelva: el PP, primero en el 58 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/huesca/index.html": {
+  "title": "<title>Encuesta Huesca elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Huesca: el PP, primero en el 77 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 1, PSOE 1, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Huesca: el PP, primero en el 77 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Huesca en las generales del 29N según la media de encuestas: PP 1 (entre 1 y 2), PSOE 1, Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Huesca en las generales del 29N según la media de encuestas: PP 1 (entre 1 y 2), PSOE 1, Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Huesca\">Huesca: el PP, primero en el 77 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/illes-balears/index.html": {
+  "title": "<title>Encuesta Illes Balears elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Illes Balears: el PP, primero en el 83 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 3, PSOE 3, Vox 2. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Illes Balears: el PP, primero en el 83 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Illes Balears en las generales del 29N según la media de encuestas: PP 3 (entre 3 y 4), PSOE 3 (entre 2 y 3), Vox 2, Sumar 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Illes Balears en las generales del 29N según la media de encuestas: PP 3 (entre 3 y 4), PSOE 3 (entre 2 y 3), Vox 2, Sumar 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Illes Balears\">Illes Balears: el PP, primero en el 83 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/index.html": {
+  "title": "<title>Encuestas 29N: últimas encuestas elecciones generales 2026, sondeos y promedio · Mapa Electoral</title>",
+  "description": "<meta name=\"description\" content=\"Últimas encuestas del 29N para las elecciones generales 2026: con la última de cada encuestadora en los últimos 30 días, el PP va del 24,7 % al 33,0 %, el PSOE del 25,4 % al 34,4 % y Vox del 15,3 % al 20,6 %. Todas las encuestas publicadas, con su fuente, actualizadas cada día.\">",
+  "og_title": "<meta property=\"og:title\" content=\"El PP gana en 22 de 26 encuestas; con Vox, mayoría absoluta en las 21 con escaños\">",
+  "og_description": "<meta property=\"og:description\" content=\"Últimas encuestas del 29N para las elecciones generales 2026: con la última de cada encuestadora en los últimos 30 días, el PP va del 24,7 % al 33,0 %, el PSOE del 25,4 % al 34,4 % y Vox del 15,3 % al 20,6 %. Todas las encuestas publicadas, con su fuente, actualizadas cada día.\">",
+  "ld_description": "  \"description\": \"Últimas encuestas del 29N para las elecciones generales 2026: con la última de cada encuestadora en los últimos 30 días, el PP va del 24,7 % al 33,0 %, el PSOE del 25,4 % al 34,4 % y Vox del 15,3 % al 20,6 %. Todas las encuestas publicadas, con su fuente, actualizadas cada día.\",",
+  "h1": "<h1 data-miga=\"Encuestas\">Encuestas del 29N, elecciones generales 2026: el PP gana en 22 de 26; con Vox, mayoría absoluta en las 21 con escaños</h1>"
+ },
+ "encuestas/jaen/index.html": {
+  "title": "<title>Encuesta Jaén elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Jaén: el PP, primero en el 64 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 2, PSOE 2, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Jaén: el PP, primero en el 64 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Jaén en las generales del 29N según la media de encuestas: PP 2, PSOE 2, Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Jaén en las generales del 29N según la media de encuestas: PP 2, PSOE 2, Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Jaén\">Jaén: el PP, primero en el 64 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/la-rioja/index.html": {
+  "title": "<title>Encuesta La Rioja elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"La Rioja: el PP, primero en el 93 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 2, PSOE 2. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"La Rioja: el PP, primero en el 93 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de La Rioja en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2 (entre 1 y 2), Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de La Rioja en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2 (entre 1 y 2), Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"La Rioja\">La Rioja: el PP, primero en el 93 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/leon/index.html": {
+  "title": "<title>Encuesta León elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"León: el PP, primero en el 79 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 2, PSOE 1, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"León: el PP, primero en el 79 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de León en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1 (entre 1 y 2), Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de León en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1 (entre 1 y 2), Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"León\">León: el PP, primero en el 79 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/lleida/index.html": {
+  "title": "<title>Encuesta Lleida elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Lleida: el PSOE, primero en el 78 % de las simulaciones; el CIS lo empata con ERC-Podemos. Escaños: PSOE 2, ERC 1, Junts 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Lleida: el PSOE, primero en el 78 % de las simulaciones; el CIS lo empata con ERC-Podemos\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Lleida en las generales del 29N según la media de encuestas: PSOE 2 (entre 1 y 2), ERC 1 (entre 1 y 2), Junts 1 (entre 0 y 1), PP 0 (entre 0 y 1), Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Lleida en las generales del 29N según la media de encuestas: PSOE 2 (entre 1 y 2), ERC 1 (entre 1 y 2), Junts 1 (entre 0 y 1), PP 0 (entre 0 y 1), Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Lleida\">Lleida: el PSOE, primero en el 78 % de las simulaciones; el CIS lo empata con ERC-Podemos</h1>"
+ },
+ "encuestas/lugo/index.html": {
+  "title": "<title>Encuesta Lugo elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Lugo: el PP, primero en más del 99 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 3, PSOE 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Lugo: el PP, primero en más del 99 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Lugo en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 1 (entre 1 y 2), BNG 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Lugo en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 1 (entre 1 y 2), BNG 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Lugo\">Lugo: el PP, primero en más del 99 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/madrid/index.html": {
+  "title": "<title>Encuesta Madrid elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Madrid: el PP, primero en el 97 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 16, PSOE 11, Vox 8, Sumar 3. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Madrid: el PP, primero en el 97 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Madrid en las generales del 29N según la media de encuestas: PP 16 (entre 14 y 18), PSOE 11 (entre 9 y 13), Vox 8 (entre 7 y 10), Sumar 3 (entre 2 y 4), Podemos 0 (entre 0 y 1), SALF 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Madrid en las generales del 29N según la media de encuestas: PP 16 (entre 14 y 18), PSOE 11 (entre 9 y 13), Vox 8 (entre 7 y 10), Sumar 3 (entre 2 y 4), Podemos 0 (entre 0 y 1), SALF 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Madrid\">Madrid: el PP, primero en el 97 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/malaga/index.html": {
+  "title": "<title>Encuesta Málaga elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Málaga: el PP, primero en el 91 % de las simulaciones; el CIS también le da la horquilla más alta. Escaños: PP 4, PSOE 3, Vox 3, Adelante Andalucía 1.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Málaga: el PP, primero en el 91 % de las simulaciones; el CIS también le da la horquilla más alta\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Málaga en las generales del 29N según la media de encuestas: PP 4 (entre 4 y 5), PSOE 3 (entre 3 y 4), Vox 3 (entre 2 y 3), Adelante Andalucía 1 (entre 0 y 2), Sumar 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Málaga en las generales del 29N según la media de encuestas: PP 4 (entre 4 y 5), PSOE 3 (entre 3 y 4), Vox 3 (entre 2 y 3), Adelante Andalucía 1 (entre 0 y 2), Sumar 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Málaga\">Málaga: el PP, primero en el 91 % de las simulaciones; el CIS también le da la horquilla más alta</h1>"
+ },
+ "encuestas/melilla/index.html": {
+  "title": "<title>Encuesta Melilla elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Melilla: el PP, primero en el 99 % de las simulaciones; el CIS también le da el escaño. Escaños: PP 1. Mira la horquilla de cada partido; actualizado el 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Melilla: el PP, primero en el 99 % de las simulaciones; el CIS también le da el escaño\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Melilla en las generales del 29N según la media de encuestas: PP 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Melilla en las generales del 29N según la media de encuestas: PP 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Melilla\">Melilla: el PP, primero en el 99 % de las simulaciones; el CIS también le da el escaño</h1>"
+ },
+ "encuestas/murcia/index.html": {
+  "title": "<title>Encuesta Murcia elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Murcia: el PP, primero en el 90 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 4, Vox 3, PSOE 3. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Murcia: el PP, primero en el 90 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Murcia en las generales del 29N según la media de encuestas: PP 4 (entre 4 y 5), Vox 3 (entre 3 y 4), PSOE 3 (entre 2 y 3). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Murcia en las generales del 29N según la media de encuestas: PP 4 (entre 4 y 5), Vox 3 (entre 3 y 4), PSOE 3 (entre 2 y 3). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Murcia\">Murcia: el PP, primero en el 90 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/navarra/index.html": {
+  "title": "<title>Encuesta Navarra elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Navarra: el PSOE, primero en el 83 % de las simulaciones; el CIS también le da la horquilla más alta. Escaños: PSOE 2, UPN-PP 2, EH Bildu 1.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Navarra: el PSOE, primero en el 83 % de las simulaciones; el CIS también le da la horquilla más alta\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Navarra en las generales del 29N según la media de encuestas: PSOE 2, UPN-PP 2 (entre 1 y 2), EH Bildu 1 (entre 1 y 2), Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Navarra en las generales del 29N según la media de encuestas: PSOE 2, UPN-PP 2 (entre 1 y 2), EH Bildu 1 (entre 1 y 2), Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Navarra\">Navarra: el PSOE, primero en el 83 % de las simulaciones; el CIS también le da la horquilla más alta</h1>"
+ },
+ "encuestas/ourense/index.html": {
+  "title": "<title>Encuesta Ourense elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Ourense: el PP, primero en más del 99 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 3, PSOE 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Ourense: el PP, primero en más del 99 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Ourense en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 1 (entre 1 y 2), BNG 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Ourense en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 1 (entre 1 y 2), BNG 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Ourense\">Ourense: el PP, primero en más del 99 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/palencia/index.html": {
+  "title": "<title>Encuesta Palencia elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Palencia: el PP, primero en el 92 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 2, PSOE 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Palencia: el PP, primero en el 92 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Palencia en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1, Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Palencia en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1, Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Palencia\">Palencia: el PP, primero en el 92 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/pontevedra/index.html": {
+  "title": "<title>Encuesta Pontevedra elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Pontevedra: el PP, primero en el 93 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 3, PSOE 3, BNG 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Pontevedra: el PP, primero en el 93 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Pontevedra en las generales del 29N según la media de encuestas: PP 3 (entre 3 y 4), PSOE 3 (entre 2 y 3), BNG 1 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Pontevedra en las generales del 29N según la media de encuestas: PP 3 (entre 3 y 4), PSOE 3 (entre 2 y 3), BNG 1 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Pontevedra\">Pontevedra: el PP, primero en el 93 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/salamanca/index.html": {
+  "title": "<title>Encuesta Salamanca elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Salamanca: el PP, primero en más del 99 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 2, PSOE 1, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Salamanca: el PP, primero en más del 99 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Salamanca en las generales del 29N según la media de encuestas: PP 2, PSOE 1, Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Salamanca en las generales del 29N según la media de encuestas: PP 2, PSOE 1, Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Salamanca\">Salamanca: el PP, primero en más del 99 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/santa-cruz-de-tenerife/index.html": {
+  "title": "<title>Encuesta Santa Cruz de Tenerife elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Santa Cruz de Tenerife: el PP, primero en el 50 % de las simulaciones; el CIS da más escaños al PSOE. Escaños: PP 2, PSOE 2, Vox 2, CC 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Santa Cruz de Tenerife: el PP, primero en el 50 % de las simulaciones; el CIS da más escaños al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Santa Cruz de Tenerife en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2 (entre 2 y 3), Vox 2 (entre 1 y 2), CC 1 (entre 1 y 2), Unidad del Pueblo Canario 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Santa Cruz de Tenerife en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2 (entre 2 y 3), Vox 2 (entre 1 y 2), CC 1 (entre 1 y 2), Unidad del Pueblo Canario 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Santa Cruz de Tenerife\">Santa Cruz de Tenerife: el PP, primero en el 50 % de las simulaciones; el CIS da más escaños al PSOE</h1>"
+ },
+ "encuestas/segovia/index.html": {
+  "title": "<title>Encuesta Segovia elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Segovia: el PP, primero en más del 99 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 2, PSOE 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Segovia: el PP, primero en más del 99 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Segovia en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1, Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Segovia en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1, Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Segovia\">Segovia: el PP, primero en más del 99 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/sevilla/index.html": {
+  "title": "<title>Encuesta Sevilla elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Sevilla: el PSOE, primero en el 62 % de las simulaciones. Escaños: PSOE 4, PP 4, Vox 2, Adelante Andalucía 1, Sumar 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Sevilla: el PSOE, primero en el 62 % de las simulaciones; el CIS también le da la horquilla más alta\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Sevilla en las generales del 29N según la media de encuestas: PSOE 4 (entre 3 y 5), PP 4 (entre 3 y 4), Vox 2 (entre 2 y 3), Adelante Andalucía 1 (entre 1 y 2), Sumar 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Sevilla en las generales del 29N según la media de encuestas: PSOE 4 (entre 3 y 5), PP 4 (entre 3 y 4), Vox 2 (entre 2 y 3), Adelante Andalucía 1 (entre 1 y 2), Sumar 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Sevilla\">Sevilla: el PSOE, primero en el 62 % de las simulaciones; el CIS también le da la horquilla más alta</h1>"
+ },
+ "encuestas/soria/index.html": {
+  "title": "<title>Encuesta Soria elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Soria: el PP, primero en el 95 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 1, PSOE 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Soria: el PP, primero en el 95 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Soria en las generales del 29N según la media de encuestas: PP 1, PSOE 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Soria en las generales del 29N según la media de encuestas: PP 1, PSOE 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Soria\">Soria: el PP, primero en el 95 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/tarragona/index.html": {
+  "title": "<title>Encuesta Tarragona elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Tarragona: el PSOE, primero en el 94 % de las simulaciones; el CIS también lo pone primero. Escaños: PSOE 3, ERC 1, Vox 1, PP 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Tarragona: el PSOE, primero en el 94 % de las simulaciones; el CIS también lo pone primero\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Tarragona en las generales del 29N según la media de encuestas: PSOE 3 (entre 2 y 3), ERC 1 (entre 1 y 2), Vox 1, PP 1, Junts 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Tarragona en las generales del 29N según la media de encuestas: PSOE 3 (entre 2 y 3), ERC 1 (entre 1 y 2), Vox 1, PP 1, Junts 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Tarragona\">Tarragona: el PSOE, primero en el 94 % de las simulaciones; el CIS también lo pone primero</h1>"
+ },
+ "encuestas/teruel/index.html": {
+  "title": "<title>Encuesta Teruel elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Teruel: el PP, primero en el 87 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 1, PSOE 1, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Teruel: el PP, primero en el 87 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Teruel en las generales del 29N según la media de encuestas: PP 1 (entre 1 y 2), PSOE 1, Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Teruel en las generales del 29N según la media de encuestas: PP 1 (entre 1 y 2), PSOE 1, Vox 1 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Teruel\">Teruel: el PP, primero en el 87 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/toledo/index.html": {
+  "title": "<title>Encuesta Toledo elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Toledo: el PP, primero en el 82 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 2, PSOE 2, Vox 2. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Toledo: el PP, primero en el 82 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Toledo en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2, Vox 2 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Toledo en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2, Vox 2 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Toledo\">Toledo: el PP, primero en el 82 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/valencia/index.html": {
+  "title": "<title>Encuesta Valencia elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Valencia: el PP, primero en el 62 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 5, PSOE 5, Vox 4, Sumar 2. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Valencia: el PP, primero en el 62 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Valencia en las generales del 29N según la media de encuestas: PP 5 (entre 5 y 6), PSOE 5 (entre 4 y 6), Vox 4 (entre 3 y 4), Sumar 2 (entre 2 y 3). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Valencia en las generales del 29N según la media de encuestas: PP 5 (entre 5 y 6), PSOE 5 (entre 4 y 6), Vox 4 (entre 3 y 4), Sumar 2 (entre 2 y 3). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Valencia\">Valencia: el PP, primero en el 62 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/valladolid/index.html": {
+  "title": "<title>Encuesta Valladolid elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Valladolid: el PP, primero en el 94 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 2, PSOE 2, Vox 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Valladolid: el PP, primero en el 94 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Valladolid en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2 (entre 1 y 2), Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Valladolid en las generales del 29N según la media de encuestas: PP 2 (entre 2 y 3), PSOE 2 (entre 1 y 2), Vox 1. Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Valladolid\">Valladolid: el PP, primero en el 94 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ },
+ "encuestas/zamora/index.html": {
+  "title": "<title>Encuesta Zamora elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Zamora: el PP, primero en el 98 % de las simulaciones; el CIS da una horquilla más alta al PSOE. Escaños: PP 2, PSOE 1. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Zamora: el PP, primero en el 98 % de las simulaciones; el CIS da una horquilla más alta al PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Zamora en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1, Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Zamora en las generales del 29N según la media de encuestas: PP 2 (entre 1 y 2), PSOE 1, Vox 0 (entre 0 y 1). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Zamora\">Zamora: el PP, primero en el 98 % de las simulaciones; el CIS da una horquilla más alta al PSOE</h1>"
+ },
+ "encuestas/zaragoza/index.html": {
+  "title": "<title>Encuesta Zaragoza elecciones generales 2026: escaños de cada partido</title>",
+  "description": "<meta name=\"description\" content=\"Zaragoza: el PP, primero en el 82 % de las simulaciones; el CIS lo empata con el PSOE. Escaños: PP 3, PSOE 2, Vox 2. Horquillas al 23 nov.\">",
+  "og_title": "<meta property=\"og:title\" content=\"Zaragoza: el PP, primero en el 82 % de las simulaciones; el CIS lo empata con el PSOE\">",
+  "og_description": "<meta property=\"og:description\" content=\"Escaños de Zaragoza en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 2 (entre 2 y 3), Vox 2 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\">",
+  "ld_description": "  \"description\": \"Escaños de Zaragoza en las generales del 29N según la media de encuestas: PP 3 (entre 2 y 3), PSOE 2 (entre 2 y 3), Vox 2 (entre 1 y 2). Modelo de Mapa Electoral, actualizado el 23 de noviembre de 2026.\",",
+  "h1": "<h1 data-miga=\"Zaragoza\">Zaragoza: el PP, primero en el 82 % de las simulaciones; el CIS lo empata con el PSOE</h1>"
+ }
+}

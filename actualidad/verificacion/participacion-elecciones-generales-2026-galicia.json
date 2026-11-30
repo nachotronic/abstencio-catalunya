@@ -1,0 +1,204 @@
+{
+  "pieza": "participacion-elecciones-generales-2026-galicia",
+  "cifras": [
+    {
+      "texto": "las 18.00 había votado el 68,2 % de los electores residentes",
+      "cifra": "68,2",
+      "calculo": "D[\"C18\"]"
+    },
+    {
+      "texto": "Ministerio del Interior: 12,2 puntos más que a la",
+      "cifra": "12,2",
+      "calculo": "D[\"DC18\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (56,0 %). En el conjunto de",
+      "cifra": "56,0",
+      "calculo": "D[\"H\"][7][\"p18\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 68,1 %.",
+      "cifra": "68,1",
+      "calculo": "D[\"E18\"]"
+    },
+    {
+      "texto": "las 14.00, había votado el 43,8 % de los electores residentes",
+      "cifra": "43,8",
+      "calculo": "D[\"C14\"]"
+    },
+    {
+      "texto": "Interior por municipio. Son 4,8 puntos más que a la",
+      "cifra": "4,8",
+      "calculo": "D[\"DC\"]"
+    },
+    {
+      "texto": "misma hora de julio de 2023 (39,0 %). En el conjunto de",
+      "cifra": "39,0",
+      "calculo": "D[\"H\"][7][\"p14\"]"
+    },
+    {
+      "texto": "el conjunto de España, el 45,7 %.",
+      "cifra": "45,7",
+      "calculo": "D[\"E14\"]"
+    },
+    {
+      "texto": "alta es la de Pontevedra (69,4 %) y la más baja, la",
+      "cifra": "69,4",
+      "calculo": "D[\"PROV18\"][\"Pontevedra\"][\"q26\"]"
+    },
+    {
+      "texto": "la más baja, la de Lugo (66,2 %). Frente a las 18.00",
+      "cifra": "66,2",
+      "calculo": "D[\"PROV18\"][\"Lugo\"][\"q26\"]"
+    },
+    {
+      "texto": "las 18.00 de 2023, sube en 4 de 4: Ourense, +12,8",
+      "cifra": "4",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "18.00 de 2023, sube en 4 de 4: Ourense, +12,8 puntos;",
+      "cifra": "4",
+      "calculo": "sum(1 for v in D[\"PROV18\"].values() if v[\"dq\"] > 0)"
+    },
+    {
+      "texto": "sube en 4 de 4: Ourense, +12,8 puntos; A Coruña, +12,2",
+      "cifra": "12,8",
+      "calculo": "D[\"PROV18\"][\"Ourense\"][\"dq\"]"
+    },
+    {
+      "texto": "+12,8 puntos; A Coruña, +12,2 puntos; Lugo, +12,1",
+      "cifra": "12,2",
+      "calculo": "D[\"PROV18\"][\"A Coruña\"][\"dq\"]"
+    },
+    {
+      "texto": "Coruña, +12,2 puntos; Lugo, +12,1 puntos; Pontevedra,",
+      "cifra": "12,1",
+      "calculo": "D[\"PROV18\"][\"Lugo\"][\"dq\"]"
+    },
+    {
+      "texto": "+12,1 puntos; Pontevedra, +11,9 puntos.",
+      "cifra": "11,9",
+      "calculo": "D[\"PROV18\"][\"Pontevedra\"][\"dq\"]"
+    },
+    {
+      "texto": "14.00 sube frente a 2023 en 4 de 4. Donde más sube",
+      "cifra": "4",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
+    },
+    {
+      "texto": "sube frente a 2023 en 4 de 4. Donde más sube es en",
+      "cifra": "4",
+      "calculo": "sum(1 for v in D[\"PROV\"].values() if v[\"d\"] > 0)"
+    },
+    {
+      "texto": "Donde más sube es en Lugo (+5,4 puntos), y donde menos",
+      "cifra": "5,4",
+      "calculo": "D[\"PROV\"][\"Lugo\"][\"d\"]"
+    },
+    {
+      "texto": "menos sube, en Pontevedra (+3,9).",
+      "cifra": "3,9",
+      "calculo": "D[\"PROV\"][\"Pontevedra\"][\"d\"]"
+    },
+    {
+      "texto": "Entre los 18 municipios con más de",
+      "cifra": "18",
+      "calculo": "len(D[\"MUN20\"])"
+    },
+    {
+      "texto": "las 14.00 es en Ourense (+8,2 puntos), y donde menos",
+      "cifra": "8,2",
+      "calculo": "D[\"MUN20\"][\"Ourense\"][\"d\"]"
+    },
+    {
+      "texto": "donde menos sube, en Cangas (+2,3).",
+      "cifra": "2,3",
+      "calculo": "D[\"MUN20\"][\"Cangas\"][\"d\"]"
+    },
+    {
+      "texto": "participación a las 14.00, de media +7,7 puntos, el PP sacó en",
+      "cifra": "7,7",
+      "calculo": "D[\"Q\"][4][\"d\"]"
+    },
+    {
+      "texto": "puntos, el PP sacó en 2023 el 44,6 % del voto a candidaturas,",
+      "cifra": "44,6",
+      "calculo": "D[\"Q\"][4][\"PP\"]"
+    },
+    {
+      "texto": "candidaturas, y el PSOE, el 31,3 %. En la quinta parte",
+      "cifra": "31,3",
+      "calculo": "D[\"Q\"][4][\"PSOE\"]"
+    },
+    {
+      "texto": "parte donde menos sube (+1,9 puntos de media), el",
+      "cifra": "1,9",
+      "calculo": "D[\"Q\"][0][\"d\"]"
+    },
+    {
+      "texto": "de media), el PP sacó el 47,2 %, y el PSOE, el 28,1",
+      "cifra": "47,2",
+      "calculo": "D[\"Q\"][0][\"PP\"]"
+    },
+    {
+      "texto": "el 47,2 %, y el PSOE, el 28,1 %.",
+      "cifra": "28,1",
+      "calculo": "D[\"Q\"][0][\"PSOE\"]"
+    },
+    {
+      "texto": "participación a las 14.00Los 313 municipios en Galicia,",
+      "cifra": "313",
+      "calculo": "D[\"NSEC\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "18 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
+    },
+    {
+      "texto": "18 municipios con más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "Umbral de la tabla: municipios con más de 20.000 electores."
+    },
+    {
+      "texto": "provinciaDiferencia frente a las 14.00 de julio de 2023,",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "municipioDiferencia frente a las 14.00 de julio de 2023.",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "baja la participación a las 14.00Los 313 municipios",
+      "cifra": "14",
+      "motivo": "Hora del avance."
+    },
+    {
+      "texto": "frente a 2023 y repartidos en cinco grupos con un número",
+      "cifra": "cinco",
+      "motivo": "Método: cinco grupos con el mismo número de electores."
+    }
+  ],
+  "permitir_espana": []
+}
