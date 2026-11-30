@@ -24,6 +24,8 @@
   const pctEsc = v => v != null && v >= 0.9995 && v < 1 ? Math.min(Math.round(v * 10000) / 100, 99.99).toFixed(2).replace('.', ',') + '%' : pct(v);
   const eur = v => v == null ? '–' : v.toLocaleString('es-ES') + ' €';
   const num = v => v == null ? '–' : v.toLocaleString('es-ES');
+  // votos, con punto de miles también en los de cuatro cifras (toLocaleString no lo pone en es-ES: 1234, no 1.234)
+  const votos = v => v == null ? '–' : String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 
   // ---------- geometría: anillos con coordenadas en deltas enteros
   function decode(d) {
@@ -447,15 +449,17 @@
   // El 29N, una fila por partido con su barra de ahora y, debajo, la de 2023 (más fina y clara): compacto para el móvil
   function compara(d, i, y) {
     const v = (yy, f) => d[yy + '_' + f.cod] ? d[yy + '_' + f.cod][i] : null, ya = y ? [y, '2023_07'] : ['2023_07'];
+    const val = y && d[y + '_val'] ? d[y + '_val'][i] : null;   // votos válidos del 29N: cuota × válidos = votos de la familia
     const rows = FAM.map(f => ({ f, a: y ? v(y, f) : null, b: v('2023_07', f) }))
       .filter(r => (r.a || 0) > .005 || (r.b || 0) > .005).sort((p, q) => ((q.a ?? q.b) || 0) - ((p.a ?? p.b) || 0)).slice(0, 7);
     if (!rows.length) return '<p class="t-na">Sin resultados.</p>';
     const max = Math.max(...rows.map(r => Math.max(r.a || 0, r.b || 0)));
     const bar = (x, col, alto, op) => `<span style="display:block;height:${alto}px;margin:1px 0;border-radius:0 3px 3px 0;width:${x ? Math.max(1.5, x / max * 100) : 0}%;background:${col};opacity:${op}"></span>`;
-    return (y ? '<p class="t-na" style="margin:4px 0 2px">Barra gruesa, 29N; fina, 2023</p>' : '')
+    return (y ? `<p class="t-na" style="margin:4px 0 2px">Barra gruesa, 29N; fina, 2023${val ? '. Votos del 29N' : ''}</p>` : '')
       + '<table class="t-bars">' + rows.map(r => `<tr><th><span style="display:inline-block;max-width:120px;line-height:1.15;white-space:normal">${escH(nomL(r.f, ya[0], i))}</span></th>`
       + `<td>${y ? bar(r.a, r.f.color, 9, 1) : ''}${bar(r.b, r.f.color, y ? 4 : 9, y ? .45 : 1)}</td>`
-      + `<td class="n" style="line-height:1.1">${y ? `${pct(r.a)}<br><span class="mut" style="font-size:11px">${pct(r.b)}</span>` : pct(r.b)}</td></tr>`).join('') + '</table>';
+      + `<td class="n" style="line-height:1.1">${y ? `${pct(r.a)}<br><span class="mut" style="font-size:11px">${pct(r.b)}</span>` : pct(r.b)}</td>`
+      + (val ? `<td class="n" style="width:auto;padding-left:8px;vertical-align:top">${r.a != null ? votos(r.a * val) : '–'}</td>` : '') + '</tr>').join('') + '</table>';
   }
   function ficha(d, i, isSec, yo) {
     const eAv = !yo && !isSec && ELEC.find(x => x.cod === st.y && x.avance);
@@ -479,7 +483,7 @@
     const e = ELEC.find(x => x.cod === y).nombre;
     const title = isSec ? `${MUN.nombre[mi]} · sección ${d.cod[i].slice(5, 7)}-${d.cod[i].slice(7)}` : MUN.nombre[i];
     const sub = isSec ? MUN.provs[MUN.prov[mi]] : MUN.provs[MUN.prov[i]];
-    const max = rows.length ? rows[0].v : 1;
+    const max = rows.length ? rows[0].v : 1, val = d[y + '_val'] ? d[y + '_val'][i] : null;   // válidos (solo el 29N, con los votos de Interior)
     let h = `<div class="t-h">${title}</div><div class="t-s">${sub || ''} · ${e}</div>`;
     const vivo = !yo && !isSec && META.directo && y === META.directo.eleccion && d['2023_07_part'];
     if (vivo) {
@@ -490,7 +494,7 @@
     }
     if (g === EMPATE) h += '<p class="t-na">Empate: los dos primeros tuvieron los mismos votos.</p>';
     if (!rows.length) h += `<p class="t-na">Sin resultados para esta elección con estos límites${isSec ? ' de sección' : ''}.</p>`;
-    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td></tr>`).join('') + '</table>';
+    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td>${val ? `<td class="n" style="width:auto;padding-left:8px">${votos(r.v * val)}</td>` : ''}</tr>`).join('') + '</table>';
     if (d[y + '_SUMAR_B'] && d[y + '_SUMAR_B'][i] && SEGUNDA[y]) h +=   // aunque la segunda lista no quepa entre las seis filas
       '<p class="t-na">En esta elección el espacio de Sumar / Podemos / IU fue en dos listas: van por separado, y el más votado se calcula lista a lista.</p>';
     if (REPUBLICA(y)) {
@@ -1107,7 +1111,7 @@
         const i = idx[c]; if (i == null) continue;
         const [ce, vot, bl, , ...v] = a, val = v.reduce((s, x) => s + x, 0) + bl;
         if (!ce || !val) continue;
-        o.part[i] = vot / ce;
+        o.part[i] = vot / ce; (o.val || (o.val = new Array(n).fill(null)))[i] = val;
         const f = new Array(FCOD.length).fill(0); v.forEach((x, k) => { if (fk[k] >= 0) f[fk[k]] += x; });
         FCOD.forEach((cc, k) => { o[cc][i] = f[k] / val; });
         let m = -1; v.forEach((x, k) => { if (m < 0 || x > v[m]) m = k; });
@@ -1123,7 +1127,7 @@
     if (F.secc && (F.secc.av || []).length + (F.secc.esc || []).length) { const nuevo = !SECC || SECC.t !== F.secc.t; SECC = F.secc; if (nuevo) setTimeout(loadVisible, 0); }
     const y = F.eleccion || META.directo.eleccion, fam = F.siglas.map(famDe), fk = fam.map(c => FCOD.indexOf(c));
     const n = MUN.cod.length, idx = {}; MUN.cod.forEach((c, i) => idx[c] = i);
-    const col = { part: new Array(n).fill(null), gana: new Array(n).fill(-1), esc: new Array(n).fill(null) };
+    const col = { part: new Array(n).fill(null), gana: new Array(n).fill(-1), esc: new Array(n).fill(null), val: new Array(n).fill(null) };
     FCOD.forEach(c => col[c] = new Array(n).fill(null));
     const prov = {}, nat = { ct: 0, ce: 0, val: 0, f: new Array(FCOD.length).fill(0) };
     for (const [c, a] of Object.entries(F.mun)) {
@@ -1136,7 +1140,7 @@
       if (i == null) continue;
       col.esc[i] = ct ? ce / ct : null;
       if (!ce || !val) continue;
-      col.part[i] = vot / ce;
+      col.part[i] = vot / ce; col.val[i] = val;
       FCOD.forEach((c, k) => { col[c][i] = f[k] / val; });
       // el ganador, lista a lista (no la suma de la familia: PP y UPN, o dos listas del espacio de Sumar, van aparte);
       // una lista sin familia que gana se pinta como «Otros», nunca como la familia que quedó segunda
@@ -1432,7 +1436,7 @@
     return `<b>${escH(o.n)}</b><br><span class="mut">${hist ? `${(ELEC.find(e => e.cod === st.y) || {}).nombre || st.y} · votos de cada lista, con el voto desde el extranjero (Interior)` : `${pct(o.esc / 100)} escrutado · ${o.el} escaños · datos de Interior`}</span>`
       + '<table style="border-collapse:collapse;margin-top:6px;font-size:13px">' + fil.map(([s, v, e, fm]) => {
         const k2 = FCOD.indexOf(hist ? fm || 'OTROS' : famDe(s)), col = FAM[k2] ? FAM[k2].color : '#999';
-        return `<tr><td style="padding:2px 8px 2px 0"><span style="color:${col}">●</span> ${escH(hist ? s : NOMBRE_CORTO(s))}</td><td style="text-align:right;font-family:var(--mono)">${pct(val ? v / val : 0)}</td>${hist ? '' : `<td style="text-align:right;padding-left:8px;font-weight:700">${e || 0}</td>`}</tr>`;
+        return `<tr><td style="padding:2px 8px 2px 0"><span style="color:${col}">●</span> ${escH(hist ? s : NOMBRE_CORTO(s))}</td><td style="text-align:right;font-family:var(--mono)">${pct(val ? v / val : 0)}</td><td style="text-align:right;font-family:var(--mono);padding-left:8px">${votos(v)}</td>${hist ? '' : `<td style="text-align:right;padding-left:8px;font-weight:700">${e || 0}</td>`}</tr>`;
       }).join('') + '</table>';
   }
   function agNivel(O) {   // {cod: {n, esc, el, bl, c: [[siglas, votos, escaños]]}} -> con el ganador lista a lista y su porcentaje
