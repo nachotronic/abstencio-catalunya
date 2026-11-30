@@ -25,6 +25,8 @@
   const PRV = caja.dataset.pr || '';   // páginas de resultados de cada provincia: solo esa provincia
   const nombre = PRV ? NOMPR[PRV] : CMS.length ? CMS.map(c => NOMCM[c]).join(' y ') : 'España';
   const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  // escrutado (en %): de 99,95 a 100 (sin llegar) con dos decimales, para no poner «100,0 %» antes de tiempo
+  const f1e = x => x >= 99.95 && x < 100 ? Math.min(Math.round(x * 100) / 100, 99.99).toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : f1(x);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let EN = 0, ULT = null;
   const q = u => u + '?t=' + Date.now();
@@ -66,7 +68,7 @@
   function pinta(F) {
     const R = calcula(F); if (!R || R.tot == null) { caja.hidden = true; return; }
     const hora = F.actualizado ? new Date(F.actualizado).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' }) : '';
-    const tit = R.modo === 'esc' ? `${esc(nombre)}: participación del ${f1(R.tot)} %, con el ${f1(R.esc * 100)} % escrutado`
+    const tit = R.modo === 'esc' ? `${esc(nombre)}: participación del ${f1(R.tot)} %, con el ${f1e(R.esc * 100)} % escrutado`
       : `${esc(nombre)}: a las ${R.k ? '18:00' : '14:00'} ha votado el ${f1(R.tot)} %`;
     const nota = R.modo === 'esc' ? `Votantes de las mesas ya escrutadas, sobre su censo (residentes en España). Escrutinio provisional del Ministerio del Interior${hora ? ', a las ' + hora : ''}. Se actualiza cada minuto.`
       : `${R.k ? '2.º' : '1.er'} avance del Ministerio del Interior, sin voto por correo. Desde las 21:00, aquí la participación del escrutinio, en cuanto llegue. Se actualiza cada minuto.`;
