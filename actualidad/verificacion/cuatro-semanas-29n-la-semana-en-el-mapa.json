@@ -1,0 +1,28 @@
+{
+ "pieza": "cuatro-semanas-29n-la-semana-en-el-mapa",
+ "cifras": [],
+ "externas": [
+  {
+   "texto": "la primera vez que los 74 municipios afectados",
+   "fuente": "https://mapaelectoral.es/actualidad/dana-pueblos-primeras-generales-29n/"
+  },
+  {
+   "texto": "Tienen 755.341 electores, el 38% de la provincia.",
+   "fuente": "https://mapaelectoral.es/actualidad/dana-pueblos-primeras-generales-29n/"
+  },
+  {
+   "texto": "en 2023 el PSOE ganó en 38, el PP en 35 y en uno empataron,",
+   "fuente": "https://mapaelectoral.es/actualidad/dana-pueblos-primeras-generales-29n/"
+  },
+  {
+   "texto": "con 1,5 puntos de diferencia en el conjunto",
+   "fuente": "https://mapaelectoral.es/actualidad/dana-pueblos-primeras-generales-29n/"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "donde murieron 25 personas",
+   "motivo": "Cifra sin cambios desde la versión publicada (6-11-2026); la corrección del 30-11 solo cambia el recuento de municipios ganados"
+  }
+ ]
+}
