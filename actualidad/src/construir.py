@@ -1891,7 +1891,8 @@ PIEZAS = [
         lugar='Bilbao y Donostia',
     ),
     dict(
-        slug='cuatro-semanas-29n-la-semana-en-el-mapa', fecha='2026-10-31', actualizado='2026-11-06 10:55',
+        slug='cuatro-semanas-29n-la-semana-en-el-mapa', fecha='2026-10-31', actualizado='2026-11-30 02:15',
+        correcciones='30-11-2026: en las generales de 2023, el PSOE y el PP empataron en Sot de Chera, con 108 votos cada uno; se había contado como victoria del PP. El PP fue el más votado en 35 municipios, no en 36.',
         titulo='A cuatro semanas del 29N, 250 escaños están casi decididos y 204 candidatos se juegan los otros 100: la semana en que la campaña se paró', serie='29n', figura=0,
         descripcion='Crónica de la semana del 24 al 30 de octubre desde los mapas: las listas del BOE, el pacto de PP y Vox en el Senado, los disturbios de Barcelona, Puente en Valladolid, los pueblos de la DANA y las encuestas. El choque de trenes de Urda paró la precampaña el miércoles.',
         compara='Las cifras de las 25 piezas de Actualidad publicadas entre el 25 y el 30 de octubre: simulaciones del modelo de encuestas con las listas del BOE, resultados de 2023 por sección y municipio, y barómetros del CIS.',
@@ -2986,10 +2987,11 @@ PIEZAS += [
         lugar='Barcelona',
     ),
     dict(
-        slug='dana-pueblos-primeras-generales-29n', fecha='2026-10-29', actualizado='2026-11-06 10:55',
+        slug='dana-pueblos-primeras-generales-29n', fecha='2026-10-29', actualizado='2026-11-30 02:15',
+        correcciones='30-11-2026: en las generales de 2023, el PSOE y el PP empataron en Sot de Chera, con 108 votos cada uno; se había contado como victoria del PP. El PP fue el más votado en 35 municipios, no en 36.',
         foto=dict(src='img/actualidad/fotos/dana-pueblos-primeras-generales-29n.jpg', ancho=1280, alto=720, ia=True,
                   pie='Carlos Mazón, presidente de la Generalitat el día de la riada, entre una urna con sobres y una calle de pueblo con la marca del barro en las fachadas: un collage.'),
-        titulo='Dos años de la DANA: sus 74 pueblos llegan al 29N partidos, 38 del PSOE y 36 del PP', serie='29n',
+        titulo='Dos años de la DANA: sus 74 pueblos llegan al 29N partidos, 38 del PSOE, 35 del PP y un empate', serie='29n',
         descripcion='Hoy se cumplen dos años de la riada que dejó 233 muertos. Los municipios que el Gobierno declaró afectados en la provincia de Valencia votaron por última vez antes de la DANA en las europeas de junio de 2024: el PP ganó en 38 y el PSOE en 36. Su censo ha crecido desde 2023 más que el de España, salvo en seis pueblos del interior.',
         compara='El voto en las generales de 2019 y 2023 y en las europeas de 2019 y 2024 en los 74 municipios de la provincia de Valencia del anexo del Real Decreto-ley 6/2024, frente al resto de la provincia y la capital; y los electores residentes de cada municipio en el censo de 2023 y en el de 2026.',
         limites='No ha habido ninguna elección en estos municipios después de la riada, así que la pieza no mide ningún efecto de la DANA en el voto. La lista del BOE incluye municipios con daños muy distintos y deja fuera de la cuenta las pedanías de la ciudad de Valencia, que no tienen resultados propios. El censo cuenta a los empadronados, no dónde vive cada uno. El estudio alemán citado es de otra inundación, otro país y otro sistema de gobierno.',

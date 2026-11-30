@@ -38,7 +38,7 @@ VIDEOS = [
          fuera=True),   # Nacho, 26-11-2026 13:24: fuera de la portada hasta regenerarlo con 24 (la pieza se corrigió de 27 a 24)
     dict(nombre='ucd-cs', t=8, k='Historia electoral', titulo='De 5.990 municipios a 762: los hundimientos de UCD y Ciudadanos', tuit=''),
     dict(nombre='nunca-gano', t=8, k='Historia electoral', titulo='1.932 municipios donde el PSOE nunca ha ganado, y 864 sin la derecha', tuit=''),
-    dict(nombre='dana', t=8, k='DANA', titulo='Los 74 pueblos de la DANA llegan al 29N partidos: 38 del PSOE y 36 del PP', tuit=''),
+    dict(nombre='dana', t=8, k='DANA', titulo='Los 74 pueblos de la DANA llegan al 29N partidos: 38 del PSOE, 35 del PP y un empate', tuit=''),
     dict(nombre='valladolid', t=8, k='Valladolid', titulo='El quinto escaño de Valladolid, a tres bandas: Redondo sale en el 54 %', tuit=''),
     dict(nombre='israel', t=9.5, k='Israel', titulo='Netanyahu solo llega a 61 con Ra\'am: quién ganó en cada localidad', tuit=''),
     dict(nombre='albiol', t=4, k='Badalona', titulo='Los 50.163 votos de Albiol en Badalona, y lo que valen el 29N', tuit=''),
