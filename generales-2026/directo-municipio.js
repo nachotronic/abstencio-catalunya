@@ -13,6 +13,7 @@
   const BASE = new URL('generales-2026/', RAIZ);
   const A23 = JSON.parse(caja.dataset.r23 || '{}');   // {"part": participación de 2023 sobre el censo residente}
   const pct = x => (x * 100).toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' %';
+  const nf = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');   // 27.237 (también 4 cifras: 1.234)
   const pts = x => (Math.round(x * 1000) === 0 ? '' : x > 0 ? '+' : '−') + Math.abs(x * 100).toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -76,10 +77,13 @@
     if (resto) ord.push({ s: 'Otras', n: resto, col: '#999' });
     const mx = Math.max(...ord.map(x => x.n));
     const part = vot / ce;
-    h += `<p data-tipo="dato">Con el ${pct(escr)} del censo escrutado, la candidatura más votada es ${esc(ord[0].s)}, con el ${pct(ord[0].n / val)} del voto válido. `
+    h += `<p data-tipo="dato">Con el ${pct(escr)} del censo escrutado, la candidatura más votada es ${esc(ord[0].s)}, con el ${pct(ord[0].n / val)} del voto válido (${nf(ord[0].n)} votos). `
       + `Participación: ${pct(part)}` + (A23.part ? ` (${pts(part - A23.part)} puntos frente a 2023, sobre las mesas escrutadas).` : '.') + '</p>';
-    h += '<div class="d-barras">' + ord.map(x => `<div class="d-fila"><span class="d-et">${esc(x.s)}</span>`
-      + `<span class="d-bar"><i style="width:${(x.n / mx * 100).toFixed(1)}%;background:${x.col}"></i></span><span class="d-va">${pct(x.n / val)}</span></div>`).join('') + '</div>';
+    // Votos junto al porcentaje (Nacho, 30-11: «poner los votos junto al porcentaje en el gráfico principal»): el % arriba y los votos
+    // debajo, en pequeño; la última columna se ensancha (auto) para que quepan los votos de Madrid o Barcelona.
+    h += '<div class="d-barras">' + ord.map(x => `<div class="d-fila" style="grid-template-columns:minmax(6em,9.5em) 1fr auto"><span class="d-et">${esc(x.s)}</span>`
+      + `<span class="d-bar"><i style="width:${(x.n / mx * 100).toFixed(1)}%;background:${x.col}"></i></span>`
+      + `<span class="d-va" style="text-align:right">${pct(x.n / val)}<span style="display:block;font-size:12px;line-height:1.2;white-space:nowrap">${nf(x.n)} votos</span></span></div>`).join('') + '</div>';
     h += '<p class="leyenda">Escrutinio provisional del Ministerio del Interior, sobre voto válido (candidaturas más blancos) y sin el voto desde el extranjero (CERA). '
       + 'Cambia hasta el escrutinio definitivo de las juntas electorales. El resultado de 2023, más abajo.</p>';
     caja.querySelector('.d-cuerpo').innerHTML = h;

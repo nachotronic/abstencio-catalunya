@@ -428,7 +428,8 @@ AB = {
             medio='Edito y escribo <a href="/">Mapa Electoral</a>, un medio de datos sobre elecciones en España: resultados por municipio, barrio y sección censal, '
                   'encuestas y análisis. Los datos se publican con licencia CC BY 4.0 y el <a href="' + REPO + '">código está en GitHub</a>. '
                   'Cómo trabajamos: <a href="/atlas/politica-editorial/">política editorial y verificación</a>, '
-                  '<a href="/atlas/correcciones/">correcciones</a> y <a href="/generales-2026/metodologia.html">metodología del mapa</a>.',
+                  '<a href="/atlas/correcciones/">correcciones</a> y <a href="/generales-2026/metodologia.html">metodología del mapa</a>. '
+                  'Medios que nos han citado o han insertado el mapa: <a href="/atlas/nos-citan/">Nos citan</a>.',
             works=[('/', 'Mapa electoral de España: elecciones generales del 29N, municipio a municipio', 'Octubre de 2026'),
                    ('/encuestas/', 'Encuestas de las elecciones generales 2026, actualizadas a diario', 'Octubre de 2026'),
                    ('/municipio/', 'Fichas de municipios: censo electoral y resultados', 'Octubre de 2026'),

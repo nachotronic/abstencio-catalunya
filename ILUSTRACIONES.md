@@ -20,7 +20,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (194)
+## Pendientes (196)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
@@ -33,7 +33,8 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 | 2026-11-30 | [`renta-voto-secciones-29n`](https://mapaelectoral.es/actualidad/renta-voto-secciones-29n/) | Cuanta más renta, más PP: en el 10 % de secciones más ricas de las grandes ciudades sacó el 57,1 %; en el 10 % más pobre, el 24,1 % | primer gráfico de la pieza |
 | 2026-11-30 | [`vox-cambio-secciones-29n`](https://mapaelectoral.es/actualidad/vox-cambio-secciones-29n/) | Vox subió en 28.740 de las 31.269 secciones que se pueden comparar con el 23J: el mapa barrio a barrio | primer gráfico de la pieza |
 | 2026-11-30 | [`vuelcos-secciones-29n`](https://mapaelectoral.es/actualidad/vuelcos-secciones-29n/) | 4.396 de las 31.916 secciones comparables cambiaron de ganador desde el 23J; el vuelco más repetido, del PSOE al PP, en 2.174 | primer gráfico de la pieza |
-| 2026-11-30 | [`de-donde-salen-votos-vox-29n`](https://mapaelectoral.es/actualidad/de-donde-salen-votos-vox-29n/) | De dónde salen los votos de Vox: uno de cada cinco no votó en 2023 | primer gráfico de la pieza |
+| 2026-11-30 | [`de-donde-salen-votos-vox-29n`](https://mapaelectoral.es/actualidad/de-donde-salen-votos-vox-29n/) | De dónde salen los votantes de Vox: uno de cada cinco no votó en 2023 | primer gráfico de la pieza |
+| 2026-11-30 | [`vox-renta-estudios-29n`](https://mapaelectoral.es/actualidad/vox-renta-estudios-29n/) | Vox crece más donde hay menos universitarios, sea cual sea la renta | primer gráfico de la pieza |
 | 2026-11-30 | [`acierto-encuestas-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/acierto-encuestas-elecciones-generales-29n/) | Elecciones generales: GESOP fue la encuestadora que más acertó el 29N | primer gráfico de la pieza |
 | 2026-11-30 | [`participacion-final-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/participacion-final-elecciones-generales-29n/) | La participación del 29N sube 9,1 puntos, hasta el 79,5 %: la más alta desde 1982 | primer gráfico de la pieza |
 | 2026-11-30 | [`cambios-ganador-municipios-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/cambios-ganador-municipios-elecciones-generales-29n/) | 1.279 municipios cambian de ganador el 29N: el PSOE pierde 159 y ERC gana 219 | primer gráfico de la pieza |
@@ -53,6 +54,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 | 2026-11-30 | [`urda-adamuz-trenes-voto-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/urda-adamuz-trenes-voto-elecciones-generales-29n/) | El PSOE baja 3,4 puntos en Urda y 6,1 en Adamuz, y sube en la Valladolid de Óscar Puente | primer gráfico de la pieza |
 | 2026-11-30 | [`ccaa-gobierno-pp-vox-voto-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/ccaa-gobierno-pp-vox-voto-elecciones-generales-29n/) | Donde gobiernan juntos, Vox sube 4,2 puntos y el PP baja 1,0: el 29N en Andalucía, Aragón, Castilla y León y Extremadura | primer gráfico de la pieza |
 | 2026-11-30 | [`mayorias-congreso-senado-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/mayorias-congreso-senado-elecciones-generales-29n/) | PP y Vox suman 186 escaños, 10 por encima de la mayoría absoluta, y se quedan a 5 senadores de los tres quintos | primer gráfico de la pieza |
+| 2026-11-30 | [`izquierda-europa-consejo-europeo-29n`](https://mapaelectoral.es/actualidad/izquierda-europa-consejo-europeo-29n/) | Elecciones generales: con Feijóo, la izquierda se queda con 2 de los 27 líderes de la UE | primer gráfico de la pieza |
 | 2026-11-29 | [`partidos-29n-valencia-coruna-vigo-donostia`](https://mapaelectoral.es/actualidad/partidos-29n-valencia-coruna-vigo-donostia/) | Fútbol el 29N: 3 de las 4 ciudades que juegan hoy en casa cambiaron de ganador entre 2019 y 2023, y en Donostia el PNV pasó de 99 secciones a 29 | primer gráfico de la pieza |
 | 2026-11-29 | [`participacion-elecciones-generales-2026`](https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026/) | Participación en las elecciones generales 2026: a las 14.00 y a las 18.00, municipio a municipio | primer gráfico de la pieza |
 | 2026-11-29 | [`participacion-elecciones-generales-2026-andalucia`](https://mapaelectoral.es/actualidad/participacion-elecciones-generales-2026-andalucia/) | Participación en Andalucía en las elecciones generales 2026: a las 14.00 y a las 18.00 | primer gráfico de la pieza |

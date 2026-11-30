@@ -27,6 +27,7 @@ import territorios_datos as T  # noqa: E402
 import mapas_svg as MS  # noqa: E402
 import territorios_barrios as TB  # noqa: E402
 import esquema  # noqa: E402
+import insertar_municipio as INS  # noqa: E402
 import paginas as atlas  # noqa: E402  (estilos, piezas y titulares del Atlas)
 from piezas import piezas  # noqa: E402
 from piezas2 import piezas2  # noqa: E402
@@ -870,6 +871,7 @@ def pagina_ciudad(cod):
     h.append(p_('Dato', f'{escape(nombre)} votó {comp} que el conjunto de {escape(conjunto)} ({pct(rp["part"])}). '
                 f'Tiene {num(fila.poblacion)} habitantes (padrón municipal del INE, 2023) y {num(len(sec)) + " secciones censales" if len(sec) > 1 else "una sola sección censal"}.'))
     h.append(f'<p><a class="vermapa" href="{raiz}?m={cod}">Ver {escape(nombre)} {"calle a calle " if b_sec else ""}en el mapa por sección censal</a></p>')
+    h.append(INS.bloque(cod, nombre, raiz))   # «Inserta el mapa de … en tu web»: insertar/?t=<INE> (Nacho, 30-11)
     h.append(enlace_listas([p], raiz))
     h.append(b_censo)
     h.append(b_mesas)
@@ -1398,7 +1400,7 @@ def tema_como_se_vota():
 
 LOREG = 'https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672'
 JEC_EXCUSAS = 'https://www.boe.es/buscar/act.php?id=BOE-A-2011-7705'   # Instrucción 6/2011 de la JEC, texto consolidado
-INE_PLAZOS = 'https://www.ine.es/dyngs/CEL/index.htm?cid=1702'
+INE_PLAZOS = 'https://www.ine.es/oficina_censo/'
 INE_SEDE = 'https://sede.ine.gob.es/'
 CORREOS_29N = 'https://www.correos.com/sala-prensa/ya-se-puede-solicitar-el-voto-por-correo-para-las-elecciones-generales-del-29-de-noviembre/'
 PUBLICO_MESA = 'https://www.publico.es/sociedad/tengo-votar-elecciones-generales-29n-consultar-colegio-mesa-electoral.html'

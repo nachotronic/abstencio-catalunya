@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Vox, sección a sección: un viaje en 3D por los barrios que explican su 29N</title>
+<meta name="description" content="Del techo de Vox en El Ejido a los barrios de Madrid donde más creció, La Rioja y el PP, y el País Vasco de los nuevos votantes: cinco casos en un mapa 3D de 4.400 secciones censales, con los votos del 29N y del 23J.">
+<meta name="author" content="Nacho G. del Álamo">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://mapaelectoral.es/actualidad/vox-3d-secciones-29n/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Vox, sección a sección: un viaje en 3D por los barrios que explican su 29N">
+<meta property="og:description" content="Cinco casos en un mapa 3D de secciones censales: El Ejido, Madrid, La Rioja, Bizkaia y Álava.">
+<meta property="og:url" content="https://mapaelectoral.es/actualidad/vox-3d-secciones-29n/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@_mapaelectoral">
+<meta property="og:image" content="https://mapaelectoral.es/img/compartir/actualidad-vox-3d-secciones-29n.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://mapaelectoral.es/img/compartir/actualidad-vox-3d-secciones-29n.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+[hidden]{display:none!important}
+:root{
+  --bg:#f4f5f8; --surface:#ffffff; --fg:#161a2b; --muted:#5b6178; --rule:#d9dce6; --accent:#3f8227;
+  --display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif; --body:"Newsreader",Georgia,serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --mapbg:#e7eaf1; --card:rgba(255,255,255,.93); --methbg:#e8ebf3; color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12141d; --surface:#1a1d29; --fg:#e8eaf2; --muted:#9aa0b8; --rule:#2c3042; --accent:#7cc95a;
+  --mapbg:#0d0f16; --card:rgba(26,29,41,.93); --methbg:#1b1e2b; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12141d; --surface:#1a1d29; --fg:#e8eaf2; --muted:#9aa0b8; --rule:#2c3042; --accent:#7cc95a;
+  --mapbg:#0d0f16; --card:rgba(26,29,41,.93); --methbg:#1b1e2b; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:1.12rem;line-height:1.6;padding-inline:16px;padding-block:0 64px}
+.col{max-width:68ch;margin-inline:auto}
+.wide{max-width:1180px;margin-inline:auto}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.08;margin:0}
+h1{font-size:clamp(2.1rem,6vw,3.9rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:700;letter-spacing:-.01em;margin-top:3rem;margin-bottom:.8rem}
+p{margin:0 0 1rem}
+a{color:var(--accent)}
+.kicker{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.byline{font-family:var(--mono);font-size:.82rem;color:var(--muted);margin:0}.byline a{color:inherit}
+header{padding-block:28px 8px;display:grid;gap:16px}
+.lede{font-size:1.3rem;line-height:1.5}
+.scrollhint{font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+.topbar{display:flex;flex-wrap:wrap;gap:8px 12px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.site{display:flex;flex-wrap:wrap;gap:4px 16px;font-family:var(--mono);font-size:.78rem}
+.site a{color:var(--muted);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+.site a:hover{color:var(--fg)}
+.site a[aria-current]{color:var(--fg);border-bottom-color:var(--accent)}
+.site .marca{color:var(--fg);font-weight:500}
+.q{margin:14px 0 0;padding-left:12px;border-left:3px solid var(--accent)}
+.q .qt{font-family:var(--display);font-size:1.02rem;line-height:1.32}
+.q cite{display:block;margin-top:6px;font-style:normal;font-family:var(--mono);font-size:.7rem;line-height:1.45;color:var(--muted)}
+.method{font-size:.95rem;background:var(--methbg);border-radius:6px;padding:16px 18px 16px 34px}
+.method li{margin-bottom:.5rem}
+.note{font-family:var(--mono);font-size:.74rem;color:var(--muted);line-height:1.45}
+.g{margin:12px 0 2px}.g svg{display:block;width:100%;height:auto;overflow:visible}.g text{font-family:var(--mono);font-size:10.5px;fill:var(--muted)}.g .lab{fill:var(--fg)}.g .tit{font-family:var(--mono);font-size:.7rem;color:var(--muted);margin:0 0 4px;letter-spacing:.03em}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+/* scrolly */
+.scrolly{position:relative;margin-top:24px;margin-inline:-16px}
+.sticky{position:sticky;top:0;height:100vh;height:100svh;width:100%;background:var(--mapbg);overflow:hidden}
+#deck{position:absolute;inset:0}
+.steps{position:relative;z-index:2;margin-top:-100vh;margin-top:-100svh;padding-bottom:30vh;pointer-events:none}
+.step{min-height:125vh;display:flex;align-items:center;padding-inline:max(16px,4vw)}
+.step:first-child{padding-top:10vh}
+.step.tall{align-items:flex-start}
+.step.tall .card{position:sticky;top:18vh;margin-top:18vh}
+.card{pointer-events:auto;max-width:400px;background:var(--card);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid var(--rule);border-radius:6px;padding:18px 20px;font-size:1.03rem;line-height:1.55;box-shadow:0 8px 30px rgba(0,0,0,.12);opacity:.55;transition:opacity .4s}
+.step.on .card{opacity:1}
+.card p{margin:.55rem 0 0}
+.card .kicker{margin-bottom:2px}
+.card b.v{color:var(--accent)}
+.stops{display:flex;gap:7px;margin:0 0 6px}
+.stops i{width:8px;height:8px;border-radius:50%;background:var(--rule);transition:background .3s,transform .3s}
+.stops i.past{background:color-mix(in srgb,var(--accent) 45%,transparent)}
+.stops i.now{background:var(--accent);transform:scale(1.35)}
+.place{border-bottom:2px solid color-mix(in srgb,var(--accent) 35%,transparent);cursor:pointer;border-radius:2px;transition:background .3s,color .3s}
+.place:hover,.place:focus-visible{color:var(--accent)}
+.place.now{background:var(--accent);color:var(--bg);border-bottom-color:transparent;box-shadow:0 0 0 3px var(--accent)}
+.placelabel{position:absolute;left:0;top:0;z-index:2;pointer-events:none;display:flex;flex-direction:column;align-items:center;will-change:transform}
+.placelabel span{background:var(--card);color:var(--fg);font-family:var(--display);font-weight:700;font-size:15px;line-height:1.2;padding:5px 10px;border-radius:5px;border:1px solid var(--rule);box-shadow:0 2px 10px rgba(0,0,0,.18);white-space:nowrap}
+.placelabel::after{content:"";width:2px;height:34px;background:var(--fg);opacity:.75}
+.maplegend{position:absolute;right:16px;bottom:16px;z-index:3;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:10px 12px;font-family:var(--mono);font-size:.72rem;color:var(--muted);display:grid;gap:4px;max-width:calc(100% - 32px)}
+.maplegend .lgname{color:var(--fg);font-weight:500}
+.ramp{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ramp .sw{display:flex;height:10px;width:170px}
+.ramp .sw span{flex:1}
+.explore{position:absolute;top:16px;right:16px;z-index:4;display:flex;flex-wrap:wrap;gap:8px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:10px;max-width:calc(100% - 32px);font-family:var(--mono);font-size:.74rem}
+.explore label{display:grid;gap:3px;color:var(--muted);flex:1 1 150px;min-width:0}
+select,button{font:inherit;font-family:var(--mono);font-size:.8rem;color:var(--fg);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:6px 8px;max-width:100%}
+.zoombtns{display:flex;gap:4px;align-items:end}
+#vall{align-self:end}
+.attr{position:absolute;left:8px;bottom:6px;z-index:3;font-family:var(--mono);font-size:.6rem;color:var(--muted);background:var(--card);padding:1px 5px;border-radius:3px}.attr a{color:inherit}
+.zoombtns button{width:34px;padding:6px 0;font-size:1rem;line-height:1;cursor:pointer}
+.fallback{position:absolute;inset:auto 16px 50% 16px;z-index:3;text-align:center;font-family:var(--mono);font-size:.85rem;color:var(--muted)}
+.loading{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.tt{background:var(--card);color:var(--fg);border:1px solid var(--rule);border-radius:6px;padding:10px 12px;font-family:var(--mono);font-size:.74rem;display:grid;gap:4px;min-width:220px;max-width:270px}
+.tt .muted{color:var(--muted)}
+.tt .row{display:flex;justify-content:space-between;gap:12px}
+@media (max-width:760px){
+  .sticky{height:50vh;height:50svh;z-index:3;border-bottom:1px solid var(--rule)}
+  .steps{margin-top:0;padding-bottom:6vh}
+  .step{min-height:0;display:block;padding:0 16px 14vh}
+  .step:first-child{padding-top:3vh}
+  .step.tall .card{position:sticky;top:calc(50svh + 8px);margin-top:0}
+  .step[data-step="explore"]{min-height:60svh!important}
+  .card{max-width:none;font-size:1rem;opacity:1;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--surface)}
+  .maplegend{bottom:8px;right:8px;padding:6px 8px;font-size:.62rem;gap:2px}
+  .maplegend .ramp .sw{width:90px}
+  .explore{top:8px;right:8px;padding:8px;gap:6px}
+  .placelabel span{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<div class="wide">
+<header class="col">
+  <div class="topbar"><nav class="site" aria-label="Secciones del sitio"><a class="marca" href="../../">Mapa Electoral</a><a href="../../">Mapa de resultados</a><a href="../../elecciones/">Por territorio</a><a href="../../municipio/">Municipios</a><a href="../../municipio/barrios/">Barrios</a><a href="../../atlas/">Atlas</a><a href="../../actualidad/" aria-current="page">Actualidad</a><a href="../../sobre-mi.html">Sobre mí</a></nav></div>
+  <div class="kicker">Actualidad · Elecciones del 29N · Vox, sección a sección</div>
+  <h1>Vox, sección a sección: un viaje en 3D por los barrios que explican su 29N</h1>
+  <p class="byline">Por <a href="../../sobre-mi.html" rel="author">Nacho G. del Álamo</a> · <time datetime="2026-11-30">30 de noviembre de 2026</time></p>
+  <p class="lede">Vox sacó el 29N el <b>__VOX_TODAS__</b> del voto válido, sin contar el voto exterior. Para entender de dónde salió ese voto hay que bajar a las secciones censales, la unidad más pequeña con resultados. Cinco lugares, en un mapa en tres dimensiones: dónde tiene su techo, dónde creció y dónde no, qué le pasó al PP y qué hicieron los que no votaron en 2023.</p>
+  <p class="scrollhint">Baja para recorrer el mapa ↓ · Los datos de cada sección aparecen al pasar el cursor o tocarla. · <a href="../de-donde-salen-votos-vox-29n/">El reportaje completo: de dónde salen los votantes de Vox</a></p>
+</header>
+</div>
+
+<section class="scrolly" id="scrolly">
+  <div class="sticky" id="sticky">
+    <div id="deck" role="img" aria-label="Mapa 3D del voto a Vox por provincias y por sección censal"></div>
+    <p class="loading" id="loading">Cargando el mapa…</p>
+    <div class="placelabel" id="placelabel" hidden aria-hidden="true"><span></span></div>
+    <div class="maplegend" id="maplegend"></div>
+    <div class="fallback" id="fallback" hidden>Tu navegador no puede mostrar el mapa 3D (WebGL desactivado). El texto recoge los mismos datos.</div>
+    <div class="explore" id="explore" hidden>
+      <label for="vz">Ir a <select id="vz"></select></label>
+      <button type="button" id="vall">Toda España</button>
+      <label for="vc">Color <select id="vc"></select></label>
+      <div class="zoombtns"><button type="button" id="zin" aria-label="Acercar">+</button><button type="button" id="zout" aria-label="Alejar">−</button></div>
+    </div>
+  </div>
+  <div class="steps">
+    <div class="step" data-step="espana"><div class="card">
+      <div class="kicker">España · 52 provincias</div>
+      <p>La altura y el color de cada provincia son su voto a Vox el 29N: cuanto más alta y más oscura, más voto. Las torres más altas están en el sureste: <b>Almería</b> (__P_ALMERIA__) y <b>Murcia</b> (__P_MURCIA__). Donde más subió fue <b>La Rioja</b>, __P_RIOJA_D__.</p>
+      <p>En las __N_COMP__ secciones censales que se pueden comparar con 2023, Vox pasó del __ES_VOX0__ al __ES_VOX__ y subió en __N_SUBEN__. Pero no creció igual en todas. Bajamos a cinco lugares.</p>
+      <blockquote class="q"><div class="qt">«¡Misión cumplida: se va, se va, se va, se va porque le hemos echado todos juntos, ya es el pasado!»</div><cite><b>Santiago Abascal</b>, en la sede de Vox la noche del 29N, según <a href="https://www.infobae.com/espana/agencias/2026/11/29/abascal-tras-el-escrutinio-del-29n-mision-cumplida-se-va/" target="_blank" rel="noopener">Europa Press</a></cite></blockquote>
+    </div></div>
+
+    <div class="step" data-step="ejido"><div class="card">
+      <div class="kicker">El Ejido, Almería · el techo</div>
+      <p>Ahora la altura y el color son el voto a Vox en cada sección. En <span class="place" data-place="El Ejido">El Ejido</span>, en una sección del campo, la 01-013 (en rojo), Vox sacó el <b>__EJ_VOX__</b>. Entre las secciones con al menos 200 electores, ya era la de más voto a Vox de España en 2023 (__EJ_VOX0__), y el 29N solo la supera una de Bellavista, en Sevilla (51,3 %, 234 votos).</p>
+      <p>Ahí Vox no creció en porcentaje: ganó __EJ_DVOTOS__ votos, de __EJ_VOTOS0__ a __EJ_VOTOS__, porque fue a votar más gente (del __EJ_PART0__ al __EJ_PART__ del censo). El __EJ_FUERA__ de sus __EJ_POB__ vecinos nació fuera de España, y el censo electoral, __EJ_CENSO__ personas, es poco más de un tercio de la población.</p>
+      __G_EJIDO__
+      <p>Las torres siguientes están cerca: en <span class="place" data-place="Adra">Adra</span>, la sección 02-003 (42,1 %) y la 05-002 (41,4 %); en <span class="place" data-place="Níjar">Níjar</span>, la 01-010 (41,2 %).</p>
+      <p>Aun así, en el conjunto de España el voto a Vox apenas sigue la proporción de población extranjera: comparando secciones de la misma provincia, la correlación es de 0,02.</p>
+    </div></div>
+
+    <div class="step" data-step="madrid"><div class="card">
+      <div class="kicker">Madrid · dónde vota</div>
+      <p>En la ciudad de Madrid, Vox sacó el __MAD_VOX__. La altura y el color son su voto en cada sección. Sus mejores distritos son Salamanca (__D_SALAMANCA__), Hortaleza (__D_HORTALEZA__) y Villa de Vallecas (__D_VVALLECAS__); el peor, Centro (__D_CENTRO__).</p>
+      <p>El gráfico ordena las secciones por renta: en el 20 % del censo que vive en las que tienen más renta, Vox sacó el __MQ5_VOX__; en el 20 % con menos, el __MQ1_VOX__. En Madrid, Vox vota algo más en los barrios ricos.</p>
+      __G_MADRID__
+    </div></div>
+
+    <div class="step" data-step="madridcambio"><div class="card">
+      <div class="kicker">Madrid · dónde creció</div>
+      <p>Pero si la altura y el color son lo que subió desde 2023 (verde, sube; marrón, baja), el mapa se da la vuelta. En el 20 % del censo con menos renta, Vox pasó del __MQ1_VOX0__ al __MQ1_VOX__: <b>__MQ1_D__</b>. En el 20 % con más, del __MQ5_VOX0__ al __MQ5_VOX__: no creció.</p>
+      <p>Donde más subió fue en el sureste: <span class="place" data-place="Villa de Vallecas">Villa de Vallecas</span> (__DD_VVALLECAS__), <span class="place" data-place="Puente de Vallecas">Puente de Vallecas</span> (__DD_PVALLECAS__) y Vicálvaro (__DD_VICALVARO__). En <span class="place" data-place="Chamartín">Chamartín</span>, Moncloa-Aravaca, Chamberí y Retiro subió menos de un cuarto de punto.</p>
+      __G_MADCAMBIO__
+      <p>Es lo mismo que pasa en toda España: el cambio de Vox sección a sección se asocia sobre todo con los estudios, la ocupación y la renta. En Madrid, la correlación entre la renta y la subida de Vox es de __MAD_R_D__; entre la renta y su voto, de __MAD_R_V__.</p>
+    </div></div>
+
+    <div class="step" data-step="rioja"><div class="card">
+      <div class="kicker">La Rioja · Vox y el PP</div>
+      <p>La Rioja es la provincia donde más subió Vox, y subió en todas sus secciones: en las __RI_N__ que se pueden comparar. Pasó del __RI_VOX0__ al __RI_VOX__. El PP bajó del __RI_PP0__ al __RI_PP__.</p>
+      <p>En el mapa, la altura y el color son lo que subió Vox. El gráfico lo compara con el PP: en el 20 % del censo donde más subió Vox (__RQ5_DV__), el PP perdió __RQ5_DPP__. Donde menos subió (__RQ1_DV__), el PP perdió __RQ1_DPP__. La correlación es de __RI_R__.</p>
+      __G_RIOJA__
+      <p>Es compatible con que votantes del PP se pasaran a Vox, y también con que los dos se disputaran a otros electores. Los datos agregados no permiten distinguirlo. En toda España, la correlación entre los dos cambios es de −0,40 dentro de cada provincia, y los métodos discrepan: la inferencia ecológica ve un saldo casi nulo entre PP y Vox; la encuesta del CIS, unos 380.000 votos netos hacia Vox.</p>
+    </div></div>
+
+    <div class="step" data-step="euskadi"><div class="card">
+      <div class="kicker">Bizkaia y Álava · los que no votaron</div>
+      <p>Donde Vox era más débil, la abstención le aportó más votantes que su propio electorado de 2023. Sacó el __BI_VOX__ en <span class="place" data-place="Bilbao">Bizkaia</span> y el __AL_VOX__ en <span class="place" data-place="Vitoria-Gasteiz">Álava</span>, pero según la inferencia ecológica el 55 % y el 56 % de sus votantes del 29N no habían votado en 2023.</p>
+      <p>La participación se disparó: en Bizkaia, del __BI_PART0__ al __BI_PART__ en las secciones comparables. En el mapa, la altura y el color son lo que subió Vox; el gráfico lo cruza con la participación. En el 20 % del censo donde más subió la participación, Vox subió __EQ5_DV__; donde menos, __EQ1_DV__. Correlación: __EU_R__.</p>
+      __G_EUSKADI__
+      <p>En esa categoría entran quienes se quedaron en casa en 2023 y quienes no podían votar entonces, como los jóvenes que han cumplido 18 años. Los datos por sección no los separan.</p>
+    </div></div>
+
+    <div class="step" data-step="explore"><div class="card">
+      <div class="kicker">Tu turno</div>
+      <p>Ahora el mapa es tuyo, con toda España. <b>Toca una provincia</b> (o elígela en «Ir a», arriba a la derecha) y se cargan sus secciones del 29N en 3D.</p>
+      <p>Con «Color» cambias entre el voto a Vox y lo que subió desde 2023. Usa + y − para acercarte, arrastra para moverte (en el ordenador) y pasa el cursor o toca una sección para ver su ficha. «Toda España» te devuelve al principio.</p>
+    </div></div>
+  </div>
+</section>
+
+<div class="wide">
+<article class="col">
+  <h2>Lo que dicen y lo que no dicen estos mapas</h2>
+  <p>Son datos por sección censal, no por persona. Que Vox suba más donde más sube la participación no quiere decir que los nuevos votantes de cada barrio sean los suyos, ni que donde baja el PP sean sus votantes los que se pasan a Vox: es la falacia ecológica. Para estimar los trasvases hacen falta métodos que cuadren con el resultado y, aun así, discrepan. Lo explicamos en <a href="../de-donde-salen-votos-vox-29n/">«De dónde salen los votantes de Vox: uno de cada cinco no votó en 2023»</a>, y el mapa de todas las secciones de España está en <a href="../vox-cambio-secciones-29n/">«Vox subió en 28.740 de las 31.269 secciones»</a>.</p>
+  <p>Lo que sí coincide en los tres métodos del reportaje: entre el 21 % y el 25 % de los votantes de Vox del 29N no votó en 2023, y el PSOE le aportó entre unos 164.000 votos (según la encuesta del CIS) y 237.000 (según los modelos con datos por sección). La edad no se puede ver en los resultados por sección: según el preelectoral del CIS, Vox y el PSOE iban empatados en cabeza entre los menores de 35 años.</p>
+
+  <h2>Método y fuentes</h2>
+  <ul class="method">
+    <li><b>Votos.</b> Ministerio del Interior, resultados por mesa de las generales del 29 de noviembre de 2026 y del 23 de julio de 2023, sumados por sección censal, sin voto exterior. Porcentajes sobre voto válido (candidaturas y blancos), con todas las candidaturas.</li>
+    <li><b>Comparación con 2023.</b> Solo secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores y sin actas dudosas: el mismo conjunto que las demás piezas por sección de mapaelectoral.es. Las secciones sin comparación aparecen sin altura en los pasos de cambio.</li>
+    <li><b>Grupos del 20 %.</b> Secciones ordenadas por la variable y repartidas en cinco grupos con el mismo censo; el voto de cada grupo es la suma de sus votos entre la suma de su voto válido.</li>
+    <li><b>Correlaciones.</b> Ponderadas por el censo de cada sección. Describen una asociación, no una causa.</li>
+    <li><b>Renta y población.</b> INE, Atlas de Distribución de Renta de los Hogares (renta neta por unidad de consumo) y Censo anual (lugar de nacimiento).</li>
+    <li><b>Inferencia ecológica y encuesta.</b> Las cifras de Bizkaia y Álava (55 % y 56 %) son del modelo lphom provincia a provincia del reportaje sobre los trasvases; las del PP y el PSOE, de ese reportaje y del estudio 3584 del CIS.</li>
+    <li><b>Mapa.</b> deck.gl 9.4, la misma técnica que <a href="../../abstencion.html">«¿Quién no vota en Cataluña?»</a>. Geometría de las secciones del INE simplificada.</li>
+  </ul>
+  <p class="note">Datos y código de esta pieza: <code>src/vox3d/</code> en el repositorio de mapaelectoral.es.</p>
+</article>
+</div>
+
+<script src="https://unpkg.com/deck.gl@9.4.0/dist.min.js"></script>
+<script src="https://unpkg.com/scrollama@3.2.0/build/scrollama.min.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const narrow = () => innerWidth <= 760;
+const fmtPct = (x, k = 1) => x == null ? '—' : (x * 100).toFixed(k).replace('.', ',') + ' %';
+const fmtPt = x => x == null ? '—' : (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x * 100).toFixed(1).replace('.', ',') + ' pt';
+const fmtN = x => x == null ? '—' : Math.round(x).toLocaleString('es-ES');
+const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const RAMPS = {
+  vox: ['#eef6e8','#d4ebc4','#b5dc9c','#93cb73','#72b84f','#559f37','#3f8227','#2b621a'].map(hex),
+  dvox: ['#8c510a','#bf812d','#dfc27d','#e6e1d8','#d6e8cb','#94c47b','#5aa63e','#2f7a1f'].map(hex),
+  dpp: ['#b35806','#e08214','#fdb863','#efe6da','#d8e2f0','#92b4de','#4a83c8','#1f4e9a'].map(hex),
+  renta: ['#f2f0f7','#dadaeb','#bcbddc','#9e9ac8','#807dba','#6a51a3','#54278f','#3f007d'].map(hex),
+  part: ['#f7fbff','#deebf7','#c6dbef','#9ecae1','#6baed6','#4292c6','#2171b5','#084594'].map(hex)
+};
+// variables de color: f(s) da el valor de la sección i
+const CV = {
+  v:     { name: 'Voto a Vox, 29N', ramp: 'vox', dom: [0, .4], fmt: fmtPct, f: i => D.v[i] },
+  dv:    { name: 'Cambio de Vox desde el 23J', ramp: 'dvox', dom: [-.06, .06], fmt: fmtPt, f: i => D.dv[i], div: true },
+  dvr:   { name: 'Cambio de Vox desde el 23J', ramp: 'dvox', dom: [-.16, .16], fmt: fmtPt, f: i => D.dv[i], div: true },
+  vm:    { name: 'Voto a Vox, 29N', ramp: 'vox', dom: [.06, .22], fmt: fmtPct, f: i => D.v[i] },
+  dve:   { name: 'Cambio de Vox desde el 23J', ramp: 'dvox', dom: [-.04, .04], fmt: fmtPt, f: i => D.dv[i], div: true },
+  dpp:   { name: 'Cambio del PP desde el 23J', ramp: 'dpp', dom: [-.16, .16], fmt: fmtPt, f: i => D.dpp[i], div: true },
+  dpa:   { name: 'Cambio de la participación', ramp: 'part', dom: [0, .24], fmt: fmtPt, f: i => D.dpa[i] },
+  renta: { name: 'Renta por unidad de consumo', ramp: 'renta', dom: [10000, 50000], fmt: x => x == null ? '—' : Math.round(x / 1000) + '.000 €', f: i => D.renta[i] }
+};
+// variables de altura
+const HV = {
+  v:   { name: 'Voto a Vox', dom: [0, .45], f: i => D.v[i] },
+  vm:  { name: 'Voto a Vox', dom: [.04, .24], f: i => D.v[i] },
+  dv:  { name: 'Subida de Vox', dom: [0, .07], f: i => D.dv[i] },
+  dvr: { name: 'Subida de Vox', dom: [0, .17], f: i => D.dv[i] },
+  dve: { name: 'Subida de Vox', dom: [0, .045], f: i => D.dv[i] },
+  none:{ name: '', dom: [0, 1], f: () => 0 }
+};
+const SCENES = {
+  espana:       { view: { longitude: -3.6, latitude: 39.6, zoom: 5.25, pitch: 48, bearing: -8 }, prov: true },
+  ejido:        { view: { longitude: -2.55, latitude: 36.95, zoom: 9.2, pitch: 52, bearing: -15 }, c: 'v', h: 'v', mark: '0490201013', z: ['almeria'] },
+  madrid:       { view: { longitude: -3.68, latitude: 40.42, zoom: 10.7, pitch: 52, bearing: -12 }, c: 'vm', h: 'vm', hs: 2.4, z: ['madrid'] },
+  madridcambio: { view: { longitude: -3.68, latitude: 40.42, zoom: 10.7, pitch: 52, bearing: 10 }, c: 'dv', h: 'dv', hs: 2, z: ['madrid'] },
+  rioja:        { view: { longitude: -2.45, latitude: 42.27, zoom: 8.35, pitch: 50, bearing: -10 }, c: 'dvr', h: 'dvr', z: ['rioja'] },
+  euskadi:      { view: { longitude: -2.82, latitude: 43.05, zoom: 8.55, pitch: 50, bearing: 8 }, c: 'dve', h: 'dve', z: ['bizkaia', 'alava'] },
+  explore:      { view: { longitude: -3.6, latitude: 39.9, zoom: 5.3, pitch: 0, bearing: 0 }, c: 'v', h: 'none' }
+};
+// lugares que nombra el texto (centro calculado de sus secciones)
+const PLACEZOOM = { 'El Ejido': 10.4, 'Adra': 11.6, 'Níjar': 10.4, 'Villa de Vallecas': 12.3, 'Puente de Vallecas': 12.6, 'Chamartín': 12.6, 'Bilbao': 10.2, 'Vitoria-Gasteiz': 10.2 };
+const CENTKEY = { 'Villa de Vallecas': 'Madrid · Villa de Vallecas', 'Puente de Vallecas': 'Madrid · Puente de Vallecas', 'Chamartín': 'Madrid · Chamartín' };
+const LABEL = { 'Bilbao': 'Bilbao · Bizkaia', 'Vitoria-Gasteiz': 'Vitoria-Gasteiz · Álava', 'Villa de Vallecas': 'Villa de Vallecas · Madrid', 'Puente de Vallecas': 'Puente de Vallecas · Madrid', 'Chamartín': 'Chamartín · Madrid' };
+const HMAX = 14000, BASEZ = 7.15;
+let D = null, SECS = [], PROVS = [], deckgl = null, camView = null, curScene = null, label = null;
+let state = { c: 'v', h: 'none', prov: false, mark: null };
+const reduceMotion = matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function rampColor(v, x, a) {
+  if (x == null || isNaN(x)) return [150, 150, 160, a * .45];
+  let t = (x - v.dom[0]) / (v.dom[1] - v.dom[0]); t = Math.max(0, Math.min(.9999, t));
+  const c = RAMPS[v.ramp][Math.floor(t * 8)]; return [c[0], c[1], c[2], a];
+}
+const out = i => state.z && !state.z.includes(D.z[i]);
+function colorOf(d) {
+  if (state.mark && D.cod[d.i] === state.mark) return [214, 40, 40, 255];
+  if (out(d.i)) return [150, 150, 160, 60];
+  return rampColor(CV[state.c], CV[state.c].f(d.i), 240);
+}
+function elevOf(d) {
+  const v = HV[state.h], x = v.f(d.i);
+  if (out(d.i)) return 0;
+  if (x == null || isNaN(x) || x <= 0) return 0;
+  return Math.max(0, Math.min(1, (x - v.dom[0]) / (v.dom[1] - v.dom[0]))) * HMAX * (state.hs || 1);
+}
+const PCV = { name: 'Voto a Vox, 29N', ramp: 'vox', dom: [0, .28], fmt: fmtPct };
+// «Tu turno»: color de las provincias y de las secciones cargadas
+const XV = { v: { name: 'Voto a Vox, 29N', ramp: 'vox', dom: [0, .4], fmt: fmtPct, f: r => r[1] },
+             dv: { name: 'Cambio de Vox desde el 23J', ramp: 'dvox', dom: [-.08, .08], fmt: fmtPt, f: r => r[3], div: true } };
+let xc = 'v';
+const isEx = () => curScene === 'explore';
+function provColor(p) {
+  if (isEx()) return xc === 'v' ? rampColor(XV.v, p.v, LOADED.has(p.cod) ? 40 : 215) : rampColor(XV.dv, p.v0 == null ? null : p.v - p.v0, LOADED.has(p.cod) ? 40 : 215);
+  if (!state.prov) return [140, 145, 160, 40];
+  return rampColor(PCV, p.v, 235);
+}
+const esOf = z => Math.max(.02, Math.min(5, Math.pow(2, BASEZ - z)));
+// ---- rótulos: municipios (o distritos de Madrid) de cada caso y, en «Tu turno», provincias. Sin teselas externas.
+let MUNLAB = [];
+const dark = () => (matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme !== 'light') || document.documentElement.dataset.theme === 'dark';
+function callesLayers() {
+  if (state.prov && !isEx()) return [[], []];
+  const fg = dark() ? [235, 237, 245, 255] : [22, 26, 43, 255], halo = dark() ? [16, 18, 28, 230] : [255, 255, 255, 235];
+  const data = isEx() ? [...BB.values()].map(b => ({ name: b.n, pos: [(b.w + b.e) / 2, (b.s + b.nn) / 2], big: true }))
+    : MUNLAB.filter(l => state.z && state.z.includes(l.z) && camView.zoom >= l.minz);
+  return [[], [new deck.TextLayer({ id: 'rotulos', data, parameters: { depthCompare: 'always', depthWriteEnabled: false },
+    getPosition: d => d.pos, getText: d => d.name, getSize: d => d.big ? 13 : 12, getColor: fg, characterSet: 'auto',
+    fontFamily: 'IBM Plex Mono, monospace', fontWeight: 500, fontSettings: { sdf: true }, outlineWidth: 4, outlineColor: halo,
+    updateTriggers: { getColor: [dark()] } })]];
+}
+// ---- «Tu turno»: secciones de toda España, provincia a provincia (geometría del mapa de resultados, valores del 29N)
+const LOADED = new Map(); let EXS = [], LOADING = null;
+async function loadProv(cod) {
+  if (LOADED.has(cod)) return;
+  LOADING = cod; legend();
+  const [g, v] = await Promise.all([fetch(`../../generales-2026/data/sec/${cod}.json`).then(r => r.json()), fetch(`prov/${cod}.json`).then(r => r.json())]);
+  const add = [];
+  g.cod.forEach((c, k) => { const rec = v.c[c] || null; g.poly[k].forEach(f => add.push({ c, rec, m: v.m, polygon: ring(f, g.S) })); });
+  LOADED.set(cod, true); EXS = EXS.concat(add); LOADING = null;
+  deckgl.setProps({ layers: layers() }); legend();
+}
+function exColor(d) { return d.rec ? rampColor(XV[xc], XV[xc].f(d.rec), 235) : [150, 150, 160, 90]; }
+function exElev(d) { const x = d.rec && d.rec[1]; return x ? Math.min(1, x / .45) * HMAX : 0; }
+function layers() {
+  const es = esOf(camView.zoom), ex = isEx();
+  return [
+    new deck.PolygonLayer({ id: 'provs', data: PROVS, getPolygon: d => d.polygon, extruded: state.prov && !ex, filled: true, stroked: !state.prov || ex,
+      getLineColor: [120, 125, 140, 120], lineWidthMinPixels: .6, getFillColor: d => provColor(d.p), getElevation: d => state.prov ? d.p.v / .3 * HMAX : 0,
+      elevationScale: es, pickable: state.prov || ex, autoHighlight: state.prov || ex, highlightColor: [255, 255, 255, 90],
+      material: { ambient: .55, diffuse: .55, shininess: 20, specularColor: [40, 40, 40] },
+      updateTriggers: { getFillColor: [state.prov, ex, xc, LOADED.size], getElevation: [state.prov, ex] }, transitions: { getElevation: 600 } }),
+    new deck.PolygonLayer({ id: 'exsecs', data: EXS, visible: ex, getPolygon: d => d.polygon, extruded: true, filled: true, stroked: false,
+      getFillColor: exColor, getElevation: exElev, elevationScale: es * 0.6, pickable: true, autoHighlight: true, highlightColor: [255, 255, 255, 110],
+      material: { ambient: .55, diffuse: .55, shininess: 20, specularColor: [40, 40, 40] }, updateTriggers: { getFillColor: [xc] } }),
+    new deck.PolygonLayer({ id: 'secs', data: SECS, visible: !state.prov && !ex, getPolygon: d => d.polygon, extruded: true, filled: true, stroked: false,
+      getFillColor: colorOf, getElevation: elevOf, opacity: 0.92, elevationScale: es, pickable: true, autoHighlight: true, highlightColor: [255, 255, 255, 110],
+      material: { ambient: .55, diffuse: .55, shininess: 20, specularColor: [40, 40, 40] },
+      updateTriggers: { getFillColor: [state.c, state.mark, String(state.z)], getElevation: [state.h, state.hs, String(state.z)] },
+      transitions: { getElevation: { duration: 600 }, getFillColor: { duration: 700 } } }),
+    ...callesLayers()[1]
+  ];
+}
+function tooltip({ object, layer }) {
+  if (!object) return null;
+  if (layer.id === 'exsecs' || (layer.parent && layer.parent.id === 'exsecs')) {
+    const r = object.rec, c = object.c;
+    return { html: `<div class="tt"><b>${r ? object.m[r[0]] || '' : ''}</b><span class="muted">sección ${c.slice(5, 7)}-${c.slice(7)}</span>${!r ? '<span class="muted">Sin datos con este código el 29N</span>' : `
+      <div class="row"><span>Vox 29N</span><b>${fmtPct(r[1])} · ${fmtN(r[4])} votos</b></div><div class="row"><span>Vox 23J</span><span>${fmtPct(r[2])}</span></div>
+      <div class="row"><span>Cambio de Vox</span><span>${fmtPt(r[3])}</span></div>${r[3] == null ? '<span class="muted">Sin comparación con 2023</span>' : ''}`}</div>`, style: { background: 'transparent', padding: 0 } };
+  }
+  if (layer.id === 'provs') {
+    const p = object.p;
+    return { html: `<div class="tt"><b>${p.n}</b>${isEx() && !LOADED.has(p.cod) ? '<span class="muted">Toca para ver sus secciones</span>' : ''}<div class="row"><span>Vox 29N</span><b>${fmtPct(p.v)}</b></div><div class="row"><span>Vox 23J</span><span>${p.v0 == null ? 'sin lista' : fmtPct(p.v0)}</span></div><div class="row"><span>Cambio</span><span>${p.v0 == null ? '—' : fmtPt(p.v - p.v0)}</span></div></div>`, style: { background: 'transparent', padding: 0 } };
+  }
+  const i = object.i, c = D.cod[i];
+  const nodata = D.v[i] == null;
+  return { html: `<div class="tt"><b>${D.muns[D.m[i]]}</b><span class="muted">sección ${c.slice(5, 7)}-${c.slice(7)}</span>${nodata ? '<span class="muted">Sin datos con este código el 29N</span>' : `
+    <div class="row"><span>Vox 29N</span><b>${fmtPct(D.v[i])} · ${fmtN(D.votos[i])} votos</b></div>
+    <div class="row"><span>Vox 23J</span><span>${fmtPct(D.v0[i])}</span></div>
+    <div class="row"><span>Cambio de Vox</span><span>${fmtPt(D.dv[i])}</span></div>
+    <div class="row"><span>Cambio del PP</span><span>${fmtPt(D.dpp[i])}</span></div>
+    <div class="row"><span>Participación 29N</span><span>${fmtPct(D.pa[i])}</span></div>
+    <div class="row"><span>Cambio participación</span><span>${fmtPt(D.dpa[i])}</span></div>
+    <div class="row"><span>Renta por u. c.</span><span>${CV.renta.fmt(D.renta[i])}</span></div>
+    <div class="row"><span>Electores</span><span>${fmtN(D.censo[i])}</span></div>
+    ${D.dv[i] == null ? '<span class="muted">Sin comparación con 2023 (código o censo distintos)</span>' : ''}`}</div>`, style: { background: 'transparent', padding: 0 } };
+}
+function legend() {
+  const ex = isEx(), v = ex ? XV[xc] : state.prov ? PCV : CV[state.c], r = RAMPS[v.ramp];
+  const h = ex ? (LOADING ? 'Cargando secciones…' : 'Altura de las secciones: voto a Vox') : 'Altura y color' + (v.div ? '<br>Gris: sin comparación con 2023' : '');
+  const mk = state.mark ? '<div><b style="display:inline-block;width:10px;height:10px;background:#d62828;margin-right:5px"></b>Sección 01-013 de El Ejido</div>' : '';
+  $('#maplegend').innerHTML = `<div class="lgname">${v.name}</div><div class="ramp"><span>${v.fmt(v.dom[0])}</span><span class="sw">${r.map(c => `<span style="background:rgb(${c.join(',')})"></span>`).join('')}</span><span>${v.div ? '+' : ''}${v.fmt(v.dom[1]).replace(/^\+/, '')}</span></div>${h ? `<div>${h}</div>` : ''}${mk}`;
+}
+// en pantalla ancha la tarjeta tapa la izquierda: el centro se desplaza; en móvil, algo menos de zoom
+function fit(view) {
+  const v = { ...view };
+  if (narrow()) v.zoom -= v.zoom < 7 ? 0.8 : v.zoom > 11.5 ? 0.9 : 0.6;
+  else v.longitude -= 200 * 360 / (512 * Math.pow(2, v.zoom));
+  return v;
+}
+function placeView(n) {
+  const c = D.cent[CENTKEY[n] || n]; if (!c) return null;
+  return { longitude: c[0], latitude: c[1], zoom: PLACEZOOM[n] || 11.5, pitch: 55, bearing: -20 + (n.length % 5) * 8 };
+}
+// ---- cámara guiada por el scroll (como en «¿Quién no vota en Cataluña?»)
+const STEPS = [...document.querySelectorAll('.step')];
+const ROUTES = STEPS.map(el => ({ name: el.dataset.step, card: el.querySelector('.card'), places: [...el.querySelectorAll('.place')].map(p => p.dataset.place) }));
+ROUTES.forEach((r, i) => {
+  if (!r.places.length) return;
+  STEPS[i].classList.add('tall');
+  if (r.places.length > 1) { const d = document.createElement('div'); d.className = 'stops'; d.setAttribute('aria-hidden', 'true'); d.innerHTML = '<i></i>'.repeat(r.places.length); r.card.prepend(d); r.dots = [...d.children]; }
+});
+function stepHeights() { ROUTES.forEach((r, i) => { if (r.places.length) STEPS[i].style.minHeight = narrow() ? `calc(${r.card.scrollHeight}px + ${r.places.length * 35}vh)` : (100 + r.places.length * 70) + 'vh'; }); }
+stepHeights(); addEventListener('resize', stepHeights);
+function markStop(r, st) { if (r.dots) r.dots.forEach((el, k) => { el.classList.toggle('past', k < st - 1); el.classList.toggle('now', k === st - 1); }); }
+function routeViews(i) { const r = ROUTES[i]; return [SCENES[i > 0 ? ROUTES[i - 1].name : r.name].view, ...r.places.map(placeView), SCENES[r.name].view].map(v => fit(v)); }
+function size() { const el = $('#deck'); return { width: el.clientWidth || innerWidth, height: el.clientHeight || innerHeight }; }
+let flyI = null;
+function interp(a, b, t) {
+  if (t <= 0) return { ...a }; if (t >= 1) return { ...b };
+  const s = size(); let bb = b.bearing; while (bb - a.bearing > 180) bb -= 360; while (bb - a.bearing < -180) bb += 360;
+  const v = flyI.interpolateProps({ ...a, ...s }, { ...b, bearing: bb, ...s }, t);
+  return { longitude: v.longitude, latitude: v.latitude, zoom: v.zoom, pitch: v.pitch, bearing: v.bearing };
+}
+function bezierEase(x) {
+  const cx = 0.75, bx = -0.75, ax = 1 - cx - bx, cy = 0.3, by = 3 * (1 - 0.1) - cy, ay = 1 - cy - by;
+  const X = t => ((ax * t + bx) * t + cx) * t, Y = t => ((ay * t + by) * t + cy) * t, dX = t => (3 * ax * t + 2 * bx) * t + cx;
+  let t = x; for (let k = 0; k < 6; k++) { const d = dX(t); if (Math.abs(d) < 1e-6) break; t -= (X(t) - x) / d; }
+  return Y(Math.max(0, Math.min(1, t)));
+}
+function flyDuration(a, b) {
+  const s = size(); let ms = flyI.getDuration({ ...a, ...s }, { ...b, ...s, transitionDuration: 'auto' });
+  if (!isFinite(ms)) ms = 1500 + 300 * Math.abs(a.zoom - b.zoom);
+  return Math.max(1200, Math.min(3400, ms));
+}
+function stationAt(i, p) { const r = ROUTES[i], segs = r.places.length + 1, span = r.places.length ? 0.94 : 0.6; return Math.max(0, Math.min(segs, Math.floor(Math.min(1, Math.max(0, p / span)) * segs + 0.7))); }
+function applyView(v) { camView = v; deckgl.setProps({ viewState: { ...v }, layers: layers() }); placeLabel(v); }
+function placeLabel(v) {
+  const el = $('#placelabel'); if (!label) { el.hidden = true; return; }
+  const [x, y] = new deck.WebMercatorViewport({ ...v, ...size() }).project(label.pos);
+  el.querySelector('span').textContent = label.name; el.style.transform = `translate(${x}px, ${y}px) translate(-50%, -100%)`; el.hidden = false;
+}
+function stepProgress(el) { const r = el.getBoundingClientRect(); return (innerHeight * 0.62 - r.top) / r.height; }
+let flyId = 0, curKey = null, exploreTouched = false;
+function flyTo(target, key, place, card) {
+  if (key === curKey) return; curKey = key;
+  const my = ++flyId, from = { ...camView };
+  ROUTES.forEach(r => r.card.querySelectorAll('.place').forEach(e => e.classList.remove('now'))); label = null;
+  const done = () => { if (place) { card.querySelectorAll('.place').forEach(e => e.classList.toggle('now', e.dataset.place === place)); const c = D.cent[CENTKEY[place] || place]; label = { name: LABEL[place] || place, pos: c }; } applyView(target); };
+  const ms = flyDuration(from, target) * (reduceMotion ? 0.6 : 1), t0 = performance.now();
+  const tick = now => { if (my !== flyId) return; const t = Math.min(1, (now - t0) / ms); if (t >= 1) { done(); return; } applyView(interp(from, target, bezierEase(t))); requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
+function setScene(name) {
+  if (name === curScene) return; curScene = name;
+  const s = SCENES[name];
+  state = { ...state, prov: !!s.prov, c: s.c || state.c, h: s.h || 'none', mark: s.mark || null, z: s.z || null, hs: s.hs || 1 };
+  const ex = name === 'explore';
+  $('#explore').hidden = !ex;
+  if (ex) $('#vc').value = xc; else exploreTouched = false;
+  deckgl.setProps({ controller: ex ? { scrollZoom: false, dragPan: !narrow(), dragRotate: false, doubleClickZoom: true, touchZoom: false, touchRotate: false, keyboard: true } : false, layers: layers() });
+  legend();
+}
+function onScroll() {
+  if (!deckgl) return;
+  let i = 0; STEPS.forEach((el, k) => { if (el.getBoundingClientRect().top <= innerHeight * 0.62) i = k; });
+  setScene(ROUTES[i].name);
+  if (ROUTES[i].name === 'explore' && exploreTouched) { flyId++; return; }
+  const r = ROUTES[i], st = stationAt(i, Math.max(0, Math.min(1, stepProgress(STEPS[i])))), views = routeViews(i);
+  const place = st >= 1 && st <= r.places.length ? r.places[st - 1] : null;
+  ROUTES.forEach((q, k) => markStop(q, k < i ? q.places.length + 1 : k > i ? 0 : st));
+  flyTo(views[st], i + ':' + st, place, r.card);
+}
+let ticking = false;
+function requestTick() { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; onScroll(); }); } }
+document.querySelectorAll('.place').forEach(el => {
+  el.tabIndex = 0; el.setAttribute('role', 'button');
+  const go = () => {
+    const stepEl = el.closest('.step'), i = STEPS.indexOf(stepEl), r = ROUTES[i], k = r.places.indexOf(el.dataset.place);
+    const p = ((k + 0.82) / (r.places.length + 1)) * 0.94;
+    scrollTo({ top: stepEl.getBoundingClientRect().top + scrollY + p * stepEl.offsetHeight - innerHeight * 0.62, behavior: reduceMotion ? 'auto' : 'smooth' });
+  };
+  el.addEventListener('click', go); el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+});
+let anim = 0;
+function animateTo(target, ms) {
+  const from = { ...camView }, my = ++anim, t0 = performance.now(); exploreTouched = true; flyId++;
+  const tick = now => { if (my !== anim) return; const t = Math.min(1, (now - t0) / ms); applyView(interp(from, target, reduceMotion ? 1 : bezierEase(t))); if (t < 1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
+// «Tu turno»: ir a una provincia y cargar sus secciones
+const BB = new Map();
+function goProv(cod) {
+  const b = BB.get(cod); if (!b) return; $('#vz').value = cod;
+  const s = size(), span = Math.max((b.e - b.w) / s.width, (b.nn - b.s) / s.height * 1.3);
+  const zoom = Math.max(6.5, Math.min(11, Math.log2(360 / 512 / span) - 0.2 + (narrow() ? 0 : -0.3)));
+  animateTo({ longitude: (b.w + b.e) / 2, latitude: (b.s + b.nn) / 2, zoom, pitch: 45, bearing: 0 }, 1600);
+  loadProv(cod).catch(e => console.error(e));
+}
+// ---- datos: polígonos con deltas enteros (como generales-2026/data/sec)
+function ring(flat, S) { const out = []; let x = 0, y = 0; for (let k = 0; k < flat.length; k += 2) { x += flat[k]; y += flat[k + 1]; out.push([x / S, y / S]); } return out; }
+function supportsGL() { try { return !!document.createElement('canvas').getContext('webgl2'); } catch (e) { return false; } }
+async function init() {
+  if (typeof deck === 'undefined' || !supportsGL()) { $('#loading').hidden = true; $('#fallback').hidden = false; return; }
+  const j = await (await fetch('datos.json')).json();
+  D = { ...j.cols, muns: j.muns, cent: j.cent };
+  SECS = j.polys.map(([i, f]) => ({ i, polygon: ring(f, j.S) }));
+  PROVS = []; j.provs.forEach(p => p.r.forEach(f => PROVS.push({ p, polygon: ring(f, j.S) })));
+  PROVS.forEach(({ p, polygon }) => { const b = BB.get(p.cod) || { cod: p.cod, n: p.n, w: 180, e: -180, s: 90, nn: -90 };
+    polygon.forEach(([x, y]) => { b.w = Math.min(b.w, x); b.e = Math.max(b.e, x); b.s = Math.min(b.s, y); b.nn = Math.max(b.nn, y); }); BB.set(p.cod, b); });
+  const cnt = {}; D.m.forEach((m, i) => { const k = D.muns[m]; cnt[k] = cnt[k] || { n: 0, z: D.z[i] }; cnt[k].n++; });
+  MUNLAB = Object.entries(cnt).filter(([k, c]) => D.cent[k] && (k.startsWith('Madrid · ') || c.n >= 6))
+    .map(([k, c]) => ({ name: k.replace('Madrid · ', ''), pos: D.cent[k], z: c.z, minz: k.startsWith('Madrid · ') ? 10.5 : c.n >= 25 ? 7 : 9.6 }));
+  flyI = new deck.FlyToInterpolator({ curve: 1.42, speed: 1.2 });
+  camView = fit(SCENES.espana.view); state.prov = true;
+  deckgl = new deck.Deck({ parent: $('#deck'), viewState: camView, controller: false, touchAction: 'pan-y',
+    onViewStateChange: ({ viewState }) => { if (curScene !== 'explore') return; anim++; flyId++; exploreTouched = true; applyView({ longitude: viewState.longitude, latitude: viewState.latitude, zoom: viewState.zoom, pitch: viewState.pitch, bearing: viewState.bearing }); },
+    onClick: ({ object, layer }) => { if (isEx() && object && layer && layer.id === 'provs') goProv(object.p.cod); },
+    layers: layers(), getTooltip: tooltip, useDevicePixels: Math.min(devicePixelRatio || 1, 2) });
+  $('#loading').hidden = true; curScene = null; setScene('espana');
+  Object.entries(XV).forEach(([k, v]) => $('#vc').add(new Option(v.name, k)));
+  $('#vz').add(new Option('Elige una provincia', ''));
+  [...BB.values()].sort((a, b) => a.n.localeCompare(b.n, 'es')).forEach(b => $('#vz').add(new Option(b.n, b.cod)));
+  $('#vc').addEventListener('change', e => { xc = e.target.value; deckgl.setProps({ layers: layers() }); legend(); });
+  $('#vz').addEventListener('change', e => { if (e.target.value) goProv(e.target.value); });
+  $('#vall').addEventListener('click', () => { $('#vz').value = ''; animateTo(fit(SCENES.explore.view), 1600); });
+  $('#zin').addEventListener('click', () => animateTo({ ...camView, zoom: Math.min(15, camView.zoom + 1) }, 400));
+  $('#zout').addEventListener('click', () => animateTo({ ...camView, zoom: Math.max(5, camView.zoom - 1) }, 400));
+  addEventListener('scroll', requestTick, { passive: true }); addEventListener('resize', requestTick);
+  if (typeof scrollama !== 'undefined') { const sc = scrollama(); sc.setup({ step: '.step', offset: 0.62 }).onStepEnter(r => { STEPS.forEach(s => s.classList.toggle('on', s === r.element)); requestTick(); }); addEventListener('resize', () => sc.resize()); }
+  requestTick();
+}
+init().catch(e => { console.error(e); $('#loading').hidden = true; $('#fallback').hidden = false; });
+</script>
+</body>
+</html>

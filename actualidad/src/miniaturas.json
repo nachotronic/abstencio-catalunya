@@ -564,6 +564,10 @@
   "figura": 0
  },
  {
+  "slug": "vox-renta-estudios-29n",
+  "figura": 0
+ },
+ {
   "slug": "psoe-cinco-barrios-ceuta",
   "figura": 0
  },
@@ -1266,5 +1270,9 @@
  {
   "slug": "mayorias-congreso-senado-elecciones-generales-29n",
   "figura": 0
+ },
+ {
+  "slug": "izquierda-europa-consejo-europeo-29n",
+  "figura": 1
  }
 ]

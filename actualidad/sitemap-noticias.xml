@@ -77,7 +77,15 @@
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>De dónde salen los votos de Vox: uno de cada cinco no votó en 2023</news:title>
+      <news:title>De dónde salen los votantes de Vox: uno de cada cinco no votó en 2023</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/vox-renta-estudios-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Vox crece más donde hay menos universitarios, sea cual sea la renta</news:title>
     </news:news>
   </url>
   <url>
@@ -430,6 +438,22 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-11-30</news:publication_date>
       <news:title>PP y Vox suman 186 escaños, 10 por encima de la mayoría absoluta, y se quedan a 5 senadores de los tres quintos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/izquierda-europa-consejo-europeo-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Elecciones generales: con Feijóo, la izquierda se queda con 2 de los 27 líderes de la UE</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/vox-3d-secciones-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Vox, sección a sección: un viaje en 3D por los barrios que explican su 29N</news:title>
     </news:news>
   </url>
 </urlset>

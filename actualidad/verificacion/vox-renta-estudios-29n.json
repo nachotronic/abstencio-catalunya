@@ -1,0 +1,234 @@
+{
+ "pieza": "vox-renta-estudios-29n",
+ "cifras": [
+  {
+   "texto": "cruce, sección a sección, de las 34.822 secciones",
+   "cifra": "34.822",
+   "calculo": "RES['nT']"
+  },
+  {
+   "texto": "por unidad de consumo sacó el 20,1 % del",
+   "cifra": "20,1",
+   "calculo": "abs(RES['r1'])*100"
+  },
+  {
+   "texto": "válido, y en el 20 % con más, el 12,8 %. Con",
+   "cifra": "12,8",
+   "calculo": "abs(RES['r5'])*100"
+  },
+  {
+   "texto": "estudios sale casi lo mismo: el 19,6 % donde",
+   "cifra": "19,6",
+   "calculo": "abs(RES['e1'])*100"
+  },
+  {
+   "texto": "tienen estudios superiores y el 13,3 % donde",
+   "cifra": "13,3",
+   "calculo": "abs(RES['e5'])*100"
+  },
+  {
+   "texto": "superiores, sección a sección, es de 0,86. Para",
+   "cifra": "0,86",
+   "calculo": "abs(RES['r_er'])"
+  },
+  {
+   "texto": "secciones de renta baja pasa del 17,5 % al 13,0",
+   "cifra": "17,5",
+   "calculo": "abs(RES['g_11'])*100"
+  },
+  {
+   "texto": "renta baja pasa del 17,5 % al 13,0 %, y en",
+   "cifra": "13,0",
+   "calculo": "abs(RES['g_13'])*100"
+  },
+  {
+   "texto": "y en las de renta media, del 17,2 % al 14,6",
+   "cifra": "17,2",
+   "calculo": "abs(RES['g_21'])*100"
+  },
+  {
+   "texto": "de renta media, del 17,2 % al 14,6 %. En",
+   "cifra": "14,6",
+   "calculo": "abs(RES['g_23'])*100"
+  },
+  {
+   "texto": "diferencia casi desaparece: del 15,6 % al 15,0",
+   "cifra": "15,6",
+   "calculo": "abs(RES['g_31'])*100"
+  },
+  {
+   "texto": "casi desaparece: del 15,6 % al 15,0 %. Con",
+   "cifra": "15,0",
+   "calculo": "abs(RES['g_33'])*100"
+  },
+  {
+   "texto": "universitarios, Vox sube con la renta: 13,0 %, 14,6",
+   "cifra": "13,0",
+   "calculo": "abs(RES['g_13'])*100"
+  },
+  {
+   "texto": "Vox sube con la renta: 13,0 %, 14,6 % y 15,0",
+   "cifra": "14,6",
+   "calculo": "abs(RES['g_23'])*100"
+  },
+  {
+   "texto": "con la renta: 13,0 %, 14,6 % y 15,0 %. Donde",
+   "cifra": "15,0",
+   "calculo": "abs(RES['g_33'])*100"
+  },
+  {
+   "texto": "Donde hay pocos, baja algo: 17,5 %, 17,2",
+   "cifra": "17,5",
+   "calculo": "abs(RES['g_11'])*100"
+  },
+  {
+   "texto": "hay pocos, baja algo: 17,5 %, 17,2 % y 15,6",
+   "cifra": "17,2",
+   "calculo": "abs(RES['g_21'])*100"
+  },
+  {
+   "texto": "baja algo: 17,5 %, 17,2 % y 15,6 %",
+   "cifra": "15,6",
+   "calculo": "abs(RES['g_31'])*100"
+  },
+  {
+   "texto": "más de universitarios (unos 13 puntos",
+   "cifra": "13",
+   "calculo": "abs(RES['sd_e'])*100"
+  },
+  {
+   "texto": "universitarios (unos 13 puntos) va con −2,0 puntos",
+   "cifra": "2,0",
+   "calculo": "abs(RES['b_e'])*100"
+  },
+  {
+   "texto": "desviación típica más de renta (unos 6.548 euros",
+   "cifra": "6.548",
+   "calculo": "RES['sd_r']"
+  },
+  {
+   "texto": "por unidad de consumo) va con +1,1 puntos",
+   "cifra": "1,1",
+   "calculo": "abs(RES['b_r'])*100"
+  },
+  {
+   "texto": "muchos universitarios reúne 247 secciones",
+   "cifra": "247",
+   "calculo": "RES['n13']"
+  },
+  {
+   "texto": "y la de renta alta y pocos, 306. Las filas",
+   "cifra": "306",
+   "calculo": "RES['n31']"
+  },
+  {
+   "texto": "pocos universitarios subió +4,1 puntos",
+   "cifra": "4,1",
+   "calculo": "abs(RES['d_11'])*100"
+  },
+  {
+   "texto": "puntos si la renta era baja, +4,3 puntos",
+   "cifra": "4,3",
+   "calculo": "abs(RES['d_21'])*100"
+  },
+  {
+   "texto": "+4,3 puntos si era media y +4,3 puntos",
+   "cifra": "4,3",
+   "calculo": "abs(RES['d_21'])*100"
+  },
+  {
+   "texto": "muchos universitarios subió +2,8 puntos",
+   "cifra": "2,8",
+   "calculo": "abs(RES['d_13'])*100"
+  },
+  {
+   "texto": "universitarios subió +2,8 puntos, +2,9 puntos",
+   "cifra": "2,9",
+   "calculo": "abs(RES['d_23'])*100"
+  },
+  {
+   "texto": "+2,8 puntos, +2,9 puntos y +2,3 puntos",
+   "cifra": "2,3",
+   "calculo": "abs(RES['d_33'])*100"
+  },
+  {
+   "texto": "vuelta. En Madrid, Vox sacó el 14,9 % en el",
+   "cifra": "14,9",
+   "calculo": "abs(RES['mad_r'])*100"
+  },
+  {
+   "texto": "universitarios de la ciudad, y el 13,5 % en el",
+   "cifra": "13,5",
+   "calculo": "abs(RES['mad_p'])*100"
+  },
+  {
+   "texto": "regla general, y con fuerza: el 28,3 % en los",
+   "cifra": "28,3",
+   "calculo": "abs(RES['mur_p'])*100"
+  },
+  {
+   "texto": "barrios pobres y sin títulos, y el 19,3 % en los",
+   "cifra": "19,3",
+   "calculo": "abs(RES['mur_r'])*100"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "mayores de 15 años",
+   "motivo": "definición de la variable"
+  },
+  {
+   "texto": "entre 2016 y 2023",
+   "motivo": "años del estudio citado"
+  },
+  {
+   "texto": "(2025)",
+   "motivo": "año del estudio citado"
+  },
+  {
+   "texto": "(2021)",
+   "motivo": "año del estudio citado"
+  },
+  {
+   "texto": "(dato de 2024)",
+   "motivo": "año del dato"
+  },
+  {
+   "texto": "1 de enero de 2024",
+   "motivo": "fecha del dato"
+  },
+  {
+   "texto": "tres grupos de renta y tres de estudios",
+   "motivo": "definición del grupo"
+  },
+  {
+   "texto": "20 % del censo",
+   "motivo": "definición del grupo"
+  },
+  {
+   "texto": "el 20 % con más",
+   "motivo": "definición del grupo"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "el 20 % del censo",
+   "motivo": "definición del grupo o del umbral"
+  }
+ ]
+}
