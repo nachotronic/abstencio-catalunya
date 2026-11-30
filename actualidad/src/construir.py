@@ -1358,7 +1358,7 @@ PIEZAS = [
     ),
     dict(
         slug='casas-vacias-segundas-residencias', fecha='2026-10-22',
-        actualizado='2026-11-06 10:55',
+        actualizado='2026-11-30 10:00',
         titulo='En 4.441 municipios hay más casas sin vecinos que con ellos', serie='vivienda',
         descripcion='En 4.441 de los 8.131 municipios, más de la mitad de las viviendas no son residencia habitual. Mapas de las casas vacías (Galicia) y de temporada (costa y sierras). Ávila (59,4%), Teruel y Soria encabezan el interior; Oropesa del Mar (85%) y Peníscola, la costa. El PP saca más donde hay más casas vacías, pero por edad y provincia. Los pueblos de segunda residencia votan cuatro puntos menos.',
         compara='El porcentaje de viviendas no principales de cada municipio (Censo 2021) y, en los municipios con datos de consumo eléctrico, el de viviendas vacías y de uso esporádico, con el voto y la participación de cada municipio en las generales de julio de 2023: en cinco grupos con el mismo número de votantes, en toda España y dentro de cada provincia; una regresión con provincia, edad media, renta y tamaño; y, por sección censal, la comparación dentro de cada municipio con renta, edad y población extranjera.',
