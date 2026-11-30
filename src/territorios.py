@@ -899,7 +899,8 @@ def pagina_ciudad(cod):
     li.append(f'<li><a href="{raiz}municipio/{PROV_SLUG[p]}/">Todos los municipios de {escape(PROV_NOMBRE[p])} con página propia</a></li>')
     li += [f'<li><a href="{raiz}{CIUDADES[c]}">Resultados en {escape(T.MUN.loc[T.MUN.mun_code == c, "municipio"].iloc[0])}</a></li>' for c in otras]
     li += [f'<li><a href="{raiz}elecciones/voto-y-renta-por-barrios/">Voto y renta por barrios en toda España</a></li>',
-           f'<li><a href="{raiz}elecciones/mapa-electoral-seccion-censal/">Mapa electoral de España por sección censal</a></li>']
+           f'<li><a href="{raiz}elecciones/mapa-electoral-seccion-censal/">Mapa electoral de España por sección censal</a></li>',
+           f'<li><a href="{raiz}elecciones/que-voto-tu-calle/">Resultados calle a calle: qué votó tu sección censal desde 2004</a></li>']
     h.append('<h2>Más datos</h2><ul>' + ''.join(li) + '</ul>')
     h.append(bloque_metodo())
     h.append(PIE)
@@ -1228,7 +1229,7 @@ def bloque_barrios(cod, nombre, todos):
     txt = (f'{escape(nombre)} tiene ficha propia para {num(len(fichas))} {tipos}, con el voto de cada sección censal, la renta y quién vive en ellos. '
            f'En 2023 el que más votó fue <a href="{part[0]["slug"]}/">{escape(part[0]["nombre"])}</a> ({pct(part[0]["r"]["part"])}) y el que menos, '
            f'<a href="{part[-1]["slug"]}/">{escape(part[-1]["nombre"])}</a> ({pct(part[-1]["r"]["part"])}). '
-           f'Para bajar a tu calle, <a href="{RAIZ_REL}elecciones/que-voto-tu-calle/">busca tu dirección</a>.')
+           f'Para bajar a tu calle, busca tu dirección en los <a href="{RAIZ_REL}elecciones/que-voto-tu-calle/">resultados calle a calle</a>.')
     return (f'<h2 id="barrios">{tipos.capitalize()} de {escape(nombre)}</h2>' + p_('Dato', txt)
             + tabla(f'Generales de 2023 en cada {tipos[:-1]} de {escape(nombre)}', ['Barrio' if tipos == 'barrios' else 'Distrito'] + (['Distrito'] if con_d else [])
                     + ['Participación', 'Más votado', 'Renta por u. c.'], filas, num_desde=2 if con_d else 1)
@@ -1351,7 +1352,7 @@ def bloque_secciones(nombre, sec):
             + p_('Dato', f'En las generales de 2023, partido más votado en cada una de las {num(len(s))} secciones censales de {escape(nombre)}: {reparto}.')
             + p_('Dato', f'La participación fue más alta en {lista(alto)} y más baja en {lista(bajo)}. '
                  f'Entre la sección que más votó y la que menos hay {(alto.part.iloc[0] - bajo.part.iloc[0]) * 100:.0f} puntos.')
-            + f'<p class="leyenda">Las secciones se identifican por su distrito y número del INE; en el <a href="{RAIZ_REL}?m={s.mun_code.iloc[0]}">mapa</a> se ven sobre las calles. Para ver la tuya, <a href="{RAIZ_REL}elecciones/que-voto-tu-calle/">busca tu dirección</a>.</p>')
+            + f'<p class="leyenda">Las secciones se identifican por su distrito y número del INE; en el <a href="{RAIZ_REL}?m={s.mun_code.iloc[0]}">mapa</a> se ven sobre las calles. Para ver la tuya, busca tu dirección en los <a href="{RAIZ_REL}elecciones/que-voto-tu-calle/">resultados calle a calle</a>.</p>')
 
 
 def bloque_municipales(nombre, m, rg):
