@@ -170,9 +170,10 @@ def cuadrados(grupos, etiqueta, por_fila=16, lado=22):
     return ''.join(out)
 
 
-def mapa_provincias(colores, titulos, etiqueta, opacidad=None, claves=False):
+def mapa_provincias(colores, titulos, etiqueta, opacidad=None, claves=False, solo=None, rotulos=None):
     """Mapa de provincias (geometría de la portada, generales-2026/data/provincias.json; Canarias en recuadro).
-    claves=True: cada provincia lleva data-k con su código, para la ventana emergente de la pieza, en vez de <title>."""
+    claves=True: cada provincia lleva data-k con su código, para la ventana emergente de la pieza, en vez de <title>.
+    solo=[códigos]: solo esas provincias, encuadradas (sin recuadro de Canarias si no están); rotulos={código: texto} encima."""
     g = json.load(open(RAIZ / 'generales-2026/data/provincias.json'))
     S, kx = g['S'], math.cos(math.radians(39.5))
     anillos = []
@@ -182,6 +183,8 @@ def mapa_provincias(colores, titulos, etiqueta, opacidad=None, claves=False):
             for k in range(2, len(f), 2):
                 x += f[k]; y += f[k + 1]; pts.append((x, y))
             anillos.append((c, [(px / S * kx, -py / S) for px, py in pts]))
+    if solo:
+        anillos = [(c, r) for c, r in anillos if c in solo]
     xs = [x for _, r in anillos for x, _ in r]; ys = [y for _, r in anillos for _, y in r]
     W = 640; e = W / (max(xs) - min(xs)); H = round((max(ys) - min(ys)) * e)
     caminos = {}
@@ -202,6 +205,14 @@ def mapa_provincias(colores, titulos, etiqueta, opacidad=None, claves=False):
             out += f'<path d="{d}" fill="{colores.get(c, "var(--otros)")}" fill-opacity="{op}"><title>{esc(titulos.get(c, ""))}</title></path>'
     cx = [(x - min(xs)) * e for c, r in anillos if c in ('35', '38') for x, _ in r]
     cy = [(y - min(ys)) * e for c, r in anillos if c in ('35', '38') for _, y in r]
+    rot = ''
+    for c, t in (rotulos or {}).items():   # en el centro de la caja de la provincia
+        px = [(x - min(xs)) * e for k, r in anillos if k == c for x, _ in r]; py = [(y - min(ys)) * e for k, r in anillos if k == c for _, y in r]
+        rot += (f'<text x="{(min(px) + max(px)) / 2:.0f}" y="{(min(py) + max(py)) / 2:.0f}" text-anchor="middle" font-family="var(--ui)" font-size="15" '
+                f'fill="var(--fg)" stroke="var(--bg)" stroke-width="3" paint-order="stroke" pointer-events="none">{esc(t)}</text>')
+    if not cx:
+        return (f'<svg viewBox="-2 -2 {W + 4} {H + 4}" role="img" aria-label="{esc(etiqueta)}">'
+                f'<g stroke="var(--bg)" stroke-width=".8" stroke-linejoin="round">{out}</g>{rot}</svg>')
     marco = f'<rect x="{min(cx) - 8:.0f}" y="{min(cy) - 8:.0f}" width="{max(cx) - min(cx) + 16:.0f}" height="{max(cy) - min(cy) + 16:.0f}" fill="none" stroke="var(--rule)"/>'
     return (f'<svg viewBox="-2 -2 {W + 4} {H + 4}" role="img" aria-label="{esc(etiqueta)}">'
             f'{marco}<g stroke="var(--bg)" stroke-width=".8" stroke-linejoin="round">{out}</g></svg>')

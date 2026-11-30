@@ -188,9 +188,260 @@
       "texto": "en Cádiz y el 2,1 % en Almería",
       "cifra": "2,1",
       "calculo": "D[\"PRV\"][\"04\"][\"aa\"]"
+    },
+    {
+      "texto": "Andalucía elegía el 29N 60 diputados, uno menos",
+      "cifra": "60",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"EL26\"]"
+    },
+    {
+      "texto": "2023, porque Cádiz pasa de 9 a 8. El PP sacó 23 (25",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRV['21']['izq']\"]"
+    },
+    {
+      "texto": "porque Cádiz pasa de 9 a 8. El PP sacó 23 (25 en",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"len(AND)\"]"
+    },
+    {
+      "texto": "pasa de 9 a 8. El PP sacó 23 (25 en 2023), el PSOE",
+      "cifra": "23",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"E26['PP']\"]"
+    },
+    {
+      "texto": "de 9 a 8. El PP sacó 23 (25 en 2023), el PSOE 19",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"E23['PP']\"]"
+    },
+    {
+      "texto": "23 (25 en 2023), el PSOE 19 (21), Vox 14 (9) y Adelante",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"E26['PSOE']\"]"
+    },
+    {
+      "texto": "(25 en 2023), el PSOE 19 (21), Vox 14 (9) y Adelante",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"E23['PSOE']\"]"
+    },
+    {
+      "texto": "2023), el PSOE 19 (21), Vox 14 (9) y Adelante Andalucía",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRV['14']['sum23']\"]"
+    },
+    {
+      "texto": "el PSOE 19 (21), Vox 14 (9) y Adelante Andalucía",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRV['21']['izq']\"]"
+    },
+    {
+      "texto": "(9) y Adelante Andalucía 4. Sumar tenía 6 en Andalucía;",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRW['10']['el']\"]"
+    },
+    {
+      "texto": "Andalucía 4. Sumar tenía 6 en Andalucía; el Frente",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRW['14']['el']\"]"
+    },
+    {
+      "texto": "escaños. En Córdoba le faltaron 12.544 votos para quitarle",
+      "cifra": "12.544",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"12.544\"]"
+    },
+    {
+      "texto": "diputado al PP, y en Granada, 14.590 para quitárselo a Vox.",
+      "cifra": "14.590",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"14.590\"]"
+    },
+    {
+      "texto": "Vox. En Huelva necesitaba 26.791 más. En Jaén (3,7 %)",
+      "cifra": "26.791",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"26.791\"]"
+    },
+    {
+      "texto": "necesitaba 26.791 más. En Jaén (3,7 %) estaba lejos, a 53.657",
+      "cifra": "3,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRV['04']['izq']\"]"
+    },
+    {
+      "texto": "Jaén (3,7 %) estaba lejos, a 53.657 votos, y en Almería",
+      "cifra": "53.657",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"53.657\"]"
+    },
+    {
+      "texto": "Almería ni siquiera llegó al 3 % que la ley exige para",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRW['16']['el']\"]"
+    },
+    {
+      "texto": "siguiente le habría costado 32.494 votos más en Cádiz,",
+      "cifra": "32.494",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"32.494\"]"
+    },
+    {
+      "texto": "32.494 votos más en Cádiz, 32.989 en Málaga y 88.574 en",
+      "cifra": "32.989",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"32.989\"]"
+    },
+    {
+      "texto": "Cádiz, 32.989 en Málaga y 88.574 en Sevilla.",
+      "cifra": "88.574",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"88.574\"]"
+    },
+    {
+      "texto": "donde se presentó: pasó del 1,4 % al 15,5 %.",
+      "cifra": "1,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRV['04']['fa']\"]"
+    },
+    {
+      "texto": "presentó: pasó del 1,4 % al 15,5 %.",
+      "cifra": "15,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRV['11']['aa']\"]"
+    },
+    {
+      "texto": "Superó el 20 % en 6 municipios y",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"20\"]"
+    },
+    {
+      "texto": "Superó el 20 % en 6 municipios y el 15 %",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRW['14']['el']\"]"
+    },
+    {
+      "texto": "20 % en 6 municipios y el 15 % en 33; en 305, casi",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRV['41']['aa']\"]"
+    },
+    {
+      "texto": "6 municipios y el 15 % en 33; en 305, casi todos",
+      "cifra": "33",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRV['11']['psoe23']\"]"
+    },
+    {
+      "texto": "municipios y el 15 % en 33; en 305, casi todos pequeños,",
+      "cifra": "305",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"M5\"]"
+    },
+    {
+      "texto": "pequeños, se quedó por debajo del 5 %. Los porcentajes más",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRW['12']['el']\"]"
+    },
+    {
+      "texto": "altos son los de Puerto Real (27,1 %), Gilena (23,1 %),",
+      "cifra": "27,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"27,1\"]"
+    },
+    {
+      "texto": "Puerto Real (27,1 %), Gilena (23,1 %), en la Sierra Sur",
+      "cifra": "23,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"23,1\"]"
+    },
+    {
+      "texto": "Sierra Sur de Sevilla, Cádiz (22,8 %) y Trebujena (21,3",
+      "cifra": "22,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"22,8\"]"
+    },
+    {
+      "texto": "Cádiz (22,8 %) y Trebujena (21,3 %). Fue la segunda lista",
+      "cifra": "21,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"21,3\"]"
+    },
+    {
+      "texto": "%). Fue la segunda lista en 4: Puerto Real, Serrato,",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRW['10']['el']\"]"
+    },
+    {
+      "texto": "de la Jara; la tercera, en 41, y la cuarta en la mayoría.",
+      "cifra": "41",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"TER\"]"
+    },
+    {
+      "texto": "urbano que rural: sacó el 5,4 % en los municipios",
+      "cifra": "5,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"5,4\"]"
+    },
+    {
+      "texto": "menos de 1.000 electores y el 12,8 % en los de más de 100.000.",
+      "cifra": "12,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"12,8\"]"
+    },
+    {
+      "texto": "Entre las capitales, del 22,8 % de Cádiz y el 15,9",
+      "cifra": "22,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"22,8\"]"
+    },
+    {
+      "texto": "del 22,8 % de Cádiz y el 15,9 % de Sevilla al 4,4",
+      "cifra": "15,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"SEV\"]"
+    },
+    {
+      "texto": "y el 15,9 % de Sevilla al 4,4 % de Jaén y el 2,6 %",
+      "cifra": "4,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"4,4\"]"
+    },
+    {
+      "texto": "Sevilla al 4,4 % de Jaén y el 2,6 % de Almería.",
+      "cifra": "2,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['texto'][\"2,6\"]"
+    },
+    {
+      "texto": "desde 2023 (correlación de -0,63, ponderada por votos,",
+      "cifra": "0,63",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"R_MUN\"])"
+    },
+    {
+      "texto": "ponderada por votos, en los 785 municipios). Como entre",
+      "cifra": "785",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "municipios andaluces que nadie: en 407, frente a 366 del PP,",
+      "cifra": "407",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"GAN['PSOE']\"]"
+    },
+    {
+      "texto": "que nadie: en 407, frente a 366 del PP, 11 de Vox y",
+      "cifra": "366",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"GAN['PP']\"]"
+    },
+    {
+      "texto": "407, frente a 366 del PP, 11 de Vox y 1 de Podemos",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRW['29']['el']\"]"
+    },
+    {
+      "texto": "a 366 del PP, 11 de Vox y 1 de Podemos (Marinaleda).",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRW['51']['el']\"]"
+    },
+    {
+      "texto": "de Adelante Andalucía: del 15,5 % de Cádiz al 2,1 %",
+      "cifra": "15,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRV['11']['aa']\"]"
+    },
+    {
+      "texto": "Andalucía: del 15,5 % de Cádiz al 2,1 % de AlmeríaVoto de",
+      "cifra": "2,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"PRV['04']['aa']\"]"
+    },
+    {
+      "texto": "municipio andaluz: el PSOE en 407, el PP en 366Candidatura",
+      "cifra": "407",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/adelante-andalucia-diputados-elecciones-generales-29n.json')['variables'][\"GAN['PSOE']\"]"
     }
   ],
-  "externas": [],
+  "externas": [
+    {
+      "texto": "Adelante Andalucía pasó de dos a ocho diputados en el Parlamento",
+      "cifra": "ocho",
+      "fuente": "https://www.elindependiente.com/espana/andalucia/2026/05/17/quien-lidera-adelante-andalucia-sorpresa-elecciones-17-m/"
+    }
+  ],
   "ignorar": [
     {
       "texto": "municipios andaluces de más de 20.000 electores, donde más",
@@ -206,6 +457,18 @@
       "texto": "municipios andaluces de más de 20.000 electores donde más",
       "cifra": "20.000",
       "motivo": "umbral de tamaño elegido para la lista"
+    },
+    {
+      "texto": "El salto llega seis meses después de las",
+      "motivo": "intervalo de fechas: del 17 de mayo al 29 de noviembre de 2026"
+    },
+    {
+      "texto": "los municipios de menos de 1.000 electores y el 12,8",
+      "motivo": "límite del tramo de tamaño de municipio (constante del gráfico), no un dato"
+    },
+    {
+      "texto": "el 12,8 % en los de más de 100.000. Entre las capitales,",
+      "motivo": "límite del tramo de tamaño de municipio (constante del gráfico), no un dato"
     }
   ],
   "permitir_espana": []

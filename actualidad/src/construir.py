@@ -5872,7 +5872,8 @@ PIEZAS += [dict(
 ANTETITULOS['escanos-votos-sin-escano-elecciones-generales-29n'] = 'Escaños y votos'
 # Nacho, 30-11-2026 7:41 («Las cuatro»; dos de las cuatro ya estaban en escanos-votos-sin-escano): Adelante Andalucía y la izquierda dividida
 PIEZAS += [dict(
-    slug='adelante-andalucia-diputados-elecciones-generales-29n', fecha='2026-11-30',
+    slug='adelante-andalucia-diputados-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-11-30 08:40',
+    correcciones='30-11-2026, 08.40: se amplía con un mapa de Andalucía por provincias y dos por municipios (voto de Adelante Andalucía y partido más votado), con ventanas que dan los votos y el porcentaje de cada candidatura y el cambio desde 2023; los votos que le faltaron para cada escaño; el reparto de los 60 diputados andaluces frente a 2023; el voto por tamaño de municipio y en las capitales, y el antecedente de las autonómicas del 17 de mayo. Las cifras anteriores no cambian.',
     titulo='Adelante Andalucía entra en el Congreso con 4 diputados y el 10,6 % en Andalucía: el andalucismo no tenía tantos desde 1979', serie='29n', figura=0,
     descripcion='Sacó 541.427 votos, dos diputados en Sevilla, uno en Cádiz y otro en Málaga. En las tres provincias donde más votos tuvo, el PSOE cayó entre 6,8 y 7,8 puntos; en Almería y Jaén, donde menos, 1,4 y 2,1.',
     compara='El voto de Adelante Andalucía el 29N en cada provincia y municipio andaluz, frente al del PSOE, el Frente Amplio y Podemos y al de Sumar y el PSOE en 2023, y los diputados andalucistas en el Congreso desde 1979.',
