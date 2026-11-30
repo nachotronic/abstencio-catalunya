@@ -6,6 +6,8 @@
 },
 "variables": {
 "W['ant23']['v']": 2.0,
+"VOX_SEN_CAND": 106.0,
+"VOX_SEN_CIRC": 46.0,
 "DESIG": 58.0,
 "DESIG_PPVOX": 28.0,
 "len(E)": 45.0,
