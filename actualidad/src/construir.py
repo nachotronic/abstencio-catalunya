@@ -5806,9 +5806,11 @@ PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio 
 
 # Tarjetas de páginas que no son piezas de Actualidad, delante de todo el carrusel de la portada mientras estén en fecha
 # (primer día y último día incluidos). Nacho, 26-11-2026 11.43, del voto útil: «Ponlos en el carrusel»
-PORTADA_DELANTE = {'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna)
+PORTADA_DELANTE = {'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
+# Carrusel de Actualidad de la portada en tres filas, con las piezas de datos del 29N (Nacho, 29-11-2026 21:29: «Yo pasaría a tres filas el carrusel con todos estos temas»)
+PORTADA_N = 30
 PORTADA_FUERA_TRAS_VOTAR = {'mesas-constituidas-elecciones-generales-29n', 'a-que-hora-resultados-elecciones-generales-29n', 'como-votar-elecciones-generales-29n', 'voto-correo-29n', 'voto-correo-plazo-jueves-29n'}
 
 PORTADA_EXTERNAS = [
@@ -5847,7 +5849,7 @@ def franja_portada(todas, pre=''):
     # Cerradas las urnas, fuera del carrusel lo que solo servía para votar (Nacho, 29-11-2026 20:32: «Voto por correo y mesa etc se puede quitar»)
     if hoy >= '2026-11-29':
         recientes = [q for q in recientes if q['slug'] not in PORTADA_FUERA_TRAS_VOTAR]
-    ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and not es_participacion_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:10]
+    ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and not es_participacion_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:PORTADA_N]
     # Las de PORTADA_DELANTE, por delante incluso de las externas (voto útil), hasta su último día (Nacho, 29-11-2026: «Tiene que salir primera»)
     delante = sorted([q for q in ult if hoy <= PORTADA_DELANTE.get(q['slug'], '')], key=lambda q: list(PORTADA_DELANTE).index(q['slug']))
     return (f'<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-actualidad"><div class="da-cab"><h2 id="h-del-actualidad"><a href="{pre}actualidad/">Actualidad</a></h2>'
@@ -5861,7 +5863,16 @@ def franja_portada(todas, pre=''):
             ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
                     f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in ult if q not in delante) +
             f'<li class="todas"><a href="{pre}actualidad/"><b>Todas las piezas de actualidad →</b><span>{" · ".join(SERIES[k] for k in SERIES if k not in NOMES_ENLLACADES and k != 'internacional')}</span></a></li></ul>'
-            '<style>.del-actualidad .carrusel img{object-fit:contain;background:#fff}.del-actualidad .carrusel img.ilu{background:none}</style>'
+            '<style>.del-actualidad .carrusel img{object-fit:contain;background:#fff}.del-actualidad .carrusel img.ilu{background:none}'
+            # tres filas: tarjetas en horizontal (miniatura a la izquierda, antetítulo y titular a la derecha), se desplazan juntas
+            '.del-actualidad .carrusel{grid-template-rows:repeat(3,auto);grid-auto-columns:minmax(280px,calc((100% - 32px)/3.15));row-gap:14px}'
+            '.del-actualidad .carrusel a{display:grid;--mini:132px;grid-template-columns:var(--mini) 1fr;grid-template-rows:auto 1fr;column-gap:12px;row-gap:3px;align-content:start}'
+            '.del-actualidad .carrusel a>picture,.del-actualidad .carrusel a>img,.del-actualidad .carrusel a>.sinfoto{grid-column:1;grid-row:1/3;align-self:start;display:block;width:var(--mini)}'
+            '.del-actualidad .carrusel a>.atlas-k,.del-actualidad .carrusel a>b{grid-column:2}'
+            '.del-actualidad .carrusel a img,.del-actualidad .carrusel a .sinfoto{width:100%;height:auto;margin:0}'
+            '.del-actualidad .carrusel b{font-size:15px;line-height:1.25;max-height:5em;overflow:hidden}'
+            '.del-actualidad .carrusel li.todas a{display:flex}'
+            '@media(max-width:760px){.del-actualidad .carrusel{grid-auto-columns:88%}.del-actualidad .carrusel a{--mini:104px}.del-actualidad .carrusel b{font-size:14.5px}}</style>'
             '<script>document.querySelectorAll(".del-actualidad").forEach(s=>{const u=s.querySelector(".carrusel"),m=d=>()=>u.scrollBy({left:d*u.querySelector("li").offsetWidth*1.05,behavior:"smooth"});'
             's.querySelector(".da-prev").onclick=m(-1);s.querySelector(".da-next").onclick=m(1)})</script></section>')
 

@@ -1043,7 +1043,7 @@
     const ocultaDia = () => deDia.forEach(x => { if (x) x.hidden = true; });
     if (Date.now() >= CIERRE) ocultaDia(); else setTimeout(ocultaDia, Math.min(CIERRE - Date.now(), 2147483647));
     [document.querySelector('section.ep'), sec('h-del-internacional'), sec('h-del-videos'),
-     sec('h-del-historia'), sec('h-del-comunidades'), sec('h-del-atlas')]   // la noche del 29N, solo los carruseles del día
+     sec('h-del-historia'), sec('h-del-comunidades'), sec('h-del-atlas'), sec('h-del-guias')]   // la noche del 29N, solo los carruseles del día; las guías, fuera (Nacho, 29-11 21:30)
       .forEach(x => { if (x) x.hidden = true; });
     document.querySelectorAll('nav.site a[href$="encuestas/"]').forEach(a => { a.hidden = true; });   // y el enlace del menú
     // bajo el titular, solo el enlace a los resultados del 29N (el de la guía previa habla de 2023)
