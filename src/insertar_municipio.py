@@ -8,7 +8,7 @@ ESTILO = ('border:1px solid var(--rule,#ddd);border-left:4px solid var(--accent,
 
 
 def codigo(cod, nombre):
-    return (f'<iframe src="https://mapaelectoral.es/insertar/?t={cod}" width="100%" height="620" style="border:0;max-width:100%" '
+    return (f'<iframe src="https://mapaelectoral.es/insertar/?t={cod}" width="100%" height="800" style="border:0;max-width:100%" '
             f'loading="lazy" title="Mapa electoral de {escape(nombre)} por sección censal"></iframe>')
 
 
