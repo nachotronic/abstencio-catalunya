@@ -164,6 +164,7 @@ h2.serie{display:flex;justify-content:space-between;align-items:baseline;gap:12p
 h2.serie a{color:var(--fg);text-decoration:none}h2.serie small{font-family:var(--sans);font-weight:400;font-size:.85rem;color:var(--muted)}
 p.serie-desc{color:var(--muted);margin:-.2rem 0 1rem}
 a.tarjeta .ent{font-family:var(--sans);font-size:.95rem}
+.sigue .nota{display:block;font-family:var(--sans);font-size:.92rem;color:var(--muted);margin-top:4px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 """
 
@@ -232,7 +233,7 @@ def siguelo():
             + f' por <a href="{ATLAS_URL}feed.xml">RSS</a> o en <a href="{X_URL}">X</a>.{form}</aside>')
 
 
-PIE = f"""<footer>{NOMBRE} · Datos con licencia <a href="{LICENCIA}">CC BY 4.0</a> · <a href="{REPO}">Código y datos</a> · <a href="{ATLAS_URL}metodologia/">Metodología</a> · <a href="{ATLAS_URL}politica-editorial/">Política editorial</a> · <a href="{ATLAS_URL}politica-editorial/#ia">Uso de IA</a>: con apoyo de IA, revisado por {FIRMA}</footer>
+PIE = f"""<footer>{NOMBRE} · Datos con licencia <a href="{LICENCIA}">CC BY 4.0</a> · <a href="{REPO}">Código y datos</a> · <a href="{ATLAS_URL}metodologia/">Metodología</a> · <a href="{ATLAS_URL}politica-editorial/">Política editorial</a> · <a href="{ATLAS_URL}politica-editorial/#ia">Uso de IA</a>: con apoyo de IA, revisado por {FIRMA} · <a href="{ATLAS_URL}nos-citan/">Nos citan</a></footer>
 </main>
 </body>
 </html>
@@ -562,6 +563,33 @@ def politica():
     return 'politica-editorial/index.html', ''.join(h)
 
 
+def nos_citan():
+    """Medios que citan Mapa Electoral, insertan su mapa o usan sus imágenes (datos en atlas/src/nos_citan.py)."""
+    from nos_citan import CITAS, USOS
+    titulo = 'Nos citan: Mapa Electoral en los medios'
+    desc = 'Medios que han citado Mapa Electoral, han insertado su mapa de resultados o han usado sus imágenes, con el enlace a cada artículo.'
+    ld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': titulo, 'url': url('nos-citan/index.html'), 'publisher': MEDIO,
+          'mentions': [{'@type': 'NewsArticle', 'headline': c['titular'], 'url': c['url'], 'datePublished': c['fecha'],
+                        'publisher': {'@type': 'Organization', 'name': c['medio']}} for c in CITAS]}
+    h = [cabeza(titulo, desc, 'nos-citan/index.html', ld, nivel=1)]
+    h.append('<p class="kicker">En los medios</p><h1>Nos citan</h1>'
+             '<p class="resumen">Medios que han citado Mapa Electoral, han insertado su mapa o han usado sus imágenes. '
+             'Solo aparece lo que hemos comprobado en la página de cada medio; de lo más reciente a lo más antiguo.</p>')
+    h.append('<ul class="sigue">' + ''.join(
+        f'<li><a href="{escape(c["url"])}" rel="noopener"><span class="kicker">{escape(c["medio"])} · <time datetime="{c["fecha"]}">{fecha_txt(c["fecha"])}</time> · {USOS[c["uso"]]}</span>'
+        f'<b>{escape(c["titular"])}</b>'
+        f'<span class="nota">{escape(c["nota"])}{" Firma: " + escape(c["firma"]) + "." if c.get("firma") else ""}</span></a></li>'
+        for c in CITAS) + '</ul>')
+    h.append('<h2 id="insertar">Para medios: inserta el mapa</h2>'
+             '<p>El <a href="../../insertar/">mapa de resultados</a> se puede poner gratis en cualquier web con un iframe, con el municipio que quieras. '
+             'Elige el municipio y la elección en el <a href="../../#mapa">mapa de la portada</a> y pulsa «Insertar en tu web»: te da el código listo para pegar. Este es el de toda España:</p>'
+             '<textarea rows="4" readonly onclick="this.select()" aria-label="Código para insertar el mapa" style="width:100%;font:13px/1.4 var(--mono);padding:8px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--fg)">'
+             '&lt;iframe src="https://mapaelectoral.es/insertar/" width="100%" height="620" style="border:0;max-width:100%" loading="lazy" title="Mapa electoral de España por municipio y sección censal"&gt;&lt;/iframe&gt;</textarea>'
+             f'<p>Si nos has citado y no apareces aquí, <a href="{CONTACTO}">escríbeme</a>.</p>')
+    h.append(PIE)
+    return 'nos-citan/index.html', ''.join(h)
+
+
 def noticias(dias=2):
     """Sitemap de Google News: solo las piezas publicadas en los últimos `dias` días (Google ignora las demás).
     Se regenera con cada compilación del Atlas; si no hay piezas recientes queda vacío, y es correcto."""
@@ -666,13 +694,13 @@ def main():
         if q['slug'] in CORR:
             q['correcciones'] = ' '.join(f'{fecha_txt(d)}: {t}' for d, t in CORR[q['slug']])
             q['actualizado'] = max([q.get('actualizado') or ''] + [d for d, _ in CORR[q['slug']]])
-    paginas = [pagina_pieza(p) for p in TODAS] + [portada(), metodologia(C), datos(), correcciones(), politica()]
+    paginas = [pagina_pieza(p) for p in TODAS] + [portada(), metodologia(C), datos(), correcciones(), politica(), nos_citan()]
     paginas += [pagina_serie(s) for s in SERIES if any(q['serie'] == s for q in TODAS)]
     for ruta, html in paginas:
         f = ATLAS / ruta
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(sin_index(html))
-    publicables = ['index.html', 'metodologia/index.html', 'datos/index.html', 'correcciones/index.html', 'politica-editorial/index.html']
+    publicables = ['index.html', 'metodologia/index.html', 'datos/index.html', 'correcciones/index.html', 'politica-editorial/index.html', 'nos-citan/index.html']
     publicables += [f'{q["serie"]}/{q["slug"]}/index.html' for q in TODAS if q['revisado']]
     publicables += [f'{s}/index.html' for s in SERIES if any(q['serie'] == s and q['revisado'] for q in TODAS)]
     (ATLAS / 'sitemap.xml').write_text(sitemap(publicables))
