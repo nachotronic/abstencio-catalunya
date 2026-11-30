@@ -1398,7 +1398,7 @@ def tema_como_se_vota():
 
 LOREG = 'https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672'
 JEC_EXCUSAS = 'https://www.boe.es/buscar/act.php?id=BOE-A-2011-7705'   # Instrucción 6/2011 de la JEC, texto consolidado
-INE_PLAZOS = 'https://www.ine.es/dyngs/CEL/index.htm?cid=1702'
+INE_PLAZOS = 'https://www.ine.es/oficina_censo/'
 INE_SEDE = 'https://sede.ine.gob.es/'
 CORREOS_29N = 'https://www.correos.com/sala-prensa/ya-se-puede-solicitar-el-voto-por-correo-para-las-elecciones-generales-del-29-de-noviembre/'
 PUBLICO_MESA = 'https://www.publico.es/sociedad/tengo-votar-elecciones-generales-29n-consultar-colegio-mesa-electoral.html'
