@@ -56,6 +56,36 @@
     return js[0];
   }
   const est = caja.querySelector('.ue-estado'), cuerpo = caja.querySelector('.ue-cuerpo');
+  // Mapita de cuadrados (la rejilla del cartograma del voto útil, src/voto_util_paginas.py): cada provincia, en el color de quien
+  // se lleva el último escaño; más claro si hacen falta 10.000 votos o más para quitárselo. Cada cuadrado lleva a su fila (Nacho, 29-11 21:43)
+  const REJ = { '15': [0, 0], '27': [1, 0], '33': [2, 0], '39': [3, 0], '48': [4, 0], '20': [5, 0], '36': [0, 1], '32': [1, 1], '24': [2, 1], '34': [3, 1], '09': [4, 1], '01': [5, 1],
+    '31': [6, 1], '22': [7, 1], '25': [8, 1], '08': [9, 1], '17': [10, 1], '49': [1, 2], '47': [2, 2], '40': [3, 2], '42': [4, 2], '26': [5, 2], '50': [6, 2], '43': [8, 2],
+    '37': [1, 3], '05': [2, 3], '28': [3, 3], '19': [4, 3], '16': [5, 3], '44': [6, 3], '12': [7, 3], '07': [9, 3], '10': [1, 4], '45': [2, 4], '13': [3, 4], '02': [4, 4], '46': [6, 4],
+    '06': [1, 5], '14': [2, 5], '23': [3, 5], '30': [5, 5], '03': [6, 5], '21': [1, 6], '41': [2, 6], '18': [4, 6], '04': [5, 6], '11': [2, 7], '29': [3, 7],
+    '38': [0, 8], '35': [1, 8], '51': [3, 8], '52': [5, 8] };
+  const ABR = { '01': 'VI', '02': 'AB', '03': 'A', '04': 'AL', '05': 'AV', '06': 'BA', '07': 'IB', '08': 'B', '09': 'BU', '10': 'CC', '11': 'CA', '12': 'CS', '13': 'CR', '14': 'CO',
+    '15': 'C', '16': 'CU', '17': 'GI', '18': 'GR', '19': 'GU', '20': 'SS', '21': 'H', '22': 'HU', '23': 'J', '24': 'LE', '25': 'L', '26': 'LO', '27': 'LU', '28': 'M', '29': 'MA',
+    '30': 'MU', '31': 'NA', '32': 'OU', '33': 'O', '34': 'P', '35': 'GC', '36': 'PO', '37': 'SA', '38': 'TF', '39': 'S', '40': 'SG', '41': 'SE', '42': 'SO', '43': 'T', '44': 'TE',
+    '45': 'TO', '46': 'V', '47': 'VA', '48': 'BI', '49': 'ZA', '50': 'Z', '51': 'CE', '52': 'ML' };
+  const kfmt = v => v < 1000 ? String(v) : v < 10000 ? f1(v / 1000).replace(',0', '') + ' mil' : Math.round(v / 1000) + ' mil';
+  function mapita(filas) {
+    let m = caja.querySelector('.ue-mapa');
+    if (!m) { m = document.createElement('div'); m.className = 'ue-mapa'; m.style.cssText = 'margin:.4rem 0 .6rem'; cuerpo.before(m); }
+    const cel = 36, pad = 1.5, w = cel - 2 * pad, by = {}; filas.forEach(x => { by[x.pp] = x; });
+    let s = '';
+    for (const [p, [cx, cy]] of Object.entries(REJ)) {
+      const x = by[p], x0 = cx * cel + pad, y0 = cy * cel + pad;
+      if (!x) { s += `<rect x="${x0}" y="${y0}" width="${w}" height="${w}" rx="3" fill="none" stroke="var(--rule)"/><text x="${x0 + w / 2}" y="${y0 + 14}" text-anchor="middle" style="font-size:9px;fill:var(--muted)">${ABR[p]}</text>`; continue; }
+      const u = parte(x.ult.p), cerca = x.riv.need < 10000;
+      s += `<a href="#ue-${p}"><title>${esc(x.n)}: el último escaño, ${esc(u.n)}; ${esc(parte(x.riv.p).n)} se lo quitaría con ${nf(x.riv.need)} votos más</title>`
+        + `<rect x="${x0}" y="${y0}" width="${w}" height="${w}" rx="3" fill="${u.c}" fill-opacity="${cerca ? 1 : .35}"/>`
+        + `<text x="${x0 + w / 2}" y="${y0 + 14}" text-anchor="middle" style="font-size:10px;font-weight:700;fill:${cerca ? '#fff' : 'var(--fg)'}">${ABR[p]}</text>`
+        + `<text x="${x0 + w / 2}" y="${y0 + 26}" text-anchor="middle" style="font-size:7.5px;fill:${cerca ? '#fff' : 'var(--fg)'}">${kfmt(x.riv.need)}</text></a>`;
+    }
+    m.innerHTML = `<svg viewBox="0 0 ${11 * cel} ${9 * cel}" role="img" aria-label="Mapa de cuadrados de las 52 provincias: el color de quien se lleva el último escaño y los votos que faltan para quitárselo" style="width:100%;max-width:560px;height:auto;display:block;font-family:var(--ui)">${s}</svg>`
+      + '<p class="ue-m" style="margin:.3rem 0 0">Cada cuadrado, una provincia, en el color de quien se lleva el último escaño, con los votos que le faltan al siguiente para quitárselo. Más claro, si hacen falta 10.000 votos o más. Toca uno para ir a su provincia.</p>';
+  }
+
   function pinta(F) {
     const A = F && F.ambitos && F.ambitos.PR;
     if (!A || !Object.values(A).some(o => o.c && o.c.some(x => x[1] > 0))) {
@@ -74,9 +104,10 @@
     const mil = filas.filter(x => x.riv.need < 1000).length, diezmil = filas.filter(x => x.riv.need < 10000).length;
     est.innerHTML = `<b>Escrutado el ${f1(TO && TO.esc != null ? TO.esc : 0)} % en España</b> · actualizado a las ${esc(hora)}. `
       + `Con estos votos, ${mil === 0 ? 'ningún último escaño se decide' : mil === 1 ? 'un último escaño se decide' : mil + ' últimos escaños se deciden'} por menos de 1.000 votos y ${diezmil === 0 ? 'ninguno' : diezmil} por menos de 10.000.`;
+    mapita(filas);
     cuerpo.innerHTML = '<ol class="ue-lista">' + filas.map(x => {
       const u = parte(x.ult.p), v = parte(x.riv.p);
-      return `<li><div class="ue-c"><b>${esc(x.n)}</b> <span class="ue-m">${x.el} ${x.el === 1 ? 'escaño' : 'escaños'} · ${f1(x.esc)} % escrutado</span></div>`
+      return `<li id="ue-${x.pp}" style="scroll-margin-top:12px"><div class="ue-c"><b>${esc(x.n)}</b> <span class="ue-m">${x.el} ${x.el === 1 ? 'escaño' : 'escaños'} · ${f1(x.esc)} % escrutado</span></div>`
         + `<div class="ue-d">${x.el === 1 ? 'El escaño' : 'El último'}: ${chip(u)} <span class="ue-m">(su ${x.s.get(x.ult.p)}.º escaño)</span></div>`
         + `<div class="ue-d">Se lo quitaría ${chip(v)} con <b>${nf(x.riv.need)}</b> votos más <span class="ue-m">(${f1(x.riv.need / x.V * 100)} % del voto válido)</span></div></li>`;
     }).join('') + '</ol>';

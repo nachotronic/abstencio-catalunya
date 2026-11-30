@@ -5645,7 +5645,8 @@ ANTETITULOS['mesas-constituidas-elecciones-generales-29n'] = 'Mesas constituidas
 # Sondeos a pie de urna (aprobada por Nacho el 24-11; 29-11: «todo preparado para la de las 20 horas»). Sin cifras de 2026: el
 # sondeo de las 20.00 lo lee el navegador del Worker (/pieurna.json, que no sirve nada antes de las 20.00). Script: sondeos_pie_urna_29n.py.
 PIEZAS += [dict(
-    slug='sondeos-pie-de-urna-elecciones-generales-29n', fecha='2026-11-29', actualizado='2026-11-29 18:32',
+    slug='sondeos-pie-de-urna-elecciones-generales-29n', fecha='2026-11-29', actualizado='2026-11-30 00:40',
+    correcciones='30-11-2026: la estimación de Sigma Dos para RTVE publicada a las 20.00 del 29N no era un sondeo a pie de urna, sino una encuesta telefónica de 19.500 entrevistas hechas del 13 al 28 de noviembre, según su ficha técnica, publicada por RTVE.',
     titulo='Sondeos a pie de urna de las elecciones generales del 29N: lo que dicen a las 20.00 y cuánto fallaron en 2023', serie='29n', figura=0,
     descripcion='A las 20.00, al cerrar los colegios, las televisiones publican sus sondeos a pie de urna. Aquí, el que se publique, con su medio. En 2023, GAD3 dio a las 20.00 150 escaños al PP y 181 al PP y Vox juntos; sacaron 137 y 170.',
     compara='Los escaños que dieron los sondeos a pie de urna de GAD3 (Telecinco) y Sigma Dos (RTVE) a las 20.00 del 23 de julio de 2023 frente al resultado oficial, y el sondeo del 29N en cuanto se publica.',
