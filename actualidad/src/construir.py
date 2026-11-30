@@ -5912,6 +5912,54 @@ PIEZAS += [dict(
     enlaces=[], lugar='Andalucía')]
 ANTETITULOS['adelante-andalucia-diputados-elecciones-generales-29n'] = 'Adelante Andalucía'
 PIEZAS += [dict(
+    slug='municipios-aciertan-ganador-cataluna-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['municipios-aciertan-ganador-cataluna-elecciones-generales-29n'][0], descripcion=_REP29['municipios-aciertan-ganador-cataluna-elecciones-generales-29n'][1], serie='29n', figura=0,
+    compara='El partido más votado en cada municipio catalán en las 17 elecciones generales desde 1977, frente al partido más votado en Cataluña.',
+    limites='El 29N es el escrutinio provisional de Interior. Los partidos se agrupan por familias comparables entre elecciones (el PSC con el PSOE, CiU con Junts, En Comú Podem con Sumar). Con 17 elecciones y casi mil municipios, algunos coinciden con el resultado de Cataluña por azar: acertar no es predecir.',
+    calculo='Ganador de Cataluña: familia con más votos sumando los municipios catalanes, sin el voto exterior. Un municipio acierta si su lista más votada es de esa familia; un empate de las dos primeras no cuenta como acierto. Script: cataluna_aciertan_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR], enlaces=[], lugar='Cataluña')]
+ANTETITULOS['municipios-aciertan-ganador-cataluna-elecciones-generales-29n'] = 'Cataluña'
+PIEZAS += [dict(
+    slug='erc-gana-municipios-cataluna-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['erc-gana-municipios-cataluna-elecciones-generales-29n'][0], descripcion=_REP29['erc-gana-municipios-cataluna-elecciones-generales-29n'][1], serie='29n', figura=1,
+    compara='El partido más votado en cada municipio catalán el 29N frente a 2023, y el voto de ERC por municipio y provincia.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero, que no se reparte por municipios; el escrutinio general puede mover algún voto. Datos por municipio: no dicen qué votantes cambiaron de partido (falacia ecológica). Falta La Vansa i Fórnols, sin escrutar al cerrar estos datos.',
+    calculo='Porcentajes sobre voto válido (candidaturas y blancos). 2023: resultados por mesa de Interior sumados por municipio. Sumar 2023 se compara con el Frente Amplio. Script: cataluna_municipios_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://ara.cat/politica/eleccions-generals/resultats-erc-eleccions-generals-2026-29n_1_5921734.html', 'Ara, la noche electoral de ERC (30-11-2026)')], enlaces=[], lugar='Cataluña')]
+ANTETITULOS['erc-gana-municipios-cataluna-elecciones-generales-29n'] = 'ERC'
+PIEZAS += [dict(
+    slug='vox-gana-pueblos-cataluna-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['vox-gana-pueblos-cataluna-elecciones-generales-29n'][0], descripcion=_REP29['vox-gana-pueblos-cataluna-elecciones-generales-29n'][1], serie='29n', figura=0,
+    compara='Los municipios catalanes donde Vox fue la lista más votada el 29N, su ganador en las generales desde 2015 y el voto de Vox por municipio y provincia frente a 2023.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero, que no se reparte por municipios; el escrutinio general puede mover algún voto. Datos por municipio: no dicen qué votantes cambiaron de partido (falacia ecológica). Falta La Vansa i Fórnols, sin escrutar al cerrar estos datos.',
+    calculo='Porcentajes sobre voto válido (candidaturas y blancos). 2023: resultados por mesa de Interior sumados por municipio. Sumar 2023 se compara con el Frente Amplio. Script: cataluna_municipios_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://naciodigital.cat/politica/els-quatre-municipis-catalans-on-ha-guanyat-vox-dos-a-girona-un-a-barcelona-i-un-a-tarragona.html', 'Nació Digital, los pueblos catalanes donde ganó Vox (29-11-2026)')], enlaces=[], lugar='Cataluña')]
+ANTETITULOS['vox-gana-pueblos-cataluna-elecciones-generales-29n'] = 'Vox'
+PIEZAS += [dict(
+    slug='junts-baja-municipios-cataluna-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['junts-baja-municipios-cataluna-elecciones-generales-29n'][0], descripcion=_REP29['junts-baja-municipios-cataluna-elecciones-generales-29n'][1], serie='29n', figura=1,
+    compara='El voto de Junts en cada municipio catalán el 29N frente a 2023, los municipios que gana y a quién pierde los que ganaba.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero, que no se reparte por municipios; el escrutinio general puede mover algún voto. Datos por municipio: no dicen qué votantes cambiaron de partido (falacia ecológica). Falta La Vansa i Fórnols, sin escrutar al cerrar estos datos.',
+    calculo='Porcentajes sobre voto válido (candidaturas y blancos). 2023: resultados por mesa de Interior sumados por municipio. Sumar 2023 se compara con el Frente Amplio. Script: cataluna_municipios_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.elnacional.cat/ca/politica/nogueras-culpa-sanchez-victoria-pp-vox-admet-mals-resultats-tot-treure-30000-vots-mes_1733081_102.html', 'El Nacional, Nogueras admite los malos resultados (30-11-2026)'), ('https://www.vilaweb.cat/noticies/nogueras-proper-govern-espanyol-dretes-responsabilitat-directa-fracas-pedro-sanchez/', 'VilaWeb, Nogueras culpa a Sánchez (29-11-2026)')], enlaces=[], lugar='Cataluña')]
+ANTETITULOS['junts-baja-municipios-cataluna-elecciones-generales-29n'] = 'Junts'
+PIEZAS += [dict(
+    slug='psc-baja-sube-salt-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['psc-baja-sube-salt-elecciones-generales-29n'][0], descripcion=_REP29['psc-baja-sube-salt-elecciones-generales-29n'][1], serie='29n', figura=1,
+    compara='El voto del PSC en cada municipio catalán el 29N frente a 2023, en las 51 ciudades de más de 20.000 electores y por provincia.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero, que no se reparte por municipios; el escrutinio general puede mover algún voto. Datos por municipio: no dicen qué votantes cambiaron de partido (falacia ecológica). Falta La Vansa i Fórnols, sin escrutar al cerrar estos datos.',
+    calculo='Porcentajes sobre voto válido (candidaturas y blancos). 2023: resultados por mesa de Interior sumados por municipio. Sumar 2023 se compara con el Frente Amplio. Script: cataluna_municipios_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.elnacional.cat/ca/politica/psc-admet-reves-malgrat-victoria-illa-adverteix-no-sera-senzill-catalunya_1733054_102.html', 'El Nacional, el PSC admite el revés (29-11-2026)')], enlaces=[], lugar='Cataluña')]
+ANTETITULOS['psc-baja-sube-salt-elecciones-generales-29n'] = 'PSC'
+PIEZAS += [dict(
+    slug='empates-un-voto-cataluna-elecciones-generales-29n', fecha='2026-11-30',
+    titulo=_REP29['empates-un-voto-cataluna-elecciones-generales-29n'][0], descripcion=_REP29['empates-un-voto-cataluna-elecciones-generales-29n'][1], serie='29n', figura=1,
+    compara='Los municipios catalanes donde los dos primeros empataron el 29N o el primero ganó por un voto, y quién ganó en ellos en 2023.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero, que no se reparte por municipios; el escrutinio general puede mover algún voto. Datos por municipio: no dicen qué votantes cambiaron de partido (falacia ecológica). Falta La Vansa i Fórnols, sin escrutar al cerrar estos datos.',
+    calculo='Porcentajes sobre voto válido (candidaturas y blancos). 2023: resultados por mesa de Interior sumados por municipio. Sumar 2023 se compara con el Frente Amplio. Script: cataluna_municipios_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://naciodigital.cat/politica/aquests-son-els-12-municipis-catalans-on-dos-partits-han-empatat-aquest-29-n.html', 'Nació Digital, los doce empates de Cataluña (30-11-2026)')], enlaces=[], lugar='Cataluña')]
+ANTETITULOS['empates-un-voto-cataluna-elecciones-generales-29n'] = 'Cataluña'
+PIEZAS += [dict(
     slug='izquierda-dividida-escanos-resultado-elecciones-generales-29n', fecha='2026-11-30',
     titulo='Juntos, Frente Amplio y Podemos solo habrían sacado un diputado más el 29N: la izquierda del PSOE perdió un millón de votos', serie='29n', figura=1,
     descripcion='Con los mismos votos y una sola lista en cada provincia, habrían ganado un escaño en Asturias, a costa del PSOE. Con Adelante Andalucía, tres. Sumar sacó 3.014.755 votos en 2023; el Frente Amplio y Podemos, 1.999.522 el 29N.',
@@ -6010,6 +6058,7 @@ PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio 
 ANTETITULOS.update({'renta-voto-secciones-29n': 'Renta y voto', 'abstencion-barrios-29n': 'Abstención', 'vox-cambio-secciones-29n': 'Vox, sección a sección',
                     'izquierda-psoe-secciones-29n': 'La izquierda del PSOE', 'vuelcos-secciones-29n': 'Vuelcos por sección', 'estudios-ocupacion-voto-29n': 'Estudios y oficio',
                     'edad-voto-secciones-29n': 'Edad y voto', 'inmigracion-voto-secciones-29n': 'Inmigración y voto', 'records-secciones-29n': 'Récords por sección'})   # reportajes por sección censal del 29N
+PORTADA_FINAL = ['municipios-aciertan-ganador-cataluna-elecciones-generales-29n', 'erc-gana-municipios-cataluna-elecciones-generales-29n', 'vox-gana-pueblos-cataluna-elecciones-generales-29n', 'junts-baja-municipios-cataluna-elecciones-generales-29n', 'psc-baja-sube-salt-elecciones-generales-29n', 'empates-un-voto-cataluna-elecciones-generales-29n']   # al final del carrusel de Actualidad (Nacho, 30-11-2026 10:55: «Estas catalanas ponlas al final del carrusel»)
 PORTADA_DELANTE = {'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
@@ -6054,6 +6103,9 @@ def franja_portada(todas, pre=''):
     if hoy >= '2026-11-29':
         recientes = [q for q in recientes if q['slug'] not in PORTADA_FUERA_TRAS_VOTAR]
     ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and not es_participacion_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:PORTADA_N]
+    # Las de PORTADA_FINAL, al final del carrusel, después de todas las demás (Nacho, 30-11-2026)
+    fin = sorted([q for q in recientes if q['slug'] in PORTADA_FINAL], key=lambda q: PORTADA_FINAL.index(q['slug']))
+    ult = [q for q in ult if q['slug'] not in PORTADA_FINAL] + fin
     # Las de PORTADA_DELANTE, por delante incluso de las externas (voto útil), hasta su último día (Nacho, 29-11-2026: «Tiene que salir primera»)
     delante = sorted([q for q in ult if hoy <= PORTADA_DELANTE.get(q['slug'], '')], key=lambda q: list(PORTADA_DELANTE).index(q['slug']))
     return (f'<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-actualidad"><div class="da-cab"><h2 id="h-del-actualidad"><a href="{pre}actualidad/">Actualidad</a></h2>'

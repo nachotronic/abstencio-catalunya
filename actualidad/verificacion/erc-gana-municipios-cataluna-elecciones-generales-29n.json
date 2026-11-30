@@ -1,0 +1,303 @@
+{
+  "pieza": "erc-gana-municipios-cataluna-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "ERC vuelve a ganar en 390 municipios catalanes,",
+      "cifra": "390",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['ERC']\"]"
+    },
+    {
+      "texto": "municipios catalanes, frente a 159 en 2023: le quita 119",
+      "cifra": "159",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['JUNTS']\"]"
+    },
+    {
+      "texto": "frente a 159 en 2023: le quita 119 al PSC y 108 a Junts",
+      "cifra": "119",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_DE['PSOE']\"]"
+    },
+    {
+      "texto": "2023: le quita 119 al PSC y 108 a Junts",
+      "cifra": "108",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_DE['JUNTS']\"]"
+    },
+    {
+      "texto": "Sube en 859 de los 946 municipios",
+      "cifra": "859",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"SUBE['ERC']\"]"
+    },
+    {
+      "texto": "Sube en 859 de los 946 municipios y pasa del",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "946 municipios y pasa del 13,2 % al 19,9 % en Cataluña,",
+      "cifra": "13,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT23['ERC']\"]"
+    },
+    {
+      "texto": "municipios y pasa del 13,2 % al 19,9 % en Cataluña, con 11",
+      "cifra": "19,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT['ERC']\"]"
+    },
+    {
+      "texto": "al 19,9 % en Cataluña, con 11 diputados, 4 más. Pero",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT['VOX']\"]"
+    },
+    {
+      "texto": "Cataluña, con 11 diputados, 4 más. Pero no gana en",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(CAT)\"]"
+    },
+    {
+      "texto": "lista más votada el 29N en 390 de los 946 municipios",
+      "cifra": "390",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['ERC']\"]"
+    },
+    {
+      "texto": "votada el 29N en 390 de los 946 municipios catalanes",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "Interior. En 2023 lo fue en 159. De los que gana ahora,",
+      "cifra": "159",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['JUNTS']\"]"
+    },
+    {
+      "texto": "159. De los que gana ahora, 119 eran del PSC y 108 de",
+      "cifra": "119",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_DE['PSOE']\"]"
+    },
+    {
+      "texto": "ahora, 119 eran del PSC y 108 de Junts; 141 ya eran",
+      "cifra": "108",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_DE['JUNTS']\"]"
+    },
+    {
+      "texto": "eran del PSC y 108 de Junts; 141 ya eran suyos. El PSC",
+      "cifra": "141",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_DE['ERC']\"]"
+    },
+    {
+      "texto": "suyos. El PSC sigue ganando en 368 y Junts, en 159.",
+      "cifra": "368",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['PSOE']\"]"
+    },
+    {
+      "texto": "ganando en 368 y Junts, en 159.",
+      "cifra": "159",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['JUNTS']\"]"
+    },
+    {
+      "texto": "toda Cataluña, ERC pasó del 13,2 % del voto válido al",
+      "cifra": "13,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT23['ERC']\"]"
+    },
+    {
+      "texto": "13,2 % del voto válido al 19,9 % y subió en 859 de",
+      "cifra": "19,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT['ERC']\"]"
+    },
+    {
+      "texto": "válido al 19,9 % y subió en 859 de los 946 municipios.",
+      "cifra": "859",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"SUBE['ERC']\"]"
+    },
+    {
+      "texto": "19,9 % y subió en 859 de los 946 municipios. Saca 11",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "los 946 municipios. Saca 11 diputados, frente a",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT['VOX']\"]"
+    },
+    {
+      "texto": "Saca 11 diputados, frente a 7 en 2023: 7 por Barcelona,",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"C23['18']['el']\"]"
+    },
+    {
+      "texto": "diputados, frente a 7 en 2023: 7 por Barcelona, 1 por",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"C23['18']['el']\"]"
+    },
+    {
+      "texto": "en 2023: 7 por Barcelona, 1 por Girona, 1 por Lleida,",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(SIN)\"]"
+    },
+    {
+      "texto": "Barcelona, 1 por Girona, 1 por Lleida, 2 por Tarragona.",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(SIN)\"]"
+    },
+    {
+      "texto": "por Girona, 1 por Lleida, 2 por Tarragona.",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"C23['42']['el']\"]"
+    },
+    {
+      "texto": "Cataluña es del PSC a ERC (119 municipios), seguido",
+      "cifra": "119",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_DE['PSOE']\"]"
+    },
+    {
+      "texto": "seguido del de Junts a ERC (108). ERC también gana en",
+      "cifra": "108",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_DE['JUNTS']\"]"
+    },
+    {
+      "texto": "(108). ERC también gana en 4 que en 2023 ganó la",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(CAT)\"]"
+    },
+    {
+      "texto": "vez no se presentaba; en 5 que ganó Sumar; en 1",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"C23['06']['el']\"]"
+    },
+    {
+      "texto": "presentaba; en 5 que ganó Sumar; en 1 del PP, y en 12 donde",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(SIN)\"]"
+    },
+    {
+      "texto": "Sumar; en 1 del PP, y en 12 donde en 2023 hubo empate.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['EMPATE']\"]"
+    },
+    {
+      "texto": "electores, es en Celrà (+14,6 puntos), Sant Llorenç",
+      "cifra": "14,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"14,6\"]"
+    },
+    {
+      "texto": "Sant Llorenç d'Hortons (+12,4) y La Selva del Camp",
+      "cifra": "12,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"12,4\"]"
+    },
+    {
+      "texto": "no gana en ninguno de los 51 municipios catalanes",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"SUBE['FA']\"]"
+    },
+    {
+      "texto": "electores: el PSC gana en 50 y el PP, en Sant Cugat",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PSC20K\"]"
+    },
+    {
+      "texto": "que gana ERC son Cardedeu (14.712 electores), Banyoles",
+      "cifra": "14.712",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"14.712\"]"
+    },
+    {
+      "texto": "Por provincias, ERC gana en 70 de los 221 municipios",
+      "cifra": "70",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_PROV_N['17']\"]"
+    },
+    {
+      "texto": "provincias, ERC gana en 70 de los 221 municipios de Girona,",
+      "cifra": "221",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_PROV_T['17']\"]"
+    },
+    {
+      "texto": "221 municipios de Girona, 116 de los 230 de Lleida,",
+      "cifra": "116",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_PROV_N['25']\"]"
+    },
+    {
+      "texto": "municipios de Girona, 116 de los 230 de Lleida, 89 de los",
+      "cifra": "230",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_PROV_T['25']\"]"
+    },
+    {
+      "texto": "116 de los 230 de Lleida, 89 de los 184 de Tarragona",
+      "cifra": "89",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_PROV_N['43']\"]"
+    },
+    {
+      "texto": "230 de Lleida, 89 de los 184 de Tarragona y 115 de",
+      "cifra": "184",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_PROV_T['43']\"]"
+    },
+    {
+      "texto": "de los 184 de Tarragona y 115 de los 311 de Barcelona.",
+      "cifra": "115",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_PROV_N['08']\"]"
+    },
+    {
+      "texto": "de Tarragona y 115 de los 311 de Barcelona.",
+      "cifra": "311",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_PROV_T['08']\"]"
+    },
+    {
+      "texto": "generales; en 2023 bajó al 13,2 %, como contamos en",
+      "cifra": "13,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"PCT23['ERC']\"]"
+    },
+    {
+      "texto": "ERC gana en 390 municipios catalanes;",
+      "cifra": "390",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['ERC']\"]"
+    },
+    {
+      "texto": "municipios que gana ERCLos 390 municipios donde ERC",
+      "cifra": "390",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['ERC']\"]"
+    },
+    {
+      "texto": "ERC sube en 859 de los 946 municipiosCambio",
+      "cifra": "859",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"SUBE['ERC']\"]"
+    },
+    {
+      "texto": "ERC sube en 859 de los 946 municipiosCambio del",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "(+12,4) y La Selva del Camp (+12,1). Solo baja en 85 municipios;",
+      "cifra": "12,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['texto'][\"12,1\"]"
+    },
+    {
+      "texto": "Camp (+12,1). Solo baja en 85 municipios; en otros",
+      "cifra": "85",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"ERC_BAJA\"]"
+    },
+    {
+      "texto": "en 85 municipios; en otros 2 repite el mismo porcentaje",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/erc-gana-municipios-cataluna-elecciones-generales-29n.json')['variables'][\"C23['42']['el']\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "ninguna ciudad de más de 20.000 electores: la más grande",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "los municipios de más de 2.000 electores, es en Celrà",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "municipios catalanes de más de 20.000 electores: el PSC gana",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "Banyoles y La GarrigaLos diez municipios con más electores",
+      "motivo": "número en letra: tamaño de la lista del gráfico (los diez más grandes)"
+    }
+  ],
+  "permitir_espana": []
+}

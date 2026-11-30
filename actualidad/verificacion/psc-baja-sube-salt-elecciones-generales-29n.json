@@ -1,0 +1,241 @@
+{
+  "pieza": "psc-baja-sube-salt-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "El PSC baja 5,1 puntos en Cataluña pero",
+      "cifra": "5,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"5,1\"]"
+    },
+    {
+      "texto": "en Cataluña pero gana en 50 de las 51 ciudades de",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"P_BIG\"]"
+    },
+    {
+      "texto": "Cataluña pero gana en 50 de las 51 ciudades de más de 20.000",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"SUBE['FA']\"]"
+    },
+    {
+      "texto": "Pasa del 34,5 % al 29,4 % y de 19",
+      "cifra": "34,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"PCT23['PSOE']\"]"
+    },
+    {
+      "texto": "Pasa del 34,5 % al 29,4 % y de 19 a 15 diputados,",
+      "cifra": "29,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"PCT['PSOE']\"]"
+    },
+    {
+      "texto": "del 34,5 % al 29,4 % y de 19 a 15 diputados, y sigue",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"E23['PSOE']\"]"
+    },
+    {
+      "texto": "34,5 % al 29,4 % y de 19 a 15 diputados, y sigue siendo",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"GAN23['EMPATE']\"]"
+    },
+    {
+      "texto": "gana el PP. En Salt sube 4,8 puntos, hasta el 41,6",
+      "cifra": "4,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"4,8\"]"
+    },
+    {
+      "texto": "sube 4,8 puntos, hasta el 41,6 %.",
+      "cifra": "41,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"41,6\"]"
+    },
+    {
+      "texto": "en Cataluña el 29N, con el 29,4 % del voto válido, pero",
+      "cifra": "29,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"PCT['PSOE']\"]"
+    },
+    {
+      "texto": "29,4 % del voto válido, pero 5,1 puntos por debajo del",
+      "cifra": "5,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"5,1\"]"
+    },
+    {
+      "texto": "5,1 puntos por debajo del 34,5 % de 2023, según el",
+      "cifra": "34,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"PCT23['PSOE']\"]"
+    },
+    {
+      "texto": "provisional de Interior. Saca 15 diputados, 4 menos.",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"GAN23['EMPATE']\"]"
+    },
+    {
+      "texto": "Interior. Saca 15 diputados, 4 menos. Baja en 519 de",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"len(CAT)\"]"
+    },
+    {
+      "texto": "diputados, 4 menos. Baja en 519 de los 946 municipios",
+      "cifra": "519",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"519\"]"
+    },
+    {
+      "texto": "menos. Baja en 519 de los 946 municipios y gana en",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "946 municipios y gana en 368, frente a 461 en 2023.",
+      "cifra": "368",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"GAN['PSOE']\"]"
+    },
+    {
+      "texto": "municipios y gana en 368, frente a 461 en 2023.",
+      "cifra": "461",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"GAN23['PSOE']\"]"
+    },
+    {
+      "texto": "el PSC es el más votado en 50 de los 51 municipios",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"P_BIG\"]"
+    },
+    {
+      "texto": "el más votado en 50 de los 51 municipios catalanes",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"SUBE['FA']\"]"
+    },
+    {
+      "texto": "Vallès, donde gana el PP con el 22,8 %, frente al 20,9 %",
+      "cifra": "22,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"22,8\"]"
+    },
+    {
+      "texto": "con el 22,8 %, frente al 20,9 % del PSC, que baja",
+      "cifra": "20,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"20,9\"]"
+    },
+    {
+      "texto": "20,9 % del PSC, que baja 4,6 puntos. En Barcelona",
+      "cifra": "4,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"4,6\"]"
+    },
+    {
+      "texto": "puntos. En Barcelona saca el 28,6 % (−4,6), y en L'Hospitalet,",
+      "cifra": "28,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"28,6\"]"
+    },
+    {
+      "texto": "Barcelona saca el 28,6 % (−4,6), y en L'Hospitalet,",
+      "cifra": "4,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"4,6\"]"
+    },
+    {
+      "texto": "(−4,6), y en L'Hospitalet, el 40,8 %.",
+      "cifra": "40,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"40,8\"]"
+    },
+    {
+      "texto": "electores, es en Salt (Girona): +4,8 puntos, hasta el 41,6",
+      "cifra": "4,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"4,8\"]"
+    },
+    {
+      "texto": "(Girona): +4,8 puntos, hasta el 41,6 %, su mejor resultado",
+      "cifra": "41,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"41,6\"]"
+    },
+    {
+      "texto": "tamaño. Le siguen Arbúcies (+3,8) y Bellpuig (+3,6).",
+      "cifra": "3,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"3,8\"]"
+    },
+    {
+      "texto": "Arbúcies (+3,8) y Bellpuig (+3,6). En Salt, ERC saca",
+      "cifra": "3,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"3,6\"]"
+    },
+    {
+      "texto": "(+3,6). En Salt, ERC saca el 16,9 %, Vox el 14,5 % y el",
+      "cifra": "16,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"16,9\"]"
+    },
+    {
+      "texto": "ERC saca el 16,9 %, Vox el 14,5 % y el PP el 10,3 %;",
+      "cifra": "14,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"14,5\"]"
+    },
+    {
+      "texto": "Vox el 14,5 % y el PP el 10,3 %; la participación",
+      "cifra": "10,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"10,3\"]"
+    },
+    {
+      "texto": "la participación fue del 69,4 %, frente al 77,2 %",
+      "cifra": "69,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"69,4\"]"
+    },
+    {
+      "texto": "fue del 69,4 %, frente al 77,2 % de Cataluña.",
+      "cifra": "77,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"PART\"]"
+    },
+    {
+      "texto": "electores, es en La Llagosta (−12,3 puntos), Polinyà (−11,8)",
+      "cifra": "12,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"ERC_PP23['08']\"]"
+    },
+    {
+      "texto": "(−12,3 puntos), Polinyà (−11,8) y Vilanova del Vallès",
+      "cifra": "11,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"11,8\"]"
+    },
+    {
+      "texto": "(−11,8) y Vilanova del Vallès (−11,6), en el Vallès.",
+      "cifra": "11,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['texto'][\"11,6\"]"
+    },
+    {
+      "texto": "El PSC sube en 427 municipios y baja en",
+      "cifra": "427",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"SUBE['PSOE']\"]"
+    },
+    {
+      "texto": "El PSC gana en 50 de las 51 ciudades de",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"P_BIG\"]"
+    },
+    {
+      "texto": "El PSC gana en 50 de las 51 ciudades de más de 20.000",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psc-baja-sube-salt-elecciones-generales-29n.json')['variables'][\"SUBE['FA']\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "las 51 ciudades de más de 20.000 electores; donde más",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "municipios catalanes de más de 20.000 electores. La excepción",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "los municipios de más de 2.000 electores, es en Salt",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "baja, entre los de más de 2.000 electores, es en La",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "las 51 ciudades de más de 20.000 electoresVoto al PSC",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    },
+    {
+      "texto": "municipios catalanes de más de 20.000 electores, de mayor",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    }
+  ],
+  "permitir_espana": []
+}
