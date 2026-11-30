@@ -1,0 +1,212 @@
+{
+  "pieza": "adelante-andalucia-diputados-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "entra en el Congreso con 4 diputados y el 10,6",
+      "cifra": "4",
+      "calculo": "sum(D[\"ESC\"].values())"
+    },
+    {
+      "texto": "Congreso con 4 diputados y el 10,6 % en Andalucía: el andalucismo",
+      "cifra": "10,6",
+      "calculo": "D[\"TOT\"][\"aa\"]"
+    },
+    {
+      "texto": "Sacó 541.427 votos, dos diputados",
+      "cifra": "541.427",
+      "calculo": "D[\"VOT\"]"
+    },
+    {
+      "texto": "y otro en Málaga. En las tres provincias donde más",
+      "cifra": "tres",
+      "calculo": "3"
+    },
+    {
+      "texto": "Almería y Jaén, donde menos, 1,4 y 2,1.",
+      "cifra": "1,4",
+      "calculo": "-D[\"PRV\"][\"04\"][\"dpsoe\"]"
+    },
+    {
+      "texto": "Jaén, donde menos, 1,4 y 2,1.",
+      "cifra": "2,1",
+      "calculo": "-D[\"PRV\"][\"23\"][\"dpsoe\"]"
+    },
+    {
+      "texto": "Adelante Andalucía sacó el 29N 541.427 votos, el 10,6 % del",
+      "cifra": "541.427",
+      "calculo": "D[\"VOT\"]"
+    },
+    {
+      "texto": "el 29N 541.427 votos, el 10,6 % del voto válido en",
+      "cifra": "10,6",
+      "calculo": "D[\"TOT\"][\"aa\"]"
+    },
+    {
+      "texto": "válido en Andalucía y el 1,9 % en toda España, y",
+      "cifra": "1,9",
+      "calculo": "D[\"PCT_ES\"]"
+    },
+    {
+      "texto": "el 1,9 % en toda España, y cuatro diputados: dos por Sevilla,",
+      "cifra": "cuatro",
+      "calculo": "sum(D[\"ESC\"].values())"
+    },
+    {
+      "texto": "presentó en Cádiz, donde sacó 9.066 votos. Ningún partido",
+      "cifra": "9.066",
+      "calculo": "D[\"AA23\"]"
+    },
+    {
+      "texto": "Alejandro Rojas-Marcos sacó cinco; después, el Partido",
+      "cifra": "cinco",
+      "calculo": "D[\"HIST\"][\"1979\"]"
+    },
+    {
+      "texto": "concentra en el oeste: el 15,5 % en Cádiz, el 14,5",
+      "cifra": "15,5",
+      "calculo": "D[\"PRV\"][\"11\"][\"aa\"]"
+    },
+    {
+      "texto": "oeste: el 15,5 % en Cádiz, el 14,5 % en Sevilla y el 11,1",
+      "cifra": "14,5",
+      "calculo": "D[\"PRV\"][\"41\"][\"aa\"]"
+    },
+    {
+      "texto": "el 14,5 % en Sevilla y el 11,1 % en Málaga, las tres",
+      "cifra": "11,1",
+      "calculo": "D[\"PRV\"][\"29\"][\"aa\"]"
+    },
+    {
+      "texto": "el 11,1 % en Málaga, las tres provincias donde saca",
+      "cifra": "tres",
+      "calculo": "sum(1 for v in D[\"ESC\"].values() if v)"
+    },
+    {
+      "texto": "diputado. En Jaén se quedó en el 3,7 % y en Almería, en el",
+      "cifra": "3,7",
+      "calculo": "D[\"PRV\"][\"23\"][\"aa\"]"
+    },
+    {
+      "texto": "3,7 % y en Almería, en el 2,1 %.",
+      "cifra": "2,1",
+      "calculo": "D[\"PRV\"][\"04\"][\"aa\"]"
+    },
+    {
+      "texto": "y Málaga, el PSOE perdió 7,4, 7,8 y 6,8 puntos respecto",
+      "cifra": "7,4",
+      "calculo": "-D[\"PRV\"][\"11\"][\"dpsoe\"]"
+    },
+    {
+      "texto": "Málaga, el PSOE perdió 7,4, 7,8 y 6,8 puntos respecto",
+      "cifra": "7,8",
+      "calculo": "-D[\"PRV\"][\"41\"][\"dpsoe\"]"
+    },
+    {
+      "texto": "el PSOE perdió 7,4, 7,8 y 6,8 puntos respecto a 2023;",
+      "cifra": "6,8",
+      "calculo": "-D[\"PRV\"][\"29\"][\"dpsoe\"]"
+    },
+    {
+      "texto": "Adelante Andalucía sacó menos, 1,4 y 2,1. Es una coincidencia",
+      "cifra": "1,4",
+      "calculo": "-D[\"PRV\"][\"04\"][\"dpsoe\"]"
+    },
+    {
+      "texto": "Andalucía sacó menos, 1,4 y 2,1. Es una coincidencia",
+      "cifra": "2,1",
+      "calculo": "-D[\"PRV\"][\"23\"][\"dpsoe\"]"
+    },
+    {
+      "texto": "tuvieron en Andalucía el 13,4 % del voto válido, más",
+      "cifra": "13,4",
+      "calculo": "D[\"TOT\"][\"izq\"]"
+    },
+    {
+      "texto": "del voto válido, más que el 12,0 % de Sumar en 2023.",
+      "cifra": "12,0",
+      "calculo": "D[\"TOT\"][\"sum23\"]"
+    },
+    {
+      "texto": "cambio, ese espacio cayó del 12,3 % de Sumar al 9,0 %.",
+      "cifra": "12,3",
+      "calculo": "D[\"SUM_ES23\"]"
+    },
+    {
+      "texto": "cayó del 12,3 % de Sumar al 9,0 %. En Andalucía, el",
+      "cifra": "9,0",
+      "calculo": "D[\"IZQ_ES26\"]"
+    },
+    {
+      "texto": "Frente Amplio se quedó en el 2,5 % y sin ningún diputado.",
+      "cifra": "2,5",
+      "calculo": "D[\"TOT\"][\"fa\"]"
+    },
+    {
+      "texto": "Andalucía fue en Puerto Real (27,1 %) y en Cádiz capital",
+      "cifra": "27,1",
+      "calculo": "D[\"TOPM\"][0][1]"
+    },
+    {
+      "texto": "(27,1 %) y en Cádiz capital (22,8 %). En Sevilla capital",
+      "cifra": "22,8",
+      "calculo": "D[\"TOPM\"][1][1]"
+    },
+    {
+      "texto": "En Sevilla capital sacó el 15,9 %. No fue la lista más",
+      "cifra": "15,9",
+      "calculo": "D[\"SEV\"]"
+    },
+    {
+      "texto": "votada en ninguno de los 785 municipios andaluces.",
+      "cifra": "785",
+      "calculo": "D[\"NMUN\"]"
+    },
+    {
+      "texto": "En Puerto Real, el 27,1 %Los diez municipios",
+      "cifra": "27,1",
+      "calculo": "D[\"TOPM\"][0][1]"
+    },
+    {
+      "texto": "tuvo, el PSOE cayó entre 6,8 y 7,8 puntos; en Almería",
+      "cifra": "6,8",
+      "calculo": "-D[\"PRV\"][\"29\"][\"dpsoe\"]"
+    },
+    {
+      "texto": "el PSOE cayó entre 6,8 y 7,8 puntos; en Almería y",
+      "cifra": "7,8",
+      "calculo": "-D[\"PRV\"][\"41\"][\"dpsoe\"]"
+    },
+    {
+      "texto": "Adelante Andalucía sacó el 15,5 % en Cádiz",
+      "cifra": "15,5",
+      "calculo": "D[\"PRV\"][\"11\"][\"aa\"]"
+    },
+    {
+      "texto": "en Cádiz y el 2,1 % en Almería",
+      "cifra": "2,1",
+      "calculo": "D[\"PRV\"][\"04\"][\"aa\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "municipios andaluces de más de 20.000 electores, donde más",
+      "cifra": "20.000",
+      "motivo": "umbral de tamaño elegido para la lista"
+    },
+    {
+      "texto": "Puerto Real, el 27,1 %Los diez municipios andaluces",
+      "cifra": "diez",
+      "motivo": "número de filas del gráfico"
+    },
+    {
+      "texto": "municipios andaluces de más de 20.000 electores donde más",
+      "cifra": "20.000",
+      "motivo": "umbral de tamaño elegido para la lista"
+    }
+  ],
+  "permitir_espana": []
+}

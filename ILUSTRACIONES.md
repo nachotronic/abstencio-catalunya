@@ -20,7 +20,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (185)
+## Pendientes (187)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
@@ -39,6 +39,8 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 | 2026-11-30 | [`vuelcos-municipios-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/vuelcos-municipios-elecciones-generales-29n/) | Vox sube en 7.019 de 8.011 municipios y el espacio de Sumar baja en 6.927: los vuelcos del 29N, pueblo a pueblo | primer gráfico de la pieza |
 | 2026-11-30 | [`records-municipios-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/records-municipios-elecciones-generales-29n/) | Del 82,4 % del PP en Avión al 39,3 % de Vox en Balanegra: dónde arrasó cada partido el 29N | primer gráfico de la pieza |
 | 2026-11-30 | [`escanos-votos-sin-escano-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/escanos-votos-sin-escano-elecciones-generales-29n/) | El último escaño de Asturias se decidió por 122 votos, y 2.381.183 votos se quedaron sin diputado | primer gráfico de la pieza |
+| 2026-11-30 | [`adelante-andalucia-diputados-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/adelante-andalucia-diputados-elecciones-generales-29n/) | Adelante Andalucía entra en el Congreso con 4 diputados y el 10,6 % en Andalucía: el andalucismo no tenía tantos desde 1979 | primer gráfico de la pieza |
+| 2026-11-30 | [`izquierda-dividida-escanos-resultado-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/izquierda-dividida-escanos-resultado-elecciones-generales-29n/) | Juntos, Frente Amplio y Podemos solo habrían sacado un diputado más el 29N: la izquierda del PSOE perdió un millón de votos | primer gráfico de la pieza |
 | 2026-11-30 | [`pueblos-que-siempre-aciertan-resultado-29n`](https://mapaelectoral.es/actualidad/pueblos-que-siempre-aciertan-resultado-29n/) | 18 de los 24 pueblos que siempre acertaban vuelven a votar al ganador; Jaca, por un voto | primer gráfico de la pieza |
 | 2026-11-30 | [`dana-pueblos-voto-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/dana-pueblos-voto-elecciones-generales-29n/) | Los pueblos de la DANA dan la victoria al PP y suben a Vox al 22,1 %, pero cambian casi igual que el resto de Valencia | primer gráfico de la pieza |
 | 2026-11-30 | [`urda-adamuz-trenes-voto-elecciones-generales-29n`](https://mapaelectoral.es/actualidad/urda-adamuz-trenes-voto-elecciones-generales-29n/) | El PSOE baja 3,4 puntos en Urda y 6,1 en Adamuz, y sube en la Valladolid de Óscar Puente | primer gráfico de la pieza |
