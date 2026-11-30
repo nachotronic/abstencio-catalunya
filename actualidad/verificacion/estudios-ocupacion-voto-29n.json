@@ -157,47 +157,47 @@
    "calculo": "abs(RES['vx_sa5'])*100"
   },
   {
-   "texto": "grupo con más universitarios del 44,0 % al 44,6",
+   "texto": "grupo con más universitarios del 44,0 % al 44,7",
    "cifra": "44,0",
    "calculo": "abs(RES['pp0_u'])*100"
   },
   {
-   "texto": "universitarios del 44,0 % al 44,6 %, y en",
-   "cifra": "44,6",
+   "texto": "universitarios del 44,0 % al 44,7 %, y en",
+   "cifra": "44,7",
    "calculo": "abs(RES['pp1_u'])*100"
   },
   {
-   "texto": "44,6 %, y en el de menos, del 31,2 % al 29,4",
-   "cifra": "31,2",
+   "texto": "44,7 %, y en el de menos, del 31,1 % al 29,3",
+   "cifra": "31,1",
    "calculo": "abs(RES['pp0_b'])*100"
   },
   {
-   "texto": "en el de menos, del 31,2 % al 29,4 %. El",
-   "cifra": "29,4",
+   "texto": "en el de menos, del 31,1 % al 29,3 %. El",
+   "cifra": "29,3",
    "calculo": "abs(RES['pp1_b'])*100"
   },
   {
-   "texto": "31,2 % al 29,4 %. El PSOE, del 20,8 % al 18,3",
-   "cifra": "20,8",
+   "texto": "31,1 % al 29,3 %. El PSOE, del 20,7 % al 18,3",
+   "cifra": "20,7",
    "calculo": "abs(RES['ps0_u'])*100"
   },
   {
-   "texto": "29,4 %. El PSOE, del 20,8 % al 18,3 % y del",
+   "texto": "29,3 %. El PSOE, del 20,7 % al 18,3 % y del",
    "cifra": "18,3",
    "calculo": "abs(RES['ps1_u'])*100"
   },
   {
-   "texto": "PSOE, del 20,8 % al 18,3 % y del 40,2 % al 36,9",
-   "cifra": "40,2",
+   "texto": "PSOE, del 20,7 % al 18,3 % y del 40,3 % al 36,9",
+   "cifra": "40,3",
    "calculo": "abs(RES['ps0_b'])*100"
   },
   {
-   "texto": "% al 18,3 % y del 40,2 % al 36,9 %. Vox",
+   "texto": "% al 18,3 % y del 40,3 % al 36,9 %. Vox",
    "cifra": "36,9",
    "calculo": "abs(RES['ps1_b'])*100"
   },
   {
-   "texto": "del 40,2 % al 36,9 %. Vox, del 12,0 % al 13,2",
+   "texto": "del 40,3 % al 36,9 %. Vox, del 12,0 % al 13,2",
    "cifra": "12,0",
    "calculo": "abs(RES['vx0_u'])*100"
   },

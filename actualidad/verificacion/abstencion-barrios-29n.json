@@ -12,13 +12,13 @@
    "calculo": "abs(RES['pa_p1'])*100"
   },
   {
-   "texto": "La participación subió en 32.882 de las",
-   "cifra": "32.882",
+   "texto": "La participación subió en 31.609 de las",
+   "cifra": "31.609",
    "calculo": "RES['n_dir']"
   },
   {
-   "texto": "participación subió en 32.882 de las 33.736 secciones",
-   "cifra": "33.736",
+   "texto": "participación subió en 31.609 de las 31.916 secciones",
+   "cifra": "31.916",
    "calculo": "RES['n_k']"
   },
   {
@@ -187,8 +187,8 @@
    "calculo": "abs(RES['est_part_5'])*100"
   },
   {
-   "texto": "En las 33.736 secciones",
-   "cifra": "33.736",
+   "texto": "En las 31.916 secciones",
+   "cifra": "31.916",
    "calculo": "RES['n_k']"
   },
   {
@@ -202,13 +202,13 @@
    "calculo": "abs(RES['part1'])*100"
   },
   {
-   "texto": "del 70,4 % al 79,5 %. Subió en 32.882 y bajó",
-   "cifra": "32.882",
+   "texto": "del 70,4 % al 79,5 %. Subió en 31.609 y bajó",
+   "cifra": "31.609",
    "calculo": "RES['n_dir']"
   },
   {
-   "texto": "%. Subió en 32.882 y bajó en 843. En los",
-   "cifra": "843",
+   "texto": "%. Subió en 31.609 y bajó en 307. En los",
+   "cifra": "307",
    "calculo": "RES['baja']"
   },
   {

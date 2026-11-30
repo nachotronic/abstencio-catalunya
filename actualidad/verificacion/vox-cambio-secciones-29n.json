@@ -67,43 +67,43 @@
    "calculo": "RES['n_baja_v']"
   },
   {
-   "texto": "sus secciones fueron Asturias (99 %), Jaén",
+   "texto": "sus secciones fueron La Rioja (100 %), Asturias",
+   "cifra": "100",
+   "calculo": "abs(RES['pv_La Rioja'])*100"
+  },
+  {
+   "texto": "La Rioja (100 %), Asturias (99 %), Girona",
    "cifra": "99",
    "calculo": "abs(RES['pv_Asturias'])*100"
   },
   {
-   "texto": "fueron Asturias (99 %), Jaén (99 %), A",
+   "texto": "%), Asturias (99 %), Girona (99 %), Jaén",
    "cifra": "99",
    "calculo": "abs(RES['pv_Asturias'])*100"
   },
   {
-   "texto": "(99 %), Jaén (99 %), A Coruña (99 %), Málaga",
+   "texto": "(99 %), Girona (99 %), Jaén (99 %), A",
    "cifra": "99",
    "calculo": "abs(RES['pv_Asturias'])*100"
   },
   {
-   "texto": "%), A Coruña (99 %), Málaga (99 %), Girona",
+   "texto": "(99 %), Jaén (99 %), A Coruña (99 %). Donde",
    "cifra": "99",
    "calculo": "abs(RES['pv_Asturias'])*100"
   },
   {
-   "texto": "(99 %), Málaga (99 %), Girona (98 %). Donde",
-   "cifra": "98",
-   "calculo": "abs(RES['pv_Girona'])*100"
+   "texto": "(99 %). Donde menos, Ourense (76 %), Gipuzkoa",
+   "cifra": "76",
+   "calculo": "abs(RES['pv_Ourense'])*100"
   },
   {
-   "texto": "(98 %). Donde menos, Gipuzkoa (73 %), Soria",
-   "cifra": "73",
+   "texto": "menos, Ourense (76 %), Gipuzkoa (74 %), Valladolid",
+   "cifra": "74",
    "calculo": "abs(RES['pv_Gipuzkoa'])*100"
   },
   {
-   "texto": "menos, Gipuzkoa (73 %), Soria (69 %), Valladolid",
-   "cifra": "69",
-   "calculo": "abs(RES['pv_Soria'])*100"
-  },
-  {
-   "texto": "%), Soria (69 %), Valladolid (64 %",
-   "cifra": "64",
+   "texto": "Gipuzkoa (74 %), Valladolid (63 %",
+   "cifra": "63",
    "calculo": "abs(RES['pv_Valladolid'])*100"
   },
   {

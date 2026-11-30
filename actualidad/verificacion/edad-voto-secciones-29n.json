@@ -317,34 +317,34 @@
    "calculo": "abs(RES['pp1_j'])*100"
   },
   {
-   "texto": "% y en el más envejecido del 41,0 % al 40,4",
-   "cifra": "41,0",
+   "texto": "% y en el más envejecido del 40,6 % al 40,1",
+   "cifra": "40,6",
    "calculo": "abs(RES['pp0_v'])*100"
   },
   {
-   "texto": "más envejecido del 41,0 % al 40,4 %. El",
-   "cifra": "40,4",
-   "calculo": "abs(RES['pp_v'])*100"
+   "texto": "más envejecido del 40,6 % al 40,1 %. El",
+   "cifra": "40,1",
+   "calculo": "abs(RES['pp1_v'])*100"
   },
   {
-   "texto": "41,0 % al 40,4 %. El PSOE, del 30,0 % al 27,2",
+   "texto": "40,6 % al 40,1 %. El PSOE, del 30,0 % al 27,2",
    "cifra": "30,0",
    "calculo": "abs(RES['ps0_j'])*100"
   },
   {
-   "texto": "40,4 %. El PSOE, del 30,0 % al 27,2 % entre",
+   "texto": "40,1 %. El PSOE, del 30,0 % al 27,2 % entre",
    "cifra": "27,2",
    "calculo": "abs(RES['ps1_j'])*100"
   },
   {
-   "texto": "27,2 % entre los jóvenes y del 31,5 % al 31,0",
-   "cifra": "31,5",
+   "texto": "27,2 % entre los jóvenes y del 31,7 % al 31,1",
+   "cifra": "31,7",
    "calculo": "abs(RES['ps0_v'])*100"
   },
   {
-   "texto": "los jóvenes y del 31,5 % al 31,0 % entre",
-   "cifra": "31,0",
-   "calculo": "abs(RES['ps_v'])*100"
+   "texto": "los jóvenes y del 31,7 % al 31,1 % entre",
+   "cifra": "31,1",
+   "calculo": "abs(RES['ps1_v'])*100"
   },
   {
    "texto": "entre los mayores. Vox, del 17,4 % al 20,9",
@@ -357,13 +357,13 @@
    "calculo": "abs(RES['vx_j'])*100"
   },
   {
-   "texto": "Vox, del 17,4 % al 20,9 % y del 10,0 % al 12,8",
-   "cifra": "10,0",
+   "texto": "Vox, del 17,4 % al 20,9 % y del 9,8 % al 12,6",
+   "cifra": "9,8",
    "calculo": "abs(RES['vx0_v'])*100"
   },
   {
-   "texto": "% al 20,9 % y del 10,0 % al 12,8 %",
-   "cifra": "12,8",
+   "texto": "17,4 % al 20,9 % y del 9,8 % al 12,6 %",
+   "cifra": "12,6",
    "calculo": "abs(RES['vx1_v'])*100"
   },
   {

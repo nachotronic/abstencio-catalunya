@@ -142,27 +142,27 @@
    "calculo": "abs(RES['pp_nac_latam'])"
   },
   {
-   "texto": "grupo con más extranjeros del 13,3 % al 16,7",
-   "cifra": "13,3",
+   "texto": "grupo con más extranjeros del 13,2 % al 16,6",
+   "cifra": "13,2",
    "calculo": "abs(RES['vx0_10'])*100"
   },
   {
-   "texto": "más extranjeros del 13,3 % al 16,7 %, y en",
-   "cifra": "16,7",
+   "texto": "más extranjeros del 13,2 % al 16,6 %, y en",
+   "cifra": "16,6",
    "calculo": "abs(RES['vx1_10'])*100"
   },
   {
-   "texto": "16,7 %, y en el de menos, del 12,2 % al 15,9",
-   "cifra": "12,2",
+   "texto": "16,6 %, y en el de menos, del 12,1 % al 15,9",
+   "cifra": "12,1",
    "calculo": "abs(RES['vx0_1'])*100"
   },
   {
-   "texto": "en el de menos, del 12,2 % al 15,9 %. El",
+   "texto": "en el de menos, del 12,1 % al 15,9 %. El",
    "cifra": "15,9",
    "calculo": "abs(RES['ext_VOX_1'])*100"
   },
   {
-   "texto": "12,2 % al 15,9 %. El PSOE, del 33,9 % al 32,4",
+   "texto": "12,1 % al 15,9 %. El PSOE, del 33,9 % al 32,4",
    "cifra": "33,9",
    "calculo": "abs(RES['ps0_10'])*100"
   },
@@ -172,34 +172,34 @@
    "calculo": "abs(RES['ps1_10'])*100"
   },
   {
-   "texto": "PSOE, del 33,9 % al 32,4 % y del 34,3 % al 30,7",
-   "cifra": "34,3",
+   "texto": "PSOE, del 33,9 % al 32,4 % y del 34,4 % al 30,7",
+   "cifra": "34,4",
    "calculo": "abs(RES['ps0_1'])*100"
   },
   {
-   "texto": "% al 32,4 % y del 34,3 % al 30,7 %. El",
+   "texto": "% al 32,4 % y del 34,4 % al 30,7 %. El",
    "cifra": "30,7",
    "calculo": "abs(RES['ps1_1'])*100"
   },
   {
-   "texto": "34,3 % al 30,7 %. El PP, del 29,2 % al 28,2",
+   "texto": "34,4 % al 30,7 %. El PP, del 29,2 % al 28,1",
    "cifra": "29,2",
    "calculo": "abs(RES['pp0_10'])*100"
   },
   {
-   "texto": "30,7 %. El PP, del 29,2 % al 28,2 % y del",
-   "cifra": "28,2",
+   "texto": "30,7 %. El PP, del 29,2 % al 28,1 % y del",
+   "cifra": "28,1",
    "calculo": "abs(RES['pp1_10'])*100"
   },
   {
-   "texto": "PP, del 29,2 % al 28,2 % y del 36,9 % al 36,1",
-   "cifra": "36,9",
+   "texto": "PP, del 29,2 % al 28,1 % y del 36,7 % al 36,0",
+   "cifra": "36,7",
    "calculo": "abs(RES['pp0_1'])*100"
   },
   {
-   "texto": "% al 28,2 % y del 36,9 % al 36,1 %",
-   "cifra": "36,1",
-   "calculo": "abs(RES['pp1_1'])*100"
+   "texto": "% al 28,1 % y del 36,7 % al 36,0 %",
+   "cifra": "36,0",
+   "calculo": "abs(RES['ext_PP_1'])*100"
   }
  ],
  "externas": [],

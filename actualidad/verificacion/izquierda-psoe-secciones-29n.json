@@ -7,23 +7,23 @@
    "calculo": "abs(RES['f1'])*100"
   },
   {
-   "texto": "donde Sumar había sacado el 12,3 %: la",
-   "cifra": "12,3",
+   "texto": "donde Sumar había sacado el 12,4 %: la",
+   "cifra": "12,4",
    "calculo": "abs(RES['f0'])*100"
   },
   {
-   "texto": "la izquierda del PSOE baja en 31.389 de 33.643",
-   "cifra": "31.389",
+   "texto": "la izquierda del PSOE baja en 29.974 de 31.823",
+   "cifra": "29.974",
    "calculo": "RES['n_dir']"
   },
   {
-   "texto": "izquierda del PSOE baja en 31.389 de 33.643 secciones",
-   "cifra": "33.643",
+   "texto": "izquierda del PSOE baja en 29.974 de 31.823 secciones",
+   "cifra": "31.823",
    "calculo": "RES['n_k']"
   },
   {
-   "texto": "territoriales, y Podemos. En las 33.643 secciones",
-   "cifra": "33.643",
+   "texto": "territoriales, y Podemos. En las 31.823 secciones",
+   "cifra": "31.823",
    "calculo": "RES['n_k']"
   },
   {
@@ -32,18 +32,18 @@
    "calculo": "abs(RES['f1'])*100"
   },
   {
-   "texto": "% del voto válido, frente al 12,3 % de Sumar",
-   "cifra": "12,3",
+   "texto": "% del voto válido, frente al 12,4 % de Sumar",
+   "cifra": "12,4",
    "calculo": "abs(RES['f0'])*100"
   },
   {
-   "texto": "12,3 % de Sumar. Subieron en 2.159 secciones",
-   "cifra": "2.159",
+   "texto": "12,4 % de Sumar. Subieron en 1.846 secciones",
+   "cifra": "1.846",
    "calculo": "RES['sube']"
   },
   {
-   "texto": "2.159 secciones y bajaron en 31.389",
-   "cifra": "31.389",
+   "texto": "1.846 secciones y bajaron en 29.974",
+   "cifra": "29.974",
    "calculo": "RES['n_dir']"
   },
   {
@@ -92,19 +92,19 @@
    "calculo": "abs(RES['pv_Córdoba'])*100"
   },
   {
-   "texto": "censo con menos renta, pasó del 10,9 % al 4,8",
+   "texto": "censo con menos renta, pasó del 10,9 % al 4,9",
    "cifra": "10,9",
    "calculo": "abs(RES['r0_1'])*100"
   },
   {
-   "texto": "menos renta, pasó del 10,9 % al 4,8 %; en",
-   "cifra": "4,8",
+   "texto": "menos renta, pasó del 10,9 % al 4,9 %; en",
+   "cifra": "4,9",
    "calculo": "abs(RES['r1_1'])*100"
   },
   {
-   "texto": "4,8 %; en el 20 % con más, del 12,3 % al 8,4",
+   "texto": "4,9 %; en el 20 % con más, del 12,3 % al 8,4",
    "cifra": "12,3",
-   "calculo": "abs(RES['f0'])*100"
+   "calculo": "abs(RES['r0_5'])*100"
   },
   {
    "texto": "20 % con más, del 12,3 % al 8,4 %. Con",
@@ -112,13 +112,13 @@
    "calculo": "abs(RES['r1_5'])*100"
   },
   {
-   "texto": "8,4 %. Con los estudios: del 9,9 % al 4,6",
+   "texto": "8,4 %. Con los estudios: del 9,9 % al 4,7",
    "cifra": "9,9",
    "calculo": "abs(RES['e0_1'])*100"
   },
   {
-   "texto": "Con los estudios: del 9,9 % al 4,6 % donde",
-   "cifra": "4,6",
+   "texto": "Con los estudios: del 9,9 % al 4,7 % donde",
+   "cifra": "4,7",
    "calculo": "abs(RES['e1_1'])*100"
   },
   {
@@ -132,23 +132,23 @@
    "calculo": "abs(RES['e1_5'])*100"
   },
   {
-   "texto": "Por tamaño de municipio: del 9,8 % al 4,9",
-   "cifra": "9,8",
-   "calculo": "abs(RES['m0_1'])*100"
+   "texto": "Por tamaño de municipio: del 9,9 % al 5,0",
+   "cifra": "9,9",
+   "calculo": "abs(RES['e0_1'])*100"
   },
   {
-   "texto": "tamaño de municipio: del 9,8 % al 4,9 % en los",
-   "cifra": "4,9",
+   "texto": "tamaño de municipio: del 9,9 % al 5,0 % en los",
+   "cifra": "5,0",
    "calculo": "abs(RES['m1_1'])*100"
   },
   {
-   "texto": "% en los más pequeños y del 15,4 % al 11,7",
+   "texto": "% en los más pequeños y del 15,4 % al 11,8",
    "cifra": "15,4",
    "calculo": "abs(RES['m0_5'])*100"
   },
   {
-   "texto": "más pequeños y del 15,4 % al 11,7 % en las",
-   "cifra": "11,7",
+   "texto": "más pequeños y del 15,4 % al 11,8 % en las",
+   "cifra": "11,8",
    "calculo": "abs(RES['m1_5'])*100"
   },
   {
@@ -198,6 +198,10 @@
   },
   {
    "texto": "el 20 % con más",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "al menos 200 electores",
    "motivo": "definición del grupo o del umbral"
   },
   {
