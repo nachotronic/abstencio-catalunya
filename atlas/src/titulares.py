@@ -6,6 +6,9 @@ Si una pieza no tiene titular aquí, se usa su `titulo`.
 """
 
 TITULARES = {
+    'tias': 'Tías, el municipio que vota como España',
+    'caceres': 'Cáceres, la capital del PP en la provincia del PSOE',
+    'trebujena-jerez': 'Trebujena y Jerez: vecinos a 38 puntos',
     'cadiz-madrid-29n': 'El escaño que pasa de Cádiz a Madrid',
     'madrid-voto-exterior': 'El escaño de Madrid que decidió el extranjero',
     'escanos-ajustados-2023': 'Seis escaños por menos de 1.500 votos',

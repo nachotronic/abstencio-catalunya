@@ -11,6 +11,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from piezas import piezas, SERIES  # noqa: E402
 from piezas2 import piezas2  # noqa: E402
 from piezas3 import piezas3  # noqa: E402
+from piezas4 import piezas4  # noqa: E402
 from titulares import titular  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -82,6 +83,9 @@ FUENTES = {
     'europeas': ('Ministerio del Interior, resultados por mesa de las elecciones al Parlamento Europeo de 2019 y 2024 (Infoelectoral)',
                  'https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/'),
     'transparencia': ('Generalitat de Catalunya, participación por sección censal (Transparència Catalunya, irrv-2mfc)', 'https://analisi.transparenciacatalunya.cat/d/irrv-2mfc'),
+    'escrutinio29n': ('Ministerio del Interior, escrutinio provisional de las elecciones generales del 29 de noviembre de 2026 por municipio (servicio de datos para medios), sin el voto exterior',
+                      'https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/'),
+    'ine_contornos': ('INE, contornos de las secciones censales de 2023: límites de los municipios del mapa', 'https://www.ine.es/'),
     'decreto29n': ('Real Decreto de disolución de las Cortes y convocatoria de elecciones para el 29 de noviembre de 2026 (BOE, 6 de octubre de 2026): escaños por provincia', None),
 }
 
@@ -363,6 +367,8 @@ def pagina_pieza(p):
     if p.get('grafico'):
         svg, cap = p['grafico']
         h.append(f'<figure>{svg}<figcaption>{escape(cap)} Datos en la tabla de abajo y en <a href="../../datos/{p["csv"]}">CSV</a>.</figcaption></figure>')
+    if p.get('mapa'):
+        h.append(p['mapa'])
     h.append('<div class="cuerpo">')
     for t, texto in p['cuerpo']:
         h.append(f'<h2>{escape(texto)}</h2>' if t == 'sub' else f'<p>{tipo(ETIQ[t])}{escape(texto)}</p>')
@@ -653,7 +659,7 @@ def sin_index(html):
 def main():
     global TODAS
     C = json.loads((ATLAS / 'src' / 'cifras.json').read_text())
-    TODAS = piezas(C) + piezas2(C) + piezas3(C)
+    TODAS = piezas(C) + piezas2(C) + piezas3(C) + piezas4(C)
     from correcciones_atlas import CORRECCIONES as CORR
     assert set(CORR) <= {q['slug'] for q in TODAS}, set(CORR) - {q['slug'] for q in TODAS}
     for q in TODAS:

@@ -196,8 +196,29 @@
   "foto": "atlas/img/m/europeas-2024.jpg"
  },
  {
+  "archivo": "atlas-tias.jpg",
+  "serie": "Los Ohios",
+  "titular": "Tías, el municipio que vota como España",
+  "subtitulo": "Tías (Lanzarote) es el municipio de más de 10.000 electores que más se parece a España en las dos últimas generales: el 29N se apartó 5,2 puntos de su voto y en 2023, 6,7",
+  "foto": null
+ },
+ {
+  "archivo": "atlas-caceres.jpg",
+  "serie": "Contra su provincia",
+  "titular": "Cáceres, la capital del PP en la provincia del PSOE",
+  "subtitulo": "El PSOE gana la provincia de Cáceres por 339 votos, pero la capital vota al PP por 9,6 puntos",
+  "foto": null
+ },
+ {
+  "archivo": "atlas-trebujena-jerez.jpg",
+  "serie": "Fronteras que votan distinto",
+  "titular": "Trebujena y Jerez: vecinos a 38 puntos",
+  "subtitulo": "Trebujena da al PP el 11,7 % y su vecina Jerez, el 33,9 %: los dos municipios se apartan 38,1 puntos en el reparto del voto",
+  "foto": null
+ },
+ {
   "archivo": "atlas.jpg",
-  "serie": "28 piezas en 9 series",
+  "serie": "31 piezas en 10 series",
   "titular": "Atlas de las anomalías electorales",
   "subtitulo": "Los lugares de España que votan distinto de lo que cabría esperar: excepciones, fronteras, gemelos y escaños decididos por pocos votos.",
   "foto": "atlas/img/m/europeas-2024.jpg"

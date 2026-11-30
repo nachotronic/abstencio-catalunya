@@ -18,6 +18,7 @@ from graficos import num  # noqa: E402
 from piezas import piezas, SERIES  # noqa: E402
 from piezas2 import piezas2  # noqa: E402
 from piezas3 import piezas3  # noqa: E402
+from piezas4 import piezas4  # noqa: E402
 from titulares import TITULARES, titular  # noqa: E402
 
 # Resultado oficial del 23J de 2023 (Congreso, 350 escaños), para comprobar el reparto D'Hondt recalculado.
@@ -48,7 +49,7 @@ def planos(x, out):
 
 def main():
     C = json.load(open(SRC / 'cifras.json'))
-    P = piezas(C) + piezas2(C) + piezas3(C)
+    P = piezas(C) + piezas2(C) + piezas3(C) + piezas4(C)
 
     # 1. Universo y reparto de escaños
     control('8.131 municipios en la base', C['fuente_datos']['n_municipios'] == 8131, C['fuente_datos']['n_municipios'])
@@ -337,7 +338,7 @@ def main():
         control(f'{f.name}: {len(filas)} filas sin valores vacíos', filas and vacios == 0, f'{vacios} vacíos')
 
     # 5. Cada cifra decimal del texto está en cifras.json (o es resta/valor absoluto de una de ellas)
-    nums = planos(C, set())
+    nums = planos(C, set()) | planos(json.load(open(SRC / 'cifras_29n.json')), set())   # las piezas del 29N leen cifras_29n.json
     validas = {num(abs(x)) for x in nums if isinstance(x, float)} | {num(abs(x) * 100, 0) for x in nums if isinstance(x, float) and abs(x) < 1}
     validas |= {num(x, 0) for x in nums}
     validas |= {num(round(x, 1)) for x in nums}
