@@ -67,9 +67,19 @@
    "calculo": "RES['er_ab']"
   },
   {
-   "texto": "regresión ecológica da 830.686, el 20,7 %. La",
+   "texto": "regresión ecológica da 830.686, el 20,7 % (intervalo",
    "cifra": "20,7",
    "calculo": "abs(RES['er_ab_sh'])*100"
+  },
+  {
+   "texto": "20,7 % (intervalo del 95 %: 19,1–22,4 %",
+   "cifra": "19,1",
+   "calculo": "abs(RES['ecoreg_ABST_lo'])*100"
+  },
+  {
+   "texto": "% (intervalo del 95 %: 19,1–22,4 %). La",
+   "cifra": "22,4",
+   "calculo": "abs(RES['ecoreg_ABST_hi'])*100"
   },
   {
    "texto": "resultado, eleva la cifra a 1.022.537, el 25,4",
@@ -433,6 +443,18 @@
   {
    "texto": "del 95 %",
    "motivo": "nivel del intervalo"
+  },
+  {
+   "texto": "intervalos del 95 %",
+   "motivo": "nivel del intervalo"
+  },
+  {
+   "texto": "(intervalo del 95 %: 19",
+   "motivo": "nivel del intervalo"
+  },
+  {
+   "texto": "30 de noviembre a las 13.00",
+   "motivo": "hora de la actualización"
   },
   {
    "texto": "en 2023",

@@ -2137,6 +2137,7 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.cis.es/documents/d/cis/MD3584-zip', 'CIS, estudio 3584, preelectoral de las generales de 2026 (microdatos)'), ('https://doi.org/10.1080/02664763.2020.1804842', 'Romero, Pavía, Martín y Romero (2020), lphom, Journal of Applied Statistics'), ('https://www.infobae.com/espana/agencias/2026/11/29/abascal-tras-el-escrutinio-del-29n-mision-cumplida-se-va/', 'Europa Press (Infobae), Abascal tras el escrutinio'), ('https://www.vozpopuli.com/espana/politica/pp-y-vox-suman-ya-un-techo-historico-de-127-millones-de-votos-y-lograrian-205-escanos.html', 'Vozpópuli, encuesta de Hamalgama Métrica'), ('https://www.infobae.com/espana/2026/11/21/los-jovenes-que-votan-por-primera-vez-entre-la-atraccion-por-vox-y-la-division-de-la-izquierda-el-problema-esta-en-el-sistema-no-en-un-partido-o-en-otro/', 'Infobae, los jóvenes que votan por primera vez'), ('https://legrandcontinent.eu/es/2026/11/24/en-espana-mas-de-un-tercios-de-18-24-anos-declaran-querer-votar-por-vox/', 'El Grand Continent, encuesta de Cluster 17')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-11-30 13:00',
     ),
 ]
 
