@@ -1,0 +1,140 @@
+{
+  "pieza": "municipios-aciertan-ganador-cataluna-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Reus y otros siete municipios catalanes",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)'] - 1"
+    },
+    {
+      "texto": "ganador de Cataluña en las 17 elecciones generales",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
+    },
+    {
+      "texto": "De los 946 municipios catalanes,",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "946 municipios catalanes, ocho han votado al partido",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
+    },
+    {
+      "texto": "que ganó en Cataluña en las 17 elecciones generales",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
+    },
+    {
+      "texto": "29N. El mayor es Reus, con 75.085 electores; los otros",
+      "cifra": "75.085",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"75.085\"]"
+    },
+    {
+      "texto": "75.085 electores; los otros siete son Montgat, Sant Joan",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)'] - 1"
+    },
+    {
+      "texto": "Vallmoll y Riba-roja d'Ebre, de 853 a 9.367 electores.",
+      "cifra": "853",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"853\"]"
+    },
+    {
+      "texto": "Riba-roja d'Ebre, de 853 a 9.367 electores.",
+      "cifra": "9.367",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"9.367\"]"
+    },
+    {
+      "texto": "en 2023 y el 29N, con el 29,8 %. Los ocho votaron",
+      "cifra": "29,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"CWP['1979_03']\"]"
+    },
+    {
+      "texto": "el 29N, con el 29,8 %. Los ocho votaron en cada una",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
+    },
+    {
+      "texto": "29N, Reus votó al PSC con el 29,1 %, por delante de ERC",
+      "cifra": "29,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"29,1\"]"
+    },
+    {
+      "texto": "29,1 %, por delante de ERC (19,8 %) y el PP (16,9 %).",
+      "cifra": "19,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"19,8\"]"
+    },
+    {
+      "texto": "de ERC (19,8 %) y el PP (16,9 %).",
+      "cifra": "16,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['texto'][\"16,9\"]"
+    },
+    {
+      "texto": "Otros siete acertaron 16 de las",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(CASI)']"
+    },
+    {
+      "texto": "Otros siete acertaron 16 de las 17. Lleida, la",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(TOT)\"]"
+    },
+    {
+      "texto": "siete acertaron 16 de las 17. Lleida, la mayor, solo",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
+    },
+    {
+      "texto": "decir que prediga nada: con 17 elecciones y 946 municipios,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
+    },
+    {
+      "texto": "nada: con 17 elecciones y 946 municipios, algunos",
+      "cifra": "946",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(M)\"]"
+    },
+    {
+      "texto": "Los ocho que siempre aciertan",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
+    },
+    {
+      "texto": "que siempre aciertan y los siete que fallaron una vezEn",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(CASI)']"
+    },
+    {
+      "texto": "29N; con borde oscuro, los ocho que han votado al ganador",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables']['len(SIEMPRE)']"
+    },
+    {
+      "texto": "ganador de Cataluña en las 17 generales. Pasa el dedo",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
+    },
+    {
+      "texto": "en cada municipio en las 17 generales; ✓ si coincide",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/municipios-aciertan-ganador-cataluna-elecciones-generales-29n.json')['variables'][\"len(CW)\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "con Cataluña, que ha tenido cuatro ganadores distintos",
+      "motivo": "número en letra: elementos que se nombran en la misma frase (ganadores PSC, CiU, En Comú Podem y ERC; generales de 1977 a 2008)"
+    },
+    {
+      "texto": "generales. El PSC ganó las diez primeras generales,",
+      "motivo": "número en letra: elementos que se nombran en la misma frase (ganadores PSC, CiU, En Comú Podem y ERC; generales de 1977 a 2008)"
+    }
+  ],
+  "permitir_espana": []
+}
