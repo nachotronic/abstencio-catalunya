@@ -106,7 +106,7 @@ g_cap = figura(f'Las capitales de provincia: {len(CAP_CAM)} cambian de ganador',
                'Fuente: Ministerio del Interior. En negrita, las que cambian. Cálculo propio.')
 
 PCOL = {c: col(f['g26']) for c, f in PR.iterrows()}
-POP = {c: f'<b>{esc(f["n"])}</b><br>2023: {nom(f["g23"])}<br>29N: {nom(f["g26"])} (+{p(f["pct_m"])} sobre {nom(f["seg"])})' for c, f in PR.iterrows()}
+POP = {c: R.pop_prov(c, f'<b>{esc(f["n"])}</b><br>2023: {nom(f["g23"])} · 29N: {nom(f["g26"])}') for c, f in PR.iterrows()}   # votos y % (Nacho, 30-11)
 D['POP']['prov'] = POP
 g_prov = figura(f'{len(PR_CAM)} provincias cambian de color', 'Partido más votado en cada provincia el 29N; más claras, las que no cambian desde 2023. Toca una provincia para ver los datos',
                 f'<div data-pop="prov">{mapa_provincias(PCOL, {}, "Partido más votado por provincia", opacidad={c: (1 if c in PR_CAM.index else .45) for c in PR.index}, claves=True)}</div>',

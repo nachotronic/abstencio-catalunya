@@ -15,7 +15,7 @@ import json
 import pandas as pd
 
 import resultados_29n as R
-from comun import BASE, RAIZ, barras, figura, mapa_provincias, n, pieza
+from comun import BASE, POP_ESTILO, POP_JS, RAIZ, barras, figura, mapa_provincias, n, pieza
 
 A = BASE + 'actualidad/'
 L = lambda s, t: f'<a href="{A}{s}/">{t}</a>'
@@ -108,9 +108,7 @@ g_ult = figura('Los escaños que se decidieron por menos votos',
                tabla=(['Provincia', 'Escaños', 'Último escaño', 'Más cerca', 'Votos que faltan', '% del voto válido', 'Votos válidos del CERA en 2023'],
                       [[f['n'], f['el'], nom(f['ult']), nom(f['riv']), n(f['need']), n(f['pct'], 2), n(f['cera23'])] for _, f in F.iterrows()]))
 g_mapa = figura('Quién se llevó el último escaño de cada provincia', 'El color es el partido que se queda el último escaño el 29N; pasa el dedo o el ratón por cada provincia',
-                mapa_provincias({c: col(f['ult']) for c, f in F.iterrows()},
-                                {c: f'{f["n"]}: último escaño para {el(f["ult"])}; {al(f["riv"])} le faltaron {n(f["need"])} votos' for c, f in F.iterrows()},
-                                'Mapa del último escaño por provincia'),
+                '<div data-pop="ue">' + mapa_provincias({c: col(f['ult']) for c, f in F.iterrows()}, {}, 'Mapa del último escaño por provincia', claves=True) + '</div>',
                 'Fuente: Ministerio del Interior. Cálculo propio.', leyenda=[(nom(k), col(k)) for k, _ in collections.Counter(F.ult).most_common()])
 g_cuesta = figura('Lo que cuesta un escaño a cada partido', 'Votos por cada escaño conseguido el 29N, en toda España',
                   barras([(nom(k), v, col(k), f'{n(v)}') for k, v, es in CUESTA], max(v for _, v, _ in CUESTA) * 1.25, 'Votos por escaño', W=430, ml=120),
@@ -121,8 +119,8 @@ g_elect = figura('Cuántos electores hay detrás de cada diputado', 'Electores r
                  'Fuente: Ministerio del Interior (censo de residentes del escrutinio). Cálculo propio.',
                  tabla=(['Provincia', 'Escaños', 'Electores por escaño'], [[f['n'], f['el'], n(f['elect_esc'])] for _, f in EE.iterrows()]))
 g_perd = figura('Los votos que no eligieron a nadie', 'Porcentaje del voto válido de cada provincia que fue a candidaturas sin escaño allí el 29N (incluye el voto en blanco)',
-                mapa_provincias({c: 'var(--acc)' for c in F.index}, {c: f'{f["n"]}: {p(f["pperd"] + 100 * PR[c]["bl"] / f["V"])} % del voto válido sin escaño' for c, f in F.iterrows()},
-                                'Mapa del voto sin escaño', opacidad={c: min(1, 0.15 + (f['pperd'] + 100 * PR[c]['bl'] / f['V']) / 45) for c, f in F.iterrows()}),
+                '<div data-pop="sp">' + mapa_provincias({c: 'var(--acc)' for c in F.index}, {},
+                                'Mapa del voto sin escaño', opacidad={c: min(1, 0.15 + (f['pperd'] + 100 * PR[c]['bl'] / f['V']) / 45) for c, f in F.iterrows()}, claves=True) + '</div>',
                 'Fuente: Ministerio del Interior. Cálculo propio.',
                 tabla=(['Provincia', 'Escaños', 'Votos a listas sin escaño', '% del voto válido (con blancos)'],
                        [[f['n'], f['el'], n(f['perdidos']), p(f['pperd'] + 100 * PR[c]['bl'] / f['V'])] for c, f in F_PERD.iterrows()]))
@@ -189,7 +187,12 @@ foot = ('Datos: Ministerio del Interior, escrutinio provisional del 29N (sin vot
 titulo = f'El último escaño de {G1["n"]} se decidió por {n(G1["need"])} votos, y {n(PERD_TOT)} votos se quedaron sin diputado'
 dek = (f'{Al(cuesta_min[0])} cada escaño le costó {n(cuesta_min[1])} votos y {al(cuesta_max[0])}, {n(cuesta_max[1])}. '
        f'Con una sola circunscripción, PP y Vox tendrían {pp_vox_u} escaños. Y falta el voto de fuera, que en 2023 movió uno en Madrid.')
-pieza(SLUG, 'Escaños y votos del 29N', titulo, dek, '30 de noviembre de 2026', cuerpo, preguntas, enlaces, foot)
+# Ventanas de los mapas: votos y % de cada candidatura en la provincia (Nacho, 30-11-2026: «tanto el % como el num de votos»)
+_f = R._f
+POP = {'ue': {c: R.pop_prov(c, f'<b>{f["n"]}</b><br>Último escaño: {nom(f["ult"])}; a {nom(f["riv"])} le faltaron {_f(f["need"])} votos') for c, f in F.iterrows()},
+       'sp': {c: R.pop_prov(c, f'<b>{f["n"]}</b><br>Sin escaño: {_f(f["perdidos"])} votos a listas + {_f(PR[c]["bl"])} en blanco ({_f(f["pperd"] + 100 * PR[c]["bl"] / f["V"], 1)} % del válido)') for c, f in F.iterrows()}}
+datos_js = '<script>const D=' + json.dumps({'POP': POP}, ensure_ascii=False, separators=(',', ':'), default=float) + ';' + POP_JS + '</script>\n'
+pieza(SLUG, 'Escaños y votos del 29N', titulo, dek, '30 de noviembre de 2026', POP_ESTILO + cuerpo, preguntas, enlaces, foot, scripts=datos_js)
 print(titulo); print(dek)
 print(F[['n', 'el', 'ult', 'riv', 'need', 'cera23']].head(12))
 print('CUESTA', [(k, round(v)) for k, v, _ in CUESTA]); print('SIN_NADA', SIN_NADA)

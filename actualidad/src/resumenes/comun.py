@@ -258,7 +258,9 @@ def pieza(slug, titulo_corto, h1, dek, fecha_larga, cuerpo, preguntas, enlaces, 
 # D.POP[<clave>][<código>] es el HTML de la ventana. Va dentro del <script> de datos de la pieza, después de «const D=...;».
 POP_ESTILO = ('<style>\n.tip{position:absolute;pointer-events:none;background:var(--fg);color:var(--bg);font-family:var(--ui);font-size:.9rem;'
               'line-height:1.3;padding:.35rem .55rem;border-radius:4px;white-space:nowrap;z-index:5;transform:translate(-50%,-115%)}\n'
-              '[data-pop] [data-k]{cursor:pointer}\n</style>\n')
+              '[data-pop] [data-k]{cursor:pointer}\n'
+              '.tip table{border-collapse:collapse;margin-top:.25rem;font-variant-numeric:tabular-nums;width:auto}.tip td{padding:.05rem .25rem;border:0;color:inherit;background:none}'
+              '.tip td.n{text-align:right}.tip td.s{opacity:.75}.tip i{display:inline-block;width:.65em;height:.65em;border-radius:2px;margin-right:.3em;vertical-align:baseline}\n</style>\n')
 POP_JS = """
 (()=>{document.querySelectorAll('[data-pop]').forEach(box=>{box.style.position='relative';const t=document.createElement('div');t.className='tip';t.hidden=true;box.appendChild(t);
  const ver=ev=>{const e=ev.target.closest&&ev.target.closest('[data-k]'),h=e&&(D.POP[box.dataset.pop]||{})[e.dataset.k];if(!h){t.hidden=true;return}

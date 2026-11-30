@@ -79,18 +79,18 @@ g_pp = figura('Y el PP baja, sobre todo en Andalucía', 'Cambio del voto al PP e
                        p(CC[c]['suma']), p(CC[c]['suma23'])] for c in sorted(CC, key=lambda c: -CC[c]['dVOX'])]))
 mx = max(abs(PRV[c]['dVOX']) for c in PRV)
 g_mapa = figura('Cuánto sube Vox en cada provincia', 'Cambio del voto a Vox entre 2023 y el 29N; más intenso, más sube. Pasa el dedo o el ratón por cada provincia',
-                mapa_provincias({c: col('VOX') for c in PRV}, {c: f'{f["n"]}: Vox {sg(f["dVOX"])} puntos, PP {sg(f["dPP"])}' for c, f in PRV.items()},
-                                'Mapa del cambio de Vox por provincia', opacidad={c: max(0.1, min(1, PRV[c]['dVOX'] / 8)) for c in PRV}),
+                '<div data-pop="vp">' + mapa_provincias({c: col('VOX') for c in PRV}, {},
+                                'Mapa del cambio de Vox por provincia', opacidad={c: max(0.1, min(1, PRV[c]['dVOX'] / 8)) for c in PRV}, claves=True) + '</div>',
                 'Fuente: Ministerio del Interior. Cálculo propio.')
 pts = [(f['dPP'], f['dVOX'], 'var(--vox)' if f['gob'] else 'var(--otros)', c, f['censo'], f['n']) for c, f in PRV.items() if c not in ('51', '52')]
-POP = {c: f'<b>{f["n"]}</b> · {NOMC[f["cc"]]}<br>PP {sg(f["dPP"])} · Vox {sg(f["dVOX"])} puntos' for c, f in PRV.items()}
+POP = {c: R.pop_prov(c, f'<b>{f["n"]}</b> · {NOMC[f["cc"]]}<br>PP {sg(f["dPP"])} · Vox {sg(f["dVOX"])} puntos') for c, f in PRV.items()}   # votos y % (Nacho, 30-11)
 g_disp = figura('Provincia a provincia: lo que pierde el PP y lo que gana Vox', 'Cambio del PP (horizontal) y de Vox (vertical) entre 2023 y el 29N, en puntos. En verde, las provincias de las cuatro comunidades con Vox en el gobierno. Sin Ceuta ni Melilla',
                 dispersion(pts, 'Cambio del PP y de Vox por provincia', 'PP (puntos)', 'Vox (puntos)', pop='cv', radio=11, W=430, H=430,
                            rotulos=[c for c in ('41', '29', '11', '04', '50', '47', '06', '28', '46', '38', '35', '26') if c in PRV]),
                 'Fuente: Ministerio del Interior. Tamaño según electores. Cálculo propio.',
                 leyenda=[('Comunidades con Vox en el gobierno', 'var(--vox)'), ('Resto', 'var(--otros)')])
 CODS_GOB = [c for c in R.PROV_CCAA if R.PROV_CCAA[c] in GOB]
-D = {'M29': {'vg': {'modo': 'dif:VOX', 'solo': CODS_GOB, 'tramos': [2, 4, 6, 8, 10], 'etiqueta': 'Cambio del voto a Vox en las cuatro comunidades'}}, 'POP': {'cv': POP}}
+D = {'M29': {'vg': {'modo': 'dif:VOX', 'solo': CODS_GOB, 'tramos': [2, 4, 6, 8, 10], 'etiqueta': 'Cambio del voto a Vox en las cuatro comunidades'}}, 'POP': {'cv': POP, 'vp': POP}}
 g_mun = figura('Municipio a municipio', 'Cambio del voto a Vox entre 2023 y el 29N en Andalucía, Aragón, Castilla y León y Extremadura, en puntos; en gris, donde baja',
                mapa29n.caja('vg'), 'Fuente: Ministerio del Interior. Cálculo propio.')
 

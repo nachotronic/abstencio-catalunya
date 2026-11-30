@@ -198,3 +198,23 @@ HIST_BN = _r0.groupby('eleccion')[['blancos', 'nulos', 'candidaturas', 'votantes
 ANIO = {'1977_06': 'jun. 1977', '1979_03': '1979', '1982_10': '1982', '1986_06': '1986', '1989_10': '1989', '1993_06': '1993', '1996_03': '1996',
         '2000_03': '2000', '2004_03': '2004', '2008_03': '2008', '2011_11': '2011', '2015_12': '2015', '2016_06': '2016', '2019_04': 'abr. 2019',
         '2019_11': 'nov. 2019', '2023_07': '2023', '2026_11': '2026'}
+
+
+# ------------------------------------------------------------------ ventanas de los mapas de provincias
+def _f(x, d=0):
+    return f'{x:,.{d}f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
+
+
+def pop_prov(c, cab='', filas=5):
+    """HTML de la ventana de una provincia: votos y % de las primeras candidaturas el 29N y el cambio en puntos desde 2023
+    (Nacho, 30-11-2026: «en los pop ups tanto el % como el num de votos»)."""
+    r26, r23 = PR26.loc[c], PR23.loc[c]
+    top = sorted([k for k in P26 if r26[k] > 0], key=lambda k: -r26[k])[:filas]
+    h = cab + '<table>'
+    for k in top:
+        a = 100 * r26[k] / r26.validos
+        k23 = COMP23.get(k)
+        dif = '' if not k23 or k23 not in r23 or r23[k23] == 0 else f'{100 * r26[k] / r26.validos - 100 * r23[k23] / r23.validos:+.1f}'.replace('.', ',').replace('-', '−')
+        h += (f'<tr><td><i style="background:{col(k)}"></i>{nom(k)}</td><td class="n">{_f(r26[k])}</td>'
+              f'<td class="n">{_f(a, 1)} %</td><td class="n s">{dif}</td></tr>')
+    return h + '</table>'
