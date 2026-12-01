@@ -408,10 +408,11 @@
   }
   async function loadVisible() {
     if (!secVisible()) return;
-    const vp = dk.getViewports()[0]; if (!vp) return;
-    const [w, s] = vp.unproject([0, vp.height]), [e, n] = vp.unproject([vp.width, 0]);
+    let vp = null; try { vp = dk.getViewports()[0]; } catch (e) { /* deck.gl aún no ha montado el mapa */ }
+    if (!vp && !TMUN) return;   // un municipio solo: sus secciones se piden siempre, sin esperar al mapa
+    const [w, s] = vp ? vp.unproject([0, vp.height]) : [-180, -90], [e, n] = vp ? vp.unproject([vp.width, 0]) : [180, 90];
     for (const [p, b] of Object.entries(PROVBOX)) {
-      if (b[0] > e || b[2] < w || b[1] > n || b[3] < s || loading.has(p)) continue;
+      if ((!TMUN && (b[0] > e || b[2] < w || b[1] > n || b[3] < s)) || loading.has(p)) continue;
       if (SEC[p]) { aseguraSec(p, st.y); continue; }
       loading.add(p);
       get('sec/' + p + '.json').then(d => { const polys = decode(d).filter(o => !TMUN || d.cod[o.i].startsWith(TMUN)); if (esCan(p)) aCan(polys); SEC[p] = { d, polys }; loading.delete(p); aseguraSec(p, st.y); redraw(); }).catch(() => loading.delete(p));
@@ -780,7 +781,8 @@
     fly({ longitude: MUN.c[i][0], latitude: MUN.c[i][1], zoom: big ? 10.2 : 11 });
     const all = MUNP.filter(p => p.i === i); hover = { key: 'mun' + i, polys: all }; redraw();
   }
-  $('#home').onclick = () => fly(HOME());
+  var tocado = false;   // el lector (o un ?m=) ha movido el mapa
+  $('#home').onclick = () => { fly(HOME()); tocado = false; };
   if (TPROVS) {   // mapa de una comunidad o provincia: el botón vuelve a su encuadre
     $('#home').textContent = TMUN || /^5[12]$/.test(TPROVS[0]) ? (TMUN && !/^5[12]/.test(TMUN) ? 'Ver todo el municipio' : 'Ver toda la ciudad') : TQ[0] === 'c' ? 'Ver toda la comunidad' : 'Ver toda la provincia';
     $('#map').setAttribute('aria-label', TMUN ? `Mapa de ${MUN.nombre[MUN.cod.indexOf(TMUN)]} por secciones censales con el resultado de cada elección`
@@ -799,6 +801,7 @@
   };
   marcaCal(); $('#map').appendChild(bCal);
   function fly(to) {
+    tocado = true;   // un municipio, una dirección: el mapa ya no se reencaja solo (ver ResizeObserver)
     view = { ...view, ...to, transitionDuration: 'auto', transitionInterpolator: new deck.FlyToInterpolator({ speed: 1.6 }) };
     dk.setProps({ initialViewState: view });
   }
@@ -807,6 +810,17 @@
   sync();
   // Con la leyenda ya pintada, el mapa puede haber cambiado de alto (en el insertable estrecho va debajo): se reencaja.
   const h0 = HOME(); if (h0.zoom !== view.zoom) { view = { ...view, ...h0 }; dk.setProps({ initialViewState: view }); }
+  // Insertado en otra web, el iframe puede tomar su alto después de cargar el mapa: mientras nadie lo haya movido, se reencaja
+  // a su tamaño real (si no, un municipio solo podía quedar cortado o demasiado cerca) y se piden las secciones que falten.
+  if (window.ResizeObserver) {
+    ['pointerdown', 'wheel', 'touchstart'].forEach(ev => $('#map').addEventListener(ev, () => { tocado = true; }, { passive: true }));
+    new ResizeObserver(() => {
+      if (tocado) return;
+      const h = HOME(); if (h.zoom === view.zoom && h.longitude === view.longitude) return;
+      view = { ...view, ...h }; dk.setProps({ initialViewState: view }); loadVisible();
+    }).observe($('#map'));
+  }
+  if (TMUN) loadVisible();
 
   // ---------- «Insertar en tu web»: código <iframe> de insertar/ con la elección y el municipio elegidos
   const bIns = $('#insertar');
@@ -814,7 +828,7 @@
     const caja = $('#insertar-caja'), code = $('#insertar-codigo'), bCop = $('#insertar-copiar');
     bIns.onclick = () => {
       const p = new URLSearchParams({ e: st.y }); if (actual != null) p.set('m', MUN.cod[actual]);
-      code.value = `<iframe src="https://mapaelectoral.es/insertar/?${p}" width="100%" height="620" style="border:0;max-width:100%" loading="lazy" title="Mapa electoral de España por municipio y sección censal"></iframe>`;
+      code.value = `<iframe src="https://mapaelectoral.es/insertar/?${p}" width="100%" height="900" style="border:0;max-width:100%" loading="lazy" title="Mapa electoral de España por municipio y sección censal"></iframe>`;
       bCop.textContent = 'Copiar'; caja.hidden = false; code.focus(); code.select();
     };
     bCop.onclick = async () => {

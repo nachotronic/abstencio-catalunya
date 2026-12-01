@@ -2128,8 +2128,8 @@ PIEZAS = [
         slug='de-donde-salen-votos-vox-29n',
         fecha='2026-11-30',
         titulo='De dónde salen los votantes de Vox: uno de cada cinco no votó en 2023',
-        actualizado='2026-11-30 12:30',
-        correcciones='30-11-2026: el titular decía «De dónde salen los votos de Vox»; ahora dice «los votantes», porque la pieza cuenta personas que cambiaron de voto, no papeletas.',
+        actualizado='2026-11-30 16:30',
+        correcciones='30-11-2026: se añade el intervalo del 95 % de la regresión ecológica (19,1–22,4 %), calculado al remuestrear municipios. 30-11-2026: el titular decía «De dónde salen los votos de Vox»; ahora dice «los votantes», porque la pieza cuenta personas que cambiaron de voto, no papeletas.',
         serie='29n',
         figura=0,
         descripcion='Vox sumó el 29N 1.521.108 votos más que en 2023. Tres métodos que cuadran con el resultado coinciden en que entre el 21 % y el 25 % de sus votantes no habían votado entonces. Discrepan en lo que más se discute: cuánto le dio el PP.',
@@ -2137,6 +2137,20 @@ PIEZAS = [
         limites='Inferencia ecológica: datos por sección, no por persona; supone tasas de trasvase comunes dentro de cada provincia. Encuesta: intención antes del 29N y recuerdo de voto con sesgos conocidos. Sin voto exterior. Los electores nuevos cuentan como «no votó». Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
         calculo='lphom (programación lineal, Romero et al. 2020) y regresión ecológica con restricciones por provincia, sumadas; intervalos por remuestreo de municipios; CIS 3584 ajustado por IPF a los totales reales. Scripts: trasvases-vox-29n (datos.py, lphom.py, lp_prov.py, ecoreg.py, cis.py, datos_web.py).',
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.cis.es/documents/d/cis/MD3584-zip', 'CIS, estudio 3584, preelectoral de las generales de 2026 (microdatos)'), ('https://doi.org/10.1080/02664763.2020.1804842', 'Romero, Pavía, Martín y Romero (2020), lphom, Journal of Applied Statistics'), ('https://www.infobae.com/espana/agencias/2026/11/29/abascal-tras-el-escrutinio-del-29n-mision-cumplida-se-va/', 'Europa Press (Infobae), Abascal tras el escrutinio'), ('https://www.vozpopuli.com/espana/politica/pp-y-vox-suman-ya-un-techo-historico-de-127-millones-de-votos-y-lograrian-205-escanos.html', 'Vozpópuli, encuesta de Hamalgama Métrica'), ('https://www.infobae.com/espana/2026/11/21/los-jovenes-que-votan-por-primera-vez-entre-la-atraccion-por-vox-y-la-division-de-la-izquierda-el-problema-esta-en-el-sistema-no-en-un-partido-o-en-otro/', 'Infobae, los jóvenes que votan por primera vez'), ('https://legrandcontinent.eu/es/2026/11/24/en-espana-mas-de-un-tercios-de-18-24-anos-declaran-querer-votar-por-vox/', 'El Grand Continent, encuesta de Cluster 17')],
+        enlaces=[],
+        lugar='España',
+    ),
+    dict(
+        slug='vox-renta-estudios-29n',
+        fecha='2026-11-30',
+        titulo='Vox crece más donde hay menos universitarios, sea cual sea la renta',
+        serie='29n',
+        figura=0,
+        descripcion='Renta y estudios van de la mano, pero no pesan lo mismo. A igual renta, Vox saca menos votos cuanto más universitarios hay en el barrio; y su subida desde 2023 depende de los estudios, no de la renta. El cruce, sección a sección, de las 34.822 secciones censales de España.',
+        compara='El voto a Vox en las generales del 29 de noviembre de 2026 y del 23 de julio de 2023 en cada sección censal, clasificada a la vez por su renta por unidad de consumo y por el porcentaje de mayores de 15 años con estudios superiores (INE).',
+        limites='Son datos por sección, no por persona (falacia ecológica). Renta y estudios están muy relacionados y las casillas de los extremos tienen pocas secciones. Renta: Atlas de Distribución de Renta de los Hogares, 2024; estudios: Censo anual de población a 1-1-2024. El cambio desde 2023 solo usa secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores. Sin voto exterior. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Tercios: cada sección se ordena por renta y por estudios dentro de su provincia (dentro de su municipio en la tabla de ciudades); voto de cada grupo, suma de votos entre suma de válidos. Modelo: MCO ponderado por censo con las dos variables estandarizadas tras restar la media de cada provincia. Scripts: cruces-29n (piezas/vox-renta-estudios-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.ine.es/jaxiT3/Tabla.htm?t=66592', 'INE, Censo anual de población: nivel de estudios por sección'), ('https://doi.org/10.3389/fpos.2025.1717586', 'Roig, Espinosa y Pavía, Frontiers in Political Science (2025)'), ('https://doi.org/10.3389/fpos.2021.688130', 'Rama, Cordero y Zagórski, Frontiers in Political Science (2021)')],
         enlaces=[],
         lugar='España',
     ),
@@ -4106,6 +4120,16 @@ def sin_index(html):
     return re.sub(r'href="((?:\.\./|[\w-]+/)*)index\.html', lambda m: f'href="{m.group(1) or "./"}', html)
 
 
+# Páginas de Actualidad que no salen de PIEZAS (se generan aparte), para el listado de /actualidad/ y los sitemaps.
+# Nacho, 30-11-2026 15:02, de la pieza 3D de Vox: «publica venga».
+LISTADO_EXTERNAS = [
+    dict(slug='vox-3d-secciones-29n', fecha='2026-11-30', serie='29n', lugar='España',
+         titulo='Vox, sección a sección: un viaje en 3D por los barrios que explican su 29N',
+         descripcion='Del techo de Vox en El Ejido a los barrios de Madrid donde más creció, La Rioja y el PP, y el País Vasco de los nuevos votantes: cinco casos en un mapa 3D de 4.400 secciones censales, con los votos del 29N y del 23J.',
+         imagen='img/portada/vox-3d-secciones-29n.jpg', alt='Mapa en 3D de España con la altura y el color de cada provincia según su voto a Vox el 29N'),
+]
+
+
 def indice(todas, sitemap=None):
     todas_es = todas
     todas = [p for p in todas if p['serie'] != 'internacional']   # las internacionales tienen su propia página (Nacho, 2-11-2026)
@@ -4114,7 +4138,7 @@ def indice(todas, sitemap=None):
     jsonld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Actualidad', 'url': url, 'description': desc,
               'hasPart': [{'@type': 'AnalysisNewsArticle', 'headline': p['titulo'], 'url': f"{url}{p['slug']}/", 'datePublished': p['fecha']} for p in todas]}
     def bloque(serie):
-        qs = [q for q in todas if q['serie'] == serie]
+        qs = [q for q in todas if q['serie'] == serie] + [x for x in LISTADO_EXTERNAS if x['serie'] == serie]
         fo = SERIES_FOTO.get(serie)
         img = (f'<figure class="foto"><img src="../{fo["src"]}" alt="{html.escape(fo["pie"])}" width="{fo["ancho"]}" height="{fo["alto"]}" loading="lazy">'
                f'<figcaption>Ilustración generada con IA para Mapa Electoral. <a href="../atlas/politica-editorial/#ia">Uso de IA</a>.</figcaption></figure>') if fo else ''
@@ -4123,6 +4147,8 @@ def indice(todas, sitemap=None):
                         for q in sorted(qs, key=lambda q: q['fecha'], reverse=True)) + '</ul>')
 
     def imagen_tarjeta(q):
+        if q.get('imagen'):   # página de LISTADO_EXTERNAS
+            return f'<img class="graf" src="../{q["imagen"]}" alt="{html.escape(q["alt"])}" width="600" height="400" loading="lazy">'
         # la ilustración propia de la pieza o, si no tiene, la miniatura de su primer gráfico
         fo = q.get('foto') or SERIES_FOTO.get(q['serie'])
         if fo:
@@ -4160,13 +4186,14 @@ a{color:var(--fg)}
     if intl:
         urls.append(f'  <url><loc>{BASE}/internacional/</loc><lastmod>{max(p.get("actualizado", p["fecha"])[:10] for p in intl)}</lastmod></url>')
     urls += [f'  <url><loc>{url}{p["slug"]}/</loc><lastmod>{p.get("actualizado", p["fecha"])[:10]}</lastmod></url>' for p in (sitemap or todas_es)]
+    urls += [f'  <url><loc>{url}{x["slug"]}/</loc><lastmod>{x["fecha"]}</lastmod></url>' for x in LISTADO_EXTERNAS]
     open(os.path.join(RAIZ, 'actualidad', 'sitemap.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(urls) + '\n</urlset>\n')
     # Google News: solo piezas de los dos últimos días (norma de Google), como atlas/sitemap-noticias.xml
     lim = (datetime.date.today() - datetime.timedelta(days=2)).isoformat()
     noticias = ''.join(f'  <url>\n    <loc>{url}{p["slug"]}/</loc>\n    <news:news>\n      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>\n'
                        f'      <news:publication_date>{p["fecha"]}</news:publication_date>\n      <news:title>{html.escape(p["titulo"])}</news:title>\n    </news:news>\n  </url>\n'
-                       for p in todas_es if p['fecha'] >= lim)
+                       for p in todas_es + LISTADO_EXTERNAS if p['fecha'] >= lim)
     open(os.path.join(RAIZ, 'actualidad', 'sitemap-noticias.xml'), 'w', encoding='utf-8').write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n' + noticias + '</urlset>\n')
     feed(todas_es)
@@ -6062,7 +6089,32 @@ ANTETITULOS.update({'renta-voto-secciones-29n': 'Renta y voto', 'abstencion-barr
                     'izquierda-psoe-secciones-29n': 'La izquierda del PSOE', 'vuelcos-secciones-29n': 'Vuelcos por sección', 'estudios-ocupacion-voto-29n': 'Estudios y oficio',
                     'edad-voto-secciones-29n': 'Edad y voto', 'inmigracion-voto-secciones-29n': 'Inmigración y voto', 'records-secciones-29n': 'Récords por sección'})   # reportajes por sección censal del 29N
 PORTADA_FINAL = ['municipios-aciertan-ganador-cataluna-elecciones-generales-29n', 'erc-gana-municipios-cataluna-elecciones-generales-29n', 'vox-gana-pueblos-cataluna-elecciones-generales-29n', 'junts-baja-municipios-cataluna-elecciones-generales-29n', 'psc-baja-sube-salt-elecciones-generales-29n', 'empates-un-voto-cataluna-elecciones-generales-29n']   # al final del carrusel de Actualidad (Nacho, 30-11-2026 10:55: «Estas catalanas ponlas al final del carrusel»)
-PORTADA_DELANTE = {'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
+PIEZAS += [dict(
+    slug='izquierda-europa-consejo-europeo-29n', fecha='2026-11-30',
+    titulo='Elecciones generales: con Feijóo, la izquierda se queda con 2 de los 27 líderes de la UE',
+    descripcion='Mette Frederiksen y Robert Abela gobiernan Dinamarca y Malta, el 1,5 % de la población de la Unión. Es la menor proporción de líderes de izquierdas desde que existe el Consejo Europeo, en 1975.',
+    serie='29n', figura=1,
+    compara='Quién se ha sentado en el Consejo Europeo por cada Estado miembro desde 1975, agrupado por familias políticas, y cuánta población de la Unión gobierna cada familia hoy y cuando Feijóo sea investido; el voto a la derecha radical en los cinco países más poblados y las elecciones de 2027.',
+    limites='Cada miembro del Consejo cuenta con la familia del grupo del Parlamento Europeo de su partido en esa fecha; los independientes y tecnócratas van aparte. Es una cuenta de sillas, no de gobiernos: en Lituania gobierna un socialdemócrata, pero al Consejo va el presidente, independiente. El escenario de 2027 es el de los sondeos que recoge Le Grand Continent, no una previsión propia.',
+    calculo='Serie mensual (día 15) de los miembros del Consejo Europeo desde marzo de 1975, a partir de la cronología de Wikipedia con tres correcciones (Orbán, en el PPE hasta el 18-3-2021; Christodoulides, independiente; Papadopoulos, liberal). Población: Eurostat, 1 de enero de 2026. Media de la derecha radical ponderada por población. Scripts: izquierda_europa_29n.py, consejo_europeo_datos.py y europa_geo.py, en actualidad/src/resumenes.',
+    fuentes=[('https://en.wikipedia.org/wiki/Template:European_Council_Members_Timeline', 'Wikipedia, cronología de los miembros del Consejo Europeo (revisión del 30-11-2026)'),
+             ('https://ec.europa.eu/eurostat/databrowser/view/tps00001/default/table', 'Eurostat, población a 1 de enero (tps00001)'),
+             INTERIOR,
+             ('https://legrandcontinent.eu/fr/2026/11/27/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux-dirigeants-de-gauche-au-conseil-europeen/', 'Le Grand Continent, una derrota de Sánchez dejaría solo dos líderes de izquierdas en el Consejo Europeo (27-11-2026)'),
+             ('https://legrandcontinent.eu/fr/2026/11/30/lextreme-droite-atteint-un-niveau-record-dans-les-cinq-pays-les-plus-peuples-de-lunion/', 'Le Grand Continent, la extrema derecha, en récord en los cinco países más poblados de la Unión (30-11-2026)'),
+             ('https://www.euronews.com/2026/11/30/a-bad-day-a-big-loss-europes-socialists-in-mourning-over-sanchezs-defeat', 'Euronews, los socialistas europeos, de luto por la derrota de Sánchez (30-11-2026)'),
+             ('https://www.cnn.com/2026/11/30/europe/spain-right-wing-vox-peoples-party-europe-intl', 'CNN, otro golpe a la izquierda europea (30-11-2026)'),
+             ('https://time.com/article/2026/11/30/spain-election-results-conservatives-pp-far-right-vox-sanchez-feijoo-abascal-explainer/', 'Time, Sánchez dimite como líder socialista (30-11-2026)'),
+             ('https://theprint.in/talk-point/pedro-sanchezs-loss-in-spain-doesnt-mean-europes-left-is-in-terminal-decline/3113636/', 'Swasti Rao, ThePrint (30-11-2026)'),
+             ('https://doi.org/10.1017/S0003055420000234', 'Benedetto, Hix y Mastrorocco, The Rise and Fall of Social Democracy, 1918-2017, American Political Science Review (2020)'),
+             ('https://www.riksdagen.se/sv/dokument-och-lagar/dokument/omrostning/omrostning-provning-av-talmannens-forslag-till_he191130-1/', 'Riksdag, votación del primer ministro (30-11-2026)'),
+             ('https://en.wikipedia.org/wiki/2026_Swedish_government_formation', 'Wikipedia, formación del Gobierno sueco de 2026'),
+             ('https://www.euronews.com/2026/06/30/lithuanias-parliament-approves-sinkevicius-as-prime-minister', 'Euronews, Sinkevičius, primer ministro de Lituania (30-6-2026)'),
+             ('https://en.wikipedia.org/wiki/2027_elections_in_the_European_Union', 'Wikipedia, elecciones de 2027 en la Unión Europea'),
+             ('https://github.com/topojson/world-atlas', 'Natural Earth 1:50m, vía world-atlas (contornos)')],
+    enlaces=[], lugar='Europa')]
+ANTETITULOS['izquierda-europa-consejo-europeo-29n'] = 'La izquierda en Europa'
+PORTADA_DELANTE = {'izquierda-europa-consejo-europeo-29n': '2026-12-01', 'vox-renta-estudios-29n': '2026-12-01', 'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
 # Carrusel de Actualidad de la portada en tres filas, con las piezas de datos del 29N (Nacho, 29-11-2026 21:29: «Yo pasaría a tres filas el carrusel con todos estos temas»)
@@ -6070,6 +6122,10 @@ PORTADA_N = 30
 PORTADA_FUERA_TRAS_VOTAR = {'mesas-constituidas-elecciones-generales-29n', 'a-que-hora-resultados-elecciones-generales-29n', 'como-votar-elecciones-generales-29n', 'voto-correo-29n', 'voto-correo-plazo-jueves-29n'}
 
 PORTADA_EXTERNAS = [
+    dict(url='actualidad/vox-3d-secciones-29n/', antetitulo='Vox, sección a sección · 3D',
+         titulo='Vox, sección a sección: un viaje en 3D por los barrios que explican su 29N',
+         imagen='img/portada/vox-3d-secciones-29n.jpg', alt='Mapa en 3D de España con la altura y el color de cada provincia según su voto a Vox el 29N',
+         dias=('2026-11-30', '2026-12-01')),   # pieza 3D independiente (Nacho, 30-11-2026 15:02: «publica venga»); desde las 19:00 detrás de la de Vox, renta y estudios («Fusiona» 30-11 19:02)
     dict(url='elecciones/voto-util-29n/', antetitulo='Voto útil · 52 circunscripciones',
          titulo='Voto útil el 29N: qué escaños estaban en juego en cada provincia',
          imagen='img/portada/voto-util-29n.jpg', alt='Un cuadrado por escaño en cada provincia, con los seguros, los probables y los que estaban en juego',
@@ -6081,6 +6137,12 @@ PORTADA_EXTERNAS = [
 INTER_DESTACADAS = ['cabo-verde-presidenciales-neves-rosa-mapa', 'paraguay-pena-destituido-mapa-departamentos', 'nueva-zelanda-resultados-mapa', 'eeuu-elecciones-medio-mandato-mapa', 'eeuu-resultados-medio-mandato-2026']
 INTER_FUERA_CARRUSEL = {'nueva-zelanda-elecciones-mapa-circunscripciones', 'eeuu-noche-electoral-guia-horarios'}   # coordinador, 7-11-2026: con los resultados publicados, la previa sale del carrusel Internacional de la portada (sigue en /internacional/)
 INTER_EN_ACTUALIDAD = {'eeuu-resultados-medio-mandato-2026'}   # editor, 4-11-2026 8.20: la de la Cámara sale, para no repetir cifras distintas seguidas   # Nacho, 4-11-2026 6.18: la guía fuera del carrusel de Actualidad   # internacionales que sí van en el carrusel de Actualidad mientras estén fijas (Nacho, 3-11-2026)
+
+
+def externa(x, pre=''):
+    """Tarjeta del carrusel de Actualidad para una página que no es una pieza de PIEZAS (PORTADA_EXTERNAS)."""
+    return (f'<li><a href="{pre}{x["url"]}"><img src="{pre}{x["imagen"]}" alt="{html.escape(x["alt"])}" loading="lazy" width="300" height="200">'
+            f'<span class="atlas-k">{html.escape(x["antetitulo"])}</span><b>{html.escape(x["titulo"])}</b></a></li>')
 
 
 def franja_portada(todas, pre=''):
@@ -6114,11 +6176,10 @@ def franja_portada(todas, pre=''):
     return (f'<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-actualidad"><div class="da-cab"><h2 id="h-del-actualidad"><a href="{pre}actualidad/">Actualidad</a></h2>'
             '<span class="da-nav"><button type="button" class="da-prev" aria-label="Piezas anteriores">←</button><button type="button" class="da-next" aria-label="Más piezas">→</button></span></div>'
             '<ul class="carrusel">' +
+            ''.join(externa(x, pre) for x in PORTADA_EXTERNAS if x['dias'][0] <= hoy <= x['dias'][1] and x.get('primera')) +
             ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
                     f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in delante) +
-            ''.join(f'<li><a href="{pre}{x["url"]}"><img src="{pre}{x["imagen"]}" alt="{html.escape(x["alt"])}" loading="lazy" width="300" height="200">'
-                    f'<span class="atlas-k">{html.escape(x["antetitulo"])}</span><b>{html.escape(x["titulo"])}</b></a></li>'
-                    for x in PORTADA_EXTERNAS if x['dias'][0] <= hoy <= x['dias'][1]) +
+            ''.join(externa(x, pre) for x in PORTADA_EXTERNAS if x['dias'][0] <= hoy <= x['dias'][1] and not x.get('primera')) +
             ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
                     f'<span class="atlas-k">{antetitulo(q)}</span><b>{html.escape(titulo_carrusel(q["titulo"]))}</b></a></li>' for q in ult if q not in delante) +
             f'<li class="todas"><a href="{pre}actualidad/"><b>Todas las piezas de actualidad →</b><span>{" · ".join(SERIES[k] for k in SERIES if k not in NOMES_ENLLACADES and k != 'internacional')}</span></a></li></ul>'
@@ -6129,7 +6190,7 @@ def franja_portada(todas, pre=''):
             '.del-actualidad .carrusel a>picture,.del-actualidad .carrusel a>img,.del-actualidad .carrusel a>.sinfoto{grid-column:1;grid-row:1/3;align-self:start;display:block;width:var(--mini)}'
             '.del-actualidad .carrusel a>.atlas-k,.del-actualidad .carrusel a>b{grid-column:2}'
             '.del-actualidad .carrusel a img,.del-actualidad .carrusel a .sinfoto{width:100%;height:auto;margin:0}'
-            '.del-actualidad .carrusel b{font-size:15px;line-height:1.25;max-height:5em;overflow:hidden}'
+            '.del-actualidad .carrusel b{font-size:15px;line-height:1.25}'
             '.del-actualidad .carrusel li.todas a{display:flex}'
             '@media(max-width:760px){.del-actualidad .carrusel{grid-auto-columns:88%}.del-actualidad .carrusel a{--mini:104px}.del-actualidad .carrusel b{font-size:14.5px}}</style>'
             '<script>document.querySelectorAll(".del-actualidad").forEach(s=>{const u=s.querySelector(".carrusel"),m=d=>()=>u.scrollBy({left:d*u.querySelector("li").offsetWidth*1.05,behavior:"smooth"});'
