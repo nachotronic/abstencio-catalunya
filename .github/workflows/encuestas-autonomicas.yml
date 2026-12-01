@@ -23,6 +23,7 @@ jobs:
         run: |
           if git diff --quiet -- previsiones/datos/encuestas/autonomicas_2027.json; then echo "Sin encuestas nuevas"; exit 0; fi
           python3 encuestas/src/autonomicas.py
+          python3 src/iconos.py > /dev/null   # favicon e iconos (solo se suben los de esta carpeta)
           git add previsiones/datos/encuestas/autonomicas_2027.json encuestas/autonomicas-2027 encuestas/sitemap.xml
           git config user.name "github-actions[bot]"
           git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
