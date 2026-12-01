@@ -59,6 +59,7 @@ PLANTILLA = """<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script>/* 1-12-2026: las descargas CSV se mudaron a R2 con la misma ruta */if(location.pathname.indexOf("/generales-2026/descargas/")===0)location.replace("https://datos.mapaelectoral.es"+location.pathname);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Voto nulo: esta página no está en el censo · Mapa Electoral</title>
 <meta name="description" content="Error 404: la página que buscas no existe o se ha mudado. Busca tu municipio o tu barrio.">
