@@ -226,7 +226,7 @@ def pieza(slug, titulo_corto, h1, dek, fecha_larga, cuerpo, preguntas, enlaces, 
              + cuerpo + faq + f'<p>{enlaces}</p>' + f'<div class="foot">{foot}</div>\n</main>\n' + scripts
              + '<script>/* Gráficos en SVG estático: sin interacción */</script>\n')
     (SRC / f'{slug}.html').write_text(htmlp, encoding='utf-8')
-    if slug.endswith('-29n') and fecha_larga == '30 de noviembre de 2026':   # reportajes del 30-11: título y entradilla para construir.py
+    if slug.endswith('-29n') and fecha_larga in ('30 de noviembre de 2026', '1 de diciembre de 2026'):   # reportajes del 30-11: título y entradilla para construir.py
         f = SRC / 'resumenes' / 'datos' / 'reportajes_29n.json'
         REP29 = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
         REP29[slug] = [re.sub(r'<[^>]+>', '', h1), re.sub(r'<[^>]+>', '', dek)]
