@@ -187,7 +187,7 @@
   const CALLE_Z = 10;   // antes 12: las calles salen antes al acercarse desde España entera (Nacho, 1-12)
   let calles = true;
   try { calles = localStorage.getItem('mapa-calles') !== 'no'; } catch (e) { /* sin almacenamiento: activado */ }
-  const conCalles = () => !TPROVS && calles && view.zoom >= CALLE_Z;
+  const conCalles = () => calles && view.zoom >= CALLE_Z;   // también en los mapas de provincia, comunidad y municipio (Nacho, 1-12)
   // plantilla de las teselas: la da el TileJSON de OpenFreeMap, que cambia de versión cada semana. Si falla, sin calles.
   let OFM;
   const pideOFM = () => {
@@ -318,6 +318,18 @@
       getColor: o => o.g ? tinta : [...tinta, 235], ...LETRA, outlineColor: [...fondo, 255] });
   }
 
+  // límites entre distritos censales (src/distritos.py): se piden por provincia al acercarse; en Canarias, desplazados como sus secciones
+  const DIST = {};
+  function distritos(p) {
+    if (DIST[p]) return DIST[p] === 1 ? [] : DIST[p];
+    DIST[p] = 1;
+    get('distritos/' + p + '.json').then(d => {
+      const out = d.l.filter((f, k) => !TMUN || d.m[k] === TMUN).map(f => { const r = []; let x = f[0], y = f[1]; r.push([x / d.S, y / d.S]); for (let k = 2; k < f.length; k += 2) { x += f[k]; y += f[k + 1]; r.push([x / d.S, y / d.S]); } return r; });
+      if (esCan(p)) { const o = out.map(r => ({ polygon: r })); aCan(o); DIST[p] = o.map(x => x.polygon); } else DIST[p] = out;
+      redraw();
+    }).catch(() => { DIST[p] = []; });
+    return [];
+  }
   function layers() {
     const L = [];
     const trig = [st.y, st.v, st.party, document.documentElement.dataset.theme || '', VERD];   // VERD: datos nuevos del directo
@@ -349,6 +361,15 @@
       L.push(new deck.PathLayer({ id: 'secline' + p, data: SEC[p].polys, getPath: o => o.ring, getColor: [40, 40, 40, view.zoom >= 10 ? 125 : 90],
         widthUnits: 'pixels', getWidth: view.zoom >= 10 ? .9 : .7, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
     });
+    // límites entre distritos censales del mismo municipio, más marcados que los de sección: los lados que comparten dos
+    // secciones de distintos distritos (se calculan una vez por provincia)
+    // (van encima de las calles, que a menudo siguen el mismo trazado)
+    const DL = [];
+    if (!conAg && (TMUN || view.zoom >= 10)) Object.keys(SEC).forEach(p => {
+      if (!secHas(p)) return;
+      DL.push(new deck.PathLayer({ id: 'distline' + p, data: distritos(p), updateTriggers: { getPath: DIST[p] && DIST[p].length }, getPath: o => o, getColor: [25, 25, 25, 230],
+        widthUnits: 'pixels', getWidth: 2.2, jointRounded: true, capRounded: true }));
+    });
     if (secVisible()) {
       const fuerte = !!TMUN || view.zoom >= 10;
       L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...line, fuerte ? 235 : 200],
@@ -360,6 +381,7 @@
     if (!TPROVS) L.push(new deck.PathLayer({ id: 'canframe', data: CANFRAME, getPath: o => o.path, getColor: hex(css('--muted') || '#888'), widthUnits: 'pixels', getWidth: 1 }));
     const conRot = conCalles() && typeof pideOFM() === 'string';
     if (conRot) L.push(...callejero(OFM));
+    L.push(...DL);
     if (hover) {
       L.push(new deck.PathLayer({ id: 'hl', data: hover.polys, getPath: o => o.ring, getColor: isDark() ? hex(css('--ink') || '#eee') : [0, 0, 0], widthUnits: 'pixels', getWidth: 2.5 }));
     }
@@ -397,7 +419,7 @@
     }
     attr.hidden = !conCalles() && !marca;
     attr.querySelector('.cc').hidden = !marca;
-    if (bCal) bCal.hidden = !!TPROVS || view.zoom < CALLE_Z - .5;
+    if (bCal) bCal.hidden = view.zoom < CALLE_Z - .5;
     dk.setProps({ layers: layers() });
   }
 
