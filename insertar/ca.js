@@ -2,7 +2,7 @@
 // (controles, leyenda, ficha y firma) a medida que app.js los escribe; los nombres de partidos y de lugares no cambian.
 (function () {
   const ES_CA = {
-    'Ver por:': 'Veure per:', 'Ver por': 'Veure per', 'Municipios y secciones': 'Municipis i seccions', 'Provincias': 'Províncies',
+    'Ver por:': 'Veure per:', 'Ver por': 'Veure per', 'Municipios y secciones': 'Municipis i seccions', 'Municipios': 'Municipis', 'Provincias': 'Províncies',
     'Comunidades': 'Comunitats', 'Qué ver': 'Què veure', 'Partido más votado': 'Partit més votat', 'Voto a un partido': 'Vot a un partit',
     'Voto a ': 'Vot a ', 'Participación': 'Participació', 'Partido': 'Partit', 'Elección': 'Elecció', 'Municipales': 'Municipals',
     'Europeas': 'Europees', 'Buscar municipio o calle': 'Cerca un municipi o un carrer', 'Municipio, o calle y número': 'Municipi, o carrer i número',
