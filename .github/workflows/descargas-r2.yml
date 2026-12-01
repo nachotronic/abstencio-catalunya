@@ -6,7 +6,7 @@
 name: "Descargas: subir a R2"
 on:
   push:
-    branches: [main]
+    branches: [main, claude/project-thread-tbd60u]   # la rama, solo para la prueba antes de fusionar (Nacho, OK 1-12)
     paths: ['generales-2026/descargas/**', '.github/workflows/descargas-r2.yml']
   workflow_dispatch:
 permissions:
