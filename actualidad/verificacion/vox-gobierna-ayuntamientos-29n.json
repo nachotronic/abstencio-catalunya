@@ -1,0 +1,546 @@
+{
+  "pieza": "vox-gobierna-ayuntamientos-29n",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "que comparte con el PP ganó 3,3 puntos el 29N y 3,4",
+      "cifra": "3,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['COA']['d']\"]"
+    },
+    {
+      "texto": "ganó 3,3 puntos el 29N y 3,4 en el resto",
+      "cifra": "3,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['RESTO']['d']\"]"
+    },
+    {
+      "texto": "En los 74 ayuntamientos PP-Vox,",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['COA']\"]"
+    },
+    {
+      "texto": "ayuntamientos PP-Vox, Vox pasó del 16,6 % al 19,9 %. Con controles,",
+      "cifra": "16,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['COA']['v23']\"]"
+    },
+    {
+      "texto": "PP-Vox, Vox pasó del 16,6 % al 19,9 %. Con controles, la",
+      "cifra": "19,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['COA']['v26']\"]"
+    },
+    {
+      "texto": "municipios parecidos es de -0,16 puntos, y antes de gobernar",
+      "cifra": "0,16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"B\"])"
+    },
+    {
+      "texto": "En los 74 ayuntamientos donde",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['COA']\"]"
+    },
+    {
+      "texto": "publicadas, Vox pasó del 16,6 % de los votos válidos",
+      "cifra": "16,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['COA']['v23']\"]"
+    },
+    {
+      "texto": "las generales de 2023 al 19,9 % el 29N: 3,3 puntos",
+      "cifra": "19,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['COA']['v26']\"]"
+    },
+    {
+      "texto": "de 2023 al 19,9 % el 29N: 3,3 puntos más. En el resto",
+      "cifra": "3,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['COA']['d']\"]"
+    },
+    {
+      "texto": "se presentó en 2023, subió 3,4. Los ayuntamientos donde",
+      "cifra": "3,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['RESTO']['d']\"]"
+    },
+    {
+      "texto": "tamaño, la diferencia es de -0,16 puntos, con un margen",
+      "cifra": "0,16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"B\"])"
+    },
+    {
+      "texto": "con un margen que va de -0,56 a +0,23. Probamos 120",
+      "cifra": "0,56",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"B_LO\"])"
+    },
+    {
+      "texto": "margen que va de -0,56 a +0,23. Probamos 120 variantes",
+      "cifra": "0,23",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"SUP\"]"
+    },
+    {
+      "texto": "de -0,56 a +0,23. Probamos 120 variantes del cálculo:",
+      "cifra": "120",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"len(TODAS)\"]"
+    },
+    {
+      "texto": "cálculo: la diferencia va de -1,05 a +0,74 puntos y solo",
+      "cifra": "1,05",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"B_MIN\"])"
+    },
+    {
+      "texto": "diferencia va de -1,05 a +0,74 puntos y solo en una,",
+      "cifra": "0,74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"B_MAX\"]"
+    },
+    {
+      "texto": "tres listas. La primera, los 39 alcaldes de Vox del",
+      "cifra": "39",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['ALC']\"]"
+    },
+    {
+      "texto": "Rey, que cita Newtral. Son 74. La tercera, ocho coaliciones",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['COA']\"]"
+    },
+    {
+      "texto": "Newtral. Son 74. La tercera, ocho coaliciones que se rompieron",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['ROT']\"]"
+    },
+    {
+      "texto": "en Aragón con 6 nombres. Seis casos tienen dudas,",
+      "cifra": "Seis",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"len(DUDOSOS)\"]"
+    },
+    {
+      "texto": "nada: la diferencia queda en +0,03 puntos.",
+      "cifra": "0,03",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"SIN_DUD_B\"]"
+    },
+    {
+      "texto": "Los gobiernos PP-Vox suman 2.541.743 electores; el 50 % están",
+      "cifra": "2.541.743",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['COA']['el']\"]"
+    },
+    {
+      "texto": "suman 2.541.743 electores; el 50 % están en cinco ciudades:",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"CINCO\"]"
+    },
+    {
+      "texto": "gobierno con el PP, subió 0,4 puntos, frente a 1,6",
+      "cifra": "0,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"VLL_DV\"]"
+    },
+    {
+      "texto": "subió 0,4 puntos, frente a 1,6 en el resto de la provincia;",
+      "cifra": "1,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"VLL_RP\"]"
+    },
+    {
+      "texto": "la provincia; en Toledo, 1,2, frente a 4,3. En Elche,",
+      "cifra": "1,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"TOL_DV\"]"
+    },
+    {
+      "texto": "en Toledo, 1,2, frente a 4,3. En Elche, en cambio,",
+      "cifra": "4,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"TOL_RP\"]"
+    },
+    {
+      "texto": "En Elche, en cambio, ganó 4,9, y en Talavera de la",
+      "cifra": "4,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"ELX_DV\"]"
+    },
+    {
+      "texto": "en Talavera de la Reina, 5,2, por encima de sus provincias.",
+      "cifra": "5,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"TAL_DV\"]"
+    },
+    {
+      "texto": "de sus provincias. De los 74 ayuntamientos PP-Vox,",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['COA']\"]"
+    },
+    {
+      "texto": "resto de su provincia en 38 y más en 36.",
+      "cifra": "38",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_MENOS\"]"
+    },
+    {
+      "texto": "provincia en 38 y más en 36.",
+      "cifra": "36",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_MAS\"]"
+    },
+    {
+      "texto": "diferencia es casi nula: -0,06 puntos. Con solo los",
+      "cifra": "0,06",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"CAP_B\"])"
+    },
+    {
+      "texto": "de 5.000 electores o más, -0,17.",
+      "cifra": "0,17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"B5000\"])"
+    },
+    {
+      "texto": "Vox ya sacaba en ellos el 16,6 % en 2023, frente al",
+      "cifra": "16,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['COA']['v23']\"]"
+    },
+    {
+      "texto": "16,6 % en 2023, frente al 12,3 % del resto, y son,",
+      "cifra": "12,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['RESTO']['v23']\"]"
+    },
+    {
+      "texto": "estudios superiores van con 0,6 puntos menos de subida",
+      "cifra": "0,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"EST10\"]"
+    },
+    {
+      "texto": "dudosos. En total hemos probado 120. La diferencia es negativa",
+      "cifra": "120",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"len(TODAS)\"]"
+    },
+    {
+      "texto": "diferencia es negativa en 92 y positiva en 28, casi",
+      "cifra": "92",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_NEG\"]"
+    },
+    {
+      "texto": "negativa en 92 y positiva en 28, casi siempre a pocas",
+      "cifra": "28",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_POS\"]"
+    },
+    {
+      "texto": "controlando solo el voto previo, +0,68 puntos (margen de +0,01",
+      "cifra": "0,68",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"POS1_B\"]"
+    },
+    {
+      "texto": "+0,68 puntos (margen de +0,01 a +1,34). En cuanto",
+      "cifra": "0,01",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"POS1_LO\"]"
+    },
+    {
+      "texto": "puntos (margen de +0,01 a +1,34). En cuanto se añaden",
+      "cifra": "1,34",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"POS1_HI\"]"
+    },
+    {
+      "texto": "PP no se asocia con más de 0,2 puntos de subida adicional",
+      "cifra": "0,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"SUP\"]"
+    },
+    {
+      "texto": "grande: el margen llega a -0,56.",
+      "cifra": "0,56",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"B_LO\"])"
+    },
+    {
+      "texto": "bruto, Vox bajó más en ellos (-3,8 puntos, frente a -2,6",
+      "cifra": "3,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"PRE_COA\"])"
+    },
+    {
+      "texto": "ellos (-3,8 puntos, frente a -2,6 en el resto), porque",
+      "cifra": "2,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"PRE_RESTO\"])"
+    },
+    {
+      "texto": "controles, la diferencia es de +0,01 puntos: se movían igual",
+      "cifra": "0,01",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"PRE_B\"]"
+    },
+    {
+      "texto": "mismos ayuntamientos, cambió +0,32 puntos respecto a municipios",
+      "cifra": "0,32",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"PP_B\"]"
+    },
+    {
+      "texto": "comparables, con un margen de -0,01 a +0,64.",
+      "cifra": "0,01",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"PP_LO\"])"
+    },
+    {
+      "texto": "con un margen de -0,01 a +0,64.",
+      "cifra": "0,64",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"PP_HI\"]"
+    },
+    {
+      "texto": "gemelos, Vox sube de media 3,5 puntos; en el 90 % de",
+      "cifra": "3,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GEM\"]"
+    },
+    {
+      "texto": "90 % de los sorteos, entre 2,9 y 4,1. En los ayuntamientos",
+      "cifra": "2,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GEM5\"]"
+    },
+    {
+      "texto": "los sorteos, entre 2,9 y 4,1. En los ayuntamientos",
+      "cifra": "4,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GEM95\"]"
+    },
+    {
+      "texto": "los ayuntamientos de Vox, 3,3: dentro de lo normal.",
+      "cifra": "3,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"COA_POND\"]"
+    },
+    {
+      "texto": "3,3: dentro de lo normal. Un 24 % de los sorteos da",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GEM_PCT\"]"
+    },
+    {
+      "texto": "Los 39 municipios con alcalde",
+      "cifra": "39",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['ALC']\"]"
+    },
+    {
+      "texto": "con alcalde de Vox suman 28.717 electores; la mitad",
+      "cifra": "28.717",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['ALC']['el']\"]"
+    },
+    {
+      "texto": "electores; la mitad tiene menos de 114. Vox subió en ellos",
+      "cifra": "114",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"ALC_MED_EL\"]"
+    },
+    {
+      "texto": "de 114. Vox subió en ellos 3,8 puntos, del 23,7 % al",
+      "cifra": "3,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['ALC']['d']\"]"
+    },
+    {
+      "texto": "en ellos 3,8 puntos, del 23,7 % al 27,5 %. Son pueblos",
+      "cifra": "23,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['ALC']['v23']\"]"
+    },
+    {
+      "texto": "3,8 puntos, del 23,7 % al 27,5 %. Son pueblos donde",
+      "cifra": "27,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['ALC']['v26']\"]"
+    },
+    {
+      "texto": "2019 y 2023, a Vox le fue 2,9 puntos mejor en ellos",
+      "cifra": "2,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"ALC_PRE_B\"]"
+    },
+    {
+      "texto": "En las ocho coaliciones rotas, Vox",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['ROT']\"]"
+    },
+    {
+      "texto": "coaliciones rotas, Vox subió 3,2 puntos, también como",
+      "cifra": "3,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['ROT']['d']\"]"
+    },
+    {
+      "texto": "mucho de un caso a otro, y ocho municipios no dan para",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['ROT']\"]"
+    },
+    {
+      "texto": "En las cuatro comunidades donde gobierna",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_GOB\"]"
+    },
+    {
+      "texto": "y Extremadura, Vox subió 4,2 puntos, más que en el",
+      "cifra": "4,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"CC['GOB']['d']\"]"
+    },
+    {
+      "texto": "que en el resto de España (2,8). Pero subió casi lo",
+      "cifra": "2,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"CC['RESTO']['d']\"]"
+    },
+    {
+      "texto": "Pero subió casi lo mismo (4,3) en la Comunitat Valenciana",
+      "cifra": "4,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"CC['F24']['d']\"]"
+    },
+    {
+      "texto": "municipio, la diferencia de las cuatro es de +0,52 puntos (margen",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_GOB\"]"
+    },
+    {
+      "texto": "diferencia de las cuatro es de +0,52 puntos (margen de -0,20",
+      "cifra": "0,52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"CCG_B\"]"
+    },
+    {
+      "texto": "+0,52 puntos (margen de -0,20 a +1,23), y la de las",
+      "cifra": "0,20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"CCG_LO\"])"
+    },
+    {
+      "texto": "puntos (margen de -0,20 a +1,23), y la de las dos que",
+      "cifra": "1,23",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"CCG_HI\"]"
+    },
+    {
+      "texto": "la de las dos que dejó, +0,55. Si el gobierno explicara",
+      "cifra": "0,55",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"CCF_B\"]"
+    },
+    {
+      "texto": "deberían parecerse a las cuatro donde está. Además,",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_GOB\"]"
+    },
+    {
+      "texto": "meses antes del 29N, y con cuatro comunidades no se puede",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_GOB\"]"
+    },
+    {
+      "texto": "municipios, no una ley. Con 74 ayuntamientos, una diferencia",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['COA']\"]"
+    },
+    {
+      "texto": "metodología, los controles y las 120 variantes están al pie.",
+      "cifra": "120",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"len(TODAS)\"]"
+    },
+    {
+      "texto": "120 formas de mirarlo",
+      "cifra": "120",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"len(TODAS)\"]"
+    },
+    {
+      "texto": "Vox sube 3,3 puntos donde gobierna",
+      "cifra": "3,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['COA']['d']\"]"
+    },
+    {
+      "texto": "donde gobierna con el PP y 3,4 en el restoCambio del",
+      "cifra": "3,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['RESTO']['d']\"]"
+    },
+    {
+      "texto": "resto de su provincia. Los veinte municipios con más electores",
+      "cifra": "veinte",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_TOP\"]",
+      "_donde": "pie"
+    },
+    {
+      "texto": "sube más que su provincia en 53 municipios y menos en",
+      "cifra": "53",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_MAS_T\"]"
+    },
+    {
+      "texto": "municipios y menos en 68Los 121 municipios de las tres",
+      "cifra": "121",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"len(lst)\"]"
+    },
+    {
+      "texto": "gemelosSubida media de Vox en los 74 ayuntamientos PP-Vox",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"N_LISTA['COA']\"]"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "abril de 2026 los cifraba en 97 y daba el nombre de",
+      "cifra": "97",
+      "fuente": "https://www.publico.es/politica/pp-vox-resisten-mano-97-municipios-censura-cultural-mociones-antiaborto-criminalizacion-burka.html",
+      "motivo": "Público (4-4-2026): «97 municipios»"
+    },
+    {
+      "texto": "y daba el nombre de unos setenta; añadimos Arganda del",
+      "cifra": "setenta",
+      "fuente": "https://www.publico.es/politica/pp-vox-resisten-mano-97-municipios-censura-cultural-mociones-antiaborto-criminalizacion-burka.html",
+      "motivo": "Público (4-4-2026): nombra unos setenta"
+    },
+    {
+      "texto": "completa: Público habla de 23 municipios en la Comunidad",
+      "cifra": "23",
+      "fuente": "https://www.publico.es/politica/pp-vox-resisten-mano-97-municipios-censura-cultural-mociones-antiaborto-criminalizacion-burka.html",
+      "motivo": "Público (4-4-2026): 23 municipios en la Comunidad de Madrid"
+    },
+    {
+      "texto": "Comunidad de Madrid y nombra 10, y de 9 en Aragón con",
+      "cifra": "10",
+      "fuente": "https://www.publico.es/politica/pp-vox-resisten-mano-97-municipios-censura-cultural-mociones-antiaborto-criminalizacion-burka.html",
+      "motivo": "Público (4-4-2026): nombra 10 en Madrid"
+    },
+    {
+      "texto": "Madrid y nombra 10, y de 9 en Aragón con 6 nombres.",
+      "cifra": "9",
+      "fuente": "https://www.publico.es/politica/pp-vox-resisten-mano-97-municipios-censura-cultural-mociones-antiaborto-criminalizacion-burka.html",
+      "motivo": "Público (4-4-2026): 9 en Aragón"
+    },
+    {
+      "texto": "10, y de 9 en Aragón con 6 nombres. Seis casos",
+      "cifra": "6",
+      "fuente": "https://www.publico.es/politica/pp-vox-resisten-mano-97-municipios-censura-cultural-mociones-antiaborto-criminalizacion-burka.html",
+      "motivo": "Público: 6 nombres en Aragón"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "municipales con Vox. Hemos reunido tres listas. La primera,",
+      "cifra": "tres",
+      "motivo": "número de listas usadas (tres)"
+    },
+    {
+      "texto": "29 de noviembre de 2026: tres años largos de gestión.",
+      "cifra": "tres",
+      "motivo": "redondeo de 3 años y 4 meses (julio de 2023 a noviembre de 2026)"
+    },
+    {
+      "texto": "electores; el 50 % están en cinco ciudades: Valencia,",
+      "cifra": "cinco",
+      "motivo": "cinco ciudades nombradas a continuación"
+    },
+    {
+      "texto": "Con solo los municipios de 5.000 electores o más, -0,17.",
+      "cifra": "5.000",
+      "motivo": "umbral de la muestra (5.000 electores)"
+    },
+    {
+      "texto": "con lo demás igual, cada diez puntos más de población",
+      "cifra": "diez",
+      "motivo": "unidad de la escala (cada diez puntos)"
+    },
+    {
+      "texto": "El gráfico muestra doce de esas variantes: añadiendo",
+      "cifra": "doce",
+      "motivo": "número de filas del gráfico (ESPEC tiene 12)"
+    },
+    {
+      "texto": "electores, y repetimos el sorteo 5.000 veces. En los gemelos,",
+      "cifra": "5.000",
+      "motivo": "número de sorteos del placebo (constante del script)"
+    },
+    {
+      "texto": "de media 3,5 puntos; en el 90 % de los sorteos, entre",
+      "cifra": "90",
+      "motivo": "percentiles 5 y 95 del placebo: el 90 % de los sorteos"
+    },
+    {
+      "texto": "La ciencia política lleva veinte años con la pregunta.",
+      "cifra": "veinte",
+      "motivo": "años desde Heinisch (2003)"
+    },
+    {
+      "texto": "68Los 121 municipios de las tres listas: en verde, Vox",
+      "cifra": "tres",
+      "motivo": "número de listas usadas (tres)"
+    },
+    {
+      "texto": "estimación; la raya, el margen del 95 %. Si la raya cruza",
+      "cifra": "95",
+      "motivo": "nivel del intervalo de confianza (95 %)"
+    },
+    {
+      "texto": "ayuntamientos PP-Vox y en 5.000 sorteos de municipios",
+      "cifra": "5.000",
+      "motivo": "número de sorteos del placebo (constante del script)"
+    }
+  ],
+  "permitir_espana": []
+}
