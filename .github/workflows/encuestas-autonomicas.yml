@@ -1,0 +1,37 @@
+# Encuestas de las autonómicas del 23-5-2027: descarga las de Electográfica cada día y rehace /encuestas/autonomicas-2027/.
+# Solo hace commit en main si ha cambiado alguna encuesta (el JSON no lleva fecha de descarga, así que un día sin
+# encuestas nuevas no cambia nada). Las erratas comprobadas van en CORRECCIONES de previsiones/src/autonomicas_2027.py.
+name: Encuestas autonómicas 2027
+on:
+  schedule:
+    - cron: '40 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  statuses: write
+concurrency:
+  group: encuestas-autonomicas
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Electográfica
+        run: python3 previsiones/src/autonomicas_2027.py
+      - name: Commit si hay encuestas nuevas
+        id: commit
+        run: |
+          if git diff --quiet -- previsiones/datos/encuestas/autonomicas_2027.json; then echo "Sin encuestas nuevas"; exit 0; fi
+          python3 encuestas/src/autonomicas.py
+          git add previsiones/datos/encuestas/autonomicas_2027.json encuestas/autonomicas-2027 encuestas/sitemap.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Encuestas autonómicas 2027: actualización automática $(date -u +%F)"
+          GITHUB_TOKEN="${{ github.token }}" src/subir_a_main.sh --theirs
+          echo "publicado=1" >> "$GITHUB_OUTPUT"
+      - name: Avisar a IndexNow
+        if: steps.commit.outputs.publicado == '1'
+        continue-on-error: true
+        run: |
+          sleep 120
+          git diff --name-only --diff-filter=AM HEAD~1 HEAD -- '*.html' | xargs -r python3 src/indexnow.py

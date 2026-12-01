@@ -1,0 +1,5595 @@
+{
+ "fuente": "https://www.electografica.com",
+ "ccaa": {
+  "asturias": {
+   "etiqueta": "A_Ast",
+   "nombre": "Asturias",
+   "escanos": 45,
+   "mayoria": 23,
+   "encuestas": [
+    {
+     "publicado": "2024-02-20",
+     "encuestadora": "Celeste-Tel",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PSOE": 36.2,
+      "PP": 34.8,
+      "VOX": 9.9,
+      "IU-MÁS PAÍS-IAS": 7.4,
+      "FORO": 3.2,
+      "PODEMOS": 3.0
+     },
+     "escanos": {
+      "PSOE": [
+       18,
+       18
+      ],
+      "PP": [
+       19,
+       19
+      ],
+      "VOX": [
+       4,
+       4
+      ],
+      "IU-MÁS PAÍS-IAS": [
+       3,
+       3
+      ],
+      "PODEMOS": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/02/asturias-encuesta-celeste-tel-240220.html",
+     "fuente_original": "https://www.lne.es/asturias/2024/02/20/pp-queipo-ganaria-elecciones-asturias-98387715.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-04-02",
+     "encuestadora": "GAD3",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 37.4,
+      "PSOE": 36.1,
+      "VOX": 8.8,
+      "IU-MÁS PAÍS-IAS": 7.8,
+      "PODEMOS": 3.4,
+      "FORO": 2.3
+     },
+     "escanos": {
+      "PP": [
+       18,
+       20
+      ],
+      "PSOE": [
+       18,
+       20
+      ],
+      "VOX": [
+       3,
+       3
+      ],
+      "IU-MÁS PAÍS-IAS": [
+       3,
+       3
+      ],
+      "PODEMOS": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/04/asturias-encuesta-gad3-240402.html",
+     "fuente_original": "https://www.gad3.com/encuesta-asturias-elecciones-autonomicas/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-11-03",
+     "encuestadora": "Celeste-Tel",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PSOE": 35.9,
+      "PP": 35.8,
+      "VOX": 10.8,
+      "IU-MÁS PAÍS-IAS": 8.6,
+      "PODEMOS": 3.0,
+      "FORO": 2.4
+     },
+     "escanos": {
+      "PSOE": [
+       18,
+       18
+      ],
+      "PP": [
+       19,
+       19
+      ],
+      "VOX": [
+       4,
+       4
+      ],
+      "IU-MÁS PAÍS-IAS": [
+       3,
+       3
+      ],
+      "PODEMOS": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/11/asturias-encuesta-celeste-tel-241103.html",
+     "fuente_original": "https://www.lne.es/asturias/2024/11/03/pp-ganaria-elecciones-asturias-formar-111246795.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-03-02",
+     "encuestadora": "Celeste-Tel",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 35.0,
+      "PSOE": 34.9,
+      "VOX": 12.2,
+      "IU-MÁS PAÍS-IAS": 8.0,
+      "PODEMOS": 3.4,
+      "FORO": 2.9
+     },
+     "escanos": {
+      "PP": [
+       19,
+       19
+      ],
+      "PSOE": [
+       18,
+       18
+      ],
+      "VOX": [
+       4,
+       4
+      ],
+      "IU-MÁS PAÍS-IAS": [
+       3,
+       3
+      ],
+      "PODEMOS": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/03/asturias-encuesta-celeste-tel-250302.html",
+     "fuente_original": "https://www.rtpa.es/noticias-asturias/2025-03-02/El-PP-ganaria-dos-diputados-en-Asturias,-uno-en-el-centro-y-otro-en-el-oriente_111740917654.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-26",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 36.6,
+      "PP": 33.8,
+      "VOX": 9.8,
+      "IU-MÁS PAÍS-IAS": 8.3,
+      "PODEMOS": 4.6,
+      "FORO": 3.6
+     },
+     "escanos": {
+      "PSOE": [
+       18,
+       20
+      ],
+      "PP": [
+       17,
+       19
+      ],
+      "VOX": [
+       3,
+       4
+      ],
+      "IU-MÁS PAÍS-IAS": [
+       3,
+       3
+      ],
+      "PODEMOS": [
+       1,
+       2
+      ],
+      "FORO": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/asturias-encuesta-sigmados-250525.html",
+     "fuente_original": "https://www.sigmados.com/el-psoe-volveria-a-ganar-en-asturias-pero-pierde-apoyos-y-no-tiene-garantizada-la-mayoria/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-12-07",
+     "encuestadora": "Asturias Gijon Gad3",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 30.3,
+      "PSOE": 29.9,
+      "VOX": 17.7,
+      "IU-MÁS PAÍS-IAS": 7.4,
+      "FORO": 6.5,
+      "PODEMOS": 4.2
+     },
+     "escanos": {},
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/12/encuesta-asturias-gijon-gad3-251207.html",
+     "fuente_original": "https://www.elcomercio.es/gijon/pp-partido-votado-gijon-elecciones-autonomicas-encuesta-20251207082639-nt.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-25",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "18–21/05/2026",
+     "muestra": "1.077 entrevistas",
+     "interna": false,
+     "voto": {
+      "PSOE": 34.0,
+      "PP": 32.4,
+      "VOX": 13.7,
+      "IU-MP-IAS": 8.5,
+      "PODEMOS": 2.6,
+      "FORO": 2.4
+     },
+     "escanos": {
+      "PSOE": [
+       18,
+       18
+      ],
+      "PP": [
+       17,
+       18
+      ],
+      "VOX": [
+       6,
+       7
+      ],
+      "IU-MP-IAS": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 36.5,
+      "PP": 32.6,
+      "VOX": 10.1,
+      "IU-MP-IAS": 7.6,
+      "PODEMOS": 3.9,
+      "Participación": 56.9
+     },
+     "ref_escanos": {
+      "PODEMOS": 1.0,
+      "IU-MP-IAS": 3.0,
+      "PSOE": 19.0,
+      "FORO": 1.0,
+      "PP": 17.0,
+      "VOX": 4.0
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "IU-MP-IAS": "#178B93",
+      "PODEMOS": "#9169F4",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/05/asturias-encuesta-sigmados-260525.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-el-mundo-a-un-ano-de-las-autonomicas-estimacion-de-voto-asturias/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-09-07",
+     "encuestadora": "Sigma Dos",
+     "cliente": "El Mundo",
+     "campo": "16/08–03/09/2026",
+     "muestra": "1.129 entrevistas",
+     "interna": false,
+     "voto": {
+      "PSOE": 32.4,
+      "PP": 32.0,
+      "VOX": 17.9,
+      "IU-MP-IAS": 7.6,
+      "PODEMOS": 3.0,
+      "FORO": 1.5
+     },
+     "escanos": {
+      "PSOE": [
+       15,
+       17
+      ],
+      "PP": [
+       16,
+       17
+      ],
+      "VOX": [
+       7,
+       9
+      ],
+      "IU-MP-IAS": [
+       3,
+       3
+      ],
+      "PODEMOS": [
+       0,
+       1
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 36.5,
+      "PP": 32.6,
+      "VOX": 10.1,
+      "IU-MP-IAS": 7.6,
+      "PODEMOS": 3.9,
+      "Participación": 56.9
+     },
+     "ref_escanos": {
+      "PODEMOS": 1.0,
+      "IU-MP-IAS": 3.0,
+      "PSOE": 19.0,
+      "FORO": 1.0,
+      "PP": 17.0,
+      "VOX": 4.0
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "IU-MP-IAS": "#178B93",
+      "PODEMOS": "#9169F4",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/09/asturias-encuesta-sigmados-260907.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-especial-estimacion-de-voto-para-la-junta-general-del-principado-de-asturias-por-el-dia-de-asturias/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    }
+   ]
+  },
+  "illes-balears": {
+   "etiqueta": "A_Bal",
+   "nombre": "Illes Balears",
+   "escanos": 59,
+   "mayoria": 30,
+   "encuestas": [
+    {
+     "publicado": "2024-05-26",
+     "encuestadora": "IBES",
+     "cliente": "Última Hora",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 38.8,
+      "PSOE": 23.9,
+      "VOX": 13.1,
+      "MÉS": 10.9,
+      "PODEM-EUIB": 4.7,
+      "MxME": 2.0,
+      "EL PI": 1.8,
+      "GxF": 0.4,
+      "CS": 0.3,
+      "SA UNIÓ": 0.3
+     },
+     "escanos": {
+      "PP": [
+       28,
+       28
+      ],
+      "PSOE": [
+       16,
+       16
+      ],
+      "VOX": [
+       6,
+       6
+      ],
+      "MÉS": [
+       5,
+       5
+      ],
+      "MxME": [
+       3,
+       3
+      ],
+      "GxF": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/05/illes-balears-encuesta-ibes-240526.html",
+     "fuente_original": "https://www.ultimahora.es/noticias/local/2024/05/26/2171327/crece-costa-vox-izquierda-sigue-sumar.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-19",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 36.4,
+      "PSOE": 25.7,
+      "VOX": 13.8,
+      "MÉS": 9.8,
+      "PODEM-EUIB": 5.5,
+      "EL PI": 3.0,
+      "MxME": 1.6,
+      "SA UNIÓ": 0.4,
+      "GxF": 0.4
+     },
+     "escanos": {
+      "PP": [
+       26,
+       27
+      ],
+      "PSOE": [
+       16,
+       17
+      ],
+      "VOX": [
+       7,
+       8
+      ],
+      "MÉS": [
+       4,
+       4
+      ],
+      "PODEM-EUIB": [
+       1,
+       2
+      ],
+      "MxME": [
+       2,
+       2
+      ],
+      "SA UNIÓ": [
+       0,
+       1
+      ],
+      "GxF": [
+       0,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/illes-balears-encuesta-sigmados-250519.html",
+     "fuente_original": "https://www.sigmados.com/el-pp-ampliaria-su-ventaja-en-baleares-y-rozaria-la-mayoria-absoluta/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-06-01",
+     "encuestadora": "IBES",
+     "cliente": "Última Hora",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 38.6,
+      "PSOE": 25.4,
+      "VOX": 14.5,
+      "MÉS": 9.3,
+      "PODEM-EUIB": 4.0,
+      "EL PI": 2.2,
+      "MxME": 1.5,
+      "GxF": 0.4,
+      "SA UNIÓ": 0.4,
+      "CS": 0.4
+     },
+     "escanos": {
+      "PP": [
+       28,
+       28
+      ],
+      "PSOE": [
+       17,
+       17
+      ],
+      "VOX": [
+       7,
+       7
+      ],
+      "MÉS": [
+       4,
+       4
+      ],
+      "MxME": [
+       2,
+       2
+      ],
+      "GxF": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/06/illes-balears-encuesta-ibes-250601.html",
+     "fuente_original": "https://www.ultimahora.es/noticias/local/2025/06/01/2398767/prohens-agranda-mayoria-pero-vuelve-depender-vox.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-04-02",
+     "encuestadora": "Opinòmetre",
+     "cliente": "MÉS",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 25.5,
+      "VOX": 21.6,
+      "PSOE": 20.4,
+      "MÉS": 12.6,
+      "SUMAR": 4.3,
+      "PODEMOS": 2.4,
+      "EL PI": 1.4,
+      "SALF": 1.0
+     },
+     "escanos": {
+      "PP": [
+       11,
+       11
+      ],
+      "VOX": [
+       9,
+       9
+      ],
+      "PSOE": [
+       8,
+       8
+      ],
+      "MÉS": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/04/mallorca-illes-balears-encuesta-opinometre-260402.html",
+     "fuente_original": "https://www.diariodemallorca.es/mallorca/2026/04/02/vox-dispara-mallorca-situa-segunda-128652482.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-31",
+     "encuestadora": "NC Report",
+     "cliente": "PP",
+     "campo": "14–21/05/2026",
+     "muestra": "1.700 entrevistas",
+     "interna": true,
+     "voto": {
+      "PP": 38.5,
+      "PSOE": 23.9,
+      "VOX": 15.0,
+      "MÉS": 9.9,
+      "EUIB-PODEMOS": 3.8,
+      "EL PI": 3.7,
+      "MxME": 1.5,
+      "PACMA": 1.4,
+      "SA UNIÓ": 0.4,
+      "GxF+PSIB": 0.4,
+      "ARA EIVISSA": 0.4
+     },
+     "escanos": {
+      "PP": [
+       28,
+       28
+      ],
+      "PSOE": [
+       16,
+       16
+      ],
+      "VOX": [
+       8,
+       8
+      ],
+      "MÉS": [
+       4,
+       4
+      ],
+      "MxME": [
+       2,
+       2
+      ],
+      "SA UNIÓ": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.8,
+      "PSOE": 26.5,
+      "VOX": 13.9,
+      "MÉS": 8.4,
+      "EUIB-PODEMOS": 4.4,
+      "EL PI": 3.9,
+      "MxME": 1.4,
+      "SA UNIÓ": 0.4,
+      "GxF+PSIB": 0.4,
+      "ARA EIVISSA": 0.3,
+      "SALF": 0.0,
+      "Participación": 55.1
+     },
+     "ref_escanos": {
+      "EUIB-PODEMOS": 1.0,
+      "MÉS": 4.0,
+      "MxME": 2.0,
+      "PSOE": 18.0,
+      "SA UNIÓ": 1.0,
+      "PP": 25.0,
+      "VOX": 8.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "MÉS": "#cbd300",
+      "EUIB-PODEMOS": "#583261",
+      "EL PI": "#0bd5ae",
+      "MxME": "#005151",
+      "SA UNIÓ": "#0DA099",
+      "GxF+PSIB": "#e6057f",
+      "ARA EIVISSA": "#1FC6BC",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/05/illes-balears-encuesta-nc-report-260531.html",
+     "fuente_original": "https://www.diariodemallorca.es/mallorca/2026/05/31/elecciones-2027-baleares-prohens-recorta-130846590.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-06-01",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "20–28/05/2026",
+     "muestra": "936 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 35.1,
+      "PSOE": 21.0,
+      "VOX": 17.5,
+      "MÉS": 8.5,
+      "EUIB-PODEMOS": 5.7,
+      "MxME": 1.6,
+      "SA UNIÓ": 0.4,
+      "GxF+PSIB": 0.4
+     },
+     "escanos": {
+      "PP": [
+       26,
+       28
+      ],
+      "PSOE": [
+       12,
+       14
+      ],
+      "VOX": [
+       8,
+       10
+      ],
+      "MÉS": [
+       4,
+       4
+      ],
+      "EUIB-PODEMOS": [
+       2,
+       2
+      ],
+      "MxME": [
+       2,
+       3
+      ],
+      "SA UNIÓ": [
+       0,
+       1
+      ],
+      "GxF+PSIB": [
+       0,
+       1
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.8,
+      "PSOE": 26.5,
+      "VOX": 13.9,
+      "MÉS": 8.4,
+      "EUIB-PODEMOS": 4.4,
+      "EL PI": 3.9,
+      "MxME": 1.4,
+      "SA UNIÓ": 0.4,
+      "GxF+PSIB": 0.4,
+      "SALF": 0.0,
+      "Participación": 55.1
+     },
+     "ref_escanos": {
+      "EUIB-PODEMOS": 1.0,
+      "MÉS": 4.0,
+      "MxME": 2.0,
+      "GxF+PSIB": 0.0,
+      "PSOE": 18.0,
+      "SA UNIÓ": 1.0,
+      "PP": 25.0,
+      "VOX": 8.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "MÉS": "#cbd300",
+      "EUIB-PODEMOS": "#583261",
+      "EL PI": "#0bd5ae",
+      "MxME": "#005151",
+      "SA UNIÓ": "#0DA099",
+      "GxF+PSIB": "#e6057f",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/06/illes-balears-encuesta-sigmados-260601.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-el-mundo-a-un-ano-de-las-autonomicas-estimacion-de-voto-islas-baleares/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-06-14",
+     "encuestadora": "IBES",
+     "cliente": "Última Hora",
+     "campo": "01–05/06/2026",
+     "muestra": "1.300 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 39.1,
+      "PSOE": 22.8,
+      "VOX": 17.8,
+      "MÉS": 9.0,
+      "EUIB-PODEMOS": 3.2,
+      "EL PI": 2.6,
+      "MxME": 1.7,
+      "CS": 0.5,
+      "SA UNIÓ": 0.5,
+      "GxF+PSIB": 0.3
+     },
+     "escanos": {
+      "PP": [
+       28,
+       28
+      ],
+      "PSOE": [
+       14,
+       14
+      ],
+      "VOX": [
+       10,
+       10
+      ],
+      "MÉS": [
+       4,
+       4
+      ],
+      "MxME": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.8,
+      "PSOE": 26.5,
+      "VOX": 13.9,
+      "MÉS": 8.4,
+      "EUIB-PODEMOS": 4.4,
+      "EL PI": 3.9,
+      "MxME": 1.4,
+      "CS": 1.4,
+      "SA UNIÓ": 0.4,
+      "GxF+PSIB": 0.4,
+      "SALF": 0.0,
+      "Participación": 55.1
+     },
+     "ref_escanos": {
+      "EUIB-PODEMOS": 1.0,
+      "MÉS": 4.0,
+      "MxME": 2.0,
+      "PSOE": 18.0,
+      "SA UNIÓ": 1.0,
+      "PP": 25.0,
+      "VOX": 8.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "MÉS": "#cbd300",
+      "EUIB-PODEMOS": "#583261",
+      "EL PI": "#0bd5ae",
+      "MxME": "#005151",
+      "CS": "#FA4600",
+      "SA UNIÓ": "#0DA099",
+      "GxF+PSIB": "#e6057f",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/06/illes-balears-encuesta-ibes-260614.html",
+     "fuente_original": "https://www.ultimahora.es/noticias/local/2026/06/14/2649713/prohens-acaricia-mayoria-absoluta-falta-diputado.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023",
+     "corregida": true
+    }
+   ]
+  },
+  "canarias": {
+   "etiqueta": "A_Can",
+   "nombre": "Canarias",
+   "escanos": 70,
+   "mayoria": 36,
+   "encuestas": [
+    {
+     "publicado": "2025-05-30",
+     "encuestadora": "Ágora Integral",
+     "cliente": "Canarias Ahora",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 28.2,
+      "CCa": 23.8,
+      "PP": 22.5,
+      "VOX": 8.2,
+      "NC-BC": 4.6,
+      "USP": 3.3,
+      "1º CANARIAS": 2.5,
+      "DVC": 2.4
+     },
+     "escanos": {
+      "PSOE": [
+       23,
+       23
+      ],
+      "CCa": [
+       21,
+       21
+      ],
+      "PP": [
+       17,
+       17
+      ],
+      "VOX": [
+       4,
+       4
+      ],
+      "NC-BC": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/canarias-encuesta-agora-integral-250530.html",
+     "fuente_original": "https://www.eldiario.es/canariasahora/politica/cc-pp-lograrian-mayoria-absoluta-descalabro-nueva-canarias-encuesta-agora-integral_1_12341934.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-31",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 27.8,
+      "CCa": 22.2,
+      "PP": 21.3,
+      "VOX": 9.5,
+      "NC-BC": 6.0,
+      "USP": 2.5,
+      "ASG": 1.0,
+      "AHI": 0.2
+     },
+     "escanos": {
+      "PSOE": [
+       21,
+       23
+      ],
+      "CCa": [
+       19,
+       20
+      ],
+      "PP": [
+       17,
+       18
+      ],
+      "VOX": [
+       3,
+       5
+      ],
+      "NC-BC": [
+       3,
+       4
+      ],
+      "ASG": [
+       3,
+       3
+      ],
+      "AHI": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/canarias-encuesta-sigmados-250531.html",
+     "fuente_original": "https://www.sigmados.com/coalicion-canaria-y-pp-lograrian-la-mayoria-absoluta-en-canarias/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-01-13",
+     "encuestadora": "Ocei Uned",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 26.6,
+      "CCa": 22.7,
+      "PP": 17.8,
+      "VOX": 11.3,
+      "NC-BC": 7.4,
+      "USP": 3.9,
+      "DVC": 3.1,
+      "1ºCAN": 1.9,
+      "UxGC": 1.1,
+      "ASG": 0.7,
+      "AMF": 0.2,
+      "AHI": 0.2,
+      "IxLG": 0.1,
+      "AH": 0.1
+     },
+     "escanos": {
+      "PSOE": [
+       20,
+       24
+      ],
+      "CCa": [
+       18,
+       20
+      ],
+      "PP": [
+       14,
+       16
+      ],
+      "NC-BC": [
+       4,
+       5
+      ],
+      "ASG": [
+       3,
+       3
+      ],
+      "AHI": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/01/canarias-encuesta-ocei-uned-260113.html",
+     "fuente_original": "https://www.eldiario.es/canariasahora/politica/psoe-ganaria-autonomicas-canarias-no-gobernar-dispersion-izquierda_1_12902992.html",
+     "proxima": "",
+     "ultima": "",
+     "corregida": true
+    },
+    {
+     "publicado": "2026-06-08",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "27/05–05/06/2026",
+     "muestra": "1.600 entrevistas",
+     "interna": false,
+     "voto": {
+      "PSOE": 25.9,
+      "CCa": 21.3,
+      "PP": 17.7,
+      "VOX": 12.8,
+      "NC-BC": 5.0,
+      "USP": 3.7,
+      "SUMAR": 3.4,
+      "ASG": 0.8,
+      "AHI": 0.2
+     },
+     "escanos": {
+      "PSOE": [
+       22,
+       23
+      ],
+      "CCa": [
+       19,
+       20
+      ],
+      "PP": [
+       13,
+       14
+      ],
+      "VOX": [
+       7,
+       8
+      ],
+      "NC-BC": [
+       1,
+       2
+      ],
+      "ASG": [
+       3,
+       3
+      ],
+      "AHI": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 27.2,
+      "CCa": 22.1,
+      "PP": 19.3,
+      "VOX": 7.9,
+      "NC-BC": 7.9,
+      "USP": 3.9,
+      "SUMAR": 0.0,
+      "Participación": 51.9
+     },
+     "ref_escanos": {
+      "NC-BC": 5.0,
+      "PSOE": 23.0,
+      "ASG": 3.0,
+      "AHI": 1.0,
+      "CCa": 19.0,
+      "PP": 15.0,
+      "VOX": 4.0
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "CCa": "#25BAF2",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "NC-BC": "#97BF0A",
+      "USP": "#6e5fa2",
+      "SUMAR": "#E61455",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/06/canarias-encuesta-sigmados-260608.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-el-mundo-a-un-ano-de-las-autonomicas-estimacion-islas-canarias/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    }
+   ]
+  },
+  "cantabria": {
+   "etiqueta": "A_Ctb",
+   "nombre": "Cantabria",
+   "escanos": 35,
+   "mayoria": 18,
+   "encuestas": [
+    {
+     "publicado": "2025-06-09",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 40.9,
+      "PSOE": 23.1,
+      "PRC": 16.7,
+      "VOX": 10.7,
+      "PODEMOS-IU": 2.3
+     },
+     "escanos": {
+      "PP": [
+       15,
+       16
+      ],
+      "PSOE": [
+       8,
+       9
+      ],
+      "PRC": [
+       6,
+       7
+      ],
+      "VOX": [
+       3,
+       4
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/06/cantabria-encuesta-sigmados-250608.html",
+     "fuente_original": "https://www.sigmados.com/el-pp-se-consolida-como-primera-fuerza-en-cantabria-y-el-psoe-adelanta-a-los-regionalistas/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-06-08",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "01–05/06/2026",
+     "muestra": "995 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 34.2,
+      "PSOE": 19.0,
+      "PRC": 15.6,
+      "VOX": 14.4,
+      "PODEMOS-IU": 5.3,
+      "CANTABRISTAS": 4.2
+     },
+     "escanos": {
+      "PP": [
+       14,
+       15
+      ],
+      "PSOE": [
+       7,
+       8
+      ],
+      "PRC": [
+       6,
+       6
+      ],
+      "VOX": [
+       5,
+       6
+      ],
+      "PODEMOS-IU": [
+       0,
+       2
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.8,
+      "PSOE": 20.6,
+      "PRC": 20.8,
+      "VOX": 11.1,
+      "PODEMOS-IU": 4.1,
+      "SALF": 0.0,
+      "Participación": 65.3
+     },
+     "ref_escanos": {
+      "PODEMOS-IU": 0.0,
+      "PSOE": 8.0,
+      "PRC": 8.0,
+      "PP": 15.0,
+      "VOX": 4.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "PRC": "#b7db57",
+      "VOX": "#5AC035",
+      "PODEMOS-IU": "#583261",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/06/cantabria-encuesta-sigmados-260608.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-el-mundo-a-un-ano-de-las-autonomicas-estimacion-de-voto-cantabria/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    }
+   ]
+  },
+  "castilla-la-mancha": {
+   "etiqueta": "A_CLM",
+   "nombre": "Castilla-La Mancha",
+   "escanos": 33,
+   "mayoria": 17,
+   "encuestas": [
+    {
+     "publicado": "2024-05-28",
+     "encuestadora": "The Place Public Affairs",
+     "cliente": "el PSOE",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PSOE": 47.9,
+      "PP": 31.3,
+      "VOX": 12.6,
+      "SUMAR": 5.4
+     },
+     "escanos": {
+      "PSOE": [
+       19,
+       20
+      ],
+      "PP": [
+       10,
+       13
+      ],
+      "VOX": [
+       1,
+       4
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/05/castilla-la-mancha-encuesta-place-240528.html",
+     "fuente_original": "https://www.elespanol.com/eldigitalcastillalamancha/region/20240528/castilla-la-mancha-volveria-dar-mayoria-absoluta-psoe-page-votos-escanos/858414412_0.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-01-06",
+     "encuestadora": "NC Report",
+     "cliente": "La Razón",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 42.6,
+      "PP": 35.2,
+      "VOX": 13.6
+     },
+     "escanos": {
+      "PSOE": [
+       15,
+       15
+      ],
+      "PP": [
+       14,
+       14
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/01/castilla-la-mancha-encuesta-nc-report-250106.html",
+     "fuente_original": "https://www.larazon.es/espana/desgaste-nacional-psoe-hiere-garciapage-urnas_20250106677b33364f1fb700017faaa4.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-01-17",
+     "encuestadora": "Idus3",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 46.4,
+      "PP": 31.3,
+      "VOX": 13.7,
+      "SUMAR": 3.8
+     },
+     "escanos": {},
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/01/castilla-la-mancha-encuesta-idus3-250117.html",
+     "fuente_original": "https://www.latribunadealbacete.es/noticia/z5cbe491a-0436-09e8-bdae26b58e6c9c98/202501/el-psoe-aumentaria-su-ventaja-con-el-pp-un-15-por-ciento",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-30",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 47.1,
+      "PP": 32.5,
+      "VOX": 12.5,
+      "PODEMOS-IU-AV": 4.0
+     },
+     "escanos": {
+      "PSOE": [
+       17,
+       18
+      ],
+      "PP": [
+       11,
+       12
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/castilla-la-mancha-encuesta-250530.html",
+     "fuente_original": "https://www.sigmados.com/el-psoe-consolidaria-su-mayoria-absoluta-en-castilla-la-mancha-si-se-celebrasen-hoy-elecciones/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-30",
+     "encuestadora": "IDUS 3",
+     "cliente": "el PSOE",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PSOE": 46.2,
+      "PP": 32.8,
+      "VOX": 12.0,
+      "SUMAR": 3.3,
+      "PODEMOS": 1.5,
+      "SALF": 1.3,
+      "PACMA": 0.6
+     },
+     "escanos": {
+      "PSOE": [
+       18,
+       19
+      ],
+      "PP": [
+       11,
+       13
+      ],
+      "VOX": [
+       1,
+       3
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/castilla-la-mancha-encuesta-idus3-250530.html",
+     "fuente_original": "https://www.latribunadeciudadreal.es/noticia/z0d28eccd-184a-46b3-881df8dd825b38b5/202505/page-ampliaria-su-mayoria-absoluta-en-castilla-la-mancha",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-31",
+     "encuestadora": "Target Point",
+     "cliente": "El Debate",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 43.2,
+      "PP": 34.6,
+      "VOX": 13.4,
+      "PODEMOS-IU-AV": 4.5
+     },
+     "escanos": {
+      "PSOE": [
+       15,
+       16
+      ],
+      "PP": [
+       13,
+       13
+      ],
+      "VOX": [
+       4,
+       5
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/castilla-la-mancha-encuesta-target-point-250531.html",
+     "fuente_original": "https://www.eldebate.com/espana/castilla-la-mancha/20250531/vuelco-castilla-mancha-pp-vox-crecen-hasta-arrebatar-mayoria-absoluta-page_302186.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-01-07",
+     "encuestadora": "Target Point",
+     "cliente": "El Debate",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 40.5,
+      "PP": 34.7,
+      "VOX": 16.1,
+      "PODEMOS-IU-AV": 5.7
+     },
+     "escanos": {
+      "PSOE": [
+       15,
+       16
+      ],
+      "PP": [
+       12,
+       13
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/01/castilla-la-mancha-encuesta-target-point-260107.html",
+     "fuente_original": "https://www.eldebate.com/espana/castilla-la-mancha/20260107/pp-vox-arrebatarian-page-presidencia-castilla-mancha-teoricas-elecciones_371720.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-08",
+     "encuestadora": "NC Report",
+     "cliente": "Diario Lanza",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 41.5,
+      "PP": 34.3,
+      "VOX": 15.8,
+      "SUMAR-IU": 3.7,
+      "PODEMOS": 1.1
+     },
+     "escanos": {
+      "PSOE": [
+       16,
+       16
+      ],
+      "PP": [
+       12,
+       12
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/05/castilla-la-mancha-encuesta-nc-report-260508.html",
+     "fuente_original": "https://www.lanzadigital.com/castilla-la-mancha/la-subida-de-vox-echa-a-page-de-la-junta-y-la-derecha-podra-gobernar-en-castilla-la-mancha-12-anos-despues/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-25",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "18–22/05/2026",
+     "muestra": "1.227 entrevistas",
+     "interna": false,
+     "voto": {
+      "PSOE": 40.8,
+      "PP": 31.3,
+      "VOX": 16.8,
+      "PODEMOS-IU-AV": 6.6
+     },
+     "escanos": {
+      "PSOE": [
+       15,
+       17
+      ],
+      "PP": [
+       11,
+       12
+      ],
+      "VOX": [
+       5,
+       6
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 45.0,
+      "PP": 33.7,
+      "VOX": 12.8,
+      "PODEMOS-IU-AV": 4.2,
+      "Participación": 69.6
+     },
+     "ref_escanos": {
+      "PSOE": 17.0,
+      "PP": 12.0,
+      "VOX": 4.0
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/05/castilla-la-mancha-encuesta-sigmados-260525.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-el-mundo-a-un-ano-de-las-autonomicas-estimacion-de-voto-castilla-la-mancha/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-05-31",
+     "encuestadora": "Idus3",
+     "cliente": "PSOE",
+     "campo": "11–15/05/2026",
+     "muestra": "2.000 entrevistas",
+     "interna": true,
+     "voto": {
+      "PSOE": 44.5,
+      "PP": 27.8,
+      "VOX": 16.3,
+      "PODEMOS": 3.9,
+      "SUMAR": 2.5
+     },
+     "escanos": {
+      "PSOE": [
+       18,
+       19
+      ],
+      "PP": [
+       10,
+       11
+      ],
+      "VOX": [
+       4,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 45.0,
+      "PP": 33.7,
+      "VOX": 12.8,
+      "PODEMOS": 4.2,
+      "SUMAR": 0.0,
+      "Participación": 69.6
+     },
+     "ref_escanos": {
+      "PSOE": 17.0,
+      "PP": 12.0,
+      "VOX": 4.0
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "PODEMOS": "#9169F4",
+      "SUMAR": "#E61455",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/05/castilla-la-mancha-encuesta-idus3-260531.html",
+     "fuente_original": "https://www.elespanol.com/eldigitalcastillalamancha/region/20260531/page-resiste-castilla-la-mancha-encuesta-idus3-dispara-mayoria-absoluta-escanos/1003744262084_0.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-06-01",
+     "encuestadora": "NC Report",
+     "cliente": "PP",
+     "campo": "06–20/05/2026",
+     "muestra": "2.500 entrevistas",
+     "interna": true,
+     "voto": {
+      "PSOE": 40.3,
+      "PP": 35.1,
+      "VOX": 15.9,
+      "SUMAR-IU": 3.2,
+      "PODEMOS": 1.5
+     },
+     "escanos": {
+      "PSOE": [
+       15,
+       15
+      ],
+      "PP": [
+       13,
+       13
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 45.0,
+      "PP": 33.7,
+      "VOX": 12.8,
+      "SUMAR-IU": 0.0,
+      "PODEMOS": 4.2,
+      "Participación": 69.6
+     },
+     "ref_escanos": {
+      "PSOE": 17.0,
+      "PP": 12.0,
+      "VOX": 4.0
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "SUMAR-IU": "#E61455",
+      "PODEMOS": "#9169F4",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/06/castilla-la-mancha-encuesta-nc-report-260601.html",
+     "fuente_original": "https://www.elespanol.com/eldigitalcastillalamancha/region/20260601/sondeo-nc-report-otorga-escanos-pp-paco-nunez-podria-gobernar-castilla-la-mancha-vox/1003744267655_0.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-09-21",
+     "encuestadora": "SocioMétrica",
+     "cliente": "El Español",
+     "campo": "14-17/09/2026",
+     "muestra": "1.200 entrevistas",
+     "interna": false,
+     "voto": {
+      "PSOE": 43.3,
+      "PP": 30.4,
+      "VOX": 15.6,
+      "PODEMOS": 3.7,
+      "SUMAR": 2.7
+     },
+     "escanos": {
+      "PSOE": [
+       16,
+       18
+      ],
+      "PP": [
+       11,
+       12
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 45.0,
+      "PP": 33.7,
+      "VOX": 12.8,
+      "PODEMOS": 4.2,
+      "SUMAR": 0.0,
+      "Participación": 69.6
+     },
+     "ref_escanos": {
+      "PSOE": 17.0,
+      "PP": 12.0,
+      "VOX": 4.0
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "PODEMOS": "#9169F4",
+      "SUMAR": "#E61455",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/09/castilla-la-mancha-encuesta-sociometrica-260921.html",
+     "fuente_original": "https://www.elespanol.com/espana/politica/20260921/castilla-la-mancha-pende-hilo-page-mantendria-diputados-votaran-financiacion-sanchez/1003744389742_0.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023",
+     "corregida": true
+    }
+   ]
+  },
+  "comunitat-valenciana": {
+   "etiqueta": "A_Val",
+   "nombre": "Comunitat Valenciana",
+   "escanos": 99,
+   "mayoria": 50,
+   "encuestas": [
+    {
+     "publicado": "2023-10-09",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.3,
+      "PSOE": 28.1,
+      "COMPROMÍS-SUMAR": 17.4,
+      "VOX": 11.3
+     },
+     "escanos": {
+      "PP": [
+       42,
+       42
+      ],
+      "PSOE": [
+       29,
+       29
+      ],
+      "COMPROMÍS-SUMAR": [
+       17,
+       17
+      ],
+      "VOX": [
+       11,
+       11
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2023/10/comunitat-valenciana-encuesta-demoscopia-y-servicios-231009.html",
+     "fuente_original": "https://www.esdiario.com/valencia/970081107/encuesta-comunitat-valenciana-9-octubre-2023.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2023-12-30",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 40.8,
+      "PSOE": 27.2,
+      "COMPROMÍS-SUMAR": 15.8,
+      "VOX": 10.2
+     },
+     "escanos": {
+      "PP": [
+       45,
+       45
+      ],
+      "PSOE": [
+       29,
+       29
+      ],
+      "COMPROMÍS-SUMAR": [
+       15,
+       15
+      ],
+      "VOX": [
+       10,
+       10
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2023/12/comunitat-valenciana-encuesta-demoscopia-servicios-231230.html",
+     "fuente_original": "https://www.esdiario.com/valencia/749614931/barometro-invierno-2023-comunidad-valenciana.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-03-24",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 41.1,
+      "PSOE": 26.8,
+      "COMPROMÍS-SUMAR-PODEMOS": 16.2,
+      "VOX": 10.2
+     },
+     "escanos": {
+      "PP": [
+       46,
+       46
+      ],
+      "PSOE": [
+       28,
+       28
+      ],
+      "COMPROMÍS-SUMAR-PODEMOS": [
+       16,
+       16
+      ],
+      "VOX": [
+       9,
+       9
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/03/comunitat-valenciana-encuesta-demoscopia-y-servicios-240324.html",
+     "fuente_original": "https://www.esdiario.com/valencia/869085168/barometro-primavera-2024-comunidad-valenciana.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-07-15",
+     "encuestadora": "Data10",
+     "cliente": "OKDiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 40.7,
+      "PSOE": 30.5,
+      "COMPROMÍS": 11.4,
+      "VOX": 10.2,
+      "UP-EUPV": 3.4
+     },
+     "escanos": {
+      "PP": [
+       46,
+       46
+      ],
+      "PSOE": [
+       33,
+       33
+      ],
+      "COMPROMÍS": [
+       11,
+       11
+      ],
+      "VOX": [
+       9,
+       9
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/07/comunitat-valenciana-encuesta-data10-2406.html",
+     "fuente_original": "https://okdiario.com/espana/mazon-sube-costa-vox-pero-sigue-necesitando-abascal-mayoria-absoluta-13156432",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-07-27",
+     "encuestadora": "NC Report",
+     "cliente": "La Razón",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.8,
+      "PSOE": 29.3,
+      "COMPROMÍS-SUMAR": 13.2,
+      "VOX": 9.8,
+      "SALF": 3.1,
+      "PODEMOS": 2.5
+     },
+     "escanos": {
+      "PP": [
+       44,
+       45
+      ],
+      "PSOE": [
+       32,
+       32
+      ],
+      "COMPROMÍS-SUMAR": [
+       13,
+       13
+      ],
+      "VOX": [
+       9,
+       10
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/07/comunitat-valenciana-encuesta-nc-report-240727.html",
+     "fuente_original": "https://www.larazon.es/comunidad-valenciana/sigue-recuperando-votantes-pero-llega-mayoria-absoluta-comunitat-valenciana_2024072766a471bb8ec9200001967332.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-10-07",
+     "encuestadora": "SocioMétrica",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 40.1,
+      "PSOE": 29.3,
+      "COMPROMÍS": 11.8,
+      "VOX": 11.2,
+      "UP-EUPV": 3.1,
+      "CS": 0.5
+     },
+     "escanos": {
+      "PP": [
+       44,
+       44
+      ],
+      "PSOE": [
+       32,
+       32
+      ],
+      "COMPROMÍS": [
+       11,
+       11
+      ],
+      "VOX": [
+       12,
+       12
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/10/comunitat-valenciana-encuesta-sociometrica-241007.html",
+     "fuente_original": "https://www.lasprovincias.es/politica/pp-mazon-dispara-escanos-acusa-ruptura-vox-20241004174204-nt.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-10-08",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 42.2,
+      "PSOE": 28.8,
+      "COMPROMÍS": 11.7,
+      "VOX": 9.1,
+      "SALF": 3.3,
+      "UP-EUPV": 3.0
+     },
+     "escanos": {
+      "PP": [
+       47,
+       47
+      ],
+      "PSOE": [
+       32,
+       32
+      ],
+      "COMPROMÍS": [
+       12,
+       12
+      ],
+      "VOX": [
+       8,
+       8
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/10/comunitat-valenciana-encuesta-demoscopia-servicios-241008.html",
+     "fuente_original": "https://www.esdiario.com/comunidad-valenciana/241008/144382/barometro-comunidad-valenciana-octubre-2024.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-10-09",
+     "encuestadora": "Lápiz Estratégico Consulting",
+     "cliente": "Levante-EMV",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 41.7,
+      "PSOE": 31.3,
+      "COMPROMÍS": 10.6,
+      "VOX": 8.2,
+      "UP-EUPV": 3.0,
+      "SUMAR": 1.8
+     },
+     "escanos": {
+      "PP": [
+       46,
+       46
+      ],
+      "PSOE": [
+       34,
+       34
+      ],
+      "COMPROMÍS": [
+       11,
+       11
+      ],
+      "VOX": [
+       8,
+       8
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/10/comunitat-valenciana-encuesta-lapiz-estrategico-consulting--241009.html",
+     "fuente_original": "https://www.informacion.es/politica/2024/10/09/pp-acerca-mayoria-absoluta-suma-109092515.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-11-11",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 32.3,
+      "PSOE": 26.7,
+      "COMPROMÍS": 15.0,
+      "VOX": 13.1,
+      "SALF": 5.8,
+      "UP-EUPV": 4.1
+     },
+     "escanos": {
+      "PP": [
+       37,
+       37
+      ],
+      "PSOE": [
+       28,
+       28
+      ],
+      "COMPROMÍS": [
+       15,
+       15
+      ],
+      "VOX": [
+       14,
+       14
+      ],
+      "SALF": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/11/comunitat-valenciana-encuesta-demoscopia-y-servicios-241111.html",
+     "fuente_original": "https://www.esdiario.com/comunidad-valenciana/241111/146592/encuesta-post-dana-pp-cae-auge-extremos-permitiria-mazon-resistir.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-11-14",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 30.9,
+      "PSOE": 27.5,
+      "COMPROMÍS": 16.6,
+      "VOX": 16.4,
+      "UP-EUPV": 3.5,
+      "CS": 1.0
+     },
+     "escanos": {
+      "PP": [
+       33,
+       36
+      ],
+      "PSOE": [
+       30,
+       32
+      ],
+      "COMPROMÍS": [
+       16,
+       16
+      ],
+      "VOX": [
+       17,
+       18
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/11/comunitat-valenciana-encuesta-sym-consulting-241113.html",
+     "fuente_original": "https://www.elperiodicodeaqui.com/epda-noticias/el-pp-pierde-hasta-siete-diputados-en-les-corts-tras-la-gestion-de-la-dana-y-cede-terreno-a-vox-segun-una-encuesta/353773",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-11-28",
+     "encuestadora": "Social Data",
+     "cliente": "Publicaciones del Sur",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 25.9,
+      "PP": 25.8,
+      "COMPROMÍS": 19.0,
+      "VOX": 17.9,
+      "SALF": 3.8,
+      "UP-EUPV": 2.3
+     },
+     "escanos": {
+      "PSOE": [
+       27,
+       30
+      ],
+      "PP": [
+       28,
+       31
+      ],
+      "COMPROMÍS": [
+       20,
+       21
+      ],
+      "VOX": [
+       19,
+       22
+      ],
+      "SALF": [
+       0,
+       3
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/11/comunitat-valenciana-encuesta-social-data-241128.html",
+     "fuente_original": "https://d17umfmk0e27oh.cloudfront.net/articulos_archivos/articulos-1914.pdf",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-12-08",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 25.4,
+      "PSOE": 24.6,
+      "COMPROMÍS": 21.4,
+      "VOX": 17.2,
+      "UP-EUPV": 3.3,
+      "SALF": 3.1
+     },
+     "escanos": {
+      "PP": [
+       29,
+       31
+      ],
+      "PSOE": [
+       28,
+       30
+      ],
+      "COMPROMÍS": [
+       20,
+       22
+      ],
+      "VOX": [
+       18,
+       20
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/12/comunitat-valenciana-encuesta-sigmados-241208.html",
+     "fuente_original": "https://www.elmundo.es/espana/encuestas/2024/12/08/67546c62fc6c830d318b458d.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-12-09",
+     "encuestadora": "40dB.",
+     "cliente": "El País",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 30.2,
+      "PSOE": 29.3,
+      "VOX": 16.4,
+      "COMPROMÍS": 14.7,
+      "UP-EUPV": 3.6
+     },
+     "escanos": {},
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/12/comunitat-valenciana-encuesta-40db-241209.html",
+     "fuente_original": "https://ep00.epimg.net/infografias/encuestas40db/2024/12-dana/2024_12_barometro_voto_cvalenciana.pdf",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-03-19",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 35.4,
+      "PSOE": 26.7,
+      "VOX": 15.1,
+      "COMPROMÍS": 14.9,
+      "UP-EUPV": 2.9,
+      "CS": 1.2
+     },
+     "escanos": {
+      "PP": [
+       38,
+       40
+      ],
+      "PSOE": [
+       28,
+       31
+      ],
+      "VOX": [
+       15,
+       16
+      ],
+      "COMPROMÍS": [
+       15,
+       15
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/03/comunitat-valenciana-encuesta-sym-consulting-250319.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1902319686408085915",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-03-24",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 28.4,
+      "PSOE": 26.2,
+      "COMPROMÍS": 20.2,
+      "VOX": 15.2,
+      "UP-EUPV": 2.9,
+      "SALF": 2.3
+     },
+     "escanos": {
+      "PP": [
+       32,
+       34
+      ],
+      "PSOE": [
+       28,
+       30
+      ],
+      "COMPROMÍS": [
+       19,
+       21
+      ],
+      "VOX": [
+       15,
+       17
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/03/comunitat-valenciana-encuesta-sigmados-250323.html",
+     "fuente_original": "https://www.elmundo.es/espana/encuestas/2025/03/23/67e005dafc6c83952f8b458d.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-04-21",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 33.1,
+      "PSOE": 30.4,
+      "VOX": 14.1,
+      "COMPROMÍS": 13.3,
+      "UP-EUPV": 4.2,
+      "SALF": 2.7
+     },
+     "escanos": {
+      "PP": [
+       36,
+       37
+      ],
+      "PSOE": [
+       33,
+       34
+      ],
+      "VOX": [
+       15,
+       15
+      ],
+      "COMPROMÍS": [
+       14,
+       14
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/04/comunitat-valenciana-encuesta-demoscopia-y-servicios-250421.html",
+     "fuente_original": "https://www.esdiario.com/comunidad-valenciana/250421/157483/encuesta-comunidad-valenciana-abril-2025.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-06-01",
+     "encuestadora": "Lápiz Estratégico Consulting",
+     "cliente": "Levante-EMV",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 32.6,
+      "PP": 31.3,
+      "COMPROMÍS": 15.0,
+      "VOX": 13.9,
+      "UP-EUPV": 2.0
+     },
+     "escanos": {
+      "PSOE": [
+       35,
+       35
+      ],
+      "PP": [
+       33,
+       33
+      ],
+      "COMPROMÍS": [
+       16,
+       16
+      ],
+      "VOX": [
+       15,
+       15
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/comunitat-valenciana-encuesta-lapiz-estrategico-250601.html",
+     "fuente_original": "https://www.levante-emv.com/comunitat-valenciana/2025/06/01/gestion-dana-provoca-vuelco-electoral-118065320.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-06-12",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 36.1,
+      "PSOE": 26.4,
+      "VOX": 15.3,
+      "COMPROMÍS": 15.1,
+      "UP-EUPV": 2.3,
+      "CS": 1.1
+     },
+     "escanos": {
+      "PP": [
+       39,
+       40
+      ],
+      "PSOE": [
+       28,
+       30
+      ],
+      "VOX": [
+       15,
+       17
+      ],
+      "COMPROMÍS": [
+       14,
+       15
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/06/comunitat-valenciana-encuesta-sym-consulting-250612.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1933174161926701209",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-07-07",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 32.4,
+      "PSOE": 28.7,
+      "VOX": 15.2,
+      "COMPROMÍS": 13.6,
+      "UP-EUPV": 4.5,
+      "SALF": 3.2
+     },
+     "escanos": {
+      "PP": [
+       36,
+       36
+      ],
+      "PSOE": [
+       32,
+       32
+      ],
+      "VOX": [
+       17,
+       17
+      ],
+      "COMPROMÍS": [
+       14,
+       14
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/07/comunitat-valenciana-encuesta-demoscopia-y-servicios-250707.html",
+     "fuente_original": "https://www.esdiario.com/comunidad-valenciana/250707/162646/encuesta-comunidad-valenciana-julio-2025.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-10-08",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 30.5,
+      "PSOE": 27.2,
+      "VOX": 17.4,
+      "COMPROMÍS": 15.0,
+      "UP-EUPV": 4.5,
+      "SALF": 2.8
+     },
+     "escanos": {
+      "PP": [
+       34,
+       34
+      ],
+      "PSOE": [
+       31,
+       31
+      ],
+      "VOX": [
+       18,
+       18
+      ],
+      "COMPROMÍS": [
+       16,
+       16
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/10/comunitat-valenciana-encuesta-demoscopia-y-servicios-251008.html",
+     "fuente_original": "https://www.esdiario.com/comunidad-valenciana/251008/169155/encuesta-comunidad-valenciana-octubre-2025.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-10-09",
+     "encuestadora": "Lápiz Estratégico Consulting",
+     "cliente": "Levante-EMV",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 31.7,
+      "PSOE": 30.7,
+      "VOX": 16.5,
+      "COMPROMÍS": 15.4,
+      "UP-EUPV": 2.9
+     },
+     "escanos": {
+      "PP": [
+       34,
+       34
+      ],
+      "PSOE": [
+       32,
+       32
+      ],
+      "VOX": [
+       17,
+       17
+      ],
+      "COMPROMÍS": [
+       16,
+       16
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/10/comunitat-valenciana-encuesta-lapiz-estrategico-251009.html",
+     "fuente_original": "https://www.levante-emv.com/comunitat-valenciana/2025/10/09/derecha-resiste-ano-despues-dana-122408559.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-10-28",
+     "encuestadora": "GAD3",
+     "cliente": "ABC",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 29.0,
+      "PSOE": 25.2,
+      "VOX": 19.4,
+      "COMPROMÍS": 18.9,
+      "UP-EUPV": 3.4,
+      "PACMA": 0.9
+     },
+     "escanos": {
+      "PP": [
+       33,
+       33
+      ],
+      "PSOE": [
+       27,
+       27
+      ],
+      "VOX": [
+       20,
+       20
+      ],
+      "COMPROMÍS": [
+       19,
+       19
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/10/comunitat-valenciana-encuesta-gad3-251028.html",
+     "fuente_original": "https://www.gad3.com/barometro-abc-y-las-provincias-estimacion-de-voto-autonomico-en-la-comunidad-valenciana/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-02-02",
+     "encuestadora": "GfK",
+     "cliente": "Compromís",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "VOX": 24.4,
+      "COMPROMÍS": 23.7,
+      "PP": 23.3,
+      "PSOE": 21.7,
+      "PODEMOS": 1.0,
+      "SALF": 0.9,
+      "EUPV": 0.4
+     },
+     "escanos": {
+      "VOX": [
+       25,
+       26
+      ],
+      "COMPROMÍS": [
+       25,
+       26
+      ],
+      "PP": [
+       24,
+       25
+      ],
+      "PSOE": [
+       24,
+       25
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/02/comunitat-valenciana-encuesta-gfk-260202.html",
+     "fuente_original": "https://castellonplaza.com/castellonplaza/comunitat/un-sondeo-encargado-por-compromis-senala-un-empate-tecnico-entre-bloques-con-vox-como-fuerza-mas-votada-en-la-comunitat",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-02-23",
+     "encuestadora": "NC Report",
+     "cliente": "Francisco Camps (PP)",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 30.7,
+      "PSOE": 23.9,
+      "VOX": 18.9,
+      "COMPROMÍS": 18.4,
+      "UP-EUPV": 3.3,
+      "SALF": 1.3
+     },
+     "escanos": {
+      "PP": [
+       31,
+       31
+      ],
+      "PSOE": [
+       27,
+       27
+      ],
+      "VOX": [
+       21,
+       21
+      ],
+      "COMPROMÍS": [
+       20,
+       20
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/02/comunitat-valenciana-encuesta-nc-report-260223.html",
+     "fuente_original": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-02-23/sondeo-camps-mayoria-derechas-generalitat_4308210/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-07",
+     "encuestadora": "NC Report",
+     "cliente": "Francisco Camps (PP)",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 31.4,
+      "PSOE": 23.2,
+      "COMPROMÍS": 18.8,
+      "VOX": 17.8,
+      "UP-EUPV": 3.1,
+      "SALF": 1.4
+     },
+     "escanos": {
+      "PP": [
+       32,
+       32
+      ],
+      "PSOE": [
+       26,
+       26
+      ],
+      "COMPROMÍS": [
+       21,
+       21
+      ],
+      "VOX": [
+       20,
+       20
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/05/comunitat-valenciana-encuesta-nc-report-260507.html",
+     "fuente_original": "https://www.eldebate.com/espana/comunidad-valenciana/20260507/encuesta-difundida-camps-da-pp-vox-mayoria-absoluta-comunidad-valenciana-hunde-psoe-morant_415180.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-06-01",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "18–28/05/2026",
+     "muestra": "1.602 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 31.9,
+      "PSOE": 23.1,
+      "COMPROMÍS": 21.0,
+      "VOX": 15.2,
+      "UP-EUPV": 1.2
+     },
+     "escanos": {
+      "PP": [
+       35,
+       36
+      ],
+      "PSOE": [
+       25,
+       27
+      ],
+      "COMPROMÍS": [
+       20,
+       22
+      ],
+      "VOX": [
+       15,
+       17
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.7,
+      "PSOE": 28.7,
+      "COMPROMÍS": 14.5,
+      "VOX": 12.6,
+      "UP-EUPV": 3.6,
+      "SALF": 0.0,
+      "Participación": 67.0
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 15.0,
+      "PSOE": 31.0,
+      "PP": 40.0,
+      "VOX": 13.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "COMPROMÍS": "#FF6720",
+      "VOX": "#5AC035",
+      "UP-EUPV": "#583261",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/06/comunitat-valenciana-encuesta-sigmados-260601.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-el-mundo-a-un-ano-de-las-autonomicas-estimacion-de-voto-comunidad-valenciana/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-07-08",
+     "encuestadora": "NC Report",
+     "cliente": "Francisco Camps (PP)",
+     "campo": "01–07/07/2026",
+     "muestra": "2.600 entrevistas",
+     "interna": true,
+     "voto": {
+      "PP": 31.5,
+      "PSOE": 23.1,
+      "COMPROMÍS": 18.7,
+      "VOX": 17.9,
+      "UP-EUPV": 3.2,
+      "SALF": 1.5
+     },
+     "escanos": {
+      "PP": [
+       33,
+       33
+      ],
+      "PSOE": [
+       27,
+       27
+      ],
+      "COMPROMÍS": [
+       20,
+       20
+      ],
+      "VOX": [
+       19,
+       19
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.7,
+      "PSOE": 28.7,
+      "COMPROMÍS": 14.5,
+      "VOX": 12.6,
+      "UP-EUPV": 3.6,
+      "SALF": 0.0,
+      "Participación": 67.0
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 15.0,
+      "PSOE": 31.0,
+      "PP": 40.0,
+      "VOX": 13.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "COMPROMÍS": "#FF6720",
+      "VOX": "#5AC035",
+      "UP-EUPV": "#583261",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/07/comunitat-valenciana-encuesta-nc-report-260708.html",
+     "fuente_original": "https://www.eldebate.com/espana/comunidad-valenciana/20260708/pp-33-escanos-vox-19-mantienen-mayoria-absoluta-ultima-encuesta-electoral-comunidad-valenciana-psoe-morant-caida-libre_437304.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-09-17",
+     "encuestadora": "Celeste-Tel",
+     "cliente": "PSOE",
+     "campo": "03-10/09/2026",
+     "muestra": "1.200 entrevistas",
+     "interna": true,
+     "voto": {
+      "PP": 29.7,
+      "PSOE": 27.5,
+      "VOX": 17.5,
+      "COMPROMÍS": 17.1,
+      "UP-EUPV": 3.5
+     },
+     "escanos": {
+      "PP": [
+       31,
+       34
+      ],
+      "PSOE": [
+       29,
+       32
+      ],
+      "VOX": [
+       17,
+       19
+      ],
+      "COMPROMÍS": [
+       16,
+       19
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.7,
+      "PSOE": 28.7,
+      "VOX": 12.6,
+      "COMPROMÍS": 14.5,
+      "UP-EUPV": 3.6,
+      "SALF": 0.0,
+      "Participación": 67.0
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 15.0,
+      "PSOE": 31.0,
+      "PP": 40.0,
+      "VOX": 13.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "UP-EUPV": "#583261",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/09/comunitat-valenciana-encuesta-celeste-tel-260917.html",
+     "fuente_original": "https://www.eldiario.es/comunitat-valenciana/politica/encuesta-pspv-rebaja-expectativas-compromis-vaticina-empate-tecnico-bloques-hay-partido_1_13517791.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-10-08",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "05-07/10/2026",
+     "muestra": "1.200 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 33.5,
+      "PSOE": 24.7,
+      "COMPROMÍS": 18.5,
+      "VOX": 16.6,
+      "UP-EUPV": 2.5,
+      "SALF": 1.4
+     },
+     "escanos": {
+      "PP": [
+       36,
+       38
+      ],
+      "PSOE": [
+       27,
+       27
+      ],
+      "COMPROMÍS": [
+       18,
+       19
+      ],
+      "VOX": [
+       16,
+       17
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.7,
+      "PSOE": 28.7,
+      "COMPROMÍS": 14.5,
+      "VOX": 12.6,
+      "UP-EUPV": 3.6,
+      "SALF": 0.0,
+      "Participación": 67.0
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 15.0,
+      "PSOE": 31.0,
+      "PP": 40.0,
+      "VOX": 13.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "COMPROMÍS": "#FF6720",
+      "VOX": "#5AC035",
+      "UP-EUPV": "#583261",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/10/comunitat-valenciana-encuesta-demoscopia-servicios-261008.html",
+     "fuente_original": "https://www.esdiario.com/comunidad-valenciana/261007/199728/encuesta-comunitat-valenciana-9-octubre-2026.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-10-08",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "01-06/10/2026",
+     "muestra": "1.450 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 32.0,
+      "PSOE": 22.3,
+      "COMPROMÍS": 21.8,
+      "VOX": 17.5,
+      "UP-EUPV": 1.2
+     },
+     "escanos": {
+      "PP": [
+       33,
+       36
+      ],
+      "PSOE": [
+       23,
+       25
+      ],
+      "COMPROMÍS": [
+       21,
+       23
+      ],
+      "VOX": [
+       16,
+       18
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.7,
+      "PSOE": 28.7,
+      "COMPROMÍS": 14.5,
+      "VOX": 12.6,
+      "UP-EUPV": 3.6,
+      "SALF": 0.0,
+      "Participación": 67.0
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 15.0,
+      "PSOE": 31.0,
+      "PP": 40.0,
+      "VOX": 13.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "COMPROMÍS": "#FF6720",
+      "VOX": "#5AC035",
+      "UP-EUPV": "#583261",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/10/comunitat-valenciana-encuesta-sigmados-261008.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-especial-estimacion-de-voto-para-las-cortes-valencianas-por-el-dia-de-valencia/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-10-08",
+     "encuestadora": "SocioMétrica",
+     "cliente": "El Español",
+     "campo": "01-07/10/2026",
+     "muestra": "1.100 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 34.2,
+      "PSOE": 23.8,
+      "VOX": 17.0,
+      "COMPROMÍS": 16.2,
+      "UP-EUPV": 2.8,
+      "SALF": 1.2
+     },
+     "escanos": {
+      "PP": [
+       38,
+       38
+      ],
+      "PSOE": [
+       27,
+       27
+      ],
+      "COMPROMÍS": [
+       17,
+       17
+      ],
+      "VOX": [
+       17,
+       17
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.7,
+      "PSOE": 28.7,
+      "VOX": 12.6,
+      "COMPROMÍS": 14.5,
+      "UP-EUPV": 3.6,
+      "SALF": 0.0,
+      "Participación": 67.0
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 15.0,
+      "PSOE": 31.0,
+      "PP": 40.0,
+      "VOX": 13.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "UP-EUPV": "#583261",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/10/comunitat-valenciana-encuesta-sociometrica-261008.html",
+     "fuente_original": "https://www.elespanol.com/valencia/comunitat/20261008/perez-llorca-revitaliza-pp-valenciano-dana-ganaria-escanos-gobernaria-junto-vox-voto/1003744410543_0.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023",
+     "corregida": true
+    },
+    {
+     "publicado": "2026-10-09",
+     "encuestadora": "Lápiz Estratégico Consulting",
+     "cliente": "",
+     "campo": "24-30/09/2026",
+     "muestra": "900 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 39.3,
+      "PSOE": 32.6,
+      "VOX": 12.8,
+      "COMPROMÍS": 10.8,
+      "UP-EUPV": 3.5
+     },
+     "escanos": {
+      "PP": [
+       41,
+       41
+      ],
+      "PSOE": [
+       34,
+       34
+      ],
+      "VOX": [
+       13,
+       13
+      ],
+      "COMPROMÍS": [
+       11,
+       11
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.7,
+      "PSOE": 28.7,
+      "VOX": 12.6,
+      "COMPROMÍS": 14.5,
+      "UP-EUPV": 3.6,
+      "SALF": 0.0,
+      "Participación": 67.0
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 15.0,
+      "PSOE": 31.0,
+      "PP": 40.0,
+      "VOX": 13.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "UP-EUPV": "#583261",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/10/comunitat-valenciana-encuesta-lapiz-estrategico-261009.html",
+     "fuente_original": "https://www.levante-emv.com/comunitat-valenciana/2026/10/09/pp-recupera-salida-mazon-mantendria-135138555.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-11-21",
+     "encuestadora": "SyM Consulting",
+     "cliente": "El Periódico de Aquí",
+     "campo": "06-16/10/2026",
+     "muestra": "2.298 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 36.6,
+      "PSOE": 25.1,
+      "VOX": 19.6,
+      "COMPROMÍS": 15.2,
+      "UP-EUPV": 3.6
+     },
+     "escanos": {
+      "PP": [
+       38,
+       41
+      ],
+      "PSOE": [
+       26,
+       27
+      ],
+      "VOX": [
+       18,
+       19
+      ],
+      "COMPROMÍS": [
+       14,
+       15
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.7,
+      "PSOE": 28.7,
+      "VOX": 12.6,
+      "COMPROMÍS": 14.5
+     },
+     "ref_escanos": {
+      "VOX": 4.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720"
+     },
+     "url": "https://www.electografica.com/2026/11/comunitat-valenciana-encuesta-sym-consulting-261121.html",
+     "fuente_original": "https://www.elperiodicodeaqui.com/politica/encuesta-elecciones-autonomicas-comunitat-valenciana_100124392_102.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023",
+     "corregida": true
+    }
+   ]
+  },
+  "comunidad-de-madrid": {
+   "etiqueta": "A_Mad",
+   "nombre": "Comunidad de Madrid",
+   "escanos": 135,
+   "mayoria": 68,
+   "encuestas": [
+    {
+     "publicado": "2024-03-31",
+     "encuestadora": "Data10 - Demoscopia y Servicios",
+     "cliente": "OKDiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 47.3,
+      "MM-VQ": 21.2,
+      "PSOE": 17.6,
+      "VOX": 8.2,
+      "PODEMOS": 2.9,
+      "CS": 0.8
+     },
+     "escanos": {
+      "PP": [
+       69,
+       69
+      ],
+      "MM-VQ": [
+       30,
+       30
+      ],
+      "PSOE": [
+       25,
+       25
+      ],
+      "VOX": [
+       11,
+       11
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/03/comunidad-de-madrid-encuesta-data10-240331.html",
+     "fuente_original": "https://okdiario.com/espana/sanchez-pierde-2-diputados-madrid-acoso-fiscal-pareja-ayuso-que-mantiene-mayoria-12603817",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-04-03",
+     "encuestadora": "GAD3",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 51.0,
+      "MM-VQ": 18.7,
+      "PSOE": 17.6,
+      "VOX": 6.6,
+      "PODEMOS": 2.7
+     },
+     "escanos": {
+      "PP": [
+       74,
+       74
+      ],
+      "MM-VQ": [
+       27,
+       27
+      ],
+      "PSOE": [
+       25,
+       25
+      ],
+      "VOX": [
+       9,
+       9
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/04/comunidad-de-madrid-encuesta-gad3-240403.html",
+     "fuente_original": "https://www.gad3.com/encuesta-comunidad-de-madrid-elecciones-autonomicas/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-10-22",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 44.1,
+      "MM-VQ": 22.2,
+      "PSOE": 17.0,
+      "VOX": 8.7,
+      "PODEMOS-IU-AV": 5.0,
+      "CS": 0.6
+     },
+     "escanos": {
+      "PP": [
+       65,
+       65
+      ],
+      "MM-VQ": [
+       32,
+       33
+      ],
+      "PSOE": [
+       25,
+       25
+      ],
+      "VOX": [
+       12,
+       13
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/10/comunidad-de-madrid-encuesta-sym-consulting-241022.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1848678684590231971",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-02",
+     "encuestadora": "GAD3",
+     "cliente": "ABC",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 47.0,
+      "PSOE": 22.4,
+      "MM-VQ": 12.7,
+      "VOX": 9.4,
+      "PODEMOS-IU-AV": 4.8
+     },
+     "escanos": {
+      "PP": [
+       70,
+       70
+      ],
+      "PSOE": [
+       33,
+       33
+      ],
+      "MM-VQ": [
+       18,
+       18
+      ],
+      "VOX": [
+       14,
+       14
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/comunidad-de-madrid-encuesta-gad3-250502.html",
+     "fuente_original": "https://www.gad3.com/barometro-abc%e2%8e%b9-municipio-y-comunidad-de-madrid/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-02",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 49.4,
+      "PSOE": 20.4,
+      "MM-VQ": 14.8,
+      "VOX": 8.5,
+      "PODEMOS-IU-AV": 3.3
+     },
+     "escanos": {
+      "PP": [
+       72,
+       73
+      ],
+      "PSOE": [
+       29,
+       30
+      ],
+      "MM-VQ": [
+       20,
+       21
+      ],
+      "VOX": [
+       12,
+       12
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/comunidad-de-madrid-encuesta-sigmados-250502.html",
+     "fuente_original": "https://www.sigmados.com/ayuso-amplia-su-mayoria-absoluta-y-el-psoe-supera-a-mas-madrid-segun-el-ultimo-barometro-de-sigma-dos-para-el-mundo/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-02",
+     "encuestadora": "SocioMétrica",
+     "cliente": "El Español",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 49.3,
+      "PSOE": 21.7,
+      "MM-VQ": 12.6,
+      "VOX": 9.3,
+      "PODEMOS-IU-AV": 3.6,
+      "CS": 0.4
+     },
+     "escanos": {
+      "PP": [
+       72,
+       72
+      ],
+      "PSOE": [
+       32,
+       32
+      ],
+      "MM-VQ": [
+       18,
+       18
+      ],
+      "VOX": [
+       13,
+       13
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/comunidad-de-madrid-encuesta-sociometrica-250502.html",
+     "fuente_original": "https://www.elespanol.com/espana/politica/20250502/ayuso-ampliaria-mayoria-absoluta-escanos-irrupcion-oscar-lopez-solo-lograria-hundir-monica-garcia/1003743739061_0.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-06",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 52.7,
+      "PSOE": 16.0,
+      "MM-VQ": 15.7,
+      "VOX": 9.6,
+      "PODEMOS-IU-AV": 3.4,
+      "CS": 0.4
+     },
+     "escanos": {
+      "PP": [
+       76,
+       76
+      ],
+      "PSOE": [
+       23,
+       23
+      ],
+      "MM-VQ": [
+       22,
+       23
+      ],
+      "VOX": [
+       13,
+       14
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/comunidad-de-madrid-encuesta-sym-consulting-250506.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1919699077677105562",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-01",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 46.7,
+      "PSOE": 20.2,
+      "MM-VQ": 16.9,
+      "VOX": 9.5,
+      "PODEMOS-IU-AV": 4.2
+     },
+     "escanos": {
+      "PP": [
+       68,
+       69
+      ],
+      "PSOE": [
+       29,
+       29
+      ],
+      "MM-VQ": [
+       24,
+       25
+      ],
+      "VOX": [
+       13,
+       14
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/05/comunidad-de-madrid-encuesta-sigmados-260501.html",
+     "fuente_original": "https://www.sigmados.com/encuesta-el-mundo-sondeo-a-la-asamblea-de-madrid/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-22",
+     "encuestadora": "GAD3",
+     "cliente": "PP",
+     "campo": "07–14/05/2026",
+     "muestra": "1.004 entrevistas",
+     "interna": true,
+     "voto": {
+      "PP": 48.7,
+      "PSOE": 19.6,
+      "MM-VQ": 16.2,
+      "VOX": 8.7,
+      "PODEMOS-IU-AV": 3.3
+     },
+     "escanos": {
+      "PP": [
+       72,
+       72
+      ],
+      "PSOE": [
+       28,
+       28
+      ],
+      "MM-VQ": [
+       23,
+       23
+      ],
+      "VOX": [
+       12,
+       12
+      ]
+     },
+     "ref_voto": {
+      "PP": 47.3,
+      "PSOE": 18.2,
+      "MM-VQ": 18.4,
+      "VOX": 7.3,
+      "PODEMOS-IU-AV": 4.8,
+      "Participación": 65.5
+     },
+     "ref_escanos": {
+      "MM-VQ": 27.0,
+      "PSOE": 27.0,
+      "PP": 70.0,
+      "VOX": 11.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "MM-VQ": "#5FAD71",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/05/comunidad-de-madrid-encuesta-gad3-260522.html",
+     "fuente_original": "https://www.gad3.com/estimacion-de-elecciones-autonomicas-comunidad-de-madrid/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-06-14",
+     "encuestadora": "Data10",
+     "cliente": "OKDiario",
+     "campo": "11–12/06/2026",
+     "muestra": "1.500 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 50.3,
+      "PSOE": 18.4,
+      "MM-VQ": 16.2,
+      "VOX": 9.2,
+      "PODEMOS-IU-AV": 2.6
+     },
+     "escanos": {
+      "PP": [
+       73,
+       73
+      ],
+      "PSOE": [
+       26,
+       26
+      ],
+      "MM-VQ": [
+       23,
+       23
+      ],
+      "VOX": [
+       13,
+       13
+      ]
+     },
+     "ref_voto": {
+      "PP": 47.3,
+      "PSOE": 18.2,
+      "MM-VQ": 18.4,
+      "VOX": 7.3,
+      "PODEMOS-IU-AV": 4.8,
+      "Participación": 65.5
+     },
+     "ref_escanos": {
+      "MM-VQ": 27.0,
+      "PSOE": 27.0,
+      "PP": 70.0,
+      "VOX": 11.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "MM-VQ": "#5FAD71",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/06/comunidad-de-madrid-encuesta-data10-260614.html",
+     "fuente_original": "https://okdiario.com/madrid/ayuso-imbatible-amplia-mayoria-absoluta-saca-47-escanos-oscar-lopez-18490143",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    }
+   ]
+  },
+  "region-de-murcia": {
+   "etiqueta": "A_Mur",
+   "nombre": "Región de Murcia",
+   "escanos": 45,
+   "mayoria": 23,
+   "encuestas": [
+    {
+     "publicado": "2023-07-17",
+     "encuestadora": "Cemop",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PODEMOS-IU-AV": 5.7,
+      "PSOE": 25.3,
+      "PP": 44.3,
+      "VOX": 17.5
+     },
+     "escanos": {
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ],
+      "PSOE": [
+       12,
+       13
+      ],
+      "PP": [
+       22,
+       22
+      ],
+      "VOX": [
+       8,
+       9
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2023/07/region-de-murcia-encuesta-cemop-230717.html",
+     "fuente_original": "https://www.cemopmurcia.es/wp-content/uploads/2023/07/Informe-Preelectoral-Generales-2023-DEF.pdf",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-01-18",
+     "encuestadora": "Cemop",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 41.8,
+      "PSOE": 24.8,
+      "VOX": 20.4,
+      "PODEMOS-IU-AV": 5.1
+     },
+     "escanos": {
+      "PP": [
+       21,
+       21
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "VOX": [
+       10,
+       10
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/01/region-de-murcia-encuesta-cemop-240118.html",
+     "fuente_original": "https://www.cemopmurcia.es/wp-content/uploads/2024/01/BAROMETRO-INVIERNO-2023-24-WEB.pdf",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-04-18",
+     "encuestadora": "Cemop",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 47.7,
+      "PSOE": 24.3,
+      "VOX": 16.7,
+      "PODEMOS-IU-AV": 5.4
+     },
+     "escanos": {
+      "PP": [
+       23,
+       23
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "VOX": [
+       8,
+       8
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/04/region-de-murcia-encuesta-cemop-240418.html",
+     "fuente_original": "https://www.cemopmurcia.es/wp-content/uploads/2024/04/BAROMETRO-PRIMAVERA-2024.pdf",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-06-20",
+     "encuestadora": "Cemop",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 46.1,
+      "PSOE": 26.9,
+      "VOX": 17.9,
+      "PODEMOS-IU-AV": 4.7
+     },
+     "escanos": {
+      "PP": [
+       22,
+       22
+      ],
+      "PSOE": [
+       13,
+       13
+      ],
+      "VOX": [
+       8,
+       8
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/06/region-de-murcia-encuesta-cemop-240620.html",
+     "fuente_original": "https://www.cemopmurcia.es/wp-content/uploads/2024/06/INFORME-BAROMETRO-VERANO-2024.pdf",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-07-17",
+     "encuestadora": "Data10",
+     "cliente": "OKDiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 46.6,
+      "PSOE": 27.7,
+      "VOX": 14.2,
+      "PODEMOS-IU-AV": 3.4
+     },
+     "escanos": {
+      "PP": [
+       23,
+       23
+      ],
+      "PSOE": [
+       14,
+       14
+      ],
+      "VOX": [
+       7,
+       7
+      ],
+      "PODEMOS-IU-AV": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/07/region-de-murcia-encuesta-data10-240716.html",
+     "fuente_original": "https://okdiario.com/espana/ruptura-vox-catapulta-pp-mayoria-absoluta-region-murcia-13172737",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-07-22",
+     "encuestadora": "NC Report",
+     "cliente": "La Razón",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 47.0,
+      "PSOE": 23.8,
+      "VOX": 15.9,
+      "SUMAR": 3.1
+     },
+     "escanos": {
+      "PP": [
+       24,
+       24
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "VOX": [
+       8,
+       8
+      ],
+      "SUMAR": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/07/region-de-murcia-encuesta-nc-report-240722.html",
+     "fuente_original": "https://www.larazon.es/espana/lograria-mayoria-absoluta-hay-repeticion-electoral-murcia-ruptura-vox_20240722669db013a5486100011e00fc.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-09-23",
+     "encuestadora": "SigmaDos",
+     "cliente": "La 7",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 46.8,
+      "PSOE": 26.6,
+      "VOX": 16.3,
+      "PODEMOS-IU-AV": 4.3,
+      "SALF": 3.1
+     },
+     "escanos": {
+      "PP": [
+       22,
+       23
+      ],
+      "PSOE": [
+       12,
+       13
+      ],
+      "VOX": [
+       7,
+       8
+      ],
+      "PODEMOS-IU-AV": [
+       1,
+       2
+      ],
+      "SALF": [
+       0,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/09/region-de-murcia-encuesta-sigmados-240923.html",
+     "fuente_original": "https://www.la7tv.es/articulo/politica/pp-dispara-acerca-mas-mayoria-absoluta/20240923080000045212.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-10-21",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 45.4,
+      "PSOE": 25.8,
+      "VOX": 19.5,
+      "PODEMOS-IU-AV": 4.0,
+      "MCR": 2.6,
+      "CS": 0.5
+     },
+     "escanos": {
+      "PP": [
+       22,
+       22
+      ],
+      "PSOE": [
+       12,
+       13
+      ],
+      "VOX": [
+       9,
+       9
+      ],
+      "PODEMOS-IU-AV": [
+       1,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/10/region-de-murcia-encuesta-sym-consulting-241021.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1848309587750871042",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-10-24",
+     "encuestadora": "Cemop",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 44.1,
+      "PSOE": 24.9,
+      "VOX": 18.8,
+      "PODEMOS-IU-AV": 5.1
+     },
+     "escanos": {
+      "PP": [
+       22,
+       22
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "VOX": [
+       9,
+       9
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/10/region-de-murcia-encuesta-cemop-241024.html",
+     "fuente_original": "https://www.cemopmurcia.es/wp-content/uploads/2024/10/BAROMETRO-OTONO-24-WEB.pdf",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-12-04",
+     "encuestadora": "Obede Ucam",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 46.3,
+      "PSOE": 23.3,
+      "VOX": 19.6
+     },
+     "escanos": {
+      "PP": [
+       23,
+       23
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "VOX": [
+       10,
+       10
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/12/region-de-murcia-encuesta-obede-ucam-241204.html",
+     "fuente_original": "https://drive.google.com/file/d/1nUh7Oq0xTwgD7M-QTnIt6CgoTt17jgiU/view?usp=sharing",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-01-20",
+     "encuestadora": "Cemop",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 46.6,
+      "PSOE": 23.9,
+      "VOX": 20.7,
+      "PODEMOS-IU-AV": 3.1
+     },
+     "escanos": {
+      "PP": [
+       23,
+       23
+      ],
+      "PSOE": [
+       11,
+       11
+      ],
+      "VOX": [
+       10,
+       10
+      ],
+      "PODEMOS-IU-AV": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/01/region-de-murcia-encuesta-cemop-250120.html",
+     "fuente_original": "https://www.cemopmurcia.es/wp-content/uploads/2025/01/BAROMETRO-INV.-24-25-WEB.pdf",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-02",
+     "encuestadora": "Cemop",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 42.8,
+      "PSOE": 24.5,
+      "VOX": 22.4,
+      "PODEMOS-IU-AV": 4.1
+     },
+     "escanos": {
+      "PP": [
+       21,
+       21
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "VOX": [
+       10,
+       10
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/region-de-murcia-encuesta-cemop-250502.html",
+     "fuente_original": "https://www.cemopmurcia.es/estudios/barometro-region-de-murcia-primavera-2025/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-05",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 41.0,
+      "PSOE": 26.4,
+      "VOX": 23.4,
+      "PODEMOS-IU-AV": 4.3,
+      "MCR": 1.6,
+      "CS": 0.3
+     },
+     "escanos": {
+      "PP": [
+       19,
+       20
+      ],
+      "PSOE": [
+       12,
+       13
+      ],
+      "VOX": [
+       11,
+       11
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/region-de-murcia-encuesta-sym-consulting-250505.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1919421227266974122",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-06-08",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 43.8,
+      "PSOE": 26.5,
+      "VOX": 17.5,
+      "PODEMOS-IU-AV": 4.5
+     },
+     "escanos": {
+      "PP": [
+       21,
+       22
+      ],
+      "PSOE": [
+       13,
+       14
+      ],
+      "VOX": [
+       8,
+       9
+      ],
+      "PODEMOS-IU-AV": [
+       1,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/06/region-de-murcia-encuesta-sigmados-250608.html",
+     "fuente_original": "https://www.sigmados.com/el-pp-rozaria-la-mayoria-absoluta-en-la-region-de-murcia-y-consolidaria-su-ventaja/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-10-01",
+     "encuestadora": "Cemop",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 36.1,
+      "VOX": 27.9,
+      "PSOE": 25.8,
+      "PODEMOS-IU-AV": 5.6
+     },
+     "escanos": {
+      "PP": [
+       18,
+       18
+      ],
+      "VOX": [
+       13,
+       13
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/10/region-de-murcia-encuesta-cemop-251001.html",
+     "fuente_original": "https://www.cemopmurcia.es/estudios/barometro-region-de-murcia-verano-2025/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-12-16",
+     "encuestadora": "Obede Ucam",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 37.6,
+      "VOX": 27.2,
+      "PSOE": 23.3,
+      "SUMAR": 4.1
+     },
+     "escanos": {
+      "PP": [
+       19,
+       19
+      ],
+      "VOX": [
+       13,
+       13
+      ],
+      "PSOE": [
+       11,
+       11
+      ],
+      "SUMAR": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/12/region-de-murcia-encuesta-obede-ucam-251216.html",
+     "fuente_original": "https://www.ucam.edu/noticias/barometro-region-murcia-diciembre-2025",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-12-19",
+     "encuestadora": "Cemop",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 38.3,
+      "VOX": 25.3,
+      "PSOE": 23.9,
+      "PODEMOS-IU-AV": 5.5
+     },
+     "escanos": {
+      "PP": [
+       19,
+       19
+      ],
+      "VOX": [
+       12,
+       12
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/12/region-de-murcia-encuesta-cemop-251219.html",
+     "fuente_original": "https://www.cemopmurcia.es/estudios/barometro-region-de-murcia-otono-2025/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-03-02",
+     "encuestadora": "Cemop",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 37.7,
+      "VOX": 25.7,
+      "PSOE": 24.1,
+      "PODEMOS-IU-AV": 4.3
+     },
+     "escanos": {
+      "PP": [
+       19,
+       19
+      ],
+      "VOX": [
+       12,
+       12
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/03/region-de-murcia-encuesta-cemop-260302.html",
+     "fuente_original": "https://www.cemopmurcia.es/estudios/barometro-region-de-murcia-invierno-2025-2026/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-05",
+     "encuestadora": "Obede Ucam",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 43.8,
+      "PSOE": 24.5,
+      "VOX": 23.0,
+      "PODEMOS-IU-AV": 2.9
+     },
+     "escanos": {
+      "PP": [
+       21,
+       22
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "VOX": [
+       11,
+       11
+      ],
+      "PODEMOS-IU-AV": [
+       0,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/05/region-de-murcia-encuesta-obede-ucam-260505.html",
+     "fuente_original": "https://www.ucam.edu/noticias/barometro-region-murcia-mayo-2026",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-30",
+     "encuestadora": "SigmaDos",
+     "cliente": "La 7",
+     "campo": "18–21/05/2026",
+     "muestra": "1.000 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP 21/22\n🟥 PSOE 12/13\n🟩 VOX 9/10\n🟪 PODEMOS-IU-AV 2/3\n🟫 SALF": 2.7
+     },
+     "escanos": {
+      "PP": [
+       21,
+       22
+      ],
+      "PSOE": [
+       12,
+       13
+      ],
+      "VOX": [
+       9,
+       10
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       3
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {
+      "PODEMOS-IU-AV": 2.0,
+      "PSOE": 13.0,
+      "PP": 21.0,
+      "VOX": 9.0
+     },
+     "color": {},
+     "url": "https://www.electografica.com/2026/05/region-de-murcia-encuesta-sigmados-260530.html",
+     "fuente_original": "https://www.la7tv.es/articulo/politica/pp-acaricia-mayoria-absoluta-region-encuesta-sigma-dos-7/20260530092209069140.html",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-06-01",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "22–29/05/2026",
+     "muestra": "1.180 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 43.5,
+      "PSOE": 24.0,
+      "VOX": 18.8,
+      "PODEMOS-IU-AV": 6.1
+     },
+     "escanos": {
+      "PP": [
+       21,
+       22
+      ],
+      "PSOE": [
+       11,
+       12
+      ],
+      "VOX": [
+       9,
+       9
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 42.8,
+      "PSOE": 25.6,
+      "VOX": 17.7,
+      "PODEMOS-IU-AV": 4.7,
+      "Participación": 63.3
+     },
+     "ref_escanos": {
+      "PODEMOS-IU-AV": 2.0,
+      "PSOE": 13.0,
+      "PP": 21.0,
+      "VOX": 9.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/06/region-de-murcia-encuesta-sigmados-260601.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-el-mundo-a-un-ano-de-las-autonomicas-estimacion-de-voto-region-de-murcia/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-10-01",
+     "encuestadora": "CEMOP",
+     "cliente": "Asamblea Regional de Murcia",
+     "campo": "01-17/09/2026",
+     "muestra": "821 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 43.1,
+      "VOX": 25.4,
+      "PSOE": 17.7,
+      "PODEMOS-IU-AV": 5.3
+     },
+     "escanos": {
+      "PP": [
+       21,
+       22
+      ],
+      "VOX": [
+       12,
+       12
+      ],
+      "PSOE": [
+       9,
+       10
+      ],
+      "PODEMOS-IU-AV": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {
+      "PP": 42.8,
+      "VOX": 17.7,
+      "PSOE": 25.6,
+      "PODEMOS-IU-AV": 4.7,
+      "Participación": 63.3
+     },
+     "ref_escanos": {
+      "PODEMOS-IU-AV": 2.0,
+      "PSOE": 13.0,
+      "PP": 21.0,
+      "VOX": 9.0
+     },
+     "color": {
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "PSOE": "#E30613",
+      "PODEMOS-IU-AV": "#583261",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/10/region-de-murcia-encuesta-cemop-261001.html",
+     "fuente_original": "https://www.cemopmurcia.es/wp-content/uploads/2026/10/BAROMETRO-VERANO-2026-1.pdf",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    }
+   ]
+  },
+  "navarra": {
+   "etiqueta": "A_Nav",
+   "nombre": "Navarra",
+   "escanos": 50,
+   "mayoria": 26,
+   "encuestas": [
+    {
+     "publicado": "2024-05-29",
+     "encuestadora": "CIES",
+     "cliente": "UPN",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "UPN": 31.8,
+      "EH BILDU": 20.9,
+      "PSOE": 18.7,
+      "GBAI": 11.5,
+      "PP": 5.5,
+      "CONTIGO-ZUREKIN": 5.3,
+      "VOX": 5.1
+     },
+     "escanos": {
+      "UPN": [
+       17,
+       17
+      ],
+      "EH BILDU": [
+       11,
+       11
+      ],
+      "PSOE": [
+       10,
+       10
+      ],
+      "GBAI": [
+       6,
+       6
+      ],
+      "PP": [
+       2,
+       2
+      ],
+      "CONTIGO-ZUREKIN": [
+       2,
+       2
+      ],
+      "VOX": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/05/navarra-encuesta-cies-240529.html",
+     "fuente_original": "https://www.diariodenavarra.es/noticias/navarra/2024/05/29/cies-upn-subiria-17-escanos-bildu-daria-sorpasso-psn-el-parlamento-foral-610229-300.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-02-01",
+     "encuestadora": "SigmaDos",
+     "cliente": "Diario de Navarra",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "UPN": 29.1,
+      "PSOE": 23.8,
+      "EH BILDU": 19.8,
+      "GBAI": 8.1,
+      "PP": 7.3,
+      "CONTIGO-ZUREKIN": 5.6,
+      "VOX": 4.8
+     },
+     "escanos": {
+      "UPN": [
+       15,
+       16
+      ],
+      "PSOE": [
+       12,
+       13
+      ],
+      "EH BILDU": [
+       10,
+       11
+      ],
+      "GBAI": [
+       3,
+       4
+      ],
+      "PP": [
+       3,
+       4
+      ],
+      "CONTIGO-ZUREKIN": [
+       2,
+       3
+      ],
+      "VOX": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/02/navarra-encuesta-sigmados-250201.html",
+     "fuente_original": "https://www.sigmados.com/upn-se-mantiene-como-primera-fuerza-y-geroa-bai-pierde-apoyos-segun-la-ultima-encuesta-de-sigma-dos-para-diario-de-navarra/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-03",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "UPN": 28.6,
+      "PSOE": 24.2,
+      "EH BILDU": 20.3,
+      "PP": 7.5,
+      "GBAI": 7.0,
+      "CONTIGO-ZUREKIN": 5.5,
+      "VOX": 4.4
+     },
+     "escanos": {
+      "UPN": [
+       15,
+       15
+      ],
+      "PSOE": [
+       12,
+       13
+      ],
+      "EH BILDU": [
+       10,
+       11
+      ],
+      "PP": [
+       4,
+       4
+      ],
+      "GBAI": [
+       3,
+       4
+      ],
+      "CONTIGO-ZUREKIN": [
+       2,
+       3
+      ],
+      "VOX": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/navarra-encuesta-sigmados-250502.html",
+     "fuente_original": "https://www.sigmados.com/el-psn-mejora-su-intencion-de-voto-y-a-upn-se-le-complica-construir-una-mayoria/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-12-03",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "UPN": 27.5,
+      "EH BILDU": 20.5,
+      "PSOE": 17.5,
+      "GBAI": 10.2,
+      "PP": 7.6,
+      "VOX": 7.0,
+      "CONTIGO-ZUREKIN": 6.3
+     },
+     "escanos": {
+      "UPN": [
+       14,
+       15
+      ],
+      "EH BILDU": [
+       10,
+       11
+      ],
+      "PSOE": [
+       9,
+       10
+      ],
+      "GBAI": [
+       5,
+       5
+      ],
+      "PP": [
+       3,
+       4
+      ],
+      "VOX": [
+       3,
+       4
+      ],
+      "CONTIGO-ZUREKIN": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/12/navarra-encuesta-sigmados-251202.html",
+     "fuente_original": "https://www.elmundo.es/espana/2025/12/02/692f406be85ece6e0c8b4588.html",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-25",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "18–21/05/2026",
+     "muestra": "1.087 entrevistas",
+     "interna": false,
+     "voto": {
+      "UPN": 27.2,
+      "PSOE": 18.4,
+      "EH BILDU": 17.9,
+      "GBAI": 10.1,
+      "PP": 7.5,
+      "CONTIGO-ZUREKIN": 6.5,
+      "VOX": 6.1
+     },
+     "escanos": {
+      "UPN": [
+       15,
+       15
+      ],
+      "PSOE": [
+       10,
+       10
+      ],
+      "EH BILDU": [
+       10,
+       10
+      ],
+      "GBAI": [
+       5,
+       5
+      ],
+      "PP": [
+       4,
+       4
+      ],
+      "CONTIGO-ZUREKIN": [
+       3,
+       3
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "UPN": 28.0,
+      "PSOE": 20.7,
+      "EH BILDU": 17.1,
+      "GBAI": 13.2,
+      "PP": 7.3,
+      "CONTIGO-ZUREKIN": 6.1,
+      "VOX": 4.3,
+      "Participación": 64.4
+     },
+     "ref_escanos": {
+      "EH BILDU": 9.0,
+      "GBAI": 7.0,
+      "CONTIGO-ZUREKIN": 3.0,
+      "PSOE": 11.0,
+      "UPN": 15.0,
+      "PP": 3.0,
+      "VOX": 2.0
+     },
+     "color": {
+      "UPN": "#A30E12",
+      "PSOE": "#E30613",
+      "EH BILDU": "#08A3A6",
+      "GBAI": "#E5816F",
+      "PP": "#005497",
+      "CONTIGO-ZUREKIN": "#89588c",
+      "VOX": "#5AC035",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/05/navarra-encuesta-sigmados-260525.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-el-mundo-a-un-ano-de-las-autonomicas-estimacion-de-voto-navarra/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-05-28",
+     "encuestadora": "Gizaker",
+     "cliente": "EiTB",
+     "campo": "17/04–13/05/2026",
+     "muestra": "600 entrevistas",
+     "interna": false,
+     "voto": {
+      "UPN": 26.2,
+      "PSOE": 20.5,
+      "EH BILDU": 19.9,
+      "GBAI": 13.0,
+      "PP": 7.5,
+      "VOX": 6.7,
+      "CONTIGO-ZUREKIN": 5.6
+     },
+     "escanos": {
+      "UPN": [
+       14,
+       14
+      ],
+      "PSOE": [
+       10,
+       10
+      ],
+      "EH BILDU": [
+       10,
+       10
+      ],
+      "GBAI": [
+       6,
+       6
+      ],
+      "PP": [
+       4,
+       4
+      ],
+      "VOX": [
+       3,
+       3
+      ],
+      "CONTIGO-ZUREKIN": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "UPN": 28.0,
+      "PSOE": 20.7,
+      "EH BILDU": 17.1,
+      "GBAI": 13.2,
+      "PP": 7.3,
+      "VOX": 4.3,
+      "CONTIGO-ZUREKIN": 6.1,
+      "Participación": 64.4
+     },
+     "ref_escanos": {
+      "EH BILDU": 9.0,
+      "GBAI": 7.0,
+      "CONTIGO-ZUREKIN": 3.0,
+      "PSOE": 11.0,
+      "UPN": 15.0,
+      "PP": 3.0,
+      "VOX": 2.0
+     },
+     "color": {
+      "UPN": "#A30E12",
+      "PSOE": "#E30613",
+      "EH BILDU": "#08A3A6",
+      "GBAI": "#E5816F",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "CONTIGO-ZUREKIN": "#89588c",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/05/navarra-encuesta-gizaker-260528.html",
+     "fuente_original": "https://orain.eus/es/politica/2026/05/28/upn-se-impondria-en-navarra-lejos-la-mayoria-psn-eh-bildu-rivalizarian-la-segunda-plaza/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    }
+   ]
+  },
+  "la-rioja": {
+   "etiqueta": "A_Rio",
+   "nombre": "La Rioja",
+   "escanos": 33,
+   "mayoria": 17,
+   "encuestas": [
+    {
+     "publicado": "2025-06-09",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 46.8,
+      "PSOE": 32.6,
+      "VOX": 10.1,
+      "PODEMOS-IU": 5.8,
+      "PR+": 2.4
+     },
+     "escanos": {
+      "PP": [
+       17,
+       18
+      ],
+      "PSOE": [
+       11,
+       12
+      ],
+      "VOX": [
+       2,
+       3
+      ],
+      "PODEMOS-IU": [
+       1,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/06/la-rioja-encuesta-sigmados-250609.html",
+     "fuente_original": "https://www.sigmados.com/el-pp-revalidaria-la-mayoria-absoluta-en-la-rioja-y-ampliaria-su-ventaja-sobre-el-psoe/",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-06-08",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "28/05–04/06/2026",
+     "muestra": "1.007 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 46.0,
+      "PSOE": 26.9,
+      "VOX": 13.5,
+      "PODEMOS-IU": 6.8
+     },
+     "escanos": {
+      "PP": [
+       16,
+       17
+      ],
+      "PSOE": [
+       9,
+       10
+      ],
+      "VOX": [
+       4,
+       5
+      ],
+      "PODEMOS-IU": [
+       1,
+       2
+      ]
+     },
+     "ref_voto": {
+      "PP": 45.4,
+      "PSOE": 31.9,
+      "VOX": 7.6,
+      "PODEMOS-IU": 5.1,
+      "SALF": 0.0,
+      "Participación": 67.8
+     },
+     "ref_escanos": {
+      "PODEMOS-IU": 2.0,
+      "PSOE": 12.0,
+      "PP": 17.0,
+      "VOX": 2.0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS-IU": "#583261",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/06/la-rioja-encuesta-sigmados-260608.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-el-mundo-a-un-ano-de-las-autonomicas-estimacion-de-voto-la-rioja/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    }
+   ]
+  },
+  "ceuta": {
+   "etiqueta": "A_Ceu",
+   "nombre": "Ceuta",
+   "escanos": 25,
+   "mayoria": 13,
+   "encuestas": [
+    {
+     "publicado": "2024-05-29",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 30.4,
+      "VOX": 27.5,
+      "PSOE": 20.7,
+      "MDyC": 12.0,
+      "CY!": 6.0,
+      "CS": 0.5
+     },
+     "escanos": {
+      "PP": [
+       8,
+       8
+      ],
+      "VOX": [
+       7,
+       8
+      ],
+      "PSOE": [
+       5,
+       6
+      ],
+      "MDyC": [
+       3,
+       3
+      ],
+      "CY!": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/05/ceuta-encuesta-sym-consulting-240529.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1795780427585552455",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-09-16",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 31.8,
+      "VOX": 24.4,
+      "PSOE": 19.9,
+      "MDyC": 13.0,
+      "CY!": 6.5,
+      "CS": 0.3,
+      "PODEMOS": 0.2
+     },
+     "escanos": {
+      "PP": [
+       9,
+       9
+      ],
+      "VOX": [
+       6,
+       7
+      ],
+      "PSOE": [
+       5,
+       5
+      ],
+      "MDyC": [
+       3,
+       3
+      ],
+      "CY!": [
+       1,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/09/ceuta-encuesta-sym-consulting-240916.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1835600171457016195",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-02-12",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 32.1,
+      "VOX": 24.2,
+      "PSOE": 21.9,
+      "MDyC": 10.2,
+      "CY!": 7.3,
+      "CS": 0.5,
+      "PODEMOS": 0.2
+     },
+     "escanos": {
+      "PP": [
+       8,
+       9
+      ],
+      "VOX": [
+       6,
+       6
+      ],
+      "PSOE": [
+       6,
+       6
+      ],
+      "MDyC": [
+       2,
+       3
+      ],
+      "CY!": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/02/ceuta-encuesta-sym-consulting-250211.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1889265849279697104",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-11-20",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 36.2,
+      "VOX": 24.3,
+      "PSOE": 16.0,
+      "MDyC": 12.6,
+      "CY!": 6.8,
+      "CS": 0.2,
+      "PODEMOS": 0.2
+     },
+     "escanos": {
+      "PP": [
+       10,
+       10
+      ],
+      "VOX": [
+       6,
+       7
+      ],
+      "PSOE": [
+       4,
+       4
+      ],
+      "MDyC": [
+       3,
+       3
+      ],
+      "CY!": [
+       1,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/11/ceuta-encuesta-sym-consulting-251120.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1991453496940589110",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-09-01",
+     "encuestadora": "Sigma Dos",
+     "cliente": "El Mundo",
+     "campo": "26–31/08/2026",
+     "muestra": "590 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 50.5,
+      "VOX": 21.6,
+      "CY!": 12.2,
+      "MDyC": 8.9,
+      "PSOE": 5.6,
+      "SALF": 1.9
+     },
+     "escanos": {
+      "PP": [
+       13,
+       14
+      ],
+      "VOX": [
+       5,
+       6
+      ],
+      "CY!": [
+       3,
+       3
+      ],
+      "MDyC": [
+       2,
+       2
+      ],
+      "PSOE": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {
+      "PP": 34.3,
+      "VOX": 20.6,
+      "CY!": 10.0,
+      "MDyC": 11.2,
+      "PSOE": 21.0,
+      "SALF": 0.0,
+      "Participación": 54.8
+     },
+     "ref_escanos": {
+      "CY!": 2.0,
+      "MDyC": 3.0,
+      "PSOE": 6.0,
+      "PP": 9.0,
+      "VOX": 5.0
+     },
+     "color": {
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "CY!": "#FCCC06",
+      "MDyC": "#227606",
+      "PSOE": "#E30613",
+      "SALF": "#785a46",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/09/ceuta-encuesta-sigmados-260901.html",
+     "fuente_original": "https://www.sigmados.com/sondeo-el-mundo-dia-de-ceuta-estimacion-asamblea-de-ceuta/",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
+    }
+   ]
+  },
+  "melilla": {
+   "etiqueta": "A_Mel",
+   "nombre": "Melilla",
+   "escanos": 25,
+   "mayoria": 13,
+   "encuestas": [
+    {
+     "publicado": "2024-05-31",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 43.4,
+      "CPM": 26.2,
+      "PSOE": 12.7,
+      "VOX": 9.9,
+      "SML": 3.7
+     },
+     "escanos": {
+      "PP": [
+       12,
+       13
+      ],
+      "CPM": [
+       7,
+       7
+      ],
+      "PSOE": [
+       3,
+       3
+      ],
+      "VOX": [
+       2,
+       3
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/05/melilla-encuesta-sym-consulting-240531.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1796437488434905140",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2024-09-18",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 36.3,
+      "CPM": 28.2,
+      "PSOE": 14.4,
+      "VOX": 14.1,
+      "SML": 4.0
+     },
+     "escanos": {
+      "PP": [
+       10,
+       10
+      ],
+      "CPM": [
+       7,
+       8
+      ],
+      "PSOE": [
+       4,
+       4
+      ],
+      "VOX": [
+       3,
+       4
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2024/09/melilla-encuesta-sym-consulting-240918.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1836338711535178058",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-02-03",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 36.7,
+      "VOX": 22.5,
+      "CPM": 20.2,
+      "PSOE": 12.6,
+      "SML": 5.3
+     },
+     "escanos": {
+      "PP": [
+       9,
+       10
+      ],
+      "VOX": [
+       6,
+       6
+      ],
+      "CPM": [
+       5,
+       6
+      ],
+      "PSOE": [
+       3,
+       3
+      ],
+      "SML": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/02/melilla-encuesta-sym-consulting-250203.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1886365504715026645",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-05-07",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 34.6,
+      "CPM": 25.2,
+      "VOX": 19.6,
+      "PSOE": 12.7,
+      "SML": 4.8
+     },
+     "escanos": {
+      "PP": [
+       9,
+       10
+      ],
+      "CPM": [
+       7,
+       7
+      ],
+      "VOX": [
+       5,
+       5
+      ],
+      "PSOE": [
+       3,
+       4
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/05/melilla-encuesta-sym-consulting-250507.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1920043729752055852",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2025-10-13",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 30.8,
+      "CPM": 27.6,
+      "VOX": 20.3,
+      "PSOE": 12.0,
+      "SML": 6.4
+     },
+     "escanos": {
+      "PP": [
+       8,
+       9
+      ],
+      "CPM": [
+       7,
+       8
+      ],
+      "VOX": [
+       5,
+       5
+      ],
+      "PSOE": [
+       3,
+       3
+      ],
+      "SML": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2025/10/melilla-encuesta-sym-consulting-251013.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1977753450403270703",
+     "proxima": "",
+     "ultima": ""
+    },
+    {
+     "publicado": "2026-05-12",
+     "encuestadora": "GAD3",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 51.7,
+      "PSOE": 13.4,
+      "CPM": 11.4,
+      "VOX": 11.3,
+      "SML": 9.3
+     },
+     "escanos": {
+      "PP": [
+       14,
+       14
+      ],
+      "PSOE": [
+       3,
+       4
+      ],
+      "CPM": [
+       3,
+       3
+      ],
+      "VOX": [
+       2,
+       3
+      ],
+      "SML": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "url": "https://www.electografica.com/2026/05/melilla-encuesta-gad3-260511.html",
+     "fuente_original": "https://www.gad3.com/barometro-melilla-estimacion-electoral/",
+     "proxima": "",
+     "ultima": ""
+    }
+   ]
+  }
+ }
+}
