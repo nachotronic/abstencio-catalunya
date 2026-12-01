@@ -4,10 +4,13 @@
 # y avisa a IndexNow (un push hecho por este workflow no lanza el de IndexNow).
 name: Encuestas
 on:
-  schedule:
-    - cron: '7 23 * * *'    # 0:07 en invierno: la fecha de «Actualizado» de la portada cambia al empezar el día (Nacho, 29-10-2026)
-    - cron: '17 6 * * *'    # 7:17 en invierno (minuto poco concurrido: GitHub retrasa mucho las tareas en punto)
-    - cron: '17 18 * * *'   # 19:17
+  # Programación parada desde el 1-12-2026: después del 29N la actualización automática metió los resultados como si
+  # fueran una encuesta y deshizo fechas corregidas a mano (#810). Nacho, 30-11: restaurar /encuestas/ y parar la
+  # actualización diaria. Solo se lanza a mano (workflow_dispatch).
+  # schedule:
+  #   - cron: '7 23 * * *'
+  #   - cron: '17 6 * * *'
+  #   - cron: '17 18 * * *'
   workflow_dispatch:
 permissions:
   contents: write
