@@ -8,6 +8,10 @@ Registro de trabajo con visitas y pistas sin confirmar: /mnt/project-files/audie
 
 # uso: 'cita' (declaraciones o trabajo citado), 'mapa' (mapa insertado con /insertar/), 'imagen' (captura con crédito), 'enlace'
 CITAS = [
+    dict(fecha='2026-12-01', medio='POLITICO (Madrid Playbook)', uso='cita',
+         titular='Error 404: por qué el PSOE pensó que ganaría',
+         url='https://www.politico.eu/newsletter/madrid-playbook/error-404-por-que-el-psoe-penso-que-ganaria/',
+         nota='Enlaza la web en su boletín: «Nacho García tiene una web estupenda sobre el voto. Detalla que 2.174 secciones pasaron del PSOE al PP».'),
     dict(fecha='2026-11-30', medio='Cadena SER (Radio Bilbao)', uso='imagen',
          titular='Un Getxo, dos realidades: el mapa electoral que refleja las diferencias sociales del municipio',
          url='https://cadenaser.com/euskadi/2026/11/30/un-getxo-dos-realidades-el-mapa-electoral-que-refleja-las-diferencias-sociales-del-municipio-radio-bilbao/',
