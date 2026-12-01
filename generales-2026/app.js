@@ -1198,8 +1198,13 @@
   function seccDirecto(p) {
     const v = SECC.t || '';
     if (SECCV[p] === v || !DIRURL || (!(SECC.av || []).length && !(SECC.esc || []).includes(p))) return; SECCV[p] = v;
-    fetch(DIRURL.replace(/resultados\.json.*$/, 'secciones/' + p + '.json') + '?t=' + encodeURIComponent(v), { cache: 'no-store' })
-      .then(r => r.status === 404 ? null : r.ok ? r.json() : Promise.reject(r.status))   // 404: esa provincia aún no tiene mesas
+    // Si el Worker no responde en 4 s (hay redes que bloquean workers.dev, de Cloudflare, durante el fútbol) o falla, se usa
+    // la copia del escrutinio final en data/directo/secciones/ (Nacho, 1-12: «no se cargan» las secciones)
+    const copia = () => get('directo/secciones/' + p + '.json');
+    const c = new AbortController(), to = setTimeout(() => c.abort(), 4000);
+    const worker = ESPN > 0 ? Promise.reject(0) : fetch(DIRURL.replace(/resultados\.json.*$/, 'secciones/' + p + '.json') + '?t=' + encodeURIComponent(v), { cache: 'no-store', signal: c.signal })
+      .then(r => { clearTimeout(to); return r.status === 404 ? null : r.ok ? r.json() : Promise.reject(r.status); });   // 404: esa provincia aún no tiene mesas
+    worker.catch(() => { clearTimeout(to); return copia(); })
       .then(D => { if (!D) return; llenaSecc(p, D); VERD++; redraw(); })
       .catch(() => { delete SECCV[p]; });   // fallo de red: se reintenta al mover el mapa
   }
