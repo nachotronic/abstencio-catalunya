@@ -1,0 +1,413 @@
+{
+  "pieza": "derecha-techo-12-millones-pp-vox-29n",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Vox rompen el techo de los 12 millones: 13,88 millones de votos,",
+      "cifra": "12 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"SERIE['2011_11']\"]"
+    },
+    {
+      "texto": "techo de los 12 millones: 13,88 millones de votos, récord de",
+      "cifra": "13,88 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"T26\"]"
+    },
+    {
+      "texto": "La derecha gana 2,7 millones de votos desde 2023,",
+      "cifra": "2,7 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"GANA\"]"
+    },
+    {
+      "texto": "Cataluña y Madrid. Le faltan 122.684 para los 14 millones:",
+      "cifra": "122.684",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"FALTA_14\"]"
+    },
+    {
+      "texto": "Le faltan 122.684 para los 14 millones: el viernes se cuenta",
+      "cifra": "14 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"T26\"]"
+    },
+    {
+      "texto": "derecha lleva en torno a 12 millones de votos desde 2011,",
+      "cifra": "12 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"SERIE['2011_11']\"]"
+    },
+    {
+      "texto": "derecha \"siempre\" ha tenido 12 millones de votos, lo que supone",
+      "cifra": "12 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"SERIE['2011_11']\"]"
+    },
+    {
+      "texto": "El 29N votó el 79,5 % del censo, sin contar",
+      "cifra": "79,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"PART26\"]"
+    },
+    {
+      "texto": "largo el techo. El PP sacó 9.322.091 votos y Vox, 4.555.225:",
+      "cifra": "9.322.091",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"9.322.091\"]"
+    },
+    {
+      "texto": "sacó 9.322.091 votos y Vox, 4.555.225: juntos, 13.877.316,",
+      "cifra": "4.555.225",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"4.555.225\"]"
+    },
+    {
+      "texto": "y Vox, 4.555.225: juntos, 13.877.316, según el escrutinio",
+      "cifra": "13.877.316",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"T26\"]"
+    },
+    {
+      "texto": "provisional de Interior. Son 1.867.525 más que el récord anterior",
+      "cifra": "1.867.525",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"SOBRE_2011\"]"
+    },
+    {
+      "texto": "anterior del bloque, los 12.009.791 que sumaron el PP de",
+      "cifra": "12.009.791",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"SERIE['2011_11']\"]"
+    },
+    {
+      "texto": "UPyD de Rosa Díez en 2011, y 2.697.952 más que PP y Vox en",
+      "cifra": "2.697.952",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"GANA\"]"
+    },
+    {
+      "texto": "bloque se había movido entre 10,45 y 11,33 millones. El",
+      "cifra": "10,45",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"10,45\"]"
+    },
+    {
+      "texto": "había movido entre 10,45 y 11,33 millones. El 29N ha sumado más",
+      "cifra": "11,33 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"SERIE['2019_04']\"]"
+    },
+    {
+      "texto": "A PP y Vox les faltan 122.684 votos para llegar a",
+      "cifra": "122.684",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"FALTA_14\"]"
+    },
+    {
+      "texto": "122.684 votos para llegar a 14 millones. Los votos de los españoles",
+      "cifra": "14 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"T26\"]"
+    },
+    {
+      "texto": "sacaron en el exterior unos 91.000 votos; el censo de residentes",
+      "cifra": "91.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"91.000\"]"
+    },
+    {
+      "texto": "residentes fuera ha crecido un 19 % desde entonces, según",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"len(CC)\"]"
+    },
+    {
+      "texto": "que el censo, serían unos 108.000: se quedarían muy cerca",
+      "cifra": "108.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"108.000\"]"
+    },
+    {
+      "texto": "quedarían muy cerca de los 14 millones, pero por debajo. Es",
+      "cifra": "14 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"T26\"]"
+    },
+    {
+      "texto": "Vox no son todo. Democracia 21, la lista de Miriam",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['24']\"]"
+    },
+    {
+      "texto": "Madrid y Barcelona, sacó 53.262 votos: con ella, el",
+      "cifra": "53.262",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D21\"]"
+    },
+    {
+      "texto": "contamos en octubre suma 13.930.578. Y Se Acabó la Fiesta,",
+      "cifra": "13.930.578",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"13.930.578\"]"
+    },
+    {
+      "texto": "nunca a unas generales, sacó 462.618: con ella, la suma pasa",
+      "cifra": "462.618",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"SALF\"]"
+    },
+    {
+      "texto": "ella, la suma pasa ya de 14 millones, 14.393.196.",
+      "cifra": "14 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"T26\"]"
+    },
+    {
+      "texto": "suma pasa ya de 14 millones, 14.393.196.",
+      "cifra": "14.393.196",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"14.393.196\"]"
+    },
+    {
+      "texto": "Fueron a votar 3.849.626 personas más que en",
+      "cifra": "3.849.626",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"MAS_VOTANTES\"]"
+    },
+    {
+      "texto": "la participación subió del 70,4 al 79,5 %, sin el voto",
+      "cifra": "70,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"PART23\"]"
+    },
+    {
+      "texto": "participación subió del 70,4 al 79,5 %, sin el voto exterior",
+      "cifra": "79,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"PART26\"]"
+    },
+    {
+      "texto": "dos casos. PP y Vox ganaron 2.697.952 votos: 1.176.844 el",
+      "cifra": "2.697.952",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"GANA\"]"
+    },
+    {
+      "texto": "ganaron 2.697.952 votos: 1.176.844 el PP y 1.521.108 Vox.",
+      "cifra": "1.176.844",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"PP_GANA\"]"
+    },
+    {
+      "texto": "votos: 1.176.844 el PP y 1.521.108 Vox. Todas las demás",
+      "cifra": "1.521.108",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"VOX_GANA\"]"
+    },
+    {
+      "texto": "en blanco, juntos, ganaron 1.109.153. Son saldos netos: los",
+      "cifra": "1.109.153",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"RESTO\"]"
+    },
+    {
+      "texto": "2011. PP y Vox tienen el 49,7 % de los votos a candidaturas;",
+      "cifra": "49,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"PCT26_C\"]"
+    },
+    {
+      "texto": "Rajoy y Rosa Díez tuvo el 50,0 %. Su porcentaje sube",
+      "cifra": "50,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"PCT_C['2011_11']\"]"
+    },
+    {
+      "texto": "porcentaje sube desde el 46,0 % de 2023, pero buena",
+      "cifra": "46,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"PCT_C['2023_07']\"]"
+    },
+    {
+      "texto": "votado mucha más gente: hay 820.245 electores más dentro",
+      "cifra": "820.245",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"820.245\"]"
+    },
+    {
+      "texto": "votantes. Andalucía aporta 513.147 votos más, Cataluña",
+      "cifra": "513.147",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"513.147\"]"
+    },
+    {
+      "texto": "513.147 votos más, Cataluña 431.634 y la Comunidad de Madrid",
+      "cifra": "431.634",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CAT['d23']\"]"
+    },
+    {
+      "texto": "y la Comunidad de Madrid 385.845: entre las tres, 1.330.626,",
+      "cifra": "385.845",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['28']\"]"
+    },
+    {
+      "texto": "Madrid 385.845: entre las tres, 1.330.626, casi la",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"len(preguntas)\"]"
+    },
+    {
+      "texto": "385.845: entre las tres, 1.330.626, casi la mitad del total.",
+      "cifra": "1.330.626",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"1.330.626\"]"
+    },
+    {
+      "texto": "y Vox ganan votos en las 52 provincias. Las que",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"len(P26)\"]"
+    },
+    {
+      "texto": "que más suman son Madrid (+385.845), Barcelona (+314.996),",
+      "cifra": "385.845",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['28']\"]"
+    },
+    {
+      "texto": "Madrid (+385.845), Barcelona (+314.996), Valencia/València",
+      "cifra": "314.996",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['08']\"]"
+    },
+    {
+      "texto": "(+314.996), Valencia/València (+149.324), Santa Cruz de Tenerife",
+      "cifra": "149.324",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['46']\"]"
+    },
+    {
+      "texto": "Santa Cruz de Tenerife (+116.442) y Sevilla (+115.546);",
+      "cifra": "116.442",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['38']\"]"
+    },
+    {
+      "texto": "Tenerife (+116.442) y Sevilla (+115.546); en Santa Cruz de Tenerife,",
+      "cifra": "115.546",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['41']\"]"
+    },
+    {
+      "texto": "Cataluña: PP y Vox suman allí un 58,2 % más votos que en 2023.",
+      "cifra": "58,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CAT['p23']\"]"
+    },
+    {
+      "texto": "en 2023. Girona crece un 84,6 %, Lleida un 67,2 %",
+      "cifra": "84,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['17']\"]"
+    },
+    {
+      "texto": "crece un 84,6 %, Lleida un 67,2 % y Barcelona un 55,8",
+      "cifra": "67,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['25']\"]"
+    },
+    {
+      "texto": "un 67,2 % y Barcelona un 55,8 %. Santa Cruz de Tenerife",
+      "cifra": "55,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['08']\"]"
+    },
+    {
+      "texto": "Tenerife también sube mucho (67,2 %), pero no es comparable:",
+      "cifra": "67,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['25']\"]"
+    },
+    {
+      "texto": "menos crece es en Melilla (7,2 %), Lugo (7,3 %), Ourense",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['52']\"]"
+    },
+    {
+      "texto": "en Melilla (7,2 %), Lugo (7,3 %), Ourense (9,4 %)",
+      "cifra": "7,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['27']\"]"
+    },
+    {
+      "texto": "%), Lugo (7,3 %), Ourense (9,4 %) y Segovia (12,0 %).",
+      "cifra": "9,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['32']\"]"
+    },
+    {
+      "texto": "Ourense (9,4 %) y Segovia (12,0 %).",
+      "cifra": "12,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['40']\"]"
+    },
+    {
+      "texto": "PP y Vox ganan votos en 6.229 municipios y pierden",
+      "cifra": "6.229",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"N_SUBE\"]"
+    },
+    {
+      "texto": "6.229 municipios y pierden en 1.649, 1.583 de ellos con",
+      "cifra": "1.649",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"N_BAJA\"]"
+    },
+    {
+      "texto": "municipios y pierden en 1.649, 1.583 de ellos con menos de",
+      "cifra": "1.583",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"PEQ_BAJA\"]"
+    },
+    {
+      "texto": "1.583 de ellos con menos de 1.000 electores. El mayor",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"1.000\"]"
+    },
+    {
+      "texto": "está en Madrid capital, con 153.528 votos más; después vienen",
+      "cifra": "153.528",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"153.528\"]"
+    },
+    {
+      "texto": "después vienen Barcelona (+66.709), Zaragoza (+42.661),",
+      "cifra": "66.709",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"66.709\"]"
+    },
+    {
+      "texto": "Barcelona (+66.709), Zaragoza (+42.661), Málaga (+38.055) y",
+      "cifra": "42.661",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"42.661\"]"
+    },
+    {
+      "texto": "Zaragoza (+42.661), Málaga (+38.055) y Sevilla (+34.713).",
+      "cifra": "38.055",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"38.055\"]"
+    },
+    {
+      "texto": "Málaga (+38.055) y Sevilla (+34.713).",
+      "cifra": "34.713",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"34.713\"]"
+    },
+    {
+      "texto": "Vox tienen hoy más votos en 39 provincias y menos en",
+      "cifra": "39",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"N_MAS11\"]"
+    },
+    {
+      "texto": "39 provincias y menos en 13, casi todas de Galicia",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['15']\"]"
+    },
+    {
+      "texto": "Los 14 millones se deciden el viernes",
+      "cifra": "14 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"T26\"]"
+    },
+    {
+      "texto": "De 11,27 a 13,88 millones de",
+      "cifra": "11,27",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"11,27\"]"
+    },
+    {
+      "texto": "De 11,27 a 13,88 millones de votosVotos al bloque",
+      "cifra": "13,88 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"T26\"]"
+    },
+    {
+      "texto": "Andalucía, Cataluña y Madrid suman 1,33 millones de los 2,70 que gana",
+      "cifra": "1,33 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"TRES\"]"
+    },
+    {
+      "texto": "suman 1,33 millones de los 2,70 que gana la derechaVotos",
+      "cifra": "2,70",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"2,70\"]"
+    },
+    {
+      "texto": "La derecha gana votos en 6.229 municipios y pierde",
+      "cifra": "6.229",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"N_SUBE\"]"
+    },
+    {
+      "texto": "6.229 municipios y pierde en 1.649Votos que ganan o",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"len(cs)\"]"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "de votos, lo que supone un 45% del electorado». Y",
+      "cifra": "45",
+      "fuente": "https://www.eldebate.com/espana/20261014/ivan-redondo-suma-discurso-remontada-psoe-sanchez-tiene-posibilidades-feijoo_469316.html"
+    },
+    {
+      "texto": "que una participación del 74 al 77 % favorecería",
+      "cifra": "74",
+      "fuente": "https://www.elespanol.com/alicante/20261022/ivan-redondo-desembarca-alicante-teoria-remontada-psoe/1003744430892_0.html"
+    },
+    {
+      "texto": "una participación del 74 al 77 % favorecería más a",
+      "cifra": "77",
+      "fuente": "https://www.elespanol.com/alicante/20261022/ivan-redondo-desembarca-alicante-teoria-remontada-psoe/1003744430892_0.html"
+    }
+  ],
+  "ignorar": [],
+  "permitir_espana": []
+}
