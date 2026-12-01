@@ -184,7 +184,9 @@
 
   // ---------- callejero: calles, nombres de calles y de barrios encima de las secciones al acercarse (OpenFreeMap,
   // teselas vectoriales con datos de OpenStreetMap, sin clave). Se puede quitar con el botón «Quitar calles».
-  const CALLE_Z = 10;   // antes 12: las calles salen antes al acercarse desde España entera (Nacho, 1-12)
+  // antes 12: las calles salen antes al acercarse desde España entera; en el mapa de un municipio, ya en su vista inicial
+  // aunque el municipio sea grande o el mapa insertado pequeño (Nacho, 1-12)
+  const CALLE_Z = TMUN ? 8.5 : 10;
   let calles = true;
   try { calles = localStorage.getItem('mapa-calles') !== 'no'; } catch (e) { /* sin almacenamiento: activado */ }
   const conCalles = () => calles && view.zoom >= CALLE_Z;   // también en los mapas de provincia, comunidad y municipio (Nacho, 1-12)
@@ -198,7 +200,7 @@
   const enRecuadro = ([[w, s], [e, n]]) => !(e < x0 || w > x1 || n < y0 || s > y1);
   // [grosor en px, zoom de tesela desde el que se dibuja, zoom del mapa desde el que se rotula, prioridad del rótulo]
   // (de lejos, solo las vías principales: las teselas de zoom 10 y 11 pesan poco; las calles menores, desde la 13)
-  const VIA = { motorway: [2.6, 10, 13, 40], trunk: [2.6, 10, 13, 40], primary: [2.4, 10, 13, 30], secondary: [1.8, 11, 13.5, 20],
+  const VIA = { motorway: [2.6, 8, 13, 40], trunk: [2.6, 8, 13, 40], primary: [2.4, 9, 13, 30], secondary: [1.8, 11, 13.5, 20],
     tertiary: [1.5, 12, 14, 15], minor: [1, 13, 15, 5], pedestrian: [.8, 14, 15.5, 2] };
   // nombres de lugar: prioridad (los barrios por encima de las calles)
   const BARRIO = { suburb: 120, quarter: 110, neighbourhood: 100, town: 130, village: 125, hamlet: 90 };
@@ -251,7 +253,7 @@
   const pideRedraw = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(() => { pendiente = false; redraw(); }); } };
   function rotulos() {
     const vp = dk.getViewports()[0]; if (!vp) return [];
-    const zt = Math.max(10, Math.min(14, Math.round(view.zoom))), W = vp.width, H = vp.height;
+    const zt = Math.max(Math.floor(CALLE_Z), Math.min(14, Math.round(view.zoom))), W = vp.width, H = vp.height;
     let cand = [];
     for (const { z, r } of ROT.values()) if (z === zt) cand = cand.concat(r);
     cand = cand.filter(r => view.zoom >= r.z).sort((a, b) => b.p - a.p);
@@ -271,12 +273,12 @@
   function callejero(url) {
     // entre el zoom 10 y el 12 las vías van más finas y más transparentes, para que no se confundan con los límites
     // blancos de los municipios
-    const t = Math.max(0, Math.min(1, (view.zoom - CALLE_Z) / (12 - CALLE_Z))), kw = .45 + .55 * t;
+    const t = Math.max(0, Math.min(1, (view.zoom - 10) / 2)), kw = .45 + .55 * t;
     const linea = isDark() ? [20, 20, 20, Math.round(90 + 60 * t)] : [255, 255, 255, Math.round(115 + 75 * t)];
     const sub = p => p.data && enRecuadro(p.tile.boundingBox) === !!p.canarias ? new deck.GeoJsonLayer({ ...p, pickable: false,
       filled: false, stroked: true, getLineColor: linea, getLineWidth: f => f.properties.w * kw, lineWidthUnits: 'pixels', lineCapRounded: true, lineJointRounded: true,
       updateTriggers: { getLineWidth: Math.round(kw * 20), getLineColor: linea.join() } }) : null;
-    const base = { data: url, minZoom: CALLE_Z, maxZoom: 14, binary: false, maxRequests: 6, renderSubLayers: sub, pickable: false,
+    const base = { data: url, minZoom: Math.floor(CALLE_Z), maxZoom: 14, binary: false, maxRequests: 6, renderSubLayers: sub, pickable: false,
       loadOptions: { mvt: { layers: ['transportation', 'transportation_name', 'place'] } }, updateTriggers: { renderSubLayers: [isDark(), Math.round(kw * 20)] } };
     return [new Calles({ ...base, id: 'calles' }), new Calles({ ...base, id: 'calles-can', canarias: true, extent: [x0, y0, x1, y1] })];
   }
