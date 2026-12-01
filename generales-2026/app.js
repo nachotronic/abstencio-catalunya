@@ -342,11 +342,17 @@
     }
     const line = hex(css('--map-line') || '#ffffff');
     // Límites entre municipios en blanco (en el modo oscuro, en el color del fondo), también con las secciones a la vista
-    // (Nacho, 1-12); el municipio bajo el ratón se resalta en negro (capa 'hl')
+    // (Nacho, 1-12); el municipio bajo el ratón se resalta en negro (capa 'hl'). Entre secciones, un límite blanco muy fino
+    // y semitransparente, para distinguirlas sin confundirlas con el de los municipios (Nacho, 1-12)
+    if (!conAg && secVisible()) Object.keys(SEC).forEach(p => {
+      if (!secHas(p)) return;
+      L.push(new deck.PathLayer({ id: 'secline' + p, data: SEC[p].polys, getPath: o => o.ring, getColor: [...line, view.zoom >= 10 ? 120 : 80],
+        widthUnits: 'pixels', getWidth: .5, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
+    });
     if (secVisible()) {
       const fuerte = !!TMUN || view.zoom >= 10;
       L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...line, fuerte ? 235 : 200],
-        widthUnits: 'pixels', getWidth: view.zoom >= 10 ? 1.8 : fuerte ? 1.5 : 1, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
+        widthUnits: 'pixels', getWidth: view.zoom >= 10 ? 1.8 : 1.5, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
     } else if (view.zoom >= 6.6) {
       L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...line, 150], widthUnits: 'pixels', getWidth: view.zoom >= 8.5 ? .9 : .4 }));
     }
