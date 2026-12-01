@@ -3306,6 +3306,7 @@ def franja_portada():
             '<a href="elecciones/">Todas las provincias</a>.</p>'
             '<p>Por tema: <a href="elecciones/elecciones-29n-2026/">elecciones generales del 29N de 2026</a> · '
             '<a href="elecciones/resultados-elecciones-generales-2026/">resultados de las elecciones generales de 2026</a> · '
+            '<a href="encuestas/autonomicas-2027/">encuestas de las elecciones autonómicas de 2027</a> · '
             '<a href="elecciones/resultados-elecciones-por-municipio/">resultados por pueblos y municipios</a> · '
             '<a href="elecciones/censo-electoral-2026/">censo electoral de 2026</a> · '
             '<a href="elecciones/participacion-electoral-por-barrio/">participación electoral por barrio</a> · '
