@@ -465,6 +465,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/vox-gobierna-ayuntamientos-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Vox no sube más donde gobierna: en los ayuntamientos que comparte con el PP ganó 3,3 puntos el 29N y 3,4 en el resto</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/vox-3d-secciones-29n/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
