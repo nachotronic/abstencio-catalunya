@@ -274,12 +274,14 @@
     // entre el zoom 10 y el 12 las vías van más finas y más transparentes, para que no se confundan con los límites
     // blancos de los municipios
     const t = Math.max(0, Math.min(1, (view.zoom - 10) / 2)), kw = .45 + .55 * t;
-    const linea = isDark() ? [20, 20, 20, Math.round(90 + 60 * t)] : [255, 255, 255, Math.round(115 + 75 * t)];
+    // y de cerca, algo más transparentes para que no deslumbren (Nacho, 1-12): opacidad máxima en el zoom 12, menos desde ahí
+    const cerca = Math.max(0, Math.min(1, (view.zoom - 12) / 2));
+    const linea = isDark() ? [20, 20, 20, Math.round(90 + 50 * t - 30 * cerca)] : [255, 255, 255, Math.round(115 + 50 * t - 50 * cerca)];
     const sub = p => p.data && enRecuadro(p.tile.boundingBox) === !!p.canarias ? new deck.GeoJsonLayer({ ...p, pickable: false,
       filled: false, stroked: true, getLineColor: linea, getLineWidth: f => f.properties.w * kw, lineWidthUnits: 'pixels', lineCapRounded: true, lineJointRounded: true,
       updateTriggers: { getLineWidth: Math.round(kw * 20), getLineColor: linea.join() } }) : null;
     const base = { data: url, minZoom: Math.floor(CALLE_Z), maxZoom: 14, binary: false, maxRequests: 6, renderSubLayers: sub, pickable: false,
-      loadOptions: { mvt: { layers: ['transportation', 'transportation_name', 'place'] } }, updateTriggers: { renderSubLayers: [isDark(), Math.round(kw * 20)] } };
+      loadOptions: { mvt: { layers: ['transportation', 'transportation_name', 'place'] } }, updateTriggers: { renderSubLayers: [isDark(), Math.round(kw * 20), Math.round(cerca * 10)] } };
     return [new Calles({ ...base, id: 'calles' }), new Calles({ ...base, id: 'calles-can', canarias: true, extent: [x0, y0, x1, y1] })];
   }
   function capaRotulos() {
