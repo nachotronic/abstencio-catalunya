@@ -5982,7 +5982,8 @@ PIEZAS += [dict(
     fuentes=[INTERIOR, ('https://www.elnacional.cat/ca/politica/psc-admet-reves-malgrat-victoria-illa-adverteix-no-sera-senzill-catalunya_1733054_102.html', 'El Nacional, el PSC admite el revés (29-11-2026)')], enlaces=[], lugar='Cataluña')]
 ANTETITULOS['psc-baja-sube-salt-elecciones-generales-29n'] = 'PSC'
 PIEZAS += [dict(
-    slug='empates-un-voto-cataluna-elecciones-generales-29n', fecha='2026-11-30',
+    slug='empates-un-voto-cataluna-elecciones-generales-29n', fecha='2026-11-30', actualizado='2026-12-01 08:00',
+    correcciones='1-12-2026: en 2023 hubo 30 municipios catalanes ganados por un voto, no 28. El margen de 2023 se calculaba con las listas de 2026, sin Sumar ni la CUP. Las cifras del 29N no cambian.',
     titulo=_REP29['empates-un-voto-cataluna-elecciones-generales-29n'][0], descripcion=_REP29['empates-un-voto-cataluna-elecciones-generales-29n'][1], serie='29n', figura=1,
     compara='Los municipios catalanes donde los dos primeros empataron el 29N o el primero ganó por un voto, y quién ganó en ellos en 2023.',
     limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero, que no se reparte por municipios; el escrutinio general puede mover algún voto. Datos por municipio: no dicen qué votantes cambiaron de partido (falacia ecológica). Falta La Vansa i Fórnols, sin escrutar al cerrar estos datos.',

@@ -1,7 +1,8 @@
 {
   "pieza": "empates-un-voto-cataluna-elecciones-generales-29n",
   "_datos_disponibles": {
-    "D": "dict"
+    "D": "dict",
+    "GG": "dict"
   },
   "cifras": [
     {
@@ -33,16 +34,6 @@
       "texto": "gana al PSC por 7 votos a 6; en 2023 ganó Junts.",
       "cifra": "6",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"C23['04']['el']\"]"
-    },
-    {
-      "texto": "ganó Junts. En 2023 hubo 15 empates y 28 municipios",
-      "cifra": "15",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"GAN23['EMPATE']\"]"
-    },
-    {
-      "texto": "En 2023 hubo 15 empates y 28 municipios ganados por",
-      "cifra": "28",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"VOX_SEG\"]"
     },
     {
       "texto": "En 12 municipios catalanes,",
@@ -120,16 +111,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"C23['04']['el']\"]"
     },
     {
-      "texto": "ERC y el PSC. En 2023 hubo 15 empates y 28 municipios",
-      "cifra": "15",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"GAN23['EMPATE']\"]"
-    },
-    {
-      "texto": "En 2023 hubo 15 empates y 28 municipios ganados por",
-      "cifra": "28",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"VOX_SEG\"]"
-    },
-    {
       "texto": "12 empates y 31 municipios",
       "cifra": "12",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['EMPATE']\"]"
@@ -138,6 +119,26 @@
       "texto": "12 empates y 31 municipios ganados por",
       "cifra": "31",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"len(UNO)\"]"
+    },
+    {
+      "texto": "ganó Junts. En 2023 hubo 15 empates y 30 municipios",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"GAN23['EMPATE']\"]"
+    },
+    {
+      "texto": "En 2023 hubo 15 empates y 30 municipios ganados por",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"P_PP['08']\"]"
+    },
+    {
+      "texto": "ERC y el PSC. En 2023 hubo 15 empates y 30 municipios",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"GAN23['EMPATE']\"]"
+    },
+    {
+      "texto": "En 2023 hubo 15 empates y 30 municipios ganados por",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"P_PP['08']\"]"
     }
   ],
   "externas": [],
