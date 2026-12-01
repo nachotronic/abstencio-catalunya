@@ -30,32 +30,27 @@ jobs:
       - name: Cubo, dominio y CORS (la primera vez)
         run: |
           set +e
-          API="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets"
-          H=(-H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json")
-          echo "Permisos del token:"; curl -s "${H[@]}" https://api.cloudflare.com/client/v4/user/tokens/verify | jq -c '{success, status: .result.status}'
-          curl -s "${H[@]}" "$API/$CUBO" | jq -e '.success' >/dev/null || curl -s -X POST "${H[@]}" "$API" -d "{\"name\":\"$CUBO\",\"locationHint\":\"weur\"}" | jq -c '{success, errors}'
-          echo "CORS:"; curl -s -X PUT "${H[@]}" "$API/$CUBO/cors" -d '{"rules":[{"allowed":{"origins":["*"],"methods":["GET","HEAD"],"headers":["*"]},"maxAgeSeconds":86400}]}' | jq -c '{success, errors}'
-          ZONA=$(curl -s "${H[@]}" "https://api.cloudflare.com/client/v4/zones?name=mapaelectoral.es" | jq -r '.result[0].id // empty')
+          W="npx -y wrangler@3.114.0"
+          $W r2 bucket info "$CUBO" >/dev/null 2>&1 || $W r2 bucket create "$CUBO" --location weur
+          printf '{"rules":[{"allowed":{"origins":["*"],"methods":["GET","HEAD"],"headers":["*"]},"maxAgeSeconds":86400}]}' > cors.json
+          yes | $W r2 bucket cors set "$CUBO" --file cors.json
+          ZONA=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/zones?name=mapaelectoral.es" | jq -r '.result[0].id // empty')
           echo "Zona: ${ZONA:-sin acceso}"
-          echo "Dominios propios:"; curl -s "${H[@]}" "$API/$CUBO/domains/custom" | jq -c '{success, errors, d: [.result.domains[]? | {domain, status}]}'
-          if [ -n "$ZONA" ]; then
-            curl -s "${H[@]}" "$API/$CUBO/domains/custom" | jq -e ".result.domains[]? | select(.domain==\"$DOMINIO\")" >/dev/null \
-              || curl -s -X POST "${H[@]}" "$API/$CUBO/domains/custom" -d "{\"domain\":\"$DOMINIO\",\"zoneId\":\"$ZONA\",\"enabled\":true,\"minTLS\":\"1.2\"}" | jq -c '{success, errors, result}'
-          fi
-          echo "r2.dev:"; curl -s "${H[@]}" "$API/$CUBO/domains/managed" | jq -c '{success, errors, result}'
+          $W r2 bucket domain list "$CUBO" 2>&1 | grep -q "$DOMINIO" || (yes | $W r2 bucket domain add "$CUBO" --domain "$DOMINIO" --zone-id "$ZONA" --min-tls 1.2)
+          $W r2 bucket domain list "$CUBO"
       - name: Subir los CSV y las licencias
         working-directory: generales-2026/descargas
         run: |
           set -euo pipefail
           for f in *; do
             case "$f" in *.csv) ct='text/csv; charset=utf-8';; *.txt) ct='text/plain; charset=utf-8';; *) continue;; esac
-            npx -y wrangler@3.114.0 r2 object put "$CUBO/generales-2026/descargas/$f" --file "$f" --content-type "$ct" --cache-control "public, max-age=3600" --remote
+            npx -y wrangler@3.114.0 r2 object put "$CUBO/generales-2026/descargas/$f" --file "$f" --content-type "$ct" --cache-control "public, max-age=3600"
           done
       - name: Comprobar cada descarga en la URL pública
         working-directory: generales-2026/descargas
         run: |
           set -uo pipefail
-          sleep 20
+          for i in $(seq 1 40); do curl -sfI "https://$DOMINIO/generales-2026/descargas/LICENCIA.txt" >/dev/null && break; echo "esperando al dominio ($i)"; sleep 15; done   # el certificado del dominio nuevo tarda unos minutos
           mal=0
           for f in *.csv *.txt; do
             u="https://$DOMINIO/generales-2026/descargas/$f"
