@@ -322,8 +322,9 @@ S7 = 'empates-un-voto-cataluna-elecciones-generales-29n'
 EMP = list(M[G26 == 'EMPATE'].sort_values('censo', ascending=False).index)
 UNO = list(M[(MG26 == 1) & (G26 != 'EMPATE')].sort_values('censo', ascending=False).index)
 assert (len(EMP), len(UNO)) == (12, 31), (len(EMP), len(UNO))
-_, _, _, MG23 = R.ganadores(M23, M23)
+MG23 = R.ganador(M23, [k for k in R.C23 if k in M23])[2].reindex(M.index)   # margen de 2023 con las listas de 2023 (Sumar, la CUP...), no con las de 2026
 EMP23, UNO23 = int((G23 == 'EMPATE').sum()), int(((MG23 == 1) & (G23 != 'EMPATE')).sum())
+assert (EMP23, UNO23) == (15, 30), (EMP23, UNO23)
 
 
 def dos(c):
