@@ -1,0 +1,16 @@
+# GitHub Pages construye la web con Jekyll. Este fichero solo dice qué carpetas del repositorio NO se publican:
+# siguen en el repositorio (los scripts las leen al construir), pero no ocupan sitio en la web, que tiene un límite de 1 GB.
+# Nacho, 1-12-2026: espacio para las fichas de los municipios de menos de 1.000 habitantes.
+# Ninguna página enlaza ni carga nada de estas carpetas (comprobado con grep antes de excluirlas).
+exclude:
+  # código fuente y datos de trabajo de cada sección
+  - src
+  - actualidad/src
+  - atlas/src
+  - encuestas/src
+  - generales-2026/src
+  - listas-electorales-29n/src
+  - previsiones/src
+  - redes/src
+  # descargas CSV: se sirven desde R2 en https://datos.mapaelectoral.es/generales-2026/descargas/ (.github/workflows/descargas-r2.yml)
+  - generales-2026/descargas

@@ -1,0 +1,67 @@
+# Publica las descargas CSV (generales-2026/descargas/) en el cubo R2 público «mapaelectoral-datos», servido en
+# https://datos.mapaelectoral.es/ con la misma ruta: https://datos.mapaelectoral.es/generales-2026/descargas/municipios.csv
+# Los CSV siguen en el repositorio (los scripts de construcción los leen en local), pero GitHub Pages ya no los publica
+# (_config.yml, exclude): así la web cabe holgada en el límite de 1 GB de Pages (Nacho, 1-12-2026, fichas de los pueblos).
+# Se lanza sola en cada push a main que cambie un CSV, o a mano (Actions → «Descargas: subir a R2» → Run workflow).
+name: "Descargas: subir a R2"
+on:
+  push:
+    branches: [main]
+    paths: ['generales-2026/descargas/**', '.github/workflows/descargas-r2.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: descargas-r2
+  cancel-in-progress: false
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: dee996483598974c337d0777f5ef047c
+      CUBO: mapaelectoral-datos
+      DOMINIO: datos.mapaelectoral.es
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Cubo, dominio y CORS (la primera vez)
+        run: |
+          set +e
+          API="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/r2/buckets"
+          H=(-H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json")
+          echo "Permisos del token:"; curl -s "${H[@]}" https://api.cloudflare.com/client/v4/user/tokens/verify | jq -c '{success, status: .result.status}'
+          curl -s "${H[@]}" "$API/$CUBO" | jq -e '.success' >/dev/null || curl -s -X POST "${H[@]}" "$API" -d "{\"name\":\"$CUBO\",\"locationHint\":\"weur\"}" | jq -c '{success, errors}'
+          echo "CORS:"; curl -s -X PUT "${H[@]}" "$API/$CUBO/cors" -d '{"rules":[{"allowed":{"origins":["*"],"methods":["GET","HEAD"],"headers":["*"]},"maxAgeSeconds":86400}]}' | jq -c '{success, errors}'
+          ZONA=$(curl -s "${H[@]}" "https://api.cloudflare.com/client/v4/zones?name=mapaelectoral.es" | jq -r '.result[0].id // empty')
+          echo "Zona: ${ZONA:-sin acceso}"
+          echo "Dominios propios:"; curl -s "${H[@]}" "$API/$CUBO/domains/custom" | jq -c '{success, errors, d: [.result.domains[]? | {domain, status}]}'
+          if [ -n "$ZONA" ]; then
+            curl -s "${H[@]}" "$API/$CUBO/domains/custom" | jq -e ".result.domains[]? | select(.domain==\"$DOMINIO\")" >/dev/null \
+              || curl -s -X POST "${H[@]}" "$API/$CUBO/domains/custom" -d "{\"domain\":\"$DOMINIO\",\"zoneId\":\"$ZONA\",\"enabled\":true,\"minTLS\":\"1.2\"}" | jq -c '{success, errors, result}'
+          fi
+          echo "r2.dev:"; curl -s "${H[@]}" "$API/$CUBO/domains/managed" | jq -c '{success, errors, result}'
+      - name: Subir los CSV y las licencias
+        working-directory: generales-2026/descargas
+        run: |
+          set -euo pipefail
+          for f in *; do
+            case "$f" in *.csv) ct='text/csv; charset=utf-8';; *.txt) ct='text/plain; charset=utf-8';; *) continue;; esac
+            npx -y wrangler@3.114.0 r2 object put "$CUBO/generales-2026/descargas/$f" --file "$f" --content-type "$ct" --cache-control "public, max-age=3600" --remote
+          done
+      - name: Comprobar cada descarga en la URL pública
+        working-directory: generales-2026/descargas
+        run: |
+          set -uo pipefail
+          sleep 20
+          mal=0
+          for f in *.csv *.txt; do
+            u="https://$DOMINIO/generales-2026/descargas/$f"
+            local=$(sha256sum "$f" | cut -d' ' -f1)
+            remoto=$(curl -sfL "$u" | sha256sum | cut -d' ' -f1)
+            if [ "$local" = "$remoto" ]; then echo "OK  $u"; else echo "MAL $u"; mal=1; fi
+          done
+          curl -sI "https://$DOMINIO/generales-2026/descargas/municipios.csv" | grep -i -E "^(http|content-type|content-length|access-control)" || true
+          exit $mal

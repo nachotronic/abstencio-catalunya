@@ -18,6 +18,8 @@ fecha = lambda d: f"{d.day} de {MESES[d.month - 1]} de {d.year}"
 HOY = dt.date.today().isoformat()
 PUBLICADO = '2026-10-06'   # fecha de publicación de la pieza; no cambia al regenerarla
 # Editor de todo el sitio (el mismo objeto en src/seo.py, src/portada.py y atlas/src/paginas.py)
+# Descargas CSV: desde el 1-12-2026 las sirve R2 (.github/workflows/descargas-r2.yml), no GitHub Pages (_config.yml)
+DATOS = 'https://datos.mapaelectoral.es/generales-2026/'
 MEDIO = {'@type': 'NewsMediaOrganization', '@id': 'https://mapaelectoral.es/#medio', 'name': 'Mapa Electoral', 'url': 'https://mapaelectoral.es/',
          'founder': {'@type': 'Person', 'name': AUTOR, 'url': 'https://mapaelectoral.es/sobre-mi.html'},
          'publishingPrinciples': 'https://mapaelectoral.es/atlas/politica-editorial/', 'verificationFactCheckingPolicy': 'https://mapaelectoral.es/atlas/politica-editorial/#verificacion',
@@ -224,7 +226,7 @@ def jsonld(F):
         'creator': {'@type': 'Person', 'name': AUTOR, 'url': 'https://mapaelectoral.es/sobre-mi.html'}, 'dateModified': F['hoy'],
         'temporalCoverage': f"{F['g_desde']}/2024-06-09", 'spatialCoverage': {'@type': 'Place', 'name': 'España'},
         'isBasedOn': ['https://infoelectoral.interior.gob.es/', 'https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'https://github.com/dadosdelaplace/pollspaindata', 'https://github.com/pablogguz/ineAtlas.data'],
-        'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': F['url'] + 'descargas/' + f}
+        'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': DATOS + 'descargas/' + f}
                          for f in ('secciones.csv', 'municipios.csv', 'municipios_historico.csv', 'resultados_secciones_largo.csv',
                                    'secciones_municipales_europeas.csv', 'resultados_secciones_largo_municipales_europeas.csv')],
     }
@@ -292,11 +294,11 @@ Autor: {F['autor']}. Actualizado: {F['hoy']}. Licencia de los datos: CC BY 4.0 (
 - [Metodología y fuentes]({F['url']}metodologia.html)
 
 ## Datos descargables (CSV, UTF-8)
-- [secciones.csv]({F['url']}descargas/secciones.csv): una fila por sección censal INE 2023, resultados por elección y variables sociodemográficas.
-- [municipios.csv]({F['url']}descargas/municipios.csv): lo mismo por municipio.
-- [municipios_historico.csv]({F['url']}descargas/municipios_historico.csv): elecciones anteriores a 2004 por municipio (código INE actual).
-- [municipios_republica.csv]({F['url']}descargas/municipios_republica.csv): generales de 1933 y 1936 (Segunda República) por municipio actual, del Atlas Electoral de la Segunda República (UPF). Licencia CC BY-NC-SA 4.0.
-- [resultados_secciones_largo.csv]({F['url']}descargas/resultados_secciones_largo.csv): votos por sección, elección y familia política.
+- [secciones.csv]({DATOS}descargas/secciones.csv): una fila por sección censal INE 2023, resultados por elección y variables sociodemográficas.
+- [municipios.csv]({DATOS}descargas/municipios.csv): lo mismo por municipio.
+- [municipios_historico.csv]({DATOS}descargas/municipios_historico.csv): elecciones anteriores a 2004 por municipio (código INE actual).
+- [municipios_republica.csv]({DATOS}descargas/municipios_republica.csv): generales de 1933 y 1936 (Segunda República) por municipio actual, del Atlas Electoral de la Segunda República (UPF). Licencia CC BY-NC-SA 4.0.
+- [resultados_secciones_largo.csv]({DATOS}descargas/resultados_secciones_largo.csv): votos por sección, elección y familia política.
 """
     open(os.path.join(WEB, 'llms.txt'), 'w', encoding='utf-8').write(t)
 
