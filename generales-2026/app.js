@@ -342,11 +342,17 @@
     }
     const line = hex(css('--map-line') || '#ffffff');
     // Límites entre municipios en blanco (en el modo oscuro, en el color del fondo), también con las secciones a la vista
-    // (Nacho, 1-12); el municipio bajo el ratón se resalta en negro (capa 'hl')
+    // (Nacho, 1-12); el municipio bajo el ratón se resalta en negro (capa 'hl'). Entre secciones, un límite gris oscuro fino
+    // y semitransparente (el blanco se perdía entre las calles), para distinguirlas sin confundirlas con el de los municipios (Nacho, 1-12)
+    if (!conAg && secVisible()) Object.keys(SEC).forEach(p => {
+      if (!secHas(p)) return;
+      L.push(new deck.PathLayer({ id: 'secline' + p, data: SEC[p].polys, getPath: o => o.ring, getColor: [40, 40, 40, view.zoom >= 10 ? 125 : 90],
+        widthUnits: 'pixels', getWidth: view.zoom >= 10 ? .9 : .7, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
+    });
     if (secVisible()) {
       const fuerte = !!TMUN || view.zoom >= 10;
       L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...line, fuerte ? 235 : 200],
-        widthUnits: 'pixels', getWidth: view.zoom >= 10 ? 1.8 : fuerte ? 1.5 : 1, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
+        widthUnits: 'pixels', getWidth: view.zoom >= 10 ? 1.8 : 1.5, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
     } else if (view.zoom >= 6.6) {
       L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...line, 150], widthUnits: 'pixels', getWidth: view.zoom >= 8.5 ? .9 : .4 }));
     }
@@ -384,8 +390,9 @@
   let bCal = null;        // botón «Ver calles / Quitar calles» (se crea con los controles)
   let leyMun = '';
   function redraw() {
-    if (TMUN && typeof legend === 'function') {   // la leyenda del municipio depende de sus secciones: se rehace cuando llegan
-      const S = SEC[TPROVS[0]], k = st.y + '|' + VERD + '|' + (S ? Object.keys(S.d).length : 0);
+    if (typeof legend === 'function') {   // la leyenda depende de las secciones («solo por municipio»): se rehace cuando llegan
+      const S = TMUN ? SEC[TPROVS[0]] : null, hay = Object.values(SEC).some(x => x.d[st.y + '_part']);
+      const k = st.y + '|' + VERD + '|' + (S ? Object.keys(S.d).length : 0) + '|' + hay;
       if (k !== leyMun) { leyMun = k; try { legend(); } catch (e) { leyMun = ''; } }
     }
     attr.hidden = !conCalles() && !marca;
@@ -610,7 +617,7 @@
   const nomF = (f, y) => { const dn = (META.directo || {}).nombres; if (dn && dn[f.cod] && y.startsWith((META.directo || {}).eleccion || '-')) return dn[f.cod]; const a = (META.alias || {})[f.cod] || [], yr = y.replace(/^\D/, '').slice(0, 4), m = a.find(([hasta]) => yr < hasta); return m ? m[1] : f.nombre; };
   // Segunda República (1933 y 1936): se votaba a candidatos en listas abiertas, con varios votos por elector
   const REPUBLICA = y => /^19[23]\d_/.test(y);
-  const nomE = y => { const e = ELEC.find(e => e.cod === y); return e.nombre + (e.secciones === false ? ' (solo por municipio)' : ''); };
+  const nomE = y => { const e = ELEC.find(e => e.cod === y); return e.nombre + (e.secciones === false && !Object.values(SEC).some(S => S.d[y + '_part']) ? ' (solo por municipio)' : ''); };   // con secciones cargadas (p. ej. de la copia del 29N), no
   function legend() {
     const el = $('#legend');
     if (st.v === 'gana') {
@@ -1205,7 +1212,7 @@
     const worker = ESPN > 0 ? Promise.reject(0) : fetch(DIRURL.replace(/resultados\.json.*$/, 'secciones/' + p + '.json') + '?t=' + encodeURIComponent(v), { cache: 'no-store', signal: c.signal })
       .then(r => { clearTimeout(to); return r.status === 404 ? null : r.ok ? r.json() : Promise.reject(r.status); });   // 404: esa provincia aún no tiene mesas
     worker.catch(() => { clearTimeout(to); return copia(); })
-      .then(D => { if (!D) return; llenaSecc(p, D); VERD++; redraw(); })
+      .then(D => { if (!D) return; llenaSecc(p, D); VERD++; try { legend(); } catch (e) { /* leyenda aún sin montar */ } redraw(); })
       .catch(() => { delete SECCV[p]; });   // fallo de red: se reintenta al mover el mapa
   }
   function llenaSecc(p, D) {
