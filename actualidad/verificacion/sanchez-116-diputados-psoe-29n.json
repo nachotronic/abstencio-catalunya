@@ -6,7 +6,7 @@
   },
   "cifras": [
     {
-      "texto": "Sánchez se va con 116 diputados y más votos",
+      "texto": "Sánchez dimite con 116 diputados y más votos",
       "cifra": "116",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/sanchez-116-diputados-psoe-29n.json')['variables'][\"DIP['2026']\"]"
     },

@@ -6144,7 +6144,7 @@ PIEZAS += [dict(
 ANTETITULOS['abstencion-psoe-investidura-feijoo-29n'] = 'La investidura'
 PIEZAS += [dict(
     slug='sanchez-116-diputados-psoe-29n', fecha='2026-12-01',
-    titulo='Sánchez se va con 116 diputados y más votos que en 2023, pero menos porcentaje',
+    titulo='Sánchez dimite con 116 diputados y más votos que en 2023, pero menos porcentaje',
     descripcion='El PSOE saca 8,17 millones de votos, su mejor cifra desde 2008, y baja del 31,7 al 28,9 %. Pierde nueve escaños, tres en Barcelona, y gana cuatro.',
     serie='29n', figura=0,
     compara='Los diputados del PSOE en las 17 elecciones generales desde 1977; votos, porcentaje y diputados en las seis con Pedro Sánchez de candidato; el cambio por provincia y municipio desde 2023.',
@@ -6158,7 +6158,7 @@ PIEZAS += [dict(
 ANTETITULOS['sanchez-116-diputados-psoe-29n'] = 'El PSOE'
 PIEZAS += [dict(
     slug='voto-exterior-escanos-viernes-29n', fecha='2026-12-01',
-    titulo='Voto exterior: los escaños que pueden cambiar el viernes 4 de diciembre',
+    titulo='Voto exterior (CERA): los escaños que pueden cambiar el viernes 4 de diciembre',
     descripcion='En 11 provincias el último escaño está a menos votos de los que llegaron de fuera en 2023. Al Frente Amplio le faltan 122 en Asturias; al PSOE, 1.619 en A Coruña.',
     serie='29n', figura=0,
     compara='En cada provincia, cuántos votos nuevos le faltan a la siguiente candidatura para quitar el último escaño, frente a los votos válidos del exterior de 2023; el reparto del 29N con el voto exterior de 2023 sumado.',
