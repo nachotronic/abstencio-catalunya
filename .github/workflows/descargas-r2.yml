@@ -6,7 +6,7 @@
 name: "Descargas: subir a R2"
 on:
   push:
-    branches: [main, claude/project-thread-tbd60u]   # la rama, solo para la prueba antes de fusionar (Nacho, OK 1-12)
+    branches: [main]
     paths: ['generales-2026/descargas/**', '.github/workflows/descargas-r2.yml']
   workflow_dispatch:
 permissions:
@@ -55,7 +55,7 @@ jobs:
           for f in *.csv *.txt; do
             u="https://$DOMINIO/generales-2026/descargas/$f"
             local=$(sha256sum "$f" | cut -d' ' -f1)
-            remoto=$(curl -sfL "$u" | sha256sum | cut -d' ' -f1)
+            remoto=$( (curl -sfL --retry 3 --retry-all-errors "$u" || true) | sha256sum | cut -d' ' -f1)
             if [ "$local" = "$remoto" ]; then echo "OK  $u"; else echo "MAL $u"; mal=1; fi
           done
           curl -sI "https://$DOMINIO/generales-2026/descargas/municipios.csv" | grep -i -E "^(http|content-type|content-length|access-control)" || true
