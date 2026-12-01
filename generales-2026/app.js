@@ -76,6 +76,11 @@
     polygon.forEach(([x, y]) => { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); });
   });
   const SEC = {};           // prov -> {d, polys}
+  // El 29N, con el seccionado del INE de 2026 (el de Interior): las secciones de 2023 que cambiaron se cambian por las de 2026
+  // (data/sec26/<prov>.json, de src/secciones_2026.py; Nacho, 1-12). Las demás elecciones siguen con las de 2023.
+  const SEC26 = {}, pide26 = {};
+  const es26 = y => !!(META.directo && y && y.startsWith(META.directo.eleccion));
+  const SX = (p, y = st.y) => es26(y) && SEC26[p] ? SEC26[p] : SEC[p];
   let SECC = null, VERD = 0; const SECCV = {};
   const PAGP = {}; let AGREG = '', AGD = null, AGMANO = false, HAG = null, HAGP = null; const AGUMBRAL = 0.10, HAGN = {};   // mapa por provincias ('PR') o comunidades ('CM') del directo (ver agregados)   // secciones del directo (ver seccDirecto) y versión de los datos del directo
   const loading = new Set();
@@ -180,7 +185,7 @@
   let marca = null;       // dirección buscada: punto (y la calle entera si no hay número)
 
   function secVisible() { const v = !!TMUN || view.zoom >= 7.3; if (v && !BARP) pideBar(); return v; }
-  function secHas(p) { return SEC[p] && SEC[p].d[st.y + '_part']; }
+  function secHas(p) { const S = SX(p); return S && S.d[st.y + '_part']; }
 
   // ---------- callejero: calles, nombres de calles y de barrios encima de las secciones al acercarse (OpenFreeMap,
   // teselas vectoriales con datos de OpenStreetMap, sin clave). Se puede quitar con el botón «Quitar calles».
@@ -349,7 +354,7 @@
     if (!conAg && secVisible()) {
       Object.keys(SEC).forEach(p => {
         if (!secHas(p)) return;
-        const S = SEC[p];
+        const S = SX(p);
         L.push(new deck.SolidPolygonLayer({
           id: 'sec' + p, data: S.polys, getPolygon: o => o.polygon, getFillColor: o => color(S.d, o.i),
           pickable: true, updateTriggers: { getFillColor: trig },
@@ -362,7 +367,7 @@
     // y semitransparente (el blanco se perdía entre las calles), para distinguirlas sin confundirlas con el de los municipios (Nacho, 1-12)
     if (!conAg && secVisible()) Object.keys(SEC).forEach(p => {
       if (!secHas(p)) return;
-      L.push(new deck.PathLayer({ id: 'secline' + p, data: SEC[p].polys, getPath: o => o.ring, getColor: [40, 40, 40, view.zoom >= 10 ? 125 : 90],
+      L.push(new deck.PathLayer({ id: 'secline' + p, data: SX(p).polys, getPath: o => o.ring, getColor: [40, 40, 40, view.zoom >= 10 ? 125 : 90],
         widthUnits: 'pixels', getWidth: view.zoom >= 10 ? .9 : .7, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
     });
     // límites entre distritos censales del mismo municipio, más marcados que los de sección: los lados que comparten dos
@@ -417,7 +422,7 @@
   let leyMun = '';
   function redraw() {
     if (typeof legend === 'function') {   // la leyenda depende de las secciones («solo por municipio»): se rehace cuando llegan
-      const S = TMUN ? SEC[TPROVS[0]] : null, hay = Object.values(SEC).some(x => x.d[st.y + '_part']);
+      const S = TMUN ? SX(TPROVS[0]) : null, hay = Object.keys(SEC).some(p => SX(p).d[st.y + '_part']);
       const k = st.y + '|' + VERD + '|' + (S ? Object.keys(S.d).length : 0) + '|' + hay;
       if (k !== leyMun) { leyMun = k; try { legend(); } catch (e) { leyMun = ''; } }
     }
@@ -440,11 +445,46 @@
     return pedido[y] || (pedido[y] = getR('e/' + y + '.json').then(d => { Object.assign(MUN, d); }).catch(e => { delete pedido[y]; throw e; }));
   }
   function aseguraSec(p, y) {
+    if (SEC[p] && es26(y) && !SEC26[p]) {   // primero, las secciones de 2026; sin ellas, el 29N va con las de 2023
+      if (!pide26[p]) pide26[p] = get('sec26/' + p + '.json').then(P => { SEC26[p] = arma26(p, P); }).catch(() => {}).then(() => { aseguraSec(p, st.y); redraw(); });
+      return;
+    }
     if (SECC && SEC[p] && META.directo && (y === META.directo.eleccion || y.startsWith(META.directo.eleccion + 'a'))) return seccDirecto(p);
     const e = ELEC.find(e => e.cod === y);
     if (!e || !e.aparte || !e.secciones || !SEC[p] || SEC[p].d[y + '_part']) return;
     const k = p + '_' + y; if (pedido[k]) return;
     pedido[k] = getR('sec/' + k + '.json').then(d => { Object.assign(SEC[p].d, d); redraw(); }).catch(() => delete pedido[k]);
+  }
+  // las secciones de la provincia para el 29N: las de 2023 que siguen igual y las nuevas de 2026. Cada nueva lleva las cifras de
+  // las de 2023 de las que sale (c23: una renumerada o retocada, o varias que se unieron, sumadas) o, si es parte de una
+  // partida, solo las tasas de la de 2023 que la contenía (madre); ni habitantes ni el 23J (src/secciones_2026.py)
+  const TASAS = ['renta_uc', 'pobreza', 'edad_media', 'mayores65', 'extranjeros', 'sin_derecho', 'estudios_sup_2021', 'paro_2021'];
+  function arma26(p, P) {
+    const S = SEC[p], d = S.d, n = d.cod.length, fuera = new Set(P.quita), sigue = [], nuevo = new Array(n).fill(-1);
+    for (let k = 0; k < n; k++) if (!fuera.has(k)) { nuevo[k] = sigue.length; sigue.push(k); }
+    const c23 = [...sigue.map(k => [k]), ...P.c23], madre = [...sigue.map(() => -1), ...P.madre];
+    const D = { cod: [...sigue.map(k => d.cod[k]), ...P.cod], c23 };
+    D.cod23 = c23.map((l, j) => l.length === 1 ? d.cod[l[0]] : madre[j] >= 0 ? d.cod[madre[j]] : null);
+    // media ponderada de una columna en las secciones de 2023 de la lista (con un solo elemento, su valor tal cual)
+    const media = (a, l, w) => { let t = 0, p = 0; for (const k of l) { const x = a[k], q = w ? w(k) : 1; if (x == null || q == null) return null; t += x * q; p += q; } return p ? t / p : null; };
+    const suma = (a, l) => l.reduce((t, k) => t == null || a[k] == null ? null : t + a[k], 0);
+    const cen = d['2023_07_censo'], par = d['2023_07_part'], pob = d.poblacion;
+    Object.entries(d).forEach(([c, a]) => {
+      if (!Array.isArray(a) || a.length !== n || c === 'cod' || c === 'poly' || (/^\D?\d{4}_/.test(c) && !c.startsWith('2023_07_'))) return;
+      D[c] = c23.map((l, j) => {
+        if (l.length === 1) return a[l[0]];
+        if (!l.length) return madre[j] >= 0 && TASAS.includes(c) ? a[madre[j]] : null;
+        if (c === 'poblacion' || c === '2023_07_censo') return suma(a, l);
+        if (c === '2023_07_part') return media(a, l, k => cen && cen[k]);
+        if (c === '2023_07_gana') return null;
+        if (c.startsWith('2023_07_')) return media(a, l, k => cen && par && cen[k] != null && par[k] != null ? cen[k] * par[k] : null);
+        return media(a, l, k => pob && pob[k]);
+      });
+    });
+    const polys = S.polys.filter(o => nuevo[o.i] >= 0).map(o => ({ ...o, i: nuevo[o.i] }));
+    const nv = decode({ poly: P.poly, S: P.S }).map(o => ({ ...o, i: o.i + sigue.length })).filter(o => !TMUN || D.cod[o.i].startsWith(TMUN));
+    if (esCan(p)) aCan(nv);
+    return { d: D, polys: polys.concat(nv) };
   }
   async function loadVisible() {
     if (!secVisible()) return;
@@ -563,7 +603,7 @@
     const dif = r => {
       if (!cmp || r.a || r.b || ['SUMAR', 'PODEMOS', 'SALF'].includes(r.f.cod) || (MUN.cod[mi].startsWith('31') && ['PP', 'UPN'].includes(r.f.cod))) return '—';
       const b = d['2023_07_' + r.f.cod], b0 = b ? b[i] || 0 : 0, dp = Math.round((r.v - b0) * 1000) / 10;
-      const v23 = V23 ? (V23[r.f.cod] ? V23[r.f.cod][i] : 0) : null, dv = val != null && v23 != null ? Math.round(r.v * val) - v23 : null;
+      const v23 = !V23 ? null : !V23[r.f.cod] ? 0 : d.c23 ? d.c23[i].reduce((t, k) => t == null || V23[r.f.cod][k] == null ? null : t + V23[r.f.cod][k], 0) : V23[r.f.cod][i], dv = val != null && v23 != null ? Math.round(r.v * val) - v23 : null;
       return `${sg(dp)}${Math.abs(dp).toFixed(1).replace('.', ',')}` + (dv != null ? `<small>${sg(dv)}${votos(Math.abs(dv))} v.</small>` : '');
     };
     // cabecera: color del más votado; el texto, blanco u oscuro según lo claro que sea ese color
@@ -602,7 +642,7 @@
       <dt>Edad media</dt><dd>${VARS.edad_media.fmt(d.edad_media[i])}</dd>
       <dt>Población extranjera</dt><dd>${pct(d.extranjeros[i])}</dd>
       <dt>Habitantes</dt><dd>${num(d.poblacion[i])}</dd></dl>`;
-    const b = isSec && BAR ? BAR.r[BAR.s[d.cod[i]]] : null;
+    const b = isSec && BAR ? BAR.r[BAR.s[d.cod[i]] ?? (d.cod23 ? BAR.s[d.cod23[i]] : undefined)] : null;
     if (b) h += `<p class="t-bar"><a href="${new URL('../' + b[1], RAIZ || location.href).href}">Ver el barrio: ${escH(b[0])} →</a></p>`;
     return h;
   }
@@ -611,7 +651,7 @@
     const o = info.object, id = o && info.layer.id;
     if (!o) { if (hover) { hover = null; redraw(); } return; }
     if (id === 'agreg') { const k = agKey(o); if (!hover || hover.key !== 'agreg' + k) { hover = { key: 'agreg' + k, polys: PROVP.filter(p => agKey(p) === k) }; redraw(); } return; }
-    const all = id.startsWith('sec') ? SEC[id.slice(3)].polys : MUNP;
+    const all = id.startsWith('sec') ? SX(id.slice(3)).polys : MUNP;
     if (!hover || hover.key !== id + o.i) { hover = { key: id + o.i, polys: all.filter(p => p.i === o.i) }; redraw(); }
   }
   function setHover(info, pin) {
@@ -623,7 +663,7 @@
       if (!hover || hover.key !== 'agreg' + k) { hover = { key: 'agreg' + k, polys: PROVP.filter(p => agKey(p) === k) }; redraw(); }
       return;
     }
-    const d = isSec ? SEC[id.slice(3)].d : MUN, all = isSec ? SEC[id.slice(3)].polys : MUNP;
+    const d = isSec ? SX(id.slice(3)).d : MUN, all = isSec ? SX(id.slice(3)).polys : MUNP;
     tipAbierta = [d, o.i, isSec]; tip.innerHTML = CERRAR + ficha(d, o.i, isSec); tip.hidden = false;
     colocaTip(info);
     if (!hover || hover.key !== id + o.i) { hover = { key: id + o.i, polys: all.filter(p => p.i === o.i) }; redraw(); }
@@ -643,14 +683,14 @@
   const nomF = (f, y) => { const dn = (META.directo || {}).nombres; if (dn && dn[f.cod] && y.startsWith((META.directo || {}).eleccion || '-')) return dn[f.cod]; const a = (META.alias || {})[f.cod] || [], yr = y.replace(/^\D/, '').slice(0, 4), m = a.find(([hasta]) => yr < hasta); return m ? m[1] : f.nombre; };
   // Segunda República (1933 y 1936): se votaba a candidatos en listas abiertas, con varios votos por elector
   const REPUBLICA = y => /^19[23]\d_/.test(y);
-  const nomE = y => { const e = ELEC.find(e => e.cod === y); return e.nombre + (e.secciones === false && !Object.values(SEC).some(S => S.d[y + '_part']) ? ' (solo por municipio)' : ''); };   // con secciones cargadas (p. ej. de la copia del 29N), no
+  const nomE = y => { const e = ELEC.find(e => e.cod === y); return e.nombre + (e.secciones === false && !Object.keys(SEC).some(p => SX(p, y).d[y + '_part']) ? ' (solo por municipio)' : ''); };   // con secciones cargadas (p. ej. de la copia del 29N), no
   function legend() {
     const el = $('#legend');
     if (st.v === 'gana') {
       const y = st.y, ag = agActivo();
       // en el mapa de una comunidad o provincia (?t=), solo los partidos que ganan algo dentro de ella
       // en el de un municipio, los que ganan alguna de sus secciones (cuando ya han llegado)
-      const S = TMUN && SEC[TPROVS[0]], gs = S && S.d[y + '_gana'] ? S.polys.map(o => S.d[y + '_gana'][o.i]) : null;
+      const S = TMUN && SX(TPROVS[0], y), gs = S && S.d[y + '_gana'] ? S.polys.map(o => S.d[y + '_gana'][o.i]) : null;
       const used = new Set(ag ? Object.entries(agDatos()[AGREG]).filter(([k]) => enTP(k)).map(([, o]) => o.gana)
         : gs || (MUN[y + '_gana'] || []).filter((g, i) => enT(MUN.cod[i])));
       const dir = META.directo && y === META.directo.eleccion && (!gs || gs.some(g => g == null || (g < 0 && g !== EMPATE)));   // el 29N: en gris, lo que aún no tiene mesas escrutadas
@@ -808,7 +848,7 @@
       loading.delete(p);
     }
     aseguraSec(p, st.y);
-    const S = SEC[p], o = S && S.polys.find(o => dentro(pt, o.polygon));
+    const S = SX(p), o = S && S.polys.find(o => dentro(pt, o.polygon));
     const conSec = o && secHas(p);
     const [d, k, isSec] = conSec ? [S.d, o.i, true] : [MUN, i, false];
     hover = { key: (isSec ? 'sec' + p : 'mun') + k, polys: (isSec ? S.polys : MUNP).filter(q => q.i === k) };
@@ -1242,7 +1282,7 @@
       .catch(() => { delete SECCV[p]; });   // fallo de red: se reintenta al mover el mapa
   }
   function llenaSecc(p, D) {
-    const y = META.directo.eleccion, S = SEC[p], n = S.d.cod.length, idx = {}; S.d.cod.forEach((c, i) => idx[c] = i);
+    const y = META.directo.eleccion, S = SX(p, y), n = S.d.cod.length, idx = {}; S.d.cod.forEach((c, i) => idx[c] = i);
     const vacio = () => { const o = { part: new Array(n).fill(null), gana: new Array(n).fill(-1) }; FCOD.forEach(c => o[c] = new Array(n).fill(null)); return o; };
     if (D.av) [0, 1].forEach(k => {
       const o = vacio(); let hay = false;
