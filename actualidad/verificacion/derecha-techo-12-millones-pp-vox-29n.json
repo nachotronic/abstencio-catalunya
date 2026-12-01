@@ -226,11 +226,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"1.330.626\"]"
     },
     {
-      "texto": "y Vox ganan votos en las 52 provincias. Las que",
-      "cifra": "52",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"len(P26)\"]"
-    },
-    {
       "texto": "que más suman son Madrid (+385.845), Barcelona (+314.996),",
       "cifra": "385.845",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['28']\"]"
@@ -239,21 +234,6 @@
       "texto": "Madrid (+385.845), Barcelona (+314.996), Valencia/València",
       "cifra": "314.996",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['08']\"]"
-    },
-    {
-      "texto": "(+314.996), Valencia/València (+149.324), Santa Cruz de Tenerife",
-      "cifra": "149.324",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['46']\"]"
-    },
-    {
-      "texto": "Santa Cruz de Tenerife (+116.442) y Sevilla (+115.546);",
-      "cifra": "116.442",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['38']\"]"
-    },
-    {
-      "texto": "Tenerife (+116.442) y Sevilla (+115.546); en Santa Cruz de Tenerife,",
-      "cifra": "115.546",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['41']\"]"
     },
     {
       "texto": "Cataluña: PP y Vox suman allí un 58,2 % más votos que en 2023.",
@@ -267,16 +247,6 @@
     },
     {
       "texto": "crece un 84,6 %, Lleida un 67,2 % y Barcelona un 55,8",
-      "cifra": "67,2",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['25']\"]"
-    },
-    {
-      "texto": "un 67,2 % y Barcelona un 55,8 %. Santa Cruz de Tenerife",
-      "cifra": "55,8",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['08']\"]"
-    },
-    {
-      "texto": "Tenerife también sube mucho (67,2 %), pero no es comparable:",
       "cifra": "67,2",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['25']\"]"
     },
@@ -299,16 +269,6 @@
       "texto": "Ourense (9,4 %) y Segovia (12,0 %).",
       "cifra": "12,0",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"CREC['40']\"]"
-    },
-    {
-      "texto": "PP y Vox ganan votos en 6.229 municipios y pierden",
-      "cifra": "6.229",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"N_SUBE\"]"
-    },
-    {
-      "texto": "6.229 municipios y pierden en 1.649, 1.583 de ellos con",
-      "cifra": "1.649",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"N_BAJA\"]"
     },
     {
       "texto": "municipios y pierden en 1.649, 1.583 de ellos con menos de",
@@ -381,12 +341,37 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['texto'][\"2,70\"]"
     },
     {
-      "texto": "La derecha gana votos en 6.229 municipios y pierde",
-      "cifra": "6.229",
+      "texto": "y Vox ganan votos en las 51 provincias en las que",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"len(TOP_P)\"]"
+    },
+    {
+      "texto": "(+314.996), Valencia/València (+149.324), Sevilla (+115.546)",
+      "cifra": "149.324",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['46']\"]"
+    },
+    {
+      "texto": "Valencia/València (+149.324), Sevilla (+115.546) y Alicante (+113.625).",
+      "cifra": "115.546",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['41']\"]"
+    },
+    {
+      "texto": "Sevilla (+115.546) y Alicante (+113.625).",
+      "cifra": "113.625",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"D23['03']\"]"
+    },
+    {
+      "texto": "Tenerife, PP y Vox ganan votos en 6.175 municipios y pierden",
+      "cifra": "6.175",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"N_SUBE\"]"
     },
     {
-      "texto": "6.229 municipios y pierde en 1.649Votos que ganan o",
+      "texto": "La derecha gana votos en 6.175 municipios y pierde",
+      "cifra": "6.175",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"N_SUBE\"]"
+    },
+    {
+      "texto": "6.175 municipios y pierde en 1.649Votos que ganan o",
       "cifra": "1",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/derecha-techo-12-millones-pp-vox-29n.json')['variables'][\"len(cs)\"]"
     }

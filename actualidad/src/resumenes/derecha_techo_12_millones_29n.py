@@ -71,16 +71,20 @@ PP_GANA = int(P26['PP'].sum() - P23['PP_NAV'].sum()); VOX_GANA = int(P26['VOX'].
 assert PP_GANA + VOX_GANA == GANA
 
 # ---------------------------------------------------------------- comunidades y provincias
+SIN23 = '38'   # Santa Cruz de Tenerife: Vox no se presentó en 2023; fuera de las comparaciones con 2023 (regla de Nacho)
 CC = []
 for k, (nom, _, cs) in R.CCAA.items():
-    a, b, e = (sum(int(s[c]) for c in cs) for s in (B26, B23, B11))
-    CC.append(dict(nom=nom, v26=a, d23=a - b, p23=100 * (a / b - 1), d11=a - e))
+    a, e = (sum(int(s[c]) for c in cs) for s in (B26, B11))
+    cs23 = [c for c in cs if c != SIN23]   # Canarias: el cambio desde 2023, solo con Las Palmas
+    a23, b23 = (sum(int(s[c]) for c in cs23) for s in (B26, B23))
+    CC.append(dict(nom=nom + ('*' if cs23 != cs else ''), v26=a, d23=a23 - b23, p23=100 * (a23 / b23 - 1), d11=a - e))
 CC.sort(key=lambda x: -x['d23'])
 assert [x['nom'] for x in CC[:3]] == ['Andalucía', 'Cataluña', 'Comunidad de Madrid']
 D23 = {c: int(B26[c] - B23[c]) for c in P26.index}
 D11 = {c: int(B26[c]) - B11[c] for c in P26.index}
 assert min(D23.values()) > 0
-TOP_P = sorted(D23, key=lambda c: -D23[c])
+assert max((x for x in CC), key=lambda x: x['p23'])['nom'] == 'Cataluña'
+TOP_P = sorted([c for c in D23 if c != SIN23], key=lambda c: -D23[c])
 assert TOP_P[:2] == ['28', '08']
 CREC = {c: 100 * (B26[c] / B23[c] - 1) for c in P26.index}
 TOP_PCT = [c for c in sorted(CREC, key=lambda c: -CREC[c]) if c != '38']   # sin Santa Cruz de Tenerife (Vox no se presentó en 2023)
@@ -95,10 +99,11 @@ M26, M23 = R.M26, R.M23
 MB26 = M26['PP'] + M26['VOX']
 MB23 = (M23['PP_NAV'] + M23['VOX']).reindex(M26.index)
 MD = (MB26 - MB23).dropna().astype(int)
+MD = MD[~MD.index.str.startswith(SIN23)]
 NOMM = R.MUNI['municipio']
 TOP_M = MD.sort_values(ascending=False).index[:10].tolist()
 N_SUBE, N_BAJA = int((MD > 0).sum()), int((MD < 0).sum())
-assert TOP_M[0] == '28079' and N_BAJA == 1649
+assert TOP_M[0] == '28079' and not any(c.startswith(SIN23) for c in TOP_M)
 PEQ_BAJA = int(((MD < 0) & (M26['censo'].reindex(MD.index) < 1000)).sum())
 
 # ---------------------------------------------------------------- gráficos
@@ -116,7 +121,7 @@ g_cc = figura(f'Andalucía, Cataluña y Madrid suman {mill(sum(x["d23"] for x in
               'Votos que ganan PP y Vox juntos entre 2023 y el 29N en cada comunidad',
               barras([(x['nom'].replace('Comunidad de ', '').replace('Región de ', '').replace('Comunitat ', 'C. '), x['d23'], 'var(--pp)', '+' + n(x['d23'])) for x in CC],
                      550000, 'Votos que gana la derecha en cada comunidad', W=400, ml=118, alto=22),
-              'Fuente: Ministerio del Interior, escrutinio provisional del 29N y resultados de 2023, los dos sin el voto exterior. En 2023, el PP con UPN en Navarra.',
+              'Fuente: Ministerio del Interior, escrutinio provisional del 29N y resultados de 2023, los dos sin el voto exterior. En 2023, el PP con UPN en Navarra. * Canarias, solo Las Palmas: en Santa Cruz de Tenerife, Vox no se presentó en 2023.',
               tabla=(['Comunidad', 'PP y Vox el 29N', 'Desde 2023', '% de crecimiento', 'Desde el bloque de 2011*'],
                      [[x['nom'], n(x['v26']), '+' + n(x['d23']), p(x['p23']), sg(x['d11'])] for x in CC]))
 
@@ -139,6 +144,7 @@ g_prov = figura('Dónde gana más votos la derecha',
 TRM = [100, 1000, 5000, 20000]
 VAR = ['var(--d0)', 'var(--d1)', 'var(--d2)', 'var(--d3)', 'var(--d4)']
 COLM = {c: ('var(--dn)' if v < 0 else VAR[sum(v >= t for t in TRM)]) for c, v in MD.items()}
+COLM.update({c: 'var(--grid)' for c in M26.index if c.startswith(SIN23)})
 EXTRA = {c: f'PP y Vox: {n(int(MB26[c]))} votos, {sg(MD[c])} desde 2023'
          for c in MD.index if M26.at[c, 'censo'] >= 2000}
 ESTILO_M = ('<style>[data-m29="der"]{--d0:color-mix(in srgb,var(--pp) 15%,var(--bg));--d1:color-mix(in srgb,var(--pp) 35%,var(--bg));'
@@ -146,7 +152,7 @@ ESTILO_M = ('<style>[data-m29="der"]{--d0:color-mix(in srgb,var(--pp) 15%,var(--
 g_mun = figura(f'La derecha gana votos en {n(N_SUBE)} municipios y pierde en {n(N_BAJA)}',
                'Votos que ganan o pierden PP y Vox juntos entre 2023 y el 29N en cada municipio. Pasa el dedo o el ratón para ver los votos de cada candidatura',
                mapa29n.caja('der'),
-               'Fuente: Ministerio del Interior, sin el voto exterior. Tramos: hasta 100, 1.000, 5.000, 20.000 y más votos; en gris, donde la derecha pierde votos. En los municipios de 2.000 electores o más, la ventana da la suma de PP y Vox.',
+               'Fuente: Ministerio del Interior, sin el voto exterior. Tramos: hasta 100, 1.000, 5.000, 20.000 y más votos; en gris oscuro, donde la derecha pierde votos; en gris claro, la provincia de Santa Cruz de Tenerife, sin comparación porque Vox no se presentó en 2023. En los municipios de 2.000 electores o más, la ventana da la suma de PP y Vox.',
                leyenda=[('Gana votos (más oscuro, más votos)', 'var(--pp)'), ('Pierde votos', '#6b6b6b')],
                tabla=(['Municipio', 'Provincia', 'PP y Vox el 29N', 'Desde 2023'],
                       [[NOMM[c], NP[c[:2]], n(int(MB26[c])), '+' + n(int(MD[c]))] for c in TOP_M]))
@@ -169,12 +175,12 @@ cuerpo = f'''<p data-tipo="contexto">Durante la campaña, Iván Redondo defendi�
 <p data-tipo="dato">Fueron a votar {n(MAS_VOTANTES)} personas más que en 2023 y la participación subió del {p(PART23)} al {p(PART26)} %, sin el voto exterior en los dos casos. PP y Vox ganaron {n(GANA)} votos: {n(PP_GANA)} el PP y {n(VOX_GANA)} Vox. Todas las demás candidaturas y el voto en blanco, juntos, ganaron {n(RESTO)}. Son saldos netos: los resultados no dicen quién cambió de papeleta ni quién votaba por primera vez.</p>
 <p data-tipo="dato">En porcentaje, el récord sigue siendo de 2011. PP y Vox tienen el {p(PCT26_C)} % de los votos a candidaturas; el bloque de Rajoy y Rosa Díez tuvo el {p(PCT_C["2011_11"])} %. Su porcentaje sube desde el {p(PCT23_C)} % de 2023, pero buena parte del salto en votos llega porque ha votado mucha más gente: hay {n(int(P26["censo"].sum() - P23["censo"].sum()))} electores más dentro de España que en 2023 y la participación es la más alta desde 1982. Ese aumento de la participación «no benefició al PSOE», tituló <a href="{U_ESP_PART}">El Español</a>.</p>
 <h2>Dónde ha crecido más</h2>
-<p data-tipo="dato">En votos, la derecha crece más donde hay más votantes. Andalucía aporta {n(CC[0]["d23"])} votos más, Cataluña {n(CC[1]["d23"])} y la Comunidad de Madrid {n(CC[2]["d23"])}: entre las tres, {n(sum(x["d23"] for x in CC[:3]))}, casi la mitad del total. PP y Vox ganan votos en las 52 provincias. Las que más suman son {lista(TOP_P[:5], lambda c: f"{NP[c]} (+{n(D23[c])})")}; en Santa Cruz de Tenerife, Vox no se presentó en 2023.</p>
+<p data-tipo="dato">En votos, la derecha crece más donde hay más votantes. Andalucía aporta {n(CC[0]["d23"])} votos más, Cataluña {n(CC[1]["d23"])} y la Comunidad de Madrid {n(CC[2]["d23"])}: entre las tres, {n(sum(x["d23"] for x in CC[:3]))}, casi la mitad del total. PP y Vox ganan votos en las 51 provincias en las que se pueden comparar con 2023; en Santa Cruz de Tenerife, Vox no se presentó entonces. Las que más suman son {lista(TOP_P[:5], lambda c: f"{NP[c]} (+{n(D23[c])})")}.</p>
 {g_cc}
-<p data-tipo="dato">En proporción, el crecimiento más fuerte está en Cataluña: PP y Vox suman allí un {p(CAT["p23"])} % más votos que en 2023. Girona crece un {p(CREC["17"])} %, Lleida un {p(CREC["25"])} % y Barcelona un {p(CREC["08"])} %. Santa Cruz de Tenerife también sube mucho ({p(CREC["38"])} %), pero no es comparable: en 2023 Vox no presentó lista allí. Donde menos crece es en {lista(TOP_PCT[-4:][::-1], lambda c: f"{NP[c]} ({p(CREC[c])} %)")}.</p>
+<p data-tipo="dato">En proporción, el crecimiento más fuerte está en Cataluña: PP y Vox suman allí un {p(CAT["p23"])} % más votos que en 2023. Girona crece un {p(CREC["17"])} %, Lleida un {p(CREC["25"])} % y Barcelona un {p(CREC["08"])} %. Donde menos crece es en {lista(TOP_PCT[-4:][::-1], lambda c: f"{NP[c]} ({p(CREC[c])} %)")}.</p>
 {g_prov}
 <h2>Municipio a municipio</h2>
-<p data-tipo="dato">PP y Vox ganan votos en {n(N_SUBE)} municipios y pierden en {n(N_BAJA)}, {n(PEQ_BAJA)} de ellos con menos de 1.000 electores. El mayor salto está en Madrid capital, con {n(int(MD["28079"]))} votos más; después vienen {lista(TOP_M[1:5], lambda c: f"{NOMM[c]} (+{n(int(MD[c]))})")}.</p>
+<p data-tipo="dato">Sin contar la provincia de Santa Cruz de Tenerife, PP y Vox ganan votos en {n(N_SUBE)} municipios y pierden en {n(N_BAJA)}, {n(PEQ_BAJA)} de ellos con menos de 1.000 electores. El mayor salto está en Madrid capital, con {n(int(MD["28079"]))} votos más; después vienen {lista(TOP_M[1:5], lambda c: f"{NOMM[c]} (+{n(int(MD[c]))})")}.</p>
 {g_mun}
 <h2>Frente a 2011</h2>
 <p data-tipo="dato">Frente al bloque de 2011, el de Rajoy y Rosa Díez, PP y Vox tienen hoy más votos en {N_MAS11} provincias y menos en {len(BAJA11)}, casi todas de Galicia y Castilla y León: {lista(BAJA11[:5], lambda c: NP[c])}, entre otras. Aquí hay que ir con cuidado: los votos de 2011 incluyen el voto exterior y los del 29N todavía no, y en Galicia el voto de fuera pesa mucho. El viernes se verá cuántas de esas provincias superan también el récord de 2011.</p>
