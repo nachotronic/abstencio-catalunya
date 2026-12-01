@@ -65,7 +65,7 @@ print('Provincias más Vox:', list(v29.sort_values(ascending=False).index[:2]), 
 assert list(v29.sort_values(ascending=False).index[:2]) == ['04', '30'] and (v29 - v23).drop('38').idxmax() == '26'
 # cifras citadas de piezas ya publicadas: deben aparecer literalmente en ellas
 pub = {'de-donde-salen-votos-vox-29n': ['Araba/Álava (56 %', 'Bizkaia (55 %', '381.596', 'de −0,40 comparando', 'entre el 21 % y el 25 %', '236.837', '164.453'],
-       'vox-cambio-secciones-29n': ['correlación de 0,02 dentro de cada provincia', 'Bellavista (Sevilla)Sevilla51,3 %234', '28.740 de las 31.269']}
+       'vox-cambio-secciones-29n': ['correlación de 0,02 dentro de cada provincia', 'El Ejido, secc. 01-013Almería43,7 %327', '28.740 de las 31.269']}
 for slug, frases in pub.items():
     t = re.sub(r'<[^>]+>', '', (R / f'actualidad/{slug}/index.html').read_text()).replace('\xa0', ' ')
     for f in frases:
