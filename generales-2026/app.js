@@ -367,8 +367,8 @@
     const DL = [];
     if (!conAg && (TMUN || view.zoom >= 10)) Object.keys(SEC).forEach(p => {
       if (!secHas(p)) return;
-      DL.push(new deck.PathLayer({ id: 'distline' + p, data: distritos(p), updateTriggers: { getPath: DIST[p] && DIST[p].length }, getPath: o => o, getColor: [25, 25, 25, 230],
-        widthUnits: 'pixels', getWidth: 2.2, jointRounded: true, capRounded: true }));
+      DL.push(new deck.PathLayer({ id: 'distline' + p, data: distritos(p), updateTriggers: { getPath: DIST[p] && DIST[p].length }, getPath: o => o, getColor: [25, 25, 25, 185],
+        widthUnits: 'pixels', getWidth: 1.2, jointRounded: true, capRounded: true }));
     });
     if (secVisible()) {
       const fuerte = !!TMUN || view.zoom >= 10;
