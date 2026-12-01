@@ -49,7 +49,12 @@ for y, e in AG.items():
         val += r['bl'] + sum(x[1] for x in r['c'])
         ps += sum(x[1] for x in r['c'] if x[3] == 'PSOE')
     VOT[y], PCT[y] = ps, 100 * ps / val
-# Wikipedia (es): 2008, 11.289.335 votos y 43,87 %; 2011, 7.003.511 y 28,76 %; 2023, 7.821.718 y 31,68 %
+# Cifras oficiales de Interior (tabla de la Wikipedia en inglés y español): las que se publican. Los microdatos por mesa de
+# agregados.json difieren en unos pocos votos (2015, 2008, 2023); se comprueba que la diferencia es menor de 100 y se usan las oficiales.
+VOT_OFICIAL = {'2008_03': 11289335, '2011_11': 7003511, '2015_12': 5545315, '2016_06': 5443846, '2019_04': 7513142, '2019_11': 6792199, '2023_07': 7821718}
+for k, v in VOT_OFICIAL.items():
+    assert abs(VOT[k] - v) < 100, (k, VOT[k], v)
+    VOT[k] = v
 assert abs(VOT['2008_03'] - 11289335) < 5 and VOT['2011_11'] == 7003511 and abs(VOT['2023_07'] - 7821718) < 100
 assert round(PCT['2011_11'], 2) == 28.76 and round(PCT['2023_07'], 2) == 31.68
 

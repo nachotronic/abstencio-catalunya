@@ -91,11 +91,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/sanchez-116-diputados-psoe-29n.json')['texto'][\"406.625\"]"
     },
     {
-      "texto": "cifra desde 2008, cuando sacó 11.289.334. Sánchez lo dijo en",
-      "cifra": "11.289.334",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/sanchez-116-diputados-psoe-29n.json')['variables'][\"VOT['2008_03']\"]"
-    },
-    {
       "texto": "La participación sube del 70,4 al 79,5 % sin el voto",
       "cifra": "70,4",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/sanchez-116-diputados-psoe-29n.json')['variables'][\"PART23\"]"
@@ -274,6 +269,11 @@
       "texto": "Coruña, para el que le faltan 1.619 votos para quitarle",
       "cifra": "1.619",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/sanchez-116-diputados-psoe-29n.json')['variables'][\"FALTA_COR\"]"
+    },
+    {
+      "texto": "cifra desde 2008, cuando sacó 11.289.335. Sánchez lo dijo en",
+      "cifra": "11.289.335",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/sanchez-116-diputados-psoe-29n.json')['variables'][\"VOT['2008_03']\"]"
     }
   ],
   "externas": [
