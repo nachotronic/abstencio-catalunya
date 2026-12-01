@@ -1,0 +1,15 @@
+name: audiencia-mar01
+on:
+  push:
+    branches: [claude/project-thread-v8vaap]
+    paths: ['.github/audiencia/mar01.py', '.github/workflows/audiencia-mar01.yml']
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth requests
+      - run: python3 .github/audiencia/mar01.py
+        env:
+          CF: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          GSC: ${{ secrets.GSC_CREDENTIALS }}
