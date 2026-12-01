@@ -60,7 +60,8 @@ pen50 = [c for c in c50.index if c[:2] not in ('35', '38', '07')]
 C['tias'] = {
     'espana': {k: r1(ES[k]) for k in B}, 'espana_23': {k: r1(ES23[k]) for k in B},
     'tias': {k: r1(F26.at[TIAS, k]) for k in B}, 'tias_23': {k: r1(F23.at[TIAS, k]) for k in B},
-    'otros_espana': r1(100 - ES[B].sum()), 'otros_tias': r1(100 - F26.loc[TIAS, B].sum()),
+    'otros_espana': r1(100 - ES[B].sum()), 'otros_tias': r1(100 - F26.loc[TIAS, B].sum()),   # todo lo demás, blancos incluidos
+    'cc_tias': r1(100 * M.at[TIAS, 'CC'] / M.at[TIAS, 'validos']),
     'dist': r1(dist[TIAS]), 'dist_23': r1(dist23[TIAS]), 'puesto_23': int(list(rk23.index).index(TIAS)) + 1,
     'n_10k': int(len(grandes)), 'censo': int(M.at[TIAS, 'censo']), 'ganador': G26[TIAS], 'ganador_23': G23.get(TIAS),
     'part': r1(100 * M.at[TIAS, 'votantes'] / M.at[TIAS, 'censo']), 'part_espana': r1(100 * R.T26.votantes / R.T26.censo),
