@@ -12,8 +12,8 @@
    "calculo": "abs(RES['ps1'])*100"
   },
   {
-   "texto": "sección de Melilla y Vox al 51,3 % en Bellavista",
-   "cifra": "51,3",
+   "texto": "sección de Melilla y Vox al 43,7 % en una",
+   "cifra": "43,7",
    "calculo": "abs(RES['vx1'])*100"
   },
   {
