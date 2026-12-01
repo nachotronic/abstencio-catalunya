@@ -149,8 +149,17 @@ def main():
                 continue
             ref, esc, esc_ref, color = detalle(e['content']['$t'] + ' ' + e['title']['$t'])
             f = r['ficha']
+            # solo encuestas: el 30-11-2026 /encuestas/ cargó una entrada de resultados de Electográfica como si lo fuera
+            casa = f.get('Encuestadora') or casa_de_url(r['url'])
+            suma = sum(v for k, v in r['voto'].items() if v is not None and k != 'Participación')
+            motivo = ('la URL no es de una encuesta' if not re.search(r'[/-]encuesta-', r['url']) else
+                      'sin encuestadora' if not casa else
+                      f'el voto suma {suma:.1f} %' if not 60 <= suma <= 105 else '')
+            if motivo:
+                print(f'AVISO: descartada ({motivo}): {r["url"]}')
+                continue
             interna = 'interna' in titulo.lower() or any(c['term'] == 'Sondeos internos' for c in e.get('category', []))
-            encs.append({'publicado': r['publicado'], 'encuestadora': f.get('Encuestadora') or casa_de_url(r['url']), 'cliente': f.get('Cliente', ''),
+            encs.append({'publicado': r['publicado'], 'encuestadora': casa, 'cliente': f.get('Cliente', ''),
                          'campo': f.get('Fecha realización', ''), 'muestra': f.get('Muestra', ''), 'interna': interna,
                          'voto': {k: v for k, v in r['voto'].items() if v is not None}, 'escanos': esc,
                          'ref_voto': ref, 'ref_escanos': esc_ref, 'color': color,

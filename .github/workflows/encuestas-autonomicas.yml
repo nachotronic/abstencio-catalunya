@@ -16,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Electográfica
         run: python3 previsiones/src/autonomicas_2027.py
       - name: Commit si hay encuestas nuevas
@@ -28,6 +30,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
           git commit -m "Encuestas autonómicas 2027: actualización automática $(date -u +%F)"
+          # ninguna actualización puede cambiar title, H1, descripción, canonical ni URL de una página ya publicada
+          git fetch -q origin main
+          if ! python3 src/control_cabeceras.py --base origin/main --cabeza HEAD; then echo "::error::Cambian cabeceras de páginas publicadas: no se sube nada"; exit 1; fi
           GITHUB_TOKEN="${{ github.token }}" src/subir_a_main.sh --theirs
           echo "publicado=1" >> "$GITHUB_OUTPUT"
       - name: Avisar a IndexNow

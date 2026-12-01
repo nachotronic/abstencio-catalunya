@@ -4429,47 +4429,6 @@
      "ultima": ""
     },
     {
-     "publicado": "2026-05-30",
-     "encuestadora": "SigmaDos",
-     "cliente": "La 7",
-     "campo": "18–21/05/2026",
-     "muestra": "1.000 entrevistas",
-     "interna": false,
-     "voto": {
-      "PP 21/22\n🟥 PSOE 12/13\n🟩 VOX 9/10\n🟪 PODEMOS-IU-AV 2/3\n🟫 SALF": 2.7
-     },
-     "escanos": {
-      "PP": [
-       21,
-       22
-      ],
-      "PSOE": [
-       12,
-       13
-      ],
-      "VOX": [
-       9,
-       10
-      ],
-      "PODEMOS-IU-AV": [
-       2,
-       3
-      ]
-     },
-     "ref_voto": {},
-     "ref_escanos": {
-      "PODEMOS-IU-AV": 2.0,
-      "PSOE": 13.0,
-      "PP": 21.0,
-      "VOX": 9.0
-     },
-     "color": {},
-     "url": "https://www.electografica.com/2026/05/region-de-murcia-encuesta-sigmados-260530.html",
-     "fuente_original": "https://www.la7tv.es/articulo/politica/pp-acaricia-mayoria-absoluta-region-encuesta-sigma-dos-7/20260530092209069140.html",
-     "proxima": "2027",
-     "ultima": "28/05/2023"
-    },
-    {
      "publicado": "2026-06-01",
      "encuestadora": "SigmaDos",
      "cliente": "El Mundo",
