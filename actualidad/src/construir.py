@@ -2155,6 +2155,7 @@ PIEZAS = [
         fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://www.ine.es/jaxiT3/Tabla.htm?t=66592', 'INE, Censo anual de población: nivel de estudios por sección'), ('https://doi.org/10.3389/fpos.2025.1717586', 'Roig, Espinosa y Pavía, Frontiers in Political Science (2025)'), ('https://doi.org/10.3389/fpos.2021.688130', 'Rama, Cordero y Zagórski, Frontiers in Political Science (2021)')],
         enlaces=[],
         lugar='España',
+        actualizado='2026-12-01 08:00',
     ),
 ]
 
