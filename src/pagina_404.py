@@ -60,6 +60,7 @@ PLANTILLA = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <script>/* 1-12-2026: las descargas CSV se mudaron a R2 con la misma ruta */if(location.pathname.indexOf("/generales-2026/descargas/")===0)location.replace("https://datos.mapaelectoral.es"+location.pathname);</script>
+<script>/* 1-12-2026: los enlaces de algunos boletines (Amazon SES) llegan con un sufijo tras una doble barra, p. ej. /actualidad/pieza//1/0102…; llevamos a la pieza */(()=>{const p=location.pathname,i=p.indexOf("//");if(i>0)location.replace(p.slice(0,i+1)+location.search+location.hash)})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Voto nulo: esta página no está en el censo · Mapa Electoral</title>
 <meta name="description" content="Error 404: la página que buscas no existe o se ha mudado. Busca tu municipio o tu barrio.">

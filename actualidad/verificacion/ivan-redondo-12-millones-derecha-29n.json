@@ -1,0 +1,46 @@
+{
+ "pieza": "ivan-redondo-12-millones-derecha-29n",
+ "_datos_disponibles": {
+  "E": "dict"
+ },
+ "cifras": [
+  {
+   "texto": "nunca ha vuelto. En 2015 sumó 10,96 millones; en 2016, 11,18; en",
+   "cifra": "10,96 millones",
+   "calculo": "E['S'][3]['bloque']"
+  },
+  {
+   "texto": "10,96 millones; en 2016, 11,18; en abril de 2019, 11,33;",
+   "cifra": "11,18",
+   "calculo": "E['S'][4]['bloque']/1e6"
+  },
+  {
+   "texto": "11,18; en abril de 2019, 11,33; en noviembre de 2019,",
+   "cifra": "11,33",
+   "calculo": "E['S'][5]['bloque']/1e6"
+  },
+  {
+   "texto": "11,33; en noviembre de 2019, 10,45, su peor resultado de",
+   "cifra": "10,45",
+   "calculo": "E['S'][6]['bloque']/1e6"
+  },
+  {
+   "texto": "de la década; y en 2023, 11,27. Hacia atrás, tampoco:",
+   "cifra": "11,27",
+   "calculo": "E['S'][7]['bloque']/1e6"
+  },
+  {
+   "texto": "atrás, tampoco: en 2008 fueron 10,63 millones y en 2004, 9,76.",
+   "cifra": "10,63 millones",
+   "calculo": "E['S'][1]['bloque']"
+  },
+  {
+   "texto": "10,63 millones y en 2004, 9,76.",
+   "cifra": "9,76",
+   "calculo": "E['S'][0]['bloque']/1e6"
+  }
+ ],
+ "externas": [],
+ "ignorar": [],
+ "permitir_espana": []
+}

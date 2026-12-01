@@ -1574,7 +1574,8 @@ PIEZAS = [
                   fuente='Agencia Tributaria. Cálculo propio'),
     ),
     dict(
-        slug='ivan-redondo-12-millones-derecha-29n', fecha='2026-10-23', actualizado='2026-10-25 08:56',
+        slug='ivan-redondo-12-millones-derecha-29n', fecha='2026-10-23', actualizado='2026-12-01 10:11',
+        correcciones='1-12-2026: los votos de 2015 no incluían el voto exterior. Con él, el bloque de la derecha sumó 10,96 millones, no 10,93.',
         titulo='Los 12 millones de la derecha que cita Iván Redondo solo existieron una vez: en 2011', serie='29n', figura=0,
         descripcion='Desde entonces, PP, Vox, Ciudadanos y UPyD han sumado entre 10,45 y 11,33 millones de votos. La ecuación de Redondo, con Vox en el 20% y el PP en el 27-28%, exige un bloque más grande que el de 2023, y con los votos de entonces daría a la derecha 177 escaños: mayoría absoluta.',
         compara='Los votos del bloque de la derecha (PP, Vox, Ciudadanos, UPyD y UPN o Navarra Suma) en las generales de 2004 a 2023, con voto exterior; y una simulación mecánica de escaños con los votos de 2023 por provincia y el reparto de 2026 en varios escenarios de PP y Vox.',
@@ -6121,7 +6122,99 @@ PIEZAS += [dict(
              ('https://github.com/topojson/world-atlas', 'Natural Earth 1:50m, vía world-atlas (contornos)')],
     enlaces=[], lugar='Europa')]
 ANTETITULOS['izquierda-europa-consejo-europeo-29n'] = 'La izquierda en Europa'
-PORTADA_DELANTE = {'izquierda-europa-consejo-europeo-29n': '2026-12-01', 'vox-renta-estudios-29n': '2026-12-01', 'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
+# Tres piezas del 1-12 (Nacho, 1-12-2026 8:14: «De la 1 a la 3, Con citas mapa, doblemente chequeado todo y con gráficos con doble
+# comprobarción»): la abstención del PSOE en la investidura, los 116 diputados de Sánchez y los escaños que mueve el voto exterior.
+PIEZAS += [dict(
+    slug='abstencion-psoe-investidura-feijoo-29n', fecha='2026-12-01',
+    titulo='Investidura de Feijóo: con la abstención del PSOE saldría elegido aunque Vox votara en contra',
+    descripcion='El PP y UPN tienen 134 diputados. Con el PSOE abstenido, los noes serían como mucho 100; bastarían 83 abstenciones socialistas. En 2016 fueron 68.',
+    serie='29n', figura=0,
+    compara='Los diputados de cada grupo el 29N y los síes y noes de la segunda votación de investidura según quién se abstenga; la investidura de Rajoy de 2016.',
+    limites='Escaños del escrutinio provisional, sin el voto exterior, que se cuenta el 4 de diciembre y puede mover alguno. Los escenarios suponen que cada grupo vota en bloque; quien no vota sí ni se abstiene, vota no.',
+    calculo='Diputados por candidatura y provincia del escrutinio provisional de Interior, agrupados por familia (UPN-PP con el PP). Mayoría simple de la segunda votación: más síes que noes (artículo 99.3 de la Constitución). Script: investidura_abstencion_psoe_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR,
+             ('https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99', 'Constitución española, artículo 99'),
+             ('https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2016/22102016investidura.aspx', 'La Moncloa, Mariano Rajoy es reelegido presidente del Gobierno (29-10-2016)'),
+             ('https://naciodigital.cat/politica/labstencio-dun-psoe-dividit-fa-rajoy-president_85458_102.html', 'Nació Digital, la abstención de un PSOE dividido hace presidente a Rajoy (29-10-2016)'),
+             ('https://www.moncloa.com/2026/11/30/investidura-feijoo-pnv-psoe-3478256/', 'Moncloa.com, el PNV pide al PSOE que facilite la investidura de Feijóo (30-11-2026)'),
+             ('https://www.infobae.com/espana/2026/12/01/ni-pp-ni-vox-tienen-prisa-por-sentarse-a-negociar-mientras-el-psoe-descarta-facilitar-la-investidura-de-feijoo-es-un-debate-que-no-existe/', 'Infobae, ni PP ni Vox tienen prisa por negociar (1-12-2026)'),
+             ('https://theobjective.com/espana/politica/2026-12-01/dirigentes-psoe-investidura-feijoo-vox/', 'The Objective, dirigentes del PSOE piden abstenerse (1-12-2026)'),
+             ('https://theobjective.com/espana/politica/2026-12-01/feijoo-investidura-vox-negociacion/', 'The Objective, el PP apuesta por una investidura rápida (1-12-2026)'),
+             ('https://www.elespanol.com/espana/politica/20261130/pedro-sanchez-dimite-secretario-general-psoe-perder-elecciones/1003744477699_0.html', 'El Español, Sánchez dimite como líder del PSOE (30-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['abstencion-psoe-investidura-feijoo-29n'] = 'La investidura'
+PIEZAS += [dict(
+    slug='sanchez-116-diputados-psoe-29n', fecha='2026-12-01',
+    titulo='Sánchez dimite con 116 diputados y más votos que en 2023, pero menos porcentaje',
+    descripcion='El PSOE saca 8,17 millones de votos, su mejor cifra desde 2008, y baja del 31,7 al 28,9 %. Pierde nueve escaños, tres en Barcelona, y gana cuatro.',
+    serie='29n', figura=0,
+    compara='Los diputados del PSOE en las 17 elecciones generales desde 1977; votos, porcentaje y diputados en las seis con Pedro Sánchez de candidato; el cambio por provincia y municipio desde 2023.',
+    limites='2026 es el escrutinio provisional, sin el voto exterior, que se cuenta el 4 de diciembre y puede mover algún escaño. Las comparaciones por provincia y municipio con 2023 son sin el voto exterior los dos años; la serie nacional de 2015 a 2023, con él.',
+    calculo='Votos de Interior por provincia (agregados.json para 1982-2023, comprobados con la Wikipedia en español e inglés). Diputados de 2023 por provincia con el reparto de voto_util.py, que da los 121 oficiales. Script: sanchez_116_diputados_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR,
+             ('https://es.wikipedia.org/wiki/Partido_Socialista_Obrero_Espa%C3%B1ol#Resultados_electorales', 'Wikipedia, resultados electorales del PSOE (consulta del 1-12-2026)'),
+             ('https://www.elliberal.cat/2026/11/30/dimision-de-pedro-sanchez-discurso-integro-de-dimision-de-pedro-sanchez-illa-se-descarta-como-presidente-de-la-gestora/', 'El Liberal, discurso íntegro de la dimisión de Pedro Sánchez (30-11-2026)'),
+             ('https://www.elespanol.com/espana/politica/20261130/pedro-sanchez-dimite-secretario-general-psoe-perder-elecciones/1003744477699_0.html', 'El Español, Sánchez dimite como líder del PSOE (30-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['sanchez-116-diputados-psoe-29n'] = 'El PSOE'
+PIEZAS += [dict(
+    slug='voto-exterior-escanos-viernes-29n', fecha='2026-12-01',
+    titulo='Voto exterior (CERA): los escaños que pueden cambiar el viernes 4 de diciembre',
+    descripcion='En 11 provincias el último escaño está a menos votos de los que llegaron de fuera en 2023. Al Frente Amplio le faltan 122 en Asturias; al PSOE, 1.619 en A Coruña.',
+    serie='29n', figura=0,
+    compara='En cada provincia, cuántos votos nuevos le faltan a la siguiente candidatura para quitar el último escaño, frente a los votos válidos del exterior de 2023; el reparto del 29N con el voto exterior de 2023 sumado.',
+    limites='El voto exterior de 2026 no se conoce hasta el viernes; el de 2023 es solo una referencia: el censo de residentes fuera ha crecido un 19 % y cada elección vota distinto. Sumar se reparte entre el Frente Amplio y Podemos según sus votos del 29N en cada provincia.',
+    calculo='D\'Hondt con la barrera del 3 % de los votos válidos de cada provincia, comprobado contra los escaños de Interior en las 52. Votos nuevos: los que harían falta, sumados también a los válidos. Script: voto_exterior_viernes_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, INTERIOR_CERA,
+             ('https://www.ine.es/dyngs/Prensa/EG2026.htm', 'INE, Elecciones a Cortes Generales de 29 de noviembre de 2026, nota de prensa (9-10-2026)'),
+             ('https://www.eldebate.com/espana/20261130/voto-cera-cuando-cuenta-como-puede-cambiar-escanos-29n-cns_486657.html', 'El Debate, cuándo se cuenta el voto CERA (30-11-2026)'),
+             ('https://www.vozpopuli.com/espana/politica/el-voto-exterior-decide-cuatro-escanos-a-frente-amplio-le-bastan-122-votos-para-quitarle-un-diputado-al-psoe-en-asturias.html', 'Vozpópuli, el voto exterior decide cuatro escaños (30-11-2026)'),
+             ('https://www.laregion.es/lri/emigracion/voto-exterior-cambiar-manos-seis_1_20261201-4515349.html', 'La Región, el voto exterior puede cambiar de manos seis escaños (1-12-2026)'),
+             ('https://mioviedo.com/la-batalla-por-el-septimo-diputado-de-asturias-sigue-abierta/', 'MiOviedo, la batalla por el séptimo diputado de Asturias sigue abierta (1-12-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['voto-exterior-escanos-viernes-29n'] = 'El voto exterior'
+# El techo de la derecha (Nacho, 1-12-2026 8:49: «Algo sobre el techo electoral de la derecha en ESP? Los 14 millones? Los 12 que
+# decía redondo?»; 8:54: «Y con análisis de dónde ha crecido más en num total?»)
+PIEZAS += [dict(
+    slug='derecha-techo-12-millones-pp-vox-29n', fecha='2026-12-01',
+    titulo='PP y Vox rompen el techo de los 12 millones: 13,88 millones de votos, récord de la derecha',
+    descripcion='La derecha gana 2,7 millones de votos desde 2023, casi la mitad en Andalucía, Cataluña y Madrid. Le faltan 122.684 para los 14 millones: el viernes se cuenta el voto exterior.',
+    serie='29n', figura=0,
+    compara='Los votos del bloque de la derecha (PP, Vox, Ciudadanos, UPyD y UPN o Navarra Suma) en cada general desde 2004 y el 29N; lo que gana PP y Vox desde 2023 por comunidad, provincia y municipio, y frente al bloque de 2011 por provincia.',
+    limites='El 29N es el escrutinio provisional, sin el voto exterior, que se cuenta el 4 de diciembre. La serie nacional de 2004 a 2023 incluye el voto exterior; las comparaciones con 2023 por territorio, no. Las de 2011 mezclan 2011 con voto exterior y el 29N sin él. Son saldos netos: no dicen quién cambió de voto. En Santa Cruz de Tenerife, Vox no se presentó en 2023.',
+    calculo='Votos de Interior por provincia y municipio; en 2023, el PP con UPN en Navarra. Script: derecha_techo_12_millones_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, INTERIOR_CERA,
+             ('https://www.eldebate.com/espana/20261014/ivan-redondo-suma-discurso-remontada-psoe-sanchez-tiene-posibilidades-feijoo_469316.html', 'El Debate, Iván Redondo se suma al discurso de la remontada (14-10-2026)'),
+             ('https://www.elespanol.com/alicante/20261022/ivan-redondo-desembarca-alicante-teoria-remontada-psoe/1003744430892_0.html', 'El Español, Iván Redondo desembarca en Alicante con su teoría de la remontada del PSOE el 29-N (22-10-2026)'),
+             ('https://x.com/thewarroomblog', 'Iván Redondo, cuenta de X'),
+             ('https://www.elespanol.com/espana/politica/20261130/aumento-participacion-niveles-historicos-no-beneficio-psoe-sanchez-cayo-zonas-subio/1003744477386_0.html', 'El Español, el aumento de la participación no benefició al PSOE (30-11-2026)'),
+             ('https://www.ine.es/dyngs/Prensa/EG2026.htm', 'INE, Elecciones a Cortes Generales de 29 de noviembre de 2026, nota de prensa (9-10-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['derecha-techo-12-millones-pp-vox-29n'] = 'El techo de la derecha'
+# ¿Sube Vox donde gobierna? (Nacho, 1-12-2026 10:26: «Podemos ver si VOX sube donde gobierna?»; 10:35: «Pero repasas tus
+# correlaciones mejor. Y hazlo como reportaje largo largo»)
+PIEZAS += [dict(
+    slug='vox-gobierna-ayuntamientos-29n', fecha='2026-12-01',
+    titulo='Vox no sube más donde gobierna: en los ayuntamientos que comparte con el PP ganó 3,3 puntos el 29N y 3,4 en el resto',
+    descripcion='En los 74 ayuntamientos PP-Vox, Vox pasó del 16,6 % al 19,9 %. Con controles, la diferencia con municipios parecidos es de -0,16 puntos, y antes de gobernar tampoco se distinguían. En las comunidades, sube lo mismo donde gobierna que donde se fue en 2024.',
+    serie='29n', figura=0,
+    compara='El cambio del voto a Vox entre las generales de 2023 y el 29N en 74 ayuntamientos gobernados por PP y Vox, 39 con alcalde de Vox y 8 coaliciones rotas, frente al resto de municipios; y, como placebo, el cambio entre noviembre de 2019 y 2023.',
+    limites='Sin lista oficial: se usan los municipios con nombre en Newtral (17-2-2026) y Público (4-4-2026); faltan unos veinte gobiernos PP-Vox sin nombre y seis casos son dudosos. Datos por municipio, no por persona. El 29N, escrutinio provisional sin voto exterior; 2023, sin voto exterior. Sin Santa Cruz de Tenerife, donde Vox no se presentó en 2023. Las alcaldías de Vox son pueblos muy pequeños y no sirven para sacar conclusiones.',
+    calculo='Regresión del cambio de Vox por municipio, ponderada por electores, con efectos fijos de provincia y controles (voto a Vox en 2023, estudios superiores, renta por unidad de consumo y electores, en logaritmo); errores agrupados por provincia. 120 variantes (ponderación, controles, efectos fijos y muestras), placebo 2019-2023 y 5.000 sorteos de municipios gemelos. Script: vox_gobierna_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR,
+             ('https://www.newtral.es/alcaldes-vox-feijoo-factcheck/20260217/', 'Newtral, los alcaldes de Vox (17-2-2026)'),
+             ('https://www.publico.es/politica/pp-vox-resisten-mano-97-municipios-censura-cultural-mociones-antiaborto-criminalizacion-burka.html', 'Público, PP y Vox en los 97 municipios donde gobiernan juntos (4-4-2026)'),
+             ('https://www.publico.es/politica/alcaldias-vox-ano-despues-28m-pasado-municipios-gobierna-extrema-derecha.html', 'Público, las alcaldías de Vox un año después del 28M'),
+             ('https://www.elindependiente.com/espana/2026/06/27/abascal-pide-a-los-suyos-respeto-al-pp-y-a-los-acuerdos-pero-amenaza-si-no-se-cumplen-os-pido-valentia-para-salir-de-los-gobiernos/', 'El Independiente, Abascal en la asamblea de Vox (27-6-2026)'),
+             ('https://eldiario.es/politica/vox-rentabiliza-salida-gobiernos-autonomicos-pp-pese-polemicas-internas_1_12866056.html', 'elDiario.es, Vox rentabiliza su salida de los gobiernos autonómicos (27-12-2025)'),
+             ('https://doi.org/10.1080/01402380312331280608', 'Heinisch (2003), West European Politics'),
+             ('https://doi.org/10.1111/j.1477-7053.2012.01375.x', 'Akkerman y de Lange (2012), Government and Opposition'),
+             ('https://agendapublica.es/noticia/18621/spain-victory-yet-not-surge', 'Juan Rodríguez Teruel, Agenda Pública (29-5-2023)'),
+             ('https://www.publico.es/politica/tocado-vox-techo-electoral.html', 'Público, ¿Ha tocado Vox su techo electoral? (20-6-2022)'),
+             ('https://www.eldiario.es/comunitat-valenciana/politica/son-nuevos-consellers-perez-llorca-sube-mazonista-crece-influencia-catala_1_12817402.html', 'elDiario.es, los nuevos consellers de Pérez Llorca (12-2025)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['vox-gobierna-ayuntamientos-29n'] = 'Vox, donde gobierna'
+PORTADA_DELANTE = {'vox-gobierna-ayuntamientos-29n': '2026-12-02', 'abstencion-psoe-investidura-feijoo-29n': '2026-12-02', 'sanchez-116-diputados-psoe-29n': '2026-12-02', 'voto-exterior-escanos-viernes-29n': '2026-12-02', 'derecha-techo-12-millones-pp-vox-29n': '2026-12-02', 'izquierda-europa-consejo-europeo-29n': '2026-12-01', 'vox-renta-estudios-29n': '2026-12-01', 'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
 # Carrusel de Actualidad de la portada en tres filas, con las piezas de datos del 29N (Nacho, 29-11-2026 21:29: «Yo pasaría a tres filas el carrusel con todos estos temas»)

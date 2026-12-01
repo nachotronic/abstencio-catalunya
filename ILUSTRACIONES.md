@@ -20,10 +20,15 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (196)
+## Pendientes (201)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
+| 2026-12-01 | [`abstencion-psoe-investidura-feijoo-29n`](https://mapaelectoral.es/actualidad/abstencion-psoe-investidura-feijoo-29n/) | Investidura de Feijóo: con la abstención del PSOE saldría elegido aunque Vox votara en contra | primer gráfico de la pieza |
+| 2026-12-01 | [`sanchez-116-diputados-psoe-29n`](https://mapaelectoral.es/actualidad/sanchez-116-diputados-psoe-29n/) | Sánchez dimite con 116 diputados y más votos que en 2023, pero menos porcentaje | primer gráfico de la pieza |
+| 2026-12-01 | [`voto-exterior-escanos-viernes-29n`](https://mapaelectoral.es/actualidad/voto-exterior-escanos-viernes-29n/) | Voto exterior (CERA): los escaños que pueden cambiar el viernes 4 de diciembre | primer gráfico de la pieza |
+| 2026-12-01 | [`derecha-techo-12-millones-pp-vox-29n`](https://mapaelectoral.es/actualidad/derecha-techo-12-millones-pp-vox-29n/) | PP y Vox rompen el techo de los 12 millones: 13,88 millones de votos, récord de la derecha | primer gráfico de la pieza |
+| 2026-12-01 | [`vox-gobierna-ayuntamientos-29n`](https://mapaelectoral.es/actualidad/vox-gobierna-ayuntamientos-29n/) | Vox no sube más donde gobierna: en los ayuntamientos que comparte con el PP ganó 3,3 puntos el 29N y 3,4 en el resto | primer gráfico de la pieza |
 | 2026-11-30 | [`abstencion-barrios-29n`](https://mapaelectoral.es/actualidad/abstencion-barrios-29n/) | En la décima parte de España con más pobreza votó el 72,1 %; en la de menos, el 85,7 %: la abstención del 29N, barrio a barrio | primer gráfico de la pieza |
 | 2026-11-30 | [`edad-voto-secciones-29n`](https://mapaelectoral.es/actualidad/edad-voto-secciones-29n/) | En los barrios más jóvenes, Vox saca 8,0 puntos más que en los más envejecidos; el PP, 6,0 puntos más en los mayores | primer gráfico de la pieza |
 | 2026-11-30 | [`estudios-ocupacion-voto-29n`](https://mapaelectoral.es/actualidad/estudios-ocupacion-voto-29n/) | Donde más universitarios hay, el PP saca el 44,8 % y el PSOE el 18,2 %; donde menos, el PSOE el 36,7 % y el PP el 29,6 % | primer gráfico de la pieza |
