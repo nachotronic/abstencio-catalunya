@@ -321,6 +321,7 @@ INCLUIR_PIEZA = {'atletico-barca-metropolitano-camp-nou-29n': ('28079', '08019')
                  'mapa-electoral-comunitat-valenciana-29n': ('46250', '03014', '03065', '12040'),
                  'mapa-electoral-castilla-y-leon-29n': ('47186', '09059', '37274', '24089', '34120', '42173', '49275', '05019', '40194')}   # las capitales, que cada pieza compara (y Vic en Cataluña)   # editor, 8-11-2026: Madrid y Barcelona, las ciudades de la pieza
 EXCLUIR_PIEZA = {'psoe-valencia-abalos-municipios-29n': {'07003'},
+                 'records-secciones-29n': {'10198'}, 'abstencion-barrios-29n': {'10198', '38048'},   # Valdefuentes y Valverde son barrios de Madrid, no los municipios de Cáceres y El Hierro (repaso 1-12-2026)
                  'encuestas-elecciones-generales-2026-23-noviembre': {'44025'},   # Andorra (Teruel) sale de «las encuestas de Andorra» (el país)   # Alcúdia (Illes Balears) sale de «L'Alcúdia» en el mapa
                  'encuestas-andorra-29n': {'44025'},   # Andorra (Teruel) sale de «las encuestas de Andorra» (el país)
                  'atletico-barca-metropolitano-camp-nou-29n': {'13053', '43014', '10901'},   # Manzanares (Ciudad Real), Amposta (Tarragona) y Rosalejo (Cáceres) salen del río y de los barrios madrileños de Amposta y Rosas
