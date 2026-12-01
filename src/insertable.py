@@ -62,6 +62,7 @@ def main():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mapa electoral de España por municipio y sección censal</title>
+<script>if (/[?&]lang=ca(&|$)/.test(location.search)) document.write('<script src="ca.js"><\\/script>');</script>   <!-- en catalán: insertar/ca.js -->
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="{BASE}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
