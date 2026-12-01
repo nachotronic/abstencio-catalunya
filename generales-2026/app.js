@@ -390,8 +390,9 @@
   let bCal = null;        // botón «Ver calles / Quitar calles» (se crea con los controles)
   let leyMun = '';
   function redraw() {
-    if (TMUN && typeof legend === 'function') {   // la leyenda del municipio depende de sus secciones: se rehace cuando llegan
-      const S = SEC[TPROVS[0]], k = st.y + '|' + VERD + '|' + (S ? Object.keys(S.d).length : 0);
+    if (typeof legend === 'function') {   // la leyenda depende de las secciones («solo por municipio»): se rehace cuando llegan
+      const S = TMUN ? SEC[TPROVS[0]] : null, hay = Object.values(SEC).some(x => x.d[st.y + '_part']);
+      const k = st.y + '|' + VERD + '|' + (S ? Object.keys(S.d).length : 0) + '|' + hay;
       if (k !== leyMun) { leyMun = k; try { legend(); } catch (e) { leyMun = ''; } }
     }
     attr.hidden = !conCalles() && !marca;
