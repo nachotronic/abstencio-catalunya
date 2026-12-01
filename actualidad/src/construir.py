@@ -1574,7 +1574,8 @@ PIEZAS = [
                   fuente='Agencia Tributaria. Cálculo propio'),
     ),
     dict(
-        slug='ivan-redondo-12-millones-derecha-29n', fecha='2026-10-23', actualizado='2026-10-25 08:56',
+        slug='ivan-redondo-12-millones-derecha-29n', fecha='2026-10-23', actualizado='2026-12-01 10:11',
+        correcciones='1-12-2026: los votos de 2015 no incluían el voto exterior. Con él, el bloque de la derecha sumó 10,96 millones, no 10,93.',
         titulo='Los 12 millones de la derecha que cita Iván Redondo solo existieron una vez: en 2011', serie='29n', figura=0,
         descripcion='Desde entonces, PP, Vox, Ciudadanos y UPyD han sumado entre 10,45 y 11,33 millones de votos. La ecuación de Redondo, con Vox en el 20% y el PP en el 27-28%, exige un bloque más grande que el de 2023, y con los votos de entonces daría a la derecha 177 escaños: mayoría absoluta.',
         compara='Los votos del bloque de la derecha (PP, Vox, Ciudadanos, UPyD y UPN o Navarra Suma) en las generales de 2004 a 2023, con voto exterior; y una simulación mecánica de escaños con los votos de 2023 por provincia y el reparto de 2026 en varios escenarios de PP y Vox.',
