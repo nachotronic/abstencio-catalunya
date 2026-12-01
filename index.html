@@ -84,7 +84,7 @@ h2{font-family:var(--sans);font-size:26px;line-height:1.2;margin:56px 0 12px}
 .lg-n .nd{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 .lg-g{height:10px;border-radius:2px;width:240px;max-width:100%}
 .lg-x{display:flex;justify-content:space-between;color:var(--muted);margin-top:3px;gap:12px}
-#tip{position:absolute;z-index:3;width:290px;max-width:calc(100% - 16px);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-family:var(--sans);font-size:13px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+#tip{position:absolute;z-index:3;width:320px;max-width:calc(100% - 16px);max-height:calc(100% - 16px);overflow-y:auto;overscroll-behavior:contain;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-family:var(--sans);font-size:13px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
 #tip .t-x{position:absolute;top:2px;right:4px;border:0;background:none;color:var(--muted);font-size:20px;line-height:1;padding:4px 6px;cursor:pointer}
 .t-h{font-weight:700;font-size:15px}
 .t-s{color:var(--muted);font-size:12px;margin-bottom:6px}
@@ -97,6 +97,30 @@ h2{font-family:var(--sans);font-size:26px;line-height:1.2;margin:56px 0 12px}
 .t-kv dt{color:var(--muted)} .t-kv dd{margin:0;text-align:right;font-family:var(--mono);font-size:12px}
 .t-na{color:var(--muted);margin:4px 0}
 .t-bar{margin:8px 0 0;font-weight:600}.t-bar a{color:var(--accent)}
+#tip .t-top{margin:-10px -12px 8px;padding:9px 34px 9px 12px;border-radius:7px 7px 0 0;color:#fff}
+#tip .t-top.t-cl{color:#1a1a1a}
+#tip .t-top .t-h{font-size:16px;line-height:1.25}
+#tip .t-top .t-p{font-weight:500;font-size:12px;opacity:.9;margin-left:3px}
+#tip .t-top .t-m{font-size:12px;line-height:1.4}
+#tip .t-top .t-m span{opacity:.8}
+#tip:has(.t-top) .t-x{color:#fff;top:4px}
+#tip:has(.t-cl) .t-x{color:#1a1a1a}
+.t-stack{display:flex;height:9px;border-radius:2px;overflow:hidden;margin:2px 0 6px;background:var(--line)}
+.t-stack i{display:block;height:100%;flex:none}.t-stack .t-resto{background:var(--nodata)}
+.t-tab{width:100%;border-collapse:collapse;font-size:13px}
+.t-tab th{color:var(--muted);font-weight:500;font-size:12px;text-align:right;padding:2px 0 4px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.t-tab th:first-child{text-align:left;padding-left:0}
+.t-tab td{padding:5px 0 4px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.t-tab td:first-child{padding-left:0;width:100%}
+.t-tab .n{text-align:right;font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+.t-tab .n b{font-family:var(--sans);font-size:13.5px}
+.t-tab .d small{display:block;font-size:10.5px;color:var(--muted)}
+.t-pn{display:flex;align-items:center;gap:6px;line-height:1.2}
+.t-pn i{flex:none;width:3px;height:13px;border-radius:1px}
+.t-tr{display:block;height:3px;margin:4px 0 0 9px;background:var(--line);border-radius:2px;overflow:hidden;max-width:120px}
+.t-tr i{display:block;height:100%}
+.t-kv{font-size:12px}
+.t-pie{font-size:11.5px;margin:5px 0 0}
 @media (max-width:760px){#insertar{display:none}}   /* en el móvil, el mapa manda: insertar es cosa del escritorio */
 .insertar{font-family:var(--sans);font-size:14px;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:12px 14px;margin:8px 0}
 .insertar p{margin:0 0 8px;color:var(--ink2)}
