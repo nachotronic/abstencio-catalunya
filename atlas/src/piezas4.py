@@ -60,7 +60,7 @@ def piezas4(C):
             ('dato', 'En Estados Unidos se llama Ohio al estado que vota como el país. La versión habitual en España busca el municipio que siempre vota al partido ganador, '
                      'pero acertar el ganador puede hacerse con un reparto del voto muy distinto. Esta pieza busca otra cosa: el municipio cuyo voto, partido a partido, se parece más al de España.'),
             ('dato', f'La medida es sencilla: la diferencia, en puntos, entre el porcentaje de cada partido en el municipio y en España, sumada para los cuatro que se presentan en todas las provincias: PP, PSOE, Vox y Frente Amplio. '
-                     f'Las listas que solo se presentan en una comunidad (Coalición Canaria, ERC, PNV, Adelante Andalucía…) quedan fuera de la cuenta: sumaron el {P(t["otros_espana"])} en España y el {P(t["otros_tias"])} en Tías.'),
+                     f'Las demás candidaturas (Coalición Canaria, ERC, PNV, Se Acabó la Fiesta…) y el voto en blanco quedan fuera de la cuenta: sumaron el {P(t["otros_espana"])} en España y el {P(t["otros_tias"])} en Tías, donde Coalición Canaria sacó el {P(t["cc_tias"])}.'),
             ('sub', 'Tías, el 29N'),
             ('dato', f'De los {N(t["n_10k"])} municipios de más de 10.000 electores, Tías es el segundo que menos se aparta del voto de España el 29N: {num(t["dist"])} puntos. '
                      f'El PP sacó allí {num(abs(ti["PP"] - es["PP"]))} puntos más que en España; el PSOE, {num(abs(ti["PSOE"] - es["PSOE"]))} más; Vox, {num(abs(ti["VOX"] - es["VOX"]))} más, y el Frente Amplio, lo mismo. '

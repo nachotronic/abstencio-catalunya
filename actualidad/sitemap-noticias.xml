@@ -45,7 +45,7 @@
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>El PP llegó al 82,5 % en una sección de Beariz, el PSOE al 97,5 % en una sección de Melilla y Vox al 51,3 % en Bellavista (Sevilla): los récords del 29N, sección a sección</news:title>
+      <news:title>El PP llegó al 82,5 % en una sección de Beariz, el PSOE al 97,5 % en una sección de Melilla y Vox al 43,7 % en una sección de El Ejido: los récords del 29N, sección a sección</news:title>
     </news:news>
   </url>
   <url>
@@ -86,22 +86,6 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-11-30</news:publication_date>
       <news:title>Vox crece más donde hay menos universitarios, sea cual sea la renta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/real-madrid-alaves-chamartin-vitoria-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>Real Madrid-Alavés: en Vitoria, el PSOE ganó en 128 de las 166 secciones, pero en Mendizorrotza, el barrio del estadio del Alavés, el PP sacó el 46,5 %</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/vispera-29n-la-semana-en-el-mapa/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>La víspera del 29N: pueden votar 38.728.356 personas y 37 de los 350 escaños de 2023 cambiaban de manos con menos de un 10 % de votos</news:title>
     </news:news>
   </url>
   <url>
