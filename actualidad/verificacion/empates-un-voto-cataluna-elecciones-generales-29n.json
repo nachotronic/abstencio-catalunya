@@ -1,0 +1,152 @@
+{
+  "pieza": "empates-un-voto-cataluna-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Doce empates y 31 pueblos",
+      "cifra": "Doce",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables']['len(EMP)']"
+    },
+    {
+      "texto": "Doce empates y 31 pueblos decididos por",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"len(UNO)\"]"
+    },
+    {
+      "texto": "de La Riera de Gaià, con 1.371 electores, y el mayor",
+      "cifra": "1.371",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['texto'][\"1.371\"]"
+    },
+    {
+      "texto": "de la Roca. En Fígols, de 32 electores, el PP gana",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"C23['08']['el']\"]"
+    },
+    {
+      "texto": "electores, el PP gana al PSC por 7 votos a 6; en 2023 ganó",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"C23['18']['el']\"]"
+    },
+    {
+      "texto": "gana al PSC por 7 votos a 6; en 2023 ganó Junts.",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"C23['04']['el']\"]"
+    },
+    {
+      "texto": "En 12 municipios catalanes,",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['EMPATE']\"]"
+    },
+    {
+      "texto": "mismos votos, y en otros 31 el primero ganó por",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"len(UNO)\"]"
+    },
+    {
+      "texto": "son pueblos pequeños: solo 2 tienen más de 1.000",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"C23['42']['el']\"]"
+    },
+    {
+      "texto": "de Gaià (Tarragona), con 1.371 electores: PSC y ERC",
+      "cifra": "1.371",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['texto'][\"1.371\"]"
+    },
+    {
+      "texto": "electores: PSC y ERC sacaron 296 votos cada uno. Le siguen",
+      "cifra": "296",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['texto'][\"296\"]"
+    },
+    {
+      "texto": "siguen Llívia (ERC y Junts, 190) y Castellnou de Seana",
+      "cifra": "190",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['texto'][\"190\"]"
+    },
+    {
+      "texto": "Castellnou de Seana (PSC y Junts, 92).",
+      "cifra": "92",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['texto'][\"92\"]"
+    },
+    {
+      "texto": "Castellfollit de la Roca (Girona, 767 electores), donde ERC",
+      "cifra": "767",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['texto'][\"767\"]"
+    },
+    {
+      "texto": "electores), donde ERC sacó 168 votos y PSC, 167. En",
+      "cifra": "168",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['texto'][\"168\"]"
+    },
+    {
+      "texto": "ERC sacó 168 votos y PSC, 167. En 17 de los 31, ese",
+      "cifra": "167",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['texto'][\"167\"]"
+    },
+    {
+      "texto": "168 votos y PSC, 167. En 17 de los 31, ese voto",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"PCT['PP']\"]"
+    },
+    {
+      "texto": "y PSC, 167. En 17 de los 31, ese voto cambió el",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"len(UNO)\"]"
+    },
+    {
+      "texto": "En Fígols (Berguedà), de 32 electores, el PP ganó",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"C23['08']['el']\"]"
+    },
+    {
+      "texto": "electores, el PP ganó al PSC por 7 votos a 6; en 2023 había",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"C23['18']['el']\"]"
+    },
+    {
+      "texto": "ganó al PSC por 7 votos a 6; en 2023 había ganado",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"C23['04']['el']\"]"
+    },
+    {
+      "texto": "12 empates y 31 municipios",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"GAN['EMPATE']\"]"
+    },
+    {
+      "texto": "12 empates y 31 municipios ganados por",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"len(UNO)\"]"
+    },
+    {
+      "texto": "ganó Junts. En 2023 hubo 15 empates y 30 municipios",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"GAN23['EMPATE']\"]"
+    },
+    {
+      "texto": "En 2023 hubo 15 empates y 30 municipios ganados por",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"P_PP['08']\"]"
+    },
+    {
+      "texto": "ERC y el PSC. En 2023 hubo 15 empates y 30 municipios",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"GAN23['EMPATE']\"]"
+    },
+    {
+      "texto": "En 2023 hubo 15 empates y 30 municipios ganados por",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/empates-un-voto-cataluna-elecciones-generales-29n.json')['variables'][\"P_PP['08']\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "pequeños: solo 2 tienen más de 1.000 electores.",
+      "motivo": "umbral de tamaño de municipio (electores), constante del análisis, no un dato"
+    }
+  ],
+  "permitir_espana": []
+}

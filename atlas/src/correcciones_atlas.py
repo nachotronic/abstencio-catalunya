@@ -8,6 +8,9 @@ DATOS = ('Se recalculan las cifras de 2004 con la agrupación de partidos revisa
          'con «socialista» en el nombre que no son el PSOE pasan a Otros). ')
 
 CORRECCIONES = {
+    'tias': [('2026-12-01', 'La ficha decía que las listas que solo se presentan en una comunidad sumaron el 15,3 % en España y el 10,3 % en Tías. '
+                            'Esas cifras eran todo lo que no es PP, PSOE, Vox o Frente Amplio, voto en blanco incluido. Ahora se dice así, y se '
+                            'añade que Coalición Canaria sacó el 5,5 % en Tías. La distancia con España y el resto de la ficha no cambian.')],
     'los-palacios-y-villafranca': [(D, DATOS + 'El PSOE de 2004 en Los Palacios pasa del 65,5 % al 65,0 % (66 % → 65 % en el titular) '
                                        'y el de la provincia de Sevilla, del 58,7 % al 58,3 %. La conclusión no cambia.')],
     'manilva': [(D, DATOS + 'La izquierda de 2004 en Manilva pasa del 65,4 % al 64,9 %, su caída de 29,3 a 28,7 puntos, la de la provincia '

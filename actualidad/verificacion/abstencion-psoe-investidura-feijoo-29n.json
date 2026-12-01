@@ -1,0 +1,218 @@
+{
+  "pieza": "abstencion-psoe-investidura-feijoo-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "El PP y UPN tienen 134 diputados. Con el PSOE",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['PP']\"]"
+    },
+    {
+      "texto": "los noes serían como mucho 100; bastarían 83 abstenciones",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"PRW['10']['esc']\"]"
+    },
+    {
+      "texto": "como mucho 100; bastarían 83 abstenciones socialistas.",
+      "cifra": "83",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"MIN_ABS\"]"
+    },
+    {
+      "texto": "socialistas. En 2016 fueron 68.",
+      "cifra": "68",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"R16['abst']\"]"
+    },
+    {
+      "texto": "El PP tiene 132 diputados y UPN, que",
+      "cifra": "132",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"PP_SOLO\"]"
+    },
+    {
+      "texto": "la misma lista en Navarra, 2: 134 en total, según",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"PRW['42']['el']\"]"
+    },
+    {
+      "texto": "misma lista en Navarra, 2: 134 en total, según el escrutinio",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['PP']\"]"
+    },
+    {
+      "texto": "provisional de Interior. Con los 52 de Vox suman 186, más",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['VOX']\"]"
+    },
+    {
+      "texto": "Interior. Con los 52 de Vox suman 186, más que los 176 de",
+      "cifra": "186",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['texto'][\"186\"]"
+    },
+    {
+      "texto": "Vox suman 186, más que los 176 de la mayoría absoluta.",
+      "cifra": "176",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"MAYORIA\"]"
+    },
+    {
+      "texto": "mayoría simple» en una segunda, 48 horas después (artículo",
+      "cifra": "48",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"RESTO\"]"
+    },
+    {
+      "texto": "abstuviera, Feijóo tendría 134 síes y, como mucho,",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['PP']\"]"
+    },
+    {
+      "texto": "tendría 134 síes y, como mucho, 100 noes, aunque Vox votara",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"PRW['10']['esc']\"]"
+    },
+    {
+      "texto": "que se abstengan al menos 83 de los 116 diputados",
+      "cifra": "83",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"MIN_ABS\"]"
+    },
+    {
+      "texto": "abstengan al menos 83 de los 116 diputados socialistas:",
+      "cifra": "116",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['PSOE']\"]"
+    },
+    {
+      "texto": "diputados socialistas: con 83, los noes serían 133",
+      "cifra": "83",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"MIN_ABS\"]"
+    },
+    {
+      "texto": "socialistas: con 83, los noes serían 133 frente a 134 síes; con",
+      "cifra": "133",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['texto'][\"133\"]"
+    },
+    {
+      "texto": "noes serían 133 frente a 134 síes; con 82, habría",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['PP']\"]"
+    },
+    {
+      "texto": "133 frente a 134 síes; con 82, habría empate a 134.",
+      "cifra": "82",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['texto'][\"82\"]"
+    },
+    {
+      "texto": "síes; con 82, habría empate a 134. Si Vox se abstuviera",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['PP']\"]"
+    },
+    {
+      "texto": "vez de votar no, bastarían 31 abstenciones socialistas.",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"MIN_ABS_VOX\"]"
+    },
+    {
+      "texto": "de grupos, Feijóo tendría 134 síes frente a 164 noes.",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['PP']\"]"
+    },
+    {
+      "texto": "tendría 134 síes frente a 164 noes. Sin un acuerdo",
+      "cifra": "164",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"NO_SI_VOX_SE_ABSTIENE\"]"
+    },
+    {
+      "texto": "investido en segunda votación con 170 votos a favor, 111 en",
+      "cifra": "170",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"R16['si']\"]"
+    },
+    {
+      "texto": "votación con 170 votos a favor, 111 en contra y 68 abstenciones,",
+      "cifra": "111",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"R16['no']\"]"
+    },
+    {
+      "texto": "a favor, 111 en contra y 68 abstenciones, todas",
+      "cifra": "68",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"R16['abst']\"]"
+    },
+    {
+      "texto": "PSOE, según La Moncloa. Otros 15 socialistas, entre ellos",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"R16['psoe_no']\"]"
+    },
+    {
+      "texto": "fue la lista más votada en 40 de las 52 provincias",
+      "cifra": "40",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"NGAN['PP']\"]"
+    },
+    {
+      "texto": "lista más votada en 40 de las 52 provincias y el PSOE,",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['VOX']\"]"
+    },
+    {
+      "texto": "provincias y el PSOE, en 11. EH Bildu fue la más",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"PRW['29']['el']\"]"
+    },
+    {
+      "texto": "Si el PSOE se abstiene: 134 síes, 116 abstenciones",
+      "cifra": "134",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['PP']\"]"
+    },
+    {
+      "texto": "PSOE se abstiene: 134 síes, 116 abstenciones y 100 noesUn",
+      "cifra": "116",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"ESC['PSOE']\"]"
+    },
+    {
+      "texto": "síes, 116 abstenciones y 100 noesUn cuadrado por",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"PRW['10']['esc']\"]"
+    },
+    {
+      "texto": "Vox en contra, hacen falta 83 abstenciones socialistasSíes",
+      "cifra": "83",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"MIN_ABS\"]"
+    },
+    {
+      "texto": "2016: 68 abstenciones socialistas",
+      "cifra": "68",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"R16['abst']\"]"
+    },
+    {
+      "texto": "El PP, primero en 40 provincias; el PSOE,",
+      "cifra": "40",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/abstencion-psoe-investidura-feijoo-29n.json')['variables'][\"NGAN['PP']\"]"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "48 horas después (artículo 99.3). Mayoría simple es",
+      "cifra": "99",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99"
+    },
+    {
+      "texto": "socialistas, entre ellos los siete del PSC, rompieron la",
+      "cifra": "siete",
+      "fuente": "https://naciodigital.cat/politica/labstencio-dun-psoe-dividit-fa-rajoy-president_85458_102.html"
+    },
+    {
+      "texto": "le dan un plazo máximo de 90 días, que puede prorrogarse.",
+      "cifra": "90",
+      "fuente": "https://www.elespanol.com/espana/politica/20261130/pedro-sanchez-dimite-secretario-general-psoe-perder-elecciones/1003744477699_0.html"
+    },
+    {
+      "texto": "pactos: «No han pasado ni 24 horas de las elecciones",
+      "cifra": "24",
+      "fuente": "https://www.infobae.com/espana/2026/12/01/ni-pp-ni-vox-tienen-prisa-por-sentarse-a-negociar-mientras-el-psoe-descarta-facilitar-la-investidura-de-feijoo-es-un-debate-que-no-existe/"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "El mapa de los 350",
+      "cifra": "350",
+      "motivo": "número de diputados del Congreso"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -58,18 +58,22 @@
   const PR2CM = {}; Object.entries(CMPR).forEach(([c, L]) => L.forEach(p => { PR2CM[p] = c; }));
   // ?t=<provincia INE> o ?t=c<comunidad, código de Interior>: el mapa solo de ese territorio, sin nada alrededor (páginas de
   // cada comunidad y provincia, Nacho 24-11): solo sus municipios, sus secciones y sus provincias; sin callejero ni recuadro.
+  // ?t=<municipio INE, 5 cifras>: el mapa de un solo municipio, sección a sección, recortado por su término y sin los de
+  // alrededor (para insertar, Nacho 30-11). Por dentro es el mapa de su provincia con solo ese municipio y sus secciones.
   const TQ = new URLSearchParams(location.search).get('t') || '';
-  const TPROVS = /^\d{2}$/.test(TQ) && PR2CM[TQ] ? [TQ] : /^c\d{2}$/.test(TQ) && CMPR[TQ.slice(1)] ? CMPR[TQ.slice(1)] : null;
-  const enT = c => !TPROVS || TPROVS.includes(String(c).padStart(5, '0').slice(0, 2));
+  var EFIJA = false;   // ?t=<municipio>&e=<elección>: el directo no la cambia por el 29N (var: aplica() puede llegar antes)
+  const TMUN = /^\d{5}$/.test(TQ) && MUN.cod.includes(TQ) ? TQ : null;
+  const TPROVS = TMUN ? [TMUN.slice(0, 2)] : /^\d{2}$/.test(TQ) && PR2CM[TQ] ? [TQ] : /^c\d{2}$/.test(TQ) && CMPR[TQ.slice(1)] ? CMPR[TQ.slice(1)] : null;
+  const enT = c => TMUN ? String(c).padStart(5, '0') === TMUN : !TPROVS || TPROVS.includes(String(c).padStart(5, '0').slice(0, 2));
   const enTP = c => !TPROVS || TPROVS.includes(String(c));
   const MUNP = decode(MUN).filter(o => enT(MUN.cod[o.i]));
   aCan(MUNP.filter(o => esCan(MUN.cod[o.i])));
   const PROVP = decode(PROV).filter(o => enTP(PROV.cod[o.i]));
   aCan(PROVP.filter(o => esCan(PROV.cod[o.i])));
-  const PROVBOX = {};
-  PROVP.forEach(p => {
-    const c = PROV.cod[p.i], b = PROVBOX[c] || (PROVBOX[c] = [180, 90, -180, -90]);
-    p.polygon.forEach(([x, y]) => { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); });
+  const PROVBOX = {};   // en el de un municipio, la caja es la de su término (encuadre inicial y qué secciones se piden)
+  (TMUN ? MUNP.map(o => ({ c: TMUN.slice(0, 2), polygon: o.polygon })) : PROVP.map(p => ({ c: PROV.cod[p.i], polygon: p.polygon }))).forEach(({ c, polygon }) => {
+    const b = PROVBOX[c] || (PROVBOX[c] = [180, 90, -180, -90]);
+    polygon.forEach(([x, y]) => { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); });
   });
   const SEC = {};           // prov -> {d, polys}
   let SECC = null, VERD = 0; const SECCV = {};
@@ -175,7 +179,7 @@
   let hover = null;
   let marca = null;       // dirección buscada: punto (y la calle entera si no hay número)
 
-  function secVisible() { const v = view.zoom >= 7.3; if (v && !BARP) pideBar(); return v; }
+  function secVisible() { const v = !!TMUN || view.zoom >= 7.3; if (v && !BARP) pideBar(); return v; }
   function secHas(p) { return SEC[p] && SEC[p].d[st.y + '_part']; }
 
   // ---------- callejero: calles, nombres de calles y de barrios encima de las secciones al acercarse (OpenFreeMap,
@@ -333,12 +337,13 @@
     }
     const line = hex(css('--map-line') || '#ffffff');
     if (secVisible()) {   // con las secciones a la vista, el límite de cada municipio en oscuro para que se distinga de ellas
-      L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...hex(css('--ink') || '#111'), view.zoom >= 10 ? 170 : 110],
-        widthUnits: 'pixels', getWidth: view.zoom >= 10 ? 1.6 : 1, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
+      const fuerte = !!TMUN || view.zoom >= 10;
+      L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...hex(css('--ink') || '#111'), fuerte ? 170 : 110],
+        widthUnits: 'pixels', getWidth: fuerte ? 1.6 : 1, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
     } else if (view.zoom >= 6.6) {
       L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...line, 150], widthUnits: 'pixels', getWidth: view.zoom >= 8.5 ? .9 : .4 }));
     }
-    L.push(new deck.PathLayer({ id: 'prov', data: PROVP, getPath: o => o.ring, getColor: [...line, 255], widthUnits: 'pixels', getWidth: 1.2, widthMinPixels: 1 }));
+    if (!TMUN) L.push(new deck.PathLayer({ id: 'prov', data: PROVP, getPath: o => o.ring, getColor: [...line, 255], widthUnits: 'pixels', getWidth: 1.2, widthMinPixels: 1 }));
     if (!TPROVS) L.push(new deck.PathLayer({ id: 'canframe', data: CANFRAME, getPath: o => o.path, getColor: hex(css('--muted') || '#888'), widthUnits: 'pixels', getWidth: 1 }));
     const conRot = conCalles() && typeof pideOFM() === 'string';
     if (conRot) L.push(...callejero(OFM));
@@ -351,7 +356,7 @@
         getFillColor: hex(css('--ink') || '#111'), getLineColor: hex(css('--surface') || '#fff'), lineWidthUnits: 'pixels', getLineWidth: 2 }));
     }
     if (conRot) L.push(capaRotulos());
-    if (!(conRot && view.zoom >= 12)) L.push(capaMunicipios());   // con el callejero, los nombres los pone OpenFreeMap
+    if (!TMUN && !(conRot && view.zoom >= 12)) L.push(capaMunicipios());   // en el de un municipio, sin rótulo encima de las secciones   // con el callejero, los nombres los pone OpenFreeMap
     return L;
   }
 
@@ -370,7 +375,12 @@
   attr.style.cssText = 'position:absolute;right:0;bottom:0;z-index:2;font:11px/1.4 var(--sans,system-ui);padding:2px 6px;background:var(--surface);color:var(--muted);opacity:.85;border-top-left-radius:4px';
   $('#map').appendChild(attr);
   let bCal = null;        // botón «Ver calles / Quitar calles» (se crea con los controles)
+  let leyMun = '';
   function redraw() {
+    if (TMUN && typeof legend === 'function') {   // la leyenda del municipio depende de sus secciones: se rehace cuando llegan
+      const S = SEC[TPROVS[0]], k = st.y + '|' + VERD + '|' + (S ? Object.keys(S.d).length : 0);
+      if (k !== leyMun) { leyMun = k; try { legend(); } catch (e) { leyMun = ''; } }
+    }
     attr.hidden = !conCalles() && !marca;
     attr.querySelector('.cc').hidden = !marca;
     if (bCal) bCal.hidden = !!TPROVS || view.zoom < CALLE_Z - .5;
@@ -398,13 +408,14 @@
   }
   async function loadVisible() {
     if (!secVisible()) return;
-    const vp = dk.getViewports()[0]; if (!vp) return;
-    const [w, s] = vp.unproject([0, vp.height]), [e, n] = vp.unproject([vp.width, 0]);
+    let vp = null; try { vp = dk.getViewports()[0]; } catch (e) { /* deck.gl aún no ha montado el mapa */ }
+    if (!vp && !TMUN) return;   // un municipio solo: sus secciones se piden siempre, sin esperar al mapa
+    const [w, s] = vp ? vp.unproject([0, vp.height]) : [-180, -90], [e, n] = vp ? vp.unproject([vp.width, 0]) : [180, 90];
     for (const [p, b] of Object.entries(PROVBOX)) {
-      if (b[0] > e || b[2] < w || b[1] > n || b[3] < s || loading.has(p)) continue;
+      if ((!TMUN && (b[0] > e || b[2] < w || b[1] > n || b[3] < s)) || loading.has(p)) continue;
       if (SEC[p]) { aseguraSec(p, st.y); continue; }
       loading.add(p);
-      get('sec/' + p + '.json').then(d => { const polys = decode(d); if (esCan(p)) aCan(polys); SEC[p] = { d, polys }; loading.delete(p); aseguraSec(p, st.y); redraw(); }).catch(() => loading.delete(p));
+      get('sec/' + p + '.json').then(d => { const polys = decode(d).filter(o => !TMUN || d.cod[o.i].startsWith(TMUN)); if (esCan(p)) aCan(polys); SEC[p] = { d, polys }; loading.delete(p); aseguraSec(p, st.y); redraw(); }).catch(() => loading.delete(p));
     }
   }
 
@@ -418,13 +429,13 @@
   // y data/votos/sec/<provincia>_<elección>.json, de src/votos_fichas.py; null donde no dan exactamente el % del mapa
   const VOTOS = {};
   const pideVotos = k => { if (VOTOS[k] !== undefined) return; VOTOS[k] = null;
-    get('votos/' + k + '.json').then(d => { VOTOS[k] = d; if (!tip.hidden && tipAbierta) tip.innerHTML = CERRAR + ficha(...tipAbierta); }).catch(() => {}); };
+    get('votos/' + k + '.json').then(d => { VOTOS[k] = d; if (TMUN && k === st.y) resumenMun(); if (!tip.hidden && tipAbierta) tip.innerHTML = CERRAR + ficha(...tipAbierta); }).catch(() => {}); };
   const nomL = (f, y, mi) => {
     const N = NOMB[y], c = MUN.cod[mi];
     if (N) { const m = N.m[f.cod], p = N.p[f.cod], k = m && c in m ? m[c] : p && p[c.slice(0, 2)]; if (k) return N.n[k]; }
     return nomF(f, y);
   };
-  pideNombres(st.y).then(() => { if (!tip.hidden && tipAbierta) tip.innerHTML = CERRAR + ficha(...tipAbierta); });
+  pideNombres(st.y).then(() => { if (TMUN) resumenMun(); if (!tip.hidden && tipAbierta) tip.innerHTML = CERRAR + ficha(...tipAbierta); });
   const escH = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
   // ---------- ficha (tooltip)
@@ -508,7 +519,23 @@
     }
     if (g === EMPATE) h += '<p class="t-na">Empate: los dos primeros tuvieron los mismos votos.</p>';
     if (!rows.length) h += `<p class="t-na">Sin resultados para esta elección con estos límites${isSec ? ' de sección' : ''}.</p>`;
-    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td>${conV ? `<td class="n" style="width:auto;padding-left:8px">${votos(vo(r))}</td>` : ''}</tr>`).join('') + '</table>';
+    // sección del 29N: diferencia con el 23J en puntos y en votos (Nacho, 30-11), con los criterios de las piezas por sección:
+    // solo si el censo de la sección no cambió más de un 15 %, y sin Frente Amplio/Sumar, Podemos ni SALF (no son la misma lista
+    // que en 2023) ni el PP y UPN en Navarra (en 2023 fueron por separado; el 29N, juntos)
+    const s29 = isSec && META.directo && y === META.directo.eleccion && d[y + '_censo'] && d[y + '_censo'][i];
+    const rc = s29 && d['2023_07_censo'] && d['2023_07_censo'][i] ? d['2023_07_censo'][i] / d[y + '_censo'][i] : null;
+    const cmp = rc != null && rc >= 1 / 1.15 && rc <= 1.15, k23 = isSec ? 'sec/' + d.cod[i].slice(0, 2) + '_2023_07' : '';
+    if (cmp) pideVotos(k23);
+    const V23 = cmp ? VOTOS[k23] : null, sg = x => (x > 0 ? '+' : x < 0 ? '−' : '±');
+    const dif = r => {
+      if (!cmp || r.a || r.b || ['SUMAR', 'PODEMOS', 'SALF'].includes(r.f.cod) || (d.cod[i].startsWith('31') && ['PP', 'UPN'].includes(r.f.cod))) return null;
+      const b = d['2023_07_' + r.f.cod], b0 = b ? b[i] || 0 : 0, dp = (r.v - b0) * 100;
+      const v23 = V23 ? (V23[r.f.cod] ? V23[r.f.cod][i] : 0) : null, dv = val != null && v23 != null ? Math.round(r.v * val) - v23 : null;
+      return `${sg(Math.round(dp * 10))}${Math.abs(dp).toFixed(1).replace('.', ',')} pts` + (dv != null ? `<br>${sg(dv)}${votos(Math.abs(dv))} votos` : '');
+    };
+    if (s29 && cmp) h += '<p class="t-na" style="margin:4px 0 2px">A la derecha, la diferencia con el 23J en puntos y en votos.</p>';
+    if (s29 && !cmp) h += `<p class="t-na">${rc == null ? 'Sección sin datos del 23J con estos límites' : 'El censo de esta sección cambió más de un 15 % desde el 23J'}: no se compara con 2023.</p>`;
+    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td>${conV ? `<td class="n" style="width:auto;padding-left:8px">${votos(vo(r))}</td>` : ''}${s29 && cmp ? `<td class="n mut" style="width:auto;padding-left:8px;font-size:11px;line-height:1.15;white-space:nowrap">${dif(r) || ''}</td>` : ''}</tr>`).join('') + '</table>';
     if (d[y + '_SUMAR_B'] && d[y + '_SUMAR_B'][i] && SEGUNDA[y]) h +=   // aunque la segunda lista no quepa entre las seis filas
       '<p class="t-na">En esta elección el espacio de Sumar / Podemos / IU fue en dos listas: van por separado, y el más votado se calcula lista a lista.</p>';
     if (niv === 1) h += '<p class="t-na">Resultado de todo su distrito censal: la sección de entonces no se corresponde con la de ahora.</p>';
@@ -572,9 +599,11 @@
     if (st.v === 'gana') {
       const y = st.y, ag = agActivo();
       // en el mapa de una comunidad o provincia (?t=), solo los partidos que ganan algo dentro de ella
+      // en el de un municipio, los que ganan alguna de sus secciones (cuando ya han llegado)
+      const S = TMUN && SEC[TPROVS[0]], gs = S && S.d[y + '_gana'] ? S.polys.map(o => S.d[y + '_gana'][o.i]) : null;
       const used = new Set(ag ? Object.entries(agDatos()[AGREG]).filter(([k]) => enTP(k)).map(([, o]) => o.gana)
-        : (MUN[y + '_gana'] || []).filter((g, i) => enT(MUN.cod[i])));
-      const dir = META.directo && y === META.directo.eleccion;   // el 29N: en gris, lo que aún no tiene mesas escrutadas
+        : gs || (MUN[y + '_gana'] || []).filter((g, i) => enT(MUN.cod[i])));
+      const dir = META.directo && y === META.directo.eleccion && (!gs || gs.some(g => g == null || (g < 0 && g !== EMPATE)));   // el 29N: en gris, lo que aún no tiene mesas escrutadas
       el.innerHTML = `<div class="lg-t">Partido más votado · ${ag ? `${(ELEC.find(e => e.cod === y) || {}).nombre || y} · por ${AGREG === 'PR' ? 'provincia' : 'comunidad'} (${agDatos() === AGD ? 'datos de Interior' : 'votos de Interior, con el extranjero'})` : nomE(y)}</div><div class="lg-sw">` +
         FAM.filter((f, k) => used.has(k)).map(f => `<span><b style="background:${f.color}"></b>${nomF(f, y)}</span>`).join('') +
         (used.has(EMPATE) ? `<span><b style="background:rgb(${EMP()})"></b>Empate a votos</span>` : '') +
@@ -620,7 +649,29 @@
     selP.value = st.party;
   };
   partidos();
-  const sync = () => { partidos(); verPor(); selP.parentElement.hidden = st.v !== 'party'; selE.disabled = !['gana', 'party', 'part'].includes(st.v); legend(); redraw(); tip.hidden = true; };
+  const sync = () => { partidos(); verPor(); selP.parentElement.hidden = st.v !== 'party'; selE.disabled = !['gana', 'party', 'part'].includes(st.v); legend(); redraw(); tip.hidden = true; if (TMUN) resumenMun(); };
+  // Mapa de un municipio (?t=<INE>): arriba, en el recuadro, su resultado en la elección elegida (votos y %), en vez de España
+  function resumenMun() {
+    const box = $('#directo'), i = MUN.cod.indexOf(TMUN); if (!box || i < 0) return;
+    const y = st.y, e = ELEC.find(o => o.cod === y) || {};
+    const val = MUN[y + '_val'] ? MUN[y + '_val'][i] : null, part = MUN[y + '_part'] ? MUN[y + '_part'][i] : null;
+    // votos: los del directo (29N) o los exactos de data/votos/ (elecciones anteriores; sin ellos, solo el %), como en la ficha
+    if (val == null && !REPUBLICA(y)) pideVotos(y);
+    const VV = val == null ? VOTOS[y] : null, de = k => VV && VV[k] ? VV[k][i] : null;
+    const vo = r => val != null ? r.v * val : !VV ? null : r.b ? de('SUMAR_B') : r.a ? (de('SUMAR') != null && de('SUMAR_B') != null ? de('SUMAR') - de('SUMAR_B') : null) : de(r.f.cod);
+    const rows = FAM.map(f => ({ f, v: MUN[y + '_' + f.cod] ? MUN[y + '_' + f.cod][i] : null, n: nomL(f, y, i) }))
+      .flatMap(r => r.f.cod === 'SUMAR' ? dosListas(r, MUN, i, y, i) : [r])
+      .filter(r => r.v != null && r.v > .005).sort((a, b) => b.v - a.v);
+    box.hidden = false; box.querySelector('.d-top:not(#d-mun)').hidden = true;   // la línea del directo de España sigue ahí (la rellena el directo), oculta
+    let t = $('#d-mun'); if (!t) { t = document.createElement('div'); t.id = 'd-mun'; t.className = 'd-top'; box.prepend(t); }
+    t.innerHTML = `<b style="font-family:var(--sans)">${escH(MUN.nombre[i])}</b> · ${escH(e.nombre || y)}` + (part != null ? ` · Participación <b>${pct(part)}</b>` : '');
+    $('#d-seats').style.display = rows.length ? '' : 'none';
+    $('#d-seats').innerHTML = rows.map(r => `<span title="${escH(r.n)}" style="flex:${r.v};background:${r.f.color}"></span>`).join('');
+    $('#d-leg').innerHTML = rows.length ? rows.map(r => { const n = vo(r);
+      return `<span><b style="background:${r.f.color}"></b>${escH(r.n)} <span class="n">${pct(r.v)}</span>${n != null ? ` <span class="mut">${votos(n)} votos</span>` : ''}</span>`; }).join('')
+      : '<span class="mut">Sin resultado de esta elección en el municipio.</span>';
+  }
+
   // El año nuevo solo se pinta cuando sus datos han llegado: mientras tanto (y si la descarga falla) el mapa sigue en el
   // año anterior. Antes st.y cambiaba antes de descargar, y cualquier redibujo (zoom, «Qué ver») pintaba todo de gris.
   let pide = 0;
@@ -730,10 +781,13 @@
     fly({ longitude: MUN.c[i][0], latitude: MUN.c[i][1], zoom: big ? 10.2 : 11 });
     const all = MUNP.filter(p => p.i === i); hover = { key: 'mun' + i, polys: all }; redraw();
   }
-  $('#home').onclick = () => fly(HOME());
+  var tocado = false;   // el lector (o un ?m=) ha movido el mapa
+  $('#home').onclick = () => { fly(HOME()); tocado = false; };
   if (TPROVS) {   // mapa de una comunidad o provincia: el botón vuelve a su encuadre
-    $('#home').textContent = /^5[12]$/.test(TPROVS[0]) ? 'Ver toda la ciudad' : TQ[0] === 'c' ? 'Ver toda la comunidad' : 'Ver toda la provincia';
-    $('#map').setAttribute('aria-label', 'Mapa por municipios y secciones censales con el resultado de las elecciones generales');
+    $('#home').textContent = TMUN || /^5[12]$/.test(TPROVS[0]) ? (TMUN && !/^5[12]/.test(TMUN) ? 'Ver todo el municipio' : 'Ver toda la ciudad') : TQ[0] === 'c' ? 'Ver toda la comunidad' : 'Ver toda la provincia';
+    $('#map').setAttribute('aria-label', TMUN ? `Mapa de ${MUN.nombre[MUN.cod.indexOf(TMUN)]} por secciones censales con el resultado de cada elección`
+      : 'Mapa por municipios y secciones censales con el resultado de las elecciones generales');
+    if (TMUN) { $('#q').closest('label').hidden = true; resumenMun(); }   // sin buscador: solo hay un municipio
   }
   bCal = document.createElement('button');
   bCal.type = 'button'; bCal.id = 'calles'; bCal.textContent = 'Calles';
@@ -747,6 +801,7 @@
   };
   marcaCal(); $('#map').appendChild(bCal);
   function fly(to) {
+    tocado = true;   // un municipio, una dirección: el mapa ya no se reencaja solo (ver ResizeObserver)
     view = { ...view, ...to, transitionDuration: 'auto', transitionInterpolator: new deck.FlyToInterpolator({ speed: 1.6 }) };
     dk.setProps({ initialViewState: view });
   }
@@ -755,6 +810,17 @@
   sync();
   // Con la leyenda ya pintada, el mapa puede haber cambiado de alto (en el insertable estrecho va debajo): se reencaja.
   const h0 = HOME(); if (h0.zoom !== view.zoom) { view = { ...view, ...h0 }; dk.setProps({ initialViewState: view }); }
+  // Insertado en otra web, el iframe puede tomar su alto después de cargar el mapa: mientras nadie lo haya movido, se reencaja
+  // a su tamaño real (si no, un municipio solo podía quedar cortado o demasiado cerca) y se piden las secciones que falten.
+  if (window.ResizeObserver) {
+    ['pointerdown', 'wheel', 'touchstart'].forEach(ev => $('#map').addEventListener(ev, () => { tocado = true; }, { passive: true }));
+    new ResizeObserver(() => {
+      if (tocado) return;
+      const h = HOME(); if (h.zoom === view.zoom && h.longitude === view.longitude) return;
+      view = { ...view, ...h }; dk.setProps({ initialViewState: view }); loadVisible();
+    }).observe($('#map'));
+  }
+  if (TMUN) loadVisible();
 
   // ---------- «Insertar en tu web»: código <iframe> de insertar/ con la elección y el municipio elegidos
   const bIns = $('#insertar');
@@ -762,7 +828,7 @@
     const caja = $('#insertar-caja'), code = $('#insertar-codigo'), bCop = $('#insertar-copiar');
     bIns.onclick = () => {
       const p = new URLSearchParams({ e: st.y }); if (actual != null) p.set('m', MUN.cod[actual]);
-      code.value = `<iframe src="https://mapaelectoral.es/insertar/?${p}" width="100%" height="620" style="border:0;max-width:100%" loading="lazy" title="Mapa electoral de España por municipio y sección censal"></iframe>`;
+      code.value = `<iframe src="https://mapaelectoral.es/insertar/?${p}" width="100%" height="900" style="border:0;max-width:100%" loading="lazy" title="Mapa electoral de España por municipio y sección censal"></iframe>`;
       bCop.textContent = 'Copiar'; caja.hidden = false; code.focus(); code.select();
     };
     bCop.onclick = async () => {
@@ -782,6 +848,9 @@
     abre(qm);
     tipAbierta = [MUN, qm, false]; tip.innerHTML = CERRAR + ficha(MUN, qm, false); tip.hidden = false;
     tip.style.left = '8px'; tip.style.top = narrow() ? 'auto' : '8px'; tip.style.bottom = narrow() ? '8px' : 'auto';
+  } else if (TMUN) {   // municipio solo (?t=<INE>&e=<elección>): la elección pedida se queda aunque llegue el directo
+    const qe = Q.get('e');
+    if (qe && ELEC.some(e => e.cod === qe)) { EFIJA = true; if (qe !== st.y) { selE.value = qe; await elige(qe); } }
   } else if (Q.get('q')) {      // ?q=<calle y número>: el buscador de «Qué votó tu calle» (elecciones/que-voto-tu-calle/)
     $('#q').value = Q.get('q').slice(0, 120);
     buscaDir({ q: Q.get('q').slice(0, 120) });
@@ -998,11 +1067,12 @@
   // Diputados y senadores que salen por provincia. Interior da los escaños de cada lista, no los nombres: los diputados son
   // los primeros de cada lista del BOE (data/candidatos-congreso-29n.json, src/candidatos_directo.py) según esos escaños.
   // Los senadores sí los da Interior (candidato a candidato, en las circunscripciones del Senado).
-  let LISTAS = null, LISTASP = null, PROVE = '28';
+  // Cada nombre enlaza a su ficha (data/fichas-electos-29n.json, listas-electorales-29n/src/electos_29n.py; Nacho, 30-11).
+  let LISTAS = null, LISTASP = null, PROVE = '28', FICHAS = {};
   function electos(F) {
     const sec = $('#electos-29n'), c = $('#electos-cuerpo'); if (!sec || !c) return;
     const A = F && F.ambitos && F.ambitos.PR; if (!A || !Object.values(A).some(o => o.c.some(x => x[2]))) { sec.hidden = true; return; }
-    if (!LISTAS) { LISTASP = LISTASP || get('candidatos-congreso-29n.json').then(j => { LISTAS = j; electos(F); }).catch(() => {}); return; }
+    if (!LISTAS) { LISTASP = LISTASP || Promise.all([get('candidatos-congreso-29n.json'), get('fichas-electos-29n.json').catch(() => ({}))]).then(([j, f]) => { LISTAS = j; FICHAS = f; electos(F); }).catch(() => {}); return; }
     sec.hidden = false;
     const nor = t => String(t || '').normalize('NFD').replace(/[^A-Za-z0-9]/g, '').toUpperCase();
     const pp = A[PROVE] ? PROVE : '28', X = A[pp], LP = LISTAS[pp] || {};
@@ -1017,7 +1087,7 @@
     h += `<p class="mut" style="font:14px/1.4 var(--sans);margin:8px 0">${escH(X.n)}, ${pct(X.esc / 100)} escrutado. Congreso: los primeros de cada lista según los escaños provisionales de Interior; pueden cambiar hasta el final del recuento.</p>`;
     const fila = (s, nombres) => `<div style="display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--line);font:15px/1.35 var(--sans)"><b style="flex:0 0 auto;min-width:3.5em"><i style="display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:${col(s)}"></i>${escH(NOMBRE_CORTO(s))}</b><span>${nombres}</span></div>`;
     h += '<h3 style="font:700 14px var(--sans);margin:12px 0 4px">Diputados (' + dip.reduce((t, x) => t + x[2], 0) + ')</h3>'
-      + dip.map(([s, , e]) => { const L = lista(s); return fila(s, L ? L.slice(0, e).map(escH).join(', ') : `${e} escaño${e > 1 ? 's' : ''} (no encuentro la lista en el BOE)`); }).join('');
+      + dip.map(([s, , e]) => { const L = lista(s); return fila(s, L ? L.slice(0, e).map(n => { const f = (FICHAS[pp] || {})[n]; return f ? `<a href="${new URL('../listas-electorales-29n/' + f + '/', RAIZ).href}">${escH(n)}</a>` : escH(n); }).join(', ') : `${e} escaño${e > 1 ? 's' : ''} (no encuentro la lista en el BOE)`); }).join('');
     if (S.length) {
       const sen = S.flatMap(([, o]) => o.c.filter(x => x[3]).map(x => [x[0], x[1], o.n]));
       const g = {}; sen.forEach(([s, nom, ci]) => (g[s] ||= []).push(escH(nom) + (S.length > 1 ? ` <span class="mut">(${escH(ci)})</span>` : '')));
@@ -1130,7 +1200,7 @@
         const i = idx[c]; if (i == null) continue;
         const [ce, vot, bl, , ...v] = a, val = v.reduce((s, x) => s + x, 0) + bl;
         if (!ce || !val) continue;
-        o.part[i] = vot / ce; (o.val || (o.val = new Array(n).fill(null)))[i] = val;
+        o.part[i] = vot / ce; (o.val || (o.val = new Array(n).fill(null)))[i] = val; (o.censo || (o.censo = new Array(n).fill(null)))[i] = ce;
         const f = new Array(FCOD.length).fill(0); v.forEach((x, k) => { if (fk[k] >= 0) f[fk[k]] += x; });
         FCOD.forEach((cc, k) => { o[cc][i] = f[k] / val; });
         let m = -1; v.forEach((x, k) => { if (m < 0 || x > v[m]) m = k; });
@@ -1217,7 +1287,7 @@
           if (!AV23) { AV23 = {}; fetch(RAIZ + 'data/avances_2023.json').then(r => r.json()).then(j => { AV23 = j; }).catch(() => {}); }
           opciones();
           // al llegar un avance nuevo, el mapa pasa a él
-          if (!modoAvance || disp.length > avVisto) { st.y = disp[disp.length - 1]; st.v = 'part'; selV.value = 'part'; }
+          if (!EFIJA && (!modoAvance || disp.length > avVisto)) { st.y = disp[disp.length - 1]; st.v = 'part'; selV.value = 'part'; }
           modoAvance = true; avVisto = disp.length;
           botonesAvance(y, disp, false);
           selE.value = st.y;
@@ -1247,7 +1317,7 @@
       ELEC.push({ cod: y, nombre: META.directo.nombre || y, tipo: 'generales', secciones: conSec });
       opciones();
     } else if (e0.secciones !== conSec) { e0.secciones = conSec; opciones(); }
-    if (first) { st.y = y; if (!['gana', 'party', 'part'].includes(st.v)) st.v = 'gana'; selV.value = st.v; }
+    if (first && !EFIJA) { st.y = y; if (!['gana', 'party', 'part'].includes(st.v)) st.v = 'gana'; selV.value = st.v; }
     selE.value = st.y;
     // Si el mapa sigue en la vista inicial, se reencaja después de mostrar el recuadro, que le quita alto
     const h0 = HOME(), enCasa = Math.abs(view.zoom - h0.zoom) < .01 && Math.abs(view.longitude - h0.longitude) < 1e-6;
@@ -1268,7 +1338,7 @@
       (tot >= 350 ? '<i></i><em>176, mayoría absoluta</em>' : '');
     agregados(F, y);
     $('#d-leg').innerHTML = ord.map(k => `<span><b style="background:${FAM[k].color}"></b>${nomF(FAM[k], y)} <span class="n">${seats[k]}</span> <span class="mut">${pct(nat.val ? nat.f[k] / nat.val : 0)}</span></span>`).join('');
-    if (TPROVS) cajaTerritorio(F, y);
+    if (TMUN) resumenMun(); else if (TPROVS) cajaTerritorio(F, y);
     sync();
   }
   // titular de cada avance en el recuadro del directo: «A las 14:00 ha votado el 40,5 %, N puntos más/menos que en 2023 a la
@@ -1358,9 +1428,10 @@
     const [a, b] = ord.filter(k => seats[k]);
     const f1 = x => x.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
     const ix = c => FCOD.indexOf(c), dv = ['PP', 'VOX', 'UPN'].reduce((s, c) => s + (ix(c) >= 0 ? seats[ix(c)] : 0), 0);   // como el bloque de pactos: UPN con el PP
+    // con todo escrutado, en indicativo; los escaños del PP incluyen los 2 de UPN-PP en Navarra y se dice (Nacho, 30-11)
     // con todo escrutado, en indicativo: el resultado ya está cerrado (Nacho, 30-11: «el condicional de ese titular es ridículo»)
     const fin = esc >= 0.9995, may = x => x.charAt(0).toUpperCase() + x.slice(1);
-    let s = fin ? `${may(nom(a))} gana las elecciones con ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`
+    let s = fin ? `${may(nom(a))}${FCOD[a] === 'PP' ? ' (con UPN en Navarra)' : ''} gana las elecciones con ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`
       : `Con el ${f1(esc * 100)} % escrutado, ${nom(a)} obtendría ${seats[a]} ${seats[a] === 1 ? 'escaño' : 'escaños'}`;
     if (b != null) s += fin ? `; ${nom(b)}, ${seats[b]}` : ` y ${nom(b)}, ${seats[b]}`;
     if (tot >= 350) s += `. PP y Vox ${fin ? 'suman' : 'sumarían'} ${dv}: ${dv >= 176 ? 'mayoría absoluta' : `a ${176 - dv} de la mayoría absoluta`}`;

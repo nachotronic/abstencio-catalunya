@@ -18,8 +18,8 @@ Autor: Nacho G. del Álamo. Actualizado: 2026-10-13. Licencia de los datos: CC B
 - [Metodología y fuentes](https://mapaelectoral.es/generales-2026/metodologia.html)
 
 ## Datos descargables (CSV, UTF-8)
-- [secciones.csv](https://mapaelectoral.es/generales-2026/descargas/secciones.csv): una fila por sección censal INE 2023, resultados por elección y variables sociodemográficas.
-- [municipios.csv](https://mapaelectoral.es/generales-2026/descargas/municipios.csv): lo mismo por municipio.
-- [municipios_historico.csv](https://mapaelectoral.es/generales-2026/descargas/municipios_historico.csv): elecciones anteriores a 2004 por municipio (código INE actual).
-- [municipios_republica.csv](https://mapaelectoral.es/generales-2026/descargas/municipios_republica.csv): generales de 1933 y 1936 (Segunda República) por municipio actual, del Atlas Electoral de la Segunda República (UPF). Licencia CC BY-NC-SA 4.0.
-- [resultados_secciones_largo.csv](https://mapaelectoral.es/generales-2026/descargas/resultados_secciones_largo.csv): votos por sección, elección y familia política.
+- [secciones.csv](https://datos.mapaelectoral.es/generales-2026/descargas/secciones.csv): una fila por sección censal INE 2023, resultados por elección y variables sociodemográficas.
+- [municipios.csv](https://datos.mapaelectoral.es/generales-2026/descargas/municipios.csv): lo mismo por municipio.
+- [municipios_historico.csv](https://datos.mapaelectoral.es/generales-2026/descargas/municipios_historico.csv): elecciones anteriores a 2004 por municipio (código INE actual).
+- [municipios_republica.csv](https://datos.mapaelectoral.es/generales-2026/descargas/municipios_republica.csv): generales de 1933 y 1936 (Segunda República) por municipio actual, del Atlas Electoral de la Segunda República (UPF). Licencia CC BY-NC-SA 4.0.
+- [resultados_secciones_largo.csv](https://datos.mapaelectoral.es/generales-2026/descargas/resultados_secciones_largo.csv): votos por sección, elección y familia política.

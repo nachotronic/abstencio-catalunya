@@ -1,0 +1,355 @@
+{
+  "pieza": "izquierda-europa-consejo-europeo-29n",
+  "cifras": [
+    {
+      "texto": "la izquierda se queda con 2 de los 27 líderes de",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"C_F['izq']\"]"
+    },
+    {
+      "texto": "izquierda se queda con 2 de los 27 líderes de la UE",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_UE']"
+    },
+    {
+      "texto": "gobiernan Dinamarca y Malta, el 1,5 % de la población de",
+      "cifra": "1,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['PCT_IZQ_F']"
+    },
+    {
+      "texto": "domingo, el PP y Vox sumaron 186 de los 350 escaños del",
+      "cifra": "186",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['PPVOX']"
+    },
+    {
+      "texto": "y Vox sumaron 186 de los 350 escaños del Congreso,",
+      "cifra": "350",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_ESC']"
+    },
+    {
+      "texto": "líderes de izquierdas de 27: la danesa Mette Frederiksen",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_UE']"
+    },
+    {
+      "texto": "Entre Dinamarca y Malta suman 6,6 millones de habitantes, el 1,5",
+      "cifra": "6,6 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['POB_IZQ_F']"
+    },
+    {
+      "texto": "millones de habitantes, el 1,5 % de la población de",
+      "cifra": "1,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['PCT_IZQ_F']"
+    },
+    {
+      "texto": "España, ese porcentaje es del 12,4 %.",
+      "cifra": "12,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['PCT_IZQ_HOY']"
+    },
+    {
+      "texto": "Dos de 27 es el 7,4 % de los miembros",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_UE']"
+    },
+    {
+      "texto": "Dos de 27 es el 7,4 % de los miembros del",
+      "cifra": "7,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['PCT_F']"
+    },
+    {
+      "texto": "mínimo anterior es el actual, 3 de 27, y antes de 2025",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"C_HOY['izq']\"]"
+    },
+    {
+      "texto": "anterior es el actual, 3 de 27, y antes de 2025 nunca",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_UE']"
+    },
+    {
+      "texto": "2025 nunca había bajado del 14,8 %, los 4 de 27 de 2012.",
+      "cifra": "14,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MIN25_PCT']"
+    },
+    {
+      "texto": "había bajado del 14,8 %, los 4 de 27 de 2012.",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MIN25_N']"
+    },
+    {
+      "texto": "bajado del 14,8 %, los 4 de 27 de 2012.",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MIN25_T']"
+    },
+    {
+      "texto": "llegó en noviembre de 1998: 10 de 15, dos de cada tres.",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MAX_IZQ_N']"
+    },
+    {
+      "texto": "noviembre de 1998: 10 de 15, dos de cada tres. Los",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MAX_IZQ_T']"
+    },
+    {
+      "texto": "1998: 10 de 15, dos de cada tres. Los socialdemócratas",
+      "condicion": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MAX_IZQ_N']/json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MAX_IZQ_T']-2/3)<1e-9"
+    },
+    {
+      "texto": "hasta noviembre de 2001, con 8 de 15.",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['ULT_MAY_N']"
+    },
+    {
+      "texto": "noviembre de 2001, con 8 de 15.",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['ULT_MAY_T']"
+    },
+    {
+      "texto": "2006 la izquierda tuvo entre 6 y 8, según el mes; la",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['IZQ06_MIN']"
+    },
+    {
+      "texto": "izquierda tuvo entre 6 y 8, según el mes; la familia",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['IZQ06_MAX']"
+    },
+    {
+      "texto": "Partido Popular Europeo, con 10 a mitad de año. Hubo",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"C2006['epp']\"]"
+    },
+    {
+      "texto": "Hubo un repunte en 2015, con 10 de 28, y desde entonces",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['S2015_N']"
+    },
+    {
+      "texto": "repunte en 2015, con 10 de 28, y desde entonces la",
+      "cifra": "28",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['S2015_T']"
+    },
+    {
+      "texto": "ha ido a menos, hasta los 3 de hoy.",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"C_HOY['izq']\"]"
+    },
+    {
+      "texto": "Partido Popular Europeo tendrá 12 de los 27 líderes. Solo",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"C_F['epp']\"]"
+    },
+    {
+      "texto": "Europeo tendrá 12 de los 27 líderes. Solo ha tenido",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_UE']"
+    },
+    {
+      "texto": "Orbán aún en sus filas, y tres semanas de mayo de 2025,",
+      "condicion": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['DIAS_EPP12_2025']/7-3)<0.5"
+    },
+    {
+      "texto": "tenía desde 2013. Hoy son 11: Alemania, Austria,",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"C_HOY['epp']\"]"
+    },
+    {
+      "texto": "líder del PPE reunirán al 51,5 % de los habitantes",
+      "cifra": "51,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"PF_F['epp']\"]"
+    },
+    {
+      "texto": "del PPE se sientan otros 3: la italiana Giorgia",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"C_F['dra']\"]"
+    },
+    {
+      "texto": "Le Grand Continent cuenta 6 independientes, entre",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"C_HOY['ind']\"]"
+    },
+    {
+      "texto": "liberal seguirán sumando el 20,8 % de la población, sobre",
+      "cifra": "20,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"PF_F['lib']\"]"
+    },
+    {
+      "texto": "conservadores y derecha radical, el 18,1 %, con Italia a la cabeza,",
+      "cifra": "18,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"PF_F['dra']\"]"
+    },
+    {
+      "texto": "cabeza, y los de izquierda, el 1,5 %.",
+      "cifra": "1,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"PF_F['izq']\"]"
+    },
+    {
+      "texto": "Suecia basta con que no haya 175 votos en contra (Riksdag;",
+      "condicion": "349//2+1==175"
+    },
+    {
+      "texto": "El domingo, Vox sacó el 16,1 % de los votos válidos,",
+      "cifra": "16,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['VOX']"
+    },
+    {
+      "texto": "resultado en unas generales, y 52 escaños. Con él, la",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"ESC['VOX']\"]"
+    },
+    {
+      "texto": "derecha radical supera el 15 % en los cinco países",
+      "condicion": "min(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"DR5['PL']\"],json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"DR5['IT']\"],json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"DR5['FR']\"],json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"DR5['DE']\"],json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['VOX'])>=15"
+    },
+    {
+      "texto": "Polonia y España, que reúnen el 65,8 % de su población. Según",
+      "cifra": "65,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['POB5']"
+    },
+    {
+      "texto": "tradicional» sacaron de media el 27,9 % de los votos, un récord:",
+      "cifra": "27,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MEDIA5']"
+    },
+    {
+      "texto": "Ese 27,9 % es una media ponderada",
+      "cifra": "27,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MEDIA5']"
+    },
+    {
+      "texto": "Vox, Se Acabó La Fiesta (1,6 %) y FE de las JONS.",
+      "cifra": "1,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['SALF']"
+    },
+    {
+      "texto": "se hundió: el PSOE sacó el 28,9 % de los votos válidos.",
+      "cifra": "28,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['PSOE']"
+    },
+    {
+      "texto": "En 2027 votan 7 de los 27 países, uno",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_E27']"
+    },
+    {
+      "texto": "En 2027 votan 7 de los 27 países, uno de cada",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_UE']"
+    },
+    {
+      "texto": "los 27 países, uno de cada cuatro: Estonia, Finlandia,",
+      "condicion": "round(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_UE']/json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_E27'])==4"
+    },
+    {
+      "texto": "e Italia. Viven en ellos 187,2 millones de personas, el 41,4",
+      "cifra": "187,2 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['POB27_HAB']"
+    },
+    {
+      "texto": "millones de personas, el 41,4 % de la población de",
+      "cifra": "41,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['POB27']"
+    },
+    {
+      "texto": "sustituciones, la izquierda tendría 3 líderes y los conservadores",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"C_27['izq']\"]"
+    },
+    {
+      "texto": "conservadores y la derecha radical, 4. Son sondeos, no resultados:",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables'][\"C_27['dra']\"]"
+    },
+    {
+      "texto": "De dos de cada tres a menos de uno de cada",
+      "condicion": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MAX_IZQ_N']/json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['MAX_IZQ_T']-2/3)<1e-9 and json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['PCT_F']<10"
+    },
+    {
+      "texto": "Siete elecciones en 2027Los",
+      "cifra": "Siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/izquierda-europa-consejo-europeo-29n.json')['variables']['N_E27']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Pedro Sánchez llevaba ocho años sentado en el Consejo",
+      "fuente": "https://www.euronews.com/2026/11/30/a-bad-day-a-big-loss-europes-socialists-in-mourning-over-sanchezs-defeat"
+    },
+    {
+      "texto": "cien años de elecciones en 31 países, los politólogos",
+      "fuente": "https://doi.org/10.1017/S0003055420000234"
+    },
+    {
+      "texto": "centroizquierda había ganado 176 de los 349 escaños,",
+      "fuente": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
+    },
+    {
+      "texto": "centroizquierda había ganado 176 de los 349 escaños, pero el Partido",
+      "fuente": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
+    },
+    {
+      "texto": "Kristersson, que fue reelegido con 127 votos a favor, 158 en",
+      "fuente": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/omrostning/omrostning-provning-av-talmannens-forslag-till_he191130-1/"
+    },
+    {
+      "texto": "reelegido con 127 votos a favor, 158 en contra y 63 abstenciones,",
+      "fuente": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/omrostning/omrostning-provning-av-talmannens-forslag-till_he191130-1/"
+    },
+    {
+      "texto": "a favor, 158 en contra y 63 abstenciones, entre",
+      "fuente": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/omrostning/omrostning-provning-av-talmannens-forslag-till_he191130-1/"
+    },
+    {
+      "texto": "un récord: el anterior, el 27 %, se alcanzó tras las",
+      "fuente": "https://legrandcontinent.eu/fr/2026/11/30/lextreme-droite-atteint-un-niveau-record-dans-les-cinq-pays-les-plus-peuples-de-lunion/"
+    },
+    {
+      "texto": "de febrero de 2025, y hace diez años la media rondaba",
+      "fuente": "https://legrandcontinent.eu/fr/2026/11/30/lextreme-droite-atteint-un-niveau-record-dans-les-cinq-pays-les-plus-peuples-de-lunion/"
+    },
+    {
+      "texto": "años la media rondaba el 11 %.",
+      "fuente": "https://legrandcontinent.eu/fr/2026/11/30/lextreme-droite-atteint-un-niveau-record-dans-les-cinq-pays-les-plus-peuples-de-lunion/"
+    },
+    {
+      "texto": "datos de Eurostat de 2026: el 42,5 % de Polonia y el 34,8",
+      "fuente": "https://legrandcontinent.eu/fr/2026/11/30/lextreme-droite-atteint-un-niveau-record-dans-les-cinq-pays-les-plus-peuples-de-lunion/"
+    },
+    {
+      "texto": "el 42,5 % de Polonia y el 34,8 % de Italia pesan menos",
+      "fuente": "https://legrandcontinent.eu/fr/2026/11/30/lextreme-droite-atteint-un-niveau-record-dans-les-cinq-pays-les-plus-peuples-de-lunion/"
+    },
+    {
+      "texto": "menos que Alemania, con el 20,8 %. En España se suman",
+      "fuente": "https://legrandcontinent.eu/fr/2026/11/30/lextreme-droite-atteint-un-niveau-record-dans-les-cinq-pays-les-plus-peuples-de-lunion/"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "de 2004, el Consejo pasó a 25 miembros, y en 2006",
+      "motivo": "2004: diez nuevos miembros sobre quince, como se ve en la serie (S2006, todos los meses con 25)"
+    },
+    {
+      "texto": "Por eso CNN habla de «solo tres» gobiernos de centroizquierda",
+      "motivo": "cita literal de CNN («just three»)"
+    },
+    {
+      "texto": "radical supera el 15 % en los cinco países más poblados",
+      "motivo": "definición: los cinco países más poblados de la UE"
+    },
+    {
+      "texto": "últimas legislativas de esos cinco países las formaciones",
+      "motivo": "definición: los cinco países más poblados de la UE"
+    },
+    {
+      "texto": "Grand Continent. Con esas cuatro sustituciones, la izquierda",
+      "motivo": "las cuatro sustituciones que enumera la frase anterior (Le Grand Continent)"
+    },
+    {
+      "texto": "La derecha radical, en los cinco países más pobladosVoto",
+      "motivo": "definición: los cinco países más poblados de la UE"
+    }
+  ],
+  "permitir_espana": []
+}

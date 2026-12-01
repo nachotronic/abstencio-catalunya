@@ -12,8 +12,8 @@
    "calculo": "abs(RES['ps1'])*100"
   },
   {
-   "texto": "sección de Melilla y Vox al 51,3 % en Bellavista",
-   "cifra": "51,3",
+   "texto": "sección de Melilla y Vox al 43,7 % en una",
+   "cifra": "43,7",
    "calculo": "abs(RES['vx1'])*100"
   },
   {
@@ -37,11 +37,6 @@
    "calculo": "RES['PP_max_v']"
   },
   {
-   "texto": "una sección de Altzo, con el 0,4 %",
-   "cifra": "0,4",
-   "calculo": "abs(RES['PP_min'])*100"
-  },
-  {
    "texto": "en una sección de Melilla: el 97,5 % del",
    "cifra": "97,5",
    "calculo": "abs(RES['ps1'])*100"
@@ -52,26 +47,6 @@
    "calculo": "RES['PSOE_max_v']"
   },
   {
-   "texto": "Norte Sierra (Córdoba), con el 2,2 %",
-   "cifra": "2,2",
-   "calculo": "abs(RES['PSOE_min'])*100"
-  },
-  {
-   "texto": "en Bellavista (Sevilla): el 51,3 % del",
-   "cifra": "51,3",
-   "calculo": "abs(RES['vx1'])*100"
-  },
-  {
-   "texto": "(Sevilla): el 51,3 % del voto válido, 234 votos",
-   "cifra": "234",
-   "calculo": "RES['VOX_max_v']"
-  },
-  {
-   "texto": "una sección de Bergara, con el 0,2 %",
-   "cifra": "0,2",
-   "calculo": "abs(RES['VOX_min'])*100"
-  },
-  {
    "texto": "Valdefuentes (Madrid), con el 94,4 %. La",
    "cifra": "94,4",
    "calculo": "abs(RES['hi'])*100"
@@ -80,6 +55,36 @@
    "texto": "de Vallecas (Madrid), con el 22,1 %",
    "cifra": "22,1",
    "calculo": "abs(RES['lo'])*100"
+  },
+  {
+   "texto": "Arratzu (Bizkaia), con el 0,3 %",
+   "cifra": "0,3",
+   "calculo": "abs(RES['PP_min'])*100"
+  },
+  {
+   "texto": "Errezil (Gipuzkoa), con el 0,9 %",
+   "cifra": "0,9",
+   "calculo": "abs(RES['PSOE_min'])*100"
+  },
+  {
+   "texto": "con el 0,9 %: tres votos",
+   "cifra": "tres",
+   "calculo": "RES['PSOE_min_v']"
+  },
+  {
+   "texto": "la 01-013: el 43,7 % del voto válido",
+   "cifra": "43,7",
+   "calculo": "abs(RES['VOX_max'])*100"
+  },
+  {
+   "texto": "el 43,7 % del voto válido, 327 votos",
+   "cifra": "327",
+   "calculo": "RES['VOX_max_v']"
+  },
+  {
+   "texto": "En 12 secciones no sacó ni un voto",
+   "cifra": "12",
+   "calculo": "RES['VOX_ceros']"
   }
  ],
  "externas": [],
@@ -115,6 +120,10 @@
   {
    "texto": "Las diez secciones",
    "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "la 01-013",
+   "motivo": "código de sección"
   }
  ]
 }
