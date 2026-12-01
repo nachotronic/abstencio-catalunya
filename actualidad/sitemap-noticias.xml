@@ -433,6 +433,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/abstencion-psoe-investidura-feijoo-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Investidura de Feijóo: con la abstención del PSOE saldría elegido aunque Vox votara en contra</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/sanchez-116-diputados-psoe-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Sánchez se va con 116 diputados y más votos que en 2023, pero menos porcentaje</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/voto-exterior-escanos-viernes-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Voto exterior: los escaños que pueden cambiar el viernes 4 de diciembre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/vox-3d-secciones-29n/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>

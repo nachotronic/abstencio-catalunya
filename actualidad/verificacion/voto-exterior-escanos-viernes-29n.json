@@ -1,0 +1,277 @@
+{
+  "pieza": "voto-exterior-escanos-viernes-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "En 11 provincias el último",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['29']['e']\"]"
+    },
+    {
+      "texto": "Al Frente Amplio le faltan 122 en Asturias; al PSOE,",
+      "cifra": "122",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['33']['nuevos']\"]"
+    },
+    {
+      "texto": "122 en Asturias; al PSOE, 1.619 en A Coruña.",
+      "cifra": "1.619",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['15']['nuevos']\"]"
+    },
+    {
+      "texto": "terminar como máximo el lunes 7. Hay 2.769.645 electores",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['08']['ult_k']\"]"
+    },
+    {
+      "texto": "como máximo el lunes 7. Hay 2.769.645 electores en el extranjero,",
+      "cifra": "2.769.645",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"CERA_CENSO_26\"]"
+    },
+    {
+      "texto": "extranjero, según el INE, un 19,0 % más que en 2023.",
+      "cifra": "19,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"CRECE\"]"
+    },
+    {
+      "texto": "más que los que faltan en 11 provincias.",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['29']['e']\"]"
+    },
+    {
+      "texto": "llevó con su tercer cociente, 214.851 votos entre tres, y",
+      "cifra": "214.851",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"VOT['33']['PSOE']\"]"
+    },
+    {
+      "texto": "cociente, 214.851 votos entre tres, y el Frente Amplio,",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['03']['ult_k']\"]"
+    },
+    {
+      "texto": "tres, y el Frente Amplio, con 71.496, se quedó a 122 votos",
+      "cifra": "71.496",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"VOT['33']['FA']\"]"
+    },
+    {
+      "texto": "Amplio, con 71.496, se quedó a 122 votos de quitárselo.",
+      "cifra": "122",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['33']['nuevos']\"]"
+    },
+    {
+      "texto": "votaron desde el extranjero 8.766 de los 123.430 electores",
+      "cifra": "8.766",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"8.766\"]"
+    },
+    {
+      "texto": "el extranjero 8.766 de los 123.430 electores asturianos",
+      "cifra": "123.430",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"123.430\"]"
+    },
+    {
+      "texto": "que viven fuera. El PP sacó 3.231 votos, el PSOE 2.762,",
+      "cifra": "3.231",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"3.231\"]"
+    },
+    {
+      "texto": "sacó 3.231 votos, el PSOE 2.762, Vox 1.161 y Sumar 1.020.",
+      "cifra": "2.762",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"2.762\"]"
+    },
+    {
+      "texto": "votos, el PSOE 2.762, Vox 1.161 y Sumar 1.020. Si este",
+      "cifra": "1.161",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"1.161\"]"
+    },
+    {
+      "texto": "2.762, Vox 1.161 y Sumar 1.020. Si este año votaran",
+      "cifra": "1.020",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"VOT['50']['FIA']\"]"
+    },
+    {
+      "texto": "dos cocientes bajaría de 121 a 75 votos: el PSOE",
+      "cifra": "121",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"D0\"]"
+    },
+    {
+      "texto": "cocientes bajaría de 121 a 75 votos: el PSOE conservaría",
+      "cifra": "75",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"D1\"]"
+    },
+    {
+      "texto": "a Frente Obrero, que sacó 2.647 votos en la provincia.",
+      "cifra": "2.647",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"VOT['33']['FO']\"]"
+    },
+    {
+      "texto": "provincia, y el PP necesita 493 votos más para quitárselo.",
+      "cifra": "493",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['04']['nuevos']\"]"
+    },
+    {
+      "texto": "2023 llegaron del extranjero 2.796 votos válidos, y el",
+      "cifra": "2.796",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"2.796\"]"
+    },
+    {
+      "texto": "válidos, y el PP sacó el 28,0 %, frente al 39,0 %",
+      "cifra": "28,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"PC23['04']['PP']\"]"
+    },
+    {
+      "texto": "sacó el 28,0 %, frente al 39,0 % que tuvo el domingo",
+      "cifra": "39,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"PC23['39']['PP']\"]"
+    },
+    {
+      "texto": "escaño y a Vox le faltan 873 votos; en La Rioja,",
+      "cifra": "873",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['09']['nuevos']\"]"
+    },
+    {
+      "texto": "Rioja, el mismo duelo está a 1.464 votos. En Cuenca y en",
+      "cifra": "1.464",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['26']['nuevos']\"]"
+    },
+    {
+      "texto": "a Vox y al PP los separan 661 y 1.410 votos, pero",
+      "cifra": "661",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['16']['nuevos']\"]"
+    },
+    {
+      "texto": "y al PP los separan 661 y 1.410 votos, pero en 2023",
+      "cifra": "1.410",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['44']['nuevos']\"]"
+    },
+    {
+      "texto": "2023 solo llegaron de fuera 369 y 432 votos válidos,",
+      "cifra": "369",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"369\"]"
+    },
+    {
+      "texto": "solo llegaron de fuera 369 y 432 votos válidos, menos",
+      "cifra": "432",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"432\"]"
+    },
+    {
+      "texto": "nuevo los escaños de las 52 provincias. Solo cambia",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"len(PR)\"]"
+    },
+    {
+      "texto": "a uno y el PSOE, de dos a tres.",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['03']['ult_k']\"]"
+    },
+    {
+      "texto": "Al PSOE le faltan 1.619 votos nuevos para quitarle",
+      "cifra": "1.619",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['15']['nuevos']\"]"
+    },
+    {
+      "texto": "los dos cocientes es menor, 540 votos, pero el PSOE",
+      "cifra": "540",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"DC0\"]"
+    },
+    {
+      "texto": "PSOE reparte los suyos entre tres y el BNG, entre dos.",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['03']['ult_k']\"]"
+    },
+    {
+      "texto": "PSdeG-PSOE sacó en el exterior 2.713 votos y el BNG, 662;",
+      "cifra": "2.713",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"2.713\"]"
+    },
+    {
+      "texto": "exterior 2.713 votos y el BNG, 662; con esos votos, el",
+      "cifra": "662",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"662\"]"
+    },
+    {
+      "texto": "votos, el PSOE pasaría a ir 34 votos por delante en",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"DC1\"])"
+    },
+    {
+      "texto": "cociente. A Coruña tenía en 2023 163.367 electores en el extranjero,",
+      "cifra": "163.367",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"163.367\"]"
+    },
+    {
+      "texto": "votado desde fuera en 2023 (4.246 votos), pero aquí el",
+      "cifra": "4.246",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"4.246\"]"
+    },
+    {
+      "texto": "escaño y al PP le faltan 1.689 votos; con el voto exterior",
+      "cifra": "1.689",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['38']['nuevos']\"]"
+    },
+    {
+      "texto": "aspirante necesita entre 1.558 y 14.236 votos.",
+      "cifra": "1.558",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['46']['nuevos']\"]"
+    },
+    {
+      "texto": "aspirante necesita entre 1.558 y 14.236 votos.",
+      "cifra": "14.236",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['28']['nuevos']\"]"
+    },
+    {
+      "texto": "Aquel cambio dejó al PSOE en 121 diputados y al PP en",
+      "cifra": "121",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"D0\"]"
+    },
+    {
+      "texto": "121 diputados y al PP en 137.",
+      "cifra": "137",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"PP23\"]"
+    },
+    {
+      "texto": "hay más electores fuera: 2.769.645, frente a 2.328.260",
+      "cifra": "2.769.645",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"CERA_CENSO_26\"]"
+    },
+    {
+      "texto": "fuera: 2.769.645, frente a 2.328.260 en 2023. Si votara el",
+      "cifra": "2.328.260",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"CERA_CENSO_23\"]"
+    },
+    {
+      "texto": "porcentaje que entonces, el 9,0 %, llegarían unos 248.000",
+      "cifra": "9,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"9,0\"]"
+    },
+    {
+      "texto": "el 9,0 %, llegarían unos 248.000 votos, y los márgenes",
+      "cifra": "248.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['texto'][\"248.000\"]"
+    },
+    {
+      "texto": "distinto del de 2023, con un 19,0 % más de electores fuera.",
+      "cifra": "19,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"CRECE\"]"
+    },
+    {
+      "texto": "Asturias, a 122 votos",
+      "cifra": "122",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['33']['nuevos']\"]"
+    },
+    {
+      "texto": "Las 11 provincias donde el",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/voto-exterior-escanos-viernes-29n.json')['variables'][\"FILAS['29']['e']\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "El reparto de los 350 escaños de la noche",
+      "cifra": "350",
+      "motivo": "número de diputados del Congreso"
+    }
+  ],
+  "permitir_espana": []
+}
