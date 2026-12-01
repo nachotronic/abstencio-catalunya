@@ -184,7 +184,7 @@
 
   // ---------- callejero: calles, nombres de calles y de barrios encima de las secciones al acercarse (OpenFreeMap,
   // teselas vectoriales con datos de OpenStreetMap, sin clave). Se puede quitar con el botón «Quitar calles».
-  const CALLE_Z = 12;
+  const CALLE_Z = 10;   // antes 12: las calles salen antes al acercarse desde España entera (Nacho, 1-12)
   let calles = true;
   try { calles = localStorage.getItem('mapa-calles') !== 'no'; } catch (e) { /* sin almacenamiento: activado */ }
   const conCalles = () => !TPROVS && calles && view.zoom >= CALLE_Z;
@@ -197,8 +197,9 @@
   };
   const enRecuadro = ([[w, s], [e, n]]) => !(e < x0 || w > x1 || n < y0 || s > y1);
   // [grosor en px, zoom de tesela desde el que se dibuja, zoom del mapa desde el que se rotula, prioridad del rótulo]
-  const VIA = { motorway: [2.6, 12, 13, 40], trunk: [2.6, 12, 13, 40], primary: [2.4, 12, 13, 30], secondary: [1.8, 12, 13.5, 20],
-    tertiary: [1.5, 13, 14, 15], minor: [1, 14, 15, 5], pedestrian: [.8, 14, 15.5, 2] };
+  // (de lejos, solo las vías principales: las teselas de zoom 10 y 11 pesan poco; las calles menores, desde la 13)
+  const VIA = { motorway: [2.6, 10, 13, 40], trunk: [2.6, 10, 13, 40], primary: [2.4, 10, 13, 30], secondary: [1.8, 11, 13.5, 20],
+    tertiary: [1.5, 12, 14, 15], minor: [1, 13, 15, 5], pedestrian: [.8, 14, 15.5, 2] };
   // nombres de lugar: prioridad (los barrios por encima de las calles)
   const BARRIO = { suburb: 120, quarter: 110, neighbourhood: 100, town: 130, village: 125, hamlet: 90 };
   // De cada tesela se queda lo que se pinta: las vías, y como puntos los nombres de barrios y calles (en el centro de
@@ -210,7 +211,7 @@
       if (ln === 'transportation') {
         const v = VIA[P.class]; if (v && z >= v[1] && P.brunnel !== 'tunnel') { P.w = v[0]; out.push(f); }
       } else if (ln === 'place') {
-        if (P.name && P.class in BARRIO && g.type === 'Point') out.push({ type: 'Feature', geometry: g, properties: { t: P.name, s: 13, p: BARRIO[P.class], z: 0 } });
+        if (P.name && P.class in BARRIO && g.type === 'Point') out.push({ type: 'Feature', geometry: g, properties: { t: P.name, s: 13, p: BARRIO[P.class], z: 12 } });   // por debajo del 12 rotulan los municipios
       } else if (ln === 'transportation_name' && z >= 13 && P.name && VIA[P.class]) {
         const c = g.type === 'MultiLineString' ? g.coordinates.reduce((a, b) => b.length > a.length ? b : a, []) : g.coordinates;
         if (!c || c.length < 2) continue;
@@ -250,7 +251,7 @@
   const pideRedraw = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(() => { pendiente = false; redraw(); }); } };
   function rotulos() {
     const vp = dk.getViewports()[0]; if (!vp) return [];
-    const zt = Math.max(12, Math.min(14, Math.round(view.zoom))), W = vp.width, H = vp.height;
+    const zt = Math.max(10, Math.min(14, Math.round(view.zoom))), W = vp.width, H = vp.height;
     let cand = [];
     for (const { z, r } of ROT.values()) if (z === zt) cand = cand.concat(r);
     cand = cand.filter(r => view.zoom >= r.z).sort((a, b) => b.p - a.p);
@@ -268,11 +269,15 @@
     return out;
   }
   function callejero(url) {
-    const linea = isDark() ? [20, 20, 20, 150] : [255, 255, 255, 190];
+    // entre el zoom 10 y el 12 las vías van más finas y más transparentes, para que no se confundan con los límites
+    // blancos de los municipios
+    const t = Math.max(0, Math.min(1, (view.zoom - CALLE_Z) / (12 - CALLE_Z))), kw = .45 + .55 * t;
+    const linea = isDark() ? [20, 20, 20, Math.round(90 + 60 * t)] : [255, 255, 255, Math.round(115 + 75 * t)];
     const sub = p => p.data && enRecuadro(p.tile.boundingBox) === !!p.canarias ? new deck.GeoJsonLayer({ ...p, pickable: false,
-      filled: false, stroked: true, getLineColor: linea, getLineWidth: f => f.properties.w, lineWidthUnits: 'pixels', lineCapRounded: true, lineJointRounded: true }) : null;
-    const base = { data: url, minZoom: 12, maxZoom: 14, binary: false, maxRequests: 6, renderSubLayers: sub, pickable: false,
-      loadOptions: { mvt: { layers: ['transportation', 'transportation_name', 'place'] } }, updateTriggers: { renderSubLayers: [isDark()] } };
+      filled: false, stroked: true, getLineColor: linea, getLineWidth: f => f.properties.w * kw, lineWidthUnits: 'pixels', lineCapRounded: true, lineJointRounded: true,
+      updateTriggers: { getLineWidth: Math.round(kw * 20), getLineColor: linea.join() } }) : null;
+    const base = { data: url, minZoom: CALLE_Z, maxZoom: 14, binary: false, maxRequests: 6, renderSubLayers: sub, pickable: false,
+      loadOptions: { mvt: { layers: ['transportation', 'transportation_name', 'place'] } }, updateTriggers: { renderSubLayers: [isDark(), Math.round(kw * 20)] } };
     return [new Calles({ ...base, id: 'calles' }), new Calles({ ...base, id: 'calles-can', canarias: true, extent: [x0, y0, x1, y1] })];
   }
   function capaRotulos() {
@@ -336,10 +341,12 @@
       });
     }
     const line = hex(css('--map-line') || '#ffffff');
-    if (secVisible()) {   // con las secciones a la vista, el límite de cada municipio en oscuro para que se distinga de ellas
+    // Límites entre municipios en blanco (en el modo oscuro, en el color del fondo), también con las secciones a la vista
+    // (Nacho, 1-12); el municipio bajo el ratón se resalta en negro (capa 'hl')
+    if (secVisible()) {
       const fuerte = !!TMUN || view.zoom >= 10;
-      L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...hex(css('--ink') || '#111'), fuerte ? 170 : 110],
-        widthUnits: 'pixels', getWidth: fuerte ? 1.6 : 1, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
+      L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...line, fuerte ? 235 : 200],
+        widthUnits: 'pixels', getWidth: view.zoom >= 10 ? 1.8 : fuerte ? 1.5 : 1, updateTriggers: { getColor: [document.documentElement.dataset.theme || '', view.zoom >= 10] } }));
     } else if (view.zoom >= 6.6) {
       L.push(new deck.PathLayer({ id: 'munline', data: MUNP, getPath: o => o.ring, getColor: [...line, 150], widthUnits: 'pixels', getWidth: view.zoom >= 8.5 ? .9 : .4 }));
     }
@@ -348,7 +355,7 @@
     const conRot = conCalles() && typeof pideOFM() === 'string';
     if (conRot) L.push(...callejero(OFM));
     if (hover) {
-      L.push(new deck.PathLayer({ id: 'hl', data: hover.polys, getPath: o => o.ring, getColor: hex(css('--ink') || '#111'), widthUnits: 'pixels', getWidth: 2 }));
+      L.push(new deck.PathLayer({ id: 'hl', data: hover.polys, getPath: o => o.ring, getColor: isDark() ? hex(css('--ink') || '#eee') : [0, 0, 0], widthUnits: 'pixels', getWidth: 2.5 }));
     }
     if (marca) {
       if (marca.via) L.push(new deck.PathLayer({ id: 'via', data: [marca.via], getPath: o => o, getColor: [...hex(css('--ink') || '#111'), 200], widthUnits: 'pixels', getWidth: 4 }));
@@ -491,13 +498,12 @@
     const y = yo || st.y, mi = isSec ? MUN.cod.indexOf(d.cod[i].slice(0, 5)) : i;
     const rows = FAM.map((f, k) => ({ f, v: d[y + '_' + f.cod] ? d[y + '_' + f.cod][i] : null, n: nomL(f, y, mi) }))
       .flatMap(r => r.f.cod === 'SUMAR' ? dosListas(r, d, i, y, mi) : [r])
-      .filter(r => r.v != null && r.v > 0.005).sort((a, b) => b.v - a.v).slice(0, 6);
+      .filter(r => r.v != null && r.v > 0.005).sort((a, b) => b.v - a.v).slice(0, 7);
     // los porcentajes van redondeados a tres decimales: si el más votado (que se calcula con los votos) empata en la
     // primera fila, va primero (Amurrio 2015: PNV 1.686 votos, Podemos 1.685)
     const g = d[y + '_gana'] ? d[y + '_gana'][i] : -1, w = rows.findIndex(r => r.f === FAM[g] && !(r.a && r.a.v > r.v) && !(r.b && r.par.v > r.v));
     if (w > 0 && rows[0].v - rows[w].v < .0015) rows.unshift(rows.splice(w, 1)[0]);
     const e = ELEC.find(x => x.cod === y).nombre;
-    const title = isSec ? `${MUN.nombre[mi]} · sección ${d.cod[i].slice(5, 7)}-${d.cod[i].slice(7)}` : MUN.nombre[i];
     const sub = isSec ? MUN.provs[MUN.prov[mi]] : MUN.provs[MUN.prov[i]];
     const max = rows.length ? rows[0].v : 1, val = d[y + '_val'] ? d[y + '_val'][i] : null;   // válidos (solo el 29N, con los votos de Interior)
     // elecciones anteriores: los votos de data/votos/ (se piden al abrir la ficha; la ficha se rehace cuando llegan)
@@ -509,34 +515,48 @@
     const VV = val == null && !dir ? VOTOS[vk] : null, de = k => VV && VV[k] ? VV[k][i] : null;
     const vo = r => val != null ? r.v * val : !VV ? null : r.b ? de('SUMAR_B') : r.a ? (de('SUMAR') != null && de('SUMAR_B') != null ? de('SUMAR') - de('SUMAR_B') : null) : de(r.f.cod);
     const conV = rows.length && rows.every(r => vo(r) != null);
-    let h = `<div class="t-h">${title}</div><div class="t-s">${sub || ''} · ${e}</div>`;
-    const vivo = !yo && !isSec && META.directo && y === META.directo.eleccion && d['2023_07_part'];
-    if (vivo) {
-      const part = d[y + '_part'] ? d[y + '_part'][i] : null, esc = d[y + '_esc'] ? d[y + '_esc'][i] : null;
-      return h + compara(d, i, y) + `<dl class="t-kv">${esc != null ? `<dt>Escrutado</dt><dd>${pctEsc(esc)}</dd>` : ''}`
-        + `<dt>Participación</dt><dd>${pct(part)} <span class="mut" style="font-size:11px">(2023: ${pct(d['2023_07_part'][i])})</span></dd>`
-        + `<dt>Habitantes</dt><dd>${num(d.poblacion[i])}</dd></dl>`;
-    }
-    if (g === EMPATE) h += '<p class="t-na">Empate: los dos primeros tuvieron los mismos votos.</p>';
-    if (!rows.length) h += `<p class="t-na">Sin resultados para esta elección con estos límites${isSec ? ' de sección' : ''}.</p>`;
+    // Ficha con cabecera del color del más votado (gris si hay empate), barra apilada y tabla Partido · Votos · % voto ·
+    // ± p.p. (frente al 23J), con una barrita de color bajo cada partido (Nacho, 1-12). En el móvil ocupa todo el ancho.
+    const part = d[y + '_part'] ? d[y + '_part'][i] : null, esc = d[y + '_esc'] ? d[y + '_esc'][i] : null;
+    const es29 = !!(META.directo && y === META.directo.eleccion && d['2023_07_PP']);
     // sección del 29N: diferencia con el 23J en puntos y en votos (Nacho, 30-11), con los criterios de las piezas por sección:
     // solo si el censo de la sección no cambió más de un 15 %, y sin Frente Amplio/Sumar, Podemos ni SALF (no son la misma lista
-    // que en 2023) ni el PP y UPN en Navarra (en 2023 fueron por separado; el 29N, juntos)
-    const s29 = isSec && META.directo && y === META.directo.eleccion && d[y + '_censo'] && d[y + '_censo'][i];
+    // que en 2023) ni el PP y UPN en Navarra (en 2023 fueron por separado; el 29N, juntos). En los municipios, siempre.
+    const s29 = isSec && es29 && d[y + '_censo'] && d[y + '_censo'][i];
     const rc = s29 && d['2023_07_censo'] && d['2023_07_censo'][i] ? d['2023_07_censo'][i] / d[y + '_censo'][i] : null;
-    const cmp = rc != null && rc >= 1 / 1.15 && rc <= 1.15, k23 = isSec ? 'sec/' + d.cod[i].slice(0, 2) + '_2023_07' : '';
-    if (cmp) pideVotos(k23);
-    const V23 = cmp ? VOTOS[k23] : null, sg = x => (x > 0 ? '+' : x < 0 ? '−' : '±');
+    const cmp = es29 && !REPUBLICA(y) && (isSec ? rc != null && rc >= 1 / 1.15 && rc <= 1.15 : true), k23 = isSec ? 'sec/' + d.cod[i].slice(0, 2) + '_2023_07' : '';
+    if (cmp && isSec) pideVotos(k23);
+    const V23 = cmp && isSec ? VOTOS[k23] : null, sg = x => (x > 0 ? '+' : x < 0 ? '−' : '±');
     const dif = r => {
-      if (!cmp || r.a || r.b || ['SUMAR', 'PODEMOS', 'SALF'].includes(r.f.cod) || (d.cod[i].startsWith('31') && ['PP', 'UPN'].includes(r.f.cod))) return null;
-      const b = d['2023_07_' + r.f.cod], b0 = b ? b[i] || 0 : 0, dp = (r.v - b0) * 100;
+      if (!cmp || r.a || r.b || ['SUMAR', 'PODEMOS', 'SALF'].includes(r.f.cod) || (MUN.cod[mi].startsWith('31') && ['PP', 'UPN'].includes(r.f.cod))) return '—';
+      const b = d['2023_07_' + r.f.cod], b0 = b ? b[i] || 0 : 0, dp = Math.round((r.v - b0) * 1000) / 10;
       const v23 = V23 ? (V23[r.f.cod] ? V23[r.f.cod][i] : 0) : null, dv = val != null && v23 != null ? Math.round(r.v * val) - v23 : null;
-      return `${sg(Math.round(dp * 10))}${Math.abs(dp).toFixed(1).replace('.', ',')} pts` + (dv != null ? `<br>${sg(dv)}${votos(Math.abs(dv))} votos` : '');
+      return `${sg(dp)}${Math.abs(dp).toFixed(1).replace('.', ',')}` + (dv != null ? `<small>${sg(dv)}${votos(Math.abs(dv))} v.</small>` : '');
     };
-    if (s29 && cmp) h += '<p class="t-na" style="margin:4px 0 2px">A la derecha, la diferencia con el 23J en puntos y en votos.</p>';
+    // cabecera: color del más votado; el texto, blanco u oscuro según lo claro que sea ese color
+    const cab = g === EMPATE ? '#' + EMP().map(x => x.toString(16).padStart(2, '0')).join('') : (FAM[g] || (rows[0] || {}).f || {}).color || '#8a8486';
+    const [cr, cg, cb] = hex(cab), clara = (cr * 299 + cg * 587 + cb * 114) / 1000 > 165;
+    let h = `<div class="t-top${clara ? ' t-cl' : ''}" style="background:${cab}"><div class="t-h">${escH(MUN.nombre[mi])} <span class="t-p">${escH(sub || '')}</span></div>`
+      + `<div class="t-m">Participación: ${pct(part)}${es29 && !isSec && d['2023_07_part'] ? ` <span>(2023: ${pct(d['2023_07_part'][i])})</span>` : ''}</div>`
+      + `<div class="t-m">${isSec ? `Distrito ${d.cod[i].slice(5, 7)}, sección ${d.cod[i].slice(7)} · ` : ''}${esc != null ? `Escrutado: ${pctEsc(esc)} · ` : ''}${escH(e)}</div></div>`;
+    if (g === EMPATE) h += '<p class="t-na">Empate: los dos primeros tuvieron los mismos votos.</p>';
+    if (!rows.length) h += `<p class="t-na">Sin resultados para esta elección con estos límites${isSec ? ' de sección' : ''}.</p>`;
     if (s29 && !cmp) h += `<p class="t-na">${rc == null ? 'Sección sin datos del 23J con estos límites' : 'El censo de esta sección cambió más de un 15 % desde el 23J'}: no se compara con 2023.</p>`;
-    h += '<table class="t-bars">' + rows.map(r => `<tr><th${r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span style="display:inline-block;max-width:150px;line-height:1.2;white-space:${r.n.length > 16 ? 'normal' : 'nowrap'}">${escH(r.n)}</span></th><td><span class="bar" style="width:${Math.max(2, r.v / max * 100)}%;background:${r.f.color}"></span></td><td class="n">${pct(r.v)}</td>${conV ? `<td class="n" style="width:auto;padding-left:8px">${votos(vo(r))}</td>` : ''}${s29 && cmp ? `<td class="n mut" style="width:auto;padding-left:8px;font-size:11px;line-height:1.15;white-space:nowrap">${dif(r) || ''}</td>` : ''}</tr>`).join('') + '</table>';
-    if (d[y + '_SUMAR_B'] && d[y + '_SUMAR_B'][i] && SEGUNDA[y]) h +=   // aunque la segunda lista no quepa entre las seis filas
+    if (rows.length) {
+      const suma = rows.reduce((t, r) => t + r.v, 0), resto = REPUBLICA(y) ? 0 : Math.max(0, 1 - suma);
+      h += '<div class="t-stack" aria-hidden="true">' + rows.map(r => `<i style="width:${(r.v * 100).toFixed(2)}%;background:${r.f.color}"></i>`).join('')
+        + (resto > .001 ? `<i class="t-resto" style="width:${(resto * 100).toFixed(2)}%"></i>` : '') + '</div>';
+      const conD = cmp, F = [...rows];
+      if (resto > .005) F.push({ resto: true, v: resto, n: 'Resto de listas', f: { color: 'var(--nodata)' } });
+      h += `<table class="t-tab"><thead><tr><th>Partido</th>${conV ? '<th>Votos</th>' : ''}<th>% voto</th>${conD ? '<th title="Diferencia con el 23J, en puntos porcentuales">± p.p.</th>' : ''}</tr></thead><tbody>`
+        + F.map(r => `<tr${r.resto ? ' class="mut"' : ''}><td${!r.resto && r.n !== nomF(r.f, y) ? ` title="${escH(nomF(r.f, y))}"` : ''}><span class="t-pn"><i style="background:${r.f.color}"></i>${escH(r.n)}</span>`
+          + `<span class="t-tr"><i style="width:${Math.max(1.5, r.v * 100).toFixed(1)}%;background:${r.f.color}"></i></span></td>`
+          + (conV ? `<td class="n">${r.resto ? (val != null ? votos(r.v * val) : '') : votos(vo(r))}</td>` : '')
+          + `<td class="n"><b>${(r.v * 100).toFixed(1).replace('.', ',')}</b></td>`
+          + (conD ? `<td class="n d">${r.resto ? '' : dif(r)}</td>` : '') + '</tr>').join('') + '</tbody></table>';
+      if (conD) h += `<p class="t-na t-pie">± p.p.: cambio frente al 23J${isSec && V23 && val != null ? ', en puntos y en votos' : ''}. «—»: no se presentó igual en 2023.</p>`;
+    }
+    if (d[y + '_SUMAR_B'] && d[y + '_SUMAR_B'][i] && SEGUNDA[y]) h +=   // aunque la segunda lista no quepa entre las filas
       '<p class="t-na">En esta elección el espacio de Sumar / Podemos / IU fue en dos listas: van por separado, y el más votado se calcula lista a lista.</p>';
     if (niv === 1) h += '<p class="t-na">Resultado de todo su distrito censal: la sección de entonces no se corresponde con la de ahora.</p>';
     if (niv === 2) h += '<p class="t-na">Resultado de todo el municipio: no se puede saber con seguridad qué sección o distrito de entonces corresponde a la sección de ahora.</p>';
@@ -544,10 +564,7 @@
       const fus = !isSec && d[y + '_fus'] ? d[y + '_fus'][i] : null;
       h += `<p class="t-na">Listas abiertas: peso de cada bloque en los votos a candidatos.${fus ? ' Suma los municipios de entonces: ' + escH(fus) + '.' : ''}</p>`;
     }
-    const part = d[y + '_part'] ? d[y + '_part'][i] : null;
-    const esc = d[y + '_esc'] ? d[y + '_esc'][i] : null;
-    h += `<dl class="t-kv">${esc != null ? `<dt>Escrutado</dt><dd>${pctEsc(esc)}</dd>` : ''}<dt>Participación</dt><dd>${pct(part)}</dd>
-      <dt>Renta por u. de consumo</dt><dd>${eur(d.renta_uc[i])}</dd>
+    h += `<dl class="t-kv"><dt>Renta por u. de consumo</dt><dd>${eur(d.renta_uc[i])}</dd>
       <dt>En riesgo de pobreza</dt><dd>${pct(d.pobreza[i])}</dd>
       <dt>Edad media</dt><dd>${VARS.edad_media.fmt(d.edad_media[i])}</dd>
       <dt>Población extranjera</dt><dd>${pct(d.extranjeros[i])}</dd>
