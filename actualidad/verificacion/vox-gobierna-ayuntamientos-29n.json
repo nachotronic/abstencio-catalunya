@@ -116,14 +116,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"SIN_DUD_B\"]"
     },
     {
-      "texto": "Los gobiernos PP-Vox suman 2.541.743 electores; el 50 % están",
+      "texto": "Los gobiernos PP-Vox suman 2.541.743 electores, casi la mitad",
       "cifra": "2.541.743",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"GR['COA']['el']\"]"
-    },
-    {
-      "texto": "suman 2.541.743 electores; el 50 % están en cinco ciudades:",
-      "cifra": "50",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-gobierna-ayuntamientos-29n.json')['variables'][\"CINCO\"]"
     },
     {
       "texto": "gobierno con el PP, subió 0,4 puntos, frente a 1,6",
@@ -492,7 +487,7 @@
       "motivo": "redondeo de 3 años y 4 meses (julio de 2023 a noviembre de 2026)"
     },
     {
-      "texto": "electores; el 50 % están en cinco ciudades: Valencia,",
+      "texto": "electores, casi la mitad en cinco ciudades: Valencia,",
       "cifra": "cinco",
       "motivo": "cinco ciudades nombradas a continuación"
     },
