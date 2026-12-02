@@ -231,6 +231,7 @@ def pieza(slug, titulo_corto, h1, dek, fecha_larga, cuerpo, preguntas, enlaces, 
         REP29 = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
         REP29[slug] = [re.sub(r'<[^>]+>', '', h1), re.sub(r'<[^>]+>', '', dek)]
         f.write_text(json.dumps(REP29, ensure_ascii=False, indent=1), encoding='utf-8')
+    if slug.endswith('-29n') and fecha_larga in ('30 de noviembre de 2026', '1 de diciembre de 2026', '2 de diciembre de 2026'):
         # registro de cifras: cada número que el script formateó, con su valor sin redondear (verificación)
         d = SRC / 'resumenes' / 'datos' / 'cifras_29n'; d.mkdir(exist_ok=True)
         vistos = {}

@@ -1,0 +1,687 @@
+{
+  "pieza": "ceuta-melilla-participacion-mesa-a-mesa-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Melilla pasó del 49,8 % al 70,6 % y Ceuta,",
+      "cifra": "49,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['part23']\"]"
+    },
+    {
+      "texto": "Melilla pasó del 49,8 % al 70,6 % y Ceuta, del 55,7",
+      "cifra": "70,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['part']\"]"
+    },
+    {
+      "texto": "% al 70,6 % y Ceuta, del 55,7 % al 74,0 %: las dos",
+      "cifra": "55,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['part23']\"]"
+    },
+    {
+      "texto": "% y Ceuta, del 55,7 % al 74,0 %: las dos mayores subidas",
+      "cifra": "74,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['part']\"]"
+    },
+    {
+      "texto": "participación. En Melilla votó el 70,6 % de los electores residentes,",
+      "cifra": "70,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['part']\"]"
+    },
+    {
+      "texto": "electores residentes, frente al 49,8 % de julio de 2023:",
+      "cifra": "49,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['part23']\"]"
+    },
+    {
+      "texto": "49,8 % de julio de 2023: 20,8 puntos más. En Ceuta,",
+      "cifra": "20,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['20,8']"
+    },
+    {
+      "texto": "puntos más. En Ceuta, el 74,0 %, 18,4 puntos más.",
+      "cifra": "74,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['part']\"]"
+    },
+    {
+      "texto": "más. En Ceuta, el 74,0 %, 18,4 puntos más. En el conjunto",
+      "cifra": "18,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['18,4']"
+    },
+    {
+      "texto": "exterior, la subida fue de 9,1 puntos. Son cifras sin",
+      "cifra": "9,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['9,1']"
+    },
+    {
+      "texto": "Melilla, el PSOE pasó de 6.892 votos a 19.990 y le",
+      "cifra": "6.892",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['6.892']"
+    },
+    {
+      "texto": "PSOE pasó de 6.892 votos a 19.990 y le quitó el escaño",
+      "cifra": "19.990",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['PSOE']\"]"
+    },
+    {
+      "texto": "ganó el PP, que subió de 12.887 a 20.407 votos; el PSOE",
+      "cifra": "12.887",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['12.887']"
+    },
+    {
+      "texto": "PP, que subió de 12.887 a 20.407 votos; el PSOE subió",
+      "cifra": "20.407",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['PP']\"]"
+    },
+    {
+      "texto": "20.407 votos; el PSOE subió de 11.299 a 17.221 y Vox bajó",
+      "cifra": "11.299",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['11.299']"
+    },
+    {
+      "texto": "el PSOE subió de 11.299 a 17.221 y Vox bajó de 7.742",
+      "cifra": "17.221",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['PSOE']\"]"
+    },
+    {
+      "texto": "11.299 a 17.221 y Vox bajó de 7.742 a 6.921.",
+      "cifra": "7.742",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['7.742']"
+    },
+    {
+      "texto": "17.221 y Vox bajó de 7.742 a 6.921.",
+      "cifra": "6.921",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['VOX']\"]"
+    },
+    {
+      "texto": "18.00 y el escrutinio de las 96 mesas de Ceuta y las",
+      "cifra": "96",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['mesas']\"]"
+    },
+    {
+      "texto": "las 96 mesas de Ceuta y las 87 de Melilla, y los hemos",
+      "cifra": "87",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['mesas']\"]"
+    },
+    {
+      "texto": "participación subió en las 81 mesas de Melilla que",
+      "cifra": "81",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['comp']\"]"
+    },
+    {
+      "texto": "parecido). La que menos, 7,3 puntos; la que más,",
+      "cifra": "7,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['dmin']\"]"
+    },
+    {
+      "texto": "menos, 7,3 puntos; la que más, 39,1; la mitad subió más",
+      "cifra": "39,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['dmax']\"]"
+    },
+    {
+      "texto": "39,1; la mitad subió más de 18,0. En Ceuta pasó lo mismo",
+      "cifra": "18,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['dmed']\"]"
+    },
+    {
+      "texto": "Ceuta pasó lo mismo en sus 90 mesas comparables: entre",
+      "cifra": "90",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['comp']\"]"
+    },
+    {
+      "texto": "mesas comparables: entre 4,5 y 32,4 puntos, con una",
+      "cifra": "4,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['dmin']\"]"
+    },
+    {
+      "texto": "comparables: entre 4,5 y 32,4 puntos, con una mediana",
+      "cifra": "32,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['dmax']\"]"
+    },
+    {
+      "texto": "puntos, con una mediana de 18,9.",
+      "cifra": "18,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['dmed']\"]"
+    },
+    {
+      "texto": "junto a la frontera, votó el 63,0 % de los electores,",
+      "cifra": "63,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"PER_P['part']\"]"
+    },
+    {
+      "texto": "los electores, frente al 31,5 % de 2023. Allí se sumaron",
+      "cifra": "31,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"PER_P['part23']\"]"
+    },
+    {
+      "texto": "de 2023. Allí se sumaron 4.759 de los 12.863 votantes",
+      "cifra": "4.759",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables']['SUMA_PER']"
+    },
+    {
+      "texto": "Allí se sumaron 4.759 de los 12.863 votantes más que tuvo",
+      "cifra": "12.863",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables']['SUMA_ME']"
+    },
+    {
+      "texto": "ciudad, y el PSOE sacó el 84,7 % del voto, frente al",
+      "cifra": "84,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"PER_P['psoe']\"]"
+    },
+    {
+      "texto": "84,7 % del voto, frente al 45,2 % de 2023.",
+      "cifra": "45,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"PER_P['psoe23']\"]"
+    },
+    {
+      "texto": "de la periferia votaron al 50,5 %; en julio de 2023",
+      "cifra": "50,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"PER_P['part19']\"]"
+    },
+    {
+      "texto": "julio de 2023 bajaron al 31,5 %. Frente a 2019, la",
+      "cifra": "31,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"PER_P['part23']\"]"
+    },
+    {
+      "texto": "2019, la subida del 29N es de 12,5 puntos, no de 31,4.",
+      "cifra": "12,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['12,5']"
+    },
+    {
+      "texto": "es de 12,5 puntos, no de 31,4. En toda Melilla, la",
+      "cifra": "31,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['31,4']"
+    },
+    {
+      "texto": "de las generales fue del 66,6 % en 2008, del 62,9",
+      "cifra": "66,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"HIST['52001']['2008_03']\"]"
+    },
+    {
+      "texto": "fue del 66,6 % en 2008, del 62,9 % en abril de 2019 y",
+      "cifra": "62,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"HIST['52001']['2019_04']\"]"
+    },
+    {
+      "texto": "% en abril de 2019 y del 49,8 % en 2023, la más baja",
+      "cifra": "49,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['part23']\"]"
+    },
+    {
+      "texto": "El PSOE subió en las 81 mesas comparables de",
+      "cifra": "81",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['comp']\"]"
+    },
+    {
+      "texto": "distintos del 4 y el 5 pasó del 21,2 % al 39,7 %. El PP bajó",
+      "cifra": "21,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CEN_P['psoe23']\"]"
+    },
+    {
+      "texto": "y el 5 pasó del 21,2 % al 39,7 %. El PP bajó en 73",
+      "cifra": "39,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CEN_P['psoe']\"]"
+    },
+    {
+      "texto": "al 39,7 %. El PP bajó en 73 de las 81.",
+      "cifra": "73",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables']['BAJA_PP']"
+    },
+    {
+      "texto": "%. El PP bajó en 73 de las 81.",
+      "cifra": "81",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['comp']\"]"
+    },
+    {
+      "texto": "las 18.00, Interior contaba 32.155 votantes en Melilla,",
+      "cifra": "32.155",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['32.155']"
+    },
+    {
+      "texto": "el escrutinio terminó con 40.335: el 20,3 % de los votos",
+      "cifra": "40.335",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['vot']\"]"
+    },
+    {
+      "texto": "escrutinio terminó con 40.335: el 20,3 % de los votos no estaba",
+      "cifra": "20,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"TARDE['2026_11']['52']\"]"
+    },
+    {
+      "texto": "en el conjunto de España (14,3 %).",
+      "cifra": "14,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"TARDE['2026_11']['es']\"]"
+    },
+    {
+      "texto": "llegó después de las 18.00 el 35,9 % del voto, y en Ceuta,",
+      "cifra": "35,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"TARDE['2023_07']['52']\"]"
+    },
+    {
+      "texto": "del voto, y en Ceuta, el 29,4 %. Y esa cuenta incluye",
+      "cifra": "29,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"TARDE['2023_07']['51']\"]"
+    },
+    {
+      "texto": "según El Faro de Melilla: el 8,4 % del total. Sin ellos,",
+      "cifra": "8,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"PCOR['2026_11']['52']\"]"
+    },
+    {
+      "texto": "las 18.00 queda en torno al 11,8 %, cerca del 10,8 %",
+      "cifra": "11,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"SINCOR['2026_11']['52']\"]"
+    },
+    {
+      "texto": "torno al 11,8 %, cerca del 10,8 % de España y por debajo",
+      "cifra": "10,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"SINCOR['2026_11']['es']\"]"
+    },
+    {
+      "texto": "de España y por debajo del 17,3 % de Melilla en 2023.",
+      "cifra": "17,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"SINCOR['2023_07']['52']\"]"
+    },
+    {
+      "texto": "el resto de la ciudad: el 20,2 % en los distritos 4",
+      "cifra": "20,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['20,2']"
+    },
+    {
+      "texto": "distritos 4 y 5, frente al 20,3 % en los demás, contando",
+      "cifra": "20,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"TARDE['2026_11']['52']\"]"
+    },
+    {
+      "texto": "recibieron después de las 18.00 el 38,2 % de su voto.",
+      "cifra": "38,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['38,2']"
+    },
+    {
+      "texto": "tardío. En la que más, el 30,9 % de sus votantes no",
+      "cifra": "30,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['30,9']"
+    },
+    {
+      "texto": "de la ciudad en 2023. En 2 mesas el avance de las",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables']['len(AVMAL)']"
+    },
+    {
+      "texto": "En noviembre de 2019 sacó 8.927 votos y se quedó a 178",
+      "cifra": "8.927",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['8.927']"
+    },
+    {
+      "texto": "8.927 votos y se quedó a 178 del escaño, con una",
+      "cifra": "178",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['178']"
+    },
+    {
+      "texto": "con una participación del 57,1 %. En 2023 bajó a 1.279",
+      "cifra": "57,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"HIST['52001']['2019_11']\"]"
+    },
+    {
+      "texto": "del 57,1 %. En 2023 bajó a 1.279 votos.",
+      "cifra": "1.279",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables']['CPM23']"
+    },
+    {
+      "texto": "El PSOE sacó el 29N 19.990 votos. En 2019, el PSOE",
+      "cifra": "19.990",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"ME['PSOE']\"]"
+    },
+    {
+      "texto": "Coalición por Melilla sumaron 13.969. La diferencia, unos",
+      "cifra": "13.969",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['13.969']"
+    },
+    {
+      "texto": "13.969. La diferencia, unos 6.000 votos, es menor que",
+      "cifra": "6.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['6.000']"
+    },
+    {
+      "texto": "6.000 votos, es menor que los 9.300 votantes más que tuvo",
+      "cifra": "9.300",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['9.300']"
+    },
+    {
+      "texto": "Príncipe y Benzú, pasó del 42,9 % al 66,2 %, y el PSOE",
+      "cifra": "42,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE6['part23']\"]"
+    },
+    {
+      "texto": "Benzú, pasó del 42,9 % al 66,2 %, y el PSOE sacó allí",
+      "cifra": "66,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE6['part']\"]"
+    },
+    {
+      "texto": "%, y el PSOE sacó allí el 83,9 %. En el distrito 1,",
+      "cifra": "83,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE6['psoe']\"]"
+    },
+    {
+      "texto": "el del centro, subió del 67,9 % al 79,6 %. Pero el",
+      "cifra": "67,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE1P['part23']\"]"
+    },
+    {
+      "texto": "centro, subió del 67,9 % al 79,6 %. Pero el que más votos",
+      "cifra": "79,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE1P['part']\"]"
+    },
+    {
+      "texto": "más votos ganó fue el PP: 7.520 más que en 2023, frente",
+      "cifra": "7.520",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['7.520']"
+    },
+    {
+      "texto": "más que en 2023, frente a 5.922 del PSOE.",
+      "cifra": "5.922",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['5.922']"
+    },
+    {
+      "texto": "Su participación pasó del 46,0 % al 72,9 %, y el PP,",
+      "cifra": "46,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['46,0']"
+    },
+    {
+      "texto": "participación pasó del 46,0 % al 72,9 %, y el PP, de 89 votos",
+      "cifra": "72,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['72,9']"
+    },
+    {
+      "texto": "% al 72,9 %, y el PP, de 89 votos a 285, mientras",
+      "cifra": "89",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['89']"
+    },
+    {
+      "texto": "%, y el PP, de 89 votos a 285, mientras el PSOE se",
+      "cifra": "285",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['285']"
+    },
+    {
+      "texto": "mientras el PSOE se quedó en 132 (135 en 2023).",
+      "cifra": "132",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['132']"
+    },
+    {
+      "texto": "el PSOE se quedó en 132 (135 en 2023).",
+      "cifra": "135",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['135']"
+    },
+    {
+      "texto": "secciones con menos renta (de 9.943 a 17.706 euros de renta",
+      "cifra": "9.943",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['9.943']"
+    },
+    {
+      "texto": "con menos renta (de 9.943 a 17.706 euros de renta media",
+      "cifra": "17.706",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['17.706']"
+    },
+    {
+      "texto": "unidad de consumo), pasó del 32,2 % de 2023 al 63,5 %;",
+      "cifra": "32,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['32,2']"
+    },
+    {
+      "texto": "pasó del 32,2 % de 2023 al 63,5 %; en el tercio con",
+      "cifra": "63,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['63,5']"
+    },
+    {
+      "texto": "tercio con más renta, del 59,8 % al 74,2 %. La distancia",
+      "cifra": "59,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['59,8']"
+    },
+    {
+      "texto": "más renta, del 59,8 % al 74,2 %. La distancia entre",
+      "cifra": "74,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['74,2']"
+    },
+    {
+      "texto": "otros, que en 2023 era de 27,6 puntos, se quedó el",
+      "cifra": "27,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['27,6']"
+    },
+    {
+      "texto": "puntos, se quedó el 29N en 10,7. En Ceuta pasó lo mismo:",
+      "cifra": "10,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['10,7']"
+    },
+    {
+      "texto": "tercio con menos renta ganó 24,2 puntos y el de más renta,",
+      "cifra": "24,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['24,2']"
+    },
+    {
+      "texto": "puntos y el de más renta, 12,8. Esa brecha entre barrios",
+      "cifra": "12,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['12,8']"
+    },
+    {
+      "texto": "la mediana de paro era del 40,0 % en el Censo de 2021,",
+      "cifra": "40,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['40,0']"
+    },
+    {
+      "texto": "Censo de 2021, frente al 15,4 % en el de más renta;",
+      "cifra": "15,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['15,4']"
+    },
+    {
+      "texto": "renta; los universitarios, el 11,1 % frente al 40,4 %.",
+      "cifra": "11,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['11,1']"
+    },
+    {
+      "texto": "universitarios, el 11,1 % frente al 40,4 %. Como todas esas características",
+      "cifra": "40,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['40,4']"
+    },
+    {
+      "texto": "características van juntas, con 42 secciones comparables",
+      "cifra": "42",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"TER['52']['n']\"]"
+    },
+    {
+      "texto": "comparables en Melilla y 51 en Ceuta no se puede",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"TER['51']['n']\"]"
+    },
+    {
+      "texto": "barrios gana el PSOE: sacó el 83,1 % del voto válido en",
+      "cifra": "83,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['83,1']"
+    },
+    {
+      "texto": "menos renta de Melilla y el 33,4 % en el de más renta;",
+      "cifra": "33,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['33,4']"
+    },
+    {
+      "texto": "de más renta; en Ceuta, el 71,4 % y el 13,8 %. De los",
+      "cifra": "71,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['71,4']"
+    },
+    {
+      "texto": "en Ceuta, el 71,4 % y el 13,8 %. De los 12.062 votantes",
+      "cifra": "13,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['13,8']"
+    },
+    {
+      "texto": "71,4 % y el 13,8 %. De los 12.062 votantes más que tuvieron",
+      "cifra": "12.062",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"TER['52']['mas']\"]"
+    },
+    {
+      "texto": "secciones comparables de Melilla, 5.238 son del tercio con menos",
+      "cifra": "5.238",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['5.238']"
+    },
+    {
+      "texto": "censo de residentes creció un 3,6 % en Melilla y un 3,2",
+      "cifra": "3,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['3,6']"
+    },
+    {
+      "texto": "un 3,6 % en Melilla y un 3,2 % en Ceuta desde 2023;",
+      "cifra": "3,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['3,2']"
+    },
+    {
+      "texto": "2023; en la mesa mediana, un 2,9 %. Si alguien inscrito",
+      "cifra": "2,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['2,9']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Beni Enzar y el centro llevó 1.283 viajeros el domingo",
+      "cifra": "1.283",
+      "fuente": "https://elfarodemelilla.es/la-linea-de-la-coa-de-la-frontera-triplico-sus-viajeros-el-29n/"
+    },
+    {
+      "texto": "domingo electoral, frente a 477, 187 y 246 los tres",
+      "cifra": "477",
+      "fuente": "https://elfarodemelilla.es/la-linea-de-la-coa-de-la-frontera-triplico-sus-viajeros-el-29n/"
+    },
+    {
+      "texto": "electoral, frente a 477, 187 y 246 los tres domingos",
+      "cifra": "187",
+      "fuente": "https://elfarodemelilla.es/la-linea-de-la-coa-de-la-frontera-triplico-sus-viajeros-el-29n/"
+    },
+    {
+      "texto": "electoral, frente a 477, 187 y 246 los tres domingos anteriores.",
+      "cifra": "246",
+      "fuente": "https://elfarodemelilla.es/la-linea-de-la-coa-de-la-frontera-triplico-sus-viajeros-el-29n/"
+    },
+    {
+      "texto": "En Melilla se admitieron 3.408 votos por correo, según",
+      "cifra": "3.408",
+      "fuente": "https://elfarodemelilla.es/un-total-de-3-408-melillenses-votan-por-correo-en-las-elecciones-del-29n/"
+    },
+    {
+      "texto": "ciudades. Correos admitió 3.408 votos por correo con",
+      "cifra": "3.408",
+      "fuente": "https://elfarodemelilla.es/un-total-de-3-408-melillenses-votan-por-correo-en-las-elecciones-del-29n/"
+    },
+    {
+      "texto": "destino a Melilla, frente a 5.102 en 2023, y 3.041 con",
+      "cifra": "5.102",
+      "fuente": "https://elfarodemelilla.es/un-total-de-3-408-melillenses-votan-por-correo-en-las-elecciones-del-29n/"
+    },
+    {
+      "texto": "frente a 5.102 en 2023, y 3.041 con destino a Ceuta,",
+      "cifra": "3.041",
+      "fuente": "https://www.ceutatv.com/politica/ceuta-registra-3041-votos-correo-admitidos-generales-29-n/20261127150244262305.html"
+    },
+    {
+      "texto": "destino a Ceuta, frente a 5.262, según Ceuta TV. La",
+      "cifra": "5.262",
+      "fuente": "https://www.ceutatv.com/politica/ceuta-registra-3041-votos-correo-admitidos-generales-29-n/20261127150244262305.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "Español le dijo que «entre las 6 y las 8 de la tarde",
+      "motivo": "cita literal de Imbroda (El Español)"
+    },
+    {
+      "texto": "dijo que «entre las 6 y las 8 de la tarde se introdujeron",
+      "motivo": "cita literal de Imbroda (El Español)"
+    },
+    {
+      "texto": "introdujeron en las urnas el 20% de los votos, sobre",
+      "motivo": "cita literal de Imbroda (El Español)"
+    },
+    {
+      "texto": "frente a 477, 187 y 246 los tres domingos anteriores.",
+      "motivo": "tres domingos anteriores, recuento de fechas"
+    },
+    {
+      "texto": "votaba menos. En los distritos 4 y 5 de Melilla, los",
+      "motivo": "número de distrito"
+    },
+    {
+      "texto": "menos. En los distritos 4 y 5 de Melilla, los de la",
+      "motivo": "número de distrito"
+    },
+    {
+      "texto": "los distritos distintos del 4 y el 5 pasó del 21,2",
+      "motivo": "número de distrito"
+    },
+    {
+      "texto": "distritos distintos del 4 y el 5 pasó del 21,2 % al 39,7",
+      "motivo": "número de distrito"
+    },
+    {
+      "texto": "20.00, según el artículo 88 de la ley electoral.",
+      "motivo": "artículo de la ley electoral"
+    },
+    {
+      "texto": "el 20,2 % en los distritos 4 y 5, frente al 20,3",
+      "motivo": "número de distrito"
+    },
+    {
+      "texto": "20,2 % en los distritos 4 y 5, frente al 20,3 % en",
+      "motivo": "número de distrito"
+    },
+    {
+      "texto": "periferia: en el distrito 6, el del Príncipe y Benzú,",
+      "motivo": "número de distrito"
+    },
+    {
+      "texto": "el 83,9 %. En el distrito 1, el del centro, subió",
+      "motivo": "número de distrito"
+    },
+    {
+      "texto": "es la mesa U de la sección 3 del distrito 2. Su participación",
+      "motivo": "identificador de mesa (distrito y sección)"
+    },
+    {
+      "texto": "la sección 3 del distrito 2. Su participación pasó",
+      "motivo": "identificador de mesa (distrito y sección)"
+    },
+    {
+      "texto": "horas fue menor que hace tres años y que el voto por",
+      "motivo": "intervalo de tiempo o fecha"
+    },
+    {
+      "texto": "29N se votó en noviembre, cuatro meses después de la",
+      "motivo": "intervalo de tiempo o fecha"
+    },
+    {
+      "texto": "de migrantes en Ceuta del 30 y el 31 de julio, que",
+      "motivo": "intervalo de tiempo o fecha"
+    },
+    {
+      "texto": "Ceuta donde el PSOE pasa del 86 % y los avances de participación",
+      "motivo": "titular de otra pieza enlazada"
+    },
+    {
+      "texto": "2023 y el 29N. Los distritos 4 y 5 son los de la periferia,",
+      "motivo": "número de distrito"
+    },
+    {
+      "texto": "el 29N. Los distritos 4 y 5 son los de la periferia,",
+      "motivo": "número de distrito"
+    },
+    {
+      "texto": "después del avance de las 18.00Votantes del escrutinio",
+      "motivo": "hora del avance"
+    }
+  ],
+  "permitir_espana": [],
+  "ignorar_calidad": [
+    {
+      "texto": "Ceuta 29,4 % 17,9 %",
+      "motivo": "la fila España es el conjunto de España, no la suma de Ceuta y Melilla"
+    }
+  ]
+}

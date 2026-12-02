@@ -7,6 +7,7 @@ Datos (los prepara ceuta_melilla_prep_29n.py):
                                         (ficheros de mesa de Interior que leyó el Worker), con 2023 y 2019 por mesa (pollspaindata)
   datos/ceuta_melilla_29n_avances.json  votantes al avance de las 18.00 y al final, 2019, 2023 y 2026; España incluida
   datos/ceuta_melilla_29n_secciones.json  geometría y votos de cada sección, 29N y 23J
+  datos/ceuta_melilla_29n_sociodemo.csv   renta, paro, universitarios y nacidos en África por sección (Nacho, 9:59: «Sí, por favor»)
 Todo sin el voto exterior. Porcentajes de partido sobre voto válido (candidaturas + blancos).
 Uso, desde la raíz: python3 actualidad/src/resumenes/ceuta_melilla_29n.py
 """
@@ -31,6 +32,7 @@ EMPATE = '#8a8a8a'
 X = pd.read_csv(D_ / 'ceuta_melilla_29n_mesas.csv', dtype={'prov': str, 'mesa': str})
 AV = json.loads((D_ / 'ceuta_melilla_29n_avances.json').read_text())
 SEC = json.loads((D_ / 'ceuta_melilla_29n_secciones.json').read_text())
+SOC = pd.read_csv(D_ / 'ceuta_melilla_29n_sociodemo.csv', dtype={'tract_code': str}).set_index('tract_code')
 X['validos'] = X.votantes - X.nulos
 X['part'] = 100 * X.votantes / X.censo
 X['part23'] = 100 * X.votantes23 / X.censo23
@@ -212,9 +214,82 @@ def pop_sec(pr, s):
         pa += f' (2023: {p(100 * s["vot23"] / s["censo23"])} %'
         pa += f'; nov. 2019: {p(100 * s["part19"])} %)' if s['part19'] else ')'
     c = s['c']
-    return (f'<b>{CIU[pr]}, distrito {int(c[5:7])}, sección {int(c[7:])}</b><br>{n(s["censo"])} electores · {pa}'
-            f'<table><tr><td></td><td class="n s">votos</td><td class="n s">%</td><td class="n s">desde 2023 (pt · votos)</td></tr>{"".join(filas)}</table>'
+    soc = ''
+    if c in SOC.index:
+        q = SOC.loc[c]
+        soc = (f'<br>Renta media: {n(q.renta_uc)} € por unidad de consumo<br>Paro: {p(100 * q.paro)} % · universitarios: {p(100 * q.est_superior)} %'
+               f'<br>Nacidos en África: {p(100 * q.nac_africa)} %')
+    return (f'<b>{CIU[pr]}, distrito {int(c[5:7])}, sección {int(c[7:])}</b><br>{n(s["censo"])} electores · {pa}{soc}'
+            f'<table><tr><td></td><td class="n s">votos</td><td class="n s">%</td><td class="n s">desde 2023<br>pt · votos</td></tr>{"".join(filas)}</table>'
             + ('' if s['comp'] else 'Sección con otros límites o censo que en 2023: sin comparación'))
+
+
+def secs_soc(pr):
+    """Secciones comparables con 2023 y con datos de renta: participación, cambio y voto al PSOE."""
+    r = []
+    for s in SEC[pr]:
+        if s['comp'] and s['c'] in SOC.index:
+            q = SOC.loc[s['c']]
+            r.append(dict(c=s['c'], censo=s['censo'], vot=s['vot'], censo23=s['censo23'], vot23=s['vot23'], val=s['val'], psoe=s['v'].get('PSOE', 0),
+                          renta=q.renta_uc, paro=q.paro, est=q.est_superior, afr=q.nac_africa, s=s,
+                          dpart=100 * (s['vot'] / s['censo'] - s['vot23'] / s['censo23'])))
+    return pd.DataFrame(r)
+
+
+def tercios(pr):
+    """Tercios de secciones por renta: participación de 2023 y del 29N, voto al PSOE."""
+    d = secs_soc(pr).sort_values('renta')
+    d['t'] = pd.qcut(d.renta, 3, labels=['baja', 'media', 'alta'])
+    o = {}
+    for t, g in d.groupby('t', observed=True):
+        o[t] = {'n': len(g), 'rmin': g.renta.min(), 'rmax': g.renta.max(), 'paro': 100 * g.paro.median(), 'est': 100 * g.est.median(), 'afr': 100 * g.afr.median(),
+                'p23': 100 * g.vot23.sum() / g.censo23.sum(), 'p26': 100 * g.vot.sum() / g.censo.sum(), 'psoe': 100 * g.psoe.sum() / g.val.sum(),
+                'mas': int(g.vot.sum() - g.vot23.sum())}
+        o[t]['d'] = o[t]['p26'] - o[t]['p23']
+    o['mas'] = int(d.vot.sum() - d.vot23.sum())
+    o['n'] = len(d)
+    o['r'] = {k: d[['dpart', k]].corr().iloc[0, 1] for k in ('renta', 'paro', 'est', 'afr')}
+    return o
+
+
+def disp_soc(pr):
+    d = secs_soc(pr)
+    W, H, ml, mb, mt = 640, 330, 46, 36, 14
+    x0, x1, y0, y1 = 5000, 55000, 0, 40
+    sx = lambda v: ml + (v - x0) / (x1 - x0) * (W - ml - 12)
+    sy = lambda v: mt + (y1 - v) / (y1 - y0) * (H - mt - mb)
+    o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{esc(f"Renta y subida de la participación en cada sección de {CIU[pr]}")}">']
+    for v in range(10000, 55001, 10000):
+        o.append(f'<line x1="{sx(v):.1f}" x2="{sx(v):.1f}" y1="{mt}" y2="{H - mb}" stroke="var(--grid)"/><text x="{sx(v):.1f}" y="{H - mb + 16}" text-anchor="middle">{v // 1000}.000 €</text>')
+    for v in range(0, 41, 10):
+        o.append(f'<line x1="{ml}" x2="{W - 12}" y1="{sy(v):.1f}" y2="{sy(v):.1f}" stroke="var(--grid)"/><text x="{ml - 6}" y="{sy(v) + 4:.1f}" text-anchor="end">+{v}</text>')
+    o.append(f'<text x="{W - 12}" y="{H - 4}" text-anchor="end">Renta media por unidad de consumo →</text>'
+             f'<text x="{ml + 4}" y="{mt - 2}" class="lab">↑ puntos de participación ganados desde 2023</text>')
+    for _, r in d.iterrows():
+        top = sorted(r.s['v'].items(), key=lambda t: -t[1])
+        col = EMPATE if top[0][1] == top[1][1] else COLP.get(top[0][0], '#999')
+        k = pr + r.c
+        POP['sec'][k] = pop_sec(pr, r.s)
+        o.append(f'<circle data-k="{k}" cx="{sx(r.renta):.1f}" cy="{sy(r.dpart):.1f}" r="{3 + math.sqrt(r.censo) / 9:.1f}" fill="{col}" fill-opacity=".75" stroke="var(--bg)" stroke-width=".8"/>')
+    o.append('</svg>')
+    return ''.join(o)
+
+
+def g_soc():
+    tm, tc = TER['52'], TER['51']
+    return figura('Donde menos renta hay, más subió la participación',
+                  'Cada punto es una sección censal: su renta media (horizontal) y cuántos puntos de participación ganó desde 2023 (vertical). '
+                  'Color: el partido más votado el 29N. Toca un punto para ver sus votos, su renta, su paro y sus universitarios',
+                  f'<p class="lab" style="margin:.2rem 0">Melilla</p><div data-pop="sec">{disp_soc("52")}</div>'
+                  f'<p class="lab" style="margin:1rem 0 .2rem">Ceuta</p><div data-pop="sec">{disp_soc("51")}</div>',
+                  'Fuente: Ministerio del Interior (29N y 2023, votos de cada mesa sumados por sección); INE, Atlas de Distribución de Renta de los Hogares '
+                  '(renta media por unidad de consumo, 2024), Censo de 2021 (tasa de paro) y Censo anual (estudios, 2024; país de nacimiento, 2025). '
+                  f'Sin voto exterior. {tm["n"]} secciones de Melilla y {tc["n"]} de Ceuta, las que no cambiaron de límites ni de censo. El tamaño del punto, según los electores.',
+                  [('PP', COLP['PP']), ('PSOE', COLP['PSOE']), ('Empate', EMPATE)],
+                  tabla=(['', 'Secciones', 'Renta (€)', 'Paro (mediana)', 'Participación 2023', 'Participación 29N', 'Subida (pt)', 'PSOE 29N'],
+                         [[f'{CIU[pr]}, renta {t}', str(TER[pr][t]['n']), f'{n(TER[pr][t]["rmin"])}–{n(TER[pr][t]["rmax"])}', f'{p(TER[pr][t]["paro"])} %',
+                           f'{p(TER[pr][t]["p23"])} %', f'{p(TER[pr][t]["p26"])} %', f'+{p(TER[pr][t]["d"])}', f'{p(TER[pr][t]["psoe"])} %']
+                          for pr in ('52', '51') for t in ('baja', 'media', 'alta')]))
 
 
 def mapa(pr, modo):
@@ -280,6 +355,7 @@ g_dist = figura('Melilla: dónde subió la participación',
                        [[f'Distrito {int(d)}', f'{p(DM.at[d, "part19"])} %', f'{p(DM.at[d, "part23"])} %', f'{p(DM.at[d, "part"])} %', f'{p(DM.at[d, "PSOE23%"])} %', f'{p(DM.at[d, "PSOE%"])} %'] for d in DM.index]))
 
 # ---------------------------------------------------------------- texto
+TER = {pr: tercios(pr) for pr in CIU}
 U = dict(
     obj='https://theobjective.com/espana/politica/2026-12-02/feijoo-melilla-psoe/',
     obj30='https://theobjective.com/espana/andalucia/2026-11-30/partido-musulman-melilla-psoe-12-000-votos-vuelco/',
@@ -338,6 +414,11 @@ Los datos no pueden decir quién votó ni dónde vive. Sí dicen dónde y cuánd
 <p data-tipo="dato">En Ceuta la participación también subió más en la periferia: en el distrito 6, el del Príncipe y Benzú, pasó del {p(CE6["part23"])} % al {p(CE6["part"])} %, y el PSOE sacó allí el {p(CE6["psoe"])} %. En el distrito 1, el del centro, subió del {p(CE1P["part23"])} % al {p(CE1P["part"])} %. Pero el que más votos ganó fue el PP: {n(CE["PP"] - 12887)} más que en 2023, frente a {n(CE["PSOE"] - 11299)} del PSOE.</p>
 {g_disp("51")}
 <p data-tipo="dato">La mesa con el cambio más brusco de Ceuta favorece al PP: es la mesa {BR.mesa[5]} de la sección {int(BR.mesa[2:5])} del distrito {int(BR.mesa[:2])}. Su participación pasó del {p(BR.part23)} % al {p(BR.part)} %, y el PP, de {n(BR.PP23)} votos a {n(BR.v_PP)}, mientras el PSOE se quedó en {n(BR.v_PSOE)} ({n(BR.PSOE23)} en 2023).</p>
+<h2>Dónde subió más: en las secciones con menos renta</h2>
+<p data-tipo="dato">Los datos del INE por sección censal permiten ver en qué barrios subió más la participación. En Melilla, en el tercio de secciones con menos renta (de {n(TER["52"]["baja"]["rmin"])} a {n(TER["52"]["baja"]["rmax"])} euros de renta media por unidad de consumo), pasó del {p(TER["52"]["baja"]["p23"])} % de 2023 al {p(TER["52"]["baja"]["p26"])} %; en el tercio con más renta, del {p(TER["52"]["alta"]["p23"])} % al {p(TER["52"]["alta"]["p26"])} %. La distancia entre unos barrios y otros, que en 2023 era de {p(TER["52"]["alta"]["p23"] - TER["52"]["baja"]["p23"])} puntos, se quedó el 29N en {p(TER["52"]["alta"]["p26"] - TER["52"]["baja"]["p26"])}. En Ceuta pasó lo mismo: el tercio con menos renta ganó {p(TER["51"]["baja"]["d"])} puntos y el de más renta, {p(TER["51"]["alta"]["d"])}. Esa brecha entre barrios ya la contamos {L("ceuta-melilla-participacion-29n", "antes de las elecciones")}.</p>
+{g_soc()}
+<p data-tipo="dato">Esas secciones son también las de más paro, menos universitarios y más vecinos nacidos en África: son los barrios de la periferia de las dos ciudades. En el tercio con menos renta de Melilla, la mediana de paro era del {p(TER["52"]["baja"]["paro"])} % en el Censo de 2021, frente al {p(TER["52"]["alta"]["paro"])} % en el de más renta; los universitarios, el {p(TER["52"]["baja"]["est"])} % frente al {p(TER["52"]["alta"]["est"])} %. Como todas esas características van juntas, con {TER["52"]["n"]} secciones comparables en Melilla y {TER["51"]["n"]} en Ceuta no se puede separar cuál de ellas pesa más. Los datos describen dónde subió la participación, no por qué.</p>
+<p data-tipo="dato">En esos barrios gana el PSOE: sacó el {p(TER["52"]["baja"]["psoe"])} % del voto válido en el tercio con menos renta de Melilla y el {p(TER["52"]["alta"]["psoe"])} % en el de más renta; en Ceuta, el {p(TER["51"]["baja"]["psoe"])} % y el {p(TER["51"]["alta"]["psoe"])} %. De los {n(TER["52"]["mas"])} votantes más que tuvieron las secciones comparables de Melilla, {n(TER["52"]["baja"]["mas"])} son del tercio con menos renta.</p>
 <h2>Los mapas</h2>
 {g_mapas("52")}
 {g_mapas("51")}
@@ -353,6 +434,8 @@ preguntas = [
      f'El {p(TARDE["2026_11"]["52"])} % de los votantes del escrutinio no estaba en el avance de las 18.00, pero esa cifra incluye el voto por correo, que se mete en la urna al cierre. En 2023 fue el {p(TARDE["2023_07"]["52"])} %.'),
     ('¿Subió el voto por correo en Ceuta y Melilla?',
      f'No. Bajó: en Melilla, de {n(CORREO["52"]["2023_07"])} votos admitidos en 2023 a {n(CORREO["52"]["2026_11"])}; en Ceuta, de {n(CORREO["51"]["2023_07"])} a {n(CORREO["51"]["2026_11"])}.'),
+    ('¿En qué barrios subió más la participación?',
+     f'En los de menos renta, que son también los de más paro y menos universitarios. En Melilla, el tercio de secciones con menos renta pasó del {p(TER["52"]["baja"]["p23"])} % al {p(TER["52"]["baja"]["p26"])} %, y el de más renta, del {p(TER["52"]["alta"]["p23"])} % al {p(TER["52"]["alta"]["p26"])} %.'),
     ('¿Hubo fraude en Melilla el 29N?',
      'La delegada del Gobierno dice que no hay ninguna investigación de las Fuerzas y Cuerpos de Seguridad del Estado. Los datos por mesa muestran una subida general de la participación, no saltos en unas pocas mesas. Los resultados no permiten saber dónde viven los votantes inscritos en el censo.'),
 ]
@@ -360,10 +443,11 @@ enlaces = (f'{L("mapa-electoral-ceuta-melilla-29n", "El mapa electoral de Ceuta 
            f'<a href="{BASE}elecciones/ceuta/">Resultados en Ceuta</a> · <a href="{BASE}elecciones/melilla/">Resultados en Melilla</a>')
 foot = ('Datos: Ministerio del Interior, ficheros por mesa del 29N para medios (avances de las 14.00 y las 18.00 y escrutinio provisional), y resultados por mesa '
         'de julio de 2023 y noviembre de 2019 (vía pollspaindata). Sin el voto exterior. Porcentajes de partido sobre voto válido. Mesas comparables: mismo distrito, sección y letra, '
-        'con un censo parecido (±15 %). Voto por correo: votos admitidos por Correos, según la prensa. Cálculo: ceuta_melilla_prep_29n.py y ceuta_melilla_29n.py, en actualidad/src/resumenes.')
-pieza(SLUG, 'Ceuta y Melilla, mesa a mesa', TITULO, DEK, '2 de diciembre de 2026', POP_ESTILO + cuerpo, preguntas, enlaces, foot,
+        'con un censo parecido (±15 %). Renta, paro, estudios y país de nacimiento por sección: INE (Atlas de Distribución de Renta de los Hogares, Censo de 2021 y Censo anual). Voto por correo: votos admitidos por Correos, según la prensa. Cálculo: ceuta_melilla_prep_29n.py y ceuta_melilla_29n.py, en actualidad/src/resumenes.')
+pieza(SLUG, 'Ceuta y Melilla, mesa a mesa', TITULO, DEK, '2 de diciembre de 2026', POP_ESTILO + '<style>.tip{white-space:normal;width:max-content;max-width:min(360px,calc(100vw - 32px))}.tip td{vertical-align:top}.tip td.n{white-space:nowrap}</style>\n' + cuerpo, preguntas, enlaces, foot,
       scripts='<script>const D=' + json.dumps({'POP': POP}, ensure_ascii=False, separators=(',', ':')) + ';' + POP_JS + '</script>\n')
 print(TITULO)
 print(DEK)
 print({k: {kk: round(vv, 2) if isinstance(vv, float) else vv for kk, vv in v.items()} for k, v in T.items()})
+print('tercios', {pr: {t: {k: round(v, 1) for k, v in TER[pr][t].items()} for t in ('baja', 'media', 'alta')} for pr in TER}, {pr: {k: round(v, 2) for k, v in TER[pr]['r'].items()} for pr in TER})
 print('tarde', TARDE, 'sincor', SINCOR, 'per', PER_P, 'cen', CEN_P, SUBE_PSOE, BAJA_PP)

@@ -165,3 +165,11 @@ for p in ('51', '52'):
     SEC[p] = S
 (OUT / 'ceuta_melilla_29n_secciones.json').write_text(json.dumps(SEC, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print({p: len(s) for p, s in SEC.items()}, 'secciones')
+
+# ---- Sociodemografía por sección (covariables del cruce por secciones): renta por unidad de consumo (INE, Atlas de Renta),
+#      tasa de paro (Censo 2021), universitarios sobre mayores de 15 años y nacidos en África (Censo anual)
+cv = pd.read_csv(CRU / 'covariables_2026.csv', dtype={'tract_code': str})
+cv = cv[cv.tract_code.str[:2].isin(['51', '52'])]
+cv[['tract_code', 'renta_anyo', 'renta_uc', 'paro', 'censo_est_anyo', 'est_superior', 'censo_anyo', 'nac_africa']].to_csv(
+    OUT / 'ceuta_melilla_29n_sociodemo.csv', index=False)
+print(len(cv), 'secciones con sociodemografía')
