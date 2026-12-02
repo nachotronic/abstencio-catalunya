@@ -16,7 +16,7 @@
     'Muestra las calles y los nombres de los barrios al acercarte': "Mostra els carrers i els noms dels barris quan t'hi apropes",
     'Distrito ': 'Districte ', 'sección ': 'secció ', 'Escrutado': 'Escrutat', 'En directo': 'En directe', 'actualizado a las': 'actualitzat a les',
     'Votos': 'Vots', '% voto': '% vot', 'Resto de listas': 'Resta de llistes', 'Otros': 'Altres',
-    'cambio frente al 23J': 'canvi respecte al 23J', ', en puntos y en votos': ', en punts i en vots', 'no se presentó igual en 2023': 'no es va presentar igual el 2023',
+    'cambio frente al 23J': 'canvi respecte al 23J', ', en puntos y en votos': ', en punts i en vots', 'no se presentó igual en 2023': 'no es va presentar igual el 2023', 'frente a Sumar en 2023, que entonces incluía a Podemos': 'respecte a Sumar el 2023, que llavors incloïa Podem',
     'Diferencia con el 23J, en puntos porcentuales': 'Diferència amb el 23J, en punts percentuals',
     'Renta por u. de consumo': 'Renda per u. de consum', 'En riesgo de pobreza': 'En risc de pobresa', 'Edad media': 'Edat mitjana', ' años': ' anys',
     'Población extranjera': 'Població estrangera', 'Habitantes': 'Habitants', 'Cerrar': 'Tanca', 'o menos': 'o menys', 'o más': 'o més', 'sin dato': 'sense dada',
