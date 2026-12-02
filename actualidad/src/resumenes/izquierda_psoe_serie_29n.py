@@ -5,7 +5,7 @@ Reportaje del 3-12-2026 (Nacho, 2-12 21:29: «La c», sobre la propuesta «La iz
 el 29N, como el 7,4 % de 2011, lejos del 24,4 % de Podemos en 2015»). El 24,4 % de 2015 suma Podemos, sus confluencias e
 IU-Unidad Popular, que fueron por separado: el titular dice «de 2015», sin atribuírselo solo a Podemos.
 
-«Izquierda del PSOE» = la familia SUMAR de agregados.json (PCE, IU y sus federaciones, IC/ICV, Compromís-Q en 2011, Podemos y
+«Izquierda del PSOE» = la familia SUMAR de agregados.json (PCE, IU y sus federaciones, IC/ICV, Compromís en 2011 y abril de 2019, PSM-EN,EU,EV,ER en Baleares en 2004, Podemos y
 sus confluencias, Más País, Sumar) y, el 29N, el Frente Amplio y Podemos. Sin partidos nacionalistas (ERC, Bildu, BNG, CUP,
 Adelante Andalucía). Votos: Interior, por provincia, con el voto exterior de 1982 a 2023; 29N, escrutinio provisional sin él.
 Diputados: 1982-2011, Wikipedia (tablas de resultados de PCE e IU, 2-12-2026), más los de IC-V (2000) y Compromís-Q (2011),
@@ -168,7 +168,7 @@ cuerpo = f'''
 <p data-tipo="patron">En Andalucía, parte de ese voto está ahora en Adelante Andalucía, que el 29N sacó el {p(AA_CAD)} % en Cádiz y el {p(AA_SEV)} % en Sevilla. Por provincias, el voto del 29N se parece al de Sumar en 2023 (correlación de {n(COR23, 2)}), algo menos al de 2011 ({n(COR11, 2)}) y poco al de IU en 1996 ({n(COR96, 2)}).</p>
 {g_mapa}
 <h2>Lo que no se puede decir</h2>
-<p data-tipo="patron">«La izquierda del PSOE» no es un partido: suma listas que en cada elección se llamaron de una manera y fueron juntas o separadas. Aquí entran el PCE, IU y sus aliados (ICV, CHA, Compromís en 2011), Podemos y sus confluencias, Más País, Sumar y, el 29N, el Frente Amplio y Podemos. No entran los partidos nacionalistas, como ERC, Bildu, el BNG, la CUP o Adelante Andalucía. Que el porcentaje coincida con el de 2011 no quiere decir que sean los mismos votantes. El 29N, sin el voto exterior, que se cuenta el viernes.</p>
+<p data-tipo="patron">«La izquierda del PSOE» no es un partido: suma listas que en cada elección se llamaron de una manera y fueron juntas o separadas. Aquí entran el PCE, IU y sus aliados (ICV, CHA, Compromís en 2011 y en abril de 2019, y en 2004 la lista de PSM, EU y los Verdes en Baleares, que encabezaba un partido nacionalista), Podemos y sus confluencias, Más País (en noviembre de 2019, con Compromís dentro), Sumar y, el 29N, el Frente Amplio y Podemos. No entran los partidos nacionalistas, como ERC, Bildu, el BNG, la CUP o Adelante Andalucía. Que el porcentaje coincida con el de 2011 no quiere decir que sean los mismos votantes. El 29N, sin el voto exterior, que se cuenta el viernes.</p>
 '''
 preguntas = [
     ('¿Cuánto sacó la izquierda del PSOE el 29N?', f'El Frente Amplio y Podemos sumaron {n(VOT["29N"])} votos, el {p(P29)} % de los válidos, y {D29} diputados, todos del Frente Amplio. Sin el voto exterior.'),
@@ -179,7 +179,7 @@ enlaces = (f'{L("izquierda-dividida-escanos-resultado-elecciones-generales-29n",
            f'{L("adelante-andalucia-diputados-elecciones-generales-29n", "Adelante Andalucía, en el Congreso")}')
 foot = ('Datos: Ministerio del Interior, resultados por provincia de las generales de 1982 a 2023, con el voto exterior, y escrutinio provisional del 29N, sin él. '
         'Diputados de 1982 a 2011: Wikipedia (tablas de resultados del PCE y de IU), más IC-V (2000) y Compromís-Q (2011), comprobados con el reparto por D\'Hondt de los votos de Barcelona y Valencia. '
-        'Izquierda del PSOE: PCE, IU y sus aliados, Podemos y sus confluencias, Más País, Sumar, Frente Amplio y Podemos; sin partidos nacionalistas. '
+        'Izquierda del PSOE: PCE, IU y sus aliados (con Compromís en 2011 y en abril de 2019, y en 2004 la lista PSM-EN, EU, EV, ER de Baleares), Podemos y sus confluencias, Más País (con Compromís en noviembre de 2019), Sumar, Frente Amplio y Podemos; sin los demás partidos nacionalistas. '
         'Script: actualidad/src/resumenes/izquierda_psoe_serie_29n.py.')
 TITULO = f'La izquierda del PSOE vuelve al tamaño de 2011: {p(P29)} % el 29N, como el {p(P11)} % de entonces, lejos del {p(P15)} % de 2015'
 DEK = (f'El Frente Amplio y Podemos suman {D29} diputados, frente a los {D11} de 2011 y los {D15} de 2015. El tamaño es el mismo que en 2011, pero el mapa no: '
