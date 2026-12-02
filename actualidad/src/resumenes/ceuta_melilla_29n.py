@@ -21,6 +21,8 @@ from comun import BASE, POP_ESTILO, POP_JS, RAIZ, esc, figura, n, pares, pieza
 A = BASE + 'actualidad/'
 L = lambda s, t: f'<a href="{A}{s}/">{t}</a>'
 p = lambda v: n(v, 1)
+r1 = lambda v: float(p(v).replace('.', '').replace(',', '.').replace('−', '-'))   # la cifra tal como se ve
+dif = lambda a, b: r1(a) - r1(b)   # diferencia de dos cifras mostradas: cuadra con lo que lee el lector
 SLUG = 'ceuta-melilla-participacion-mesa-a-mesa-29n'
 D_ = RAIZ / 'actualidad/src/resumenes/datos'
 CIU = {'51': 'Ceuta', '52': 'Melilla'}
@@ -288,7 +290,7 @@ def g_soc():
                   [('PP', COLP['PP']), ('PSOE', COLP['PSOE']), ('Empate', EMPATE)],
                   tabla=(['', 'Secciones', 'Renta (€)', 'Paro (mediana)', 'Participación 2023', 'Participación 29N', 'Subida (pt)', 'PSOE 29N'],
                          [[f'{CIU[pr]}, renta {t}', str(TER[pr][t]['n']), f'{n(TER[pr][t]["rmin"])}–{n(TER[pr][t]["rmax"])}', f'{p(TER[pr][t]["paro"])} %',
-                           f'{p(TER[pr][t]["p23"])} %', f'{p(TER[pr][t]["p26"])} %', f'+{p(TER[pr][t]["d"])}', f'{p(TER[pr][t]["psoe"])} %']
+                           f'{p(TER[pr][t]["p23"])} %', f'{p(TER[pr][t]["p26"])} %', f'+{p(dif(TER[pr][t]["p26"], TER[pr][t]["p23"]))}', f'{p(TER[pr][t]["psoe"])} %']
                           for pr in ('52', '51') for t in ('baja', 'media', 'alta')]))
 
 
@@ -384,7 +386,7 @@ cuerpo = f'''<div class="resumen"><b>En corto</b>
 La participación subió en las {CE["comp"] + ME["comp"]} mesas de Ceuta y Melilla que se pueden comparar con 2023. En la periferia de Melilla votó el {p(PER_P["part"])} % de los electores, frente al {p(PER_P["part23"])} % de 2023 y el {p(PER_P["part19"])} % de 2019.
 Después del avance de las 18.00 llegó el {p(TARDE["2026_11"]["52"])} % del voto de Melilla, contando el voto por correo; en 2023 fue el {p(TARDE["2023_07"]["52"])} %.
 Los datos no pueden decir quién votó ni dónde vive. Sí dicen dónde y cuándo se votó más.</div>
-<p data-tipo="dato">Ceuta y Melilla fueron el 29N las dos circunscripciones donde más subió la participación. En Melilla votó el {p(ME["part"])} % de los electores residentes, frente al {p(ME["part23"])} % de julio de 2023: {p(ME["part"] - ME["part23"])} puntos más. En Ceuta, el {p(CE["part"])} %, {p(CE["part"] - CE["part23"])} puntos más. En el conjunto de España, sin contar el voto exterior, la subida fue de {p(ES_PART26 - 100 * ES23["votantes"] / ES23["censo"])} puntos. Son cifras sin el voto de los residentes en el extranjero, que se cuenta el viernes; los medios que lo incluyen dan cifras algo más bajas para 2023.</p>
+<p data-tipo="dato">Ceuta y Melilla fueron el 29N las dos circunscripciones donde más subió la participación. En Melilla votó el {p(ME["part"])} % de los electores residentes, frente al {p(ME["part23"])} % de julio de 2023: {p(dif(ME["part"], ME["part23"]))} puntos más. En Ceuta, el {p(CE["part"])} %, {p(dif(CE["part"], CE["part23"]))} puntos más. En el conjunto de España, sin contar el voto exterior, la subida fue de {p(ES_PART26 - 100 * ES23["votantes"] / ES23["censo"])} puntos. Son cifras sin el voto de los residentes en el extranjero, que se cuenta el viernes; los medios que lo incluyen dan cifras algo más bajas para 2023.</p>
 <p data-tipo="dato">En Melilla, el PSOE pasó de {n(int(M23.PSOE))} votos a {n(ME["PSOE"])} y le quitó el escaño al PP. En Ceuta ganó el PP, que subió de {n(12887)} a {n(CE["PP"])} votos; el PSOE subió de {n(11299)} a {n(CE["PSOE"])} y Vox bajó de {n(7742)} a {n(CE["VOX"])}.</p>
 {g_part}
 <h2>Qué se ha dicho</h2>
@@ -397,7 +399,7 @@ Los datos no pueden decir quién votó ni dónde vive. Sí dicen dónde y cuánd
 {g_disp("52")}
 <p data-tipo="patron">No hay unas pocas mesas que tiren del resultado: la subida es general y crece donde en 2023 se votaba menos. En los distritos 4 y 5 de Melilla, los de la periferia junto a la frontera, votó el {p(PER_P["part"])} % de los electores, frente al {p(PER_P["part23"])} % de 2023. Allí se sumaron {n(SUMA_PER)} de los {n(SUMA_ME)} votantes más que tuvo la ciudad, y el PSOE sacó el {p(PER_P["psoe"])} % del voto, frente al {p(PER_P["psoe23"])} % de 2023.</p>
 {g_dist}
-<p data-tipo="dato">El dato de 2023 era, en realidad, un mínimo. En noviembre de 2019, esas mismas mesas de la periferia votaron al {p(PER_P["part19"])} %; en julio de 2023 bajaron al {p(PER_P["part23"])} %. Frente a 2019, la subida del 29N es de {p(PER_P["part"] - PER_P["part19"])} puntos, no de {p(PER_P["part"] - PER_P["part23"])}. En toda Melilla, la participación de las generales fue del {p(HIST["52001"]["2008_03"])} % en 2008, del {p(HIST["52001"]["2019_04"])} % en abril de 2019 y del {p(HIST["52001"]["2023_07"])} % en 2023, la más baja de la serie desde 2004.</p>
+<p data-tipo="dato">El dato de 2023 era, en realidad, un mínimo. En noviembre de 2019, esas mismas mesas de la periferia votaron al {p(PER_P["part19"])} %; en julio de 2023 bajaron al {p(PER_P["part23"])} %. Frente a 2019, la subida del 29N es de {p(dif(PER_P["part"], PER_P["part19"]))} puntos, no de {p(dif(PER_P["part"], PER_P["part23"]))}. En toda Melilla, la participación de las generales fue del {p(HIST["52001"]["2008_03"])} % en 2008, del {p(HIST["52001"]["2019_04"])} % en abril de 2019 y del {p(HIST["52001"]["2023_07"])} % en 2023, la más baja desde 2004, el primer año de la serie.</p>
 <p data-tipo="dato">El PSOE subió en las {SUBE_PSOE} mesas comparables de Melilla, también fuera de la periferia: en los distritos distintos del 4 y el 5 pasó del {p(CEN_P["psoe23"])} % al {p(CEN_P["psoe"])} %. El PP bajó en {BAJA_PP} de las {ME["comp"]}.</p>
 <h2>Las dos últimas horas</h2>
 <p data-tipo="dato">La cifra de Imbroda coincide con la de los datos. Al avance de las 18.00, Interior contaba {n(AV["2026_11"]["52"]["av18"])} votantes en Melilla, y el escrutinio terminó con {n(AV["2026_11"]["52"]["votantes"])}: el {p(TARDE["2026_11"]["52"])} % de los votos no estaba en el avance. Es más que en el conjunto de España ({p(TARDE["2026_11"]["es"])} %).</p>
@@ -415,7 +417,7 @@ Los datos no pueden decir quién votó ni dónde vive. Sí dicen dónde y cuánd
 {g_disp("51")}
 <p data-tipo="dato">La mesa con el cambio más brusco de Ceuta favorece al PP: es la mesa {BR.mesa[5]} de la sección {int(BR.mesa[2:5])} del distrito {int(BR.mesa[:2])}. Su participación pasó del {p(BR.part23)} % al {p(BR.part)} %, y el PP, de {n(BR.PP23)} votos a {n(BR.v_PP)}, mientras el PSOE se quedó en {n(BR.v_PSOE)} ({n(BR.PSOE23)} en 2023).</p>
 <h2>Dónde subió más: en las secciones con menos renta</h2>
-<p data-tipo="dato">Los datos del INE por sección censal permiten ver en qué barrios subió más la participación. En Melilla, en el tercio de secciones con menos renta (de {n(TER["52"]["baja"]["rmin"])} a {n(TER["52"]["baja"]["rmax"])} euros de renta media por unidad de consumo), pasó del {p(TER["52"]["baja"]["p23"])} % de 2023 al {p(TER["52"]["baja"]["p26"])} %; en el tercio con más renta, del {p(TER["52"]["alta"]["p23"])} % al {p(TER["52"]["alta"]["p26"])} %. La distancia entre unos barrios y otros, que en 2023 era de {p(TER["52"]["alta"]["p23"] - TER["52"]["baja"]["p23"])} puntos, se quedó el 29N en {p(TER["52"]["alta"]["p26"] - TER["52"]["baja"]["p26"])}. En Ceuta pasó lo mismo: el tercio con menos renta ganó {p(TER["51"]["baja"]["d"])} puntos y el de más renta, {p(TER["51"]["alta"]["d"])}. Esa brecha entre barrios ya la contamos {L("ceuta-melilla-participacion-29n", "antes de las elecciones")}.</p>
+<p data-tipo="dato">Los datos del INE por sección censal permiten ver en qué barrios subió más la participación. En Melilla, en el tercio de secciones con menos renta (de {n(TER["52"]["baja"]["rmin"])} a {n(TER["52"]["baja"]["rmax"])} euros de renta media por unidad de consumo), pasó del {p(TER["52"]["baja"]["p23"])} % de 2023 al {p(TER["52"]["baja"]["p26"])} %; en el tercio con más renta, del {p(TER["52"]["alta"]["p23"])} % al {p(TER["52"]["alta"]["p26"])} %. La distancia entre unos barrios y otros, que en 2023 era de {p(dif(TER["52"]["alta"]["p23"], TER["52"]["baja"]["p23"]))} puntos, se quedó el 29N en {p(dif(TER["52"]["alta"]["p26"], TER["52"]["baja"]["p26"]))}. En Ceuta pasó lo mismo: el tercio con menos renta ganó {p(dif(TER["51"]["baja"]["p26"], TER["51"]["baja"]["p23"]))} puntos y el de más renta, {p(dif(TER["51"]["alta"]["p26"], TER["51"]["alta"]["p23"]))}. Esa brecha entre barrios ya la contamos {L("ceuta-melilla-participacion-29n", "antes de las elecciones")}.</p>
 {g_soc()}
 <p data-tipo="dato">Esas secciones son también las de más paro, menos universitarios y más vecinos nacidos en África: son los barrios de la periferia de las dos ciudades. En el tercio con menos renta de Melilla, la mediana de paro era del {p(TER["52"]["baja"]["paro"])} % en el Censo de 2021, frente al {p(TER["52"]["alta"]["paro"])} % en el de más renta; los universitarios, el {p(TER["52"]["baja"]["est"])} % frente al {p(TER["52"]["alta"]["est"])} %. Como todas esas características van juntas, con {TER["52"]["n"]} secciones comparables en Melilla y {TER["51"]["n"]} en Ceuta no se puede separar cuál de ellas pesa más. Los datos describen dónde subió la participación, no por qué.</p>
 <p data-tipo="dato">En esos barrios gana el PSOE: sacó el {p(TER["52"]["baja"]["psoe"])} % del voto válido en el tercio con menos renta de Melilla y el {p(TER["52"]["alta"]["psoe"])} % en el de más renta; en Ceuta, el {p(TER["51"]["baja"]["psoe"])} % y el {p(TER["51"]["alta"]["psoe"])} %. De los {n(TER["52"]["mas"])} votantes más que tuvieron las secciones comparables de Melilla, {n(TER["52"]["baja"]["mas"])} son del tercio con menos renta.</p>
@@ -429,7 +431,7 @@ Los datos no pueden decir quién votó ni dónde vive. Sí dicen dónde y cuánd
 
 preguntas = [
     ('¿Cuánto subió la participación en Melilla el 29N?',
-     f'Del {p(ME["part23"])} % de 2023 al {p(ME["part"])} %, sin contar el voto exterior: {p(ME["part"] - ME["part23"])} puntos, la mayor subida de España. Subió en todas las mesas comparables, sobre todo en los distritos 4 y 5.'),
+     f'Del {p(ME["part23"])} % de 2023 al {p(ME["part"])} %, sin contar el voto exterior: {p(dif(ME["part"], ME["part23"]))} puntos, la mayor subida de España. Subió en todas las mesas comparables, sobre todo en los distritos 4 y 5.'),
     ('¿Es verdad que el 20 % del voto de Melilla llegó entre las 18.00 y las 20.00?',
      f'El {p(TARDE["2026_11"]["52"])} % de los votantes del escrutinio no estaba en el avance de las 18.00, pero esa cifra incluye el voto por correo, que se mete en la urna al cierre. En 2023 fue el {p(TARDE["2023_07"]["52"])} %.'),
     ('¿Subió el voto por correo en Ceuta y Melilla?',

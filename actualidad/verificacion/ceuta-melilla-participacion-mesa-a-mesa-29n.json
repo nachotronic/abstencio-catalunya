@@ -40,14 +40,14 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['20,8']"
     },
     {
-      "texto": "puntos más. En Ceuta, el 74,0 %, 18,4 puntos más.",
+      "texto": "puntos más. En Ceuta, el 74,0 %, 18,3 puntos más.",
       "cifra": "74,0",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['part']\"]"
     },
     {
-      "texto": "más. En Ceuta, el 74,0 %, 18,4 puntos más. En el conjunto",
-      "cifra": "18,4",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['18,4']"
+      "texto": "más. En Ceuta, el 74,0 %, 18,3 puntos más. En el conjunto",
+      "cifra": "18,3",
+      "calculo": "round(json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['part']\"], 1) - round(json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"CE['part23']\"], 1)"
     },
     {
       "texto": "exterior, la subida fue de 9,1 puntos. Son cifras sin",
@@ -185,14 +185,14 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"PER_P['part23']\"]"
     },
     {
-      "texto": "2019, la subida del 29N es de 12,5 puntos, no de 31,4.",
+      "texto": "2019, la subida del 29N es de 12,5 puntos, no de 31,5.",
       "cifra": "12,5",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['12,5']"
     },
     {
-      "texto": "es de 12,5 puntos, no de 31,4. En toda Melilla, la",
-      "cifra": "31,4",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['texto']['31,4']"
+      "texto": "es de 12,5 puntos, no de 31,5. En toda Melilla, la",
+      "cifra": "31,5",
+      "calculo": "round(json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"PER_P['part']\"], 1) - round(json('actualidad/src/resumenes/datos/cifras_29n/ceuta-melilla-participacion-mesa-a-mesa-29n.json')['variables'][\"PER_P['part23']\"], 1)"
     },
     {
       "texto": "de las generales fue del 66,6 % en 2008, del 62,9",
