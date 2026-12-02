@@ -27,12 +27,11 @@ for d in sorted(days): v,c,i,_=days[d]; print(d,v,c,i,v-i,'|',same[d][0],same[d]
 print('HOURS 1-12 and 2-12 (Madrid): visits insertar')
 for m in sorted(tot):
     if m>=dt.datetime(2026,12,1): print(m.strftime('%d %Hh'),tot[m][0],ins[m][0])
-for lab,a,b in (('1-12','2026-11-30T23:00:00Z','2026-12-01T23:00:00Z'),('2-12','2026-12-01T23:00:00Z',E)):
+for lab,a,b in (('1-12 22h','2026-12-01T21:00:00Z','2026-12-01T22:00:00Z'),('1-12 21h','2026-12-01T20:00:00Z','2026-12-01T21:00:00Z')):
     print('== TOP PATHS',lab)
-    for r in grp('requestPath',a,b,limit=30): print(r['sum']['visits'],r['count'],r['dimensions']['requestPath'])
+    for r in grp('requestPath',a,b,limit=12): print(r['sum']['visits'],r['count'],r['dimensions']['requestPath'])
     print('== TOP REFERERS',lab)
-    for r in grp('refererHost',a,b,limit=20): print(r['sum']['visits'],r['dimensions']['refererHost'])
-    print('== INSERTAR REFERERS',lab)
-    for r in grp('refererHost',a,b,',requestPath_like:"/insertar/%"',limit=12): print(r['sum']['visits'],r['dimensions']['refererHost'])
-    print('== ACTUALIDAD',lab)
-    for r in grp('requestPath',a,b,',requestPath_like:"/actualidad/%"',limit=15): print(r['sum']['visits'],r['count'],r['dimensions']['requestPath'])
+    for r in grp('refererHost',a,b,limit=12): print(r['sum']['visits'],r['dimensions']['refererHost'])
+    print('== DEVICE/COUNTRY',lab)
+    for r in grp('deviceType countryName',a,b,limit=8): print(r['sum']['visits'],r['dimensions'])
+for r in grp('datetimeMinute',"2026-12-01T21:00:00Z","2026-12-01T22:00:00Z",limit=60,order='datetimeMinute_ASC'): print(r['dimensions']['datetimeMinute'][11:16],r['sum']['visits'])
