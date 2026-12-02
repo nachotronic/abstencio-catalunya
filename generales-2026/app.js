@@ -1237,7 +1237,9 @@
     const res = document.createElement('section');   // gráfico de votos y hemiciclo, con el escrutinio
     res.className = 'wide'; res.id = 'resultados-29n'; res.hidden = true;
     res.innerHTML = '<h2 style="font:700 15px var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px">Resultados del 29N</h2><div id="resultados-cuerpo"></div>';
-    mapa.after(res); res.after(pac);
+    // el semicírculo y la tabla de escaños, fuera de la portada (Nacho, 2-12: «Quitemos de portada el semicirculo y el reparto»):
+    // la sección no se inserta, y resultados() no hace nada sin ella
+    mapa.after(pac);
     // y ninguna pieza ni tarjeta de encuestas en la portada ese día (veda hasta las 21:00 y, después, ya no tocan)
     document.querySelectorAll('section.del-atlas a, section.del-atlas li, section.del-atlas article').forEach(a => {
       if (/encuesta|sondeo|40dB|\bCIS\b|simulador de pactos/i.test(a.textContent)) (a.closest('li') || a).hidden = true;
@@ -1433,6 +1435,9 @@
       (tot >= 350 ? '<i></i><em>176, mayoría absoluta</em>' : '');
     agregados(F, y);
     $('#d-leg').innerHTML = ord.map(k => `<span><b style="background:${FAM[k].color}"></b>${nomF(FAM[k], y)} <span class="n">${seats[k]}</span> <span class="mut">${pct(nat.val ? nat.f[k] / nat.val : 0)}</span></span>`).join('');
+    // en la portada, sin la barra de escaños ni su leyenda: solo el titular (Nacho, 2-12: «Quitemos de portada el semicirculo y
+    // el reparto»); el mapa insertado (/insertar/) y la caja de un municipio o un territorio siguen igual
+    if (document.querySelector('section.votar-29n') && !TMUN && !TPROVS) { $('#d-seats').style.display = 'none'; $('#d-leg').innerHTML = ''; }
     if (TMUN) resumenMun(); else if (TPROVS) cajaTerritorio(F, y);
     sync();
   }
