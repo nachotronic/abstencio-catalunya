@@ -20,10 +20,11 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (201)
+## Pendientes (202)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
+| 2026-12-02 | [`ceuta-melilla-participacion-mesa-a-mesa-29n`](https://mapaelectoral.es/actualidad/ceuta-melilla-participacion-mesa-a-mesa-29n/) | La participación se duplicó en la periferia de Melilla: lo que dicen los datos, mesa a mesa, sobre las sospechas del 29N | primer gráfico de la pieza |
 | 2026-12-01 | [`abstencion-psoe-investidura-feijoo-29n`](https://mapaelectoral.es/actualidad/abstencion-psoe-investidura-feijoo-29n/) | Investidura de Feijóo: con la abstención del PSOE saldría elegido aunque Vox votara en contra | primer gráfico de la pieza |
 | 2026-12-01 | [`sanchez-116-diputados-psoe-29n`](https://mapaelectoral.es/actualidad/sanchez-116-diputados-psoe-29n/) | Sánchez dimite con 116 diputados y más votos que en 2023, pero menos porcentaje | primer gráfico de la pieza |
 | 2026-12-01 | [`voto-exterior-escanos-viernes-29n`](https://mapaelectoral.es/actualidad/voto-exterior-escanos-viernes-29n/) | Voto exterior (CERA): los escaños que pueden cambiar el viernes 4 de diciembre | primer gráfico de la pieza |
