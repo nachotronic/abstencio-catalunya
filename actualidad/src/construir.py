@@ -6225,24 +6225,24 @@ PIEZAS += [dict(
     calculo='Grupos: votos sumados entre válidos sumados. Regresión del cambio de Vox desde 2019 por municipio (1.000 electores o más), ponderada por electores, con su voto de 2019, estudios superiores, renta y electores; errores agrupados por provincia. Script: vox_ciclo_2019_29n.py y analisis29n.py, en actualidad/src/resumenes.',
     fuentes=[INTERIOR,
              ('https://www.infobae.com/espana/agencias/2026/11/29/abascal-tras-el-escrutinio-del-29n-mision-cumplida-se-va/', 'Europa Press (Infobae), Abascal tras el escrutinio del 29N (29-11-2026)'),
-             ('https://okdiario.com/elecciones/abascal-recrimina-feijoo-que-vender-piel-del-oso-antes-cazarlo-provoca-desmovilizacion-11310889', 'OKDiario, Abascal recrimina a Feijóo (23-7-2023)'),
+             ('https://okdiario.com/elecciones/abascal-recrimina-feijoo-que-vender-piel-del-oso-antes-cazarlo-provoca-desmovilizacion-11310889', 'OKDiario, Abascal recrimina a Feijóo (24-7-2023)'),
+             ('https://www.vozpopuli.com/espana/politica/vox-rompe-5-gobiernos-autonomicos-pp.html', 'Vozpópuli, Vox rompe sus gobiernos autonómicos con el PP (11-7-2024)'),
              ('https://www.infobae.com/espana/2026/07/05/cuatro-vicepresidencias-nueve-consejerias-y-puestos-clave-en-medioambiente-cultura-y-ayudas-sociales-todo-lo-que-ha-sacado-vox-de-la-maraton-electoral-de-2026/', 'Infobae, lo que ha sacado Vox de la maratón electoral de 2026 (5-7-2026)'),
              ('https://www.publico.es/politica/tocado-vox-techo-electoral.html', 'Público, ¿Ha tocado Vox su techo electoral? (20-6-2022)')],
     enlaces=[], lugar='España')]
 ANTETITULOS['vox-vuelve-2019-comunidades-29n'] = 'Vox, de 2019 al 29N'
 PIEZAS += [dict(
     slug='desgaste-gobernar-pp-psoe-29n', fecha='2026-12-02',
-    titulo='Gobernar no le pasa factura al PP: si el 29N baja donde gobierna y sube donde no, es por Cataluña y el País Vasco',
-    descripcion='Sin esas dos comunidades, el PP queda en -0,2 puntos donde no gobierna y en -0,8 donde gobierna. Donde llegó al gobierno en 2023, su voto se movió igual que donde siguió el PSOE. Y en los ayuntamientos ganados por la mínima, tampoco hay diferencia.',
+    titulo='El PP no pierde más donde preside: si el 29N baja allí y sube donde no, es por Cataluña y el País Vasco',
+    descripcion='Sin esas dos comunidades, el PP baja 1,1 puntos donde no preside y 0,8 donde preside. Donde llegó al gobierno en 2023, su voto se movió igual que donde siguió el PSOE. Y en los ayuntamientos ganados por la mínima, tampoco hay diferencia.',
     serie='29n', figura=0,
-    compara='El cambio del voto al PP y al PSOE entre 2023 y el 29N según quién gobierna cada comunidad; las seis comunidades que pasaron al PP en 2023 frente a las tres donde siguió el PSOE (2019, 2023 y 29N), y los municipios donde PP y PSOE quedaron a menos de 10 puntos en las municipales de 2023.',
-    limites='Con diecisiete comunidades no se separa del todo el efecto de gobernar del de la región. 29N, escrutinio provisional sin voto exterior; 2023 y 2019, sin voto exterior; en 2019, el PP suma Ciudadanos. Sin Santa Cruz de Tenerife, Ceuta ni Melilla. Ganar las municipales no siempre da la alcaldía. Datos por municipio, no por persona.',
+    compara='El cambio del voto al PP y al PSOE entre 2023 y el 29N según quién preside cada comunidad; las seis comunidades que pasaron al PP en 2023 frente a las tres donde siguió el PSOE (2019, 2023 y 29N), y los municipios donde PP y PSOE quedaron a menos de 10 puntos en las municipales de 2023.',
+    limites='Con diecisiete comunidades no se separa del todo el efecto de gobernar del de la región. 29N, escrutinio provisional sin voto exterior; 2023 y 2019, sin voto exterior; en 2019, el PP suma Ciudadanos. Con Santa Cruz de Tenerife; sin Ceuta ni Melilla. Cuenta quién preside: en Canarias el PP gobierna como socio de CC, y en el País Vasco el PSE con el PNV. Ganar las municipales no siempre da la alcaldía. Datos por municipio, no por persona.',
     calculo='Regresiones por municipio (1.000 electores o más) ponderadas por electores, con voto previo, estudios superiores, renta y electores, errores agrupados por provincia; diferencias en diferencias para el cambio de gobierno de 2023; discontinuidad en la ventaja PP-PSOE de las municipales de 2023 (lineal, núcleo triangular). Script: desgaste_gobernar_29n.py y analisis29n.py, en actualidad/src/resumenes.',
     fuentes=[INTERIOR,
              ('https://www.vozpopuli.com/espana/elecciones-autonomicas-2023/quienes-seis-nuevos-barones-pp-gobernaran-autonomias-espanolas.html', 'Vozpópuli, la nueva generación de barones del PP (30-5-2023)'),
              ('https://maldita.es/malditodato/20230529/28m-elecciones-autonomicas-comunidades/', 'Maldita, las claves del 28M en cada comunidad (29-5-2023)'),
-             ('https://www.infobae.com/espana/2026/07/05/cuatro-vicepresidencias-nueve-consejerias-y-puestos-clave-en-medioambiente-cultura-y-ayudas-sociales-todo-lo-que-ha-sacado-vox-de-la-maraton-electoral-de-2026/', 'Infobae, lo que ha sacado Vox de la maratón electoral de 2026 (5-7-2026)'),
-             ('https://www.eldiario.es/comunitat-valenciana/politica/son-nuevos-consellers-perez-llorca-sube-mazonista-crece-influencia-catala_1_12817402.html', 'elDiario.es, los nuevos consellers de Pérez Llorca (12-2025)')],
+             ('https://www.infobae.com/espana/2026/07/05/cuatro-vicepresidencias-nueve-consejerias-y-puestos-clave-en-medioambiente-cultura-y-ayudas-sociales-todo-lo-que-ha-sacado-vox-de-la-maraton-electoral-de-2026/', 'Infobae, lo que ha sacado Vox de la maratón electoral de 2026 (5-7-2026)')],
     enlaces=[], lugar='España')]
 ANTETITULOS['desgaste-gobernar-pp-psoe-29n'] = '¿Desgasta gobernar?'
 # Ceuta y Melilla, mesa a mesa (Nacho, 2-12-2026 8:15: «Hacemos un tema de Ceuta? Con lo que varios medios dicen que puede haber

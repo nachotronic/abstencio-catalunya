@@ -3,28 +3,28 @@
  "_datos_disponibles": {},
  "cifras": [
   {
-   "texto": "comunidades, el PP queda en -0,2 puntos donde no gobierna",
-   "cifra": "0,2",
+   "texto": "dos comunidades, el PP baja 1,1 puntos donde no preside",
+   "cifra": "1,1",
    "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_NGS\"])"
   },
   {
-   "texto": "puntos donde no gobierna y en -0,8 donde gobierna. Donde",
+   "texto": "puntos donde no preside y 0,8 donde preside. Donde",
    "cifra": "0,8",
    "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_G\"])"
   },
   {
-   "texto": "con Vox, el PP bajó el 29N 0,8 puntos sobre las generales",
+   "texto": "sin él, el PP bajó el 29N 0,8 puntos sobre las generales",
    "cifra": "0,8",
    "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_G\"])"
   },
   {
-   "texto": "generales de 2023. En las seis donde gobiernan otros,",
+   "texto": "generales de 2023. En las seis que presiden otros partidos,",
    "cifra": "seis",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"len(CAMBIO23)\"]"
   },
   {
-   "texto": "donde gobiernan otros, subió 1,7. A primera vista, gobernar",
-   "cifra": "1,7",
+   "texto": "presiden otros partidos, subió 1,2. A primera vista, gobernar",
+   "cifra": "1,2",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_NG\"]"
   },
   {
@@ -33,19 +33,19 @@
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"3,1\"]"
   },
   {
-   "texto": "3,1 puntos. En las otras cuatro donde no gobierna, Castilla-La",
+   "texto": "3,1 puntos. En las otras cuatro que no preside, Castilla-La",
    "cifra": "cuatro",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"len(PP_VOX)\"]"
   },
   {
-   "texto": "queda prácticamente igual (-0,2).",
-   "cifra": "0,2",
+   "texto": "Canarias, el PP también baja, 1,1 puntos, algo más que",
+   "cifra": "1,1",
    "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_NGS\"])"
   },
   {
-   "texto": "gobierna y donde no es de +0,8 puntos, dentro del margen",
-   "cifra": "0,8",
-   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_G\"])"
+   "texto": "preside y donde no es de -0,2 puntos, dentro del margen",
+   "cifra": "0,2",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PR1_B\"])"
   },
   {
    "texto": "margen de error. Y en las seis comunidades que pasaron",
@@ -56,6 +56,16 @@
    "texto": "se movió igual que en las tres donde siguió el PSOE.",
    "cifra": "tres",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"len(SIGUE_PSOE)\"]"
+  },
+  {
+   "texto": "comunidades, el PP preside once: siete sin Vox en el gobierno,",
+   "cifra": "siete",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"len(PP_SOLO)\"]"
+  },
+  {
+   "texto": "Baleares, Cantabria y La Rioja, y cuatro con Vox, Andalucía,",
+   "cifra": "cuatro",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"len(PP_VOX)\"]"
   },
   {
    "texto": "Seis de esas comunidades",
@@ -88,34 +98,34 @@
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"14,1\"]"
   },
   {
-   "texto": "más sube. Juntas suman el 66 % de los electores de",
-   "cifra": "66",
+   "texto": "más sube. Juntas suman el 61 % de los electores de",
+   "cifra": "61",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PCT_CATPV\"]"
   },
   {
-   "texto": "quitarlas, el PP se queda en -0,2 donde no gobierna, frente",
-   "cifra": "0,2",
+   "texto": "Al quitarlas, el PP baja 1,1 puntos donde no preside,",
+   "cifra": "1,1",
    "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_NGS\"])"
   },
   {
-   "texto": "donde no gobierna, frente a -0,8 donde gobierna. Municipio",
+   "texto": "donde no preside, frente a 0,8 donde preside. Municipio",
    "cifra": "0,8",
    "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_G\"])"
   },
   {
-   "texto": "comunidades, la diferencia es de +0,6 puntos, con un margen",
-   "cifra": "0,6",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"0,6\"]"
+   "texto": "comunidades, la diferencia es de -0,5 puntos, con un margen",
+   "cifra": "0,5",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"0,5\"]"
   },
   {
-   "texto": "puntos, con un margen de -0,9 a +2,2.",
-   "cifra": "0,9",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"0,9\"]"
+   "texto": "puntos, con un margen de -2,8 a +1,8.",
+   "cifra": "2,8",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PR3_LO\"])"
   },
   {
-   "texto": "con un margen de -0,9 a +2,2.",
-   "cifra": "2,2",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"2,2\"]"
+   "texto": "con un margen de -2,8 a +1,8.",
+   "cifra": "1,8",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"1,8\"]"
   },
   {
    "texto": "más directa es mirar las seis comunidades que pasaron",
@@ -175,7 +185,7 @@
   {
    "texto": "lo mismo el 29N: -0,5 y -0,6.",
    "cifra": "0,6",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"0,6\"]"
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"SIG_PP_D\"])"
   },
   {
    "texto": "llegar al gobierno difiere en +0,1 puntos del de las comunidades",
@@ -185,7 +195,7 @@
   {
    "texto": "el PSOE, con un margen de -1,7 a +1,9.",
    "cifra": "1,7",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_NG\"]"
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"1,7\"]"
   },
   {
    "texto": "con un margen de -1,7 a +1,9.",
@@ -238,12 +248,12 @@
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"3,5\"]"
   },
   {
-   "texto": "el 29N 3,5 puntos en las cuatro comunidades que gobierna",
+   "texto": "el 29N 3,5 puntos en las cuatro comunidades que preside",
    "cifra": "cuatro",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"len(PP_VOX)\"]"
   },
   {
-   "texto": "comunidades que gobierna y 2,7 en el resto. La diferencia",
+   "texto": "comunidades que preside y 2,7 en el resto. La diferencia",
    "cifra": "2,7",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"2,7\"]"
   },
@@ -265,7 +275,7 @@
   {
    "texto": "puntos: Castilla-La Mancha -1,7, Asturias -1,4, Navarra",
    "cifra": "1,7",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_NG\"]"
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"1,7\"]"
   },
   {
    "texto": "Castilla-La Mancha -1,7, Asturias -1,4, Navarra +4,3.",
@@ -278,17 +288,17 @@
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"4,3\"]"
   },
   {
-   "texto": "sin Cataluña, el PSOE baja 2,3 puntos menos donde gobierna",
+   "texto": "sin Cataluña, el PSOE baja 2,3 puntos menos donde preside",
    "cifra": "2,3",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"2,3\"]"
   },
   {
-   "texto": "que donde no (margen de +0,6 a +3,9). Que aguante",
-   "cifra": "0,6",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"0,6\"]"
+   "texto": "que donde no (margen de +0,7 a +3,9). Que aguante",
+   "cifra": "0,7",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"0,7\"]"
   },
   {
-   "texto": "donde no (margen de +0,6 a +3,9). Que aguante mejor",
+   "texto": "donde no (margen de +0,7 a +3,9). Que aguante mejor",
    "cifra": "3,9",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"3,9\"]"
   },
@@ -298,19 +308,19 @@
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"len(SIGUE_PSOE)\"]"
   },
   {
-   "texto": "No se ve. En los 428 municipios donde la",
-   "cifra": "428",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"428\"]"
+   "texto": "No se ve. En los 430 municipios donde la",
+   "cifra": "430",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"430\"]"
   },
   {
-   "texto": "dos entre 2023 y el 29N: -1,0 puntos, con un margen",
-   "cifra": "1,0",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"1,0\"]"
+   "texto": "dos entre 2023 y el 29N: -1,2 puntos, con un margen",
+   "cifra": "1,2",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_NG\"]"
   },
   {
    "texto": "puntos, con un margen de ±1,7. Con márgenes de 5 y",
    "cifra": "1,7",
-   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['variables'][\"PP_NG\"]"
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/desgaste-gobernar-pp-psoe-29n.json')['texto'][\"1,7\"]"
   },
   {
    "texto": "5 y 15 puntos, igual: las tres estimaciones apuntan",
@@ -331,16 +341,16 @@
  "externas": [],
  "ignorar": [
   {
-   "texto": "En las once comunidades donde gobierna,",
-   "motivo": "número de comunidades del grupo, recuento de la lista PP_SOLO + PP_VOX del script"
+   "texto": "En las once comunidades que preside,",
+   "motivo": "número de comunidades que preside el PP: siete sin Vox y cuatro con Vox, listas del script (PP_SOLO, PP_VOX)"
   },
   {
-   "texto": "De las diecisiete comunidades, el PP gobierna",
+   "texto": "como socio del PNV. De las diecisiete comunidades, el PP preside",
    "motivo": "número de comunidades autónomas de España"
   },
   {
-   "texto": "comunidades, el PP gobierna en once: solo en Madrid, Galicia,",
-   "motivo": "número de comunidades del grupo, recuento de la lista PP_SOLO + PP_VOX del script"
+   "texto": "comunidades, el PP preside once: siete sin Vox en el",
+   "motivo": "número de comunidades que preside el PP: siete sin Vox y cuatro con Vox, listas del script (PP_SOLO, PP_VOX)"
   },
   {
    "texto": "PP y PSOE fue de menos de 10 puntos, que el PP ganara",

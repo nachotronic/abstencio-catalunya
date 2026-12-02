@@ -74,7 +74,7 @@ def intervalos(filas, etiqueta, W=420, ml=190, lo=-2.0, hi=1.5, alto=24, color='
     return ''.join(o)
 
 
-def tabla_municipal(partidos=('VOX', 'PP', 'PSOE')):
+def tabla_municipal(partidos=('VOX', 'PP', 'PSOE'), sin_tenerife=True):
     """Votos por municipio del 29N y de 2023 (el PP de 2023 con UPN en Navarra) y % de noviembre de 2019 (publicado con
     tres decimales sobre votos válidos; se pondera por votantes). Sin Santa Cruz de Tenerife (Vox no tuvo lista en 2023)."""
     M26, M23, MU = R.M26, R.M23, R.MUNI
@@ -94,7 +94,7 @@ def tabla_municipal(partidos=('VOX', 'PP', 'PSOE')):
     df['prov'] = df.index.str[:2]
     cc = {c: k for k, (_, _, cs) in R.CCAA.items() for c in cs}
     df['ccaa'] = df.prov.map(cc)
-    df = df[(df.prov != '38') & (df.el > 0) & df.val23.notna() & (df.val23 > 0)]
+    df = df[((df.prov != '38') | (not sin_tenerife)) & (df.el > 0) & df.val23.notna() & (df.val23 > 0)]
     return df
 
 

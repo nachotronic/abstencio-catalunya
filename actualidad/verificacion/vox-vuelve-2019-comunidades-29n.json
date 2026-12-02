@@ -76,7 +76,7 @@
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"15,1\"]"
   },
   {
-   "texto": "Andalucía, según Infobae. En las cuatro, el 29N quedó en el",
+   "texto": "Extremadura, según Infobae. En las cuatro, el 29N quedó en el",
    "cifra": "cuatro",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
   },
@@ -321,6 +321,12 @@
    "texto": "exterior. En julio de 2023 bajó a 33. Santiago Abascal culpó",
    "motivo": "diputados de Vox en julio de 2023, resultado oficial del Ministerio del Interior",
    "fuente": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/"
+  },
+  {
+   "texto": "rompió a la vez los cinco gobiernos, según Vozpópuli",
+   "cifra": "cinco",
+   "fuente": "https://www.vozpopuli.com/espana/politica/vox-rompe-5-gobiernos-autonomicos-pp.html",
+   "motivo": "Vozpópuli (11-7-2024): «Vox rompe al unísono los cinco gobiernos que mantenía con el PP»"
   }
  ],
  "ignorar": [
