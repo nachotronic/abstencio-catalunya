@@ -1,6 +1,6 @@
 # Solo lectura: busca en el archivo R2 de la noche del 29N los ficheros de mesa de Ceuta (51) y Melilla (52) y los descarga.
 import json, os, re, sys, time, urllib.request, urllib.parse
-A = os.environ['CLOUDFLARE_ACCOUNT_ID']; T = os.environ['CLOUDFLARE_API_TOKEN']; B = 'generales-29n-descargas'
+A = os.environ['CLOUDFLARE_ACCOUNT_ID']; T = os.environ['CLOUDFLARE_API_TOKEN'].strip(); B = 'generales-29n-descargas'
 API = f'https://api.cloudflare.com/client/v4/accounts/{A}/r2/buckets/{B}/objects'
 def get(url, raw=False):
     for i in range(8):
