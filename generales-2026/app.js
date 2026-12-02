@@ -184,7 +184,10 @@
   let hover = null;
   let marca = null;       // dirección buscada: punto (y la calle entera si no hay número)
 
-  function secVisible() { const v = !!TMUN || view.zoom >= 7.3; if (v && !BARP) pideBar(); return v; }
+  // «Ver por: Municipios» (SOLOMUN): el mapa se queda en municipios aunque se acerque; también se abre así con ?ver=municipios
+  // (Nacho, 1-12: que los mapas insertados se puedan ver por municipios, no solo por secciones)
+  let SOLOMUN = !TMUN && new URLSearchParams(location.search).get('ver') === 'municipios';
+  function secVisible() { if (SOLOMUN) return false; const v = !!TMUN || view.zoom >= 7.3; if (v && !BARP) pideBar(); return v; }
   function secHas(p) { const S = SX(p); return S && S.d[st.y + '_part']; }
 
   // ---------- callejero: calles, nombres de calles y de barrios encima de las secciones al acercarse (OpenFreeMap,
@@ -374,7 +377,7 @@
     // secciones de distintos distritos (se calculan una vez por provincia)
     // (van encima de las calles, que a menudo siguen el mismo trazado)
     const DL = [];
-    if (!conAg && (TMUN || view.zoom >= 10)) Object.keys(SEC).forEach(p => {
+    if (!conAg && !SOLOMUN && (TMUN || view.zoom >= 10)) Object.keys(SEC).forEach(p => {
       if (!secHas(p)) return;
       DL.push(new deck.PathLayer({ id: 'distline' + p, data: distritos(p), updateTriggers: { getPath: DIST[p] && DIST[p].length }, getPath: o => o, getColor: [25, 25, 25, 185],
         widthUnits: 'pixels', getWidth: 1.2, jointRounded: true, capRounded: true }));
@@ -849,7 +852,7 @@
     }
     aseguraSec(p, st.y);
     const S = SX(p), o = S && S.polys.find(o => dentro(pt, o.polygon));
-    const conSec = o && secHas(p);
+    const conSec = !SOLOMUN && o && secHas(p);
     const [d, k, isSec] = conSec ? [S.d, o.i, true] : [MUN, i, false];
     hover = { key: (isSec ? 'sec' + p : 'mun') + k, polys: (isSec ? S.polys : MUNP).filter(q => q.i === k) };
     tipAbierta = [d, k, isSec]; tip.innerHTML = CERRAR + ficha(d, k, isSec); tip.hidden = false;
@@ -1237,7 +1240,9 @@
     const res = document.createElement('section');   // gráfico de votos y hemiciclo, con el escrutinio
     res.className = 'wide'; res.id = 'resultados-29n'; res.hidden = true;
     res.innerHTML = '<h2 style="font:700 15px var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px">Resultados del 29N</h2><div id="resultados-cuerpo"></div>';
-    mapa.after(res); res.after(pac);
+    // el semicírculo y la tabla de escaños, fuera de la portada (Nacho, 2-12: «Quitemos de portada el semicirculo y el reparto»):
+    // la sección no se inserta, y resultados() no hace nada sin ella
+    mapa.after(pac);
     // y ninguna pieza ni tarjeta de encuestas en la portada ese día (veda hasta las 21:00 y, después, ya no tocan)
     document.querySelectorAll('section.del-atlas a, section.del-atlas li, section.del-atlas article').forEach(a => {
       if (/encuesta|sondeo|40dB|\bCIS\b|simulador de pactos/i.test(a.textContent)) (a.closest('li') || a).hidden = true;
@@ -1433,6 +1438,9 @@
       (tot >= 350 ? '<i></i><em>176, mayoría absoluta</em>' : '');
     agregados(F, y);
     $('#d-leg').innerHTML = ord.map(k => `<span><b style="background:${FAM[k].color}"></b>${nomF(FAM[k], y)} <span class="n">${seats[k]}</span> <span class="mut">${pct(nat.val ? nat.f[k] / nat.val : 0)}</span></span>`).join('');
+    // en la portada, sin la barra de escaños ni su leyenda: solo el titular (Nacho, 2-12: «Quitemos de portada el semicirculo y
+    // el reparto»); el mapa insertado (/insertar/) y la caja de un municipio o un territorio siguen igual
+    if (document.querySelector('section.votar-29n') && !TMUN && !TPROVS) { $('#d-seats').style.display = 'none'; $('#d-leg').innerHTML = ''; }
     if (TMUN) resumenMun(); else if (TPROVS) cajaTerritorio(F, y);
     sync();
   }
@@ -1661,10 +1669,11 @@
     if (!w) {
       const ctl = selE.closest('label'); if (!ctl) return;
       w = document.createElement('label'); w.id = 'ver-por';
-      w.innerHTML = 'Ver por <select id="sel-nivel"><option value="">Municipios y secciones</option><option value="PR">Provincias</option>' + (TPROVS ? '' : '<option value="CM">Comunidades</option>') + '</select>';
+      w.innerHTML = 'Ver por <select id="sel-nivel"><option value="">Municipios y secciones</option><option value="MU">Municipios</option><option value="PR">Provincias</option>' + (TPROVS ? '' : '<option value="CM">Comunidades</option>') + '</select>';
       ctl.after(w);
       w.querySelector('select').onchange = async e => {
-        const v = e.target.value; AGMANO = true;
+        let v = e.target.value; AGMANO = true;
+        SOLOMUN = v === 'MU'; if (SOLOMUN) v = '';
         if (v && !HAG && st.v === 'gana') { try { await cargaHAG(); } catch (x) { e.target.value = ''; return; } }
         AGREG = v; tip.hidden = true; hover = null;
         document.querySelectorAll('#d-ver button[data-ag]').forEach(x => { const on = x.dataset.ag === AGREG;
@@ -1675,7 +1684,10 @@
     const dir = META.directo && st.y === META.directo.eleccion;
     const hayP = st.v === 'part' && !!PAGP[st.y] && !(TPROVS && TPROVS.length < 2);
     const hay = hayP || st.v === 'gana' && !(TPROVS && TPROVS.length < 2) && (dir ? !!AGD : /^\d{4}_\d{2}$/.test(st.y) && st.y >= '1982' && st.y <= '2023_12');
-    w.hidden = !hay; w.querySelector('select').value = hayP ? AGREG : agNivelVisto();
+    // «Municipios y secciones» / «Municipios» siempre (menos en el mapa de un solo municipio); provincias y comunidades, donde las hay
+    const sl = w.querySelector('select');
+    sl.querySelectorAll('option[value="PR"],option[value="CM"]').forEach(o => { o.hidden = o.disabled = !hay; });
+    w.hidden = !!TMUN && !hay; sl.value = SOLOMUN && !(hay && AGREG) ? 'MU' : hayP ? AGREG : agNivelVisto();
     if (hay && !dir && AGREG && !HAG) cargaHAG().then(() => { legend(); redraw(); }, () => {});
   }
   function cargaHAG() { return HAGP || (HAGP = get('agregados.json').then(d => { HAG = d; }, e => { HAGP = null; throw e; })); }
