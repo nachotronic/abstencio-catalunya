@@ -305,6 +305,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/izquierda-psoe-serie-historica-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>La izquierda del PSOE vuelve al tamaño de 2011: 7,1 % el 29N, como el 7,4 % de entonces, lejos del 24,4 % de 2015</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/ceuta-melilla-participacion-mesa-a-mesa-29n/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
