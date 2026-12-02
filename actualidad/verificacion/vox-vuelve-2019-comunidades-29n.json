@@ -1,0 +1,347 @@
+{
+ "pieza": "vox-vuelve-2019-comunidades-29n",
+ "_datos_disponibles": {
+  "D": "dict",
+  "GG": "dict"
+ },
+ "cifras": [
+  {
+   "texto": "Vox vuelve a su 19,0 % de 2019 donde gobierna",
+   "cifra": "19,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
+  },
+  {
+   "texto": "León y Extremadura pasa del 19,0 % de noviembre de 2019",
+   "cifra": "19,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
+  },
+  {
+   "texto": "% de noviembre de 2019 al 14,8 % de 2023 y vuelve al",
+   "cifra": "14,8",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"14,8\"]"
+  },
+  {
+   "texto": "14,8 % de 2023 y vuelve al 19,0 %. En el resto supera",
+   "cifra": "19,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
+  },
+  {
+   "texto": "En las cuatro comunidades donde gobierna",
+   "cifra": "cuatro",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
+  },
+  {
+   "texto": "Extremadura, Vox sacó el 29N el 19,0 % de los votos válidos.",
+   "cifra": "19,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
+  },
+  {
+   "texto": "de noviembre de 2019, el 19,0 %, después de caer al",
+   "cifra": "19,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
+  },
+  {
+   "texto": "19,0 %, después de caer al 14,8 % en 2023. En España,",
+   "cifra": "14,8",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"14,8\"]"
+  },
+  {
+   "texto": "Cruz de Tenerife, pasó del 15,2 % de 2019 al 12,6 %",
+   "cifra": "15,2",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"15,2\"]"
+  },
+  {
+   "texto": "pasó del 15,2 % de 2019 al 12,6 % de 2023 y al 16,0",
+   "cifra": "12,6",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"12,6\"]"
+  },
+  {
+   "texto": "2019 al 12,6 % de 2023 y al 16,0 % del 29N: algo por",
+   "cifra": "16,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"16,0\"]"
+  },
+  {
+   "texto": "votos tenía en 2019 sube 2,8 puntos; en la quinta",
+   "cifra": "2,8",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"Q_DEB\"]"
+  },
+  {
+   "texto": "parte donde más tenía, baja 1,9. Comparando municipios",
+   "cifra": "1,9",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"Q_FUE\"])"
+  },
+  {
+   "texto": "el 29N: 52 diputados y el 15,1 % de los votos con el",
+   "cifra": "15,1",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"15,1\"]"
+  },
+  {
+   "texto": "Extremadura, según Infobae. En las cuatro, el 29N quedó en el",
+   "cifra": "cuatro",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
+  },
+  {
+   "texto": "cuatro, el 29N quedó en el 19,0 %, frente al 19,0 %",
+   "cifra": "19,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
+  },
+  {
+   "texto": "quedó en el 19,0 %, frente al 19,0 % de 2019. En la Comunitat",
+   "cifra": "19,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
+  },
+  {
+   "texto": "gobiernos salió, pasó del 20,6 % al 21,3 %. En el resto",
+   "cifra": "20,6",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"20,6\"]"
+  },
+  {
+   "texto": "salió, pasó del 20,6 % al 21,3 %. En el resto de España,",
+   "cifra": "21,3",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"21,3\"]"
+  },
+  {
+   "texto": "En el resto de España, del 11,9 % al 13,2 %.",
+   "cifra": "11,9",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"11,9\"]"
+  },
+  {
+   "texto": "de España, del 11,9 % al 13,2 %.",
+   "cifra": "13,2",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"13,2\"]"
+  },
+  {
+   "texto": "de 2019 es en La Rioja (+6,2 puntos), Canarias (+5,8,",
+   "cifra": "6,2",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"6,2\"]"
+  },
+  {
+   "texto": "(+6,2 puntos), Canarias (+5,8, solo Las Palmas) y",
+   "cifra": "5,8",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"5,8\"]"
+  },
+  {
+   "texto": "Las Palmas) y Cataluña (+4,6). En ninguna de las",
+   "cifra": "4,6",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"4,6\"]"
+  },
+  {
+   "texto": "(+4,6). En ninguna de las tres gobierna. Donde más",
+   "cifra": "tres",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(ESP)\"]"
+  },
+  {
+   "texto": "en la Región de Murcia (-3,1), su comunidad más fuerte,",
+   "cifra": "3,1",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"3,1\"]"
+  },
+  {
+   "texto": "más fuerte, donde pasó del 28,0 % al 24,9 %, y en Madrid",
+   "cifra": "28,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"28,0\"]"
+  },
+  {
+   "texto": "donde pasó del 28,0 % al 24,9 %, y en Madrid (-2,2).",
+   "cifra": "24,9",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"24,9\"]"
+  },
+  {
+   "texto": "al 24,9 %, y en Madrid (-2,2). En Andalucía, la mayor",
+   "cifra": "2,2",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"2,2\"]"
+  },
+  {
+   "texto": "Andalucía, la mayor de las cuatro con gobierno PP-Vox,",
+   "cifra": "cuatro",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
+  },
+  {
+   "texto": "gobierno PP-Vox, saca el 19,9 %, frente al 20,4 %",
+   "cifra": "19,9",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,9\"]"
+  },
+  {
+   "texto": "saca el 19,9 %, frente al 20,4 % de 2019.",
+   "cifra": "20,4",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"20,4\"]"
+  },
+  {
+   "texto": "débil. Cataluña pasa del 6,3 % al 10,9 %; La Rioja,",
+   "cifra": "6,3",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"6,3\"]"
+  },
+  {
+   "texto": "Cataluña pasa del 6,3 % al 10,9 %; La Rioja, del 11,4",
+   "cifra": "10,9",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"10,9\"]"
+  },
+  {
+   "texto": "al 10,9 %; La Rioja, del 11,4 % al 17,7 %. Las que",
+   "cifra": "11,4",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"11,4\"]"
+  },
+  {
+   "texto": "%; La Rioja, del 11,4 % al 17,7 %. Las que se quedan",
+   "cifra": "17,7",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"17,7\"]"
+  },
+  {
+   "texto": "Murcia, Castilla-La Mancha (21,9 % en 2019) y Madrid",
+   "cifra": "21,9",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"21,9\"]"
+  },
+  {
+   "texto": "(21,9 % en 2019) y Madrid (18,3 %).",
+   "cifra": "18,3",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"18,3\"]"
+  },
+  {
+   "texto": "municipio. Si se reparte España en cinco grupos con el mismo",
+   "cifra": "cinco",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(BAJAN)\"]"
+  },
+  {
+   "texto": "más débiles Vox sube unos 2,8 puntos sobre aquel resultado;",
+   "cifra": "2,8",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"Q_DEB\"]"
+  },
+  {
+   "texto": "fuerte, donde sacaba entre el 21,3 % y el 66,7 %, baja",
+   "cifra": "21,3",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"21,3\"]"
+  },
+  {
+   "texto": "sacaba entre el 21,3 % y el 66,7 %, baja 1,9.",
+   "cifra": "66,7",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"66,7\"]"
+  },
+  {
+   "texto": "21,3 % y el 66,7 %, baja 1,9.",
+   "cifra": "1,9",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"Q_FUE\"])"
+  },
+  {
+   "texto": "Vox tenía en 2019 va con 0,23 puntos menos de subida",
+   "cifra": "0,23",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"B19\"])"
+  },
+  {
+   "texto": "estudios superiores van con 0,9 puntos menos, como ya",
+   "cifra": "0,9",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"0,9\"]"
+  },
+  {
+   "texto": "más entonces solo recupera 9 centésimas más ahora.",
+   "cifra": "9",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"9\"]"
+  },
+  {
+   "texto": "Vox avanza sobre su 2019 es 1,5 puntos menor en las",
+   "cifra": "1,5",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"1,5\"]"
+  },
+  {
+   "texto": "tamaño, la diferencia es de +0,3 puntos, con un margen",
+   "cifra": "0,3",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"0,3\"]"
+  },
+  {
+   "texto": "puntos, con un margen de -1,1 a +1,7. En la C. Valenciana",
+   "cifra": "1,1",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"1,1\"]"
+  },
+  {
+   "texto": "con un margen de -1,1 a +1,7. En la C. Valenciana",
+   "cifra": "1,7",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"1,7\"]"
+  },
+  {
+   "texto": "C. Valenciana y Murcia, +1,4. Ni premio ni castigo",
+   "cifra": "1,4",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"1,4\"]"
+  },
+  {
+   "texto": "(Público). El 29N sacó el 16,1 % en toda España.",
+   "cifra": "16,1",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"16,1\"]"
+  },
+  {
+   "texto": "vuelta a la media. Y con cuatro comunidades con gobierno",
+   "cifra": "cuatro",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
+  },
+  {
+   "texto": "municipio de Interior, con tres decimales, sin voto",
+   "cifra": "tres",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(ESP)\"]"
+  },
+  {
+   "texto": "Tres elecciones, un vaivén",
+   "cifra": "Tres",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(ESP)\"]"
+  },
+  {
+   "texto": "PP, Vox vuelve justo a su 19,0 % de 2019Voto a Vox",
+   "cifra": "19,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
+  },
+  {
+   "texto": "Vox supera su 2019 en 12 comunidades y no llega",
+   "cifra": "12",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(SUBEN)\"]"
+  },
+  {
+   "texto": "por debajo. Con (*), las cuatro con gobierno PP-Vox",
+   "cifra": "cuatro",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
+  },
+  {
+   "texto": "donde era fuerteEspaña, en cinco grupos con el mismo",
+   "cifra": "cinco",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(BAJAN)\"]"
+  },
+  {
+   "texto": "Vox supera su 2019 en 5.474 de 8.077 municipiosDiferencia",
+   "cifra": "5.474",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"N_SUPERA\"]"
+  },
+  {
+   "texto": "supera su 2019 en 5.474 de 8.077 municipiosDiferencia",
+   "cifra": "8.077",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(df)\"]"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "unas generales hasta el 29N: 52 diputados y el 15,1",
+   "motivo": "diputados de Vox en noviembre de 2019, resultado oficial del Ministerio del Interior",
+   "fuente": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/"
+  },
+  {
+   "texto": "exterior. En julio de 2023 bajó a 33. Santiago Abascal culpó",
+   "motivo": "diputados de Vox en julio de 2023, resultado oficial del Ministerio del Interior",
+   "fuente": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/"
+  },
+  {
+   "texto": "rompió a la vez los cinco gobiernos, según Vozpópuli",
+   "cifra": "cinco",
+   "fuente": "https://www.vozpopuli.com/espana/politica/vox-rompe-5-gobiernos-autonomicos-pp.html",
+   "motivo": "Vozpópuli (11-7-2024): «Vox rompe al unísono los cinco gobiernos que mantenía con el PP»"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "estudios también cuentan: cada diez puntos más de población",
+   "motivo": "unidad del coeficiente (por cada diez puntos), no es un resultado"
+  },
+  {
+   "texto": "calculaba que «alrededor del 15% es su resultado natural»",
+   "motivo": "cita literal de Ignacio Jurado en Público (2022), enlazada"
+  },
+  {
+   "texto": "estimación; la raya, el margen del 95 %",
+   "motivo": "nivel de confianza de los intervalos, convención estadística"
+  }
+ ],
+ "permitir_espana": []
+}

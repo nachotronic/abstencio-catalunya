@@ -289,6 +289,22 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/vox-vuelve-2019-comunidades-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Vox vuelve a su 19,0 % de 2019 donde gobierna con el PP: el 29N crece donde era débil, no donde gobierna</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/desgaste-gobernar-pp-psoe-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>El PP no pierde más donde preside: si el 29N baja allí y sube donde no, es por Cataluña y el País Vasco</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/ceuta-melilla-participacion-mesa-a-mesa-29n/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>

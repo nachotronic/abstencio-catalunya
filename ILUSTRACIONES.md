@@ -20,10 +20,12 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (202)
+## Pendientes (204)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
+| 2026-12-02 | [`vox-vuelve-2019-comunidades-29n`](https://mapaelectoral.es/actualidad/vox-vuelve-2019-comunidades-29n/) | Vox vuelve a su 19,0 % de 2019 donde gobierna con el PP: el 29N crece donde era débil, no donde gobierna | primer gráfico de la pieza |
+| 2026-12-02 | [`desgaste-gobernar-pp-psoe-29n`](https://mapaelectoral.es/actualidad/desgaste-gobernar-pp-psoe-29n/) | El PP no pierde más donde preside: si el 29N baja allí y sube donde no, es por Cataluña y el País Vasco | primer gráfico de la pieza |
 | 2026-12-02 | [`ceuta-melilla-participacion-mesa-a-mesa-29n`](https://mapaelectoral.es/actualidad/ceuta-melilla-participacion-mesa-a-mesa-29n/) | La participación se duplicó en la periferia de Melilla: lo que dicen los datos, mesa a mesa, sobre las sospechas del 29N | primer gráfico de la pieza |
 | 2026-12-01 | [`abstencion-psoe-investidura-feijoo-29n`](https://mapaelectoral.es/actualidad/abstencion-psoe-investidura-feijoo-29n/) | Investidura de Feijóo: con la abstención del PSOE saldría elegido aunque Vox votara en contra | primer gráfico de la pieza |
 | 2026-12-01 | [`sanchez-116-diputados-psoe-29n`](https://mapaelectoral.es/actualidad/sanchez-116-diputados-psoe-29n/) | Sánchez dimite con 116 diputados y más votos que en 2023, pero menos porcentaje | primer gráfico de la pieza |
