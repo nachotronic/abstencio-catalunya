@@ -598,13 +598,15 @@
     // sección del 29N: diferencia con el 23J en puntos y en votos (Nacho, 30-11), con los criterios de las piezas por sección:
     // solo si el censo de la sección no cambió más de un 15 %, y sin Frente Amplio/Sumar, Podemos ni SALF (no son la misma lista
     // que en 2023) ni el PP y UPN en Navarra (en 2023 fueron por separado; el 29N, juntos). En los municipios, siempre.
+    // Frente Amplio sí se compara con Sumar en 2023 (Nacho, 2-12: «da un guion»), que entonces incluía a Podemos; la nota lo dice.
+    // Sumar tuvo lista en las 52 circunscripciones en 2023; donde el Frente Amplio no la tuvo el 29N, no sale su fila.
     const s29 = isSec && es29 && d[y + '_censo'] && d[y + '_censo'][i];
     const rc = s29 && d['2023_07_censo'] && d['2023_07_censo'][i] ? d['2023_07_censo'][i] / d[y + '_censo'][i] : null;
     const cmp = es29 && !REPUBLICA(y) && (isSec ? rc != null && rc >= 1 / 1.15 && rc <= 1.15 : true), k23 = isSec ? 'sec/' + d.cod[i].slice(0, 2) + '_2023_07' : '';
     if (cmp && isSec) pideVotos(k23);
     const V23 = cmp && isSec ? VOTOS[k23] : null, sg = x => (x > 0 ? '+' : x < 0 ? '−' : '±');
     const dif = r => {
-      if (!cmp || r.a || r.b || ['SUMAR', 'PODEMOS', 'SALF'].includes(r.f.cod) || (MUN.cod[mi].startsWith('31') && ['PP', 'UPN'].includes(r.f.cod))) return '—';
+      if (!cmp || r.a || r.b || ['PODEMOS', 'SALF'].includes(r.f.cod) || (MUN.cod[mi].startsWith('31') && ['PP', 'UPN'].includes(r.f.cod))) return '—';
       const b = d['2023_07_' + r.f.cod], b0 = b ? b[i] || 0 : 0, dp = Math.round((r.v - b0) * 1000) / 10;
       const v23 = !V23 ? null : !V23[r.f.cod] ? 0 : d.c23 ? d.c23[i].reduce((t, k) => t == null || V23[r.f.cod][k] == null ? null : t + V23[r.f.cod][k], 0) : V23[r.f.cod][i], dv = val != null && v23 != null ? Math.round(r.v * val) - v23 : null;
       return `${sg(dp)}${Math.abs(dp).toFixed(1).replace('.', ',')}` + (dv != null ? `<small>${sg(dv)}${votos(Math.abs(dv))} v.</small>` : '');
@@ -630,7 +632,7 @@
           + (conV ? `<td class="n">${r.resto ? (val != null ? votos(r.v * val) : '') : votos(vo(r))}</td>` : '')
           + `<td class="n"><b>${(r.v * 100).toFixed(1).replace('.', ',')}</b></td>`
           + (conD ? `<td class="n d">${r.resto ? '' : dif(r)}</td>` : '') + '</tr>').join('') + '</tbody></table>';
-      if (conD) h += `<p class="t-na t-pie">± p.p.: cambio frente al 23J${isSec && V23 && val != null ? ', en puntos y en votos' : ''}. «—»: no se presentó igual en 2023.</p>`;
+      if (conD) h += `<p class="t-na t-pie">± p.p.: cambio frente al 23J${isSec && V23 && val != null ? ', en puntos y en votos' : ''}. «—»: no se presentó igual en 2023.${rows.some(r => r.f.cod === 'SUMAR' && !r.a && !r.b) ? ' Frente Amplio, frente a Sumar en 2023, que entonces incluía a Podemos.' : ''}</p>`;
     }
     if (d[y + '_SUMAR_B'] && d[y + '_SUMAR_B'][i] && SEGUNDA[y]) h +=   // aunque la segunda lista no quepa entre las filas
       '<p class="t-na">En esta elección el espacio de Sumar / Podemos / IU fue en dos listas: van por separado, y el más votado se calcula lista a lista.</p>';
