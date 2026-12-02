@@ -4443,7 +4443,7 @@ PIEZAS += [
                  ('https://www.aljazeera.com/news/2026/4/20/bulgarias-former-president-radev-wins-election-all-you-need-to-know', 'Al Jazeera, Radev wins election (20-4-2026)'),
                  ('https://www.lanacion.com.ar/usa/bulgaria-will-vote-for-president-as-ukraine-and-black-sea-drone-attacks-dominate-campaign-nid23102026/', 'AP vía La Nación, la guerra y los drones en el mar Negro dominan la campaña (23-10-2026)'),
                  ('https://www.lanacion.com.ar/usa/bulgarian-incumbent-president-faces-pro-western-reformist-in-runoff-on-sunday-nid26102026/', 'AP vía La Nación, la presidenta se enfrenta a un reformista proeuropeo en la segunda vuelta (26-10-2026)'),
-                 ('https://www.yahoo.com/news/world/articles/divided-bulgaria-votes-tense-presidential-054434455.html', 'AFP vía Yahoo, Bulgarian president wins runoff vote as Black Sea attacks raise stakes (1-11-2026)'),
+                 ('https://web.archive.org/web/20261110013140/https://www.yahoo.com/news/world/articles/divided-bulgaria-votes-tense-presidential-054434455.html', 'AFP vía Yahoo, Bulgarian president wins runoff vote as Black Sea attacks raise stakes (1-11-2026)'),
                  ('https://kyivindependent.com/russia-friendly-yotova-wins-bulgarias-presidential-runoff/', 'The Kyiv Independent, Russia-friendly Yotova wins Bulgaria’s presidential runoff (2-11-2026)'),
                  ('https://bntnews.bg/news/parliament-sets-date-for-presidential-election-1405826news.html', 'BNT, el Parlamento fija la fecha de las presidenciales (31-7-2026)'),
                  ('https://www.bta.bg/en/news/bulgaria/1233655-media-review-october-27', 'BTA, resumen de prensa del 27 de octubre de 2026 (Dnevnik sobre la participación en los feudos del DPS)')],
