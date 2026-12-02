@@ -375,7 +375,6 @@ U = dict(
     cope='https://copemelilla.com/actualidad/coalicion-por-melilla-cpm-ha-anunciado-que-no-concurrira-a-las-elecciones-generales-y-ha-pedido-a-los-melillenses-que-respalden-la-candidatura-de-pedro-sanchez/224198',
     verif='https://www.verificat.cat/es/rumores-fraude-electoral-29n/',
     loreg='https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a88',
-    elcano='https://www.realinstitutoelcano.org/comentarios/ceuta-28-31-de-julio-de-2026-la-crisis-migratoria-express-de-la-union-europea/',
 )
 
 TITULO = 'La participación se duplicó en la periferia de Melilla: lo que dicen los datos, mesa a mesa, sobre las sospechas del 29N'
@@ -426,7 +425,7 @@ Los datos no pueden decir quién votó ni dónde vive. Sí dicen dónde y cuánd
 {g_mapas("51")}
 <h2>Lo que estos datos no dicen</h2>
 <p data-tipo="hipotesis">Los resultados por mesa dicen cuánta gente votó en cada mesa y a qué hora, pero no quiénes son ni dónde viven. Para votar en Melilla o en Ceuta hay que estar inscrito en su censo electoral, que para estas elecciones se cerró el 1 de agosto, según <a href="{U["verif"]}">Verificat</a>. El censo de residentes creció un {p(100 * (ME["censo"] / ME["censo23"] - 1))} % en Melilla y un {p(100 * (CE["censo"] / CE["censo23"] - 1))} % en Ceuta desde 2023; en la mesa mediana, un {p(X[X.comp].assign(d=lambda d: 100 * (d.censo / d.censo23 - 1)).d.median())} %. Si alguien inscrito en el censo vive al otro lado de la frontera, eso no se ve en los resultados. Tampoco hemos podido comprobar los datos de tráfico en la frontera.</p>
-<p data-tipo="contexto">Lo que sí muestran es que la participación subió en todas las mesas, que lo hizo sobre todo en los barrios que menos votaban en 2023, que esos barrios ya votaron más en 2019, que el voto de las dos últimas horas fue menor que hace tres años y que el voto por correo bajó. Hay otra explicación posible, que no se puede medir con estos datos: el 29N se votó en noviembre, cuatro meses después de la entrada masiva de migrantes en Ceuta del 30 y el 31 de julio, que analizó el <a href="{U["elcano"]}">Real Instituto Elcano</a>, y en 2023 se votó el 23 de julio, en plenas vacaciones.</p>
+<p data-tipo="contexto">Lo que sí muestran es que la participación subió en todas las mesas, que lo hizo sobre todo en los barrios que menos votaban en 2023, que esos barrios ya votaron más en 2019, que el voto de las dos últimas horas fue menor que hace tres años y que el voto por correo bajó. Hay otra explicación posible, que no se puede medir con estos datos: en 2023 se votó el 23 de julio, en plenas vacaciones, y el 29N, en noviembre.</p>
 <p data-tipo="contexto">Más sobre las dos ciudades: {L("mapa-electoral-ceuta-melilla-29n", "el mapa electoral de Ceuta y Melilla")} antes del 29N, {L("psoe-cinco-barrios-ceuta", "los barrios de Ceuta donde el PSOE pasa del 86 %")} y {L("participacion-elecciones-generales-2026-ceuta-y-melilla", "los avances de participación del 29N")}.</p>'''
 
 preguntas = [
