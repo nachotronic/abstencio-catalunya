@@ -185,7 +185,7 @@ TITULO = f'La izquierda del PSOE vuelve al tamaño de 2011: {p(P29)} % el 29N, c
 DEK = (f'El Frente Amplio y Podemos suman {D29} diputados, frente a los {D11} de 2011 y los {D15} de 2015. El tamaño es el mismo que en 2011, pero el mapa no: '
        f'ahora su feudo es Valencia ({p(VAL_26)} %) y en Andalucía se queda en menos de la mitad.')
 D = {'POP': {'prov': POPP}}
-pieza(SLUG, 'La izquierda del PSOE, desde 1982', TITULO, DEK, '2 de diciembre de 2026', POP_ESTILO + cuerpo, preguntas, enlaces, foot,
+pieza(SLUG, 'La izquierda del PSOE, desde 1982', TITULO, DEK, '3 de diciembre de 2026', POP_ESTILO + cuerpo, preguntas, enlaces, foot,
       scripts='<script>const D=' + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + ';' + POP_JS + '</script>\n')
 print(TITULO); print(DEK)
 print({e: (round(PCT[e], 2), DIP[e]) for e in EL})

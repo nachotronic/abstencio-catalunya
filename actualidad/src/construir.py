@@ -6247,7 +6247,7 @@ PIEZAS += [dict(
 ANTETITULOS['desgaste-gobernar-pp-psoe-29n'] = '¿Desgasta gobernar?'
 # La izquierda del PSOE, de 1982 al 29N (Nacho, 2-12 21:29: «La c»)
 PIEZAS += [dict(
-    slug='izquierda-psoe-serie-historica-29n', fecha='2026-12-02',
+    slug='izquierda-psoe-serie-historica-29n', fecha='2026-12-03',
     titulo='La izquierda del PSOE vuelve al tamaño de 2011: 7,1 % el 29N, como el 7,4 % de entonces, lejos del 24,4 % de 2015',
     descripcion='El Frente Amplio y Podemos suman 13 diputados, frente a los 12 de 2011 y los 71 de 2015. El tamaño es el mismo que en 2011, pero el mapa no: ahora su feudo es Valencia (15,8 %) y en Andalucía se queda en menos de la mitad.',
     serie='29n', figura=0,
