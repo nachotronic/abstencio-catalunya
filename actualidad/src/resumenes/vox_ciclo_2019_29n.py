@@ -47,6 +47,25 @@ G4, F2, RE = GR['GOB'], GR['F24'], GR['RESTO']
 assert round(G4[0], 1) == round(G4[2], 1) == 19.0, G4
 CC = {k: A.cuota(df[df.ccaa == k], 'VOX') for k in sorted(set(df.ccaa)) if k not in ('ceuta', 'melilla')}
 ORD = sorted(CC, key=lambda k: -(CC[k][2] - CC[k][0]))
+# comunidad a comunidad, cada una cuenta igual (3-12-2026, Nacho: «Deberíamos comparar por ccaa independientes»)
+ORD23 = sorted(CC, key=lambda k: -(CC[k][2] - CC[k][1]))
+SIT = {k: 'gob' if k in GOB else 'f24' if k in FUERA24 else 'no' for k in CC}
+SIT_TXT = {'gob': 'Gobierna desde 2026', 'f24': 'Gobernó hasta 2024', 'no': 'No'}
+SIT_TXT.update({k: 'Gobernó 2023-24 y gobierna' for k in ('aragon', 'extremadura')})
+SIT_TXT['castilla-y-leon'] = 'Gobernó 2022-24 y gobierna'
+SIT_TXT['andalucia'] = 'Gobierna desde 2026'
+sit = lambda k: SIT_TXT.get(k, SIT_TXT[SIT[k]])
+MED23 = {g: float(np.mean([CC[k][2] - CC[k][1] for k in CC if SIT[k] == g])) for g in ('gob', 'f24', 'no')}
+MED19 = {g: float(np.mean([CC[k][2] - CC[k][0] for k in CC if SIT[k] == g])) for g in ('gob', 'f24', 'no')}
+PUESTOS = [ORD23.index(k) + 1 for k in GOB]
+PUESTO = {k: ORD23.index(k) + 1 for k in GOB}
+N_CC = len(CC)
+N_NO = sum(SIT[k] == 'no' for k in CC)
+TOP23 = ORD23[:3]
+D19_GOB = {k: CC[k][2] - CC[k][0] for k in GOB}
+G_MIN, G_MAX = min(GOB, key=lambda k: CC[k][2]), max(GOB, key=lambda k: CC[k][2])
+assert not set(TOP23) & set(GOB) and abs(MED23['gob'] - MED23['no']) < 0.5 and abs(MED23['gob'] - MED23['f24']) < 0.5, (TOP23, MED23)
+assert min(D19_GOB.values()) < -0.05 and max(D19_GOB.values()) > 1, D19_GOB
 SUBEN = [k for k in ORD if CC[k][2] - CC[k][0] >= 0.05]
 BAJAN = [k for k in ORD if CC[k][2] - CC[k][0] <= -0.05]
 # quintos de electores según el % de Vox en 2019
@@ -96,7 +115,7 @@ def ciclo(series, etiqueta, W=420, H=260, lo=8, hi=24):
 
 SER = [('Las cuatro con gobierno PP-Vox', G4, 'var(--vox)', False), ('Valencia y Murcia (salió en 2024)', F2, 'color-mix(in srgb,var(--vox) 50%,var(--bg))', False),
        ('Resto de España', RE, 'var(--otros)', False), ('Media de España', ESP, 'var(--fg)', True)]
-g_ciclo = figura(f'Donde gobierna con el PP, Vox vuelve justo a su {p(G4[0])} % de 2019',
+g_ciclo = figura(f'En el conjunto de las cuatro comunidades donde gobierna con el PP, Vox vuelve a su {p(G4[0])} % de 2019',
                  'Voto a Vox en las generales de noviembre de 2019, julio de 2023 y el 29N, en % de los votos válidos',
                  ciclo(SER, 'Voto a Vox en 2019, 2023 y el 29N por grupo de comunidades'),
                  'Fuente: Ministerio del Interior, sin voto exterior. Las cuatro: Andalucía, Aragón, Castilla y León y Extremadura. Sin Santa Cruz de Tenerife, donde Vox no se presentó en 2023. Cálculo propio.',
@@ -108,6 +127,16 @@ g_cc = figura(f'Vox supera su 2019 en {len(SUBEN)} comunidades y no llega en {le
                      max(abs(CC[k][2] - CC[k][0]) for k in ORD) * 1.2, 'Diferencia de Vox entre el 29N y 2019 por comunidad', W=420, ml=150, alto=22),
               'Fuente: Ministerio del Interior, sin voto exterior. Barras en valor absoluto. Canarias, solo Las Palmas. Sin Ceuta ni Melilla, donde Vox baja más de nueve puntos. Cálculo propio.',
               tabla=(['Comunidad', 'Nov. 2019', 'Jul. 2023', '29N', 'Desde 2019'], [[NOMC[k] + (' *' if k in GOB else ''), p(CC[k][0]) + ' %', p(CC[k][1]) + ' %', p(CC[k][2]) + ' %', sg(CC[k][2] - CC[k][0])] for k in ORD]))
+COL_SIT = {'gob': 'var(--vox)', 'f24': 'color-mix(in srgb,var(--vox) 50%,var(--bg))', 'no': 'var(--otros)'}
+g_cc23 = figura('Comunidad a comunidad, Vox sube lo mismo donde gobierna que donde no',
+                'Cambio del voto a Vox entre las generales de 2023 y el 29N, en puntos sobre los votos válidos, en cada comunidad',
+                barras([(NOMC[k] + (' (Las Palmas)' if k == 'canarias' else ''), CC[k][2] - CC[k][1], COL_SIT[SIT[k]], sg(CC[k][2] - CC[k][1])) for k in ORD23],
+                       max(CC[k][2] - CC[k][1] for k in ORD23) * 1.15, 'Cambio de Vox entre 2023 y el 29N por comunidad', W=420, ml=150, alto=22),
+                'Fuente: Ministerio del Interior, sin voto exterior. Canarias, solo Las Palmas: Vox no se presentó en Santa Cruz de Tenerife en 2023. Sin Ceuta ni Melilla, donde Vox baja. Cálculo propio.',
+                leyenda=[('Gobierna con el PP', COL_SIT['gob']), ('Gobernó hasta 2024', COL_SIT['f24']), ('No ha gobernado', COL_SIT['no'])],
+                tabla=(['Comunidad', 'Gobierno con el PP', 'Nov. 2019', 'Jul. 2023', '29N', 'Desde 2023', 'Desde 2019'],
+                       [[NOMC[k] + (' (Las Palmas)' if k == 'canarias' else ''), sit(k), p(CC[k][0]) + ' %', p(CC[k][1]) + ' %', p(CC[k][2]) + ' %',
+                         sg(CC[k][2] - CC[k][1]), sg(CC[k][2] - CC[k][0])] for k in ORD23]))
 NQ = ['El quinto donde era más débil', 'Segundo quinto', 'Tercer quinto', 'Cuarto quinto', 'El quinto donde era más fuerte']
 g_q = figura('Crece donde era débil; retrocede donde era fuerte',
              'España, en cinco grupos con el mismo número de electores según el voto a Vox en 2019. Diferencia entre el 29N y 2019, en puntos; en gris, donde baja',
@@ -144,22 +173,25 @@ g_mapa = figura(f'Vox supera su 2019 en {n(N_SUPERA)} de {n(N_MUN)} municipios',
 AN, MU, MA, CLM = CC['andalucia'], CC['murcia'], CC['madrid'], CC['castilla-la-mancha']
 top3 = SUBEN[:3]
 cuerpo = f'''
-<p data-tipo="dato">En las cuatro comunidades donde gobierna con el PP, Andalucía, Aragón, Castilla y León y Extremadura, Vox sacó el 29N el {p(G4[2])} % de los votos válidos. Es su mismo porcentaje de las generales de noviembre de 2019, el {p(G4[0])} %, después de caer al {p(G4[1])} % en 2023. En España, sin Santa Cruz de Tenerife, pasó del {p(ESP[0])} % de 2019 al {p(ESP[1])} % de 2023 y al {p(ESP[2])} % del 29N: algo por encima de su 2019.</p>
+<p data-tipo="dato">En las cuatro comunidades donde gobierna con el PP, Andalucía, Aragón, Castilla y León y Extremadura, Vox sacó el 29N, sumadas, el {p(G4[2])} % de los votos válidos. Es el mismo porcentaje que sumaban en las generales de noviembre de 2019, el {p(G4[0])} %, después de caer al {p(G4[1])} % en 2023. Por separado, ninguna repite exactamente su 2019: {NOMC[max(GOB, key=D19_GOB.get)]} lo supera en {p(max(D19_GOB.values()))} puntos y {NOMC[min(GOB, key=D19_GOB.get)]} queda {p(-min(D19_GOB.values()))} por debajo. En España, sin Santa Cruz de Tenerife, pasó del {p(ESP[0])} % de 2019 al {p(ESP[1])} % de 2023 y al {p(ESP[2])} % del 29N: algo por encima de su 2019.</p>
 <p data-tipo="patron">La diferencia no la marca el gobierno sino el punto de partida. Vox crece sobre su 2019 donde era débil y se queda por debajo donde era más fuerte, gobierne o no: en la quinta parte de España donde menos votos tenía en 2019 sube {p(Q_DEB)} puntos; en la quinta parte donde más tenía, baja {p(-Q_FUE)}. Comparando municipios con el mismo voto a Vox en 2019, la misma renta, los mismos estudios y el mismo tamaño, las comunidades con gobierno PP-Vox no se distinguen del resto.</p>
 <div class="resumen"><b>En corto</b><ul>
-<li>Vox en las cuatro comunidades PP-Vox: {p(G4[0])} % en 2019, {p(G4[1])} % en 2023, {p(G4[2])} % el 29N.</li>
+<li>Vox en las cuatro comunidades PP-Vox, sumadas: {p(G4[0])} % en 2019, {p(G4[1])} % en 2023, {p(G4[2])} % el 29N.</li>
 <li>En la C. Valenciana y Murcia, que dejó en 2024: {p(F2[0])} %, {p(F2[1])} % y {p(F2[2])} %. En el resto: {p(RE[0])} %, {p(RE[1])} % y {p(RE[2])} %.</li>
+<li>Contando cada comunidad por igual, Vox sube desde 2023 {p(MED23["gob"])} puntos de media en las cuatro donde gobierna, {p(MED23["f24"])} en las dos que dejó en 2024 y {p(MED23["no"])} en las {N_NO} donde no ha gobernado.</li>
 <li>Supera su 2019 en {len(SUBEN)} comunidades; las que más, {", ".join(NOMC[k] for k in top3[:-1])} y {NOMC[top3[-1]]}. Queda por debajo en {", ".join(NOMC[k] for k in BAJAN[:-1])} y {NOMC[BAJAN[-1]]}.</li>
 <li>Por cada punto más que tenía en 2019, un municipio se queda {n(abs(B19) * 10, 1)} décimas más lejos de aquel resultado, con la misma renta, estudios y tamaño.</li>
 </ul></div>
 {g_ciclo}
 <h2>Tres elecciones, un vaivén</h2>
 <p data-tipo="contexto">Noviembre de 2019 fue el mejor resultado de Vox en unas generales hasta el 29N: 52 diputados y el 15,1 % de los votos con el voto exterior. En julio de 2023 bajó a 33. Santiago Abascal culpó aquella noche a unas encuestas «que han llevado a vender la piel del oso antes de cazarlo, que han tenido una clara consecuencia: la desmovilización», según <a href="{ABASCAL23}">OKDiario</a> (24-7-2023). El 29N, tras sumar con el PP la mayoría absoluta, lo celebró ante la sede de la calle Bambú: «¡Misión cumplida: se va, se va, se va, se va porque le hemos echado todos juntos, ya es el pasado!», recogió <a href="{ABASCAL26}">Infobae</a>.</p>
-<p data-tipo="dato">Entre una y otra elección, Vox entró y salió de los gobiernos autonómicos. Gobernó con el PP en Castilla y León desde 2022 y en Aragón, Extremadura, la Comunitat Valenciana y la Región de Murcia desde 2023. El 11 de julio de 2024 rompió a la vez los cinco gobiernos, según <a href="{RUPTURA24}">Vozpópuli</a>, y el PP siguió gobernando en solitario (<a href="{MAZON24}">Valencia</a>, <a href="{MIRAS24}">Murcia</a>). Tras las autonómicas de 2025 y 2026 entró en los gobiernos de Andalucía, Aragón, Castilla y León y Extremadura, según <a href="{INFOBAE_GOB}">Infobae</a>. En las cuatro, el 29N quedó en el {p(G4[2])} %, frente al {p(G4[0])} % de 2019. En la Comunitat Valenciana y Murcia, de cuyos gobiernos salió, pasó del {p(F2[0])} % al {p(F2[2])} %. En el resto de España, del {p(RE[0])} % al {p(RE[2])} %.</p>
+<p data-tipo="dato">Entre una y otra elección, Vox entró y salió de los gobiernos autonómicos. Gobernó con el PP en Castilla y León desde 2022 y en Aragón, Extremadura, la Comunitat Valenciana y la Región de Murcia desde 2023. El 11 de julio de 2024 rompió a la vez los cinco gobiernos, según <a href="{RUPTURA24}">Vozpópuli</a>, y el PP siguió gobernando en solitario (<a href="{MAZON24}">Valencia</a>, <a href="{MIRAS24}">Murcia</a>). Tras las autonómicas de 2025 y 2026 entró en los gobiernos de Andalucía, Aragón, Castilla y León y Extremadura, según <a href="{INFOBAE_GOB}">Infobae</a>. En las cuatro, sumadas, el 29N quedó en el {p(G4[2])} %, frente al {p(G4[0])} % de 2019. En la Comunitat Valenciana y Murcia, de cuyos gobiernos salió, pasó del {p(F2[0])} % al {p(F2[2])} %. En el resto de España, del {p(RE[0])} % al {p(RE[2])} %.</p>
 <h2>Comunidad a comunidad</h2>
 <p data-tipo="dato">Donde más se aleja Vox de su resultado de 2019 es en {NOMC[ORD[0]]} ({sg(CC[ORD[0]][2] - CC[ORD[0]][0])} puntos), {NOMC[ORD[1]]} ({sg(CC[ORD[1]][2] - CC[ORD[1]][0])}, solo Las Palmas) y {NOMC[ORD[2]]} ({sg(CC[ORD[2]][2] - CC[ORD[2]][0])}). En ninguna de las tres gobierna. Donde más lejos queda de su 2019 es en la Región de Murcia ({sg(MU[2] - MU[0])}), su comunidad más fuerte, donde pasó del {p(MU[0])} % al {p(MU[2])} %, y en Madrid ({sg(MA[2] - MA[0])}). En Andalucía, la mayor de las cuatro con gobierno PP-Vox, saca el {p(AN[2])} %, frente al {p(AN[0])} % de 2019.</p>
 {g_cc}
 <p data-tipo="patron">Las comunidades donde Vox sube sobre 2019 tienen algo en común: allí era débil. Cataluña pasa del {p(CC["cataluna"][0])} % al {p(CC["cataluna"][2])} %; La Rioja, del {p(CC["la-rioja"][0])} % al {p(CC["la-rioja"][2])} %. Las que se quedan por debajo eran sus feudos: Murcia, Castilla-La Mancha ({p(CLM[0])} % en 2019) y Madrid ({p(MA[0])} %).</p>
+<p data-tipo="dato">Si se mira cuánto sube Vox desde 2023 en cada comunidad, contando cada una por igual, las cuatro donde gobierna con el PP quedan en los puestos {", ".join(str(x) for x in sorted(PUESTOS)[:-1])} y {sorted(PUESTOS)[-1]} de {N_CC}. En ellas, Vox sube de media {p(MED23["gob"])} puntos; {p(MED23["f24"])} en la Comunitat Valenciana y Murcia, que dejó en 2024, y {p(MED23["no"])} en las {N_NO} donde no ha gobernado. Las tres mayores subidas, {NOMC[TOP23[0]]} ({sg(CC[TOP23[0]][2] - CC[TOP23[0]][1])}), {NOMC[TOP23[1]]} ({sg(CC[TOP23[1]][2] - CC[TOP23[1]][1])}) y {NOMC[TOP23[2]]} ({sg(CC[TOP23[2]][2] - CC[TOP23[2]][1])}), son de comunidades donde no gobierna. Frente a 2019, en cambio, las cuatro quedan de media en {sg(MED19["gob"])} y las {N_NO} donde no ha gobernado, en {sg(MED19["no"])}, una diferencia que encaja con el punto de partida: en 2019, Vox era más fuerte en las cuatro, como se ve más abajo.</p>
+{g_cc23}
 <h2>Crece donde era débil</h2>
 <p data-tipo="patron">Pasa lo mismo municipio a municipio. Si se reparte España en cinco grupos con el mismo número de electores, según el voto a Vox en 2019, en los dos más débiles Vox sube unos {p(Q_DEB)} puntos sobre aquel resultado; en el del medio y en el cuarto se queda casi igual; en el más fuerte, donde sacaba entre el {p(QU[4][3])} % y el {p(QU[4][4])} %, baja {p(-Q_FUE)}.</p>
 {g_q}
@@ -173,7 +205,7 @@ cuerpo = f'''
 <p data-tipo="patron">Son datos por municipio, no por persona: no dicen si los votantes de Vox de 2019 son los mismos del 29N. Parte de la subida en los municipios donde era débil puede ser simple vuelta a la media. Y con cuatro comunidades con gobierno PP-Vox, formadas meses antes del 29N, no se puede separar del todo el efecto de gobernar del de la región. Los porcentajes de 2019 salen de los datos por municipio de Interior, con tres decimales, sin voto exterior.</p>
 '''
 preguntas = [
-    ('¿Ha superado Vox su resultado de 2019?', f'En España, sin Santa Cruz de Tenerife y sin voto exterior, sí, por poco: {p(ESP[2])} % el 29N frente a {p(ESP[0])} % en noviembre de 2019. En las cuatro comunidades donde gobierna con el PP se queda igual: {p(G4[2])} %.'),
+    ('¿Ha superado Vox su resultado de 2019?', f'En España, sin Santa Cruz de Tenerife y sin voto exterior, sí, por poco: {p(ESP[2])} % el 29N frente a {p(ESP[0])} % en noviembre de 2019. En las cuatro comunidades donde gobierna con el PP, sumadas, se queda igual: {p(G4[2])} %; por separado, va de {sg(min(D19_GOB.values()))} a {sg(max(D19_GOB.values()))} puntos.'),
     ('¿Dónde crece más Vox desde 2019?', f'Donde era débil: {NOMC[ORD[0]]}, Canarias (Las Palmas) y {NOMC[ORD[2]]}. Queda por debajo de 2019 en sus feudos, como Murcia y Madrid.'),
     ('¿Le ha ayudado gobernar con el PP?', f'No de forma medible: con los mismos controles, la diferencia de las comunidades PP-Vox es de {sg(R2["GOB"][0])} puntos, dentro del margen de error.'),
 ]
@@ -184,7 +216,7 @@ foot = ('Datos: Ministerio del Interior, escrutinio provisional del 29N, resulta
         'porcentaje municipal ponderado por votantes. Regresiones: MCO ponderado por electores, municipios de 1.000 electores o más, errores agrupados por provincia. '
         'Script: actualidad/src/resumenes/vox_ciclo_2019_29n.py.')
 TITULO = f'Vox vuelve a su {p(G4[0])} % de 2019 donde gobierna con el PP: el 29N crece donde era débil, no donde gobierna'
-DEK = (f'En las cuatro comunidades PP-Vox pasa del {p(G4[0])} % de 2019 al {p(G4[1])} % de 2023 y vuelve al {p(G4[2])} %. En el resto de España supera su 2019, '
+DEK = (f'En el conjunto de las cuatro comunidades PP-Vox pasa del {p(G4[0])} % de 2019 al {p(G4[1])} % de 2023 y vuelve al {p(G4[2])} %, aunque cada una por su lado. En el resto de España supera su 2019, '
        f'pero porque allí partía de más abajo: en sus feudos de entonces, como Murcia y Madrid, no llega.')
 datos_js = '<script>const D=' + json.dumps(D, ensure_ascii=False, separators=(',', ':'), default=float) + ';' + mapa29n.JS + POP_JS + '</script>\n'
 pieza(SLUG, 'Vox, de 2019 al 29N', TITULO, DEK, '2 de diciembre de 2026', mapa29n.ESTILO + POP_ESTILO + ESTILO_M + cuerpo, preguntas, enlaces, foot, scripts=datos_js)
