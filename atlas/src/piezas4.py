@@ -197,4 +197,145 @@ def piezas4(C):
         faq=[('¿Quién ganó en Trebujena el 29N?', f'El PSOE, con el {P(tr["PSOE"])}, por delante del Frente Amplio ({P(tr["FA"])}) y Adelante Andalucía ({P(tr["AA"])}). El PP sacó el {P(tr["PP"])}.')],
     ))
 
+    # ------------------------------------------------------------------ excepciones: Vícar y Almonte (3-12-2026)
+    va = Z['vicar_almonte']
+    vi, al = va['vicar'], va['almonte']
+    vp = va['n_vox_gana_prov']
+    assert vp['Huelva'] == 1 and vp['Guadalajara'] > vp['Teruel'] > vp['Zaragoza'] == max(v for k, v in vp.items() if k not in ('Guadalajara', 'Teruel'))
+    assert {x['municipio'] for x in va['vecinos_almeria']} >= {va['vox_top_5000'][1][0], va['vox_top_5000'][2][0]} and all(x['ganador'] == 'PP' for x in va['vecinos_almeria'])
+    out.append(dict(
+        slug='vicar-almonte', serie='excepciones', fecha_datos=FECHA, revisado='2026-12-03', actualizado='2026-12-03',
+        titulo=f'Vox fue el más votado en {va["n_vox_gana"]} municipios el 29N, y solo dos pasan de 5.000 electores: Vícar, por {va["margen"]["vicar"]} votos, y Almonte, por {va["margen"]["almonte"]}',
+        pregunta='¿Dónde ganó Vox el 29N?',
+        resumen=(f'El 29N, Vox fue la lista más votada en {va["n_vox_gana"]} de los {N(va["n_mun"])} municipios de España. Solo {va["n_vox_gana_1000"]} tienen más de 1.000 electores, y solo dos más de 5.000: '
+                 f'Vícar (Almería), donde sacó el {P(vi["VOX"])} frente al {P(vi["PP"])} del PP, y Almonte (Huelva), con el {P(al["VOX"])} frente al {P(al["PP"])} del PP y el {P(al["PSOE"])} del PSOE. '
+                 f'En los dos ganó el PP en 2023. En España, Vox sacó el {P(va["espana_vox"])}.'),
+        estado='Dato',
+        cuerpo=[
+            ('sub', 'Dos victorias por la mínima'),
+            ('dato', f'Vícar tiene {N(vi["electores"])} electores. El 29N, Vox sacó {N(vi["votos"]["VOX"])} votos; el PP, {N(vi["votos"]["PP"])}, y el PSOE, {N(vi["votos"]["PSOE"])}: '
+                     f'{va["margen"]["vicar"]} votos separaron a los dos primeros. En 2023 había ganado el PP, con el {P(vi["k23"]["PP"])}, y Vox fue segundo, con el {P(vi["k23"]["VOX"])}.'),
+            ('dato', f'Almonte tiene {N(al["electores"])} electores. Vox sacó {N(al["votos"]["VOX"])} votos; el PP, {N(al["votos"]["PP"])}, y el PSOE, {N(al["votos"]["PSOE"])}: los tres primeros quedaron a {num(al["VOX"] - al["PSOE"])} puntos. '
+                     f'En 2023 Vox fue tercero, con el {P(al["k23"]["VOX"])}, detrás del PP ({P(al["k23"]["PP"])}) y el PSOE ({P(al["k23"]["PSOE"])}). Adelante Andalucía sacó el 29N el {P(al["AA"])}.'),
+            ('sub', 'Los mayores de una lista de pueblos'),
+            ('dato', f'Los otros {va["n_vox_gana"] - 2} municipios donde ganó Vox tienen menos de 5.000 electores; el mayor es {va["siguiente_vox_gana"][0]} (Toledo), con {N(va["siguiente_vox_gana"][1])}. '
+                     f'Guadalajara es la provincia con más ({va["n_vox_gana_prov"]["Guadalajara"]}), seguida de Teruel ({va["n_vox_gana_prov"]["Teruel"]}) y Zaragoza ({va["n_vox_gana_prov"]["Zaragoza"]}). '
+                     f'En Andalucía, Vox ganó en {va["n_vox_and"]} de los {va["n_and"]} municipios; {va["n_vox_gana_prov"]["Almería"]} están en Almería.'),
+            ('dato', f'De los {N(va["n_5000"])} municipios de más de 5.000 electores, Vícar es el que dio a Vox el porcentaje más alto. Le siguen {va["vox_top_5000"][1][0]} ({P(va["vox_top_5000"][1][1])}) y {va["vox_top_5000"][2][0]} ({P(va["vox_top_5000"][2][1])}), '
+                     f'también en Almería, donde ganó el PP. Almonte es el {va["vox_rank_5000"]["almonte"]}.º.'),
+            ('sub', 'Dos provincias del PP'),
+            ('dato', f'En la provincia de Almería ganó el PP, con el {P(va["almeria"]["PP"])}; el PSOE sacó el {P(va["almeria"]["PSOE"])} y Vox, el {P(va["almeria"]["VOX"])}. '
+                     f'En la de Huelva, el PP sacó el {P(va["huelva"]["PP"])}, el PSOE el {P(va["huelva"]["PSOE"])} y Vox el {P(va["huelva"]["VOX"])}: Almonte es el único municipio de Huelva donde ganó Vox.'),
+            ('dato', f'En los dos municipios Vox subió desde 2023: {num(vi["VOX"] - vi["k23"]["VOX"])} puntos en Vícar y {num(al["VOX"] - al["k23"]["VOX"])} en Almonte.'),
+        ],
+        no_sabemos=['Por qué Vox gana en estos dos municipios y no en otros de su tamaño y su provincia. Esta pieza no comprueba ninguna explicación.',
+                    'Si el voto exterior cambia el resultado: en los dos municipios la diferencia es pequeña, y el voto de los residentes en el extranjero se suma en el escrutinio general.'],
+        tabla=dict(caption='Municipios de más de 1.000 electores donde Vox fue la lista más votada el 29N (%)',
+                   cabecera=['Municipio', 'Provincia', 'Electores', 'Vox', 'PP', 'PSOE', 'Ganó en 2023'],
+                   filas=[[x['municipio'], x['provincia'], N(x['electores']), num(x['VOX']), num(x['PP']), num(x['PSOE']), NB.get(x['gana_23'], x['gana_23'])] for x in va['vox_gana_1000_lista']]),
+        grafico=(barras_agrupadas([(f'{n} {a}', {k: d[k] for k in ('PP', 'PSOE', 'VOX')}) for n, x in (('Vícar', vi), ('Almonte', al)) for a, d in (('2023', x['k23']), ('29N', x))],
+                                  [(k, COL[k]) for k in ('PP', 'PSOE', 'VOX')], 'Voto a PP, PSOE y Vox en Vícar y Almonte, 2023 y 29N', ymax=40),
+                 'Porcentaje de PP, PSOE y Vox en Vícar y en Almonte en las generales de 2023 y del 29N, sobre voto válido.'),
+        mapa=mapa(dict(modo='ganador', solo=['04', '11', '14', '18', '21', '23', '29', '41'], geo='geo-andalucia.json', marca=Z['mapas']['vicar_almonte']['marca'],
+                       extra=Z['mapas']['vicar_almonte']['extra'], etiqueta='Ganador en cada municipio de Andalucía'),
+                  'Quién ganó en cada municipio de Andalucía el 29N',
+                  f'Color del partido más votado en cada municipio; en gris, empate. Con borde, Vícar y Almonte. Vox ganó en {va["n_vox_and"]} municipios andaluces.'),
+        compara='Los municipios donde Vox fue la lista más votada el 29 de noviembre de 2026, por número de electores; el voto de Vícar y Almonte en 2023 y 2026.',
+        limites='29N: escrutinio provisional, sin el voto exterior. Un municipio cuenta como ganado por Vox si fue la candidatura con más votos; los empates no cuentan.',
+        csv='vicar-almonte.csv', fuentes=['escrutinio29n', 'interior', 'ine_contornos'], lugares=['Vícar', 'Almonte'],
+        faq=[('¿En qué municipios grandes ganó Vox el 29N?', f'En dos de más de 5.000 electores: Vícar (Almería), con el {P(vi["VOX"])}, y Almonte (Huelva), con el {P(al["VOX"])}. En total fue la lista más votada en {va["n_vox_gana"]} municipios.')],
+    ))
+
+    # ------------------------------------------------------------------ contra su provincia: Gáldar (3-12-2026)
+    g = Z['galdar']
+    ga, gu, g23, pv = g['galdar'], g['guia'], g['galdar_23'], g['provincia']
+    assert g['cc_gana_canarias'][2:] == ['Breña Alta', 'Fuencaliente de la Palma'] and len(g['cc_gana_canarias']) == 4   # las dos, en La Palma
+    out.append(dict(
+        slug='galdar', serie='contra-su-provincia', fecha_datos=FECHA, revisado='2026-12-03', actualizado='2026-12-03',
+        titulo=f'Gáldar dio el {P(ga["CC"])} a la lista que encabezaba su alcalde, el doble que al PSOE, que ganó la provincia de Las Palmas',
+        pregunta='¿Qué pasa en un municipio cuando su alcalde se presenta al Congreso?',
+        resumen=(f'El 29N, la candidatura de Primero Canarias y Coalición Canaria, encabezada por el alcalde de Gáldar, Teodoro Sosa, sacó en Gáldar (Gran Canaria) el {P(ga["CC"])} de los votos, {N(ga["votos"]["CC"])}. '
+                 f'El PSOE, segundo, el {P(ga["PSOE"])}. En la provincia de Las Palmas ganó el PSOE, con el {P(pv["PSOE"])}, y la lista de Sosa se quedó en el {P(pv["CC"])}, con un escaño. '
+                 f'Gáldar es el municipio de Canarias donde esa candidatura sacó el porcentaje más alto. En 2023 había ganado allí Nueva Canarias, el partido del que salió Sosa, con el {P(g23["NC"])}.'),
+        estado='Dato',
+        cuerpo=[
+            ('sub', 'El alcalde, cabeza de lista'),
+            ('dato', f'Teodoro Sosa, alcalde de Gáldar, encabezó la lista conjunta de Coalición Canaria y Primero Canarias al Congreso por Las Palmas (Telde Actualidad, Atlántico Hoy). '
+                     f'Primero Canarias es, según Telde Actualidad, una «formación surgida en 2025 a raíz de la escisión del sector crítico y municipalista de Nueva Canarias-Bloque Canarista (NC-BC)».'),
+            ('dato', f'La candidatura sacó {N(g["cc_votos_prov"])} votos en la provincia, el {P(pv["CC"])}, y un escaño en el escrutinio provisional. Nueva Canarias se presentó en una lista con Podemos, IU y Sumar, la del Frente Amplio en Las Palmas, que sacó el {P(pv["FA"])}.'),
+            ('sub', 'El doble que el segundo'),
+            ('dato', f'Gáldar tiene {N(ga["electores"])} electores. El 29N votaron así: Primero Canarias-CC {N(ga["votos"]["CC"])} votos ({P(ga["CC"])}), PSOE {N(ga["votos"]["PSOE"])} ({P(ga["PSOE"])}), '
+                     f'PP {N(ga["votos"]["PP"])} ({P(ga["PP"])}) y Vox {N(ga["votos"]["VOX"])} ({P(ga["VOX"])}). La lista de Nueva Canarias, Podemos, IU y Sumar sacó {N(ga["votos"]["FA"])} ({P(ga["FA"])}).'),
+            ('dato', f'En 2023, Nueva Canarias ganó en Gáldar con {N(g["galdar_23_votos"]["NC"])} votos ({P(g23["NC"])}), y Coalición Canaria sacó {N(g["galdar_23_votos"]["CC"])} ({P(g23["CC"])}). '
+                     f'Canarias7 resumió el resultado del 29N así: «el municipio galdense sigue siendo fiel a quien ha sido su alcalde durante 19 años».'),
+            ('sub', 'Contra el voto de la provincia'),
+            ('dato', f'En la provincia de Las Palmas, el PSOE sacó el {P(pv["PSOE"])}, el PP el {P(pv["PP"])} y Vox el {P(pv["VOX"])}. En Gáldar, el PSOE se quedó {num(pv["PSOE"] - ga["PSOE"])} puntos por debajo y el PP, {num(pv["PP"] - ga["PP"])}.'),
+            ('dato', f'De los {len(g["gran_canaria"])} municipios de Gran Canaria, la candidatura de Sosa ganó en {g["n_gc_cc"]}: Gáldar y Santa María de Guía, donde sacó el {P(gu["CC"])} (Nueva Canarias había ganado allí en 2023 con el {P(g["guia_23"]["NC"])}). '
+                     f'En la provincia de Santa Cruz de Tenerife, la lista de CC y Primero Canarias, que era otra, ganó en {g["cc_gana_canarias"][2]} y {g["cc_gana_canarias"][3]}, en La Palma.'),
+        ],
+        no_sabemos=['Cuánto del voto de Gáldar es para su alcalde y cuánto para la candidatura: con los datos de una sola elección no se puede separar.'],
+        tabla=dict(caption='Voto en los municipios de Gran Canaria el 29N (%)',
+                   cabecera=['Municipio', 'Electores', 'Gana', 'Primero Canarias-CC', 'PSOE', 'PP', 'Vox'],
+                   filas=[[x['municipio'], N(x['electores']), {'CC': 'Primero Canarias-CC'}.get(x['ganador'], NB.get(x['ganador'], x['ganador'])), num(x['CC']), num(x['PSOE']), num(x['PP']), num(x['VOX'])]
+                          for x in sorted(g['gran_canaria'], key=lambda x: -x['CC'])]),
+        grafico=(barras_agrupadas([(n, {'1.º Canarias-CC': d['CC'], 'PSOE': d['PSOE'], 'PP': d['PP'], 'Vox': d['VOX']}) for n, d in (('Gáldar', ga), ('Provincia de Las Palmas', pv))],
+                                  [('1.º Canarias-CC', '#e6c200'), ('PSOE', 'var(--psoe)'), ('PP', 'var(--pp)'), ('Vox', 'var(--vox)')], 'Voto en Gáldar y en la provincia de Las Palmas el 29N', ymax=45),
+                 'Porcentaje de Primero Canarias-CC (amarillo), PSOE, PP y Vox en Gáldar y en la provincia de Las Palmas el 29N, sobre voto válido.'),
+        mapa=mapa(dict(modo='ganador', solo=['35'], geo='geo-gran-canaria.json', marca=Z['mapas']['galdar']['marca'], extra=Z['mapas']['galdar']['extra'], etiqueta='Ganador en cada municipio de Gran Canaria'),
+                  'Quién ganó en cada municipio de Gran Canaria el 29N',
+                  'Color del partido más votado en cada municipio; en amarillo, Primero Canarias-CC. Con borde, Gáldar y Santa María de Guía.'),
+        compara='El voto de Gáldar y de los municipios de Gran Canaria el 29 de noviembre de 2026, frente al de la provincia de Las Palmas, y el de Gáldar en 2023.',
+        limites='29N: escrutinio provisional, sin el voto exterior. Porcentajes sobre voto válido; los que publica la prensa pueden diferir unas décimas si usan otra base.',
+        csv='galdar.csv', fuentes=['escrutinio29n', 'interior', 'telde_sosa', 'atlantico_sosa', 'canarias7_galdar'], lugares=['Gáldar', 'Santa María de Guía de Gran Canaria'],
+        faq=[('¿Quién ganó en Gáldar el 29N?', f'Primero Canarias-Coalición Canaria, la lista encabezada por el alcalde, Teodoro Sosa, con el {P(ga["CC"])}. El PSOE fue segundo, con el {P(ga["PSOE"])}.')],
+    ))
+
+    # ------------------------------------------------------------------ fronteras: Irun y Hondarribia (3-12-2026)
+    i = Z['irun']
+    ir, ho, gp = i['irun'], i['hondarribia'], i['gipuzkoa']
+    vi_ = i['vecinos']
+    assert i['rank_5000']['PP'] == 2 and all(v['dis'] > 30 for v in vi_[1:]) and vi_[2]['municipio'] == 'Oiartzun' and vi_[2]['dis'] == max(v['dis'] for v in vi_)
+    assert all(v['ganador'] == 'BILDU' for v in vi_)
+    out.append(dict(
+        slug='irun-hondarribia', serie='fronteras', fecha_datos=FECHA, revisado='2026-12-03', actualizado='2026-12-03',
+        titulo=f'Irun vota al PSOE y Hondarribia, a EH Bildu: Irun se aparta más de 23 puntos del voto de todos sus vecinos',
+        pregunta='¿Cómo puede una ciudad votar tan distinto de los municipios que la rodean?',
+        resumen=(f'El 29N, el PSOE ganó en Irun con el {P(ir["PSOE"])}; EH Bildu fue segundo, con el {P(ir["BILDU"])}. En Hondarribia, con la que linda, ganó EH Bildu con el {P(ho["BILDU"])}, por delante del PNV ({P(ho["PNV"])}) y del PSOE ({P(ho["PSOE"])}). '
+                 f'EH Bildu ganó en {i["gip_gana"]["BILDU"]} de los {i["n_gip"]} municipios de Gipuzkoa; Irun es el mayor de los {i["gip_gana"]["PSOE"]} donde ganó el PSOE. '
+                 f'Se aparta {num(i["dis_hon"])} puntos del voto de Hondarribia, el vecino que más se le parece, y más de 30 del de los otros cuatro.'),
+        estado='Dato',
+        cuerpo=[
+            ('sub', 'Una ciudad del PSOE en una provincia de EH Bildu'),
+            ('dato', f'En Gipuzkoa, EH Bildu sacó el {P(gp["BILDU"])}, el PSOE el {P(gp["PSOE"])}, el PNV el {P(gp["PNV"])} y el PP el {P(gp["PP"])}. '
+                     f'EH Bildu fue la lista más votada en {i["gip_gana"]["BILDU"]} de los {i["n_gip"]} municipios; el PSOE, en {yl(i["gip_psoe"])}.'),
+            ('dato', f'Irun tiene {N(ir["electores"])} electores. El 29N votaron así: PSOE {N(ir["votos"]["PSOE"])} votos ({P(ir["PSOE"])}), EH Bildu {N(ir["votos"]["BILDU"])} ({P(ir["BILDU"])}), '
+                     f'PP {N(ir["votos"]["PP"])} ({P(ir["PP"])}), PNV {N(ir["votos"]["PNV"])} ({P(ir["PNV"])}) y Vox {N(ir["votos"]["VOX"])} ({P(ir["VOX"])}).'),
+            ('dato', f'De los {i["n_gip_5000"]} municipios de Gipuzkoa con más de 5.000 electores, Irun es el que menos vota a EH Bildu y el que más vota a Vox, y el segundo que más vota al PP, después de San Sebastián.'),
+            ('sub', 'Hondarribia, en la misma bahía'),
+            ('dato', f'Hondarribia tiene {N(ho["electores"])} electores. Votó así: EH Bildu {P(ho["BILDU"])}, PNV {P(ho["PNV"])}, PSOE {P(ho["PSOE"])}, PP {P(ho["PP"])} y Vox {P(ho["VOX"])}. '
+                     f'En 2023 había ganado el PNV, con el {P(ho["k23"]["PNV"])}; en Irun ganó entonces el PSOE, con el {P(ir["k23"]["PSOE"])}.'),
+            ('dato', f'Para medir cuánto se parecen dos votos, esta pieza suma las diferencias de todas las candidaturas y divide entre dos: es el porcentaje de votantes que tendría que cambiar de papeleta para que los dos municipios votaran igual. '
+                     f'Entre Irun y Hondarribia sale {num(i["dis_hon"])} puntos el 29N; en 2023, {num(i["dis_hon_23"])}.'),
+            ('sub', 'Distinta de todos sus vecinos'),
+            ('dato', f'Irun linda en España con Hondarribia, Lezo y Oiartzun, en Gipuzkoa, y con Bera y Lesaka, en Navarra; al otro lado del Bidasoa, con municipios de Francia. '
+                     f'EH Bildu ganó en los cinco. Irun se aparta de cada uno: ' + ', '.join(f'{v["municipio"]}, {num(v["dis"])} puntos' for v in vi_) + '.'),
+            ('dato', f'En Oiartzun, el vecino más distinto, EH Bildu sacó el {P(vi_[2]["BILDU"])} y el PSOE, el {P(vi_[2]["PSOE"])}.'),
+        ],
+        no_sabemos=['Por qué Irun vota tan distinto de sus vecinos. Esta pieza no tiene datos que conecten su voto con su población, su historia o su condición de ciudad fronteriza.'],
+        tabla=dict(caption='Voto en Irun y en los municipios españoles con los que linda el 29N (%) y distancia con Irun (puntos)',
+                   cabecera=['Municipio', 'Provincia', 'Electores', 'Gana', 'PSOE', 'EH Bildu', 'PNV', 'PP', 'Vox', 'Distancia'],
+                   filas=[['Irun', 'Gipuzkoa', N(ir['electores']), 'PSOE', num(ir['PSOE']), num(ir['BILDU']), num(ir['PNV']), num(ir['PP']), num(ir['VOX']), '0']] +
+                         [[v['municipio'], v['provincia'], N(v['electores']), {'BILDU': 'EH Bildu'}.get(v['ganador'], v['ganador']), num(v['PSOE']), num(v['BILDU']), num(v['PNV']), num(v['PP']), num(v['VOX']), num(v['dis'])] for v in vi_]),
+        grafico=(barras_agrupadas([(n, {'PSOE': d['PSOE'], 'EH Bildu': d['BILDU'], 'PNV': d['PNV'], 'PP': d['PP']}) for n, d in (('Irun', ir), ('Hondarribia', ho), ('Gipuzkoa', gp))],
+                                  [('PSOE', 'var(--psoe)'), ('EH Bildu', 'var(--bildu)'), ('PNV', 'var(--pnv)'), ('PP', 'var(--pp)')], 'Voto en Irun, Hondarribia y Gipuzkoa el 29N', ymax=40),
+                 'Porcentaje de PSOE, EH Bildu, PNV y PP en Irun, en Hondarribia y en el conjunto de Gipuzkoa el 29N, sobre voto válido.'),
+        mapa=mapa(dict(modo='ganador', solo=['20', '31'], geo='geo-gipuzkoa.json', marca=Z['mapas']['irun']['marca'], extra=Z['mapas']['irun']['extra'], etiqueta='Ganador en cada municipio de Gipuzkoa'),
+                  'Quién ganó en cada municipio de Gipuzkoa el 29N',
+                  'Color del partido más votado en cada municipio de Gipuzkoa y en Bera y Lesaka (Navarra). Con borde, Irun y Hondarribia.'),
+        compara='El voto de Irun, de los cinco municipios españoles con los que linda y del conjunto de Gipuzkoa el 29 de noviembre de 2026; el de Irun y Hondarribia en 2023.',
+        limites='29N: escrutinio provisional, sin el voto exterior. Vecinos: municipios que comparten límite con Irun en el mapa del INE. En Navarra no hay lista del PNV (se presenta Geroa Bai), lo que aumenta algo la distancia de Irun con Bera y Lesaka.',
+        csv='irun-hondarribia.csv', fuentes=['escrutinio29n', 'interior', 'ine_contornos'], lugares=['Irun', 'Hondarribia'],
+        faq=[('¿Quién ganó en Irun el 29N?', f'El PSOE, con el {P(ir["PSOE"])}, por delante de EH Bildu ({P(ir["BILDU"])}). En Hondarribia ganó EH Bildu, con el {P(ho["BILDU"])}.')],
+    ))
+
     return [terreno(p) for p in out]

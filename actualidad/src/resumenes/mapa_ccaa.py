@@ -150,12 +150,13 @@ def _c(v):
 
 def caminos(provs, W=640, lat=37.5, umbral=1.2):
     """Trazados SVG de los municipios de las provincias dadas (geometría del mapa, generales-2026/data/municipios.json),
-    simplificados: se salta un punto si está a menos de `umbral` píxeles del anterior."""
+    simplificados: se salta un punto si está a menos de `umbral` píxeles del anterior. provs admite también códigos de municipio
+    (cinco cifras), para una isla o unos pocos municipios de otra provincia."""
     g = json.load(open(RAIZ / 'generales-2026/data/municipios.json'))
     S, kx = g['S'], math.cos(math.radians(lat))
     AN = []
     for cod, partes in zip(g['cod'], g['poly']):
-        if cod[:2] not in provs:
+        if cod[:2] not in provs and cod not in provs:
             continue
         for f in partes:
             x, y, pts = f[0], f[1], [(f[0], f[1])]

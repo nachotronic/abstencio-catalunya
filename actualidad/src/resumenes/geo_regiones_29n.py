@@ -16,6 +16,10 @@ REGIONES = {
     'geo-cataluna.json': (['08', '17', '25', '43'], 41.7, .8),    # pieza de los municipios que aciertan en Cataluña
     'geo-caceres.json': (['10'], 39.7, .6),                       # Atlas: Cáceres
     'geo-cadiz-sevilla.json': (['11', '41'], 37.0, .6),           # Atlas: Trebujena y Jerez
+    'geo-andalucia.json': (['04', '11', '14', '18', '21', '23', '29', '41'], 37.4, 1.6),   # Atlas: Vícar y Almonte
+    'geo-gran-canaria.json': (['35001', '35002', '35005', '35006', '35008', '35009', '35011', '35012', '35013', '35016', '35019', '35020',
+                               '35021', '35022', '35023', '35025', '35026', '35027', '35031', '35032', '35033'], 28.0, .4),   # Atlas: Gáldar
+    'geo-gipuzkoa.json': (['20', '31250', '31153'], 43.1, .5),    # Atlas: Irun (Gipuzkoa, más Bera y Lesaka, en Navarra)
 }
 
 if __name__ == '__main__':

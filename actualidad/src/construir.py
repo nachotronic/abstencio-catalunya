@@ -6396,6 +6396,12 @@ FRANJAS = (('mapa', 'El mapa electoral de…', 'Comunidad a comunidad, municipio
 # tenemos que cambiar lo de el mapa electoral de... por las anomalias... Por ahora no muchas piezas»). Las 18 piezas
 # «El mapa electoral de…» siguen publicadas. Fichas del Atlas (url, imagen del mapa de la ficha, serie, titular) y piezas de Actualidad (slug).
 ANOMALIAS_PORTADA = [
+    ('atlas/excepciones/vicar-almonte/', 'img/portada/anomalias/vicar-almonte.jpg', 'Las excepciones', 'Vícar y Almonte, las dos plazas grandes de Vox',
+     'Mapa de Andalucía con el partido más votado en cada municipio el 29N; Vícar y Almonte destacados'),
+    ('atlas/contra-su-provincia/galdar/', 'img/portada/anomalias/galdar.jpg', 'Contra su provincia', 'Gáldar vota a la lista de su alcalde',
+     'Mapa del norte de Gran Canaria con Gáldar y Santa María de Guía, donde ganó Primero Canarias-CC'),
+    ('atlas/fronteras/irun-hondarribia/', 'img/portada/anomalias/irun-hondarribia.jpg', 'Fronteras que votan distinto', 'Irun, la ciudad del PSOE entre vecinos de EH Bildu',
+     'Mapa del este de Gipuzkoa con Irun, donde ganó el PSOE, y Hondarribia, donde ganó EH Bildu'),
     ('atlas/ohios/tias/', 'img/portada/anomalias/tias.jpg', 'Los Ohios', 'Tías, el municipio que vota como España',
      'Mapa de Lanzarote y Fuerteventura con Tías destacada'),
     ('atlas/contra-su-provincia/caceres/', 'img/portada/anomalias/caceres.jpg', 'Contra su provincia', 'Cáceres, la capital del PP en la provincia del PSOE',

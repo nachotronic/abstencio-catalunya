@@ -1,4 +1,4 @@
-Controles del Atlas: 377 de 377 superados
+Controles del Atlas: 398 de 398 superados
 
 OK   8.131 municipios en la base
 OK   D'Hondt con CERA reproduce los 350 escaños oficiales de 2023
@@ -343,6 +343,24 @@ OK   trebujena-jerez: CSV existe
 OK   trebujena-jerez: titular corto (60 caracteres como máximo)
 OK   trebujena-jerez: sin lenguaje causal en titular, resumen, datos y patrones
 OK   trebujena-jerez: cada lugar enlaza a un solo municipio del mapa de resultados
+OK   vicar-almonte: campos completos
+OK   vicar-almonte: serie existe
+OK   vicar-almonte: CSV existe
+OK   vicar-almonte: titular corto (60 caracteres como máximo)
+OK   vicar-almonte: sin lenguaje causal en titular, resumen, datos y patrones
+OK   vicar-almonte: cada lugar enlaza a un solo municipio del mapa de resultados
+OK   galdar: campos completos
+OK   galdar: serie existe
+OK   galdar: CSV existe
+OK   galdar: titular corto (60 caracteres como máximo)
+OK   galdar: sin lenguaje causal en titular, resumen, datos y patrones
+OK   galdar: cada lugar enlaza a un solo municipio del mapa de resultados
+OK   irun-hondarribia: campos completos
+OK   irun-hondarribia: serie existe
+OK   irun-hondarribia: CSV existe
+OK   irun-hondarribia: titular corto (60 caracteres como máximo)
+OK   irun-hondarribia: sin lenguaje causal en titular, resumen, datos y patrones
+OK   irun-hondarribia: cada lugar enlaza a un solo municipio del mapa de resultados
 OK   a-illa-vilanova.csv: 8 filas sin valores vacíos
 OK   alcoi.csv: 8 filas sin valores vacíos
 OK   arahal-marchena.csv: 9 filas sin valores vacíos
@@ -358,7 +376,9 @@ OK   cuenca-de-pamplona.csv: 9 filas sin valores vacíos
 OK   cuencas-mineras.csv: 20 filas sin valores vacíos
 OK   escanos-ajustados-2023.csv: 52 filas sin valores vacíos
 OK   europeas-2024.csv: 10 filas sin valores vacíos
+OK   galdar.csv: 21 filas sin valores vacíos
 OK   getxo-portugalete.csv: 6 filas sin valores vacíos
+OK   irun-hondarribia.csv: 6 filas sin valores vacíos
 OK   jodar.csv: 15 filas sin valores vacíos
 OK   lalin-vilanova.csv: 10 filas sin valores vacíos
 OK   los-palacios.csv: 8 filas sin valores vacíos
@@ -373,6 +393,7 @@ OK   puerto-real.csv: 15 filas sin valores vacíos
 OK   sant-cugat-badia.csv: 9 filas sin valores vacíos
 OK   tias-29n.csv: 10 filas sin valores vacíos
 OK   trebujena-jerez.csv: 6 filas sin valores vacíos
+OK   vicar-almonte.csv: 78 filas sin valores vacíos
 OK   vigo-galicia.csv: 7 filas sin valores vacíos
 OK   Cifra derivada: suma de habitantes de las ciudades del sur que gana el PSOE = 702.930
 OK   Cifra derivada: ventaja del PP sobre el PSOE en el voto CERA de Madrid = 8.595
