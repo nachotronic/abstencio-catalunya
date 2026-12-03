@@ -65,6 +65,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/rarezas-elecciones-generales-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>Matadepera, contra todos sus vecinos; 110 pueblos sin un voto a Vox; un barrio de Sevilla al revés que su ciudad: las rarezas del 29N</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/ceuta-melilla-participacion-mesa-a-mesa-29n/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
