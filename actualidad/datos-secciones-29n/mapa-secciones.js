@@ -2,7 +2,7 @@
 // botones para saltar a España y a las grandes ciudades; arrastrar para mover, rueda o botones +/− para acercar.
 // Uso: <figure class="mapa-sec" data-src="../datos-secciones-29n/mapa__PP.json"></figure> + <script src="mapa-secciones.js" defer>
 // JSON del mapa: {titulo, leyenda:[[etq,color]], paleta:[...], v:[índice de color por sección, -1 sin dato], vistas:[[nombre, mun|null]], nota,
-//                 geo:'geo_secciones.json', pop:'pop_secciones.json'} (geo y pop, relativos al JSON y compartidos por todos los mapas)
+//                 geo:'geo_secciones.json', pop:'pop_secciones.json'[, dato:{pre, etq:[…], v:[[…]|null]}]} (geo y pop, relativos al JSON y compartidos por todos los mapas)
 (() => {
   const css = `
   .mapa-sec{margin:1.8rem 0;font-family:var(--ui,var(--sans,system-ui,sans-serif));color:var(--fg,var(--ink,#1a1a1a))}
@@ -138,7 +138,9 @@
           const pieF = nc === 1 ? `Sin comparación con el ${an}: la sección cambió de límites o su censo varió más de un 15 %.`
             : nc === 2 ? `Sin comparación con el ${an}: el acta de esta sección en una de las dos elecciones parece tener un error de anotación.`
             : paso > 3 ? `Diferencia con el ${an}, en puntos de % y en votos. En blanco, las candidaturas que no se presentaron así en el ${an}.` : `Dif.: puntos de diferencia con el ${an}`;
-          ficha.innerHTML = `<b>${n}</b><span class="g">${nf(0).format(ce)} electores · participación ${nf(1).format(vo / ce * 100)} %</span>` +
+          // "dato": {etq:['industria',…], v:[[n,…] por sección (enteros, %) o null], pre:'Ocupados en'} añade una línea a la ficha (opcional)
+          const dt = M.dato && M.dato.v[i], lin = dt ? `<span class="g" style="display:block">${M.dato.pre || ''} ${M.dato.etq.map((e, k) => `${e}: ${nf(0).format(dt[k])} %`).join(' · ')}</span>` : '';
+          ficha.innerHTML = `<b>${n}</b><span class="g">${nf(0).format(ce)} electores · participación ${nf(1).format(vo / ce * 100)} %</span>` + lin +
             `<table><tr class="g"><td></td><td>Votos</td><td>%</td>${cabDif}</tr>${filas.join('')}</table><span class="g m-pie">${pieF}</span>`;
         }
       }

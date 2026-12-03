@@ -1,0 +1,298 @@
+{
+ "pieza": "vox-empleo-secciones-29n",
+ "cifras": [
+  {
+   "texto": "renta y estudios, Vox creció 0,8 puntos",
+   "cifra": "0,8",
+   "calculo": "abs(RES['ig_industria'])*100"
+  },
+  {
+   "texto": "vecinos trabajan en la industria y 0,6 más donde",
+   "cifra": "0,6",
+   "calculo": "abs(RES['ig_construccion'])*100"
+  },
+  {
+   "texto": "cruzado las dos cosas en las 31.197 secciones",
+   "cifra": "31.197",
+   "calculo": "RES['n_secc']"
+  },
+  {
+   "texto": "en la construcción, Vox ganó 1,8 puntos",
+   "cifra": "1,8",
+   "calculo": "abs(RES['q_c1'])*100"
+  },
+  {
+   "texto": "puntos; en el 20 % con más, 4,4 puntos",
+   "cifra": "4,4",
+   "calculo": "abs(RES['q_c5'])*100"
+  },
+  {
+   "texto": "el paro pasa algo parecido: 2,1 puntos",
+   "cifra": "2,1",
+   "calculo": "abs(RES['q_p1'])*100"
+  },
+  {
+   "texto": "2,1 puntos donde menos hay y 4,6 puntos",
+   "cifra": "4,6",
+   "calculo": "abs(RES['q_p5'])*100"
+  },
+  {
+   "texto": "(peones, limpieza, reparto), 2,0 y 4,1",
+   "cifra": "2,0",
+   "calculo": "abs(RES['q_e1'])*100"
+  },
+  {
+   "texto": "(peones, limpieza, reparto), 2,0 y 4,1 puntos",
+   "cifra": "4,1",
+   "calculo": "abs(RES['q_e5'])*100"
+  },
+  {
+   "texto": "dibuja una escalera más corta: de 2,7 a 3,8",
+   "cifra": "2,7",
+   "calculo": "abs(RES['q_i1'])*100"
+  },
+  {
+   "texto": "escalera más corta: de 2,7 a 3,8 puntos",
+   "cifra": "3,8",
+   "calculo": "abs(RES['q_i5'])*100"
+  },
+  {
+   "texto": "secciones comparables, Vox subió 3,3 puntos",
+   "cifra": "3,3",
+   "calculo": "abs(RES['sube_es'])*100"
+  },
+  {
+   "texto": "prácticamente lo mismo donde había más (0,03 y 0,04",
+   "cifra": "0,03",
+   "calculo": "abs(RES['ig_paro_abs'])*100"
+  },
+  {
+   "texto": "mismo donde había más (0,03 y 0,04 puntos",
+   "cifra": "0,04",
+   "calculo": "abs(RES['ig_ele_abs'])*100"
+  },
+  {
+   "texto": "ocupados en la industria, Vox ganó 0,8 puntos",
+   "cifra": "0,8",
+   "calculo": "abs(RES['ig_industria'])*100"
+  },
+  {
+   "texto": "en los de más construcción, 0,6 más. Son",
+   "cifra": "0,6",
+   "calculo": "abs(RES['ig_construccion'])*100"
+  },
+  {
+   "texto": "frente a una subida media de 3,3 puntos",
+   "cifra": "3,3",
+   "calculo": "abs(RES['sube_es'])*100"
+  },
+  {
+   "texto": "al 10 % con más va con entre 0,4 y 1,4",
+   "cifra": "0,4",
+   "calculo": "abs(RES['r_ind0'])*100"
+  },
+  {
+   "texto": "% con más va con entre 0,4 y 1,4 puntos",
+   "cifra": "1,4",
+   "calculo": "abs(RES['r_ind1'])*100"
+  },
+  {
+   "texto": "Vox; en la construcción, entre 0,3 y 0,6",
+   "cifra": "0,3",
+   "calculo": "abs(RES['r_con0'])*100"
+  },
+  {
+   "texto": "la construcción, entre 0,3 y 0,6 puntos",
+   "cifra": "0,6",
+   "calculo": "abs(RES['ig_construccion'])*100"
+  },
+  {
+   "texto": "que cualquier oficio: entre 1,2 y 2,4",
+   "cifra": "1,2",
+   "calculo": "abs(RES['r_est1'])*100"
+  },
+  {
+   "texto": "cualquier oficio: entre 1,2 y 2,4 puntos",
+   "cifra": "2,4",
+   "calculo": "abs(RES['r_est0'])*100"
+  },
+  {
+   "texto": "trabajan en la industria perdió 1,1 puntos",
+   "cifra": "1,1",
+   "calculo": "abs(RES['ig_est'])*100"
+  },
+  {
+   "texto": "elementales aguantó algo mejor: 0,5 puntos",
+   "cifra": "0,5",
+   "calculo": "abs(RES['ig_ele_psoe'])*100"
+  },
+  {
+   "texto": "con más ocupados en el campo: 2,3 puntos",
+   "cifra": "2,3",
+   "calculo": "abs(RES['q_a1'])*100"
+  },
+  {
+   "texto": "el 20 % del censo con menos y 4,5 puntos",
+   "cifra": "4,5",
+   "calculo": "abs(RES['q_a5'])*100"
+  },
+  {
+   "texto": "estudios la diferencia se queda en 0,2 puntos",
+   "cifra": "0,2",
+   "calculo": "abs(RES['ig_agri'])*100"
+  },
+  {
+   "texto": "del censo con menos, Vox subió 3,6 puntos",
+   "cifra": "3,6",
+   "calculo": "abs(RES['q_t1'])*100"
+  },
+  {
+   "texto": "puntos, y en el 20 % con más, 3,5 puntos",
+   "cifra": "3,5",
+   "calculo": "abs(RES['q_t5'])*100"
+  },
+  {
+   "texto": "grandes feudos de Vox: sacó el 32,4 % en sus",
+   "cifra": "32,4",
+   "calculo": "abs(RES['ej_vox'])*100"
+  },
+  {
+   "texto": "comparables con el 23J subió 4,3 puntos",
+   "cifra": "4,3",
+   "calculo": "abs(RES['ej_d'])*100"
+  },
+  {
+   "texto": "han nacido fuera de España: 1,5 puntos",
+   "cifra": "1,5",
+   "calculo": "abs(RES['ej_n3'])*100"
+  },
+  {
+   "texto": "tercio de secciones con más y 5,4 puntos",
+   "cifra": "5,4",
+   "calculo": "abs(RES['ej_n1'])*100"
+  },
+  {
+   "texto": "buena parte los mismos barrios: 3,2 puntos",
+   "cifra": "3,2",
+   "calculo": "abs(RES['ej_a3'])*100"
+  },
+  {
+   "texto": "en el tercio más agrícola y 5,7 puntos",
+   "cifra": "5,7",
+   "calculo": "abs(RES['ej_a1'])*100"
+  },
+  {
+   "texto": "Vox tiene su voto más alto (34,5 %",
+   "cifra": "34,5",
+   "calculo": "abs(RES['ej_v3'])*100"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "14,5% al 22,3%",
+   "fuente": "https://danielvguisado.substack.com/p/se-esta-volviendo-obrero-el-voto"
+  },
+  {
+   "texto": "20,5% al 27,5%",
+   "fuente": "https://danielvguisado.substack.com/p/se-esta-volviendo-obrero-el-voto"
+  },
+  {
+   "texto": "8,7% al 11,7%",
+   "fuente": "https://danielvguisado.substack.com/p/se-esta-volviendo-obrero-el-voto"
+  },
+  {
+   "texto": "1,71 veces",
+   "fuente": "https://danielvguisado.substack.com/p/se-esta-volviendo-obrero-el-voto"
+  },
+  {
+   "texto": "el RN 1,72",
+   "fuente": "https://danielvguisado.substack.com/p/se-esta-volviendo-obrero-el-voto"
+  },
+  {
+   "texto": "36 puntos en el RN y de 12 en Vox",
+   "fuente": "https://danielvguisado.substack.com/p/se-esta-volviendo-obrero-el-voto"
+  },
+  {
+   "texto": "57% de suffrages",
+   "fuente": "https://www.ipsos.com/fr-fr/legislatives-2024/node/1025896"
+  },
+  {
+   "texto": "12 points",
+   "fuente": "https://www.ipsos.com/fr-fr/legislatives-2024/node/1025896"
+  },
+  {
+   "texto": "44% chez les employés (+19 points)",
+   "fuente": "https://www.ipsos.com/fr-fr/legislatives-2024/node/1025896"
+  },
+  {
+   "texto": "(10.286 entrevistas)",
+   "fuente": "https://www.ipsos.com/fr-fr/legislatives-2024/node/1025896"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "3 de diciembre",
+   "motivo": "fecha del artículo citado"
+  },
+  {
+   "texto": "legislativas de 2024",
+   "motivo": "año"
+  },
+  {
+   "texto": "en 2022",
+   "motivo": "año"
+  },
+  {
+   "texto": "(octubre de 2023)",
+   "motivo": "fecha de la cita"
+  },
+  {
+   "texto": "1 de enero de 2024",
+   "motivo": "fecha del dato"
+  },
+  {
+   "texto": "tres grupos de renta y tres de estudios",
+   "motivo": "definición del grupo"
+  },
+  {
+   "texto": "el 10 % de secciones con menos industria al 10 % con más",
+   "motivo": "definición del grupo"
+  },
+  {
+   "texto": "dos siglos",
+   "motivo": "descripción del estudio citado"
+  },
+  {
+   "texto": "(Almería)",
+   "motivo": "provincia"
+  },
+  {
+   "texto": "139 electores",
+   "motivo": "escrutinio pendiente"
+  },
+  {
+   "texto": "29 secciones",
+   "motivo": "secciones apartadas"
+  },
+  {
+   "texto": "más del 10 %",
+   "motivo": "umbral"
+  },
+  {
+   "texto": "en 2023",
+   "motivo": "año"
+  },
+  {
+   "texto": "en cinco grupos con el mismo censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % del censo",
+   "motivo": "definición del grupo o del umbral"
+  },
+  {
+   "texto": "el 20 % con más",
+   "motivo": "definición del grupo o del umbral"
+  }
+ ]
+}
