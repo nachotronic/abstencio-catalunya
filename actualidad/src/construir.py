@@ -6216,7 +6216,8 @@ PIEZAS += [dict(
 ANTETITULOS['vox-gobierna-ayuntamientos-29n'] = 'Vox, donde gobierna'
 # Piezas de análisis del 3-12-2026 (Nacho, 2-12 20:31: «Dame piezas de análisis parecidas para mañana»; 20:51: «1 y 2»)
 PIEZAS += [dict(
-    slug='vox-vuelve-2019-comunidades-29n', fecha='2026-12-02',
+    slug='vox-vuelve-2019-comunidades-29n', fecha='2026-12-02', actualizado='2026-12-03 10:15',
+    correcciones='3-12-2026: se aclara que el 19,0 % es el de las cuatro comunidades con gobierno PP-Vox sumadas. Por separado, ninguna repite exactamente su resultado de 2019: va de 0,5 puntos por debajo en Andalucía a 1,6 por encima en Aragón. Se añade la comparación comunidad a comunidad de la subida desde 2023, contando cada comunidad por igual. Las conclusiones no cambian.',
     titulo='Vox vuelve a su 19,0 % de 2019 donde gobierna con el PP: el 29N crece donde era débil, no donde gobierna',
     descripcion='En Andalucía, Aragón, Castilla y León y Extremadura pasa del 19,0 % de noviembre de 2019 al 14,8 % de 2023 y vuelve al 19,0 %. En el resto supera su 2019, pero porque partía de más abajo: en sus feudos, como Murcia y Madrid, no llega.',
     serie='29n', figura=0,
