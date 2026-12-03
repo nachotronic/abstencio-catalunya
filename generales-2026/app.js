@@ -561,6 +561,9 @@
       + `<td class="n" style="line-height:1.1">${y ? `${pct(r.a)}<br><span class="mut" style="font-size:11px">${pct(r.b)}</span>` : pct(r.b)}</td>`
       + (val ? `<td class="n" style="width:auto;padding-left:8px;vertical-align:top">${r.a != null ? votos(r.a * val) : '–'}</td>` : '') + '</tr>').join('') + '</table>';
   }
+  // ¿tuvo esa familia lista en la provincia el 23J? Si no (Adelante Andalucía, por ejemplo), la ficha da «—», no «+20,9»
+  const CON23 = {};
+  const con23 = (cod, p) => { const k = cod + p; if (!(k in CON23)) { const v = MUN['2023_07_' + cod]; CON23[k] = !!v && MUN.cod.some((c, j) => c.startsWith(p) && v[j] > 0); } return CON23[k]; };
   function ficha(d, i, isSec, yo) {
     const eAv = !yo && !isSec && ELEC.find(x => x.cod === st.y && x.avance);
     if (eAv) {   // un avance del 29N: participación a esa hora, la del 23J a la misma hora y, debajo, el resultado de 2023
@@ -603,11 +606,11 @@
     // Sumar tuvo lista en las 52 circunscripciones en 2023; donde el Frente Amplio no la tuvo el 29N, no sale su fila.
     const s29 = isSec && es29 && d[y + '_censo'] && d[y + '_censo'][i];
     const rc = s29 && d['2023_07_censo'] && d['2023_07_censo'][i] ? d['2023_07_censo'][i] / d[y + '_censo'][i] : null;
-    const cmp = es29 && !REPUBLICA(y) && (isSec ? rc != null && rc >= 1 / 1.15 && rc <= 1.15 : true), k23 = isSec ? 'sec/' + d.cod[i].slice(0, 2) + '_2023_07' : '';
+    const cmp = es29 && !REPUBLICA(y) && !(isSec && esc != null && esc < 1) && (isSec ? rc != null && rc >= 1 / 1.15 && rc <= 1.15 : true), k23 = isSec ? 'sec/' + d.cod[i].slice(0, 2) + '_2023_07' : '';
     if (cmp && isSec) pideVotos(k23);
     const V23 = cmp && isSec ? VOTOS[k23] : null, sg = x => (x > 0 ? '+' : x < 0 ? '−' : '±');
     const dif = r => {
-      if (!cmp || r.a || r.b || ['PODEMOS', 'SALF'].includes(r.f.cod) || (MUN.cod[mi].startsWith('31') && ['PP', 'UPN'].includes(r.f.cod))) return '—';
+      if (!cmp || r.a || r.b || !con23(r.f.cod, MUN.cod[mi].slice(0, 2)) || ['PODEMOS', 'SALF'].includes(r.f.cod) || (MUN.cod[mi].startsWith('31') && ['PP', 'UPN'].includes(r.f.cod))) return '—';
       const b = d['2023_07_' + r.f.cod], b0 = b ? b[i] || 0 : 0, dp = Math.round((r.v - b0) * 1000) / 10;
       const v23 = !V23 ? null : !V23[r.f.cod] ? 0 : d.c23 ? d.c23[i].reduce((t, k) => t == null || V23[r.f.cod][k] == null ? null : t + V23[r.f.cod][k], 0) : V23[r.f.cod][i], dv = val != null && v23 != null ? Math.round(r.v * val) - v23 : null;
       return `${sg(dp)}${Math.abs(dp).toFixed(1).replace('.', ',')}` + (dv != null ? `<small>${sg(dv)}${votos(Math.abs(dv))} v.</small>` : '');
@@ -620,7 +623,8 @@
       + `<div class="t-m">${isSec ? `Distrito ${d.cod[i].slice(5, 7)}, sección ${d.cod[i].slice(7)} · ` : ''}${esc != null ? `Escrutado: ${pctEsc(esc)} · ` : ''}${escH(e)}</div></div>`;
     if (g === EMPATE) h += '<p class="t-na">Empate: los dos primeros tuvieron los mismos votos.</p>';
     if (!rows.length) h += `<p class="t-na">Sin resultados para esta elección con estos límites${isSec ? ' de sección' : ''}.</p>`;
-    if (s29 && !cmp) h += `<p class="t-na">${rc == null ? 'Sección sin datos del 23J con estos límites' : 'El censo de esta sección cambió más de un 15 % desde el 23J'}: no se compara con 2023.</p>`;
+    if (isSec && esc != null && esc < 1) h += `<p class="t-na">Resultado parcial: Interior no ha dado el recuento de todas las mesas de la sección (escrutado el ${pctEsc(esc)} de su censo). No se compara con 2023.</p>`;
+    else if (s29 && !cmp) h += `<p class="t-na">${rc == null ? 'Sección sin datos del 23J con estos límites' : 'El censo de esta sección cambió más de un 15 % desde el 23J'}: no se compara con 2023.</p>`;
     if (rows.length) {
       const suma = rows.reduce((t, r) => t + r.v, 0), resto = REPUBLICA(y) ? 0 : Math.max(0, 1 - suma);
       h += '<div class="t-stack" aria-hidden="true">' + rows.map(r => `<i style="width:${(r.v * 100).toFixed(2)}%;background:${r.f.color}"></i>`).join('')
@@ -1309,6 +1313,10 @@
         const [ce, vot, bl, , ...v] = a, val = v.reduce((s, x) => s + x, 0) + bl;
         if (!ce || !val) continue;
         o.part[i] = vot / ce; (o.val || (o.val = new Array(n).fill(null)))[i] = val; (o.censo || (o.censo = new Array(n).fill(null)))[i] = ce;
+        // parte escrutada de la sección: censo de las mesas con resultado frente al de todas (el de los avances). Si a Interior le
+        // falta alguna mesa (p. ej. Sevilla 10-009 el 29N: una de 1.030 electores), el resultado es parcial y la ficha lo dice
+        const ca = D.av && D.av[c] ? Math.max(...D.av[c].filter(Boolean).map(x => x[0] || 0)) : 0;
+        (o.esc || (o.esc = new Array(n).fill(null)))[i] = ca > ce * 1.01 ? ce / ca : null;
         const f = new Array(FCOD.length).fill(0); v.forEach((x, k) => { if (fk[k] >= 0) f[fk[k]] += x; });
         FCOD.forEach((cc, k) => { o[cc][i] = f[k] / val; });
         let m = -1; v.forEach((x, k) => { if (m < 0 || x > v[m]) m = k; });
