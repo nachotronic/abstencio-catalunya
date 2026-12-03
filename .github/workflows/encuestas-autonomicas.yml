@@ -4,7 +4,11 @@
 name: Encuestas autonómicas 2027
 on:
   schedule:
+    # GitHub se salta ejecuciones programadas cuando va cargado (el 2 y el 3-12 no arrancó la de 7:40).
+    # Tres intentos al día: si no hay encuestas nuevas, no hace nada.
     - cron: '40 7 * * *'
+    - cron: '23 13 * * *'
+    - cron: '53 19 * * *'
   workflow_dispatch:
 permissions:
   contents: write
