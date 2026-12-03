@@ -217,8 +217,29 @@
   "foto": null
  },
  {
+  "archivo": "atlas-vicar-almonte.jpg",
+  "serie": "Las excepciones",
+  "titular": "Vícar y Almonte, las dos plazas grandes de Vox",
+  "subtitulo": "Vox fue el más votado en 78 municipios el 29N, y solo dos pasan de 5.000 electores: Vícar, por 152 votos, y Almonte, por 120",
+  "foto": null
+ },
+ {
+  "archivo": "atlas-galdar.jpg",
+  "serie": "Contra su provincia",
+  "titular": "Gáldar vota a la lista de su alcalde",
+  "subtitulo": "Gáldar dio el 41,2 % a la lista que encabezaba su alcalde, el doble que al PSOE, que ganó la provincia de Las Palmas",
+  "foto": null
+ },
+ {
+  "archivo": "atlas-irun-hondarribia.jpg",
+  "serie": "Fronteras que votan distinto",
+  "titular": "Irun, la ciudad del PSOE entre vecinos de EH Bildu",
+  "subtitulo": "Irun vota al PSOE y Hondarribia, a EH Bildu: Irun se aparta más de 23 puntos del voto de todos sus vecinos",
+  "foto": null
+ },
+ {
   "archivo": "atlas.jpg",
-  "serie": "31 piezas en 10 series",
+  "serie": "34 piezas en 10 series",
   "titular": "Atlas de las anomalías electorales",
   "subtitulo": "Los lugares de España que votan distinto de lo que cabría esperar: excepciones, fronteras, gemelos y escaños decididos por pocos votos.",
   "foto": "atlas/img/m/europeas-2024.jpg"

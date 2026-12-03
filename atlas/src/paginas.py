@@ -86,6 +86,12 @@ FUENTES = {
     'escrutinio29n': ('Ministerio del Interior, escrutinio provisional de las elecciones generales del 29 de noviembre de 2026 por municipio (servicio de datos para medios), sin el voto exterior',
                       'https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/'),
     'ine_contornos': ('INE, contornos de las secciones censales de 2023: límites de los municipios del mapa', 'https://www.ine.es/'),
+    'telde_sosa': ('Telde Actualidad, «Teodoro Sosa, rumbo al Congreso: "Tenemos una lealtad sola: Canarias"», 30 de noviembre de 2026',
+                   'https://teldeactualidad.com/art/186476/teodoro-sosa-rumbo-al-congreso-tenemos-una-lealtad-sola-canarias'),
+    'atlantico_sosa': ('Atlántico Hoy (Luna Moya Silva), «Teodoro Sosa (Primero Canarias-CC) celebra su salto al Congreso…», 29 de noviembre de 2026',
+                       'https://www.atlanticohoy.com/palmas/teodoro-sosa-primero-canarias-coalicion-canaria-reaccion-resultados-elecciones-29n_1570830_102.html'),
+    'canarias7_galdar': ('Canarias7 (Cristina González Oliva y Jesús Quesada), «Sosa gana en Gáldar y Guía…», 30 de noviembre de 2026',
+                         'https://www.canarias7.es/canarias/gran-canaria/sosa-gana-galdar-guia-pierde-upc-santa-20261130002050-nt.html'),
     'decreto29n': ('Real Decreto de disolución de las Cortes y convocatoria de elecciones para el 29 de noviembre de 2026 (BOE, 6 de octubre de 2026): escaños por provincia', None),
 }
 
