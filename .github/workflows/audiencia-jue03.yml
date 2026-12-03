@@ -1,0 +1,17 @@
+name: audiencia-jue03
+on:
+  push:
+    branches: [claude/project-thread-uzj2n2]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q google-auth requests
+      - run: python .github/audiencia/jue03.py
+        env: {CF: "${{ secrets.CLOUDFLARE_API_TOKEN }}"}
+      - run: python .github/audiencia/gsc03.py
+        if: always()
+        env: {GSC_CREDENTIALS: "${{ secrets.GSC_CREDENTIALS }}"}
