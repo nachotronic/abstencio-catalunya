@@ -16,8 +16,8 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_contra_pp']\"]"
     },
     {
-      "texto": "todas menos Ceuta y Melilla. 45 municipios grandes votan",
-      "cifra": "45",
+      "texto": "todas menos Ceuta y Melilla. 38 municipios grandes votan",
+      "cifra": "38",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_isla']\"]"
     },
     {
@@ -141,13 +141,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_fa_prov']\"]"
     },
     {
-      "texto": "los municipios de más de 5.000 electores, 45 eligieron",
+      "texto": "los municipios de más de 5.000 electores, 38 eligieron",
       "cifra": "5.000",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['min_censo_isla']\"]"
     },
     {
-      "texto": "de más de 5.000 electores, 45 eligieron un ganador",
-      "cifra": "45",
+      "texto": "de más de 5.000 electores, 38 eligieron un ganador",
+      "cifra": "38",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_isla']\"]"
     },
     {
@@ -181,18 +181,18 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"IS['Irun']['pg']\"]"
     },
     {
-      "texto": "de municipios de EH Bildu (29,7 puntos), un caso que",
-      "cifra": "29,7",
+      "texto": "de municipios de EH Bildu (28,5 puntos), un caso que",
+      "cifra": "28,5",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"IS['Irun']['dis']\"]"
     },
     {
-      "texto": "es el ganador solitario en 23 de estos municipios",
-      "cifra": "23",
+      "texto": "es el ganador solitario en 24 de estos municipios",
+      "cifra": "24",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_isla_psoe']\"]"
     },
     {
-      "texto": "estos municipios y el PP, en 13.",
-      "cifra": "13",
+      "texto": "estos municipios y el PP, en 8.",
+      "cifra": "8",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_isla_pp']\"]"
     },
     {
@@ -371,8 +371,8 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_contra_pp']\"]"
     },
     {
-      "texto": "45 municipios votan distinto",
-      "cifra": "45",
+      "texto": "38 municipios votan distinto",
+      "cifra": "38",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_isla']\"]"
     },
     {

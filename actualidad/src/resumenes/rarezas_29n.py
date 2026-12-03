@@ -5,7 +5,7 @@ No repite los récords (records_29n.py, records-secciones-29n): aquí van las pr
 los municipios que votan distinto de todos sus vecinos, los pueblos sin un voto a un gran partido, las secciones que votan al
 revés que su ciudad, las secciones con un trasvase limpio del PSOE a Vox y los pueblos donde votó todo el censo.
 Porcentajes sobre votos válidos (candidaturas y blancos), escrutinio provisional de Interior sin voto exterior.
-Vecinos: municipios que comparten algún vértice en la geometría del mapa (generales-2026/data/municipios.json).
+Vecinos: municipios que comparten un tramo de límite en las líneas límite municipales del IGN (vía es-atlas).
 Secciones: /mnt/project-files/cruces-29n/datos (voto por sección del Worker), sin las actas con errores evidentes (raras.csv).
 Trasvase limpio: /mnt/project-files/vox-casos-29n (hilo de La Razón), mismo criterio que allí.
 Uso, desde la raíz: python3 actualidad/src/resumenes/rarezas_29n.py
@@ -70,18 +70,9 @@ PP_MAS = CONTRA['PP'][:3]
 assert all(CAMB[k]['42'] > 0 and CAMB[k]['44'] > 0 for k in ('PP', 'PSOE'))   # «en las dos, el PP y el PSOE crecieron a la vez»
 
 # ---------------------------------------------------------------- 2. municipios distintos de todos sus vecinos
-g = json.load(open(RAIZ / 'generales-2026/data/municipios.json'))
-pts = collections.defaultdict(set)
-for cod, partes in zip(g['cod'], g['poly']):
-    for f in partes:
-        x, y = f[0], f[1]; pts[(x, y)].add(cod)
-        for k in range(2, len(f), 2):
-            x += f[k]; y += f[k + 1]; pts[(x, y)].add(cod)
-VEC = collections.defaultdict(set)
-for s in pts.values():
-    if len(s) > 1:
-        for a in s:
-            VEC[a] |= s - {a}
+# vecinos: municipios que comparten un tramo de límite en la topología del IGN (no vértices del mapa simplificado,
+# que pierde límites cortos como Irun-Bera)
+VEC = {k: set(v) for k, v in json.load(open(RAIZ / 'actualidad/src/resumenes/datos/vecinos_municipios_ign.json'))['vecinos'].items()}
 ISLA = []
 for c in M.index[M.censo >= 5000]:
     vs = [v for v in VEC.get(c, ()) if v in M.index]
@@ -94,7 +85,7 @@ for c in M.index[M.censo >= 5000]:
                          vg=sorted(collections.Counter(G26[v] for v in vs).items(), key=lambda kv: (-kv[1], kv[0])), pg=float(F26.at[c, G26[c]])))
 ISLA.sort(key=lambda d: -d['dis'])
 IS = {d['n']: d for d in ISLA}
-assert ISLA[0]['n'] == 'Matadepera' and ISLA[1]['n'] == 'Irun'
+assert ISLA[0]['n'] == 'Matadepera' and ISLA[1]['n'] == 'Irun' and ISLA[1]['vg'] == [('BILDU', 5)]   # Irun linda con Hondarribia, Lezo, Oiartzun, Lesaka y Bera
 ISLA_G = collections.Counter(d['g'] for d in ISLA)
 
 # ---------------------------------------------------------------- 3. pueblos sin un voto a un gran partido
@@ -279,7 +270,7 @@ preguntas = [
 ]
 enlaces = (f'{L("records-municipios-elecciones-generales-29n", "Los récords del 29N")} · {L("records-secciones-29n", "Récords por sección")} · '
            f'{L("cambios-ganador-municipios-elecciones-generales-29n", "Cambios de ganador")} · <a href="{BASE}atlas/">Atlas de las anomalías</a>')
-foot = 'Datos: Ministerio del Interior, escrutinio provisional del 29N y resultados de 2023, sin voto exterior. Cálculo: actualidad/src/resumenes/rarezas_29n.py.'
+foot = 'Datos: Ministerio del Interior, escrutinio provisional del 29N y resultados de 2023, sin voto exterior. Vecinos: líneas límite municipales del <a href="https://centrodedescargas.cnig.es/CentroDescargas/limites-municipales-provinciales-autonomicos">IGN</a>, vía <a href="https://github.com/martgnz/es-atlas">es-atlas</a>. Cálculo: actualidad/src/resumenes/rarezas_29n.py.'
 titulo = f'Matadepera, contra todos sus vecinos; {len(CERO["VOX"])} pueblos sin un voto a Vox; un barrio de {s0["mun"]} al revés que su ciudad: las rarezas del 29N'
 dek = (f'El PP bajó en España y subió en {len(CONTRA["PP"])} provincias; Vox subió en todas menos Ceuta y Melilla. '
        f'{len(ISLA)} municipios grandes votan distinto de todos sus vecinos, en {len(TODO)} pueblos votó el censo entero y en siete secciones los votos del PSOE parecen pasar a Vox.')
