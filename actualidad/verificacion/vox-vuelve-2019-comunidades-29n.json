@@ -31,7 +31,7 @@
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
   },
   {
-   "texto": "Extremadura, Vox sacó el 29N el 19,0 % de los votos válidos.",
+   "texto": "Extremadura, Vox sacó el 29N, sumadas, el 19,0 % de los votos válidos.",
    "cifra": "19,0",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
   },
@@ -41,7 +41,7 @@
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
   },
   {
-   "texto": "19,0 %, después de caer al 14,8 % en 2023. En España,",
+   "texto": "el 19,0 %, después de caer al 14,8 % en 2023. Por separado",
    "cifra": "14,8",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"14,8\"]"
   },
@@ -76,12 +76,12 @@
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"15,1\"]"
   },
   {
-   "texto": "Extremadura, según Infobae. En las cuatro, el 29N quedó en el",
+   "texto": "Extremadura, según Infobae. En las cuatro, sumadas, el 29N quedó en el",
    "cifra": "cuatro",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
   },
   {
-   "texto": "cuatro, el 29N quedó en el 19,0 %, frente al 19,0 %",
+   "texto": "sumadas, el 29N quedó en el 19,0 %, frente al 19,0 %",
    "cifra": "19,0",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
   },
@@ -281,7 +281,7 @@
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(ESP)\"]"
   },
   {
-   "texto": "PP, Vox vuelve justo a su 19,0 % de 2019Voto a Vox",
+   "texto": "PP, Vox vuelve a su 19,0 % de 2019Voto a Vox",
    "cifra": "19,0",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"19,0\"]"
   },
@@ -309,6 +309,116 @@
    "texto": "supera su 2019 en 5.474 de 8.077 municipiosDiferencia",
    "cifra": "8.077",
    "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(df)\"]"
+  },
+  {
+   "texto": "ninguna repite exactamente su 2019: Aragón lo supera en 1,6 puntos",
+   "cifra": "1,6",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"D19_GOB['aragon']\"]"
+  },
+  {
+   "texto": "Aragón lo supera en 1,6 puntos y Andalucía queda 0,5 por debajo",
+   "cifra": "0,5",
+   "calculo": "-json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"D19_GOB['andalucia']\"]"
+  },
+  {
+   "texto": "contando cada una por igual, las cuatro donde gobierna con el PP",
+   "cifra": "cuatro",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
+  },
+  {
+   "texto": "quedan en los puestos 4, 7, 9 y 10 de 17.",
+   "cifra": "4",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"PUESTO['andalucia']\"]"
+  },
+  {
+   "texto": "quedan en los puestos 4, 7, 9 y 10 de 17.",
+   "cifra": "7",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"PUESTO['aragon']\"]"
+  },
+  {
+   "texto": "quedan en los puestos 4, 7, 9 y 10 de 17.",
+   "cifra": "9",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"PUESTO['extremadura']\"]"
+  },
+  {
+   "texto": "quedan en los puestos 4, 7, 9 y 10 de 17.",
+   "cifra": "10",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"PUESTO['castilla-y-leon']\"]"
+  },
+  {
+   "texto": "quedan en los puestos 4, 7, 9 y 10 de 17.",
+   "cifra": "17",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"N_CC\"]"
+  },
+  {
+   "texto": "En ellas, Vox sube de media 3,8 puntos;",
+   "cifra": "3,8",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"MED23['gob']\"]"
+  },
+  {
+   "texto": "puntos; 3,8 en la Comunitat Valenciana y Murcia",
+   "cifra": "3,8",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"MED23['f24']\"]"
+  },
+  {
+   "texto": "que dejó en 2024, y 3,6 en las 11 donde no ha gobernado",
+   "cifra": "3,6",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"MED23['no']\"]"
+  },
+  {
+   "texto": "que dejó en 2024, y 3,6 en las 11 donde no ha gobernado",
+   "cifra": "11",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"N_NO\"]"
+  },
+  {
+   "texto": "Las tres mayores subidas, La Rioja (+7,9)",
+   "cifra": "tres",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(TOP23)\"]"
+  },
+  {
+   "texto": "Las tres mayores subidas, La Rioja (+7,9)",
+   "cifra": "7,9",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"7,9\"]"
+  },
+  {
+   "texto": "Asturias (+5,3) y Illes Balears",
+   "cifra": "5,3",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"5,3\"]"
+  },
+  {
+   "texto": "Illes Balears (+5,0), son de comunidades",
+   "cifra": "5,0",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['texto'][\"5,0\"]"
+  },
+  {
+   "texto": "Frente a 2019, en cambio, las cuatro quedan de media en +0,4",
+   "cifra": "cuatro",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
+  },
+  {
+   "texto": "Frente a 2019, en cambio, las cuatro quedan de media en +0,4",
+   "cifra": "0,4",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"MED19['gob']\"]"
+  },
+  {
+   "texto": "y las 11 donde no ha gobernado, en +2,1",
+   "cifra": "11",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"N_NO\"]"
+  },
+  {
+   "texto": "y las 11 donde no ha gobernado, en +2,1",
+   "cifra": "2,1",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"MED19['no']\"]"
+  },
+  {
+   "texto": "Vox era más fuerte en las cuatro, como se ve más abajo",
+   "cifra": "cuatro",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
+  },
+  {
+   "texto": "En el conjunto de las cuatro comunidades donde gobierna con el PP, V",
+   "cifra": "cuatro",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-vuelve-2019-comunidades-29n.json')['variables'][\"len(GOB)\"]"
   }
  ],
  "externas": [
