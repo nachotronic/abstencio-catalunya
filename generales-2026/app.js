@@ -515,6 +515,7 @@
     get('votos/' + k + '.json').then(d => { VOTOS[k] = d; if (TMUN && k === st.y) resumenMun(); if (!tip.hidden && tipAbierta) tip.innerHTML = CERRAR + ficha(...tipAbierta); }).catch(() => {}); };
   const nomL = (f, y, mi) => {
     const N = NOMB[y], c = MUN.cod[mi];
+    if (pscPsoe(f, y, [c.slice(0, 2)])) return 'PSC-PSOE';
     if (N) { const m = N.m[f.cod], p = N.p[f.cod], k = m && c in m ? m[c] : p && p[c.slice(0, 2)]; if (k) return N.n[k]; }
     return nomF(f, y);
   };
@@ -685,7 +686,12 @@
   // elecciones sin resultados por sección (anteriores a 2004, municipales de 2007, directo): se avisa en la leyenda
   // nombre de una familia en una elección: antes de 1989 el PP era AP; antes de 2011, la izquierda abertzale era HB / EH
   // el 29N, la familia de Sumar es el Frente Amplio (Podemos va aparte, con su propia familia): META.directo.nombres
-  const nomF = (f, y) => { const dn = (META.directo || {}).nombres; if (dn && dn[f.cod] && y.startsWith((META.directo || {}).eleccion || '-')) return dn[f.cod]; const a = (META.alias || {})[f.cod] || [], yr = y.replace(/^\D/, '').slice(0, 4), m = a.find(([hasta]) => yr < hasta); return m ? m[1] : f.nombre; };
+  // en Cataluña, el PSOE es el PSC-PSOE en todas las elecciones desde 1979 (Nacho, 3-12; en 1977, «Socialistes de Catalunya»):
+  // en la ficha de cada municipio y, en los mapas solo de Cataluña (sus provincias o un municipio), también en la leyenda
+  const CAT = ['08', '17', '25', '43'];
+  const pscPsoe = (f, y, provs) => f.cod === 'PSOE' && !!provs && provs.length > 0 && provs.every(p => CAT.includes(p)) && !/^19(33|36|77)_/.test(y);
+  const nomF = (f, y) => pscPsoe(f, y, TPROVS) ? 'PSC-PSOE' : nomF0(f, y);
+  const nomF0 = (f, y) => { const dn = (META.directo || {}).nombres; if (dn && dn[f.cod] && y.startsWith((META.directo || {}).eleccion || '-')) return dn[f.cod]; const a = (META.alias || {})[f.cod] || [], yr = y.replace(/^\D/, '').slice(0, 4), m = a.find(([hasta]) => yr < hasta); return m ? m[1] : f.nombre; };
   // Segunda República (1933 y 1936): se votaba a candidatos en listas abiertas, con varios votos por elector
   const REPUBLICA = y => /^19[23]\d_/.test(y);
   const nomE = y => { const e = ELEC.find(e => e.cod === y); return e.nombre + (e.secciones === false && !Object.keys(SEC).some(p => SX(p, y).d[y + '_part']) ? ' (solo por municipio)' : ''); };   // con secciones cargadas (p. ej. de la copia del 29N), no
