@@ -1,0 +1,417 @@
+{
+  "pieza": "rarezas-elecciones-generales-29n",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "contra todos sus vecinos; 110 pueblos sin un voto",
+      "cifra": "110",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_cero_vox']\"]"
+    },
+    {
+      "texto": "bajó en España y subió en 22 provincias; Vox subió",
+      "cifra": "22",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_contra_pp']\"]"
+    },
+    {
+      "texto": "todas menos Ceuta y Melilla. 45 municipios grandes votan",
+      "cifra": "45",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_isla']\"]"
+    },
+    {
+      "texto": "de todos sus vecinos, en 51 pueblos votó el censo",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_todo']\"]"
+    },
+    {
+      "texto": "votó el censo entero y en siete secciones los votos",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_trasvase']\"]"
+    },
+    {
+      "texto": "Matadepera, un municipio de 7.696 electores pegado a Terrassa,",
+      "cifra": "7.696",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"IS['Matadepera']['censo']\"]"
+    },
+    {
+      "texto": "en Navarra, ninguno de sus 422 electores eligió la",
+      "cifra": "422",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['censo_cero_vox']\"]"
+    },
+    {
+      "texto": "Narros (Soria) votaron los 60 del censo. Esta pieza",
+      "cifra": "60",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['censo_todo_max']\"]"
+    },
+    {
+      "texto": "en el conjunto de España 0,3 puntos respecto a 2023,",
+      "cifra": "0,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"ESD['PP']\"])"
+    },
+    {
+      "texto": "respecto a 2023, pero subió en 22 de las 52 provincias.",
+      "cifra": "22",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_contra_pp']\"]"
+    },
+    {
+      "texto": "2023, pero subió en 22 de las 52 provincias. Las mayores",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_prov']\"]"
+    },
+    {
+      "texto": "mayores subidas, en Soria (+7,2), Ceuta (+5,9) y Lleida",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CAMB['PP']['42']\"]"
+    },
+    {
+      "texto": "en Soria (+7,2), Ceuta (+5,9) y Lleida (+4,2). En",
+      "cifra": "5,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CAMB['PP']['51']\"]"
+    },
+    {
+      "texto": "(+7,2), Ceuta (+5,9) y Lleida (+4,2). En Soria, Soria ¡Ya!",
+      "cifra": "4,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CAMB['PP']['25']\"]"
+    },
+    {
+      "texto": "Soria, Soria ¡Ya! pasó del 19,2 % al 7,9 %, y en Teruel,",
+      "cifra": "19,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"SY['23']\"]"
+    },
+    {
+      "texto": "Soria ¡Ya! pasó del 19,2 % al 7,9 %, y en Teruel, Teruel",
+      "cifra": "7,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"SY['26']\"]"
+    },
+    {
+      "texto": "Teruel, Teruel Existe, del 15,0 % al 8,6 %; en las dos,",
+      "cifra": "15,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"TE['23']\"]"
+    },
+    {
+      "texto": "Teruel Existe, del 15,0 % al 8,6 %; en las dos, el PP",
+      "cifra": "8,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"TE['26']\"]"
+    },
+    {
+      "texto": "El PSOE perdió 2,8 puntos en España, pero",
+      "cifra": "2,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"ESD['PSOE']\"])"
+    },
+    {
+      "texto": "España, pero ganó voto en 19 provincias; donde más,",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_contra_psoe']\"]"
+    },
+    {
+      "texto": "provincias; donde más, en Melilla (+24,7), Navarra (+4,3) y Ceuta",
+      "cifra": "24,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CAMB['PSOE']['52']\"]"
+    },
+    {
+      "texto": "Melilla (+24,7), Navarra (+4,3) y Ceuta (+3,7). Lo",
+      "cifra": "4,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CAMB['PSOE']['31']\"]"
+    },
+    {
+      "texto": "Navarra (+4,3) y Ceuta (+3,7). Lo de Melilla, donde",
+      "cifra": "3,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CAMB['PSOE']['51']\"]"
+    },
+    {
+      "texto": "mesa a mesa. Vox, que creció 3,4 puntos, subió en todas",
+      "cifra": "3,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"ESD['VOX']\"]"
+    },
+    {
+      "texto": "veces salvo en dos: Ceuta (−8,2) y Melilla (−6,8). Y",
+      "cifra": "8,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CAMB['VOX']['51']\"])"
+    },
+    {
+      "texto": "Ceuta (−8,2) y Melilla (−6,8). Y el Frente Amplio",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CAMB['VOX']['52']\"])"
+    },
+    {
+      "texto": "retrocede frente a Sumar en las 49 provincias donde hubo",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_fa_prov']\"]"
+    },
+    {
+      "texto": "los municipios de más de 5.000 electores, 45 eligieron",
+      "cifra": "5.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['min_censo_isla']\"]"
+    },
+    {
+      "texto": "de más de 5.000 electores, 45 eligieron un ganador",
+      "cifra": "45",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_isla']\"]"
+    },
+    {
+      "texto": "fue el más votado, con el 34,9 %, mientras en sus 4",
+      "cifra": "34,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"IS['Matadepera']['pg']\"]"
+    },
+    {
+      "texto": "el 34,9 %, mientras en sus 4 vecinos ganaron ERC",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['nv_matadepera']\"]"
+    },
+    {
+      "texto": "sus 4 vecinos ganaron ERC (2) y PSOE (2). Para medir",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['vg_mat_1']\"]"
+    },
+    {
+      "texto": "vecinos ganaron ERC (2) y PSOE (2). Para medir la distancia,",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['vg_mat_2']\"]"
+    },
+    {
+      "texto": "igual. En Matadepera sale 34,3 puntos.",
+      "cifra": "34,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"IS['Matadepera']['dis']\"]"
+    },
+    {
+      "texto": "Irun, donde el PSOE sacó el 34,6 % rodeado de municipios",
+      "cifra": "34,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"IS['Irun']['pg']\"]"
+    },
+    {
+      "texto": "de municipios de EH Bildu (29,7 puntos), un caso que",
+      "cifra": "29,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"IS['Irun']['dis']\"]"
+    },
+    {
+      "texto": "es el ganador solitario en 23 de estos municipios",
+      "cifra": "23",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_isla_psoe']\"]"
+    },
+    {
+      "texto": "estos municipios y el PP, en 13.",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_isla_pp']\"]"
+    },
+    {
+      "texto": "En 110 municipios, Vox no sacó",
+      "cifra": "110",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_cero_vox']\"]"
+    },
+    {
+      "texto": "voto el 29N; en 2023 fueron 190, sin contar Santa Cruz",
+      "cifra": "190",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_cero23_vox']\"]"
+    },
+    {
+      "texto": "es Araitz (Navarra), con 422 electores, y la provincia",
+      "cifra": "422",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['censo_cero_vox']\"]"
+    },
+    {
+      "texto": "provincia con más casos, Navarra (26), seguida de Guadalajara",
+      "cifra": "26",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['cero_vox_prov1']\"]"
+    },
+    {
+      "texto": "(26), seguida de Guadalajara (16).",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['cero_vox_prov2']\"]"
+    },
+    {
+      "texto": "Al PSOE le pasó en 32 municipios (en 2023,",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_cero_psoe']\"]"
+    },
+    {
+      "texto": "en 32 municipios (en 2023, 29); el mayor, Gallués/Galoze",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_cero23_psoe']\"]"
+    },
+    {
+      "texto": "Gallués/Galoze (Navarra), con 102 electores. Y al PP,",
+      "cifra": "102",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['censo_cero_psoe']\"]"
+    },
+    {
+      "texto": "102 electores. Y al PP, en 18 (en 2023, 30), la mitad",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_cero_pp']\"]"
+    },
+    {
+      "texto": "Y al PP, en 18 (en 2023, 30), la mitad de ellos",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_cero23_pp']\"]"
+    },
+    {
+      "texto": "Gipuzkoa; el mayor, Elduain, con 195.",
+      "cifra": "195",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['censo_cero_pp']\"]"
+    },
+    {
+      "texto": "quien rema al revés. De las 20.484 secciones censales de",
+      "cifra": "20.484",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_sec_base']\"]"
+    },
+    {
+      "texto": "20.484 secciones censales de 500 electores o más en municipios",
+      "cifra": "500",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['min_censo_sec']\"]"
+    },
+    {
+      "texto": "en municipios con al menos 20 secciones, 5.810 eligieron",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['min_nsec']\"]"
+    },
+    {
+      "texto": "con al menos 20 secciones, 5.810 eligieron un ganador",
+      "cifra": "5.810",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_sec_isla']\"]"
+    },
+    {
+      "texto": "que ganó la ciudad con el 35,7 %, se quedó allí en",
+      "cifra": "35,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"s0['pmun']\"]"
+    },
+    {
+      "texto": "35,7 %, se quedó allí en el 3,7 %, y el PSOE llegó al",
+      "cifra": "3,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"s0['pm']\"]"
+    },
+    {
+      "texto": "3,7 %, y el PSOE llegó al 79,1 %.",
+      "cifra": "79,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"s0['pg']\"]"
+    },
+    {
+      "texto": "Canterac, en Valladolid (PSOE 80,3 %, PP 9,0 %), y Cañada",
+      "cifra": "80,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"s1['pg']\"]"
+    },
+    {
+      "texto": "Valladolid (PSOE 80,3 %, PP 9,0 %), y Cañada Real, Villa",
+      "cifra": "9,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"s1['pm']\"]"
+    },
+    {
+      "texto": "Vallecas, en Madrid (PSOE 76,1 %, PP 6,4 %). En Ceuta,",
+      "cifra": "76,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"s2['pg']\"]"
+    },
+    {
+      "texto": "en Madrid (PSOE 76,1 %, PP 6,4 %). En Ceuta, 21 secciones",
+      "cifra": "6,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"s2['pm']\"]"
+    },
+    {
+      "texto": "76,1 %, PP 6,4 %). En Ceuta, 21 secciones votan al PSOE",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_ceuta']\"]"
+    },
+    {
+      "texto": "extrema, el PSOE llega al 96,3 %.",
+      "cifra": "96,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CE['ppsoe']\"]"
+    },
+    {
+      "texto": "mucho la participación. Hay siete donde sí se dibuja:",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_trasvase']\"]"
+    },
+    {
+      "texto": "Meliana (Valencia): Vox pasa de 142 a 211 votos y el PSOE,",
+      "cifra": "142",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['tl_vox23']\"]"
+    },
+    {
+      "texto": "(Valencia): Vox pasa de 142 a 211 votos y el PSOE, de",
+      "cifra": "211",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['tl_vox']\"]"
+    },
+    {
+      "texto": "a 211 votos y el PSOE, de 349 a 300.",
+      "cifra": "349",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['tl_psoe23']\"]"
+    },
+    {
+      "texto": "votos y el PSOE, de 349 a 300.",
+      "cifra": "300",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['tl_psoe']\"]"
+    },
+    {
+      "texto": "En 51 municipios votó el censo",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_todo']\"]"
+    },
+    {
+      "texto": "el censo entero (en 2023, 41). Son pueblos diminutos:",
+      "cifra": "41",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_todo23']\"]"
+    },
+    {
+      "texto": "mayor, Narros (Soria), tiene 60 electores, y 17 de ellos",
+      "cifra": "60",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['censo_todo_max']\"]"
+    },
+    {
+      "texto": "(Soria), tiene 60 electores, y 17 de ellos están en Guadalajara.",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['todo_prov1']\"]"
+    },
+    {
+      "texto": "Siete secciones donde el PSOE",
+      "cifra": "Siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_trasvase']\"]"
+    },
+    {
+      "texto": "baja en España, pero sube en 22 provinciasCambio del",
+      "cifra": "22",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_contra_pp']\"]"
+    },
+    {
+      "texto": "45 municipios votan distinto",
+      "cifra": "45",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_isla']\"]"
+    },
+    {
+      "texto": "vecinosMunicipios de más de 5.000 electores y al menos",
+      "cifra": "5.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['min_censo_isla']\"]"
+    },
+    {
+      "texto": "5.000 electores y al menos tres vecinos cuyo partido",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['min_vecinos']\"]"
+    },
+    {
+      "texto": "110 pueblos sin un voto",
+      "cifra": "110",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_cero_vox']\"]"
+    },
+    {
+      "texto": "pueblos sin un voto a Vox, 32 sin uno al PSOE y 18",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_cero_psoe']\"]"
+    },
+    {
+      "texto": "Vox, 32 sin uno al PSOE y 18 sin uno al PPMunicipios",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_cero_pp']\"]"
+    },
+    {
+      "texto": "Siete secciones donde los",
+      "cifra": "Siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_trasvase']\"]"
+    },
+    {
+      "texto": "51 pueblos donde votaron",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/rarezas-elecciones-generales-29n.json')['variables'][\"CIF['n_todo']\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [],
+  "permitir_espana": []
+}
