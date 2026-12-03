@@ -256,7 +256,7 @@ def piezas4(C):
         pregunta='¿Qué pasa en un municipio cuando su alcalde se presenta al Congreso?',
         resumen=(f'El 29N, la candidatura de Primero Canarias y Coalición Canaria, encabezada por el alcalde de Gáldar, Teodoro Sosa, sacó en Gáldar (Gran Canaria) el {P(ga["CC"])} de los votos, {N(ga["votos"]["CC"])}. '
                  f'El PSOE, segundo, el {P(ga["PSOE"])}. En la provincia de Las Palmas ganó el PSOE, con el {P(pv["PSOE"])}, y la lista de Sosa se quedó en el {P(pv["CC"])}, con un escaño. '
-                 f'Gáldar es el municipio de Canarias donde más votos sacó esa candidatura. En 2023 había ganado allí Nueva Canarias, el partido del que salió Sosa, con el {P(g23["NC"])}.'),
+                 f'Gáldar es el municipio de Canarias donde esa candidatura sacó el porcentaje más alto. En 2023 había ganado allí Nueva Canarias, el partido del que salió Sosa, con el {P(g23["NC"])}.'),
         estado='Dato',
         cuerpo=[
             ('sub', 'El alcalde, cabeza de lista'),
@@ -271,7 +271,7 @@ def piezas4(C):
             ('sub', 'Contra el voto de la provincia'),
             ('dato', f'En la provincia de Las Palmas, el PSOE sacó el {P(pv["PSOE"])}, el PP el {P(pv["PP"])} y Vox el {P(pv["VOX"])}. En Gáldar, el PSOE se quedó {num(pv["PSOE"] - ga["PSOE"])} puntos por debajo y el PP, {num(pv["PP"] - ga["PP"])}.'),
             ('dato', f'De los {len(g["gran_canaria"])} municipios de Gran Canaria, la candidatura de Sosa ganó en {g["n_gc_cc"]}: Gáldar y Santa María de Guía, donde sacó el {P(gu["CC"])} (Nueva Canarias había ganado allí en 2023 con el {P(g["guia_23"]["NC"])}). '
-                     f'En toda Canarias solo ganó, además, en {g["cc_gana_canarias"][2]} y {g["cc_gana_canarias"][3]}, en La Palma.'),
+                     f'En la provincia de Santa Cruz de Tenerife, la lista de CC y Primero Canarias, que era otra, ganó en {g["cc_gana_canarias"][2]} y {g["cc_gana_canarias"][3]}, en La Palma.'),
         ],
         no_sabemos=['Cuánto del voto de Gáldar es para su alcalde y cuánto para la candidatura: con los datos de una sola elección no se puede separar.'],
         tabla=dict(caption='Voto en los municipios de Gran Canaria el 29N (%)',
@@ -333,7 +333,7 @@ def piezas4(C):
                   'Quién ganó en cada municipio de Gipuzkoa el 29N',
                   'Color del partido más votado en cada municipio de Gipuzkoa y en Bera y Lesaka (Navarra). Con borde, Irun y Hondarribia.'),
         compara='El voto de Irun, de los cinco municipios españoles con los que linda y del conjunto de Gipuzkoa el 29 de noviembre de 2026; el de Irun y Hondarribia en 2023.',
-        limites='29N: escrutinio provisional, sin el voto exterior. Vecinos: municipios que comparten límite con Irun en el mapa del INE.',
+        limites='29N: escrutinio provisional, sin el voto exterior. Vecinos: municipios que comparten límite con Irun en el mapa del INE. En Navarra no hay lista del PNV (se presenta Geroa Bai), lo que aumenta algo la distancia de Irun con Bera y Lesaka.',
         csv='irun-hondarribia.csv', fuentes=['escrutinio29n', 'interior', 'ine_contornos'], lugares=['Irun', 'Hondarribia'],
         faq=[('¿Quién ganó en Irun el 29N?', f'El PSOE, con el {P(ir["PSOE"])}, por delante de EH Bildu ({P(ir["BILDU"])}). En Hondarribia ganó EH Bildu, con el {P(ho["BILDU"])}.')],
     ))
