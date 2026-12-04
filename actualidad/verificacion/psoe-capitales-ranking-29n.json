@@ -1,0 +1,293 @@
+{
+  "pieza": "psoe-capitales-ranking-29n",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Pierde 7,7 puntos en Málaga, 7,3",
+      "cifra": "7,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Málaga']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Pierde 7,7 puntos en Málaga, 7,3 en Cádiz y 7,2 en Sevilla,",
+      "cifra": "7,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Cádiz']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "en Málaga, 7,3 en Cádiz y 7,2 en Sevilla, donde Adelante",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Sevilla']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Andalucía pasa del 13 %. Baja en 32 de las 52 capitales",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"N_BAJA\"]"
+    },
+    {
+      "texto": "del 13 %. Baja en 32 de las 52 capitales y gana en",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(K)\"]"
+    },
+    {
+      "texto": "las 52 capitales y gana en ocho, dos menos que en 2023.",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(PSOE_GANA)\"]"
+    },
+    {
+      "texto": "Málaga, el PSOE sacó el 29N el 23,2 % del voto; en 2023",
+      "cifra": "23,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_ps['Málaga']\"]"
+    },
+    {
+      "texto": "voto; en 2023 había tenido el 30,9 %. Son 7,7 puntos menos,",
+      "cifra": "30,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_ps23['Málaga']\"]"
+    },
+    {
+      "texto": "había tenido el 30,9 %. Son 7,7 puntos menos, la mayor",
+      "cifra": "7,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Málaga']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "la mayor caída entre las 52 capitales de provincia.",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(K)\"]"
+    },
+    {
+      "texto": "provincia. Le siguen Cádiz (−7,3) y Sevilla (−7,2). Tres",
+      "cifra": "7,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Cádiz']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Cádiz (−7,3) y Sevilla (−7,2). Tres capitales andaluzas",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Sevilla']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "(−7,3) y Sevilla (−7,2). Tres capitales andaluzas",
+      "cifra": "Tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(FIL)\"]"
+    },
+    {
+      "texto": "que el PSOE retrocede en 32 capitales y avanza en",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"N_BAJA\"]"
+    },
+    {
+      "texto": "32 capitales y avanza en 20. En el conjunto de España,",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"N_SUBE\"]"
+    },
+    {
+      "texto": "conjunto de España, pierde 2,8 puntos.",
+      "cifra": "2,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"ES_D\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "El PSOE pierde voto en las ocho capitales andaluzas.",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(AND)\"]"
+    },
+    {
+      "texto": "capitales andaluzas. En las tres donde más cae, el dato",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(FIL)\"]"
+    },
+    {
+      "texto": "Andalucía, que el 29N saca el 22,8 % en Cádiz, el 15,9",
+      "cifra": "22,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_aa['Cádiz']\"]"
+    },
+    {
+      "texto": "saca el 22,8 % en Cádiz, el 15,9 % en Sevilla y el 13,3",
+      "cifra": "15,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_aa['Sevilla']\"]"
+    },
+    {
+      "texto": "el 15,9 % en Sevilla y el 13,3 % en Málaga. En la provincia",
+      "cifra": "13,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_aa['Málaga']\"]"
+    },
+    {
+      "texto": "cosechó «117.288 votos, un 15,50% del total», según El",
+      "cifra": "15,50",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"AA_PROV_CA\"]"
+    },
+    {
+      "texto": "Las tres capitales no cuentan",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(FIL)\"]"
+    },
+    {
+      "texto": "izquierda suman más que en 2023 (54,1 % frente a 53,0 %):",
+      "cifra": "54,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"IZ26['Cádiz']\"]"
+    },
+    {
+      "texto": "en 2023 (54,1 % frente a 53,0 %): el voto se reparte",
+      "cifra": "53,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"IZ23['Cádiz']\"]"
+    },
+    {
+      "texto": "mismo espacio. En Sevilla (45,3 % frente a 47,8 %) y",
+      "cifra": "45,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"IZ26['Sevilla']\"]"
+    },
+    {
+      "texto": "Sevilla (45,3 % frente a 47,8 %) y en Málaga (39,6",
+      "cifra": "47,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"IZ23['Sevilla']\"]"
+    },
+    {
+      "texto": "frente a 47,8 %) y en Málaga (39,6 % frente a 44,3 %),",
+      "cifra": "39,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"IZ26['Málaga']\"]"
+    },
+    {
+      "texto": "en Málaga (39,6 % frente a 44,3 %), el conjunto encoge.",
+      "cifra": "44,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"IZ23['Málaga']\"]"
+    },
+    {
+      "texto": "el partido más votado en 8 capitales, dos menos",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(PSOE_GANA)\"]"
+    },
+    {
+      "texto": "donde gana EH Bildu con el 29,1 %, frente al 26,5 %",
+      "cifra": "29,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"BILDU_SS\"]"
+    },
+    {
+      "texto": "con el 29,1 %, frente al 26,5 % de los socialistas;",
+      "cifra": "26,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"PS_SS\"]"
+    },
+    {
+      "texto": "El PP es el más votado en 43.",
+      "cifra": "43",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"N_PP_GANA\"]"
+    },
+    {
+      "texto": "del PSOE están en Lleida (−5,5), Las Palmas (−5,2),",
+      "cifra": "5,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Lleida']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Lleida (−5,5), Las Palmas (−5,2), Valencia (−4,7) y",
+      "cifra": "5,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Las Palmas']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Palmas (−5,2), Valencia (−4,7) y Barcelona (−4,6).",
+      "cifra": "4,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Valencia']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Valencia (−4,7) y Barcelona (−4,6).",
+      "cifra": "4,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Barcelona']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "subida es la de Melilla: del 25,4 % al 50,0 %, un vuelco",
+      "cifra": "25,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_ps23['Melilla']\"]"
+    },
+    {
+      "texto": "de Melilla: del 25,4 % al 50,0 %, un vuelco que contamos",
+      "cifra": "50,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_ps['Melilla']\"]"
+    },
+    {
+      "texto": "Después vienen Pamplona (+4,9), Teruel (+4,6) y Ceuta",
+      "cifra": "4,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Pamplona']\"]"
+    },
+    {
+      "texto": "Pamplona (+4,9), Teruel (+4,6) y Ceuta (+3,7). En",
+      "cifra": "4,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Teruel']\"]"
+    },
+    {
+      "texto": "(+4,9), Teruel (+4,6) y Ceuta (+3,7). En Pamplona sube también",
+      "cifra": "3,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_d['Ceuta']\"]"
+    },
+    {
+      "texto": "sube también EH Bildu, del 17,7 % al 21,9 %, mientras",
+      "cifra": "17,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"PA_BILDU23\"]"
+    },
+    {
+      "texto": "también EH Bildu, del 17,7 % al 21,9 %, mientras la lista",
+      "cifra": "21,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"PA_BILDU\"]"
+    },
+    {
+      "texto": "izquierda del PSOE baja del 13,6 % de Sumar al 3,9 %",
+      "cifra": "13,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_izq23['Pamplona']\"]"
+    },
+    {
+      "texto": "baja del 13,6 % de Sumar al 3,9 % del Frente Amplio",
+      "cifra": "3,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"K_izq['Pamplona']\"]"
+    },
+    {
+      "texto": "contamos en el ránking de las 52 capitales, y el resultado",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(K)\"]"
+    },
+    {
+      "texto": "Las ocho andaluzas, a la baja",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(AND)\"]"
+    },
+    {
+      "texto": "Cuatro capitales perdidas,",
+      "cifra": "Cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"N_PIERDE\"]"
+    },
+    {
+      "texto": "El PSOE baja en 32 de las 52 capitalesCambio",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"N_BAJA\"]"
+    },
+    {
+      "texto": "El PSOE baja en 32 de las 52 capitalesCambio del",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(K)\"]"
+    },
+    {
+      "texto": "que gana Adelante en las tres capitales donde más",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/psoe-capitales-ranking-29n.json')['variables'][\"len(FIL)\"]"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Cádiz, Adelante cosechó «117.288 votos, un 15,50% del",
+      "fuente": "https://www.elplural.com/autonomias/andalucia/sevilla-cadiz-pugnan-nueva-particular-batalla-voto-andalucista_805780102"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "Adelante Andalucía pasa del 13 %. Baja en 32 de las",
+      "motivo": "umbral redondo del texto: Adelante supera el 13 % en las tres capitales (assert en psoe_capitales_29n.py)"
+    }
+  ],
+  "permitir_espana": []
+}

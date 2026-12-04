@@ -1,0 +1,307 @@
+{
+  "pieza": "capitales-pp-vox-ranking-29n",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "menos: el ránking de las 52 capitales",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"len(K)\"]"
+    },
+    {
+      "texto": "PP y Vox suman el 66,5 % en Murcia y el 22,1",
+      "cifra": "66,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Murcia']\"]"
+    },
+    {
+      "texto": "el 66,5 % en Murcia y el 22,1 % en San Sebastián.",
+      "cifra": "22,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['San Sebastián']\"]"
+    },
+    {
+      "texto": "Sebastián. El bloque sube en 49 de las 51 capitales",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"N_SUBE\"]"
+    },
+    {
+      "texto": "bloque sube en 49 de las 51 capitales comparables,",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"len(CMP)\"]"
+    },
+    {
+      "texto": "fueron al PP o a Vox: el 66,5 %, con el PP en el 42,4",
+      "cifra": "66,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Murcia']\"]"
+    },
+    {
+      "texto": "el 66,5 %, con el PP en el 42,4 % y Vox en el 24,0 %.",
+      "cifra": "42,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_pp['Murcia']\"]"
+    },
+    {
+      "texto": "en el 42,4 % y Vox en el 24,0 %. Al otro lado de la",
+      "cifra": "24,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_vox['Murcia']\"]"
+    },
+    {
+      "texto": "dos juntos se quedan en el 22,1 %. Entre una y otra,",
+      "cifra": "22,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['San Sebastián']\"]"
+    },
+    {
+      "texto": "22,1 %. Entre una y otra, 44,3 puntos y un país entero.",
+      "cifra": "44,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"DIF_MS\"]"
+    },
+    {
+      "texto": "Detrás de Murcia vienen Ávila (65,4 %), Ciudad Real (64,5",
+      "cifra": "65,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Ávila']\"]"
+    },
+    {
+      "texto": "Ávila (65,4 %), Ciudad Real (64,5 %), Albacete (63,6 %)",
+      "cifra": "64,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Ciudad Real']\"]"
+    },
+    {
+      "texto": "Real (64,5 %), Albacete (63,6 %) y Badajoz (63,3 %):",
+      "cifra": "63,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Albacete']\"]"
+    },
+    {
+      "texto": "Albacete (63,6 %) y Badajoz (63,3 %): tres capitales castellanas",
+      "cifra": "63,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Badajoz']\"]"
+    },
+    {
+      "texto": "catalanas: San Sebastián (22,1 %), Bilbao (22,4 %),",
+      "cifra": "22,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['San Sebastián']\"]"
+    },
+    {
+      "texto": "Sebastián (22,1 %), Bilbao (22,4 %), Girona (24,2 %),",
+      "cifra": "22,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Bilbao']\"]"
+    },
+    {
+      "texto": "Bilbao (22,4 %), Girona (24,2 %), Barcelona (26,4",
+      "cifra": "24,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Girona']\"]"
+    },
+    {
+      "texto": "Girona (24,2 %), Barcelona (26,4 %) y Vitoria (27,6 %).",
+      "cifra": "26,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Barcelona']\"]"
+    },
+    {
+      "texto": "Barcelona (26,4 %) y Vitoria (27,6 %). En el conjunto de",
+      "cifra": "27,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Vitoria']\"]"
+    },
+    {
+      "texto": "España, PP y Vox suman el 49,1 %.",
+      "cifra": "49,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"ES\"]"
+    },
+    {
+      "texto": "casi todas partes. De las 51 capitales que se pueden",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"len(CMP)\"]"
+    },
+    {
+      "texto": "entonces), PP y Vox suben en 49. Solo bajan en Melilla",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"N_SUBE\"]"
+    },
+    {
+      "texto": "49. Solo bajan en Melilla (−17,7 puntos), donde el PSOE",
+      "cifra": "17,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_d['Melilla']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "más votado, y en Ceuta (−2,3), donde Vox cae 8,2",
+      "cifra": "2,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_d['Ceuta']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Ceuta (−2,3), donde Vox cae 8,2 puntos: lo contamos",
+      "cifra": "8,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_dvox['Ceuta']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "reparto cambia. Vox sube en 49 de esas 51 capitales;",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"N_VOX_SUBE\"]"
+    },
+    {
+      "texto": "cambia. Vox sube en 49 de esas 51 capitales; el PP, en",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"len(CMP)\"]"
+    },
+    {
+      "texto": "esas 51 capitales; el PP, en 31. El caso más claro es",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"N_PP_SUBE\"]"
+    },
+    {
+      "texto": "claro es Logroño: Vox gana 7,7 puntos y el PP pierde",
+      "cifra": "7,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_dvox['Logroño']\"]"
+    },
+    {
+      "texto": "7,7 puntos y el PP pierde 6,0, de modo que la suma",
+      "cifra": "6,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_dpp['Logroño']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "la suma apenas se mueve (+1,6). En La Rioja, Vox «prácticamente",
+      "cifra": "1,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_d['Logroño']\"]"
+    },
+    {
+      "texto": "partido provincial. En Soria (+11,3), Soria ¡Ya! pasa del",
+      "cifra": "11,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_d['Soria']\"]"
+    },
+    {
+      "texto": "(+11,3), Soria ¡Ya! pasa del 23,3 % al 9,6 % en la capital.",
+      "cifra": "23,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"SY23\"]"
+    },
+    {
+      "texto": "Soria ¡Ya! pasa del 23,3 % al 9,6 % en la capital. En",
+      "cifra": "9,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"SY26\"]"
+    },
+    {
+      "texto": "en la capital. En Ávila (+10,8), Por Ávila, que en",
+      "cifra": "10,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_d['Ávila']\"]"
+    },
+    {
+      "texto": "Ávila, que en 2023 sacó el 13,3 %, no se presentó. En",
+      "cifra": "13,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"XAV23\"]"
+    },
+    {
+      "texto": "no se presentó. En León (+7,9) tampoco lo hizo la",
+      "cifra": "7,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_d['León']\"]"
+    },
+    {
+      "texto": "Pueblo Leonés, que tuvo el 11,1 %. Y en Teruel (+7,7),",
+      "cifra": "11,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"UPL23\"]"
+    },
+    {
+      "texto": "el 11,1 %. Y en Teruel (+7,7), Teruel Existe baja",
+      "cifra": "7,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_d['Teruel']\"]"
+    },
+    {
+      "texto": "(+7,7), Teruel Existe baja del 20,2 % al 10,6 %.",
+      "cifra": "20,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"TE23\"]"
+    },
+    {
+      "texto": "Existe baja del 20,2 % al 10,6 %.",
+      "cifra": "10,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"TE26\"]"
+    },
+    {
+      "texto": "Lleida (+7,5) y Girona (+7,2) también",
+      "cifra": "7,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_d['Lleida']\"]"
+    },
+    {
+      "texto": "Lleida (+7,5) y Girona (+7,2) también están entre",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_d['Girona']\"]"
+    },
+    {
+      "texto": "Girona, el bloque pasa del 17,0 % al 24,2 %, y aun así",
+      "cifra": "17,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b23['Girona']\"]"
+    },
+    {
+      "texto": "bloque pasa del 17,0 % al 24,2 %, y aun así es la tercera",
+      "cifra": "24,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Girona']\"]"
+    },
+    {
+      "texto": "juntos la mitad del voto en 37 de las 52 capitales,",
+      "cifra": "37",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"MAYORIA\"]"
+    },
+    {
+      "texto": "mitad del voto en 37 de las 52 capitales, dos más que",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"len(K)\"]"
+    },
+    {
+      "texto": "Melilla. Madrid se queda en el 55,1 %, casi igual que en",
+      "cifra": "55,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_b['Madrid']\"]"
+    },
+    {
+      "texto": "casi igual que en 2023 (+0,9).",
+      "cifra": "0,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"K_d['Madrid']\"]"
+    },
+    {
+      "texto": "29N ganó EH Bildu con el 29,1 %, según recogió también",
+      "cifra": "29,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"BILDU_SS\"]"
+    },
+    {
+      "texto": "Sube en 49 de 51",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"N_SUBE\"]"
+    },
+    {
+      "texto": "Sube en 49 de 51",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"len(CMP)\"]"
+    },
+    {
+      "texto": "Mayoría en 37",
+      "cifra": "37",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"MAYORIA\"]"
+    },
+    {
+      "texto": "El ránking de las 52 capitalesSuma de PP",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/capitales-pp-vox-ranking-29n.json')['variables'][\"len(K)\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "más. El 29N, dos de cada tres votos válidos de la",
+      "motivo": "aproximación verbal del 66,5 % de Murcia, que va en la misma frase"
+    },
+    {
+      "texto": "(63,6 %) y Badajoz (63,3 %): tres capitales castellanas",
+      "motivo": "recuento de las capitales que se acaban de nombrar (Ávila, Ciudad Real y Albacete)"
+    },
+    {
+      "texto": "Las cuatro mayores subidas coinciden",
+      "motivo": "las cuatro primeras del ránking de subidas, que se nombran a continuación (assert en el script)"
+    },
+    {
+      "texto": "Tarragona el bloque gana más de cuatro puntos. En Girona, el",
+      "motivo": "umbral redondo: Barcelona +4,7 y Tarragona +5,3 (tabla del mapa)"
+    },
+    {
+      "texto": "desde 2023, en puntos: las ocho capitales donde más",
+      "motivo": "selección del gráfico: las ocho primeras del ránking de subidas"
+    }
+  ],
+  "permitir_espana": []
+}

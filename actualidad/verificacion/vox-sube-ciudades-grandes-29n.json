@@ -1,0 +1,262 @@
+{
+  "pieza": "vox-sube-ciudades-grandes-29n",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Vox sube en 103 de las 106 ciudades",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"N_SUBE\"]"
+    },
+    {
+      "texto": "Vox sube en 103 de las 106 ciudades grandes: Logroño",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"N_GR\"]"
+    },
+    {
+      "texto": "encabeza la lista y Madrid es la 91",
+      "cifra": "91",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_rk['Madrid']\"]"
+    },
+    {
+      "texto": "En Logroño gana 7,7 puntos; en La Línea,",
+      "cifra": "7,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Logroño']\"]"
+    },
+    {
+      "texto": "7,7 puntos; en La Línea, 6,6, y en Algeciras, 6,3.",
+      "cifra": "6,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['La Línea de la Concepción']\"]"
+    },
+    {
+      "texto": "Línea, 6,6, y en Algeciras, 6,3. En Madrid, 1,3. En",
+      "cifra": "6,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Algeciras']\"]"
+    },
+    {
+      "texto": "Algeciras, 6,3. En Madrid, 1,3. En el conjunto de las",
+      "cifra": "1,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Madrid']\"]"
+    },
+    {
+      "texto": "de 50.000 electores sube 2,7 puntos, menos que en",
+      "cifra": "2,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"D_GR\"]"
+    },
+    {
+      "texto": "De las 106 ciudades españolas con",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"N_GR\"]"
+    },
+    {
+      "texto": "creció Vox el 29N: pasó del 8,9 % al 16,6 % del voto",
+      "cifra": "8,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_v23['Logroño']\"]"
+    },
+    {
+      "texto": "el 29N: pasó del 8,9 % al 16,6 % del voto válido, 7,7",
+      "cifra": "16,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_v['Logroño']\"]"
+    },
+    {
+      "texto": "al 16,6 % del voto válido, 7,7 puntos más. Madrid,",
+      "cifra": "7,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Logroño']\"]"
+    },
+    {
+      "texto": "de todas, ocupa el puesto 91: Vox subió allí 1,3",
+      "cifra": "91",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_rk['Madrid']\"]"
+    },
+    {
+      "texto": "puesto 91: Vox subió allí 1,3 puntos, del 12,4 % al",
+      "cifra": "1,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Madrid']\"]"
+    },
+    {
+      "texto": "subió allí 1,3 puntos, del 12,4 % al 13,7 %.",
+      "cifra": "12,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_v23['Madrid']\"]"
+    },
+    {
+      "texto": "1,3 puntos, del 12,4 % al 13,7 %.",
+      "cifra": "13,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_v['Madrid']\"]"
+    },
+    {
+      "texto": "completa, con el mapa de las 106.",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"N_GR\"]"
+    },
+    {
+      "texto": "de Gibraltar: La Línea (+6,6) y Algeciras (+6,3),",
+      "cifra": "6,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['La Línea de la Concepción']\"]"
+    },
+    {
+      "texto": "Línea (+6,6) y Algeciras (+6,3), que con el 28,5 %",
+      "cifra": "6,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Algeciras']\"]"
+    },
+    {
+      "texto": "Algeciras (+6,3), que con el 28,5 % es además la ciudad",
+      "cifra": "28,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_v['Algeciras']\"]"
+    },
+    {
+      "texto": "primeros puestos Mijas (+5,9), Talavera de la Reina",
+      "cifra": "5,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Mijas']\"]"
+    },
+    {
+      "texto": "(+5,9), Talavera de la Reina (+5,2), Jaén (+5,2), Vélez-Málaga",
+      "cifra": "5,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Talavera de la Reina']\"]"
+    },
+    {
+      "texto": "de la Reina (+5,2), Jaén (+5,2), Vélez-Málaga (+5,1),",
+      "cifra": "5,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Jaén']\"]"
+    },
+    {
+      "texto": "Jaén (+5,2), Vélez-Málaga (+5,1), Oviedo (+5,1), Marbella",
+      "cifra": "5,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Vélez-Málaga']\"]"
+    },
+    {
+      "texto": "Vélez-Málaga (+5,1), Oviedo (+5,1), Marbella (+5,1) y",
+      "cifra": "5,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Marbella']\"]"
+    },
+    {
+      "texto": "Oviedo (+5,1), Marbella (+5,1) y Huelva (+5,0). La",
+      "cifra": "5,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Marbella']\"]"
+    },
+    {
+      "texto": "Marbella (+5,1) y Huelva (+5,0). La mitad de las veinte",
+      "cifra": "5,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Huelva']\"]"
+    },
+    {
+      "texto": "primeras son andaluzas, y las tres asturianas de la lista,",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"len(AST)\"]"
+    },
+    {
+      "texto": "Vox solo baja en tres: Ceuta (−8,2), Melilla",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"len(BAJA)\"]"
+    },
+    {
+      "texto": "solo baja en tres: Ceuta (−8,2), Melilla (−6,8) y Getxo",
+      "cifra": "8,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Ceuta']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "tres: Ceuta (−8,2), Melilla (−6,8) y Getxo (−0,1). Y apenas",
+      "cifra": "6,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Melilla']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Melilla (−6,8) y Getxo (−0,1). Y apenas se mueve",
+      "cifra": "0,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Getxo']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "medio punto. Madrid, con +1,3, queda en el último",
+      "cifra": "1,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"K_d['Madrid']\"]"
+    },
+    {
+      "texto": "En el conjunto de las 106 ciudades grandes, Vox",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"N_GR\"]"
+    },
+    {
+      "texto": "ciudades grandes, Vox gana 2,7 puntos. En el resto",
+      "cifra": "2,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"D_GR\"]"
+    },
+    {
+      "texto": "de tramos de tamaño, entre 3,6 y 4,2. Como esas 106",
+      "cifra": "3,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"TR_MIN\"]"
+    },
+    {
+      "texto": "tramos de tamaño, entre 3,6 y 4,2. Como esas 106 ciudades",
+      "cifra": "4,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"TR_MAX\"]"
+    },
+    {
+      "texto": "entre 3,6 y 4,2. Como esas 106 ciudades reúnen el 47,7",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"N_GR\"]"
+    },
+    {
+      "texto": "esas 106 ciudades reúnen el 47,7 % del voto válido, frenan",
+      "cifra": "47,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"PESO_GR\"]"
+    },
+    {
+      "texto": "en toda España, Vox sube 3,7 puntos.",
+      "cifra": "3,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"ES_D\"]"
+    },
+    {
+      "texto": "Vox sube en 103 de las 106 ciudades",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"N_SUBE\"]"
+    },
+    {
+      "texto": "Vox sube en 103 de las 106 ciudades grandesCambio",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/vox-sube-ciudades-grandes-29n.json')['variables'][\"N_GR\"]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "Guisado, que dio también las tres primeras: Logroño, La",
+      "motivo": "las tres primeras del ránking, nombradas a continuación"
+    },
+    {
+      "texto": "tiene más voto. Completan los diez primeros puestos Mijas",
+      "motivo": "posiciones del ránking que se nombran a continuación"
+    },
+    {
+      "texto": "Huelva (+5,0). La mitad de las veinte primeras son andaluzas,",
+      "motivo": "las veinte primeras del ránking; la mitad (10) andaluzas: AND20 en el script"
+    },
+    {
+      "texto": "y Gijón, están entre las dieciséis primeras.",
+      "motivo": "umbral de posición: Gijón es la 16.ª (assert en el script, tabla del mapa)"
+    },
+    {
+      "texto": "desde 2023, en puntos: las 15 ciudades grandes donde",
+      "motivo": "selección del gráfico"
+    },
+    {
+      "texto": "donde más sube, Madrid y las seis del final de la lista",
+      "motivo": "selección del gráfico"
+    },
+    {
+      "texto": "de las ciudades de más de 50.000 electores sube 2,7 puntos,",
+      "motivo": "umbral de tamaño que define la lista (criterio de la pieza)"
+    },
+    {
+      "texto": "ciudades españolas con más de 50.000 electores, Logroño es",
+      "motivo": "umbral de tamaño que define la lista (criterio de la pieza)"
+    },
+    {
+      "texto": "los municipios de más de 50.000 electores; más intenso,",
+      "motivo": "umbral de tamaño que define la lista (criterio de la pieza)"
+    }
+  ],
+  "permitir_espana": []
+}
