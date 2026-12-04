@@ -48,17 +48,33 @@ def decodifica(f):
     return r
 
 
+def _anillo(coords):
+    cs = [(round(x * S), round(y * S)) for x, y in coords[:-1]]
+    cs = [c for k, c in enumerate(cs) if k == 0 or c != cs[k - 1]]
+    if len(cs) < 3:
+        return None
+    flat = [cs[0][0], cs[0][1]]
+    for k in range(1, len(cs)):
+        flat += [cs[k][0] - cs[k - 1][0], cs[k][1] - cs[k - 1][1]]
+    return flat
+
+
+def _partes(geom):
+    return [geom] if isinstance(geom, Polygon) else list(geom.geoms)
+
+
 def codifica(geom):
-    out = []
-    for p in ([geom] if isinstance(geom, Polygon) else list(geom.geoms)):
-        cs = [(round(x * S), round(y * S)) for x, y in p.exterior.coords[:-1]]
-        cs = [c for k, c in enumerate(cs) if k == 0 or c != cs[k - 1]]
-        if len(cs) < 3:
+    return [r for r in (_anillo(p.exterior.coords) for p in _partes(geom)) if r]
+
+
+def huecos(i, geom):
+    """Los huecos de la geometría i, en el formato de la clave 'h' (ver huecos() en construir.py): [i, parte, anillo...]."""
+    out, k = [], 0
+    for p in _partes(geom):
+        if not _anillo(p.exterior.coords):
             continue
-        flat = [cs[0][0], cs[0][1]]
-        for k in range(1, len(cs)):
-            flat += [cs[k][0] - cs[k - 1][0], cs[k][1] - cs[k - 1][1]]
-        out.append(flat)
+        out += [[i, k] + r for r in (_anillo(h.coords) for h in p.interiors) if r]
+        k += 1
     return out
 
 
@@ -86,15 +102,17 @@ def main(shp):
     for p in sorted(nuevas):
         d = json.load(open(os.path.join(DATOS, 'sec', f'{p}.json')))
         dx, dy = (DX, DY) if p in CANARIAS else (0, 0)
-        viejas = []
-        for parts in d['poly']:
-            ps = [Polygon([(x - dx, y - dy) for x, y in decodifica(f)]) for f in parts]
+        viejas, hh = [], {}
+        for h in d.get('h', []):   # los huecos de las de 2023 (la que rodea el casco urbano no es un polígono lleno)
+            hh.setdefault((h[0], h[1]), []).append([(x - dx, y - dy) for x, y in decodifica(h[2:])])
+        for i, parts in enumerate(d['poly']):
+            ps = [Polygon([(x - dx, y - dy) for x, y in decodifica(f)], hh.get((i, k))) for k, f in enumerate(parts)]
             g = MultiPolygon(ps) if len(ps) > 1 else ps[0]
             g = transform(a_utm, g)
             viejas.append(g if g.is_valid else g.buffer(0))
         pos = {c: k for k, c in enumerate(d['cod'])}
         arbol = STRtree(viejas)
-        sigue, out = set(), {'quita': [], 'cod': [], 'poly': [], 'c23': [], 'madre': [], 'S': S}
+        sigue, out = set(), {'quita': [], 'cod': [], 'poly': [], 'h': [], 'c23': [], 'madre': [], 'S': S}
         nv = nuevas[p]
         simpl = {c: g.simplify(9, preserve_topology=True) for c, g in nv.items()}   # como data/sec: 12 en Mercator, unos 9 m
         for c in sorted(nv):
@@ -118,6 +136,7 @@ def main(shp):
             g = transform(a_geo, simpl[c])
             if dx:
                 g = transform(lambda x, y, z=None: (x + dx, y + dy), g)
+            out['h'] += huecos(len(out['cod']), g)
             out['cod'].append(c); out['poly'].append(codifica(g)); out['c23'].append(c23); out['madre'].append(-1 if c23 else madre)
         out['quita'] = [k for k in range(len(d['cod'])) if k not in sigue]
         f = os.path.join(DATOS, 'sec26', f'{p}.json')
