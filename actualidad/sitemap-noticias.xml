@@ -9,46 +9,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://mapaelectoral.es/actualidad/abstencion-psoe-investidura-feijoo-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Investidura de Feijóo: con la abstención del PSOE saldría elegido aunque Vox votara en contra</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/sanchez-116-diputados-psoe-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Sánchez dimite con 116 diputados y más votos que en 2023, pero menos porcentaje</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/voto-exterior-escanos-viernes-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Voto exterior (CERA): los escaños que pueden cambiar el viernes 4 de diciembre</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/derecha-techo-12-millones-pp-vox-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>PP y Vox rompen el techo de los 12 millones: 13,88 millones de votos, récord de la derecha</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/vox-gobierna-ayuntamientos-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Vox no sube más donde gobierna: en los ayuntamientos que comparte con el PP ganó 3,3 puntos el 29N y 3,4 en el resto</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mapaelectoral.es/actualidad/vox-vuelve-2019-comunidades-29n/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -86,6 +46,38 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>La participación se duplicó en la periferia de Melilla: lo que dicen los datos, mesa a mesa, sobre las sospechas del 29N</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/bipartidismo-pp-psoe-provincias-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>PP y PSOE pierden peso en 34 de las 52 provincias: el bipartidismo cae más en Cádiz y crece en Melilla</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/capitales-pp-vox-ranking-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Murcia, la capital que más vota a PP y Vox; San Sebastián, la que menos: el ránking de las 52 capitales</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/vox-sube-ciudades-grandes-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Vox sube en 103 de las 106 ciudades grandes: Logroño encabeza la lista y Madrid es la 91</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/psoe-capitales-ranking-29n/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>El PSOE cae más en las capitales andaluzas: Málaga, Cádiz y Sevilla encabezan su retroceso</news:title>
     </news:news>
   </url>
 </urlset>
