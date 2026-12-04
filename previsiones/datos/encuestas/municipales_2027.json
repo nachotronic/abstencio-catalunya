@@ -1,0 +1,6932 @@
+{
+ "fuente": "https://www.electografica.com",
+ "ciudades": {
+  "a-coruna": {
+   "nombre": "A Coruña",
+   "encuestas": [
+    {
+     "publicado": "2024-05-26",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 37.9,
+      "PSdeG-PSOE": 30.1,
+      "BNG": 16.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       5,
+       5
+      ],
+      "PSdeG-PSOE": [
+       10,
+       10
+      ],
+      "PP": [
+       12,
+       12
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.5,
+      "PSdeG-PSOE": 31.4,
+      "BNG": 13.7
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PSdeG-PSOE": 11,
+      "PP": 12
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#6AADE4"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2024/05/a-coruna-encuesta-sondaxe-240526.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2024/05/26/psoe-pierde-edil-coruna-favor-bng/0003_202405G26P3992.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-06-02",
+     "encuestadora": "DemosGal",
+     "cliente": "El Ideal Gallego",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 42.4,
+      "PSdeG-PSOE": 28.6,
+      "BNG": 18.5
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       5,
+       5
+      ],
+      "PSdeG-PSOE": [
+       9,
+       9
+      ],
+      "PP": [
+       13,
+       13
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.5,
+      "PSdeG-PSOE": 31.4,
+      "BNG": 13.7
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PSdeG-PSOE": 11,
+      "PP": 12
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#6AADE4"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2024/06/a-coruna-encuesta-demosgal-240602.html",
+     "fuente_original": "https://www.elidealgallego.com/articulo/a-coruna/ines-rey-perderia-concejales-celebraran-unas-nuevas-municipales-coruna-4852705",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-05-25",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.7,
+      "PSdeG-PSOE": 31.5,
+      "BNG": 17.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       5,
+       5
+      ],
+      "PSdeG-PSOE": [
+       10,
+       10
+      ],
+      "PP": [
+       12,
+       12
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.5,
+      "PSdeG-PSOE": 31.4,
+      "BNG": 13.7
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PSdeG-PSOE": 11,
+      "PP": 12
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#6AADE4"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/05/a-coruna-encuesta-sondaxe-250525.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2025/05/25/ines-rey-edil-volveria-necesitar-bng-gobernar-coruna/0003_202505G25P4993.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-07-06",
+     "encuestadora": "DemosGal",
+     "cliente": "El Ideal Gallego",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 41.8,
+      "PSdeG-PSOE": 30.3,
+      "BNG": 14.6,
+      "PODEMOS": 4.8,
+      "VOX": 4.1,
+      "SUMAR": 2.4,
+      "MAREA": 1.0,
+      "AV": 1.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       4,
+       4
+      ],
+      "PODEMOS": [
+       0,
+       1
+      ],
+      "PSdeG-PSOE": [
+       9,
+       10
+      ],
+      "PP": [
+       13,
+       13
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.5,
+      "PSdeG-PSOE": 31.4,
+      "BNG": 13.7,
+      "VOX": 3.9,
+      "MAREA": 4.9,
+      "AV": 2.2
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PODEMOS": 0,
+      "PSdeG-PSOE": 11,
+      "PP": 12
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#6AADE4",
+      "PODEMOS": "#9169F4",
+      "VOX": "#5AC035",
+      "SUMAR": "#E61455",
+      "MAREA": "#009FE3",
+      "AV": "#FFDD00"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/07/a-coruna-encuesta-demosgal-250706.html",
+     "fuente_original": "https://www.elidealgallego.com/articulo/a-coruna/pp-acaricia-mayoria-absoluta-psoe-desgasta-crisis-5356232",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-05-24",
+     "encuestadora": "DemosGal",
+     "cliente": "El Ideal Gallego",
+     "campo": "05/2026",
+     "muestra": "400 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 42.4,
+      "PSdeG-PSOE": 28.6,
+      "BNG": 13.9,
+      "POR CORUÑA": 6.4,
+      "VOX": 4.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       4,
+       4
+      ],
+      "POR CORUÑA": [
+       1,
+       1
+      ],
+      "PSdeG-PSOE": [
+       9,
+       9
+      ],
+      "PP": [
+       13,
+       13
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.5,
+      "PSdeG-PSOE": 31.4,
+      "BNG": 13.7,
+      "POR CORUÑA": 4.2,
+      "VOX": 3.9
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "POR CORUÑA": 0,
+      "PSdeG-PSOE": 11,
+      "PP": 12
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#76B3DD",
+      "POR CORUÑA": "#7E3A83",
+      "VOX": "#5AC035"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/05/a-coruna-encuesta-demosgal-260524.html",
+     "fuente_original": "https://www.elidealgallego.com/a-coruna/2026-05-24/pp-acaricia-mayoria-absoluta-cita-2027-falta-concejal-857428.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-05-24",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "14–21/05/2026",
+     "muestra": "400 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 38.5,
+      "PSdeG-PSOE": 30.1,
+      "BNG": 18.8,
+      "VOX": 4.5,
+      "POR CORUÑA": 3.8,
+      "MAREA": 0.7
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       6,
+       6
+      ],
+      "PSdeG-PSOE": [
+       9,
+       9
+      ],
+      "PP": [
+       12,
+       12
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.5,
+      "PSdeG-PSOE": 31.4,
+      "BNG": 13.7,
+      "VOX": 3.9,
+      "POR CORUÑA": 4.2,
+      "MAREA": 4.9
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PSdeG-PSOE": 11,
+      "PP": 12
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#76B3DD",
+      "VOX": "#5AC035",
+      "POR CORUÑA": "#7E3A83",
+      "MAREA": "#009FE3"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/05/a-coruna-encuesta-sondaxe-260524.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2026/05/23/ines-rey-cede-dos-actas-impulsarian-bng-igualar-mejor-marca/00031779565478127208855.htm",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "alicante": {
+   "nombre": "Alicante",
+   "encuestas": [
+    {
+     "publicado": "2024-10-01",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.0,
+      "PSOE": 25.1,
+      "VOX": 17.4,
+      "COMPROMÍS": 8.1,
+      "PODEM-EUPV": 4.2,
+      "CS": 2.7
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEM-EUPV": [
+       0,
+       0
+      ],
+      "COMPROMÍS": [
+       2,
+       3
+      ],
+      "PSOE": [
+       8,
+       8
+      ],
+      "PP": [
+       13,
+       13
+      ],
+      "VOX": [
+       5,
+       6
+      ]
+     },
+     "ref_voto": {
+      "PP": 40.7,
+      "PSOE": 25.9,
+      "VOX": 14.3,
+      "COMPROMÍS": 7.4,
+      "PODEM-EUPV": 5.0,
+      "CS": 3.2
+     },
+     "ref_escanos": {
+      "PODEM-EUPV": 1,
+      "COMPROMÍS": 2,
+      "PSOE": 8,
+      "PP": 14,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "PODEM-EUPV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      29,
+      29
+     ],
+     "mayoria": [
+      15,
+      15
+     ],
+     "url": "https://www.electografica.com/2024/10/alicante-alacant-encuesta-sym-consulting-241001.html",
+     "fuente_original": "https://alicante.elperiodicodeaqui.com/epda-noticias/sondeo-alicante-ciudad-pp-y-vox-sumarian-entre-18-y-19-concejales-si-se-celebrasen-ahora-las-elecciones-municipales-segun-un-sondeo-de-sym-consulting/350559",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-10-07",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 44.4,
+      "PSOE": 23.4,
+      "VOX": 14.6,
+      "COMPROMÍS": 7.1,
+      "PODEM-EUPV": 5.4
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEM-EUPV": [
+       1,
+       1
+      ],
+      "COMPROMÍS": [
+       2,
+       2
+      ],
+      "PSOE": [
+       7,
+       7
+      ],
+      "PP": [
+       15,
+       15
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 40.7,
+      "PSOE": 25.9,
+      "VOX": 14.3,
+      "COMPROMÍS": 7.4,
+      "PODEM-EUPV": 5.0
+     },
+     "ref_escanos": {
+      "PODEM-EUPV": 1,
+      "COMPROMÍS": 2,
+      "PSOE": 8,
+      "PP": 14,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "PODEM-EUPV": "#583261"
+     },
+     "total": [
+      29,
+      29
+     ],
+     "mayoria": [
+      15,
+      15
+     ],
+     "url": "https://www.electografica.com/2024/10/alicante-alacant-encuesta-demoscopia-servicios-241007.html",
+     "fuente_original": "https://www.esdiario.com/comunidad-valenciana/alicante/241007/144320/encuesta-alicante-octubre-2024.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-06-06",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 40.3,
+      "PSOE": 20.9,
+      "VOX": 18.1,
+      "COMPROMÍS": 11.9,
+      "PODEM-EUPV": 4.1,
+      "CS": 0.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEM-EUPV": [
+       0,
+       0
+      ],
+      "COMPROMÍS": [
+       3,
+       4
+      ],
+      "PSOE": [
+       6,
+       7
+      ],
+      "PP": [
+       13,
+       13
+      ],
+      "VOX": [
+       6,
+       6
+      ]
+     },
+     "ref_voto": {
+      "PP": 40.7,
+      "PSOE": 25.9,
+      "VOX": 14.3,
+      "COMPROMÍS": 7.4,
+      "PODEM-EUPV": 5.0,
+      "CS": 3.2
+     },
+     "ref_escanos": {
+      "PODEM-EUPV": 1,
+      "COMPROMÍS": 2,
+      "PSOE": 8,
+      "PP": 14,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "PODEM-EUPV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      29,
+      29
+     ],
+     "mayoria": [
+      15,
+      15
+     ],
+     "url": "https://www.electografica.com/2025/06/alicante-alacant-encuesta-sym-consulting-250606.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1930918511989215712",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "badajoz": {
+   "nombre": "Badajoz",
+   "encuestas": [
+    {
+     "publicado": "2025-06-04",
+     "encuestadora": "Target Point",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 44.2,
+      "PSOE": 31.7,
+      "VOX": 12.3,
+      "PODEMOS-IU-AV": 4.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       10,
+       10
+      ],
+      "PP": [
+       14,
+       14
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.4,
+      "PSOE": 31.6,
+      "VOX": 10.2,
+      "PODEMOS-IU-AV": 4.1
+     },
+     "ref_escanos": {
+      "PSOE": 10,
+      "PP": 14,
+      "VOX": 3
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/06/badajoz-encuesta-target-point-250604.html",
+     "fuente_original": "https://www.hoy.es/badajoz/pp-revalidaria-mayoria-absoluta-gragera-politico-mejor-20250604195918-nt.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "barcelona": {
+   "nombre": "Barcelona",
+   "encuestas": [
+    {
+     "publicado": "2024-09-23",
+     "encuestadora": "GESOP",
+     "cliente": "El Periódico",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSC-CP": 23.1,
+      "JUNTS": 18.4,
+      "BCOMÚ-C": 17.0,
+      "ERC-AM": 11.2,
+      "PP": 9.5,
+      "VOX": 5.8,
+      "CUP-AMUNT": 5.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "CUP-AMUNT": [
+       0,
+       1
+      ],
+      "JUNTS": [
+       8,
+       9
+      ],
+      "ERC-AM": [
+       5,
+       5
+      ],
+      "BCOMÚ-C": [
+       8,
+       8
+      ],
+      "PSC-CP": [
+       11,
+       12
+      ],
+      "PP": [
+       4,
+       4
+      ],
+      "VOX": [
+       2,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PSC-CP": 19.8,
+      "BCOMÚ-C": 19.8,
+      "ERC-AM": 11.2,
+      "PP": 9.2,
+      "VOX": 5.7,
+      "CUP-AMUNT": 3.8
+     },
+     "ref_escanos": {
+      "CUP-AMUNT": 0,
+      "JUNTS": 11,
+      "ERC-AM": 5,
+      "BCOMÚ-C": 9,
+      "PSC-CP": 10,
+      "PP": 4,
+      "VOX": 2
+     },
+     "color": {
+      "PSC-CP": "#E30613",
+      "JUNTS": "#20C0B2",
+      "BCOMÚ-C": "#CD0707",
+      "ERC-AM": "#FFB232",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "CUP-AMUNT": "#FEED00"
+     },
+     "total": [
+      41,
+      41
+     ],
+     "mayoria": [
+      21,
+      21
+     ],
+     "url": "https://www.electografica.com/2024/09/barcelona-encuesta-gesop-240923.html",
+     "fuente_original": "https://www.elperiodico.com/es/politica/20240923/encuesta-elecciones-barcelona-ayuntamiento-gesop-108383519",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-09-24",
+     "encuestadora": "GESOP",
+     "cliente": "El Periódico",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSC-CP": 23.5,
+      "JUNTS": 14.8,
+      "BCOMÚ-C": 14.2,
+      "ERC-AM": 13.0,
+      "PP": 8.2,
+      "VOX": 7.0,
+      "ALIANÇA.CAT": 5.4,
+      "CUP-AMUNT": 5.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "ALIANÇA.CAT": [
+       2,
+       2
+      ],
+      "CUP-AMUNT": [
+       0,
+       2
+      ],
+      "JUNTS": [
+       7,
+       7
+      ],
+      "ERC-AM": [
+       6,
+       6
+      ],
+      "BCOMÚ-C": [
+       6,
+       7
+      ],
+      "PSC-CP": [
+       11,
+       12
+      ],
+      "PP": [
+       3,
+       4
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PSC-CP": 19.8,
+      "BCOMÚ-C": 19.8,
+      "ERC-AM": 11.2,
+      "PP": 9.2,
+      "VOX": 5.7,
+      "CUP-AMUNT": 3.8
+     },
+     "ref_escanos": {
+      "CUP-AMUNT": 0,
+      "JUNTS": 11,
+      "ERC-AM": 5,
+      "BCOMÚ-C": 9,
+      "PSC-CP": 10,
+      "PP": 4,
+      "VOX": 2
+     },
+     "color": {
+      "PSC-CP": "#E30613",
+      "JUNTS": "#20C0B2",
+      "BCOMÚ-C": "#CD0707",
+      "ERC-AM": "#F95838",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "ALIANÇA.CAT": "#0F4C81",
+      "CUP-AMUNT": "#F2CB05"
+     },
+     "total": [
+      41,
+      41
+     ],
+     "mayoria": [
+      21,
+      21
+     ],
+     "url": "https://www.electografica.com/2025/09/barcelona-encuesta-gesop-250924.html",
+     "fuente_original": "https://www.elperiodico.com/es/politica/20250924/encuesta-elecciones-barcelona-ayuntamiento-121847297",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-01-28",
+     "encuestadora": "Celeste-Tel",
+     "cliente": "ERC a partir de los datos del",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PSC-CP": 20.5,
+      "ERC-AM": 16.5,
+      "BCOMÚ-C": 15.1,
+      "JUNTS": 11.6,
+      "ALIANÇA.CAT": 10.0,
+      "PP": 9.5,
+      "VOX": 6.1,
+      "CUP-AMUNT": 4.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "ALIANÇA.CAT": [
+       5,
+       5
+      ],
+      "JUNTS": [
+       6,
+       6
+      ],
+      "ERC-AM": [
+       8,
+       8
+      ],
+      "BCOMÚ-C": [
+       7,
+       7
+      ],
+      "PSC-CP": [
+       10,
+       10
+      ],
+      "PP": [
+       4,
+       4
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PSC-CP": 19.8,
+      "ERC-AM": 11.2,
+      "BCOMÚ-C": 19.8,
+      "PP": 9.2,
+      "VOX": 5.7,
+      "CUP-AMUNT": 3.8
+     },
+     "ref_escanos": {
+      "JUNTS": 11,
+      "ERC-AM": 5,
+      "BCOMÚ-C": 9,
+      "PSC-CP": 10,
+      "PP": 4,
+      "VOX": 2
+     },
+     "color": {
+      "PSC-CP": "#E30613",
+      "ERC-AM": "#F95838",
+      "BCOMÚ-C": "#CD0707",
+      "JUNTS": "#20C0B2",
+      "ALIANÇA.CAT": "#0F4C81",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "CUP-AMUNT": "#F2CB05"
+     },
+     "total": [
+      41,
+      43
+     ],
+     "mayoria": [
+      21,
+      22
+     ],
+     "url": "https://www.electografica.com/2026/01/barcelona-encuesta-celeste-tel-260128.html",
+     "fuente_original": "https://naciodigital.cat/politica/enquesta-barcelona-psc-guanyaria-eleccions-erc-alca.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-09-24",
+     "encuestadora": "GESOP",
+     "cliente": "Prensa Ibérica",
+     "campo": "10-21/09/2026",
+     "muestra": "802 entrevistas",
+     "interna": false,
+     "voto": {
+      "PSC-CP": 20.2,
+      "ERC-AM": 14.0,
+      "BCOMÚ-C": 12.2,
+      "JUNTS": 11.9,
+      "ALIANÇA.CAT": 11.5,
+      "PP": 8.3,
+      "VOX": 7.5,
+      "CUP-AMUNT": 6.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "ALIANÇA.CAT": [
+       5,
+       6
+      ],
+      "CUP-AMUNT": [
+       2,
+       3
+      ],
+      "CAT-JUNTS+": [
+       5,
+       6
+      ],
+      "ERC-AM": [
+       6,
+       7
+      ],
+      "BCOMÚ-C": [
+       5,
+       6
+      ],
+      "PSC-CP": [
+       9,
+       10
+      ],
+      "PP": [
+       3,
+       4
+      ],
+      "VOX": [
+       3,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PSC-CP": 19.8,
+      "ERC-AM": 11.2,
+      "BCOMÚ-C": 19.8,
+      "JUNTS": 22.5,
+      "ALIANÇA.CAT": 0.0,
+      "PP": 9.2,
+      "VOX": 5.7,
+      "CUP-AMUNT": 3.8
+     },
+     "ref_escanos": {
+      "CUP-AMUNT": 0,
+      "CAT-JUNTS+": 11,
+      "ERC-AM": 5,
+      "BCOMÚ-C": 9,
+      "PSC-CP": 10,
+      "PP": 4,
+      "VOX": 2
+     },
+     "color": {
+      "PSC-CP": "#E30613",
+      "ERC-AM": "#F95838",
+      "BCOMÚ-C": "#CC0037",
+      "JUNTS": "#20C0B2",
+      "ALIANÇA.CAT": "#0F4C81",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "CUP-AMUNT": "#F2CB05"
+     },
+     "total": [
+      41,
+      43
+     ],
+     "mayoria": [
+      21,
+      22
+     ],
+     "url": "https://www.electografica.com/2026/09/barcelona-encuesta-gesop-260924.html",
+     "fuente_original": "https://www.elperiodico.com/es/barcelona/20260924/encuesta-elecciones-municipales-barcelona-sondeo-134593579",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-10-17",
+     "encuestadora": "GAPS",
+     "cliente": "Junts",
+     "campo": "12-25/09/2026",
+     "muestra": "800 entrevistas",
+     "interna": true,
+     "voto": {
+      "PSC-CP": 18.5,
+      "ERC-AM": 16.3,
+      "JUNTS": 15.3,
+      "BCOMÚ-C": 13.8,
+      "PP": 9.3,
+      "ALIANÇA.CAT": 8.9,
+      "VOX": 7.6,
+      "CUP-AMUNT": 4.4
+     },
+     "voto_texto": {},
+     "escanos": {
+      "ALIANÇA.CAT": [
+       3,
+       6
+      ],
+      "CUP-AMUNT": [
+       0,
+       2
+      ],
+      "CAT-JUNTS+": [
+       6,
+       8
+      ],
+      "ERC-AM": [
+       7,
+       9
+      ],
+      "BCOMÚ-C": [
+       5,
+       7
+      ],
+      "PSC-CP": [
+       8,
+       10
+      ],
+      "PP": [
+       4,
+       5
+      ],
+      "VOX": [
+       3,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PSC-CP": 19.8,
+      "ERC-AM": 11.2,
+      "JUNTS": 22.5,
+      "BCOMÚ-C": 19.8,
+      "PP": 9.2,
+      "ALIANÇA.CAT": 0.0,
+      "VOX": 5.7,
+      "CUP-AMUNT": 3.8
+     },
+     "ref_escanos": {
+      "CUP-AMUNT": 0,
+      "CAT-JUNTS+": 11,
+      "ERC-AM": 5,
+      "BCOMÚ-C": 9,
+      "PSC-CP": 10,
+      "PP": 4,
+      "VOX": 2
+     },
+     "color": {
+      "PSC-CP": "#E30613",
+      "ERC-AM": "#F95838",
+      "JUNTS": "#20C0B2",
+      "BCOMÚ-C": "#CC0037",
+      "PP": "#005497",
+      "ALIANÇA.CAT": "#0F4C81",
+      "VOX": "#5AC035",
+      "CUP-AMUNT": "#F2CB05"
+     },
+     "total": [
+      41,
+      43
+     ],
+     "mayoria": [
+      21,
+      22
+     ],
+     "url": "https://www.electografica.com/2026/10/barcelona-encuesta-gaps-261017.html",
+     "fuente_original": "https://www.elnacional.cat/es/barcelona/collboni-se-estanca-mientras-alamany-marti-se-disputarian-segundo-puesto-segun-encuesta-junts_1710679_102.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "bilbao": {
+   "nombre": "Bilbao",
+   "encuestas": [
+    {
+     "publicado": "2025-07-29",
+     "encuestadora": "Gizaker",
+     "cliente": "el",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "EAJ-PNV": 37.4,
+      "EH BILDU": 21.9,
+      "PSE-EE": 14.9,
+      "PP": 10.9,
+      "PODEMOS-AV": 6.0,
+      "VOX": 5.2,
+      "SUMAR": 1.4
+     },
+     "voto_texto": {},
+     "escanos": {
+      "EH BILDU": [
+       7,
+       7
+      ],
+      "EAJ-PNV": [
+       12,
+       12
+      ],
+      "PODEMOS-AV": [
+       1,
+       2
+      ],
+      "PSE-EE": [
+       4,
+       5
+      ],
+      "PP": [
+       3,
+       3
+      ],
+      "VOX": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {
+      "EAJ-PNV": 36.6,
+      "EH BILDU": 18.9,
+      "PSE-EE": 16.4,
+      "PP": 12.1,
+      "VOX": 3.4
+     },
+     "ref_escanos": {
+      "EH BILDU": 6,
+      "EAJ-PNV": 12,
+      "PODEMOS-AV": 2,
+      "PSE-EE": 5,
+      "PP": 4,
+      "VOX": 0
+     },
+     "color": {
+      "EAJ-PNV": "#01853A",
+      "EH BILDU": "#08A3A6",
+      "PSE-EE": "#E30613",
+      "PP": "#005497",
+      "PODEMOS-AV": "#583261",
+      "VOX": "#5AC035",
+      "SUMAR": "#E61455"
+     },
+     "total": [
+      29,
+      29
+     ],
+     "mayoria": [
+      15,
+      15
+     ],
+     "url": "https://www.electografica.com/2025/07/bilbao-encuesta-gizaker-250729.html",
+     "fuente_original": "https://www.bilbao.eus/cs/Satellite?c=BIO_Noticia_FA&cid=1279242879113&language=es&pageid=3000075248&pagename=Bilbaonet%2FBIO_Noticia_FA%2FBIO_Noticia",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "cadiz": {
+   "nombre": "Cádiz",
+   "encuestas": [
+    {
+     "publicado": "2025-06-06",
+     "encuestadora": "Social Data",
+     "cliente": "Publicaciones del Sur",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 44.9,
+      "PSOE": 21.0,
+      "AIG": 17.9,
+      "VOX": 4.8,
+      "AHORA CÁDIZ": 0.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "AIG": [
+       5,
+       6
+      ],
+      "PSOE": [
+       6,
+       7
+      ],
+      "PP": [
+       14,
+       15
+      ],
+      "VOX": [
+       0,
+       1
+      ]
+     },
+     "ref_voto": {
+      "PP": 40.1,
+      "PSOE": 20.0,
+      "AIG": 19.6,
+      "VOX": 4.6,
+      "AHORA CÁDIZ": 3.8
+     },
+     "ref_escanos": {
+      "AIG": 6,
+      "PSOE": 7,
+      "PP": 14,
+      "VOX": 0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "AIG": "#00B59B",
+      "VOX": "#5AC035",
+      "AHORA CÁDIZ": "#ffcc33"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/06/cadiz-encuesta-social-data-250605.html",
+     "fuente_original": "https://andaluciainformacion.es/andalucia/1901674/el-pp-refuerza-su-mayoria-absoluta-con-15-ediles-en-cadiz-y-adelante-pierde-uno/",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-11-03",
+     "encuestadora": "Social Data",
+     "cliente": "No publicado",
+     "campo": "09-20/10/2026",
+     "muestra": "600 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 42.6,
+      "AIG": 26.0,
+      "PSOE": 18.2,
+      "VOX": 6.1,
+      "AHORA CÁDIZ": 2.1
+     },
+     "voto_texto": {},
+     "escanos": {
+      "AIG": [
+       8,
+       8
+      ],
+      "PSOE": [
+       5,
+       5
+      ],
+      "PP": [
+       13,
+       13
+      ],
+      "VOX": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {
+      "PP": 40.1,
+      "AIG": 19.6,
+      "PSOE": 20.0,
+      "VOX": 4.6,
+      "AHORA CÁDIZ": 3.8
+     },
+     "ref_escanos": {
+      "AIG": 6,
+      "PSOE": 7,
+      "PP": 14,
+      "VOX": 0
+     },
+     "color": {
+      "PP": "#005497",
+      "AIG": "#00B59B",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "AHORA CÁDIZ": "#ffcc33"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/11/cadiz-encuesta-social-data-261102.html",
+     "fuente_original": "https://www.andaluciainformacion.es/articulo/cadiz-local/bruno-garcia-roza-mayoria-absoluta-vox-obtendria-primer-concejal/202611022246553524179.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "castellon": {
+   "nombre": "Castelló de la Plana",
+   "encuestas": [
+    {
+     "publicado": "2024-06-03",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.3,
+      "PSOE": 25.0,
+      "VOX": 15.4,
+      "COMPROMÍS": 11.4,
+      "PODEM-EUPV": 3.1,
+      "SOM CS": 1.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       3,
+       3
+      ],
+      "PSOE": [
+       7,
+       8
+      ],
+      "PP": [
+       12,
+       12
+      ],
+      "VOX": [
+       4,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.9,
+      "PSOE": 28.3,
+      "VOX": 13.4,
+      "COMPROMÍS": 11.9,
+      "PODEM-EUPV": 3.4,
+      "SOM CS": 2.6
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 3,
+      "PSOE": 9,
+      "PP": 11,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "PODEM-EUPV": "#583261",
+      "SOM CS": "#204F20"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2024/06/castello-de-la-plana-encuesta-sym-consulting-240603.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1797672752306090424",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-10-04",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 36.1,
+      "PSOE": 27.6,
+      "VOX": 16.1,
+      "COMPROMÍS": 12.0,
+      "PODEM-EUPV": 3.6,
+      "SOM CS": 1.9
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       3,
+       4
+      ],
+      "PSOE": [
+       8,
+       8
+      ],
+      "PP": [
+       11,
+       11
+      ],
+      "VOX": [
+       4,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.9,
+      "PSOE": 28.3,
+      "VOX": 13.4,
+      "COMPROMÍS": 11.9,
+      "PODEM-EUPV": 3.4,
+      "SOM CS": 2.6
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 3,
+      "PSOE": 9,
+      "PP": 11,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "PODEM-EUPV": "#583261",
+      "SOM CS": "#204F20"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2024/10/castello-de-la-plana-encuesta-sym-consulting-241004.html",
+     "fuente_original": "https://castellon.elperiodicodeaqui.com/epda-noticias/el-pp-y-vox-consolidan-su-mayoria-en-el-ayuntamiento-de-castello-de-la-plana-con-15-16-concejales/350893",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-10-06",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.5,
+      "PSOE": 27.1,
+      "VOX": 11.8,
+      "COMPROMÍS": 10.5,
+      "PODEM-EUPV": 4.1,
+      "SOM CS": 2.4
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       3,
+       3
+      ],
+      "PSOE": [
+       8,
+       8
+      ],
+      "PP": [
+       13,
+       13
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.9,
+      "PSOE": 28.3,
+      "VOX": 13.4,
+      "COMPROMÍS": 11.9,
+      "PODEM-EUPV": 3.4,
+      "SOM CS": 2.6
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 3,
+      "PSOE": 9,
+      "PP": 11,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "PODEM-EUPV": "#583261",
+      "SOM CS": "#204F20"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2024/10/castello-encuesta-demoscopia-servicios-241006.html",
+     "fuente_original": "https://www.esdiario.com/comunidad-valenciana/castellon/241006/144285/encuesta-castellon-octubre-2024.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-02-01",
+     "encuestadora": "SyM Consulting",
+     "cliente": "El Periódico de Aquí",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 33.8,
+      "PSOE": 27.4,
+      "VOX": 15.0,
+      "COMPROMÍS": 11.2,
+      "SOM CS": 5.5,
+      "PODEM-EUPV": 3.4
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       3,
+       3
+      ],
+      "PSOE": [
+       8,
+       9
+      ],
+      "SOM CS": [
+       1,
+       1
+      ],
+      "PP": [
+       10,
+       11
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.9,
+      "PSOE": 28.3,
+      "VOX": 13.4,
+      "COMPROMÍS": 11.9,
+      "SOM CS": 2.6,
+      "PODEM-EUPV": 3.4
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 3,
+      "PSOE": 9,
+      "SOM CS": 0,
+      "PP": 11,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "SOM CS": "#204F20",
+      "PODEM-EUPV": "#583261"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/02/castello-encuesta-sym-consulting-250131.html",
+     "fuente_original": "https://castellon.elperiodicodeaqui.com/epda-noticias/el-pp-y-vox-consolidan-su-mayoria-en-el-ayuntamiento-de-castello-de-la-plana-con-15-16-concejales/350893",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-06-06",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 33.8,
+      "PSOE": 25.6,
+      "VOX": 19.2,
+      "COMPROMÍS": 13.1,
+      "PODEM-EUPV": 3.0,
+      "SOM CS": 2.1
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       4,
+       4
+      ],
+      "PSOE": [
+       7,
+       8
+      ],
+      "PP": [
+       10,
+       10
+      ],
+      "VOX": [
+       5,
+       6
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.9,
+      "PSOE": 28.3,
+      "VOX": 13.4,
+      "COMPROMÍS": 11.9,
+      "PODEM-EUPV": 3.4,
+      "SOM CS": 2.6
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 3,
+      "PSOE": 9,
+      "PP": 11,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "PODEM-EUPV": "#583261",
+      "SOM CS": "#204F20"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/06/castello-de-la-plana-encuesta-sym-consulting-250606.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1931021811828859128",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-05-28",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "Actualidad Castellón",
+     "campo": "25–26/05/2026",
+     "muestra": "600 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 41.4,
+      "PSOE": 25.3,
+      "VOX": 14.3,
+      "COMPROMÍS": 12.5,
+      "PODEM-EUPV": 2.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       3,
+       3
+      ],
+      "PSOE": [
+       7,
+       7
+      ],
+      "PP": [
+       13,
+       13
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.9,
+      "PSOE": 28.3,
+      "VOX": 13.4,
+      "COMPROMÍS": 11.9,
+      "PODEM-EUPV": 3.4
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 3,
+      "PSOE": 9,
+      "PP": 11,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "PODEM-EUPV": "#583261"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/05/castello-de-la-plana-encuesta-demoscopia-servicios-260527.html",
+     "fuente_original": "https://actualidadcastellon.com/pp-carrasco-roza-mayoria-absoluta-castellon-falta-un-concejal/",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-08-06",
+     "encuestadora": "SyM Consulting",
+     "cliente": "El Periódico de Aquí",
+     "campo": "01–06/06/2026",
+     "muestra": "890 entrevistas",
+     "interna": false,
+     "voto": {},
+     "voto_texto": {},
+     "escanos": {
+      "PODEM-EUPV": [
+       1,
+       1
+      ],
+      "COMPROMÍS": [
+       4,
+       4
+      ],
+      "PSOE": [
+       7,
+       8
+      ],
+      "PP": [
+       11,
+       12
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 35.9,
+      "PSOE": 28.3,
+      "VOX": 13.4,
+      "COMPROMÍS": 11.9,
+      "PODEM-EUPV": 3.4
+     },
+     "ref_escanos": {
+      "PODEM-EUPV": 0,
+      "COMPROMÍS": 3,
+      "PSOE": 9,
+      "PP": 11,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "COMPROMÍS": "#FF6720",
+      "PODEM-EUPV": "#583261"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/08/castellon-encuesta-sym-consulting-260806.html",
+     "fuente_original": "https://www.elperiodicodeaqui.com/castellon/encuesta-consolida-mayoria-pp-vox-en-castellon-mientras-psoe-pierde-terreno-compromis-gana-fuerza_100119508_102.html",
+     "proxima": "2027",
+     "corregida": true
+    }
+   ]
+  },
+  "ciudad-real": {
+   "nombre": "Ciudad Real",
+   "encuestas": [
+    {
+     "publicado": "2026-05-09",
+     "encuestadora": "NC Report",
+     "cliente": "Diario Lanza",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 41.6,
+      "PSOE": 32.5,
+      "VOX": 18.0,
+      "UNIDAS-IU-PODEMOS": 3.7,
+      "CS": 2.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       8,
+       8
+      ],
+      "CS": [
+       0,
+       0
+      ],
+      "PP": [
+       12,
+       12
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 39.7,
+      "PSOE": 34.5,
+      "VOX": 14.4,
+      "UNIDAS-IU-PODEMOS": 4.9,
+      "CS": 5.0
+     },
+     "ref_escanos": {
+      "PSOE": 9,
+      "CS": 1,
+      "PP": 11,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "UNIDAS-IU-PODEMOS": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2026/05/ciudad-real-encuesta-nc-report-260509.html",
+     "fuente_original": "https://www.lanzadigital.com/provincia/ciudad-real/el-ayuntamiento-de-ciudad-real-mas-de-derechas-que-nunca-pp-y-vox-se-comen-a-cs-y-el-psoe-baja/",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "cuenca": {
+   "nombre": "Cuenca",
+   "encuestas": [
+    {
+     "publicado": "2025-11-23",
+     "encuestadora": "Nc Report",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 33.4,
+      "PSOE": 32.5,
+      "VOX": 10.5,
+      "CNU": 9.5,
+      "PODEMOS-IU-EQUO": 6.5,
+      "+CU-EV": 3.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEMOS-IU-EQUO": [
+       1,
+       1
+      ],
+      "PSOE": [
+       9,
+       9
+      ],
+      "CNU": [
+       2,
+       2
+      ],
+      "PP": [
+       10,
+       10
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 31.7,
+      "PSOE": 35.0,
+      "VOX": 8.0,
+      "CNU": 8.4,
+      "PODEMOS-IU-EQUO": 8.0,
+      "+CU-EV": 3.6
+     },
+     "ref_escanos": {
+      "PODEMOS-IU-EQUO": 2,
+      "PSOE": 10,
+      "CNU": 2,
+      "PP": 9,
+      "VOX": 2
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "CNU": "#06A6A1",
+      "PODEMOS-IU-EQUO": "#3BA68C",
+      "+CU-EV": "#000"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2025/11/cuenca-encuesta-nc-report-251123.html",
+     "fuente_original": "https://www.vocesdecuenca.com/cuenca/encuesta-el-pp-ganaria-las-elecciones-municipales-en-cuenca-y-le-bastaria-la-abstencion-de-vox-para-gobernar/",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "guadalajara": {
+   "nombre": "Guadalajara",
+   "encuestas": [
+    {
+     "publicado": "2026-05-29",
+     "encuestadora": "Idus3",
+     "cliente": "No publicado",
+     "campo": "04–08/05/2026",
+     "muestra": "700 entrevistas",
+     "interna": false,
+     "voto": {
+      "PSOE": 42.6,
+      "PP": 29.0,
+      "VOX": 18.9,
+      "AIKE": 5.8,
+      "UNIDAS-PODEMOS-IU-AV": 1.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       12,
+       13
+      ],
+      "PP": [
+       7,
+       8
+      ],
+      "VOX": [
+       4,
+       5
+      ],
+      "AIKE": [
+       0,
+       1
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 40.4,
+      "PP": 31.5,
+      "VOX": 15.8,
+      "AIKE": 5.2,
+      "UNIDAS-PODEMOS-IU-AV": 3.4
+     },
+     "ref_escanos": {
+      "AIKE": 1,
+      "PSOE": 11,
+      "PP": 9,
+      "VOX": 4
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "AIKE": "#92D050",
+      "UNIDAS-PODEMOS-IU-AV": "#583261"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2026/05/guadalajara-encuesta-idus3-260529.html",
+     "fuente_original": "https://nuevaalcarria.com/articulos/alberto-rojo-rozaria-la-mayoria-absoluta-frente-a-otro-posible-pacto-de-ana-guarinos-con-vox",
+     "proxima": "2027",
+     "corregida": true
+    }
+   ]
+  },
+  "huesca": {
+   "nombre": "Huesca",
+   "encuestas": [
+    {
+     "publicado": "2024-04-23",
+     "encuestadora": "A+M",
+     "cliente": "Heraldo de Aragón",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.1,
+      "PSOE": 38.5,
+      "VOX": 9.7,
+      "CHA": 4.6,
+      "CH": 2.5,
+      "PODEMOS-AV": 1.9,
+      "PAR": 1.3
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       11,
+       11
+      ],
+      "PP": [
+       12,
+       12
+      ],
+      "VOX": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.1,
+      "PSOE": 28.3,
+      "VOX": 10.5,
+      "CHA": 4.4,
+      "CH": 4.5,
+      "PODEMOS-AV": 4.7,
+      "PAR": 2.2
+     },
+     "ref_escanos": {
+      "PSOE": 10,
+      "PP": 12,
+      "VOX": 3
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "CHA": "#AC001D",
+      "CH": "#CD0707",
+      "PODEMOS-AV": "#9169F4",
+      "PAR": "#FFBA09"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2024/04/huesca-encuesta-am-240423.html",
+     "fuente_original": "https://www.heraldo.es/noticias/aragon/2024/04/23/orduna-mantendria-concejales-psoe-recortaria-distancias-encuesta-1728417.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-04-23",
+     "encuestadora": "A+M",
+     "cliente": "Heraldo de Aragón",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 38.2,
+      "PSOE": 32.1,
+      "VOX": 10.2,
+      "CHA": 4.4,
+      "CH": 3.5,
+      "PODEMOS-AV": 2.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       10,
+       10
+      ],
+      "PP": [
+       12,
+       12
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.1,
+      "PSOE": 28.3,
+      "VOX": 10.5,
+      "CHA": 4.4,
+      "CH": 4.5,
+      "PODEMOS-AV": 4.7
+     },
+     "ref_escanos": {
+      "PSOE": 10,
+      "PP": 12,
+      "VOX": 3
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "CHA": "#AC001D",
+      "CH": "#CD0707",
+      "PODEMOS-AV": "#9169F4"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2025/04/huesca-encuesta-am-250423.html",
+     "fuente_original": "https://www.heraldo.es/noticias/aragon/huesca/2025/04/23/orduna-mantendria-los-12-ediles-el-psoe-resistiria-con-10-y-vox-aguantaria-con-3-1817174.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-10-12",
+     "encuestadora": "A+M",
+     "cliente": "Heraldo de Aragón",
+     "campo": "01-06/10/2026",
+     "muestra": "750 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 30.2,
+      "PSOE": 27.7,
+      "VOX": 18.7,
+      "CHA": 9.2,
+      "CH": 4.9,
+      "PODEMOS-AV": 3.2
+     },
+     "voto_texto": {},
+     "escanos": {
+      "CHA": [
+       2,
+       2
+      ],
+      "PSOE": [
+       8,
+       8
+      ],
+      "PP": [
+       9,
+       9
+      ],
+      "VOX": [
+       6,
+       6
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.1,
+      "PSOE": 28.3,
+      "VOX": 10.5,
+      "CHA": 4.4,
+      "CH": 4.5,
+      "PODEMOS-AV": 4.7
+     },
+     "ref_escanos": {
+      "CHA": 0,
+      "PSOE": 10,
+      "PP": 12,
+      "VOX": 3
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "CHA": "#C41526",
+      "CH": "#CD0707",
+      "PODEMOS-AV": "#9169F4"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2026/10/huesca-encuesta-am-261012.html",
+     "fuente_original": "https://www.heraldo.es/noticias/aragon/huesca/2026/10/12/pp-venceria-nuevo-huesca-pero-dependeria-aun-mas-vox-por-su-fuerte-crecimiento-2058545.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "las-palmas-de-gran-canaria": {
+   "nombre": "Las Palmas de Gran Canaria",
+   "encuestas": [
+    {
+     "publicado": "2026-06-10",
+     "encuestadora": "Gabinete Canario de Estudios de Mercado y Opinión Pública",
+     "cliente": "Atlántico Hoy",
+     "campo": "19–25/05/2026",
+     "muestra": "279 entrevistas",
+     "interna": false,
+     "voto": {
+      "PSOE": 26.5,
+      "PP": 26.5,
+      "VOX": 15.5,
+      "CCa": 6.5,
+      "1ºCAN": 6.5,
+      "NC-FAC": 5.5
+     },
+     "voto_texto": {
+      "PSOE": "26 / 27",
+      "PP": "26 / 27",
+      "VOX": "15 / 16",
+      "CCa": "6 / 7",
+      "1ºCAN": "6 / 7",
+      "NC-FAC": "5 / 6"
+     },
+     "escanos": {
+      "USP": [
+       0,
+       0
+      ],
+      "NC-FAC": [
+       1,
+       2
+      ],
+      "PSOE": [
+       9,
+       10
+      ],
+      "1ºCAN": [
+       2,
+       2
+      ],
+      "CCa": [
+       2,
+       2
+      ],
+      "PP": [
+       9,
+       10
+      ],
+      "VOX": [
+       5,
+       6
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 33.1,
+      "PP": 27.2,
+      "VOX": 11.3,
+      "CCa": 5.2,
+      "1ºCAN": 0.0,
+      "NC-FAC": 6.1
+     },
+     "ref_escanos": {
+      "USP": 1,
+      "NC-FAC": 2,
+      "PSOE": 12,
+      "CCa": 1,
+      "PP": 9,
+      "VOX": 4
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "CCa": "#25BAF2",
+      "1ºCAN": "#0099A9",
+      "NC-FAC": "#97BF0A"
+     },
+     "total": [
+      29,
+      29
+     ],
+     "mayoria": [
+      15,
+      15
+     ],
+     "url": "https://www.electografica.com/2026/06/las-palmas-de-gran-canaria-encuesta-gabinete-canario-260610.html",
+     "fuente_original": "https://www.atlanticohoy.com/palmas/palmas-gran-canaria-apunta-cambio-pp-podria-recuperar-alcaldia-con-vox_1562684_102.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "leon": {
+   "nombre": "León",
+   "encuestas": [
+    {
+     "publicado": "2024-11-21",
+     "encuestadora": "Metroscopia",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 36.2,
+      "PP": 27.9,
+      "UPL": 22.1,
+      "VOX": 8.2,
+      "PODEMOS-IU": 3.5
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       11,
+       11
+      ],
+      "UPL": [
+       6,
+       6
+      ],
+      "PP": [
+       8,
+       8
+      ],
+      "VOX": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 35.3,
+      "PP": 29.0,
+      "UPL": 19.1,
+      "VOX": 8.9,
+      "PODEMOS-IU": 3.4
+     },
+     "ref_escanos": {
+      "PSOE": 11,
+      "UPL": 5,
+      "PP": 9,
+      "VOX": 2
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "UPL": "#b71966",
+      "VOX": "#5AC035",
+      "PODEMOS-IU": "#583261"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2024/11/leon-encuesta-metroscopia-241121.html",
+     "fuente_original": "https://static.eldiario.es/eldiario/public/content/file/original/2024/1121/10/metroscopia-situacion-politica-en-la-provincia-de-leon-pdf.pdf",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-07-13",
+     "encuestadora": "SyM Consulting",
+     "cliente": "La Nueva Crónica",
+     "campo": "09–13/06/2026",
+     "muestra": "860 entrevistas",
+     "interna": false,
+     "voto": {
+      "PSOE": 31.9,
+      "PP": 29.9,
+      "UPL": 17.9,
+      "VOX": 9.5,
+      "PODEMOS-IU": 6.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       9,
+       9
+      ],
+      "PP": [
+       9,
+       9
+      ],
+      "UPL": [
+       5,
+       5
+      ],
+      "VOX": [
+       2,
+       2
+      ],
+      "PODEMOS-IU": [
+       1,
+       2
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 35.3,
+      "PP": 29.0,
+      "UPL": 19.1,
+      "VOX": 8.9,
+      "PODEMOS-IU": 3.4,
+      "CS": 1.8
+     },
+     "ref_escanos": {
+      "PODEMOS-IU": 0,
+      "PSOE": 11,
+      "UPL": 5,
+      "PP": 9,
+      "VOX": 2
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "UPL": "#b71966",
+      "VOX": "#5AC035",
+      "PODEMOS-IU": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/07/leon-encuesta-sym-consulting-260713.html",
+     "fuente_original": "https://www.lanuevacronica.com/actualidad/psoe-ganaria-elecciones-en-leon-pero-seguria-necesitando-upl-gobernar_199686_102.html",
+     "proxima": "2027",
+     "corregida": true
+    }
+   ]
+  },
+  "logrono": {
+   "nombre": "Logroño",
+   "encuestas": [
+    {
+     "publicado": "2025-06-16",
+     "encuestadora": "GAD3",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 45.1,
+      "PSOE": 28.5,
+      "VOX": 10.8,
+      "PODEMOS-IU": 5.8,
+      "PR+EV": 5.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEMOS-IU": [
+       1,
+       1
+      ],
+      "PSOE": [
+       8,
+       9
+      ],
+      "PR+EV": [
+       0,
+       1
+      ],
+      "PP": [
+       14,
+       14
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 43.7,
+      "PSOE": 31.1,
+      "VOX": 7.8,
+      "PODEMOS-IU": 5.1,
+      "PR+EV": 5.1
+     },
+     "ref_escanos": {
+      "PODEMOS-IU": 1,
+      "PSOE": 9,
+      "PR+EV": 1,
+      "PP": 14,
+      "VOX": 2
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS-IU": "#583261",
+      "PR+EV": "#77b82a"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/06/logrono-encuesta-gad3-250616.html",
+     "fuente_original": "https://www.gad3.com/estimacion-de-elecciones-municipales-ayuntamiento-de-logrono/",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "lugo": {
+   "nombre": "Lugo",
+   "encuestas": [
+    {
+     "publicado": "2024-05-26",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 40.8,
+      "PSdeG-PSOE": 28.4,
+      "BNG": 19.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       5,
+       5
+      ],
+      "PSdeG-PSOE": [
+       8,
+       8
+      ],
+      "PP": [
+       12,
+       12
+      ]
+     },
+     "ref_voto": {
+      "PP": 43.6,
+      "PSdeG-PSOE": 27.7,
+      "BNG": 19.9
+     },
+     "ref_escanos": {
+      "BNG": 5,
+      "PSdeG-PSOE": 8,
+      "PP": 12
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#6AADE4"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2024/05/lugo-encuesta-sondaxe-240526.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2024/05/26/sigue-igual-lugo-incluso-cambio-alcaldesa/0003_202405G26P4992.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-05-19",
+     "encuestadora": "DemosGal",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 46.4,
+      "PSdeG-PSOE": 24.1,
+      "BNG": 19.3
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       5,
+       5
+      ],
+      "PSdeG-PSOE": [
+       7,
+       7
+      ],
+      "PP": [
+       13,
+       13
+      ]
+     },
+     "ref_voto": {
+      "PP": 43.6,
+      "PSdeG-PSOE": 27.7,
+      "BNG": 19.9
+     },
+     "ref_escanos": {
+      "BNG": 5,
+      "PSdeG-PSOE": 8,
+      "PP": 12
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#6AADE4"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2025/05/lugo-encuesta-demosgal-250518.html",
+     "fuente_original": "https://www.elprogreso.es/articulo/lugo/encuesta-interna-otorga-pp-2027-ajustada-mayoria-absoluta-lugo/202505181306591878474.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-05-25",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 43.7,
+      "PSdeG-PSOE": 26.1,
+      "BNG": 23.1
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       6,
+       6
+      ],
+      "PSdeG-PSOE": [
+       7,
+       7
+      ],
+      "PP": [
+       12,
+       12
+      ]
+     },
+     "ref_voto": {
+      "PP": 43.6,
+      "PSdeG-PSOE": 27.7,
+      "BNG": 19.9
+     },
+     "ref_escanos": {
+      "BNG": 5,
+      "PSdeG-PSOE": 8,
+      "PP": 12
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#6AADE4"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2025/05/lugo-encuesta-sondaxe-250525.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2025/05/24/bipartito-seguiria-gobernando-lugo/00031748112937066256494.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-04-19",
+     "encuestadora": "Celeste-Tel",
+     "cliente": "el PSOE",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 43.5,
+      "PSdeG-PSOE": 30.3,
+      "BNG": 17.7,
+      "VOX": 5.9,
+      "CS": 0.3
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       5,
+       5
+      ],
+      "PSdeG-PSOE": [
+       9,
+       9
+      ],
+      "PP": [
+       12,
+       12
+      ],
+      "VOX": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {
+      "PP": 43.6,
+      "PSdeG-PSOE": 27.7,
+      "BNG": 19.9,
+      "VOX": 2.3,
+      "CS": 2.7
+     },
+     "ref_escanos": {
+      "BNG": 5,
+      "PSdeG-PSOE": 8,
+      "PP": 12,
+      "VOX": 0
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#6AADE4",
+      "VOX": "#5AC035",
+      "CS": "#FA4600"
+     },
+     "total": [
+      25,
+      27
+     ],
+     "mayoria": [
+      13,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/04/lugo-encuesta-celeste-tel-260419.html",
+     "fuente_original": "https://www.elprogreso.es/articulo/lugo/encuesta-psoe-concluye-que-mantiene-concello-lugo-que-entra-vox/202604190500001963123.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-05-24",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "14–21/05/2026",
+     "muestra": "400 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 42.1,
+      "PSdeG-PSOE": 27.6,
+      "BNG": 20.5,
+      "VOX": 3.9
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       6,
+       6
+      ],
+      "PSdeG-PSOE": [
+       8,
+       8
+      ],
+      "PP": [
+       13,
+       13
+      ]
+     },
+     "ref_voto": {
+      "PP": 43.6,
+      "PSdeG-PSOE": 27.7,
+      "BNG": 19.9,
+      "VOX": 2.3
+     },
+     "ref_escanos": {
+      "BNG": 5,
+      "PSdeG-PSOE": 8,
+      "PP": 12
+     },
+     "color": {
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#76B3DD",
+      "VOX": "#5AC035"
+     },
+     "total": [
+      25,
+      27
+     ],
+     "mayoria": [
+      13,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/05/lugo-encuesta-sondaxe-260524.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2026/05/23/minima-optimismo-tras-mocion-lugo-supera-rechazo/00031779563487922731747.htm",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "madrid": {
+   "nombre": "Madrid",
+   "encuestas": [
+    {
+     "publicado": "2024-05-15",
+     "encuestadora": "Data10 - Demoscopia y Servicios",
+     "cliente": "OKDiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 47.4,
+      "PSOE": 19.2,
+      "MM-VQ": 17.0,
+      "VOX": 9.3,
+      "PODEMOS-IU-AV": 2.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "MM-VQ": [
+       10,
+       10
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "PP": [
+       30,
+       30
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.5,
+      "PSOE": 16.8,
+      "MM-VQ": 19.1,
+      "VOX": 9.1,
+      "PODEMOS-IU-AV": 4.9
+     },
+     "ref_escanos": {
+      "MM-VQ": 12,
+      "PSOE": 11,
+      "PP": 29,
+      "VOX": 5
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "MM-VQ": "#5FAD71",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261"
+     },
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2024/05/madrid-encuesta-data10-240515.html",
+     "fuente_original": "https://okdiario.com/espana/almeida-amplia-mayoria-absoluta-hasta-30-concejales-costa-mas-madrid-12830269",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-05-15",
+     "encuestadora": "GAD3",
+     "cliente": "el Grupo Municipal Popular en el Ayuntamiento de Madrid",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 49.6,
+      "PSOE": 19.9,
+      "MM-VQ": 17.6,
+      "VOX": 7.6,
+      "PODEMOS": 2.0,
+      "IU": 0.4,
+      "CS": 0.4,
+      "PACMA": 0.3
+     },
+     "voto_texto": {},
+     "escanos": {
+      "MM-VQ": [
+       11,
+       11
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "PP": [
+       30,
+       30
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.5,
+      "PSOE": 16.8,
+      "MM-VQ": 19.1,
+      "VOX": 9.1,
+      "CS": 2.9,
+      "PACMA": 0.5
+     },
+     "ref_escanos": {
+      "MM-VQ": 12,
+      "PSOE": 11,
+      "PP": 29,
+      "VOX": 5
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "MM-VQ": "#5FAD71",
+      "VOX": "#5AC035",
+      "PODEMOS": "#9169F4",
+      "IU": "#CD0707",
+      "CS": "#FA4600",
+      "PACMA": "#22D65D"
+     },
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2024/05/madrid-encuesta-gad3-240515.html",
+     "fuente_original": "https://www.gad3.com/estimacion-elecciones-municipales-i-ayuntamiento-de-madrid/",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-05-15",
+     "encuestadora": "IMOP Insights",
+     "cliente": "Más Madrid",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 46.4,
+      "MM-VQ": 20.7,
+      "PSOE": 18.6,
+      "VOX": 7.6,
+      "PODEMOS-IU-AV": 2.7,
+      "CS": 0.9
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PP": [
+       29,
+       29
+      ],
+      "MM-VQ": [
+       13,
+       13
+      ],
+      "PSOE": [
+       11,
+       11
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.5,
+      "MM-VQ": 19.1,
+      "PSOE": 16.8,
+      "VOX": 9.1,
+      "PODEMOS-IU-AV": 4.9,
+      "CS": 2.9
+     },
+     "ref_escanos": {
+      "PODEMOS-IU-AV": 12,
+      "PSOE": 11,
+      "PP": 29,
+      "VOX": 5
+     },
+     "color": {
+      "PP": "#005497",
+      "MM-VQ": "#5FAD71",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2024/05/madrid-encuesta-imop-insights-240514.html",
+     "fuente_original": "https://www.europapress.es/madrid/noticia-encuesta-mantiene-mayoria-pp-cibeles-estancada-mas-madrid-edil-mas-liderando-oposicion-20240515083234.html",
+     "proxima": "2027",
+     "corregida": true
+    },
+    {
+     "publicado": "2025-04-10",
+     "encuestadora": "GAD3",
+     "cliente": "el Grupo Municipal Popular en el Ayuntamiento de Madrid",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 49.7,
+      "PSOE": 19.4,
+      "MM-VQ": 16.3,
+      "VOX": 8.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "MM-VQ": [
+       10,
+       10
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "PP": [
+       30,
+       30
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.5,
+      "PSOE": 16.8,
+      "MM-VQ": 19.1,
+      "VOX": 9.1
+     },
+     "ref_escanos": {
+      "MM-VQ": 12,
+      "PSOE": 11,
+      "PP": 29,
+      "VOX": 5
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "MM-VQ": "#5FAD71",
+      "VOX": "#5AC035"
+     },
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2025/04/madrid-encuesta-gad3-250410.html",
+     "fuente_original": "https://www.gad3.com/estimacion-elecciones-municipales-i-ayuntamiento-de-madrid-2/",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-05-03",
+     "encuestadora": "GAD3",
+     "cliente": "ABC",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 48.5,
+      "PSOE": 19.5,
+      "MM-VQ": 16.9,
+      "VOX": 9.3,
+      "PODEMOS": 2.2,
+      "IU": 0.7,
+      "PACMA": 0.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "MM-VQ": [
+       10,
+       10
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "PP": [
+       30,
+       30
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.5,
+      "PSOE": 16.8,
+      "MM-VQ": 19.1,
+      "VOX": 9.1,
+      "PACMA": 0.5
+     },
+     "ref_escanos": {
+      "MM-VQ": 12,
+      "PSOE": 11,
+      "PP": 29,
+      "VOX": 5
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "MM-VQ": "#5FAD71",
+      "VOX": "#5AC035",
+      "PODEMOS": "#9169F4",
+      "IU": "#CD0707",
+      "PACMA": "#22D65D"
+     },
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2025/05/madrid-encuesta-gad3-250503.html",
+     "fuente_original": "https://www.gad3.com/barometro-abc%e2%8e%b9-municipio-y-comunidad-de-madrid/",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-05-15",
+     "encuestadora": "SigmaDos",
+     "cliente": "El Mundo",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 47.8,
+      "PSOE": 20.5,
+      "MM-VQ": 15.6,
+      "VOX": 7.5,
+      "PODEMOS-IU-AV": 4.4
+     },
+     "voto_texto": {},
+     "escanos": {
+      "MM-VQ": [
+       9,
+       10
+      ],
+      "PSOE": [
+       13,
+       13
+      ],
+      "PP": [
+       30,
+       31
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.5,
+      "PSOE": 16.8,
+      "MM-VQ": 19.1,
+      "VOX": 9.1,
+      "PODEMOS-IU-AV": 4.9
+     },
+     "ref_escanos": {
+      "MM-VQ": 12,
+      "PSOE": 11,
+      "PP": 29,
+      "VOX": 5
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "MM-VQ": "#5FAD71",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261"
+     },
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2025/05/madrid-encuesta-sigmados-250514.html",
+     "fuente_original": "https://www.sigmados.com/almeida-consolidaria-su-mayoria-absoluta-y-el-psoe-superaria-a-mas-madrid-si-hoy-se-celebrasen-elecciones-en-la-capital/",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-05-15",
+     "encuestadora": "SocioMétrica",
+     "cliente": "El Español",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 48.6,
+      "MM-VQ": 17.8,
+      "PSOE": 17.4,
+      "VOX": 9.4,
+      "PODEMOS-IU-AV": 3.8,
+      "CS": 0.9
+     },
+     "voto_texto": {},
+     "escanos": {
+      "MM-VQ": [
+       11,
+       11
+      ],
+      "PSOE": [
+       11,
+       11
+      ],
+      "PP": [
+       30,
+       30
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.5,
+      "MM-VQ": 19.1,
+      "PSOE": 16.8,
+      "VOX": 9.1,
+      "PODEMOS-IU-AV": 4.9,
+      "CS": 2.9
+     },
+     "ref_escanos": {
+      "MM-VQ": 12,
+      "PSOE": 11,
+      "PP": 29,
+      "VOX": 5
+     },
+     "color": {
+      "PP": "#005497",
+      "MM-VQ": "#5FAD71",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2025/05/madrid-encuesta-sociometrica-250515.html",
+     "fuente_original": "https://www.elespanol.com/espana/politica/20250515/almeida-amplia-mayoria-absoluta-ayuntamiento-madrid-psoe-siquiera-adelanta/1003743754983_0.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-05-27",
+     "encuestadora": "SigmaDos",
+     "cliente": "Telemadrid",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 47.6,
+      "PSOE": 20.8,
+      "MM-VQ": 15.3,
+      "VOX": 7.4,
+      "PODEMOS-IU-AV": 4.4
+     },
+     "voto_texto": {},
+     "escanos": {
+      "MM-VQ": [
+       9,
+       10
+      ],
+      "PSOE": [
+       13,
+       13
+      ],
+      "PP": [
+       30,
+       31
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.5,
+      "PSOE": 16.8,
+      "MM-VQ": 19.1,
+      "VOX": 9.1,
+      "PODEMOS-IU-AV": 4.9
+     },
+     "ref_escanos": {
+      "MM-VQ": 12,
+      "PSOE": 11,
+      "PP": 29,
+      "VOX": 5
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "MM-VQ": "#5FAD71",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261"
+     },
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2025/05/madrid-encuesta-sigmados-250527.html",
+     "fuente_original": "https://www.telemadrid.es/programas/telenoticias-1/Almeida-consolida-su-mayoria-absoluta-en-Madrid-segun-una-encuesta-de-Sigma-Dos-para-Telemadrid-2-2783141672--20250527022001.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-09-14",
+     "encuestadora": "SigmaDos",
+     "cliente": "Telemadrid",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {},
+     "voto_texto": {},
+     "escanos": {
+      "PP": [
+       29,
+       30
+      ],
+      "PSOE": [
+       12,
+       13
+      ],
+      "MM-VQ": [
+       10,
+       10
+      ],
+      "VOX": [
+       5,
+       6
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2025/09/madrid-encuesta-sigmados-250914.html",
+     "fuente_original": "https://www.telemadrid.es/programas/telenoticias-fin-de-semana/Almeida-revalidaria-la-mayoria-absoluta-en-2027-segun-una-encuesta-de-Sigma-2-para-Telemadrid-2-2816138378--20250914034924.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-03-19",
+     "encuestadora": "SigmaDos",
+     "cliente": "Telemadrid",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {},
+     "voto_texto": {},
+     "escanos": {
+      "PP": [
+       28,
+       29
+      ],
+      "PSOE": [
+       12,
+       13
+      ],
+      "MM-VQ": [
+       9,
+       10
+      ],
+      "VOX": [
+       5,
+       6
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2026/03/madrid-encuesta-sigmados-260319.html",
+     "fuente_original": "https://www.telemadrid.es/programas/el-analisis--diario-de-la-noche/Ayuso-y-Almeida-revalidarian-su-mayoria-absoluta-segun-un-sondeo-de-Sigma-Dos-2-2871932791--20260319123141.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-06-14",
+     "encuestadora": "Data10",
+     "cliente": "OKDiario",
+     "campo": "11–12/06/2026",
+     "muestra": "1.500 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 44.6,
+      "PSOE": 18.7,
+      "MM-VQ": 18.2,
+      "VOX": 11.7,
+      "PODEMOS-IU-AV": 3.7
+     },
+     "voto_texto": {},
+     "escanos": {
+      "MM-VQ": [
+       11,
+       11
+      ],
+      "PSOE": [
+       11,
+       11
+      ],
+      "PP": [
+       28,
+       28
+      ],
+      "VOX": [
+       7,
+       7
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.5,
+      "PSOE": 16.8,
+      "MM-VQ": 19.1,
+      "VOX": 9.1,
+      "PODEMOS-IU-AV": 4.9
+     },
+     "ref_escanos": {
+      "MM-VQ": 12,
+      "PSOE": 11,
+      "PP": 29,
+      "VOX": 5
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "MM-VQ": "#5FAD71",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261"
+     },
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2026/06/madrid-encuesta-data10-260614.html",
+     "fuente_original": "https://okdiario.com/madrid/almeida-pierde-mayoria-absoluta-dependera-vox-volver-ser-alcalde-18490785",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-06-15",
+     "encuestadora": "GAD3",
+     "cliente": "PP",
+     "campo": "20–26/05/2026",
+     "muestra": "1.000 entrevistas",
+     "interna": true,
+     "voto": {
+      "PP": 47.6,
+      "MM-VQ": 18.5,
+      "PSOE": 16.3,
+      "VOX": 9.9,
+      "PODEMOS": 2.7,
+      "IU": 1.2,
+      "PACMA": 0.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "MM-VQ": [
+       11,
+       11
+      ],
+      "PSOE": [
+       10,
+       10
+      ],
+      "PP": [
+       30,
+       30
+      ],
+      "VOX": [
+       6,
+       6
+      ]
+     },
+     "ref_voto": {
+      "PP": 44.5,
+      "MM-VQ": 19.1,
+      "PSOE": 16.8,
+      "VOX": 9.1,
+      "PODEMOS": 4.9,
+      "IU": 4.9,
+      "PACMA": 0.5
+     },
+     "ref_escanos": {
+      "MM-VQ": 12,
+      "PSOE": 11,
+      "PP": 29,
+      "VOX": 5
+     },
+     "color": {
+      "PP": "#005497",
+      "MM-VQ": "#5FAD71",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS": "#9169F4",
+      "IU": "#CD0707",
+      "PACMA": "#22D65D"
+     },
+     "total": [
+      57,
+      57
+     ],
+     "mayoria": [
+      29,
+      29
+     ],
+     "url": "https://www.electografica.com/2026/06/madrid-elecciones-municipales-encuesta.html",
+     "fuente_original": "https://www.gad3.com/estimacion-de-elecciones-municipales-madrid/",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "ourense": {
+   "nombre": "Ourense",
+   "encuestas": [
+    {
+     "publicado": "2024-05-26",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "DO": 33.0,
+      "PP": 24.5,
+      "BNG": 18.2,
+      "PSdeG-PSOE": 17.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       5,
+       5
+      ],
+      "PSdeG-PSOE": [
+       5,
+       5
+      ],
+      "DO": [
+       10,
+       10
+      ],
+      "PP": [
+       7,
+       7
+      ]
+     },
+     "ref_voto": {
+      "DO": 33.7,
+      "PP": 25.0,
+      "BNG": 15.7,
+      "PSdeG-PSOE": 19.3
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PSdeG-PSOE": 6,
+      "DO": 10,
+      "PP": 7
+     },
+     "color": {
+      "DO": "#FFCC00",
+      "PP": "#005497",
+      "BNG": "#6AADE4",
+      "PSdeG-PSOE": "#E30613"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2024/05/ourense-encuesta-sondaxe-240526.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2024/05/26/partido-jacome-seguiria-primera-fuerza-politica-ourense/0003_202405G26P5991.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-05-25",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "DO": 32.2,
+      "PP": 24.4,
+      "BNG": 19.2,
+      "PSdeG-PSOE": 17.9
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       5,
+       5
+      ],
+      "PSdeG-PSOE": [
+       5,
+       5
+      ],
+      "DO": [
+       10,
+       10
+      ],
+      "PP": [
+       7,
+       7
+      ]
+     },
+     "ref_voto": {
+      "DO": 33.7,
+      "PP": 25.0,
+      "BNG": 15.7,
+      "PSdeG-PSOE": 19.3
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PSdeG-PSOE": 6,
+      "DO": 10,
+      "PP": 7
+     },
+     "color": {
+      "DO": "#FFCC00",
+      "PP": "#005497",
+      "BNG": "#6AADE4",
+      "PSdeG-PSOE": "#E30613"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/05/ourebnse-encuesta-sondaxe-250525.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2025/05/25/jacome-resiste-ourense-mantiene-lejos-mayoria-absoluta/0003_202505G25P5991.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-07-05",
+     "encuestadora": "Celeste-Tel",
+     "cliente": "DO",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "DO": 37.2,
+      "PP": 26.9,
+      "PSdeG-PSOE": 16.2,
+      "BNG": 15.0,
+      "AO": 1.6,
+      "VOX": 1.5
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       4,
+       4
+      ],
+      "PSdeG-PSOE": [
+       4,
+       4
+      ],
+      "DO": [
+       11,
+       11
+      ],
+      "PP": [
+       8,
+       8
+      ]
+     },
+     "ref_voto": {
+      "DO": 33.7,
+      "PP": 25.0,
+      "PSdeG-PSOE": 19.3,
+      "BNG": 15.7,
+      "AO": 1.4,
+      "VOX": 1.8
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PSdeG-PSOE": 6,
+      "DO": 10,
+      "PP": 7
+     },
+     "color": {
+      "DO": "#FFCC00",
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#6AADE4",
+      "AO": "#000",
+      "VOX": "#5AC035"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/07/ourense-encuesta-celeste-tel-250704.html",
+     "fuente_original": "https://x.com/gonzalojacome/status/1941412657472340054",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-02-22",
+     "encuestadora": "GAD3",
+     "cliente": "La Región",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "DO": 32.5,
+      "PP": 24.2,
+      "BNG": 19.7,
+      "PSdeG-PSOE": 17.3
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       5,
+       6
+      ],
+      "PSdeG-PSOE": [
+       5,
+       5
+      ],
+      "DO": [
+       9,
+       10
+      ],
+      "PP": [
+       7,
+       7
+      ]
+     },
+     "ref_voto": {
+      "DO": 33.7,
+      "PP": 25.0,
+      "BNG": 15.7,
+      "PSdeG-PSOE": 19.3
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PSdeG-PSOE": 6,
+      "DO": 10,
+      "PP": 7
+     },
+     "color": {
+      "DO": "#FFCC00",
+      "PP": "#005497",
+      "BNG": "#6AADE4",
+      "PSdeG-PSOE": "#E30613"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/02/ourense-encuesta-gad3-260220.html",
+     "fuente_original": "https://www.gad3.com/barometro-la-region-estimacion-de-voto-en-ourense/",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-05-24",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "14–21/05/2026",
+     "muestra": "400 entrevistas",
+     "interna": false,
+     "voto": {
+      "DO": 28.4,
+      "PP": 26.6,
+      "PSdeG-PSOE": 19.9,
+      "BNG": 19.3,
+      "VOX": 2.3
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       5,
+       5
+      ],
+      "PSdeG-PSOE": [
+       6,
+       6
+      ],
+      "DO": [
+       8,
+       8
+      ],
+      "PP": [
+       8,
+       8
+      ]
+     },
+     "ref_voto": {
+      "DO": 33.7,
+      "PP": 25.0,
+      "PSdeG-PSOE": 19.3,
+      "BNG": 15.7,
+      "VOX": 1.8
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PSdeG-PSOE": 6,
+      "DO": 10,
+      "PP": 7
+     },
+     "color": {
+      "DO": "#FFCC00",
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "BNG": "#76B3DD",
+      "VOX": "#5AC035"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/05/ourense-encuesta-sondaxe-260524.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2026/05/23/jacome-empieza-desgastarse-resiste-votado-ourense/00031779565835986902752.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-07-04",
+     "encuestadora": "Quadernas Consultoría",
+     "cliente": "BNG",
+     "campo": "No publicado",
+     "muestra": "600 entrevistas",
+     "interna": true,
+     "voto": {
+      "DO": 30.7,
+      "BNG": 24.1,
+      "PP": 23.1,
+      "PSdeG-PSOE": 15.7,
+      "VOX": 1.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       7,
+       7
+      ],
+      "PSdeG-PSOE": [
+       4,
+       4
+      ],
+      "DO": [
+       9,
+       9
+      ],
+      "PP": [
+       7,
+       7
+      ]
+     },
+     "ref_voto": {
+      "DO": 33.7,
+      "BNG": 15.7,
+      "PP": 25.0,
+      "PSdeG-PSOE": 19.3,
+      "VOX": 1.8
+     },
+     "ref_escanos": {
+      "BNG": 4,
+      "PSdeG-PSOE": 6,
+      "DO": 10,
+      "PP": 7
+     },
+     "color": {
+      "DO": "#FFCC00",
+      "BNG": "#76B3DD",
+      "PP": "#005497",
+      "PSdeG-PSOE": "#E30613",
+      "VOX": "#5AC035"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/07/ourense-encuesta-quadernas-260704.html",
+     "fuente_original": "https://www.laregion.es/ourense/bng-empata-pp-acecha-do_1_20260704-4340309.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "palma": {
+   "nombre": "Palma",
+   "encuestas": [
+    {
+     "publicado": "2025-06-02",
+     "encuestadora": "IBES",
+     "cliente": "Última Hora",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 36.7,
+      "PSOE": 21.9,
+      "VOX": 21.0,
+      "MÉS": 11.4,
+      "PODEM-EUIB": 3.5,
+      "EL PI": 0.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEM-EUIB": [
+       0,
+       0
+      ],
+      "MÉS": [
+       3,
+       3
+      ],
+      "PSOE": [
+       7,
+       7
+      ],
+      "PP": [
+       12,
+       12
+      ],
+      "VOX": [
+       7,
+       7
+      ]
+     },
+     "ref_voto": {
+      "PP": 32.2,
+      "PSOE": 24.9,
+      "VOX": 20.5,
+      "MÉS": 9.3,
+      "PODEM-EUIB": 5.1,
+      "EL PI": 2.3
+     },
+     "ref_escanos": {
+      "PODEM-EUIB": 1,
+      "MÉS": 3,
+      "PSOE": 8,
+      "PP": 11,
+      "VOX": 6
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "MÉS": "#cbd300",
+      "PODEM-EUIB": "#583261",
+      "EL PI": "#0bd5ae"
+     },
+     "total": [
+      29,
+      29
+     ],
+     "mayoria": [
+      15,
+      15
+     ],
+     "url": "https://www.electografica.com/2025/06/palma-encuesta-ibes-250602.html",
+     "fuente_original": "https://www.ultimahora.es/noticias/local/2025/06/02/2399321/tandem-vox-arrasa-palma-podemos-desaparece.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-04-02",
+     "encuestadora": "Opinòmetre",
+     "cliente": "MÉS",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 24.0,
+      "PSOE": 22.8,
+      "VOX": 20.7,
+      "MÉS": 11.0,
+      "SUMAR": 4.5,
+      "PODEMOS": 3.7,
+      "SALF": 1.6,
+      "EL PI": 0.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEMOS": [
+       0,
+       0
+      ],
+      "SUMAR": [
+       0,
+       0
+      ],
+      "MÉS": [
+       4,
+       4
+      ],
+      "PSOE": [
+       8,
+       8
+      ],
+      "PP": [
+       9,
+       9
+      ],
+      "VOX": [
+       8,
+       8
+      ]
+     },
+     "ref_voto": {
+      "PP": 32.2,
+      "PSOE": 24.9,
+      "VOX": 20.5,
+      "MÉS": 9.3,
+      "EL PI": 2.3
+     },
+     "ref_escanos": {
+      "PODEMOS": 1,
+      "SUMAR": 3,
+      "MÉS": 8,
+      "PSOE": 11,
+      "PP": 6
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "MÉS": "#cbd300",
+      "SUMAR": "#E61455",
+      "PODEMOS": "#9169F4",
+      "SALF": "#785a46",
+      "EL PI": "#0bd5ae"
+     },
+     "total": [
+      29,
+      29
+     ],
+     "mayoria": [
+      15,
+      15
+     ],
+     "url": "https://www.electografica.com/2026/04/palma-encuesta-opinometre-260402.html",
+     "fuente_original": "https://www.diariodemallorca.es/mallorca/2026/04/02/batalla-ayuntamiento-palma-lleva-empate-128653342.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-06-13",
+     "encuestadora": "IBES",
+     "cliente": "Última Hora",
+     "campo": "01–05/06/2026",
+     "muestra": "300 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 35.7,
+      "PSOE": 21.0,
+      "VOX": 20.9,
+      "MÉS": 10.8,
+      "EUIB-UNIDAS PODEMOS": 3.3,
+      "EL PI": 2.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "EUIB-UNIDAS PODEMOS": [
+       0,
+       0
+      ],
+      "MÉS": [
+       3,
+       3
+      ],
+      "PSOE": [
+       7,
+       7
+      ],
+      "PP": [
+       12,
+       12
+      ],
+      "VOX": [
+       7,
+       7
+      ]
+     },
+     "ref_voto": {
+      "PP": 32.2,
+      "PSOE": 24.9,
+      "VOX": 20.5,
+      "MÉS": 9.3,
+      "EUIB-UNIDAS PODEMOS": 5.1,
+      "EL PI": 2.3
+     },
+     "ref_escanos": {
+      "EUIB-UNIDAS PODEMOS": 1,
+      "MÉS": 3,
+      "PSOE": 8,
+      "PP": 11,
+      "VOX": 6
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "MÉS": "#cbd300",
+      "EUIB-UNIDAS PODEMOS": "#583261",
+      "EL PI": "#0bd5ae"
+     },
+     "total": [
+      29,
+      29
+     ],
+     "mayoria": [
+      15,
+      15
+     ],
+     "url": "https://www.electografica.com/2026/06/palma-encuesta-ibes-260613.html",
+     "fuente_original": "https://www.ultimahora.es/noticias/palma/2026/06/13/2649195/vox-refuerzan-cort-izquierda-hunde-podemos.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "pamplona": {
+   "nombre": "Pamplona / Iruña",
+   "encuestas": [
+    {
+     "publicado": "2024-05-29",
+     "encuestadora": "CIES",
+     "cliente": "UPN",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "UPN": 35.6,
+      "EH BILDU": 35.2,
+      "PSOE": 11.5,
+      "GBAI": 6.5,
+      "PP": 5.3,
+      "CONTIGO-ZUREKIN": 3.2,
+      "VOX": 2.1
+     },
+     "voto_texto": {},
+     "escanos": {
+      "EH BILDU": [
+       10,
+       10
+      ],
+      "GBAI": [
+       2,
+       2
+      ],
+      "CONTIGO-ZUREKIN": [
+       0,
+       0
+      ],
+      "PSOE": [
+       3,
+       3
+      ],
+      "UPN": [
+       11,
+       11
+      ],
+      "PP": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {
+      "UPN": 30.3,
+      "EH BILDU": 27.4,
+      "PSOE": 15.6,
+      "GBAI": 7.6,
+      "PP": 8.4,
+      "CONTIGO-ZUREKIN": 5.2,
+      "VOX": 2.9
+     },
+     "ref_escanos": {
+      "EH BILDU": 8,
+      "GBAI": 2,
+      "CONTIGO-ZUREKIN": 1,
+      "PSOE": 5,
+      "UPN": 9,
+      "PP": 2
+     },
+     "color": {
+      "UPN": "#A30E12",
+      "EH BILDU": "#08A3A6",
+      "PSOE": "#E30613",
+      "GBAI": "#E5816F",
+      "PP": "#005497",
+      "CONTIGO-ZUREKIN": "#89588c",
+      "VOX": "#5AC035"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2024/05/pamplona-iruna-encuesta-cies-240529.html",
+     "fuente_original": "https://www.diariodenavarra.es/noticias/navarra/2024/05/29/cies-upn-subiria-17-escanos-bildu-daria-sorpasso-psn-el-parlamento-foral-610229-300.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "pontevedra": {
+   "nombre": "Pontevedra",
+   "encuestas": [
+    {
+     "publicado": "2024-05-26",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 42.3,
+      "BNG": 32.1,
+      "PSdeG-PSOE": 19.7
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       9,
+       9
+      ],
+      "PSdeG-PSOE": [
+       5,
+       5
+      ],
+      "PP": [
+       11,
+       11
+      ]
+     },
+     "ref_voto": {
+      "PP": 38.9,
+      "BNG": 31.4,
+      "PSdeG-PSOE": 17.7
+     },
+     "ref_escanos": {
+      "BNG": 9,
+      "PSdeG-PSOE": 5,
+      "PP": 11
+     },
+     "color": {
+      "PP": "#005497",
+      "BNG": "#6AADE4",
+      "PSdeG-PSOE": "#E30613"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2024/05/pontevedra-encuesta-sondaxe-240526.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2024/05/26/tablero-fijo-tras-ano-lores-minoria-pontevedra/0003_202405G26P4993.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-05-25",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 41.0,
+      "BNG": 32.7,
+      "PSdeG-PSOE": 17.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       9,
+       9
+      ],
+      "PSdeG-PSOE": [
+       5,
+       5
+      ],
+      "PP": [
+       11,
+       11
+      ]
+     },
+     "ref_voto": {
+      "PP": 38.9,
+      "BNG": 31.4,
+      "PSdeG-PSOE": 17.7
+     },
+     "ref_escanos": {
+      "BNG": 9,
+      "PSdeG-PSOE": 5,
+      "PP": 11
+     },
+     "color": {
+      "PP": "#005497",
+      "BNG": "#6AADE4",
+      "PSdeG-PSOE": "#E30613"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2025/05/pontevedra-encuesta-sondaxe-250525.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2025/05/24/lores-repite-pontevedra-resultados-2023/00031748113379968362317.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-05-24",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "14–21/05/2026",
+     "muestra": "400 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 40.1,
+      "BNG": 31.7,
+      "PSdeG-PSOE": 19.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       9,
+       9
+      ],
+      "PSdeG-PSOE": [
+       5,
+       5
+      ],
+      "PP": [
+       11,
+       11
+      ]
+     },
+     "ref_voto": {
+      "PP": 38.9,
+      "BNG": 31.4,
+      "PSdeG-PSOE": 17.7
+     },
+     "ref_escanos": {
+      "BNG": 9,
+      "PSdeG-PSOE": 5,
+      "PP": 11
+     },
+     "color": {
+      "PP": "#005497",
+      "BNG": "#76B3DD",
+      "PSdeG-PSOE": "#E30613"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2026/05/pontevedra-encuesta-sondaxe-260524.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2026/05/23/lores-repetiria-apoyo-psoe-tablero-estatico/00031779566615654464807.htm",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "santa-cruz-de-tenerife": {
+   "nombre": "Santa Cruz de Tenerife",
+   "encuestas": [
+    {
+     "publicado": "2024-09-22",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "CCa": 30.6,
+      "PP": 29.3,
+      "PSOE": 23.7,
+      "VOX": 10.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       6,
+       7
+      ],
+      "CCa": [
+       9,
+       9
+      ],
+      "PP": [
+       8,
+       9
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "CCa": 28.9,
+      "PP": 16.1,
+      "PSOE": 30.2,
+      "VOX": 8.8
+     },
+     "ref_escanos": {
+      "PSOE": 10,
+      "CCa": 9,
+      "PP": 5,
+      "VOX": 3
+     },
+     "color": {
+      "CCa": "#25BAF2",
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2024/09/santa-cruz-de-tenerife-encuesta-sym-consulting-240921.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1837394778691956807",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-12-03",
+     "encuestadora": "Celeste Tel",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 28.8,
+      "CCa": 28.5,
+      "PP": 24.7,
+      "VOX": 8.1,
+      "USP": 4.2
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       9,
+       9
+      ],
+      "CCa": [
+       9,
+       9
+      ],
+      "PP": [
+       7,
+       7
+      ],
+      "VOX": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 30.2,
+      "CCa": 28.9,
+      "PP": 16.1,
+      "VOX": 8.8,
+      "USP": 4.5
+     },
+     "ref_escanos": {
+      "PSOE": 10,
+      "CCa": 9,
+      "PP": 5,
+      "VOX": 3
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "CCa": "#25BAF2",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "USP": "#6e5fa2"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2024/12/santa-cruz-tenerife-encuesta-celeste-tel-241202.html",
+     "fuente_original": "https://www.canal4tenerife.tv/el-pp-sube-dos-concejales-7-psoe-pierde-1-9-y-cc-aguanta-el-envite-con-9-segun-ha-adelantado-el-grillo/",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-07-22",
+     "encuestadora": "Celeste Tel",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "CCa": 29.7,
+      "PSOE": 27.7,
+      "PP": 23.6,
+      "VOX": 8.3,
+      "USP": 4.5,
+      "DVC": 3.2,
+      "PACMA": 2.4
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       9,
+       9
+      ],
+      "CCa": [
+       9,
+       9
+      ],
+      "PP": [
+       7,
+       7
+      ],
+      "VOX": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {
+      "CCa": 28.9,
+      "PSOE": 30.2,
+      "PP": 16.1,
+      "VOX": 8.8,
+      "USP": 4.5,
+      "DVC": 3.6,
+      "PACMA": 2.7
+     },
+     "ref_escanos": {
+      "PSOE": 10,
+      "CCa": 9,
+      "PP": 5,
+      "VOX": 3
+     },
+     "color": {
+      "CCa": "#25BAF2",
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "USP": "#6e5fa2",
+      "DVC": "#249C6E",
+      "PACMA": "#22D65D"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/07/santa-cruz-de-tenerife-encuesta-celeste-tel-250721.html",
+     "fuente_original": "https://www.canal4tenerife.tv/el-grillo-publica-una-encuesta-que-proyecta-cambios-relevantes-en-santa-cruz-respecto-a-las-elecciones-de-2023/",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-06-09",
+     "encuestadora": "Gabinete Canario de Estudios de Mercado y Opinión Pública",
+     "cliente": "Atlántico Hoy",
+     "campo": "19–25/05/2026",
+     "muestra": "274 entrevistas",
+     "interna": false,
+     "voto": {
+      "PSOE": 29.5,
+      "CCa": 28.5,
+      "PP": 15.5,
+      "VOX": 11.5,
+      "DVC": 4.5,
+      "USP": 0.0
+     },
+     "voto_texto": {
+      "PSOE": "29 / 30",
+      "CCa": "28 / 29",
+      "PP": "15 / 16",
+      "VOX": "11 / 12",
+      "DVC": "4 / 5"
+     },
+     "escanos": {
+      "DVC": [
+       0,
+       1
+      ],
+      "PSOE": [
+       9,
+       9
+      ],
+      "CCa": [
+       8,
+       9
+      ],
+      "PP": [
+       4,
+       5
+      ],
+      "VOX": [
+       3,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 30.2,
+      "CCa": 28.9,
+      "PP": 16.1,
+      "VOX": 8.8,
+      "DVC": 3.6,
+      "USP": 4.5
+     },
+     "ref_escanos": {
+      "DVC": 0,
+      "PSOE": 10,
+      "CCa": 9,
+      "PP": 5,
+      "VOX": 3
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "CCa": "#25BAF2",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "DVC": "#249C6E",
+      "USP": "#6e5fa2"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/06/santa-cruz-de-tenerife-encuesta-gabinete-canario-260609.html",
+     "fuente_original": "https://www.atlanticohoy.com/politica/patricia-hernandez-psoe-repetiria-victoria-en-santa-cruz-pero-cc-pp-conservarian-gobierno_1562646_102.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "santiago-de-compostela": {
+   "nombre": "Santiago de Compostela",
+   "encuestas": [
+    {
+     "publicado": "2024-05-26",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.2,
+      "BNG": 28.5,
+      "PSdeG-PSOE": 17.2,
+      "CA": 9.1
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       8,
+       8
+      ],
+      "CA": [
+       2,
+       2
+      ],
+      "PSdeG-PSOE": [
+       4,
+       4
+      ],
+      "PP": [
+       11,
+       11
+      ]
+     },
+     "ref_voto": {
+      "PP": 37.7,
+      "BNG": 23.6,
+      "PSdeG-PSOE": 21.7,
+      "CA": 9.2
+     },
+     "ref_escanos": {
+      "BNG": 6,
+      "CA": 2,
+      "PSdeG-PSOE": 6,
+      "PP": 11
+     },
+     "color": {
+      "PP": "#005497",
+      "BNG": "#6AADE4",
+      "PSdeG-PSOE": "#E30613",
+      "CA": "#6BC9EC"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2024/05/santiago-de-compostela-encuesta-sondaxe-240526.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2024/05/26/bng-crece-santiago-hunde-psoe/0003_202405G26P4991.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-05-25",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.6,
+      "BNG": 26.8,
+      "PSdeG-PSOE": 17.9,
+      "CA": 9.1
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       7,
+       7
+      ],
+      "CA": [
+       2,
+       2
+      ],
+      "PSdeG-PSOE": [
+       5,
+       5
+      ],
+      "PP": [
+       11,
+       11
+      ]
+     },
+     "ref_voto": {
+      "PP": 37.7,
+      "BNG": 23.6,
+      "PSdeG-PSOE": 21.7,
+      "CA": 9.2
+     },
+     "ref_escanos": {
+      "BNG": 6,
+      "CA": 2,
+      "PSdeG-PSOE": 6,
+      "PP": 11
+     },
+     "color": {
+      "PP": "#005497",
+      "BNG": "#6AADE4",
+      "PSdeG-PSOE": "#E30613",
+      "CA": "#6BC9EC"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2025/05/santiago-de-compostela-encuesta-sondaxe-250525.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2025/05/25/bng-crece-santiago-costa-psoe-crisis/0003_202505G25P5992.htm",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-05-24",
+     "encuestadora": "Sondaxe",
+     "cliente": "La Voz de Galicia",
+     "campo": "14–21/05/2026",
+     "muestra": "400 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 41.2,
+      "BNG": 24.7,
+      "PSdeG-PSOE": 18.5,
+      "CA": 7.7
+     },
+     "voto_texto": {},
+     "escanos": {
+      "BNG": [
+       7,
+       7
+      ],
+      "CA": [
+       2,
+       2
+      ],
+      "PSdeG-PSOE": [
+       5,
+       5
+      ],
+      "PP": [
+       13,
+       13
+      ]
+     },
+     "ref_voto": {
+      "PP": 37.7,
+      "BNG": 23.6,
+      "PSdeG-PSOE": 21.7,
+      "CA": 9.2
+     },
+     "ref_escanos": {
+      "BNG": 6,
+      "CA": 2,
+      "PSdeG-PSOE": 6,
+      "PP": 11
+     },
+     "color": {
+      "PP": "#005497",
+      "BNG": "#76B3DD",
+      "PSdeG-PSOE": "#E30613",
+      "CA": "#6BC9EC"
+     },
+     "total": [
+      25,
+      27
+     ],
+     "mayoria": [
+      13,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/05/santiago-de-compostela-encuesta-sondaxe-260524.html",
+     "fuente_original": "https://www.lavozdegalicia.es/noticia/galicia/2026/05/23/pp-borja-verea-edil-mayoria-absoluta-santiago/00031779566353286673603.htm",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "sevilla": {
+   "nombre": "Sevilla",
+   "encuestas": [
+    {
+     "publicado": "2024-11-25",
+     "encuestadora": "Data10",
+     "cliente": "OKDiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PSOE": 38.2,
+      "PP": 36.8,
+      "VOX": 12.1,
+      "PODEMOS-IU": 7.7
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEMOS-IU": [
+       2,
+       2
+      ],
+      "PSOE": [
+       13,
+       13
+      ],
+      "PP": [
+       12,
+       12
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PSOE": 34.2,
+      "PP": 41.2,
+      "VOX": 8.9,
+      "PODEMOS-IU": 7.1
+     },
+     "ref_escanos": {
+      "PODEMOS-IU": 2,
+      "PSOE": 12,
+      "PP": 14,
+      "VOX": 3
+     },
+     "color": {
+      "PSOE": "#E30613",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "PODEMOS-IU": "#583261"
+     },
+     "total": [
+      31,
+      31
+     ],
+     "mayoria": [
+      16,
+      16
+     ],
+     "url": "https://www.electografica.com/2024/11/sevilla-encuesta-data10-241125.html",
+     "fuente_original": "https://okdiario.com/andalucia/pp-perderia-sevilla-psoe-podria-recuperar-alcaldia-costa-jose-luis-sanz-caida-libre-13871441",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-02-25",
+     "encuestadora": "Dialoga Consultores",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 43.1,
+      "PSOE": 33.5,
+      "VOX": 10.3,
+      "PODEMOS": 6.4,
+      "ADELANTE ANDALUCÍA": 2.2
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEMOS": [
+       1,
+       2
+      ],
+      "PSOE": [
+       11,
+       12
+      ],
+      "PP": [
+       15,
+       16
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 41.2,
+      "PSOE": 34.2,
+      "VOX": 8.9,
+      "ADELANTE ANDALUCÍA": 3.7
+     },
+     "ref_escanos": {
+      "PODEMOS": 2,
+      "PSOE": 12,
+      "PP": 14,
+      "VOX": 3
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS": "#9169F4",
+      "ADELANTE ANDALUCÍA": "#24C87E"
+     },
+     "total": [
+      31,
+      31
+     ],
+     "mayoria": [
+      16,
+      16
+     ],
+     "url": "https://www.electografica.com/2025/02/sevilla-encuesta-dialoga-consultores-250224.html",
+     "fuente_original": "https://www.abc.es/sevilla/ciudad/jose-luis-sanz-roza-mayoria-absoluta-volveria-20250224122109-nts.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-02-27",
+     "encuestadora": "SocioMétrica",
+     "cliente": "El Español",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 43.7,
+      "PSOE": 33.2,
+      "VOX": 10.1,
+      "PODEMOS-IU": 5.2,
+      "ADELANTE ANDALUCÍA": 4.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEMOS-IU": [
+       1,
+       1
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "PP": [
+       15,
+       15
+      ],
+      "VOX": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 41.2,
+      "PSOE": 34.2,
+      "VOX": 8.9,
+      "PODEMOS-IU": 7.1,
+      "ADELANTE ANDALUCÍA": 3.7
+     },
+     "ref_escanos": {
+      "PODEMOS-IU": 2,
+      "PSOE": 12,
+      "PP": 14,
+      "VOX": 3
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS-IU": "#583261",
+      "ADELANTE ANDALUCÍA": "#24C87E"
+     },
+     "total": [
+      31,
+      31
+     ],
+     "mayoria": [
+      16,
+      16
+     ],
+     "url": "https://www.electografica.com/2025/02/sevilla-encuesta-sociometrica-250227.html",
+     "fuente_original": "https://www.elespanol.com/espana/andalucia/20250227/sanz-amplia-mayoria-pp-ayuntamiento-sevilla-frena-opciones-gobierno-izquierda/927157862_0.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-06-16",
+     "encuestadora": "Global Idea",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 43.6,
+      "PSOE": 33.8,
+      "VOX": 11.3,
+      "PODEMOS-IU": 5.7,
+      "ADELANTE ANDALUCÍA": 1.7,
+      "SALF": 1.1,
+      "PACMA": 1.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PODEMOS-IU": [
+       1,
+       2
+      ],
+      "PSOE": [
+       11,
+       12
+      ],
+      "PP": [
+       15,
+       16
+      ],
+      "VOX": [
+       3,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 41.2,
+      "PSOE": 34.2,
+      "VOX": 8.9,
+      "PODEMOS-IU": 7.1,
+      "ADELANTE ANDALUCÍA": 3.7,
+      "PACMA": 1.3
+     },
+     "ref_escanos": {
+      "PODEMOS-IU": 2,
+      "PSOE": 12,
+      "PP": 14,
+      "VOX": 3
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS-IU": "#583261",
+      "ADELANTE ANDALUCÍA": "#24C87E",
+      "SALF": "#785a46",
+      "PACMA": "#22D65D"
+     },
+     "total": [
+      31,
+      31
+     ],
+     "mayoria": [
+      16,
+      16
+     ],
+     "url": "https://www.electografica.com/2025/06/sevilla-encuesta-global-idea-250615.html",
+     "fuente_original": "https://vivasevilla.es/sevilla/1903725/jose-luis-sanz-volveria-a-ser-alcalde-y-rozaria-la-mayoria-absoluta/",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "teruel": {
+   "nombre": "Teruel",
+   "encuestas": [
+    {
+     "publicado": "2024-04-23",
+     "encuestadora": "A+M",
+     "cliente": "Heraldo de Aragón",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 43.6,
+      "EXISTE": 18.2,
+      "PSOE": 15.9,
+      "VOX": 11.7,
+      "GANAR": 4.3,
+      "CHA": 2.2,
+      "PAR": 2.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       4,
+       4
+      ],
+      "EXISTE": [
+       4,
+       4
+      ],
+      "PP": [
+       11,
+       11
+      ],
+      "VOX": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {
+      "PP": 41.9,
+      "EXISTE": 20.4,
+      "PSOE": 13.3,
+      "VOX": 10.7,
+      "GANAR": 4.6,
+      "CHA": 2.5,
+      "PAR": 2.7
+     },
+     "ref_escanos": {
+      "PSOE": 3,
+      "EXISTE": 5,
+      "PP": 11,
+      "VOX": 2
+     },
+     "color": {
+      "PP": "#005497",
+      "EXISTE": "#007F51",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "GANAR": "#CD0707",
+      "CHA": "#AC001D",
+      "PAR": "#FFBA09"
+     },
+     "total": [
+      21,
+      21
+     ],
+     "mayoria": [
+      11,
+      11
+     ],
+     "url": "https://www.electografica.com/2024/04/teruel-encuesta-am-240423.html",
+     "fuente_original": "https://www.heraldo.es/noticias/aragon/teruel/2024/04/23/emma-buj-revalidaria-su-mayoria-absoluta-y-te-cederia-un-edil-al-psoe-1728386.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-04-23",
+     "encuestadora": "A+M",
+     "cliente": "Heraldo de Aragón",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 44.8,
+      "EXISTE": 19.4,
+      "PSOE": 15.3,
+      "VOX": 11.2,
+      "GANAR": 4.2,
+      "CHA": 2.7
+     },
+     "voto_texto": {},
+     "escanos": {
+      "PSOE": [
+       3,
+       3
+      ],
+      "EXISTE": [
+       5,
+       5
+      ],
+      "PP": [
+       11,
+       11
+      ],
+      "VOX": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {
+      "PP": 41.9,
+      "EXISTE": 20.4,
+      "PSOE": 13.3,
+      "VOX": 10.7,
+      "GANAR": 4.6,
+      "CHA": 2.5
+     },
+     "ref_escanos": {
+      "PSOE": 3,
+      "EXISTE": 5,
+      "PP": 11,
+      "VOX": 2
+     },
+     "color": {
+      "PP": "#005497",
+      "EXISTE": "#007F51",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "GANAR": "#CD0707",
+      "CHA": "#AC001D"
+     },
+     "total": [
+      21,
+      21
+     ],
+     "mayoria": [
+      11,
+      11
+     ],
+     "url": "https://www.electografica.com/2025/04/teruel-encuesta-am-250423.html",
+     "fuente_original": "https://www.heraldo.es/noticias/aragon/teruel/2025/04/23/el-pp-revalidaria-su-mayoria-absoluta-en-teruel-y-todos-los-grupos-repetirian-resultados-1817410.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-10-12",
+     "encuestadora": "A+M",
+     "cliente": "Heraldo de Aragón",
+     "campo": "01-06/10/2026",
+     "muestra": "750 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 35.1,
+      "PSOE": 18.7,
+      "VOX": 16.2,
+      "EXISTE": 13.6,
+      "CHA": 5.5,
+      "GANAR": 5.5
+     },
+     "voto_texto": {},
+     "escanos": {
+      "GANAR": [
+       1,
+       1
+      ],
+      "CHA": [
+       1,
+       1
+      ],
+      "PSOE": [
+       4,
+       4
+      ],
+      "EXISTE": [
+       3,
+       3
+      ],
+      "PP": [
+       8,
+       8
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 41.9,
+      "PSOE": 13.3,
+      "VOX": 10.7,
+      "EXISTE": 20.4,
+      "CHA": 2.5,
+      "GANAR": 4.6
+     },
+     "ref_escanos": {
+      "GANAR": 0,
+      "CHA": 0,
+      "PSOE": 3,
+      "EXISTE": 5,
+      "PP": 11,
+      "VOX": 2
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "EXISTE": "#227E57",
+      "CHA": "#C41526",
+      "GANAR": "#CD0707"
+     },
+     "total": [
+      21,
+      21
+     ],
+     "mayoria": [
+      11,
+      11
+     ],
+     "url": "https://www.electografica.com/2026/10/teruel-encuesta-am-261012.html",
+     "fuente_original": "https://www.heraldo.es/noticias/aragon/2026/10/12/pp-ganaria-sin-mayoria-absoluta-psoe-sumaria-un-concejal-vox-los-duplicaria-teruel-2059006.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "toledo": {
+   "nombre": "Toledo",
+   "encuestas": [
+    {
+     "publicado": "2026-05-10",
+     "encuestadora": "GAD3",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 37.9,
+      "PSOE": 35.2,
+      "VOX": 14.6,
+      "UNIDAS-IU-PODEMOS": 5.8,
+      "PRIMERO TOLEDO": 2.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "UNIDAS-IU-PODEMOS": [
+       1,
+       1
+      ],
+      "PSOE": [
+       9,
+       10
+      ],
+      "PP": [
+       10,
+       11
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 31.9,
+      "PSOE": 38.8,
+      "VOX": 13.7,
+      "UNIDAS-IU-PODEMOS": 6.3,
+      "PRIMERO TOLEDO": 4.6
+     },
+     "ref_escanos": {
+      "UNIDAS-IU-PODEMOS": 1,
+      "PSOE": 11,
+      "PP": 9,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "UNIDAS-IU-PODEMOS": "#583261",
+      "PRIMERO TOLEDO": "#FFC01C"
+     },
+     "total": [
+      25,
+      25
+     ],
+     "mayoria": [
+      13,
+      13
+     ],
+     "url": "https://www.electografica.com/2026/05/toledo-encuesta-gad3-260510.html",
+     "fuente_original": "https://www.gad3.com/barometro-toledo-estimacion-electoral/",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "valencia": {
+   "nombre": "València",
+   "encuestas": [
+    {
+     "publicado": "2024-05-31",
+     "encuestadora": "SyM Consulting",
+     "cliente": "El Periódico de Aquí",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 38.6,
+      "COMPROMÍS": 24.6,
+      "PSOE": 18.7,
+      "VOX": 13.3,
+      "PODEM-EUPV": 2.0,
+      "CS": 0.5
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       8,
+       9
+      ],
+      "PSOE": [
+       6,
+       6
+      ],
+      "PP": [
+       14,
+       14
+      ],
+      "VOX": [
+       4,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "COMPROMÍS": 24.0,
+      "PSOE": 19.0,
+      "VOX": 12.7,
+      "PODEM-EUPV": 2.3,
+      "CS": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "COMPROMÍS": "#FF6720",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEM-EUPV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2024/05/valencia-encuesta-sym-consulting-240531.html",
+     "fuente_original": "https://valencia.elperiodicodeaqui.com/epda-noticias/la-derecha-confirma-su-hegemonia-en-la-ciudad-de-valencia-en-el-sondeo-de-el-periodico-de-aqui/343251",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-09-24",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.0,
+      "COMPROMÍS": 23.7,
+      "PSOE": 18.8,
+      "VOX": 13.6,
+      "PODEM-EUPV": 1.9,
+      "CS": 0.5
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       8,
+       8
+      ],
+      "PSOE": [
+       6,
+       7
+      ],
+      "PP": [
+       14,
+       14
+      ],
+      "VOX": [
+       4,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "COMPROMÍS": 24.0,
+      "PSOE": 19.0,
+      "VOX": 12.7,
+      "PODEM-EUPV": 2.3,
+      "CS": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "COMPROMÍS": "#FF6720",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEM-EUPV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2024/09/valencia-encuesta-sym-consulting-240924.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1838531525916111174",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-10-09",
+     "encuestadora": "Demoscopia y Servicios",
+     "cliente": "ESdiario",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 38.6,
+      "PSOE": 20.8,
+      "COMPROMÍS": 20.3,
+      "VOX": 12.0,
+      "PODEM-EUPV": 3.5
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       7,
+       7
+      ],
+      "PSOE": [
+       8,
+       8
+      ],
+      "PP": [
+       14,
+       14
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "PSOE": 19.0,
+      "COMPROMÍS": 24.0,
+      "VOX": 12.7,
+      "PODEM-EUPV": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "COMPROMÍS": "#FF6720",
+      "VOX": "#5AC035",
+      "PODEM-EUPV": "#583261"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2024/10/valencia-encuesta-demoscopia-servicios-241009.html",
+     "fuente_original": "https://www.esdiario.com/comunidad-valenciana/241009/144462/barmetro-valencia-octubre-2024.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-12-01",
+     "encuestadora": "SyM Consulting",
+     "cliente": "El Periódico de Aquí",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 37.3,
+      "COMPROMÍS": 23.7,
+      "PSOE": 17.5,
+      "VOX": 14.0,
+      "PODEM-EUPV": 2.4,
+      "CS": 2.2
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       8,
+       9
+      ],
+      "PSOE": [
+       6,
+       6
+      ],
+      "PP": [
+       13,
+       14
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "COMPROMÍS": 24.0,
+      "PSOE": 19.0,
+      "VOX": 12.7,
+      "PODEM-EUPV": 2.3,
+      "CS": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "COMPROMÍS": "#FF6720",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEM-EUPV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2024/12/valencia-encuesta-sym-consulting-241201.html",
+     "fuente_original": "https://valencia.elperiodicodeaqui.com/epda-noticias/la-derecha-se-afianza-en-el-ayuntamiento-de-valencia-con-mejoria-de-vox-que-alcanza-al-psoe-segun-la-encuesta-de-noviembre-de-sym-consulting/354706",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-03-23",
+     "encuestadora": "GfK",
+     "cliente": "Compromís",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 32.5,
+      "COMPROMÍS": 26.7,
+      "PSOE": 20.5,
+      "VOX": 15.4,
+      "PODEM-EUPV": 1.8,
+      "SALF": 1.8
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       9,
+       10
+      ],
+      "PSOE": [
+       7,
+       7
+      ],
+      "PP": [
+       11,
+       12
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "COMPROMÍS": 24.0,
+      "PSOE": 19.0,
+      "VOX": 12.7,
+      "PODEM-EUPV": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "COMPROMÍS": "#FF6720",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEM-EUPV": "#583261",
+      "SALF": "#785a46"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2025/03/valencia-encuesta-gfk-250323.html",
+     "fuente_original": "https://valenciaplaza.com/valenciaplaza/valencia/una-encuesta-encargada-por-compromis-da-un-49-a-catala-y-un-empate-tecnico-entre-bloques-en-valencia",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-03-28",
+     "encuestadora": "SyM Consulting",
+     "cliente": "El Periódico de Aquí",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 40.0,
+      "COMPROMÍS": 22.4,
+      "PSOE": 19.2,
+      "VOX": 12.1,
+      "CS": 1.8,
+      "PODEM-EUPV": 1.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       8,
+       8
+      ],
+      "PSOE": [
+       6,
+       7
+      ],
+      "PP": [
+       14,
+       15
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "COMPROMÍS": 24.0,
+      "PSOE": 19.0,
+      "VOX": 12.7,
+      "CS": 2.3,
+      "PODEM-EUPV": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "COMPROMÍS": "#FF6720",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "CS": "#FA4600",
+      "PODEM-EUPV": "#583261"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2025/03/valencia-encuesta-sym-consulting-250328.html",
+     "fuente_original": "https://valencia.elperiodicodeaqui.com/epda-noticias/la-derecha-retiene-la-alcaldia-de-valencia-con-mejoria-del-pp-segun-un-sondeo-de-sym-consulting/363192",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-06-05",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.0,
+      "COMPROMÍS": 23.0,
+      "PSOE": 20.1,
+      "VOX": 12.7,
+      "CS": 1.3,
+      "PODEM-EUPV": 1.1
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       8,
+       8
+      ],
+      "PSOE": [
+       7,
+       7
+      ],
+      "PP": [
+       13,
+       14
+      ],
+      "VOX": [
+       4,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "COMPROMÍS": 24.0,
+      "PSOE": 19.0,
+      "VOX": 12.7,
+      "CS": 2.3,
+      "PODEM-EUPV": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "COMPROMÍS": "#FF6720",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "CS": "#FA4600",
+      "PODEM-EUPV": "#583261"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2025/06/valencia-encuesta-sym-consulting-250605.html",
+     "fuente_original": "https://x.com/Barometrocm/status/1930664976462544902",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-11-23",
+     "encuestadora": "SocioMétrica",
+     "cliente": "El Español",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 35.9,
+      "COMPROMÍS": 22.3,
+      "PSOE": 20.1,
+      "VOX": 17.4,
+      "UP-EUPV": 2.2
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       6,
+       7
+      ],
+      "PSOE": [
+       6,
+       7
+      ],
+      "PP": [
+       13,
+       14
+      ],
+      "VOX": [
+       6,
+       7
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "COMPROMÍS": 24.0,
+      "PSOE": 19.0,
+      "VOX": 12.7,
+      "UP-EUPV": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "COMPROMÍS": "#FF6720",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "UP-EUPV": "#583261"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2025/11/valencia-encuesta-sociometrica-251123.html",
+     "fuente_original": "https://www.elespanol.com/valencia/20251123/pp-catala-eleva-ventaja-compromis-puntos-dana-mantendria-holgura-alcaldia-crecer-vox/1003744024745_0.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-11-29",
+     "encuestadora": "SyM Consulting",
+     "cliente": "El Periódico de Aquí",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 32.2,
+      "COMPROMÍS": 25.5,
+      "PSOE": 19.6,
+      "VOX": 16.9,
+      "UP-EUPV": 2.4,
+      "CS": 0.7
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       8,
+       9
+      ],
+      "PSOE": [
+       7,
+       7
+      ],
+      "PP": [
+       11,
+       12
+      ],
+      "VOX": [
+       6,
+       6
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "COMPROMÍS": 24.0,
+      "PSOE": 19.0,
+      "VOX": 12.7,
+      "UP-EUPV": 2.3,
+      "CS": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "COMPROMÍS": "#FF6720",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "UP-EUPV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2025/11/valencia-encuesta-sym-consulting-251129.html",
+     "fuente_original": "https://valencia.elperiodicodeaqui.com/epda-noticias/la-derecha-retiene-la-alcaldia-de-valencia-gracias-al-ascenso-de-vox/100000012",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-03-27",
+     "encuestadora": "Sym Consulting",
+     "cliente": "",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 36.2,
+      "PSOE": 24.0,
+      "COMPROMÍS": 21.3,
+      "VOX": 13.4,
+      "UP-EUPV": 2.4,
+      "CS": 0.5
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       7,
+       8
+      ],
+      "PSOE": [
+       8,
+       8
+      ],
+      "PP": [
+       13,
+       13
+      ],
+      "VOX": [
+       4,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "PSOE": 19.0,
+      "COMPROMÍS": 24.0,
+      "VOX": 12.7,
+      "UP-EUPV": 2.3,
+      "CS": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "COMPROMÍS": "#FF6720",
+      "VOX": "#5AC035",
+      "UP-EUPV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2026/03/valencia-encuesta-sym-consulting-260327.html",
+     "fuente_original": "https://x.com/Barometrocm/status/2037474070548058478",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-05-09",
+     "encuestadora": "SyM Consulting",
+     "cliente": "El Periódico de Aquí",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 36.0,
+      "PSOE": 23.4,
+      "COMPROMÍS": 22.9,
+      "VOX": 13.4,
+      "UP-EUPV": 2.1,
+      "CS": 0.2
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       8,
+       8
+      ],
+      "PSOE": [
+       8,
+       8
+      ],
+      "PP": [
+       12,
+       13
+      ],
+      "VOX": [
+       4,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "PSOE": 19.0,
+      "COMPROMÍS": 24.0,
+      "VOX": 12.7,
+      "UP-EUPV": 2.3,
+      "CS": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "COMPROMÍS": "#FF6720",
+      "VOX": "#5AC035",
+      "UP-EUPV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2026/05/valencia-encuesta-sym-consulting-260509.html",
+     "fuente_original": "https://www.elperiodicodeaqui.com/valencia/ciudad-de-valencia/derecha-conserva-alcaldia-ciudad-valencia-psoe-supera-compromis_100115294_102.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-10-06",
+     "encuestadora": "SyM Consulting",
+     "cliente": "El Periódico de Aquí",
+     "campo": "01-04/10/2026",
+     "muestra": "760 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 34.3,
+      "COMPROMÍS": 25.6,
+      "PSOE": 18.6,
+      "VOX": 16.8,
+      "PODEM-EUPV": 1.7,
+      "CS": 0.5
+     },
+     "voto_texto": {},
+     "escanos": {
+      "COMPROMÍS": [
+       9,
+       9
+      ],
+      "PSOE": [
+       6,
+       7
+      ],
+      "PP": [
+       12,
+       12
+      ],
+      "VOX": [
+       5,
+       6
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.6,
+      "COMPROMÍS": 24.0,
+      "PSOE": 19.0,
+      "VOX": 12.7,
+      "PODEM-EUPV": 2.3,
+      "CS": 2.3
+     },
+     "ref_escanos": {
+      "COMPROMÍS": 9,
+      "PSOE": 7,
+      "PP": 13,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "COMPROMÍS": "#FF6720",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEM-EUPV": "#583261",
+      "CS": "#FA4600"
+     },
+     "total": [
+      33,
+      33
+     ],
+     "mayoria": [
+      17,
+      17
+     ],
+     "url": "https://www.electografica.com/2026/10/valencia-encuesta-sym-consulting-261006.html",
+     "fuente_original": "https://www.elperiodicodeaqui.com/valencia/ciudad-de-valencia/derecha-conserva-alcaldia-ciudad-valencia-vox-crece-costa-psoe_100121768_102.html",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "valladolid": {
+   "nombre": "Valladolid",
+   "encuestas": [
+    {
+     "publicado": "2025-05-12",
+     "encuestadora": "GAD3",
+     "cliente": "El Norte de Castilla",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 37.6,
+      "PSOE": 34.2,
+      "VOX": 14.2,
+      "VTLP": 9.2
+     },
+     "voto_texto": {},
+     "escanos": {
+      "VTLP": [
+       2,
+       2
+      ],
+      "PSOE": [
+       10,
+       10
+      ],
+      "PP": [
+       11,
+       11
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 36.2,
+      "PSOE": 36.7,
+      "VOX": 11.7,
+      "VTLP": 9.0
+     },
+     "ref_escanos": {
+      "VTLP": 2,
+      "PSOE": 11,
+      "PP": 11,
+      "VOX": 3
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "VTLP": "#00AB91"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2025/05/valladolid-encuesta-gad3-250512.html",
+     "fuente_original": "https://www.gad3.com/estimacion-elecciones-municipales%e2%8e%b9-norte-de-castilla/",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "vitoria-gasteiz": {
+   "nombre": "Vitoria-Gasteiz",
+   "encuestas": [
+    {
+     "publicado": "2026-02-13",
+     "encuestadora": "Ikerfel",
+     "cliente": "el",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "EH BILDU": 26.6,
+      "PSE-EE": 20.1,
+      "EAJ-PNV": 19.9,
+      "PP": 18.1,
+      "VOX": 6.3,
+      "ELKARREKIN": 4.4,
+      "SMR": 2.0
+     },
+     "voto_texto": {},
+     "escanos": {
+      "EH BILDU": [
+       8,
+       8
+      ],
+      "EAJ-PNV": [
+       6,
+       6
+      ],
+      "ELKARREKIN": [
+       0,
+       0
+      ],
+      "PSE-EE": [
+       6,
+       6
+      ],
+      "PP": [
+       5,
+       5
+      ],
+      "VOX": [
+       2,
+       2
+      ]
+     },
+     "ref_voto": {
+      "EH BILDU": 22.8,
+      "PSE-EE": 21.9,
+      "EAJ-PNV": 19.7,
+      "PP": 20.1,
+      "VOX": 3.9,
+      "ELKARREKIN": 7.1
+     },
+     "ref_escanos": {
+      "EH BILDU": 7,
+      "EAJ-PNV": 6,
+      "ELKARREKIN": 2,
+      "PSE-EE": 6,
+      "PP": 6,
+      "VOX": 0
+     },
+     "color": {
+      "EH BILDU": "#08A3A6",
+      "PSE-EE": "#E30613",
+      "EAJ-PNV": "#01853A",
+      "PP": "#005497",
+      "VOX": "#5AC035",
+      "ELKARREKIN": "#583261",
+      "SMR": "#E61455"
+     },
+     "total": [
+      27,
+      27
+     ],
+     "mayoria": [
+      14,
+      14
+     ],
+     "url": "https://www.electografica.com/2026/02/vitoria-gasteiz-encuesta-ikerfel-260213.html",
+     "fuente_original": "https://www.vitoria-gasteiz.org/docs/wb021/contenidosEstaticos/adjuntos/es/62/44/106244.pdf",
+     "proxima": "2027"
+    }
+   ]
+  },
+  "zaragoza": {
+   "nombre": "Zaragoza",
+   "encuestas": [
+    {
+     "publicado": "2024-04-23",
+     "encuestadora": "A+M",
+     "cliente": "Heraldo de Aragón",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 39.4,
+      "PSOE": 32.1,
+      "VOX": 13.6,
+      "CHA": 4.9,
+      "ZGZ": 4.0,
+      "PODEMOS-AV": 2.1
+     },
+     "voto_texto": {},
+     "escanos": {
+      "ZGZ": [
+       0,
+       0
+      ],
+      "PSOE": [
+       12,
+       12
+      ],
+      "PP": [
+       14,
+       14
+      ],
+      "VOX": [
+       5,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 37.9,
+      "PSOE": 26.4,
+      "VOX": 12.4,
+      "CHA": 4.7,
+      "ZGZ": 5.8,
+      "PODEMOS-AV": 4.5
+     },
+     "ref_escanos": {
+      "ZGZ": 2,
+      "PSOE": 10,
+      "PP": 15,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "CHA": "#AC001D",
+      "ZGZ": "#CD0707",
+      "PODEMOS-AV": "#9169F4"
+     },
+     "total": [
+      31,
+      31
+     ],
+     "mayoria": [
+      16,
+      16
+     ],
+     "url": "https://www.electografica.com/2024/04/zaragoza-encuesta-am-240423.html",
+     "fuente_original": "https://www.heraldo.es/noticias/aragon/2023/05/21/elecciones-municipales-zaragoza-2023-chueca-ganaria-en-zaragoza-ante-una-izquierda-fragmentada-pero-necesitaria-a-vox-para-gobernar-1653280.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2024-10-12",
+     "encuestadora": "SocioMétrica",
+     "cliente": "El Español",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 41.7,
+      "PSOE": 27.0,
+      "VOX": 11.6,
+      "SUMAR": 4.5,
+      "CHA": 4.0,
+      "ZGZ": 4.0,
+      "PODEMOS-AV": 2.0,
+      "EXISTE": 2.0,
+      "PAR": 0.6
+     },
+     "voto_texto": {},
+     "escanos": {
+      "ZGZ": [
+       0,
+       0
+      ],
+      "PSOE": [
+       11,
+       11
+      ],
+      "PP": [
+       16,
+       16
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 37.9,
+      "PSOE": 26.4,
+      "VOX": 12.4,
+      "CHA": 4.7,
+      "ZGZ": 5.8,
+      "PODEMOS-AV": 4.5,
+      "EXISTE": 2.4,
+      "PAR": 0.9
+     },
+     "ref_escanos": {
+      "ZGZ": 2,
+      "PSOE": 10,
+      "PP": 15,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "SUMAR": "#E61455",
+      "CHA": "#AC001D",
+      "ZGZ": "#CD0707",
+      "PODEMOS-AV": "#9169F4",
+      "EXISTE": "#007F51",
+      "PAR": "#FFBA09"
+     },
+     "total": [
+      31,
+      31
+     ],
+     "mayoria": [
+      16,
+      16
+     ],
+     "url": "https://www.electografica.com/2024/10/zaragoza-encuesta-sociometrica-241012.html",
+     "fuente_original": "https://www.elespanol.com/espana/politica/20241012/pp-maximos-historicos-aragon-azcon-solo-escano-mayoria-absoluta-chueca-zaragoza/892410921_0.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-04-23",
+     "encuestadora": "A+M",
+     "cliente": "Heraldo de Aragón",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {
+      "PP": 42.9,
+      "PSOE": 30.9,
+      "VOX": 10.9,
+      "CHA": 4.7,
+      "ZGZ": 4.1,
+      "PODEMOS-AV": 2.7
+     },
+     "voto_texto": {},
+     "escanos": {
+      "ZGZ": [
+       0,
+       0
+      ],
+      "PSOE": [
+       11,
+       11
+      ],
+      "PP": [
+       16,
+       16
+      ],
+      "VOX": [
+       4,
+       4
+      ]
+     },
+     "ref_voto": {
+      "PP": 37.9,
+      "PSOE": 26.4,
+      "VOX": 12.4,
+      "CHA": 4.7,
+      "ZGZ": 5.8,
+      "PODEMOS-AV": 4.5
+     },
+     "ref_escanos": {
+      "ZGZ": 2,
+      "PSOE": 10,
+      "PP": 15,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "CHA": "#AC001D",
+      "ZGZ": "#CD0707",
+      "PODEMOS-AV": "#9169F4"
+     },
+     "total": [
+      31,
+      31
+     ],
+     "mayoria": [
+      16,
+      16
+     ],
+     "url": "https://www.electografica.com/2025/04/zaragoza-encuesta-am-250423.html",
+     "fuente_original": "https://www.heraldo.es/noticias/aragon/zaragoza/2025/04/23/sondeo-eleccciones-municipales-zaragoza-natalia-chueca-mayoria-absoluta-psoe-zec-1817352.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-07-22",
+     "encuestadora": "SigmaDos",
+     "cliente": "el PP",
+     "campo": "",
+     "muestra": "",
+     "interna": true,
+     "voto": {
+      "PP": 44.4,
+      "PSOE": 26.0,
+      "ZGZ": 8.4
+     },
+     "voto_texto": {},
+     "escanos": {
+      "ZGZ": [
+       3,
+       3
+      ],
+      "PSOE": [
+       9,
+       9
+      ],
+      "PP": [
+       16,
+       16
+      ],
+      "Vox": [
+       3,
+       3
+      ]
+     },
+     "ref_voto": {
+      "PP": 37.9,
+      "PSOE": 26.4,
+      "ZGZ": 5.8
+     },
+     "ref_escanos": {
+      "ZGZ": 2,
+      "PSOE": 10,
+      "PP": 15,
+      "Vox": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "ZGZ": "#CD0707"
+     },
+     "total": [
+      31,
+      31
+     ],
+     "mayoria": [
+      16,
+      16
+     ],
+     "url": "https://www.electografica.com/2025/07/zaragoza-encuesta-sigmados-250722.html",
+     "fuente_original": "https://www.hoyaragon.es/articulo/zaragoza/%E2%81%A0sondeo-sigma-dos-chueca-zaragoza/20250721143208103552.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2025-10-12",
+     "encuestadora": "SocioMétrica",
+     "cliente": "El Español",
+     "campo": "",
+     "muestra": "",
+     "interna": false,
+     "voto": {},
+     "voto_texto": {},
+     "escanos": {
+      "PP": [
+       15,
+       16
+      ],
+      "PSOE": [
+       8,
+       9
+      ],
+      "VOX": [
+       5,
+       6
+      ],
+      "ZGZ": [
+       1,
+       2
+      ]
+     },
+     "ref_voto": {},
+     "ref_escanos": {},
+     "color": {},
+     "total": [
+      31,
+      31
+     ],
+     "mayoria": [
+      16,
+      16
+     ],
+     "url": "https://www.electografica.com/2025/10/zaragoza-encuesta-sociometrica-251012.html",
+     "fuente_original": "https://www.elespanol.com/aragon/actualidad/20251012/natalia-chueca-rozaria-mayoria-absoluta-zaragoza-elecciones-decidira-voto-joven/1003743964936_0.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-10-12",
+     "encuestadora": "A+M",
+     "cliente": "Heraldo de Aragón",
+     "campo": "01-06/10/2026",
+     "muestra": "1.000 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 34.2,
+      "PSOE": 24.3,
+      "VOX": 18.5,
+      "CHA": 12.1,
+      "ZGZ": 4.9,
+      "EXISTE": 1.4
+     },
+     "voto_texto": {},
+     "escanos": {
+      "ZGZ": [
+       0,
+       0
+      ],
+      "CHA": [
+       4,
+       4
+      ],
+      "PSOE": [
+       9,
+       9
+      ],
+      "PP": [
+       13,
+       13
+      ],
+      "VOX": [
+       7,
+       7
+      ]
+     },
+     "ref_voto": {
+      "PP": 37.9,
+      "PSOE": 26.4,
+      "VOX": 12.4,
+      "CHA": 4.7,
+      "ZGZ": 5.8,
+      "EXISTE": 2.4
+     },
+     "ref_escanos": {
+      "ZGZ": 2,
+      "CHA": 0,
+      "PSOE": 10,
+      "PP": 15,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "CHA": "#C41526",
+      "ZGZ": "#CD0707",
+      "EXISTE": "#227E57"
+     },
+     "total": [
+      31,
+      33
+     ],
+     "mayoria": [
+      16,
+      17
+     ],
+     "url": "https://www.electografica.com/2026/10/zaragoza-encuesta-am-261012.html",
+     "fuente_original": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/10/12/sondeo-electoral-ayuntamiento-zaragoza-pp-chueca-ganaria-psoe-vox-se-dispararia-cha-entraria-como-un-ciclon-2058982.html",
+     "proxima": "2027"
+    },
+    {
+     "publicado": "2026-10-12",
+     "encuestadora": "SocioMétrica",
+     "cliente": "El Español",
+     "campo": "28/09-02/10/2026",
+     "muestra": "1.100 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 40.5,
+      "PSOE": 22.7,
+      "VOX": 12.9,
+      "CHA": 7.0,
+      "ZGZ": 3.9,
+      "EXISTE": 3.2,
+      "SUMAR": 2.5,
+      "PODEMOS-AV": 1.9,
+      "PAR": 0.9
+     },
+     "voto_texto": {},
+     "escanos": {
+      "ZGZ": [
+       0,
+       0
+      ],
+      "CHA": [
+       2,
+       3
+      ],
+      "PSOE": [
+       8,
+       9
+      ],
+      "PP": [
+       16,
+       17
+      ],
+      "VOX": [
+       4,
+       5
+      ]
+     },
+     "ref_voto": {
+      "PP": 37.9,
+      "PSOE": 26.4,
+      "VOX": 12.4,
+      "CHA": 4.7,
+      "ZGZ": 5.8,
+      "EXISTE": 2.4,
+      "SUMAR": 0.0,
+      "PODEMOS-AV": 4.5,
+      "PAR": 0.9
+     },
+     "ref_escanos": {
+      "ZGZ": 2,
+      "CHA": 0,
+      "PSOE": 10,
+      "PP": 15,
+      "VOX": 4
+     },
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "CHA": "#C41526",
+      "ZGZ": "#CD0707",
+      "EXISTE": "#227E57",
+      "SUMAR": "#E61455",
+      "PODEMOS-AV": "#9169F4",
+      "PAR": "#FFBA09"
+     },
+     "total": [
+      31,
+      33
+     ],
+     "mayoria": [
+      16,
+      17
+     ],
+     "url": "https://www.electografica.com/2026/10/zaragoza-encuesta-sociometrica-261012.html",
+     "fuente_original": "https://www.elespanol.com/aragon/actualidad/20261012/natalia-chueca-cerca-mayoria-absoluta-zaragoza-cha-volveria-ayuntamiento-zec-desaparece/1003744415507_0.html",
+     "proxima": "2027"
+    }
+   ]
+  }
+ }
+}
