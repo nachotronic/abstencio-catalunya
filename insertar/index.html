@@ -222,6 +222,34 @@ body{margin:0;font-size:16px}
 #directo .d-leg{flex-wrap:nowrap;overflow-x:auto;gap:4px 12px;margin-top:6px;white-space:nowrap;scrollbar-width:thin;padding-bottom:2px}
 /* Pasada la noche electoral, sin el recuadro del directo (titular y escaños): toda esa altura, para el mapa (Nacho, 1-12) */
 #directo{display:none!important}
+/* Ficha (popup) compacta en el mapa insertado (Nacho, 4-12: «demasiado grande»). Mismo contenido (votos, % y cambio
+   frente al 23J), con menos aire: sin la barrita bajo cada partido (ya está la barra apilada), filas y letra más pequeñas,
+   y en pantalla estrecha no ocupa todo el ancho: el mapa se sigue viendo al lado */
+#tip{width:272px;padding:7px 9px;font-size:12px;line-height:1.3}
+#tip .t-x{font-size:18px;padding:2px 5px}
+#tip .t-top{margin:-7px -9px 6px;padding:6px 30px 6px 9px}
+#tip .t-top .t-h{font-size:14px;line-height:1.2}
+#tip .t-top .t-p{font-size:11px}
+#tip .t-top .t-m{font-size:11px;line-height:1.35}
+#tip .t-na{margin:3px 0;font-size:11px}
+#tip .t-stack{height:6px;margin:1px 0 4px}
+#tip .t-tab{font-size:12px}
+#tip .t-tab th{font-size:10.5px;padding:1px 0 2px 7px}
+#tip .t-tab td{padding:2px 0 2px 7px;vertical-align:baseline}
+#tip .t-tab td:first-child{padding-left:0}
+#tip .t-tab .n{font-size:11.5px}
+#tip .t-tab .n b{font-size:12px}
+#tip .t-tab .d small{display:inline;font-size:9.5px;margin-left:3px}
+#tip .t-pn{gap:5px}
+#tip .t-pn i{height:10px}
+#tip .t-tr{display:none}
+#tip .t-pie{font-size:10px;line-height:1.3;margin:3px 0 0}
+#tip .t-kv{font-size:11px;margin-top:5px;padding-top:4px;gap:0 8px}
+#tip .t-kv dd{font-size:11px}
+#tip .t-bar{margin:5px 0 0;font-size:12px}
+@media (max-width:760px){
+  #tip{width:min(300px,calc(100% - 16px));max-width:none;left:8px!important;right:auto}
+}
 @media (max-width:760px){
   #mapa .controls label{flex:1 1 40%}
   #mapa .controls label.q{flex:1 1 55%}
