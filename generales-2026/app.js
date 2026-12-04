@@ -35,8 +35,20 @@
       for (let k = 2; k < f.length; k += 2) { x += f[k]; y += f[k + 1]; r.push([x / d.S, y / d.S]); }
       out.push({ i, polygon: r, ring: [...r, r[0]] });
     }));
+    // huecos (clave 'h': [i, parte, anillo...], src/construir.py): la sección que rodea el casco urbano (Silla, 01-008)
+    // o el municipio que rodea un enclave no se pintan llenos, que tapaban lo de dentro y se llevaban los clics (4-12)
+    if (d.h && d.h.length) {
+      const por = {}; out.forEach(o => { const c = por[o.i] || (por[o.i] = []); c.push(o); });
+      d.h.forEach(h => {
+        const o = (por[h[0]] || [])[h[1]]; if (!o) return;
+        const r = []; let x = h[2], y = h[3]; r.push([x / d.S, y / d.S]);
+        for (let k = 4; k < h.length; k += 2) { x += h[k]; y += h[k + 1]; r.push([x / d.S, y / d.S]); }
+        (o.holes || (o.holes = [])).push(r);
+      });
+    }
     return out;
   }
+  const poli = o => o.holes ? [o.polygon, ...o.holes] : o.polygon;   // para deck.gl: contorno y huecos
   // Canarias llega en los datos ya desplazada al suroeste de la península (META.canarias). Aquí se mueve otra vez para que
   // el recuadro no ensanche el mapa y España se vea más grande: en pantallas anchas, al mar entre Alicante y Argelia;
   // en el móvil, debajo de Almería y Murcia. Se decide al cargar la página.
@@ -49,7 +61,7 @@
   const mLat = t => Math.atan(Math.sinh(Math.PI * (1 - 2 * t))) * 180 / Math.PI;
   const CANT = [Math.round((CDX + CAN[0]) / 360 * T10), Math.round((mY(28.3 + CDY + CAN[1]) - mY(28.3)) * T10)];
   const canT = q => { const t = mY(q[1] - CDY) + CANT[1] / T10; q[0] = q[0] - CDX + CANT[0] * 360 / T10; q[1] = mLat(t); return q; };
-  const aCan = rings => rings.forEach(o => { o.polygon.forEach(canT); });
+  const aCan = rings => rings.forEach(o => { o.polygon.forEach(canT); if (o.holes) o.holes.forEach(h => h.forEach(canT)); });
   MUN.c.forEach((q, i) => { if (q && esCan(MUN.cod[i])) MUN.c[i] = canT([q[0], q[1]]); });
   const CMPR = { '01': ['04', '11', '14', '18', '21', '23', '29', '41'], '02': ['22', '44', '50'], '03': ['33'], '04': ['07'], '05': ['35', '38'],
     '06': ['39'], '07': ['02', '13', '16', '19', '45'], '08': ['05', '09', '24', '34', '37', '40', '42', '47', '49'], '09': ['08', '17', '25', '43'],
@@ -346,12 +358,12 @@
     const L = [];
     const trig = [st.y, st.v, st.party, document.documentElement.dataset.theme || '', VERD];   // VERD: datos nuevos del directo
     L.push(new deck.SolidPolygonLayer({
-      id: 'mun', data: MUNP, getPolygon: o => o.polygon, getFillColor: o => color(MUN, o.i),
+      id: 'mun', data: MUNP, getPolygon: poli, getFillColor: o => color(MUN, o.i),
       pickable: true, updateTriggers: { getFillColor: trig },
     }));
     const conAg = agActivo();
     if (conAg) L.push(new deck.SolidPolygonLayer({   // provincias o comunidades del directo, encima de los municipios
-      id: 'agreg', data: PROVP, getPolygon: o => o.polygon, getFillColor: o => agColor(PROV.cod[o.i]),
+      id: 'agreg', data: PROVP, getPolygon: poli, getFillColor: o => agColor(PROV.cod[o.i]),
       pickable: true, updateTriggers: { getFillColor: [...trig, AGREG] },
     }));
     if (!conAg && secVisible()) {
@@ -359,7 +371,7 @@
         if (!secHas(p)) return;
         const S = SX(p);
         L.push(new deck.SolidPolygonLayer({
-          id: 'sec' + p, data: S.polys, getPolygon: o => o.polygon, getFillColor: o => color(S.d, o.i),
+          id: 'sec' + p, data: S.polys, getPolygon: poli, getFillColor: o => color(S.d, o.i),
           pickable: true, updateTriggers: { getFillColor: trig },
         }));
       });
@@ -485,7 +497,7 @@
       });
     });
     const polys = S.polys.filter(o => nuevo[o.i] >= 0).map(o => ({ ...o, i: nuevo[o.i] }));
-    const nv = decode({ poly: P.poly, S: P.S }).map(o => ({ ...o, i: o.i + sigue.length })).filter(o => !TMUN || D.cod[o.i].startsWith(TMUN));
+    const nv = decode({ poly: P.poly, S: P.S, h: P.h }).map(o => ({ ...o, i: o.i + sigue.length })).filter(o => !TMUN || D.cod[o.i].startsWith(TMUN));
     if (esCan(p)) aCan(nv);
     return { d: D, polys: polys.concat(nv) };
   }
@@ -863,7 +875,7 @@
       loading.delete(p);
     }
     aseguraSec(p, st.y);
-    const S = SX(p), o = S && S.polys.find(o => dentro(pt, o.polygon));
+    const S = SX(p), o = S && S.polys.find(o => dentro(pt, o.polygon) && !(o.holes || []).some(h => dentro(pt, h)));
     const conSec = !SOLOMUN && o && secHas(p);
     const [d, k, isSec] = conSec ? [S.d, o.i, true] : [MUN, i, false];
     hover = { key: (isSec ? 'sec' + p : 'mun') + k, polys: (isSec ? S.polys : MUNP).filter(q => q.i === k) };
