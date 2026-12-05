@@ -11,9 +11,9 @@ for r in q({"startDate": "2026-11-25", "endDate": "2026-12-05", "dimensions": ["
 print("== hourly PT (hourly_all) 25-11..3-12")
 for r in q({"startDate": "2026-11-26", "endDate": "2026-12-05", "dimensions": ["hour"], "dataState": "hourly_all", "rowLimit": 500}):
     print(r["keys"][0], int(r["clicks"]), int(r["impressions"]))
-print("== top pages 4-12 PT (full)")
-for r in q({"startDate": "2026-12-04", "endDate": "2026-12-04", "dimensions": ["page"], "dataState": "all", "rowLimit": 15}):
+print("== top pages 5-12 PT (partial)")
+for r in q({"startDate": "2026-12-05", "endDate": "2026-12-05", "dimensions": ["page"], "dataState": "all", "rowLimit": 15}):
     print(int(r["clicks"]), int(r["impressions"]), round(r["position"], 1), r["keys"][0])
-print("== top queries 4-12 PT (full)")
-for r in q({"startDate": "2026-12-04", "endDate": "2026-12-04", "dimensions": ["query"], "dataState": "all", "rowLimit": 15}):
+print("== top queries 5-12 PT (partial)")
+for r in q({"startDate": "2026-12-05", "endDate": "2026-12-05", "dimensions": ["query"], "dataState": "all", "rowLimit": 15}):
     print(int(r["clicks"]), int(r["impressions"]), round(r["position"], 1), r["keys"][0])
