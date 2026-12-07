@@ -2161,6 +2161,20 @@ PIEZAS = [
         actualizado='2026-12-01 09:00',
         correcciones='1-12-2026: la entradilla decía que la subida de Vox «depende» de los estudios; es una correlación, no una causa.',
     ),
+    dict(
+        slug='vox-empleo-secciones-29n',
+        fecha='2026-12-03',
+        titulo='Vox sube más en los barrios de la obra y la fábrica',
+        serie='29n',
+        figura=1,
+        descripcion='A igual renta y estudios, Vox creció 0,8 puntos más en los barrios donde más vecinos trabajan en la industria y 0,6 más donde trabajan en la construcción. Donde hay más paro o más empleos elementales, la diferencia desaparece al comparar barrios con la misma renta y los mismos estudios.',
+        compara='El cambio del voto a Vox, PSOE y PP entre el 23 de julio de 2023 y el 29 de noviembre de 2026 en cada sección censal, según el porcentaje de sus ocupados que trabajan en la industria, la construcción, el campo o por cuenta propia, el paro y los empleos elementales, comparando secciones de la misma provincia con renta y estudios parecidos.',
+        limites='Son datos por sección, no por persona (falacia ecológica): una correlación, no una causa. El sector es el de la actividad de la empresa, no el puesto. Empleo y estudios: Censo anual de población del INE a 1-1-2024; paro: Censo 2021; renta: Atlas de Distribución de Renta de los Hogares, 2024. El cambio desde 2023 solo usa secciones con el mismo código y un censo que varió menos del 15 %, con al menos 200 electores. Sin voto exterior. Cuando se escribió, quedaban por escrutar La Vansa i Fórnols (Lleida, 139 electores) y unos mil electores de Sevilla capital. Se apartan 29 secciones con un resultado que parece un error al anotar el acta (una candidatura muy pequeña con más del 10 % del voto, o un partido grande sin votos); y no se calcula el cambio de un partido en las provincias donde no se presentó en una de las dos elecciones, como Vox en Santa Cruz de Tenerife en 2023.',
+        calculo='Igualación: cada sección se ordena por renta por unidad de consumo y por población con estudios superiores en tercios dentro de su provincia; en cada una de las nueve casillas de cada provincia se compara la subida de cada partido (suma de votos entre suma de válidos) en el tercio con más de cada característica y en el tercio con menos, y se promedia ponderando por censo. Modelo de comprobación: MCO ponderado por censo con efectos fijos de provincia o de municipio y errores agrupados por municipio; efecto del percentil 10 al 90. Scripts: cruces-29n (piezas/vox-empleo-secciones-29n.py).',
+        fuentes=[('https://infoelectoral.interior.gob.es/', 'Ministerio del Interior, resultados por sección censal'), ('https://www.ine.es/jaxiT3/Tabla.htm?t=70005', 'INE, Censo anual de población: ocupados por actividad económica y sección'), ('https://www.ine.es/jaxiT3/Tabla.htm?t=70006', 'INE, Censo anual de población: ocupados por situación profesional y sección'), ('https://www.ine.es/censos2021/', 'INE, Censos de Población y Viviendas 2021 (paro por sección)'), ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares'), ('https://danielvguisado.substack.com/p/se-esta-volviendo-obrero-el-voto', 'Daniel V. Guisado, «¿Se está volviendo obrero el voto a Vox?» (3-12-2026)'), ('https://www.ipsos.com/fr-fr/legislatives-2024/node/1025896', 'Ipsos Talan, sociología del voto en las legislativas francesas de 2024'), ('https://legrandcontinent.eu/fr/2023/10/15/histoire-du-conflit-politique-une-conversation-avec-julia-cage-thomas-piketty-branko-milanovic-et-laurent-jeanpierre/', 'Cagé y Piketty, conversación en Le Grand Continent (2023)')],
+        enlaces=[],
+        lugar='España',
+    ),
 ]
 
 # Enlaces a las fuentes dentro del texto: (texto exacto, url)
@@ -4443,7 +4457,7 @@ PIEZAS += [
                  ('https://www.aljazeera.com/news/2026/4/20/bulgarias-former-president-radev-wins-election-all-you-need-to-know', 'Al Jazeera, Radev wins election (20-4-2026)'),
                  ('https://www.lanacion.com.ar/usa/bulgaria-will-vote-for-president-as-ukraine-and-black-sea-drone-attacks-dominate-campaign-nid23102026/', 'AP vía La Nación, la guerra y los drones en el mar Negro dominan la campaña (23-10-2026)'),
                  ('https://www.lanacion.com.ar/usa/bulgarian-incumbent-president-faces-pro-western-reformist-in-runoff-on-sunday-nid26102026/', 'AP vía La Nación, la presidenta se enfrenta a un reformista proeuropeo en la segunda vuelta (26-10-2026)'),
-                 ('https://www.yahoo.com/news/world/articles/divided-bulgaria-votes-tense-presidential-054434455.html', 'AFP vía Yahoo, Bulgarian president wins runoff vote as Black Sea attacks raise stakes (1-11-2026)'),
+                 ('https://web.archive.org/web/20261110013140/https://www.yahoo.com/news/world/articles/divided-bulgaria-votes-tense-presidential-054434455.html', 'AFP vía Yahoo, Bulgarian president wins runoff vote as Black Sea attacks raise stakes (1-11-2026)'),
                  ('https://kyivindependent.com/russia-friendly-yotova-wins-bulgarias-presidential-runoff/', 'The Kyiv Independent, Russia-friendly Yotova wins Bulgaria’s presidential runoff (2-11-2026)'),
                  ('https://bntnews.bg/news/parliament-sets-date-for-presidential-election-1405826news.html', 'BNT, el Parlamento fija la fecha de las presidenciales (31-7-2026)'),
                  ('https://www.bta.bg/en/news/bulgaria/1233655-media-review-october-27', 'BTA, resumen de prensa del 27 de octubre de 2026 (Dnevnik sobre la participación en los feudos del DPS)')],
@@ -6214,7 +6228,148 @@ PIEZAS += [dict(
              ('https://www.eldiario.es/comunitat-valenciana/politica/son-nuevos-consellers-perez-llorca-sube-mazonista-crece-influencia-catala_1_12817402.html', 'elDiario.es, los nuevos consellers de Pérez Llorca (12-2025)')],
     enlaces=[], lugar='España')]
 ANTETITULOS['vox-gobierna-ayuntamientos-29n'] = 'Vox, donde gobierna'
-PORTADA_DELANTE = {'vox-gobierna-ayuntamientos-29n': '2026-12-02', 'abstencion-psoe-investidura-feijoo-29n': '2026-12-02', 'sanchez-116-diputados-psoe-29n': '2026-12-02', 'voto-exterior-escanos-viernes-29n': '2026-12-02', 'derecha-techo-12-millones-pp-vox-29n': '2026-12-02', 'izquierda-europa-consejo-europeo-29n': '2026-12-01', 'vox-renta-estudios-29n': '2026-12-01', 'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
+# Piezas de análisis del 3-12-2026 (Nacho, 2-12 20:31: «Dame piezas de análisis parecidas para mañana»; 20:51: «1 y 2»)
+PIEZAS += [dict(
+    slug='vox-vuelve-2019-comunidades-29n', fecha='2026-12-02', actualizado='2026-12-03 10:15',
+    correcciones='3-12-2026: se aclara que el 19,0 % es el de las cuatro comunidades con gobierno PP-Vox sumadas. Por separado, ninguna repite exactamente su resultado de 2019: va de 0,5 puntos por debajo en Andalucía a 1,6 por encima en Aragón. Se añade la comparación comunidad a comunidad de la subida desde 2023, contando cada comunidad por igual. Las conclusiones no cambian.',
+    titulo='Vox vuelve a su 19,0 % de 2019 donde gobierna con el PP: el 29N crece donde era débil, no donde gobierna',
+    descripcion='En Andalucía, Aragón, Castilla y León y Extremadura pasa del 19,0 % de noviembre de 2019 al 14,8 % de 2023 y vuelve al 19,0 %. En el resto supera su 2019, pero porque partía de más abajo: en sus feudos, como Murcia y Madrid, no llega.',
+    serie='29n', figura=0,
+    compara='El voto a Vox en las generales de noviembre de 2019, julio de 2023 y el 29N por comunidad y por municipio, según su fuerza en 2019 y según quién gobierna cada comunidad.',
+    limites='29N, escrutinio provisional sin voto exterior; 2023 y 2019, sin voto exterior. El % de 2019 es el municipal publicado con tres decimales, ponderado por votantes. Sin Santa Cruz de Tenerife, donde Vox no se presentó en 2023. Datos por municipio, no por persona; parte de la subida donde Vox era débil puede ser vuelta a la media. Con cuatro comunidades no se separa del todo gobierno y región.',
+    calculo='Grupos: votos sumados entre válidos sumados. Regresión del cambio de Vox desde 2019 por municipio (1.000 electores o más), ponderada por electores, con su voto de 2019, estudios superiores, renta y electores; errores agrupados por provincia. Script: vox_ciclo_2019_29n.py y analisis29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR,
+             ('https://www.infobae.com/espana/agencias/2026/11/29/abascal-tras-el-escrutinio-del-29n-mision-cumplida-se-va/', 'Europa Press (Infobae), Abascal tras el escrutinio del 29N (29-11-2026)'),
+             ('https://okdiario.com/elecciones/abascal-recrimina-feijoo-que-vender-piel-del-oso-antes-cazarlo-provoca-desmovilizacion-11310889', 'OKDiario, Abascal recrimina a Feijóo (24-7-2023)'),
+             ('https://www.vozpopuli.com/espana/politica/vox-rompe-5-gobiernos-autonomicos-pp.html', 'Vozpópuli, Vox rompe sus gobiernos autonómicos con el PP (11-7-2024)'),
+             ('https://www.infobae.com/espana/2026/07/05/cuatro-vicepresidencias-nueve-consejerias-y-puestos-clave-en-medioambiente-cultura-y-ayudas-sociales-todo-lo-que-ha-sacado-vox-de-la-maraton-electoral-de-2026/', 'Infobae, lo que ha sacado Vox de la maratón electoral de 2026 (5-7-2026)'),
+             ('https://www.publico.es/politica/tocado-vox-techo-electoral.html', 'Público, ¿Ha tocado Vox su techo electoral? (20-6-2022)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['vox-vuelve-2019-comunidades-29n'] = 'Vox, de 2019 al 29N'
+PIEZAS += [dict(
+    slug='desgaste-gobernar-pp-psoe-29n', fecha='2026-12-02',
+    titulo='El PP no pierde más donde preside: si el 29N baja allí y sube donde no, es por Cataluña y el País Vasco',
+    descripcion='Sin esas dos comunidades, el PP baja 1,1 puntos donde no preside y 0,8 donde preside. Donde llegó al gobierno en 2023, su voto se movió igual que donde siguió el PSOE. Y en los ayuntamientos ganados por la mínima, tampoco hay diferencia.',
+    serie='29n', figura=0,
+    compara='El cambio del voto al PP y al PSOE entre 2023 y el 29N según quién preside cada comunidad; las seis comunidades que pasaron al PP en 2023 frente a las tres donde siguió el PSOE (2019, 2023 y 29N), y los municipios donde PP y PSOE quedaron a menos de 10 puntos en las municipales de 2023.',
+    limites='Con diecisiete comunidades no se separa del todo el efecto de gobernar del de la región. 29N, escrutinio provisional sin voto exterior; 2023 y 2019, sin voto exterior; en 2019, el PP suma Ciudadanos. Con Santa Cruz de Tenerife; sin Ceuta ni Melilla. Cuenta quién preside: en Canarias el PP gobierna como socio de CC, y en el País Vasco el PSE con el PNV. Ganar las municipales no siempre da la alcaldía. Datos por municipio, no por persona.',
+    calculo='Regresiones por municipio (1.000 electores o más) ponderadas por electores, con voto previo, estudios superiores, renta y electores, errores agrupados por provincia; diferencias en diferencias para el cambio de gobierno de 2023; discontinuidad en la ventaja PP-PSOE de las municipales de 2023 (lineal, núcleo triangular). Script: desgaste_gobernar_29n.py y analisis29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR,
+             ('https://www.vozpopuli.com/espana/elecciones-autonomicas-2023/quienes-seis-nuevos-barones-pp-gobernaran-autonomias-espanolas.html', 'Vozpópuli, la nueva generación de barones del PP (30-5-2023)'),
+             ('https://maldita.es/malditodato/20230529/28m-elecciones-autonomicas-comunidades/', 'Maldita, las claves del 28M en cada comunidad (29-5-2023)'),
+             ('https://www.infobae.com/espana/2026/07/05/cuatro-vicepresidencias-nueve-consejerias-y-puestos-clave-en-medioambiente-cultura-y-ayudas-sociales-todo-lo-que-ha-sacado-vox-de-la-maraton-electoral-de-2026/', 'Infobae, lo que ha sacado Vox de la maratón electoral de 2026 (5-7-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['desgaste-gobernar-pp-psoe-29n'] = '¿Desgasta gobernar?'
+# La izquierda del PSOE, de 1982 al 29N (Nacho, 2-12 21:29: «La c»)
+PIEZAS += [dict(
+    slug='izquierda-psoe-serie-historica-29n', fecha='2026-12-03',
+    titulo='La izquierda del PSOE vuelve al tamaño de 2011: 7,1 % el 29N, como el 7,4 % de entonces, lejos del 24,4 % de 2015',
+    descripcion='El Frente Amplio y Podemos suman 13 diputados, frente a los 12 de 2011 y los 71 de 2015. El tamaño es el mismo que en 2011, pero el mapa no: ahora su feudo es Valencia (15,8 %) y en Andalucía se queda en menos de la mitad.',
+    serie='29n', figura=0,
+    compara='El voto y los diputados de la izquierda del PSOE en cada elección general desde 1982 (PCE, IU y sus aliados, Podemos y sus confluencias, Sumar, Frente Amplio y Podemos), y el voto por provincia el 29N frente a 2011.',
+    limites='Suma listas distintas en cada elección: incluye Compromís en 2011 y abril de 2019 (en noviembre de 2019, dentro de Más País) y la lista PSM-EN, EU, EV, ER de Baleares en 2004; sin los demás partidos nacionalistas (ERC, Bildu, BNG, CUP, Adelante Andalucía). De 1982 a 2023, con el voto exterior; 29N, escrutinio provisional sin él. Que el porcentaje coincida no quiere decir que sean los mismos votantes. En Teruel, Ceuta y Melilla el Frente Amplio no se presentó.',
+    calculo="Votos de la familia de listas por provincia (Interior) sumados entre válidos sumados. Diputados de 1982 a 2011, Wikipedia, más IC-V (2000) y Compromís-Q (2011), comprobados por D'Hondt. Correlación de Pearson entre provincias. Script: izquierda_psoe_serie_29n.py, en actualidad/src/resumenes.",
+    fuentes=[INTERIOR,
+             ('https://es.wikipedia.org/wiki/Izquierda_Unida_(Espa%C3%B1a)#Elecciones_generales', 'Wikipedia, resultados de Izquierda Unida en las elecciones generales'),
+             ('https://es.wikipedia.org/wiki/Partido_Comunista_de_Espa%C3%B1a#Elecciones_generales', 'Wikipedia, resultados del PCE en las elecciones generales'),
+             ('https://www.publico.es/politica/elecciones-generales-29n-directo-3.html', 'Público, directo de la noche electoral del 29N (29-11-2026)'),
+             ('https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/', 'La Nación, directo de las elecciones en España (29-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['izquierda-psoe-serie-historica-29n'] = 'La izquierda del PSOE, desde 1982'
+# Las rarezas del 29N (Nacho, 3-12 10:56: «Podemos hace reportaje de los casos de secciones, municipos etc mas peculiares?»; todos los partidos, 11:00)
+PIEZAS += [dict(
+    slug='rarezas-elecciones-generales-29n', fecha='2026-12-03',
+    titulo='Matadepera, contra todos sus vecinos; 110 pueblos sin un voto a Vox; un barrio de Sevilla al revés que su ciudad: las rarezas del 29N',
+    descripcion='El PP bajó en España y subió en 22 provincias; Vox subió en todas menos Ceuta y Melilla. 38 municipios grandes votan distinto de todos sus vecinos, en 51 pueblos votó el censo entero y en siete secciones los votos del PSOE parecen pasar a Vox.',
+    serie='29n', figura=0,
+    compara='El cambio de PP, PSOE, Vox y Frente Amplio por provincia desde 2023; el ganador de cada municipio frente al de sus vecinos; los municipios sin votos a Vox, PP o PSOE; el ganador de cada sección censal frente al de su municipio; el voto de PSOE y Vox por sección en 2023 y 2026, y la participación por municipio.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se suma en el escrutinio general. Vox no se presentó en Santa Cruz de Tenerife en 2023 y el Frente Amplio no lo hizo en Teruel, Ceuta y Melilla en 2026: ahí no se calcula su cambio. Vecinos: municipios que comparten un tramo de límite en las líneas límite municipales del Instituto Geográfico Nacional (versión de es-atlas); Ziortza-Bolibar, segregado después, no figura como vecino. Secciones: 500 electores o más, en municipios de 20 secciones o más, sin las actas con errores evidentes. Los datos por sección son agregados y no dicen qué votó cada persona.',
+    calculo='Porcentajes sobre votos válidos (candidaturas y blancos), con las candidaturas de cada familia sumadas. Distancia entre dos votos: la mitad de la suma de las diferencias de todas las candidaturas. Trasvase limpio: Vox gana 25 votos o más; el PSOE pierde entre el 70 % y el 130 % de esa cifra; los votantes cambian un 5 % o menos, y el resto se mueve menos del 60 % de lo que gana Vox. Script: rarezas_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://github.com/martgnz/es-atlas', 'IGN, líneas límite municipales (vía es-atlas), para saber qué municipios lindan')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['rarezas-elecciones-generales-29n'] = 'Las rarezas del 29N'
+# Ceuta y Melilla, mesa a mesa (Nacho, 2-12-2026 8:15: «Hacemos un tema de Ceuta? Con lo que varios medios dicen que puede haber
+# fraude, comparación con otros comicios mesa por mesa»; pieza conjunta con Melilla, titular y hallazgos aprobados a las 9:23).
+PIEZAS += [dict(
+    slug='ceuta-melilla-participacion-mesa-a-mesa-29n', fecha='2026-12-02',
+    titulo='La participación se duplicó en la periferia de Melilla: lo que dicen los datos, mesa a mesa, sobre las sospechas del 29N',
+    descripcion='Melilla pasó del 49,8 % al 70,6 % y Ceuta, del 55,7 % al 74,0 %: las dos mayores subidas de España. Subió en todas las mesas, sobre todo donde menos se votaba. El voto de las dos últimas horas fue menor que en 2023 y el voto por correo bajó.',
+    serie='29n', figura=0,
+    compara='La participación y el voto de cada una de las 96 mesas de Ceuta y las 87 de Melilla el 29N frente a julio de 2023 y noviembre de 2019; el voto posterior al avance de las 18.00 en las dos ciudades y en España; el voto por correo admitido; y las acusaciones de Juan José Imbroda y la respuesta de la Delegación del Gobierno, la Policía y la Guardia Civil.',
+    limites='Los resultados por mesa no dicen quién votó ni dónde vive: no permiten comprobar si votaron electores inscritos que residen fuera. Sin el voto exterior. El voto posterior a las 18.00 incluye el voto por correo; restarlo es una aproximación con los votos admitidos por Correos. No hemos podido comprobar los datos de tráfico en la frontera.',
+    calculo='Ficheros por mesa de Interior para medios (avances de las 14.00 y las 18.00 y escrutinio provisional), leídos la noche electoral; 2023 y 2019, resultados por mesa de Interior vía pollspaindata, sin el municipio 999 (voto exterior). Mesas comparables: mismo distrito, sección y letra y censo parecido (±15 %). Porcentajes de partido sobre voto válido. Renta, paro (Censo de 2021), estudios y país de nacimiento por sección: INE; tercios de secciones comparables ordenadas por renta. Scripts: ceuta_melilla_prep_29n.py y ceuta_melilla_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR,
+             ('https://www.infobae.com/espana/agencias/2026/12/01/el-gobierno-niega-anomalias-en-la-frontera-de-melilla-el-29n-y-acusa-a-imbroda-de-bulos/', 'EFE, el Gobierno niega anomalías en la frontera de Melilla el 29N (1-12-2026)'),
+             ('https://www.pressdigital.es/articulo/politica/2026-12-01/6117350-feijoo-apuesta-analizar-sorpasso-psoe-pp-melilla-subida-180', 'Europa Press, Feijóo apuesta por analizar el sorpasso del PSOE en Melilla (1-12-2026)'),
+             ('https://www.elespanol.com/reportajes/20261201/marruecos-facilito-cruce-votantes-melilla-sanchez-logro-historico-entraron-votaron/1003744478610_0.html', 'El Español, declaraciones de Juan José Imbroda (1-12-2026)'),
+             ('https://okdiario.com/espana/imbroda-sobre-sorprendente-victoria-del-psoe-melilla-vinieron-marruecos-miedo-perder-paguita-21310258', 'OKDiario, Imbroda sobre la victoria del PSOE en Melilla (30-11-2026)'),
+             ('https://theobjective.com/espana/politica/2026-12-02/feijoo-melilla-psoe/', 'The Objective, Feijóo y el voto del PSOE en Melilla (2-12-2026)'),
+             ('https://theobjective.com/espana/andalucia/2026-11-30/partido-musulman-melilla-psoe-12-000-votos-vuelco/', 'The Objective, el respaldo de CpM al PSOE (30-11-2026)'),
+             ('https://elfarodemelilla.es/la-linea-de-la-coa-de-la-frontera-triplico-sus-viajeros-el-29n/', 'El Faro de Melilla, la línea de la frontera triplicó sus viajeros el 29N (1-12-2026)'),
+             ('https://elfarodemelilla.es/un-total-de-3-408-melillenses-votan-por-correo-en-las-elecciones-del-29n/', 'El Faro de Melilla, 3.408 votos por correo (28-11-2026)'),
+             ('https://www.ceutatv.com/politica/ceuta-registra-3041-votos-correo-admitidos-generales-29-n/20261127150244262305.html', 'Ceuta TV, 3.041 votos por correo admitidos (27-11-2026)'),
+             ('https://elfarodeceuta.es/actualidad/politica/delegado-gobierno-valora-historica-participacion-elecciones/', 'El Faro de Ceuta, el delegado del Gobierno valora la participación (1-12-2026)'),
+             ('https://www.libertaddigital.com/espana/politica/2026-12-01/que-se-cuece-en-los-grupos-de-apoyo-al-candidato-del-psoe-en-ceuta-7500367/', 'Libertad Digital, el PSOE en Ceuta (1-12-2026)'),
+             ('https://copemelilla.com/actualidad/coalicion-por-melilla-cpm-ha-anunciado-que-no-concurrira-a-las-elecciones-generales-y-ha-pedido-a-los-melillenses-que-respalden-la-candidatura-de-pedro-sanchez/224198', 'COPE Melilla, Coalición por Melilla no concurrirá el 29N (26-10-2026)'),
+             ('https://www.verificat.cat/es/rumores-fraude-electoral-29n/', 'Verificat, por qué los rumores de fraude para el 29N son infundados (24-11-2026)'),
+             ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a88', 'Ley Orgánica del Régimen Electoral General, artículo 88'),
+             ('https://github.com/dadosdelaplace/pollspaindata', 'pollspaindata, resultados por mesa de Interior'),
+             ('https://www.ine.es/experimental/atlas/experimental_atlas.htm', 'INE, Atlas de Distribución de Renta de los Hogares (renta por sección)'),
+             ('https://www.ine.es/jaxiT3/Tabla.htm?t=66592', 'INE, Censo anual, nivel de estudios por sección censal'),
+             ('https://www.ine.es/jaxiT3/Tabla.htm?t=65035', 'INE, Censo anual, país de nacimiento por sección censal')],
+    enlaces=[], lugar='Ceuta y Melilla')]
+ANTETITULOS['ceuta-melilla-participacion-mesa-a-mesa-29n'] = 'Ceuta y Melilla, mesa a mesa'
+ANTETITULOS['vox-empleo-secciones-29n'] = 'Vox y el empleo, barrio a barrio'
+# Cuatro ránkings del 29N (Nacho, 4-12-2026 8:04: «Temas para hoy? Tipo ránkings?»; «Los cuatro», 8:20)
+PIEZAS += [dict(
+    slug='bipartidismo-pp-psoe-provincias-29n', fecha='2026-12-04',
+    titulo='PP y PSOE pierden peso en 34 de las 52 provincias: el bipartidismo cae más en Cádiz y crece en Melilla',
+    descripcion='Suman el 61,8 % del voto, 3,2 puntos menos que en 2023. Caen en las ocho provincias andaluzas y suben en las tres vascas, en Soria y en León. En Gipuzkoa no llegan al 37 %.',
+    serie='29n', figura=0,
+    compara='La suma de PP y PSOE en cada provincia el 29N frente a 2023, y en España en cada elección general desde 1982.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se suma en el escrutinio general. Datos agregados por municipio: no dicen qué votó cada persona ni de qué partido vienen los votos. En Navarra, la lista conjunta UPN-PP frente a UPN y PP sumados en 2023. La serie de 1982 a 2023 incluye el voto exterior.',
+    calculo='Votos de PP y PSOE entre votos válidos (candidaturas y blancos) de cada provincia. Serie histórica: candidaturas de la familia del PP (AP, CP, UPN en coalición) y del PSOE (con el PSC). Script: bipartidismo_provincias_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.mundiario.com/politica/que-pp-psoe-mantienen-fuerza-pese-crecimiento-extremos/20261201101006455943.html', 'Mundiario, «Por qué el PP y el PSOE mantienen su fuerza pese al crecimiento de los extremos» (1-12-2026)'),
+             ('https://www.elplural.com/autonomias/andalucia/sevilla-cadiz-pugnan-nueva-particular-batalla-voto-andalucista_805780102', 'El Plural, «Sevilla y Cádiz pugnan en una nueva y particular batalla: el voto andalucista» (1-12-2026)')],
+    enlaces=[], lugar='España'),
+    dict(
+    slug='capitales-pp-vox-ranking-29n', fecha='2026-12-04',
+    titulo='Murcia, la capital que más vota a PP y Vox; San Sebastián, la que menos: el ránking de las 52 capitales',
+    descripcion='PP y Vox suman el 66,5 % en Murcia y el 22,1 % en San Sebastián. El bloque sube en 49 de las 51 capitales comparables, sobre todo donde se retiran los partidos provinciales, y solo baja en Ceuta y Melilla.',
+    serie='29n', figura=1,
+    compara='La suma de PP y Vox en cada capital de provincia el 29N y su cambio desde 2023.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se suma en el escrutinio general. Datos agregados por municipio: no dicen qué votó cada persona ni de qué partido vienen los votos. Santa Cruz de Tenerife no se compara con 2023: Vox no presentó lista en la provincia. En Pamplona, UPN-PP frente a UPN y PP sumados en 2023.',
+    calculo='Votos de PP y Vox entre votos válidos (candidaturas y blancos) del municipio. Script: capitales_pp_vox_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.cope.es/emisoras/la-rioja/la-rioja-provincia/logrono/noticias/pp-gana-elecciones-rioja-psoe-recorta-distancias-vox-duplica-votos-queda-fuera-congreso-20261130_3484632.html', 'COPE La Rioja, resultados del 29N (30-11-2026)'),
+             ('https://okdiario.com/espana/pp-supera-pnv-san-sebastian-vuelve-ser-tercer-partido-mas-votado-bildu-psoe-21307114', 'OKDiario, «El PP supera al PNV en San Sebastián» (30-11-2026)')],
+    enlaces=[], lugar='España'),
+    dict(
+    slug='vox-sube-ciudades-grandes-29n', fecha='2026-12-04',
+    titulo='Vox sube en 103 de las 106 ciudades grandes: Logroño encabeza la lista y Madrid es la 91',
+    descripcion='En Logroño gana 7,7 puntos; en La Línea, 6,6, y en Algeciras, 6,3. En Madrid, 1,3. En el conjunto de las ciudades de más de 50.000 electores sube 2,7 puntos, menos que en los municipios pequeños.',
+    serie='29n', figura=1,
+    compara='El porcentaje de Vox en los 106 municipios de más de 50.000 electores el 29N frente a 2023, y su cambio según el tamaño del municipio.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se suma en el escrutinio general. Datos agregados por municipio: no dicen qué votó cada persona ni de qué partido vienen los votos. Sin Santa Cruz de Tenerife ni San Cristóbal de La Laguna: Vox no presentó lista en la provincia en 2023.',
+    calculo='Votos de Vox entre votos válidos (candidaturas y blancos) del municipio; por tramos de tamaño, suma de votos entre suma de válidos. Script: vox_ciudades_grandes_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://danielvguisado.substack.com/p/se-esta-volviendo-obrero-el-voto', 'Daniel V. Guisado, «¿Se está volviendo obrero el voto a Vox?» (3-12-2026)'),
+             ('https://www.cope.es/emisoras/la-rioja/la-rioja-provincia/logrono/noticias/pp-gana-elecciones-rioja-psoe-recorta-distancias-vox-duplica-votos-queda-fuera-congreso-20261130_3484632.html', 'COPE La Rioja, resultados del 29N (30-11-2026)')],
+    enlaces=[], lugar='España'),
+    dict(
+    slug='psoe-capitales-ranking-29n', fecha='2026-12-04',
+    titulo='El PSOE cae más en las capitales andaluzas: Málaga, Cádiz y Sevilla encabezan su retroceso',
+    descripcion='Pierde 7,7 puntos en Málaga, 7,3 en Cádiz y 7,2 en Sevilla, donde Adelante Andalucía pasa del 13 %. Baja en 32 de las 52 capitales y gana en ocho, dos menos que en 2023.',
+    serie='29n', figura=1,
+    compara='El porcentaje del PSOE en cada capital de provincia el 29N frente a 2023, el partido más votado y, en Andalucía, el voto a Adelante Andalucía.',
+    limites='Escrutinio provisional de Interior, sin el voto de los residentes en el extranjero (CERA), que se suma en el escrutinio general. Datos agregados por municipio: no dicen qué votó cada persona ni de qué partido vienen los votos. Izquierda del PSOE: el 29N, Frente Amplio, Podemos y Adelante Andalucía; en 2023, Sumar, que incluía a Podemos.',
+    calculo='Votos del PSOE (con el PSC) entre votos válidos (candidaturas y blancos) del municipio. Script: psoe_capitales_29n.py, en actualidad/src/resumenes.',
+    fuentes=[INTERIOR, ('https://www.elplural.com/autonomias/andalucia/sevilla-cadiz-pugnan-nueva-particular-batalla-voto-andalucista_805780102', 'El Plural, «Sevilla y Cádiz pugnan en una nueva y particular batalla: el voto andalucista» (1-12-2026)'),
+             ('https://okdiario.com/espana/pp-supera-pnv-san-sebastian-vuelve-ser-tercer-partido-mas-votado-bildu-psoe-21307114', 'OKDiario, «El PP supera al PNV en San Sebastián» (30-11-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['bipartidismo-pp-psoe-provincias-29n'] = 'El bipartidismo, provincia a provincia'
+ANTETITULOS['capitales-pp-vox-ranking-29n'] = 'Las capitales, de derecha a izquierda'
+ANTETITULOS['vox-sube-ciudades-grandes-29n'] = 'Vox, ciudad a ciudad'
+ANTETITULOS['psoe-capitales-ranking-29n'] = 'Dónde cae el PSOE'
+PORTADA_DELANTE = {'capitales-pp-vox-ranking-29n': '2026-12-04', 'bipartidismo-pp-psoe-provincias-29n': '2026-12-04', 'vox-sube-ciudades-grandes-29n': '2026-12-04', 'psoe-capitales-ranking-29n': '2026-12-04', 'vox-empleo-secciones-29n': '2026-12-03', 'rarezas-elecciones-generales-29n': '2026-12-03', 'izquierda-psoe-serie-historica-29n': '2026-12-03', 'desgaste-gobernar-pp-psoe-29n': '2026-12-03', 'vox-vuelve-2019-comunidades-29n': '2026-12-03', 'ceuta-melilla-participacion-mesa-a-mesa-29n': '2026-12-02', 'vox-gobierna-ayuntamientos-29n': '2026-12-02', 'abstencion-psoe-investidura-feijoo-29n': '2026-12-02', 'sanchez-116-diputados-psoe-29n': '2026-12-02', 'voto-exterior-escanos-viernes-29n': '2026-12-02', 'derecha-techo-12-millones-pp-vox-29n': '2026-12-02', 'izquierda-europa-consejo-europeo-29n': '2026-12-01', 'vox-renta-estudios-29n': '2026-12-01', 'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
 # Carrusel de Actualidad de la portada en tres filas, con las piezas de datos del 29N (Nacho, 29-11-2026 21:29: «Yo pasaría a tres filas el carrusel con todos estos temas»)
@@ -6318,6 +6473,12 @@ FRANJAS = (('mapa', 'El mapa electoral de…', 'Comunidad a comunidad, municipio
 # tenemos que cambiar lo de el mapa electoral de... por las anomalias... Por ahora no muchas piezas»). Las 18 piezas
 # «El mapa electoral de…» siguen publicadas. Fichas del Atlas (url, imagen del mapa de la ficha, serie, titular) y piezas de Actualidad (slug).
 ANOMALIAS_PORTADA = [
+    ('atlas/excepciones/vicar-almonte/', 'img/portada/anomalias/vicar-almonte.jpg', 'Las excepciones', 'Vícar y Almonte, las dos plazas grandes de Vox',
+     'Mapa de Andalucía con el partido más votado en cada municipio el 29N; Vícar y Almonte destacados'),
+    ('atlas/contra-su-provincia/galdar/', 'img/portada/anomalias/galdar.jpg', 'Contra su provincia', 'Gáldar vota a la lista de su alcalde',
+     'Mapa del norte de Gran Canaria con Gáldar y Santa María de Guía, donde ganó Primero Canarias-CC'),
+    ('atlas/fronteras/irun-hondarribia/', 'img/portada/anomalias/irun-hondarribia.jpg', 'Fronteras que votan distinto', 'Irun, la ciudad del PSOE entre vecinos de EH Bildu',
+     'Mapa del este de Gipuzkoa con Irun, donde ganó el PSOE, y Hondarribia, donde ganó EH Bildu'),
     ('atlas/ohios/tias/', 'img/portada/anomalias/tias.jpg', 'Los Ohios', 'Tías, el municipio que vota como España',
      'Mapa de Lanzarote y Fuerteventura con Tías destacada'),
     ('atlas/contra-su-provincia/caceres/', 'img/portada/anomalias/caceres.jpg', 'Contra su provincia', 'Cáceres, la capital del PP en la provincia del PSOE',

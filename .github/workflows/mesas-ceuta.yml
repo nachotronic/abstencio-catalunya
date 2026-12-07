@@ -1,0 +1,22 @@
+# Solo lectura (hilo «Analizar el voto de Ceuta y Melilla», 2-12-2026, OK de Nacho): baja del archivo R2 de la noche del 29N
+# los ficheros de mesa de Ceuta y Melilla y los deja como artefacto. No escribe nada en R2 ni en el repositorio.
+name: "Mesas de Ceuta y Melilla (lectura R2)"
+on:
+  push:
+    branches: [claude/project-thread-xe74ry]
+    paths: ['.github/registro/mesas_ceuta.py', '.github/workflows/mesas-ceuta.yml']
+permissions:
+  contents: read
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: dee996483598974c337d0777f5ef047c
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/registro/mesas_ceuta.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mesas-ceuta-melilla
+          path: salida/

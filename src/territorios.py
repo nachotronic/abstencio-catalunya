@@ -3059,21 +3059,18 @@ def tema_resultados(resumen):
     # «Resultados elecciones generales 2026» delante, que es la búsqueda (Search Console, 16-11-2026); «en directo» solo con datos.
     # Title y description fijos también con NOCHE_29N (Nacho, 18-11-2026: «no cambiaremos urls ni títulos»).
     titulo = 'Resultados elecciones generales 2026 (29N): votos y escaños, y los de 2023 por provincia'
-    desc = ('Resultados de las elecciones generales del 29 de noviembre de 2026: aquí publicaremos los resultados del 29N en cuanto se conozcan. '
-            'Hasta entonces, el resultado de 2023 por provincia, el punto de partida de cada partido.')
+    # Description en pasado tras el 29N (Nacho, 4-12-2026: «Entradilla, texto y description»; el title no se toca)
+    desc = ('Resultados de las elecciones generales del 29 de noviembre de 2026: el PP, primero con el 33,0 % y 134 escaños; el PSOE, 28,9 % y 116; Vox, 16,1 % y 52. '
+            'Los 350 diputados provincia a provincia y el resultado de 2023.')
     pt = SIS['partidos']
     e = T.ESPANA
     pc = lambda v: f'{v:.1f}'.replace('.', ',') + ' %'   # % de Interior, con el voto CERA, como en la tabla de escaños
     qs = [('¿Cuándo se conocen los resultados de las elecciones del 29N?',
-           'La noche del domingo 29 de noviembre de 2026. Los colegios cierran a las 20.00, hora de cada lugar (las 21.00 en la Península cuando cierran en Canarias), '
-           'y el Ministerio del Interior empieza a publicar el escrutinio provisional a las 21.00, hora peninsular, según su documentación para los medios. En esta página publicaremos los resultados en cuanto se conozcan.'),
+           'Se conocieron la noche del domingo 29 de noviembre de 2026. Los colegios cerraron a las 20.00, hora de cada lugar, y el Ministerio del Interior empezó a publicar el escrutinio provisional a las 21.00, hora peninsular. En esta página están los votos y los escaños de cada candidatura.'),
           ('¿Quién ha ganado las elecciones generales de 2026?',
-           'Se sabrá la noche del domingo 29 de noviembre. Desde las 21.00, hora peninsular, en esta página irán los votos de cada candidatura y, en cuanto Interior los publique, '
-           'los escaños, con el porcentaje escrutado. Hasta entonces, el último resultado es el de 2023, en la tabla de escaños de esta página.'),
+           'El PP fue el partido más votado el 29 de noviembre de 2026, con el 33,0 % del voto válido y 134 diputados, según el escrutinio provisional del Ministerio del Interior con el 99,99 % escrutado. El PSOE obtuvo 116 y Vox, 52. Ningún partido llega a la mayoría absoluta, 176 escaños.'),
           ('¿Cómo van los votos el 29N?',
-           'El escrutinio provisional se publica a partir de las 21.00, hora peninsular. Esta página lo recoge con los votos y el porcentaje de cada candidatura en toda España, '
-           'y el <a href="../../">mapa</a> lo enseña provincia a provincia, municipio a municipio y barrio a barrio. Durante el día solo hay avances de participación, a las 14.00 y a las 18.00, '
-           'en <a href="../participacion-29n-hora-a-hora/">la participación hora a hora</a>.'),
+           'El escrutinio provisional del Ministerio del Interior llegó al 99,99 % la madrugada del 30 de noviembre. Esta página recoge los votos, el porcentaje y los escaños de cada candidatura en toda España, y el <a href="../../">mapa</a> los enseña provincia a provincia, municipio a municipio y barrio a barrio. Durante el día hubo dos avances de participación, a las 14.00 y a las 18.00, en <a href="../participacion-29n-hora-a-hora/">la participación hora a hora</a>.'),
           ('¿Cuántos escaños hacen falta para gobernar?',
            'La mayoría absoluta del Congreso es de 176 de los 350 diputados. Es la que necesita un candidato en la primera votación de investidura; en la segunda le basta con más síes que noes.'),
           ('¿Quién ganó las elecciones generales de 2023?',
@@ -3104,22 +3101,23 @@ def tema_resultados(resumen):
            'con los resultados desde 1977, enlazada en la tabla de esta página.')]
     faq_html, faq_ld = faq(qs)
     ld = ld_pagina(titulo, desc, ruta, ESPANA)
-    act = ld['dateModified'] = max(ACTUALIZADO, '2026-11-24')   # 24-11: preguntas «quién ha ganado» y «cómo van los votos»
+    act = ld['dateModified'] = max(ACTUALIZADO, '2026-12-04')   # 4-12: entradilla, texto, preguntas y description en pasado tras el 29N
     LASTMOD[ruta] = act
     h = [cabeza(titulo, desc, ruta, [ld, faq_ld], 2, 'Resultados 29N', imagen_og(ruta))]
     raiz = RAIZ_REL
     h.append(migas_html([('../../', 'Inicio'), ('../', 'Elecciones')]))
     h.append('<p class="kicker">Elecciones generales · 29 de noviembre de 2026</p><h1 data-miga="Resultados 29N">Resultados elecciones generales 2026</h1>')
-    h.append('<p class="subtitulo">' + ('El escrutinio en directo la noche electoral' if NOCHE_29N else 'Los resultados del 29N en cuanto se conozcan') + ' y, hasta entonces, el resultado de 2023 provincia a provincia</p>')
+    h.append('<p class="subtitulo">' + 'Los votos y los escaños del 29N en toda España, los 350 diputados provincia a provincia y el resultado de 2023 para comparar</p>')
     h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{act}">{fecha(act)}</time></p>')
     h.append(foto_html(ruta, raiz))
-    h.append(f'<p class="resumen">{tipo("Dato")}Las elecciones generales se celebran el domingo 29 de noviembre de 2026. Esa noche, en cuanto el Ministerio del Interior '
-             'empiece a publicar el escrutinio, publicaremos aquí los votos y los escaños, en toda España y en cada provincia, municipio y barrio. '
-             f'Hasta entonces, aquí está el resultado de las generales del 23 de julio de 2023: el PP fue el más votado, con el {pc(pt[0]["pct"])} del voto válido y {num(pt[0]["escanos"])} diputados, '
-             f'y el PSOE el segundo, con el {pc(pt[1]["pct"])} y {num(pt[1]["escanos"])}. La mayoría absoluta es de 176 escaños.</p>')
+    h.append(f'<p class="resumen">{tipo("Dato")}En las elecciones generales del domingo 29 de noviembre de 2026, el PP fue el más votado, con el 33,0 % del voto válido y 134 diputados, '
+             'según el escrutinio provisional del Ministerio del Interior con el 99,99 % escrutado; el PSOE fue segundo, con el 28,9 % y 116, y Vox tercero, con el 16,1 % y 52. '
+             'Ningún partido llega a la mayoría absoluta, 176 escaños. '
+             f'En las generales del 23 de julio de 2023, el PP había sacado el {pc(pt[0]["pct"])} y {num(pt[0]["escanos"])} diputados, '
+             f'y el PSOE, el {pc(pt[1]["pct"])} y {num(pt[1]["escanos"])}.</p>')
     # El mapa, encima del escrutinio (Nacho, 29-11 16:46: el de participación de los avances tiene que verse primero)
-    h.append('<h2 id="directo">El mapa, la noche del 29N</h2>'
-             + p_('Dato', 'Hoy el mapa enseña la participación de los avances de Interior, municipio a municipio, y desde las 21.00, el recuento del 29N a medida que llegue. '
+    h.append('<h2 id="directo">El mapa del 29N</h2>'
+             + p_('Dato', 'El mapa enseña los resultados provincia a provincia, municipio a municipio y barrio a barrio. '
                   'Busca tu calle o tu municipio, o elige otra elección en el desplegable.')
              + f'<iframe class="mapa-vivo" src="{raiz}insertar/" title="Mapa electoral de España: resultados por sección censal" loading="lazy" '
                'style="width:100%;height:640px;border:1px solid #ddd;border-radius:6px"></iframe>'
@@ -3132,10 +3130,9 @@ def tema_resultados(resumen):
              '.d-h3{font:700 15px var(--sans);margin:1.2em 0 .4em}.d-hitos{list-style:none;padding:0;margin:0;font:14px/1.45 var(--sans)}.d-hitos li{border-left:2px solid var(--line,#ddd);padding:.1em 0 .6em .8em}.d-hitos time{font-weight:700;margin-right:.3em}</style>'
              f'<section class="directo29n" id="directo-esp" data-raiz="{raiz or "./"}" aria-labelledby="escrutinio-29n">'
              '<h2 id="escrutinio-29n">Escrutinio del 29N en España</h2>'
-             '<div class="d-aviso">' + p_('Dato', 'El domingo 29 de noviembre el Ministerio del Interior publica dos avances de participación, a las 14.00 y a las 18.00. '
-                  'Los colegios cierran a las 20.00 y el escrutinio empieza a publicarse a las 21.00, hora peninsular, cuando cierran los de Canarias. '
-                  'Desde ese momento, aquí irán los votos de cada candidatura en toda España y los escaños en cuanto Interior los publique.')
-             + f'<p>Mientras tanto: <a href="#provincias">resultados de 2023 por provincia</a> · <a href="../resultados-elecciones-por-municipio/">resultados por municipio</a> · '
+             '<div class="d-aviso">' + p_('Dato', 'Escrutinio provisional del Ministerio del Interior de la noche del 29 de noviembre. El definitivo lo hacen las juntas electorales provinciales, '
+                  'que suman el voto de los españoles que viven en el extranjero y pueden cambiar algún escaño ajustado.')
+             + f'<p>Más resultados: <a href="#provincias">resultados de 2023 por provincia</a> · <a href="../resultados-elecciones-por-municipio/">resultados por municipio</a> · '
                f'<a href="{raiz}municipio/">fichas de los municipios</a> · <a href="{raiz}{RUTA_HORAS}">participación hora a hora</a></p></div>'
              '<div class="d-cuerpo" aria-live="polite"></div>'
              f'<script src="{raiz}generales-2026/directo-resultados.js" defer></script></section>')
@@ -3306,6 +3303,7 @@ def franja_portada():
             '<a href="elecciones/">Todas las provincias</a>.</p>'
             '<p>Por tema: <a href="elecciones/elecciones-29n-2026/">elecciones generales del 29N de 2026</a> · '
             '<a href="elecciones/resultados-elecciones-generales-2026/">resultados de las elecciones generales de 2026</a> · '
+            '<a href="encuestas/autonomicas-2027/">encuestas de las elecciones autonómicas de 2027</a> · '
             '<a href="elecciones/resultados-elecciones-por-municipio/">resultados por pueblos y municipios</a> · '
             '<a href="elecciones/censo-electoral-2026/">censo electoral de 2026</a> · '
             '<a href="elecciones/participacion-electoral-por-barrio/">participación electoral por barrio</a> · '

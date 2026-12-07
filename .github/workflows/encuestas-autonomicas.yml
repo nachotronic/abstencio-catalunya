@@ -1,0 +1,47 @@
+# Encuestas de las autonómicas del 23-5-2027: descarga las de Electográfica cada día y rehace /encuestas/autonomicas-2027/.
+# Solo hace commit en main si ha cambiado alguna encuesta (el JSON no lleva fecha de descarga, así que un día sin
+# encuestas nuevas no cambia nada). Las erratas comprobadas van en CORRECCIONES de previsiones/src/autonomicas_2027.py.
+name: Encuestas autonómicas 2027
+on:
+  schedule:
+    # GitHub se salta ejecuciones programadas cuando va cargado (el 2 y el 3-12 no arrancó la de 7:40).
+    # Tres intentos al día: si no hay encuestas nuevas, no hace nada.
+    - cron: '40 7 * * *'
+    - cron: '23 13 * * *'
+    - cron: '53 19 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  statuses: write
+concurrency:
+  group: encuestas-autonomicas
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Electográfica
+        run: python3 previsiones/src/autonomicas_2027.py
+      - name: Commit si hay encuestas nuevas
+        id: commit
+        run: |
+          if git diff --quiet -- previsiones/datos/encuestas/autonomicas_2027.json; then echo "Sin encuestas nuevas"; exit 0; fi
+          python3 encuestas/src/autonomicas.py
+          python3 src/iconos.py > /dev/null   # favicon e iconos (solo se suben los de esta carpeta)
+          git add previsiones/datos/encuestas/autonomicas_2027.json encuestas/autonomicas-2027 encuestas/sitemap.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Encuestas autonómicas 2027: actualización automática $(date -u +%F)"
+          # ninguna actualización puede cambiar title, H1, descripción, canonical ni URL de una página ya publicada
+          git fetch -q origin main
+          if ! python3 src/control_cabeceras.py --base origin/main --cabeza HEAD; then echo "::error::Cambian cabeceras de páginas publicadas: no se sube nada"; exit 1; fi
+          GITHUB_TOKEN="${{ github.token }}" src/subir_a_main.sh --theirs
+          echo "publicado=1" >> "$GITHUB_OUTPUT"
+      - name: Avisar a IndexNow
+        if: steps.commit.outputs.publicado == '1'
+        continue-on-error: true
+        run: |
+          sleep 120
+          git diff --name-only --diff-filter=AM HEAD~1 HEAD -- '*.html' | xargs -r python3 src/indexnow.py

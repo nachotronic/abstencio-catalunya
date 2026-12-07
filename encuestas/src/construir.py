@@ -1336,6 +1336,7 @@ def main():
 <h1 data-miga="Encuestas">{html.escape(h1)}</h1>
 <p class="dek">{html.escape(ultima_dek + (entradilla.replace(FRASE_FUENTES, INDEPENDIENTE) if FRASE_FUENTES in entradilla else entradilla + ' ' + INDEPENDIENTE))}</p>
 <p class="firma">Por <a href="../sobre-mi.html">{AUTOR}</a> · Actualizado el <time datetime="{momento}">{actual}{', a las ' + hora if hora else ''}</time></p>
+<p class="propio">Próximas elecciones: <a href="autonomicas-2027/">encuestas de las elecciones autonómicas del 23 de mayo de 2027, comunidad a comunidad</a>.</p>
 <figure>
 <figcaption><span class="t">Voto estimado en cada encuesta, último año</span><span class="s">Cada punto es una encuesta; la línea es la mediana de la última encuesta de cada encuestadora en los {VENTANA_MEDIANA} días anteriores (con tres o más). Porcentaje sobre voto válido. Sumar incluye el Frente Amplio y sus socios.</span></figcaption>
 <div class="chart" id="graf"></div>

@@ -211,18 +211,43 @@ def covariables(unz, nivel):
 
 
 # ---------------------------------------------------------------- geometría
+def _anillo(coords, S):
+    """Un anillo en enteros: el primer punto y luego las diferencias (None si queda en menos de tres puntos)."""
+    cs = [(round(x * S), round(y * S)) for x, y in coords[:-1]]
+    cs = [c for k, c in enumerate(cs) if k == 0 or c != cs[k - 1]]
+    if len(cs) < 3:
+        return None
+    flat = [cs[0][0], cs[0][1]]
+    for k in range(1, len(cs)):
+        flat += [cs[k][0] - cs[k - 1][0], cs[k][1] - cs[k - 1][1]]
+    return flat
+
+
+def _partes(geom):
+    return [geom] if isinstance(geom, Polygon) else list(geom.geoms)
+
+
 def codifica(geom, S=10000):
+    """Los contornos exteriores de cada parte (los huecos van aparte, en huecos())."""
+    return [r for r in (_anillo(p.exterior.coords, S) for p in _partes(geom)) if r]
+
+
+def huecos(geoms, S=10000):
+    """Los huecos (anillos interiores) de una lista de geometrías, para la clave 'h' de los JSON del mapa: cada uno
+    es [i, k, x0, y0, dx1, dy1...], con i la geometría y k la parte en la lista de codifica(). Sin ellos, una sección
+    con forma de rosco (la que rodea el casco urbano, p. ej. Silla, 4623001008) se pintaba llena, tapaba las de dentro
+    y se llevaba los clics y las búsquedas de dirección. Los scripts que solo leen 'poly' siguen igual."""
     out = []
-    parts = [geom] if isinstance(geom, Polygon) else list(geom.geoms)
-    for p in parts:
-        cs = [(round(x * S), round(y * S)) for x, y in p.exterior.coords[:-1]]
-        cs = [c for k, c in enumerate(cs) if k == 0 or c != cs[k - 1]]
-        if len(cs) < 3:
-            continue
-        flat = [cs[0][0], cs[0][1]]
-        for k in range(1, len(cs)):
-            flat += [cs[k][0] - cs[k - 1][0], cs[k][1] - cs[k - 1][1]]
-        out.append(flat)
+    for i, geom in enumerate(geoms):
+        k = 0
+        for p in _partes(geom):
+            if not _anillo(p.exterior.coords, S):
+                continue
+            for h in p.interiors:
+                r = _anillo(h.coords, S)
+                if r:
+                    out.append([i, k] + r)
+            k += 1
     return out
 
 
@@ -363,6 +388,7 @@ def web(geo, sec, mun, E):
     d['provs'] = provs
     d['prov'] = [provs.index(p) if isinstance(p, str) else -1 for p in m.provincia]
     d['poly'] = [codifica(x, 2000) for x in gm.geometry]
+    d['h'] = huecos(gm.geometry, 2000)
     d['S'] = 2000
     # centro para el buscador: media de los centroides de sus secciones ponderada por población
     gc = geo[['tract_code', 'mun_code', 'geometry']].copy()
@@ -383,7 +409,7 @@ def web(geo, sec, mun, E):
     gp = geo.assign(p=geo.tract_code.str[:2]).dissolve('p').reset_index()[['p', 'geometry']]
     gp['geometry'] = gp.geometry.simplify(400, preserve_topology=True)
     gp = gp.to_crs(4326).rename(columns={'p': 'cod'}); gp = a_canarias(gp)
-    json.dump({'S': 1000, 'cod': gp.cod.tolist(), 'poly': [codifica(x, 1000) for x in gp.geometry]},
+    json.dump({'S': 1000, 'cod': gp.cod.tolist(), 'poly': [codifica(x, 1000) for x in gp.geometry], 'h': huecos(gp.geometry, 1000)},
               open(os.path.join(WEB, 'provincias.json'), 'w'), separators=(',', ':'))
     # secciones: un fichero por provincia, cargado al acercarse
     gs = geo[['tract_code', 'geometry']].copy()
@@ -396,6 +422,7 @@ def web(geo, sec, mun, E):
         x = s.loc[sub.cod].reset_index()
         d = columnas(x, 'tract_code')
         d['poly'] = [codifica(g) for g in sub.geometry]
+        d['h'] = huecos(sub.geometry)
         d['S'] = 10000
         f = os.path.join(WEB, 'sec', f'{p}.json')
         json.dump(d, open(f, 'w'), separators=(',', ':'))

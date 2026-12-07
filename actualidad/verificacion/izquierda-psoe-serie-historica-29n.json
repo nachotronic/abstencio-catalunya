@@ -1,0 +1,331 @@
+{
+ "pieza": "izquierda-psoe-serie-historica-29n",
+ "_datos_disponibles": {
+  "D": "dict"
+ },
+ "cifras": [
+  {
+   "texto": "vuelve al tamaño de 2011: 7,1 % el 29N, como el 7,4",
+   "cifra": "7,1",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P29\"])"
+  },
+  {
+   "texto": "2011: 7,1 % el 29N, como el 7,4 % de entonces, lejos",
+   "cifra": "7,4",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P11\"])"
+  },
+  {
+   "texto": "% de entonces, lejos del 24,4 % de 2015",
+   "cifra": "24,4",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P15\"])"
+  },
+  {
+   "texto": "Frente Amplio y Podemos suman 13 diputados, frente a",
+   "cifra": "13",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D29\"])"
+  },
+  {
+   "texto": "13 diputados, frente a los 12 de 2011 y los 71 de",
+   "cifra": "12",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D11\"])"
+  },
+  {
+   "texto": "frente a los 12 de 2011 y los 71 de 2015. El tamaño es",
+   "cifra": "71",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D15\"])"
+  },
+  {
+   "texto": "ahora su feudo es Valencia (15,8 %) y en Andalucía se",
+   "cifra": "15,8",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"VAL_26\"])"
+  },
+  {
+   "texto": "y Podemos sumaron el 29N 1.999.522 votos, el 7,1 % de los",
+   "cifra": "1.999.522",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"V29\"])"
+  },
+  {
+   "texto": "el 29N 1.999.522 votos, el 7,1 % de los válidos, y",
+   "cifra": "7,1",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P29\"])"
+  },
+  {
+   "texto": "el 7,1 % de los válidos, y 13 diputados, todos del",
+   "cifra": "13",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D29\"])"
+  },
+  {
+   "texto": "izquierda del PSOE en 2011: el 7,4 % y 12 diputados, los",
+   "cifra": "7,4",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P11\"])"
+  },
+  {
+   "texto": "PSOE en 2011: el 7,4 % y 12 diputados, los 11 de",
+   "cifra": "12",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D11\"])"
+  },
+  {
+   "texto": "7,4 % y 12 diputados, los 11 de La Izquierda Plural",
+   "cifra": "11",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"IP11\"])"
+  },
+  {
+   "texto": "es menos de un tercio del 24,4 % de 2015, cuando Podemos,",
+   "cifra": "24,4",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P15\"])"
+  },
+  {
+   "texto": "confluencias e IU sacaron 71 diputados.",
+   "cifra": "71",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D15\"])"
+  },
+  {
+   "texto": "provincia en 1996 con el 18,6 %, el 29N se quedó en",
+   "cifra": "18,6",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"COR_96\"])"
+  },
+  {
+   "texto": "%, el 29N se quedó en el 3,7 %. Ahora su mejor provincia",
+   "cifra": "3,7",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"COR_26\"])"
+  },
+  {
+   "texto": "provincia es Valencia, con el 15,8 %, seguida de Zaragoza,",
+   "cifra": "15,8",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"VAL_26\"])"
+  },
+  {
+   "texto": "Wikipedia. En 1982 se hundió al 4,0 % y 4 diputados.",
+   "cifra": "4,0",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P82\"])"
+  },
+  {
+   "texto": "1982 se hundió al 4,0 % y 4 diputados.",
+   "cifra": "4",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D82\"])"
+  },
+  {
+   "texto": "vez en 1986, subió hasta el 10,5 % y 21 diputados en",
+   "cifra": "10,5",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P96\"])"
+  },
+  {
+   "texto": "1986, subió hasta el 10,5 % y 21 diputados en 1996 con",
+   "cifra": "21",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D96\"])"
+  },
+  {
+   "texto": "elecciones seguidas, hasta el 3,8 % y 2 diputados de 2008,",
+   "cifra": "3,8",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P08\"])"
+  },
+  {
+   "texto": "seguidas, hasta el 3,8 % y 2 diputados de 2008, el",
+   "cifra": "2",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D08\"])"
+  },
+  {
+   "texto": "serie. En 2011 se recuperó al 7,4 %.",
+   "cifra": "7,4",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P11\"])"
+  },
+  {
+   "texto": "Podemos, el espacio se triplicó: 24,4 % y 71 diputados. Desde",
+   "cifra": "24,4",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P15\"])"
+  },
+  {
+   "texto": "espacio se triplicó: 24,4 % y 71 diputados. Desde entonces",
+   "cifra": "71",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D15\"])"
+  },
+  {
+   "texto": "tres décimas con Más País: 21,2 % en 2016, 15,0 % en",
+   "cifra": "21,2",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P16\"])"
+  },
+  {
+   "texto": "Más País: 21,2 % en 2016, 15,0 % en abr. 2019, 15,3",
+   "cifra": "15,0",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"PA19\"])"
+  },
+  {
+   "texto": "2016, 15,0 % en abr. 2019, 15,3 % en nov. 2019, 12,3",
+   "cifra": "15,3",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"PN19\"])"
+  },
+  {
+   "texto": "2019, 15,3 % en nov. 2019, 12,3 % en 2023, y el 7,1",
+   "cifra": "12,3",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P23\"])"
+  },
+  {
+   "texto": "2019, 12,3 % en 2023, y el 7,1 % del 29N. En el Congreso,",
+   "cifra": "7,1",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P29\"])"
+  },
+  {
+   "texto": "del 29N. En el Congreso, de 71 diputados a 13.",
+   "cifra": "71",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D15\"])"
+  },
+  {
+   "texto": "Congreso, de 71 diputados a 13.",
+   "cifra": "13",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"D29\"])"
+  },
+  {
+   "texto": "Frente Amplio sacó solo el 6,7 %; Podemos, que se presentó",
+   "cifra": "6,7",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"PCT_FA\"])"
+  },
+  {
+   "texto": "se presentó por su cuenta, 91.671 votos y ningún diputado.",
+   "cifra": "91.671",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"POD\"])"
+  },
+  {
+   "texto": "Amplio y Podemos sacan más en 9 de las 49 provincias",
+   "cifra": "9",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"N_SUBE\"])"
+  },
+  {
+   "texto": "Podemos sacan más en 9 de las 49 provincias donde se",
+   "cifra": "49",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"N_PROV\"])"
+  },
+  {
+   "texto": "sobre todo en Baleares (del 4,9 % al 12,8 %), Madrid",
+   "cifra": "4,9",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"BAL_11\"])"
+  },
+  {
+   "texto": "en Baleares (del 4,9 % al 12,8 %), Madrid (del 8,0",
+   "cifra": "12,8",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"BAL_26\"])"
+  },
+  {
+   "texto": "% al 12,8 %), Madrid (del 8,0 % al 13,4 %) y Valencia",
+   "cifra": "8,0",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"MAD_11\"])"
+  },
+  {
+   "texto": "%), Madrid (del 8,0 % al 13,4 %) y Valencia (del 12,8",
+   "cifra": "13,4",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"MAD_26\"])"
+  },
+  {
+   "texto": "al 13,4 %) y Valencia (del 12,8 % al 15,8 %). Baja en",
+   "cifra": "12,8",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"VAL_11\"])"
+  },
+  {
+   "texto": "y Valencia (del 12,8 % al 15,8 %). Baja en las otras",
+   "cifra": "15,8",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"VAL_26\"])"
+  },
+  {
+   "texto": "15,8 %). Baja en las otras 40, y más que en ninguna",
+   "cifra": "40",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"N_BAJA\"])"
+  },
+  {
+   "texto": "Andalucía, donde pasa del 8,3 % al 2,8 %: en Cádiz,",
+   "cifra": "8,3",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"AND_11\"])"
+  },
+  {
+   "texto": "Andalucía, donde pasa del 8,3 % al 2,8 %: en Cádiz, del 8,7",
+   "cifra": "2,8",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"AND_26\"])"
+  },
+  {
+   "texto": "% al 2,8 %: en Cádiz, del 8,7 % al 2,2 %; en Sevilla,",
+   "cifra": "8,7",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"CAD_11\"])"
+  },
+  {
+   "texto": "%: en Cádiz, del 8,7 % al 2,2 %; en Sevilla, del 8,6",
+   "cifra": "2,2",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"CAD_26\"])"
+  },
+  {
+   "texto": "al 2,2 %; en Sevilla, del 8,6 % al 3,4 %.",
+   "cifra": "8,6",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"SEV_11\"])"
+  },
+  {
+   "texto": "en Sevilla, del 8,6 % al 3,4 %.",
+   "cifra": "3,4",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"SEV_26\"])"
+  },
+  {
+   "texto": "Andalucía, que el 29N sacó el 15,5 % en Cádiz y el 14,5",
+   "cifra": "15,5",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"AA_CAD\"])"
+  },
+  {
+   "texto": "sacó el 15,5 % en Cádiz y el 14,5 % en Sevilla. Por provincias,",
+   "cifra": "14,5",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"AA_SEV\"])"
+  },
+  {
+   "texto": "Sumar en 2023 (correlación de 0,72), algo menos al de 2011",
+   "cifra": "0,72",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"COR23\"])"
+  },
+  {
+   "texto": "0,72), algo menos al de 2011 (0,67) y poco al de IU en",
+   "cifra": "0,67",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"COR11\"])"
+  },
+  {
+   "texto": "y poco al de IU en 1996 (0,28).",
+   "cifra": "0,28",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"COR96\"])"
+  },
+  {
+   "texto": "vuelve al tamaño de 2011: 7,1 %Voto a la izquierda",
+   "cifra": "7,1",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"P29\"])"
+  },
+  {
+   "texto": "mapa: sube frente a 2011 en 9 provincias y baja en",
+   "cifra": "9",
+   "calculo": "abs(json('actualidad/src/resumenes/datos/cifras_29n/izquierda-psoe-serie-historica-29n.json')['variables'][\"N_SUBE\"])"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "En 1979, el PCE llegó al 10,8 % y 23 diputados, según",
+   "cifra": "10,8",
+   "fuente": "https://es.wikipedia.org/wiki/Partido_Comunista_de_Espa%C3%B1a#Elecciones_generales",
+   "motivo": "Wikipedia, tabla del PCE: 1979, 10,77 %"
+  },
+  {
+   "texto": "el PCE llegó al 10,8 % y 23 diputados, según la",
+   "cifra": "23",
+   "fuente": "https://es.wikipedia.org/wiki/Partido_Comunista_de_Espa%C3%B1a#Elecciones_generales",
+   "motivo": "Wikipedia, tabla del PCE: 1979, 23/350"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "resultado. Después cayó en tres elecciones seguidas,",
+   "motivo": "2000, 2004 y 2008: tres elecciones de la tabla, o «tres décimas» de SUBE_N19 (calculado en el script)"
+  },
+  {
+   "texto": "noviembre de 2019, cuando subió tres décimas con Más País:",
+   "motivo": "2000, 2004 y 2008: tres elecciones de la tabla, o «tres décimas» de SUBE_N19 (calculado en el script)"
+  },
+  {
+   "texto": "Cuarenta y cuatro años de altibajos",
+   "motivo": "1982-2026: años de la serie"
+  },
+  {
+   "texto": "Cuarenta y cuatro años de altibajos",
+   "motivo": "1982-2026: años de la serie"
+  }
+ ],
+ "permitir_espana": []
+}

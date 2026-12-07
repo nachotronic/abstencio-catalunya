@@ -1,0 +1,47 @@
+# Encuestas de las municipales del 23-5-2027 en las capitales: descarga las de Electográfica cada lunes y rehace
+# /encuestas/municipales-2027/. Rehace las páginas aunque no haya encuestas nuevas, porque la mediana solo cuenta
+# las del último año; solo hace commit en main si algo ha cambiado. Las erratas comprobadas van en CORRECCIONES
+# de previsiones/src/municipales_2027.py.
+name: Encuestas municipales 2027
+on:
+  schedule:
+    # GitHub se salta ejecuciones programadas cuando va cargado: tres intentos el lunes; si ya se actualizó, no hace nada.
+    - cron: '47 7 * * 1'
+    - cron: '29 13 * * 1'
+    - cron: '58 19 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+  statuses: write
+concurrency:
+  group: encuestas-municipales
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Electográfica
+        run: python3 previsiones/src/municipales_2027.py
+      - name: Commit si hay cambios
+        id: commit
+        run: |
+          python3 encuestas/src/municipales.py
+          python3 src/iconos.py > /dev/null   # favicon e iconos (solo se suben los de esta carpeta)
+          git add previsiones/datos/encuestas/municipales_2027.json encuestas/municipales-2027 encuestas/sitemap.xml
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Encuestas municipales 2027: actualización semanal $(date -u +%F)"
+          # ninguna actualización puede cambiar title, H1, descripción, canonical ni URL de una página ya publicada
+          git fetch -q origin main
+          if ! python3 src/control_cabeceras.py --base origin/main --cabeza HEAD; then echo "::error::Cambian cabeceras de páginas publicadas: no se sube nada"; exit 1; fi
+          GITHUB_TOKEN="${{ github.token }}" src/subir_a_main.sh --theirs
+          echo "publicado=1" >> "$GITHUB_OUTPUT"
+      - name: Avisar a IndexNow
+        if: steps.commit.outputs.publicado == '1'
+        continue-on-error: true
+        run: |
+          sleep 120
+          git diff --name-only --diff-filter=AM HEAD~1 HEAD -- '*.html' | xargs -r python3 src/indexnow.py

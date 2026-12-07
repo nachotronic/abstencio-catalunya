@@ -1,0 +1,328 @@
+{
+  "pieza": "bipartidismo-pp-psoe-provincias-29n",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "PP y PSOE pierden peso en 34 de las 52 provincias:",
+      "cifra": "34",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"N_BAJA\"]"
+    },
+    {
+      "texto": "pierden peso en 34 de las 52 provincias: el bipartidismo",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"len(B)\"]"
+    },
+    {
+      "texto": "Suman el 61,8 % del voto, 3,2 puntos",
+      "cifra": "61,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"ES26\"]"
+    },
+    {
+      "texto": "Suman el 61,8 % del voto, 3,2 puntos menos que en",
+      "cifra": "3,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"CAIDA\"]"
+    },
+    {
+      "texto": "que en 2023. Caen en las ocho provincias andaluzas",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"len(AND)\"]"
+    },
+    {
+      "texto": "andaluzas y suben en las tres vascas, en Soria y en",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"len(PV)\"]"
+    },
+    {
+      "texto": "fueron al PP o al PSOE: el 88,3 %. En Gipuzkoa, poco",
+      "cifra": "88,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_b26['Melilla']\"]"
+    },
+    {
+      "texto": "poco más de un tercio: el 36,3 %. Entre esos dos extremos",
+      "cifra": "36,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_b26['Gipuzkoa']\"]"
+    },
+    {
+      "texto": "español, que el 29N sumó el 61,8 % del voto válido, 3,2",
+      "cifra": "61,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"SERIE['29N']\"]"
+    },
+    {
+      "texto": "el 61,8 % del voto válido, 3,2 puntos menos que en",
+      "cifra": "3,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"CAIDA\"]"
+    },
+    {
+      "texto": "y PSOE perdieron peso en 34 provincias y lo ganaron",
+      "cifra": "34",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"N_BAJA\"]"
+    },
+    {
+      "texto": "provincias y lo ganaron en 18.",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"N_SUBE\"]"
+    },
+    {
+      "texto": "están en Andalucía: Cádiz (−10,2), Málaga (−9,5) y Sevilla",
+      "cifra": "10,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Cádiz']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Andalucía: Cádiz (−10,2), Málaga (−9,5) y Sevilla (−9,3). Las",
+      "cifra": "9,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Málaga']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Málaga (−9,5) y Sevilla (−9,3). Las ocho provincias",
+      "cifra": "9,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Sevilla']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "(−9,5) y Sevilla (−9,3). Las ocho provincias andaluzas",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"len(AND)\"]"
+    },
+    {
+      "texto": "sobre todo el PSOE: pierde 7,4 puntos en Cádiz, 6,8",
+      "cifra": "7,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_dpsoe['Cádiz']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "pierde 7,4 puntos en Cádiz, 6,8 en Málaga y 7,8 en Sevilla,",
+      "cifra": "6,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_dpsoe['Málaga']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "en Cádiz, 6,8 en Málaga y 7,8 en Sevilla, mientras",
+      "cifra": "7,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_dpsoe['Sevilla']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Sevilla, mientras el PP cede 2,9, 2,7 y 1,5. A la vez",
+      "cifra": "2,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_dpp['Cádiz']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "mientras el PP cede 2,9, 2,7 y 1,5. A la vez crecen",
+      "cifra": "2,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_dpp['Málaga']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "mientras el PP cede 2,9, 2,7 y 1,5. A la vez crecen Adelante",
+      "cifra": "1,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_dpp['Sevilla']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "Adelante Andalucía, que saca el 15,5 % en Cádiz, el 14,5",
+      "cifra": "15,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_aa['Cádiz']\"]"
+    },
+    {
+      "texto": "saca el 15,5 % en Cádiz, el 14,5 % en Sevilla y el 11,1",
+      "cifra": "14,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_aa['Sevilla']\"]"
+    },
+    {
+      "texto": "el 14,5 % en Sevilla y el 11,1 % en Málaga, y Vox,",
+      "cifra": "11,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_aa['Málaga']\"]"
+    },
+    {
+      "texto": "en Málaga, y Vox, que sube 4,6, 3,5 y 5,4 puntos.",
+      "cifra": "4,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_dvox['Cádiz']\"]"
+    },
+    {
+      "texto": "Málaga, y Vox, que sube 4,6, 3,5 y 5,4 puntos.",
+      "cifra": "3,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_dvox['Sevilla']\"]"
+    },
+    {
+      "texto": "Vox, que sube 4,6, 3,5 y 5,4 puntos.",
+      "cifra": "5,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_dvox['Málaga']\"]"
+    },
+    {
+      "texto": "Tenerife, PP y PSOE pierden 9,2 puntos en una elección",
+      "cifra": "9,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Santa Cruz de Tenerife']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "vuelve a la papeleta y saca el 19,5 %: lo explicamos en",
+      "cifra": "19,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"TR_TF_VOX\"]"
+    },
+    {
+      "texto": "con Valencia a la cabeza (−6,4).",
+      "cifra": "6,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Valencia/València']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "salto es el de Melilla: +13,8 puntos, con el PSOE",
+      "cifra": "13,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Melilla']\"]"
+    },
+    {
+      "texto": "puntos, con el PSOE pasando del 25,4 % al 50,0 %, un vuelco",
+      "cifra": "25,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_psoe23['Melilla']\"]"
+    },
+    {
+      "texto": "PSOE pasando del 25,4 % al 50,0 %, un vuelco que contamos",
+      "cifra": "50,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_psoe['Melilla']\"]"
+    },
+    {
+      "texto": "contamos mesa a mesa. En Ceuta (+9,6) crecen los dos grandes",
+      "cifra": "9,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Ceuta']\"]"
+    },
+    {
+      "texto": "grandes mientras Vox baja 8,2 puntos.",
+      "cifra": "8,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_dvox['Ceuta']\"]",
+      "valor_absoluto": true
+    },
+    {
+      "texto": "En Soria (+9,8) y en León (+5,6) el",
+      "cifra": "9,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Soria']\"]"
+    },
+    {
+      "texto": "Soria (+9,8) y en León (+5,6) el bipartidismo sube",
+      "cifra": "5,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['León']\"]"
+    },
+    {
+      "texto": "provinciales. Soria ¡Ya! pasa del 19,2 % al 7,9 %, y la Unión",
+      "cifra": "19,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"SY23\"]"
+    },
+    {
+      "texto": "Soria ¡Ya! pasa del 19,2 % al 7,9 %, y la Unión del Pueblo",
+      "cifra": "7,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"SY26\"]"
+    },
+    {
+      "texto": "Leonés, que en 2023 sacó el 8,3 % en León, no se presentó.",
+      "cifra": "8,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"UPL23\"]"
+    },
+    {
+      "texto": "Teruel, Teruel Existe baja del 15,0 % al 8,6 % y PP y PSOE",
+      "cifra": "15,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"TE23\"]"
+    },
+    {
+      "texto": "Existe baja del 15,0 % al 8,6 % y PP y PSOE suben",
+      "cifra": "8,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"TE26\"]"
+    },
+    {
+      "texto": "al 8,6 % y PP y PSOE suben 4,4 puntos.",
+      "cifra": "4,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Teruel']\"]"
+    },
+    {
+      "texto": "Las tres provincias vascas también",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"len(PV)\"]"
+    },
+    {
+      "texto": "vascas también suben: Bizkaia +5,4, Gipuzkoa +4,4 y Álava",
+      "cifra": "5,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Bizkaia']\"]"
+    },
+    {
+      "texto": "suben: Bizkaia +5,4, Gipuzkoa +4,4 y Álava +3,9. Aun así,",
+      "cifra": "4,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Gipuzkoa']\"]"
+    },
+    {
+      "texto": "+5,4, Gipuzkoa +4,4 y Álava +3,9. Aun así, siguen entre",
+      "cifra": "3,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"B_d['Araba/Álava']\"]"
+    },
+    {
+      "texto": "Aun así, siguen entre las siete provincias donde PP",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"N_MENOS50\"]"
+    },
+    {
+      "texto": "El 61,8 % del 29N queda en mitad",
+      "cifra": "61,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"SERIE['29N']\"]"
+    },
+    {
+      "texto": "serie. Está muy por debajo del 83,8 % de 2008, el máximo",
+      "cifra": "83,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"SERIE['2008']\"]"
+    },
+    {
+      "texto": "1982, y muy por encima del 45,8 % de abril de 2019,",
+      "cifra": "45,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"MIN_SERIE\"]"
+    },
+    {
+      "texto": "2019, el mínimo. Solo en las cuatro elecciones entre 2015",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"len(POR_DEBAJO)\"]"
+    },
+    {
+      "texto": "exterior, 2023 queda en el 64,7 %.",
+      "cifra": "64,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"SERIE['2023']\"]"
+    },
+    {
+      "texto": "suman menos que en 2023 en 34 provinciasCambio de",
+      "cifra": "34",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/bipartidismo-pp-psoe-provincias-29n.json')['variables'][\"N_BAJA\"]"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "las siglas del PP, da un 61,4 %. Y en la serie histórica,",
+      "fuente": "https://www.mundiario.com/politica/que-pp-psoe-mantienen-fuerza-pese-crecimiento-extremos/20261201101006455943.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "En Gipuzkoa no llegan al 37 %.",
+      "motivo": "umbral redondo del texto: en Gipuzkoa suman el 36,3 % (dato en el cuerpo)"
+    },
+    {
+      "texto": "En Melilla, casi nueve de cada diez votos del",
+      "motivo": "aproximación verbal del 88,3 % de Melilla, que va en la misma frase"
+    },
+    {
+      "texto": "Melilla, casi nueve de cada diez votos del 29N fueron",
+      "motivo": "aproximación verbal del 88,3 % de Melilla, que va en la misma frase"
+    },
+    {
+      "texto": "Las tres mayores caídas están",
+      "motivo": "las tres primeras del ránking, que se nombran a continuación"
+    },
+    {
+      "texto": "andaluzas retroceden, y en las tres primeras el golpe lo",
+      "motivo": "las tres provincias que se acaban de nombrar"
+    },
+    {
+      "texto": "Comunitat Valenciana bajan las tres provincias, con Valencia",
+      "motivo": "la Comunitat Valenciana tiene tres provincias; las tres bajan (tabla del mapa)"
+    }
+  ],
+  "permitir_espana": []
+}
