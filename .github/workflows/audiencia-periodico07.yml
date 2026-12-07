@@ -1,0 +1,13 @@
+name: audiencia-periodico07
+on:
+  push:
+    branches: [claude/project-thread-teq5xr]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python .github/audiencia/periodico07.py
+        env: {CF: "${{ secrets.CLOUDFLARE_API_TOKEN }}"}
