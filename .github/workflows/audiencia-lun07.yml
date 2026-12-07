@@ -1,4 +1,4 @@
-name: audiencia-periodico07
+name: audiencia-lun07
 on:
   push:
     branches: [claude/project-thread-teq5xr]
@@ -9,5 +9,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python .github/audiencia/periodico07.py
+      - run: pip install -q google-auth requests
+      - run: python .github/audiencia/lun07.py
         env: {CF: "${{ secrets.CLOUDFLARE_API_TOKEN }}"}
+      - run: python .github/audiencia/gsc07.py
+        if: always()
+        env: {GSC_CREDENTIALS: "${{ secrets.GSC_CREDENTIALS }}"}
