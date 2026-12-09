@@ -8,6 +8,10 @@ Registro de trabajo con visitas y pistas sin confirmar: /mnt/project-files/audie
 
 # uso: 'cita' (declaraciones o trabajo citado), 'mapa' (mapa insertado con /insertar/), 'imagen' (captura con crédito), 'enlace'
 CITAS = [
+    dict(fecha='2026-12-09', medio='La Razón', uso='cita', firma='David G. Maciejewski',
+         titular='Mapa de la expansión territorial de Vox: ¿le favorece o le perjudica gobernar con el PP?',
+         url='https://www.larazon.es/espana/mapa-expansion-territorial-vox-favorece-perjudica-gobernar_202612096b13126dd5ef9f61f4ba0c7e.html',
+         nota='Recoge declaraciones de Nacho G. del Álamo, «coautor de Mapa Electoral», y «los cálculos de Mapa Electoral»: entre el 21 % y el 25 % de los votantes de Vox el 29N no votaron en 2023, y entre 164.000 y 237.000 venían del PSOE.'),
     dict(fecha='2026-12-01', medio='POLITICO (Madrid Playbook)', uso='cita',
          titular='Error 404: por qué el PSOE pensó que ganaría',
          url='https://www.politico.eu/newsletter/madrid-playbook/error-404-por-que-el-psoe-penso-que-ganaria/',
