@@ -1,83 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://mapaelectoral.es/actualidad/vox-empleo-secciones-29n/</loc>
+    <loc>https://mapaelectoral.es/actualidad/sajonia-anhalt-afd-mapa-municipios/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Vox sube más en los barrios de la obra y la fábrica</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/vox-vuelve-2019-comunidades-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Vox vuelve a su 19,0 % de 2019 donde gobierna con el PP: el 29N crece donde era débil, no donde gobierna</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/desgaste-gobernar-pp-psoe-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>El PP no pierde más donde preside: si el 29N baja allí y sube donde no, es por Cataluña y el País Vasco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/izquierda-psoe-serie-historica-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>La izquierda del PSOE vuelve al tamaño de 2011: 7,1 % el 29N, como el 7,4 % de entonces, lejos del 24,4 % de 2015</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/rarezas-elecciones-generales-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>Matadepera, contra todos sus vecinos; 110 pueblos sin un voto a Vox; un barrio de Sevilla al revés que su ciudad: las rarezas del 29N</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/ceuta-melilla-participacion-mesa-a-mesa-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>La participación se duplicó en la periferia de Melilla: lo que dicen los datos, mesa a mesa, sobre las sospechas del 29N</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/bipartidismo-pp-psoe-provincias-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>PP y PSOE pierden peso en 34 de las 52 provincias: el bipartidismo cae más en Cádiz y crece en Melilla</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/capitales-pp-vox-ranking-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Murcia, la capital que más vota a PP y Vox; San Sebastián, la que menos: el ránking de las 52 capitales</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/vox-sube-ciudades-grandes-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Vox sube en 103 de las 106 ciudades grandes: Logroño encabeza la lista y Madrid es la 91</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/psoe-capitales-ranking-29n/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>El PSOE cae más en las capitales andaluzas: Málaga, Cádiz y Sevilla encabezan su retroceso</news:title>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>La AfD ganó en los 218 municipios de Sajonia-Anhalt</news:title>
     </news:news>
   </url>
 </urlset>
