@@ -1,0 +1,31 @@
+{
+ "variables": {
+  "DIAS_CONVOCA": 110,
+  "DIAS_LISTAS": 130,
+  "DIAS_ELECCION": 164,
+  "DIAS_2016": 232,
+  "N_PSOE_M23": 2740,
+  "N_GR": 170,
+  "POB_GR": 10544180,
+  "N23_PSOE": 111,
+  "N23_PP": 58,
+  "N26_PSOE": 75,
+  "N26_PP": 92,
+  "N_PSOE_A_PP": 40,
+  "N_PP_A_PSOE": 4,
+  "N_CAP": 14,
+  "N_CAP_26": 4,
+  "N_TODOS_23": 1603,
+  "N_TODOS_26": 1435,
+  "UMBRAL": 20000,
+  "N_GR_TODOS": 424
+ },
+ "mayores_psoe_a_pp": [
+  "Las Palmas de Gran Canaria",
+  "Getafe",
+  "Dos Hermanas",
+  "Telde",
+  "San Fernando",
+  "Alcalá de Guadaíra"
+ ]
+}
