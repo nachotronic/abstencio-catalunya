@@ -15,10 +15,12 @@ import base64, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 HERE = ROOT / 'src' / 'girona'
 BASE = 'https://mapaelectoral.es/'
-PUBLISHED, MODIFIED = '2026-10-13', '2026-10-23T22:25:00+02:00'
+PUBLISHED, MODIFIED = '2026-10-13', '2026-12-10T10:00:00+01:00'
 START, END = '<div class="wide">\n<header class="col">', '<script src="https://unpkg.com/deck.gl'
 
 R = json.load(open(HERE / 'resumen.json', encoding='utf-8'))
+# generales del 29N de 2026 (src/girona/datos_29n.py)
+R29 = json.load(open(HERE / 'resumen_29n.json', encoding='utf-8'))
 FOTOS = json.load(open(HERE / 'fotos.json', encoding='utf-8'))
 
 # ---- escenas: vista de la provincia y vuelos a cada lugar
@@ -36,6 +38,7 @@ SCENES = f"""const SCENES = {{
   rural:   {{view:{{{PROV3D}, pitch:48, bearing:-10}}, c:'mvsg', h:'mgap', es:1}},
   edu:     {{view:{{{PROV3D}, pitch:48, bearing:-20}}, c:'edu', h:'abst', es:1}},
   drop:    {{view:{{{PROV3D}, pitch:48, bearing:12}}, c:'ind', h:'drop', es:1}},
+  vuelta:  {{view:{{{PROV3D}, pitch:48, bearing:-24}}, c:'ind', h:'dt29', es:1}},
   evol:    {{view:{{{PROV3D}, pitch:50, bearing:-8}}, c:'evo', h:'evo', es:1}},
   explore: {{view:{{{PROV}, pitch:0, bearing:0}}, c:'abst', h:'none', es:1}}
 }};"""
@@ -98,6 +101,10 @@ def filter_geo(s):
     names = sorted({G['names'][G['cols']['mun_name'][i]] for i in keep if G['cols']['mun_name'][i] >= 0})
     ni = {n: k for k, n in enumerate(names)}
     cols = {k: [v[i] for i in keep] for k, v in G['cols'].items()}
+    # 29N: censo, votantes, participación, cambio desde 2023 (null si la sección cambió de límites) y 1/0 comparable
+    S29 = R29['secciones']
+    for k, j in [('c29', 0), ('v29', 1), ('t29', 2), ('dt29', 3), ('k29', 4)]:
+        cols[k] = [S29[t][j] if t in S29 else None for t in cols['tract_code']]
     cols['mun_name'] = [ni.get(G['names'][x], -1) if x >= 0 else -1 for x in cols['mun_name']]
     polys = [[newi[i], f] for i, f in G['polys'] if i in newi]
     cent = {n: c for n, c in G['cent'].items() if n in ni}
@@ -208,9 +215,43 @@ def build(lang, base, geo):
                 continue
             s = s.replace(old, new)
         s = s.replace('"name": "Provincia de Girona"', '"name": "Prov\\u00edncia de Girona"')
+    s = con_29n(s, lang)
     out = ROOT / TEXTS[lang]['url']
     out.write_text(s, encoding='utf-8')
     print(out.name, len(s), 'bytes,', n, 'secciones')
+
+
+L29 = {
+    'es': dict(p29='Abstención 29N (2026) entre quienes pueden votar', dt29='Cambio de participación 23J → 29N', hp29='Abstención de noviembre de 2026 (sobre censo)',
+               hdt29='Subida de la participación desde 2023', more='más subida', moreab='más abstención', pts='puntos',
+               part='Participación 29N', de='de', el='electores', vs='vs. 23J', div='sección dividida en 2026: datos conjuntos de {n} secciones'),
+    'ca': dict(p29='Abstenció 29N (2026) entre els qui poden votar', dt29='Canvi de participació 23J → 29N', hp29='Abstenció de novembre del 2026 (sobre cens)',
+               hdt29='Pujada de la participació des del 2023', more='més pujada', moreab='més abstenció', pts='punts',
+               part='Participació 29N', de='de', el='electors', vs='vs. 23J', div='secció dividida el 2026: dades conjuntes de {n} seccions'),
+}
+
+
+def con_29n(s, lang):
+    """Añade al mapa las capas del 29N (color y altura) y la participación del 29N, con votos y cambio, en la ficha de cada sección."""
+    t = L29[lang]
+    q = lambda x: json.dumps(x, ensure_ascii=False)
+    # color
+    s = replace_once(s, "\nconst HV = {", "\n" + f"""CV.p29 = {{name:{q(t['p29'])}, f:p=>p.t29==null?null:1-p.t29, dom:[.1,.4], fmt:v=>pct(v), ramp:'blue', hi:{q(t['moreab'])}}};
+CV.dt29 = {{name:{q(t['dt29'])}, f:p=>p.dt29, dom:[.04,.2], fmt:v=>v==null?'–':(v>0?'+':'−')+pp(Math.abs(v))+' {t['pts']}', ramp:'plum', hi:{q(t['more'])}}};
+const HV = {{""")
+    # altura
+    s = replace_once(s, "\nconst narrow = () =>", "\n" + f"""HV.p29 = {{name:{q(t['hp29'])}, f:CV.p29.f, dom:[.1,.45]}};
+HV.dt29 = {{name:{q(t['hdt29'])}, f:p=>p.dt29==null?null:Math.max(0,p.dt29), dom:[0,.22]}};
+const narrow = () =>""")
+    # ficha: participación del 29N con votos y cambio desde 2023
+    n = lambda x: "Math.round(" + x + ").toLocaleString('es-ES')"
+    line = ("    ${p.t29==null?'':`<div>" + t['part'] + ": <b>${pct(p.t29,1)}</b> <span class=\"muted\">(${" + n('p.v29') + "} " + t['de'] + " ${" + n('p.c29') + "} " + t['el'] + ")</span>"
+            "${p.k29?` · <b>${p.dt29>0?'+':'−'}${pp(Math.abs(p.dt29))}</b> " + t['pts'] + " " + t['vs'] + "`:`<div class=\"muted\">" + t['div'].replace('{n}', '${GRP29[p.tract_code]||\'\'}') + "</div>`}</div>`}\n")
+    i = s.index('function tooltip({ object })'); j = s.index('\n', s.index('<div>Particip', i)) + 1
+    s = s[:j] + line + s[j:]
+    grp = {k: v['secciones'] for k, v in R29['grupos'].items()}
+    s = replace_once(s, 'function tooltip({ object })', 'const GRP29 = ' + json.dumps(grp) + ';\nfunction tooltip({ object })')
+    return s
 
 
 def calles(base):
