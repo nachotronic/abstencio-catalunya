@@ -1,0 +1,198 @@
+{
+  "pieza": "sucesion-psoe-calendario-23m",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "El PSOE tiene 110 días para elegir líder",
+      "cifra": "110",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['DIAS_CONVOCA']"
+    },
+    {
+      "texto": "gestora socialista tardó 232 días en llegar a las",
+      "cifra": "232",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['DIAS_2016']"
+    },
+    {
+      "texto": "Desde hoy quedan 110 días hasta que el Boletín",
+      "cifra": "110",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['DIAS_CONVOCA']"
+    },
+    {
+      "texto": "convocatoria, el 30 de marzo, y 130 hasta el 19 de abril,",
+      "cifra": "130",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['DIAS_LISTAS']"
+    },
+    {
+      "texto": "Fueron 232 días hasta las primarias.",
+      "cifra": "232",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['DIAS_2016']"
+    },
+    {
+      "texto": "fue la más votada en 2.740 municipios. De ellos,",
+      "cifra": "2.740",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_PSOE_M23']"
+    },
+    {
+      "texto": "2.740 municipios. De ellos, 170 tienen 20.000 habitantes",
+      "cifra": "170",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_GR']"
+    },
+    {
+      "texto": "De ellos, 170 tienen 20.000 habitantes o más, el",
+      "cifra": "20.000",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['UMBRAL']"
+    },
+    {
+      "texto": "suman 10.544.180 habitantes.",
+      "cifra": "10.544.180",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['POB_GR']"
+    },
+    {
+      "texto": "el partido más votado en 111 de esos 170 municipios.",
+      "cifra": "111",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N23_PSOE']"
+    },
+    {
+      "texto": "más votado en 111 de esos 170 municipios. El 29N lo",
+      "cifra": "170",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_GR']"
+    },
+    {
+      "texto": "El 29N lo fue en 75, y el PP, en 92.",
+      "cifra": "75",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N26_PSOE']"
+    },
+    {
+      "texto": "lo fue en 75, y el PP, en 92.",
+      "cifra": "92",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N26_PP']"
+    },
+    {
+      "texto": "En 40 el ganador pasó del PSOE al PP",
+      "cifra": "40",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_PSOE_A_PP']"
+    },
+    {
+      "texto": "en 4, del PP al PSOE.",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_PP_A_PSOE']"
+    },
+    {
+      "texto": "fue la lista más votada en 14 en las municipales de",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_CAP']"
+    },
+    {
+      "texto": "y el 29N solo ganó en 4 de ellas.",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_CAP_26']"
+    },
+    {
+      "texto": "En el conjunto de los 2.740 municipios, fue primero",
+      "cifra": "2.740",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_PSOE_M23']"
+    },
+    {
+      "texto": "fue primero en 1.603 en julio de 2023 y en",
+      "cifra": "1.603",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_TODOS_23']"
+    },
+    {
+      "texto": "1.603 en julio de 2023 y en 1.435 el 29N.",
+      "cifra": "1.435",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_TODOS_26']"
+    },
+    {
+      "texto": "Quedan 110 días para la convocatoria",
+      "cifra": "110",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['DIAS_CONVOCA']"
+    },
+    {
+      "texto": "De 111 a 75: dónde sigue ganando",
+      "cifra": "111",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N23_PSOE']"
+    },
+    {
+      "texto": "De 111 a 75: dónde sigue ganando",
+      "cifra": "75",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N26_PSOE']"
+    },
+    {
+      "texto": "Los 170 municipios de 20.000",
+      "cifra": "170",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_GR']"
+    },
+    {
+      "texto": "Los 170 municipios de 20.000 habitantes o más donde",
+      "cifra": "20.000",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['UMBRAL']"
+    },
+    {
+      "texto": "Los 170 municipios grandes donde",
+      "cifra": "170",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N_GR']"
+    },
+    {
+      "texto": "el 29N, 92 fueron del PP",
+      "cifra": "92",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['N26_PP']"
+    },
+    {
+      "texto": "Municipios de 20.000 habitantes o más donde",
+      "cifra": "20.000",
+      "calculo": "json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['UMBRAL']"
+    },
+    {
+      "texto": "principios de marzo dejaría unas cuatro semanas al nuevo líder",
+      "condicion": "round((json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['DIAS_CONVOCA'] - 81) / 7) == 4"
+    },
+    {
+      "texto": "de la convocatoria y unas siete antes de que se cierren",
+      "condicion": "round((json('actualidad/src/resumenes/datos/sucesion_psoe_23m.json')['variables']['DIAS_LISTAS'] - 81) / 7) == 7"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "candidatos en los municipios de 20.000 habitantes o más",
+      "fuente": "https://eldiariodemadrid.es/politica/gestora-psoe-reglamento-primarias-municipales-2027-congreso-extraordinario/20261209170825149153.html"
+    },
+    {
+      "texto": "los 116 diputados de Sánchez",
+      "fuente": "https://mapaelectoral.es/actualidad/sanchez-116-diputados-psoe-29n/"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "El artículo 42.3 de la Ley Orgánica",
+      "motivo": "número de artículo"
+    },
+    {
+      "texto": "(artículo 45), del 14 de abril",
+      "motivo": "número de artículo"
+    },
+    {
+      "texto": "corregir errores (artículo 48)",
+      "motivo": "número de artículo"
+    },
+    {
+      "texto": "se firman 55 días antes, el lunes",
+      "motivo": "plazo literal de la LOREG (art. 42.3: «día quincuagésimo quinto»)"
+    },
+    {
+      "texto": "este frente abierto durante seis meses",
+      "motivo": "cita literal de Chivite"
+    },
+    {
+      "texto": "«en 90 días es posible»",
+      "motivo": "cita literal de Chivite"
+    },
+    {
+      "texto": "Tres relojes dentro del PSOE",
+      "motivo": "intertítulo, no es un dato"
+    }
+  ],
+  "permitir_espana": []
+}

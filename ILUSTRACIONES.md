@@ -20,10 +20,11 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (212)
+## Pendientes (213)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
+| 2026-12-10 | [`sucesion-psoe-calendario-23m`](https://mapaelectoral.es/actualidad/sucesion-psoe-calendario-23m/) | El PSOE tiene 110 días para elegir líder antes de que se convoquen las elecciones de mayo | primer gráfico de la pieza |
 | 2026-12-09 | [`sajonia-anhalt-afd-mapa-municipios`](https://mapaelectoral.es/actualidad/sajonia-anhalt-afd-mapa-municipios/) | La AfD ganó en los 218 municipios de Sajonia-Anhalt | gráfico |
 | 2026-12-04 | [`bipartidismo-pp-psoe-provincias-29n`](https://mapaelectoral.es/actualidad/bipartidismo-pp-psoe-provincias-29n/) | PP y PSOE pierden peso en 34 de las 52 provincias: el bipartidismo cae más en Cádiz y crece en Melilla | primer gráfico de la pieza |
 | 2026-12-04 | [`capitales-pp-vox-ranking-29n`](https://mapaelectoral.es/actualidad/capitales-pp-vox-ranking-29n/) | Murcia, la capital que más vota a PP y Vox; San Sebastián, la que menos: el ránking de las 52 capitales | primer gráfico de la pieza |
