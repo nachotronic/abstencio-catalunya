@@ -2049,7 +2049,7 @@ ciudad_generica(
     nombres={'PA': 'los andalucistas', 'ADELANTE': 'Adelante Algeciras', 'PARA LA GENTE': 'Para la Gente', 'ADELANTE ANDALUCÍA': 'Adelante Andalucía', 'LA': 'Libertad Algecireña'},
     lista_g1='la del PP de José Ignacio Landaluce',
     investidura=(f'José Ignacio Landaluce (PP), alcalde desde 2011, siguió en el cargo con mayoría absoluta. En octubre de 2026, imputado por presuntos delitos '
-                 f'contra la libertad sexual tras las denuncias de dos militantes del PP, que él llama falsas, se negó a dimitir; los doce concejales del PP dejaron '
+                 f'contra la libertad sexual tras las denuncias de dos militantes del PP, que él llama falsas, se negó a dimitir; doce de los concejales del PP dejaron '
                  f'el gobierno y su partido presentó con Vox una moción de censura. Landaluce {lk(ALG_26, "anunció su dimisión")} y el 28 de octubre la moción '
                  f'{lk(ALG_MOC, "salió adelante con 15 votos y la abstención del PSOE")}: Jacinto Muñoz (PP) es el alcalde.'),
     h2_alcaldes='Del PCE al PP, con una moción en 1992',

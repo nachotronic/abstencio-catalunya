@@ -83,8 +83,8 @@
   },
   "mun_cuenta": {
    "PA": 2,
-   "PSOE": 5,
    "PP": 4,
+   "PSOE": 5,
    "PCE": 1
   },
   "g26_part": 73.59178653547939,
@@ -130,10 +130,10 @@
   "gen_n_psoe": 9,
   "gen_n": 17,
   "gen_cuenta": {
-   "VOX": 1,
-   "UCD": 1,
+   "PP": 6,
    "PSOE": 9,
-   "PP": 6
+   "VOX": 1,
+   "UCD": 1
   },
   "part_m_menos": 12,
   "part_n": 12,
