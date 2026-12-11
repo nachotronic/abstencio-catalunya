@@ -1,0 +1,71 @@
+<title>La Asamblea de Madrid</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8; --acc:#a2275f;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+  --pp:#1d84ce;--psoe:#e30613;--vox:#5ac035;--sumar:#a2275f;--pod:#6a3d9a;--erc:#f5b324;--junts:#20c0b2;--pnv:#2b8a3e;
+  --bildu:#a5c400;--bng:#7ab8e6;--cc:#f7d417;--otros:#b7b1b4;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e; --acc:#d0679a;
+  --pp:#4fa8ea;--psoe:#ff5a5f;--vox:#74d651;--sumar:#d0679a;--pod:#9a72c9;--otros:#5a5458; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e; --acc:#d0679a;
+  --pp:#4fa8ea;--psoe:#ff5a5f;--vox:#74d651;--sumar:#d0679a;--pod:#9a72c9;--otros:#5a5458; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--acc)} a:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}
+blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}
+blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}
+.faq h3{font-size:1.05rem;margin:1.2rem 0 .3rem}
+.resumen{font-family:var(--ui);border:1px solid var(--rule);border-radius:6px;padding:.8rem 1rem;margin:1.6rem 0}
+.resumen b{display:block;margin-bottom:.3rem}
+.resumen ul{margin:0;padding-left:1.1rem} .resumen li{margin-bottom:.25rem}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}}
+</style>
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>La Asamblea de Madrid pasará de 135 a 143 diputados el 23-M</h1>
+<p class="dek">La Comunidad de Madrid tiene 7.168.732 habitantes según el padrón oficial de 2026, 418.396 más que en el de 2022, con el que se votó en 2023. El Estatuto da un diputado por cada 50.000. La mayoría absoluta sube de 68 a 72 escaños.</p>
+<div class="byline">Nacho G. del Álamo · 11 de diciembre de 2026</div>
+
+<p data-tipo="contexto">La Asamblea de Madrid es el único parlamento autonómico cuyo tamaño cambia con la población. El <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1983-6317">Estatuto de Autonomía</a> (art. 10.2) dice que estará compuesta «por un Diputado por cada 50.000 habitantes o fracción superior a 25.000, de acuerdo con los datos actualizados del censo de población». La mayoría de los estatutos fijan un número o una horquilla.</p>
+<p data-tipo="dato">El Gobierno aprobó el 2 de diciembre las cifras oficiales de población a 1 de enero de 2026 (<a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458">Real Decreto 1089/2026</a>). Según el <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=2881">INE</a>, la Comunidad de Madrid tiene 7.168.732 habitantes. Divididos entre 50.000, salen 143 diputados: ocho más que los 135 de 2023, que se calcularon con el padrón de 2022 (6.750.336 habitantes). La mayoría absoluta pasa de 68 a 72 escaños.</p>
+<figure>
+<figcaption><span class="t">La Asamblea crece con la población</span><span class="s">Diputados de la Asamblea de Madrid en cada elección desde 2011, con la población oficial del padrón que se usó</span></figcaption>
+<div class="chart"><svg viewBox="0 0 640 164" role="img" aria-label="Diputados de la Asamblea de Madrid por elección"><text x="182" y="21.0" text-anchor="end" class="lab">2011 (padrón de 2010)</text><rect x="190" y="8" width="326.8" height="17" fill="var(--fg)" rx="2"><title>2011 (padrón de 2010): 129 diputados</title></rect><text x="522.8" y="21.0">129 diputados</text><text x="182" y="47.0" text-anchor="end" class="lab">2015 (padrón de 2014)</text><rect x="190" y="34" width="326.8" height="17" fill="var(--fg)" rx="2"><title>2015 (padrón de 2014): 129 diputados</title></rect><text x="522.8" y="47.0">129 diputados</text><text x="182" y="73.0" text-anchor="end" class="lab">2019 (padrón de 2018)</text><rect x="190" y="60" width="334.4" height="17" fill="var(--fg)" rx="2"><title>2019 (padrón de 2018): 132 diputados</title></rect><text x="530.4" y="73.0">132 diputados</text><text x="182" y="99.0" text-anchor="end" class="lab">2021 (padrón de 2020)</text><rect x="190" y="86" width="344.5" height="17" fill="var(--fg)" rx="2"><title>2021 (padrón de 2020): 136 diputados</title></rect><text x="540.5" y="99.0">136 diputados</text><text x="182" y="125.0" text-anchor="end" class="lab">2023 (padrón de 2022)</text><rect x="190" y="112" width="342.0" height="17" fill="var(--fg)" rx="2"><title>2023 (padrón de 2022): 135 diputados</title></rect><text x="538.0" y="125.0">135 diputados</text><text x="182" y="151.0" text-anchor="end" class="lab">2027 (padrón de 2026)</text><rect x="190" y="138" width="362.3" height="17" fill="var(--acc)" rx="2"><title>2027 (padrón de 2026): 143 diputados</title></rect><text x="558.3" y="151.0">143 diputados</text></svg></div>
+
+<div class="src">Fuente: INE, cifras oficiales de población a 1 de enero de cada año, y Estatuto de Autonomía de la Comunidad de Madrid, art. 10.2. Cálculo propio, que reproduce los diputados de cada elección desde 2011.</div><details><summary>Ver la tabla</summary><div class="tbl"><table><thead><tr><th>Elección</th><th class="n">Población oficial</th><th class="n">Diputados</th></tr></thead><tbody><tr><td>2011</td><td class="n">6.458.684</td><td class="n">129</td></tr><tr><td>2015</td><td class="n">6.454.440</td><td class="n">129</td></tr><tr><td>2019</td><td class="n">6.578.079</td><td class="n">132</td></tr><tr><td>2021</td><td class="n">6.779.888</td><td class="n">136</td></tr><tr><td>2023</td><td class="n">6.750.336</td><td class="n">135</td></tr><tr><td>2027</td><td class="n">7.168.732</td><td class="n">143</td></tr></tbody></table></div></details>
+</figure>
+
+<p data-tipo="contexto">El presidente de la Asamblea, Enrique Ossorio, ya había adelantado en julio esa cifra de 143 y que el hemiciclo se ampliaría con diez escaños nuevos, según <a href="https://www.elespanol.com/madrid/comunidad/20260707/asamblea-madrid-escanos-numero-diputados-aumentara-elecciones/1003744312661_0.html">El Español</a>. El número exacto lo fijará el decreto de convocatoria que la presidenta de la Comunidad firmará a finales de marzo, con estas cifras de población.</p>
+<p data-tipo="contexto">Con 135 diputados, el PP de Isabel Díaz Ayuso sacó 71 en 2023, cuatro por encima de la mayoría absoluta (<a href="https://es.wikipedia.org/wiki/Elecciones_a_la_Asamblea_de_Madrid_de_2023">resultados de 2023</a>). Las encuestas de las autonómicas madrileñas de 2027 están en <a href="https://mapaelectoral.es/encuestas/autonomicas-2027/comunidad-de-madrid/">esta página</a>.</p>
+<h2>Preguntas frecuentes</h2>
+<div class="faq"><h3>¿Cuántos diputados tendrá la Asamblea de Madrid en 2027?</h3><p>143, según las cifras oficiales de población a 1 de enero de 2026 (7.168.732 habitantes) y la regla del Estatuto: un diputado por cada 50.000 habitantes o fracción superior a 25.000.</p><h3>¿Cuál será la mayoría absoluta en la Asamblea de Madrid?</h3><p>72 diputados, frente a los 68 de la legislatura que empezó en 2023.</p></div>
+<p><a href="https://mapaelectoral.es/actualidad/sucesion-psoe-calendario-23m/">El calendario y la sucesión del PSOE</a> · <a href="https://mapaelectoral.es/encuestas/autonomicas-2027/">Encuestas de las autonómicas</a> · <a href="https://mapaelectoral.es/encuestas/municipales-2027/">Encuestas de las municipales</a></p><div class="foot">INE: cifras oficiales de población de los municipios de la Comunidad de Madrid a 1 de enero de cada año (padrón municipal; 2026, Real Decreto 1089/2026). Estatuto de Autonomía de la Comunidad de Madrid (Ley Orgánica 3/1983), art. 10.2. Script: actualidad/src/resumenes/municipales_23m.py.</div>
+</main>
+<script>/* Gráficos en SVG estático: sin interacción */</script>

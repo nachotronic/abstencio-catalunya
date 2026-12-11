@@ -20,12 +20,21 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (215)
+## Pendientes (224)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
 | 2026-12-11 | [`gambia-barrow-darboe-mapa-circunscripciones`](https://mapaelectoral.es/actualidad/gambia-barrow-darboe-mapa-circunscripciones/) | Barrow gana en Gambia con 147.745 votos menos que en 2021 y retrocede en 51 de las 53 circunscripciones | gráfico |
 | 2026-12-11 | [`mesa-congreso-pp-vox-cuentas-23d`](https://mapaelectoral.es/actualidad/mesa-congreso-pp-vox-cuentas-23d/) | Vox necesita 19 votos del PP para asegurarse un puesto en la Mesa del Congreso | primer gráfico de la pieza |
+| 2026-12-11 | [`participacion-municipales-pueblos-ciudades-23m`](https://mapaelectoral.es/actualidad/participacion-municipales-pueblos-ciudades-23m/) | En las ciudades se vota 8,4 puntos menos al alcalde que al Gobierno | primer gráfico de la pieza |
+| 2026-12-11 | [`municipios-una-sola-lista-23m`](https://mapaelectoral.es/actualidad/municipios-una-sola-lista-23m/) | En 343 municipios no hubo entre quién elegir en las municipales de 2023 | primer gráfico de la pieza |
+| 2026-12-11 | [`municipios-psoe-municipales-pp-29n-23m`](https://mapaelectoral.es/actualidad/municipios-psoe-municipales-pp-29n-23m/) | El PP ganó el 29N en 717 municipios donde el PSOE fue el más votado en las municipales | primer gráfico de la pieza |
+| 2026-12-11 | [`listas-abiertas-pueblos-23m`](https://mapaelectoral.es/actualidad/listas-abiertas-pueblos-23m/) | 2.866 municipios votarán con listas abiertas el 23-M | primer gráfico de la pieza |
+| 2026-12-11 | [`comunidades-quien-gano-29n-23m`](https://mapaelectoral.es/actualidad/comunidades-quien-gano-29n-23m/) | El PP ganó el 29N en 9 de las 12 comunidades y ciudades que votan el 23-M | primer gráfico de la pieza |
+| 2026-12-11 | [`asamblea-madrid-143-diputados-23m`](https://mapaelectoral.es/actualidad/asamblea-madrid-143-diputados-23m/) | La Asamblea de Madrid pasará de 135 a 143 diputados el 23-M | primer gráfico de la pieza |
+| 2026-12-11 | [`calendario-elecciones-mayo-2027-23m`](https://mapaelectoral.es/actualidad/calendario-elecciones-mayo-2027-23m/) | Del 30 de marzo al 12 de junio: los 74 días de las elecciones del 23-M | primer gráfico de la pieza |
+| 2026-12-11 | [`mas-concejales-madrid-ayuntamientos-23m`](https://mapaelectoral.es/actualidad/mas-concejales-madrid-ayuntamientos-23m/) | 435 ayuntamientos elegirán otro número de concejales el 23-M | primer gráfico de la pieza |
+| 2026-12-11 | [`mayorias-absolutas-ayuntamientos-23m`](https://mapaelectoral.es/actualidad/mayorias-absolutas-ayuntamientos-23m/) | Tres de cada cuatro ayuntamientos tienen una lista con mayoría absoluta | primer gráfico de la pieza |
 | 2026-12-10 | [`sucesion-psoe-calendario-23m`](https://mapaelectoral.es/actualidad/sucesion-psoe-calendario-23m/) | El PSOE tiene 110 días para elegir líder antes de que se convoquen las elecciones de mayo | primer gráfico de la pieza |
 | 2026-12-09 | [`sajonia-anhalt-afd-mapa-municipios`](https://mapaelectoral.es/actualidad/sajonia-anhalt-afd-mapa-municipios/) | La AfD ganó en los 218 municipios de Sajonia-Anhalt | gráfico |
 | 2026-12-04 | [`bipartidismo-pp-psoe-provincias-29n`](https://mapaelectoral.es/actualidad/bipartidismo-pp-psoe-provincias-29n/) | PP y PSOE pierden peso en 34 de las 52 provincias: el bipartidismo cae más en Cádiz y crece en Melilla | primer gráfico de la pieza |

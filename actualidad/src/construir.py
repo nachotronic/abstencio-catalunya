@@ -6455,6 +6455,97 @@ PIEZAS += [dict(
              ('https://maldita.es/malditateexplica/20230817/constitucion-mesa-congreso-2023-xv-legislatura/', 'Maldita.es, la constitución de la Mesa de 2023 (17-8-2023)')],
     enlaces=[], lugar='España')]
 ANTETITULOS['mesa-congreso-pp-vox-cuentas-23d'] = 'La Mesa del Congreso'
+# Municipales y autonómicas del 23-M: nueve piezas cortas y generales (Nacho, 11-12-2026: «Cúrrate temas grales de las mun y aa. Unos 10 titulares»; «ok a todas»)
+PIEZAS += [dict(
+    slug='participacion-municipales-pueblos-ciudades-23m', fecha='2026-12-11',
+    titulo='En las ciudades se vota 8,4 puntos menos al alcalde que al Gobierno', serie='29n', figura=0,
+    descripcion='En los municipios de más de 20.000 habitantes, en mayo de 2023 votó el 61,5 % del censo para elegir alcalde; dos meses después, el 69,8 % para elegir Gobierno. En los pueblos de menos de 1.000 habitantes pasa lo contrario: se vota más al alcalde.',
+    compara='La participación en las municipales de mayo de 2023 frente a las generales de julio de 2023 en cada municipio, por tamaño.',
+    limites='Generales y municipales tienen censos algo distintos: el de las municipales incluye a los extranjeros con derecho a voto que se inscribieron. El censo de las mesas de las municipales se ajusta, provincia a provincia, al oficial del INE; dentro de cada provincia puede haber pequeñas diferencias. Comparación descriptiva: no explica por qué se vota más o menos.',
+    calculo='Participación = votantes (blancos, nulos y votos a candidaturas) / censo. Municipales: censo de las mesas por el factor de su provincia (censo oficial del INE / suma de las mesas). Generales de 2023 sin voto exterior. Tamaño: padrón a 1-1-2022. Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).',
+    fuentes=[INTERIOR, ('https://www.ine.es/prensa/elec_mayo_2023.pdf', 'INE, nota de prensa: electores de las elecciones de mayo de 2023'), ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['participacion-municipales-pueblos-ciudades-23m'] = 'Municipales y generales'
+PIEZAS += [dict(
+    slug='municipios-una-sola-lista-23m', fecha='2026-12-11',
+    titulo='En 343 municipios no hubo entre quién elegir en las municipales de 2023', serie='29n', figura=0,
+    descripcion='En 299 solo se presentó una lista, y en 44 no se presentó nadie: allí se votó en noviembre. Son pueblos pequeños: juntos suman menos del 0,3 % de la población.',
+    compara='Los municipios donde en las municipales de 2023 solo se presentó una candidatura o ninguna.',
+    limites='Las listas son las que recibieron votos en las mesas; una candidatura proclamada que no tuvo ningún voto no aparece. Los municipios sin candidatura son los del anexo I del Real Decreto 758/2023.',
+    calculo='Número de candidaturas con votos en cada municipio, con todas las candidaturas de los ficheros por mesa de Interior. Partido de la lista según sus siglas; las agrupaciones de electores y los partidos locales van juntos. Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).',
+    fuentes=[INTERIOR, ('https://www.boe.es/boe/dias/2023/10/03/pdfs/BOE-A-2023-20501.pdf', 'BOE, Real Decreto 758/2023, de elecciones locales parciales (3-10-2023)'), ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['municipios-una-sola-lista-23m'] = 'Municipios sin elección'
+PIEZAS += [dict(
+    slug='municipios-psoe-municipales-pp-29n-23m', fecha='2026-12-11',
+    titulo='El PP ganó el 29N en 717 municipios donde el PSOE fue el más votado en las municipales', serie='29n', figura=0,
+    descripcion='Al revés solo pasó en 307. Entre ellos están Las Palmas de Gran Canaria, Valladolid, Elche y Alcalá de Henares. El voto al alcalde va por su lado, pero el mapa da la medida de lo que el PSOE se juega en mayo.',
+    compara='La lista más votada en las municipales de mayo de 2023 frente al partido más votado en las generales del 29N, municipio a municipio.',
+    limites='La lista más votada no siempre gobierna. Generales y municipales no son comparables uno a uno: el voto al alcalde va por su lado, y las listas locales no se presentan a las generales. 29N: escrutinio provisional sin voto exterior.',
+    calculo='Municipales: lista a lista, con todas las candidaturas (PSC y federaciones con el PSOE); municipios de más de 250 habitantes con dos listas o más, sin empates. 29N: familias sumadas como en el resto de piezas (UPN-PP con el PP). Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).',
+    fuentes=[INTERIOR, ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['municipios-psoe-municipales-pp-29n-23m'] = 'Del PSOE al PP'
+PIEZAS += [dict(
+    slug='listas-abiertas-pueblos-23m', fecha='2026-12-11',
+    titulo='2.866 municipios votarán con listas abiertas el 23-M', serie='29n', figura=1,
+    descripcion='Son el 35,2 % de los ayuntamientos de España, pero solo el 0,64 % de la población. En ellos no se vota a una lista cerrada: cada elector marca a los candidatos que quiere, sean del partido que sean.',
+    compara='Los municipios de 250 habitantes o menos según el padrón oficial de 2026, que votan con listas abiertas, frente a los de 2023.',
+    limites='No se sabe cuántos funcionan en concejo abierto, donde no se eligen concejales: depende de la legislación de cada comunidad y no está en el padrón.',
+    calculo='Municipios con 250 habitantes o menos en las cifras oficiales a 1-1-2026 (Real Decreto 1089/2026) y a 1-1-2022 (las de 2023). Reglas: Ley Electoral, arts. 179 y 184. Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).',
+    fuentes=[('https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458', 'BOE, Real Decreto 1089/2026: cifras oficiales de población a 1 de enero de 2026'), ('https://www.ine.es/jaxiT3/Tabla.htm?t=2881', 'INE, población por municipios (padrón municipal), tablas por provincia'), ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['listas-abiertas-pueblos-23m'] = 'Listas abiertas'
+PIEZAS += [dict(
+    slug='comunidades-quien-gano-29n-23m', fecha='2026-12-11',
+    titulo='El PP ganó el 29N en 9 de las 12 comunidades y ciudades que votan el 23-M', serie='29n', figura=0,
+    descripcion='El PSOE solo fue el más votado en Canarias, Navarra y Melilla. En Asturias y Castilla-La Mancha, que gobiernan Adrián Barbón y Emiliano García-Page, ganó el PP.',
+    compara='El voto del PP y del PSOE en las generales del 29N en las diez comunidades y las dos ciudades autónomas que votan el 23 de mayo de 2027.',
+    limites='Las generales no anticipan las autonómicas: el voto al presidente autonómico y a los partidos regionales es distinto. 29N: escrutinio provisional sin voto exterior.',
+    calculo='Porcentaje sobre voto válido (candidaturas y blancos), con las candidaturas de cada familia sumadas (UPN-PP con el PP en Navarra). Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).',
+    fuentes=[INTERIOR, ('https://www.ine.es/prensa/elec_mayo_2023.pdf', 'INE, elecciones de mayo de 2023: comunidades que votan')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['comunidades-quien-gano-29n-23m'] = 'Las doce del 23-M'
+PIEZAS += [dict(
+    slug='asamblea-madrid-143-diputados-23m', fecha='2026-12-11',
+    titulo='La Asamblea de Madrid pasará de 135 a 143 diputados el 23-M', serie='29n', figura=0,
+    descripcion='La Comunidad de Madrid tiene 7.168.732 habitantes según el padrón oficial de 2026, 418.396 más que en el de 2022, con el que se votó en 2023. El Estatuto da un diputado por cada 50.000. La mayoría absoluta sube de 68 a 72 escaños.',
+    compara='El número de diputados de la Asamblea de Madrid que sale de la regla del Estatuto con la población oficial de cada año, de 2011 a 2027.',
+    limites='El número exacto lo fija el decreto de convocatoria. La regla reproduce los diputados de todas las elecciones desde 2011, pero es un cálculo propio.',
+    calculo='Un diputado por cada 50.000 habitantes o fracción superior a 25.000 (Estatuto, art. 10.2), con la población oficial a 1 de enero del año anterior a cada elección (2027: 1-1-2026). Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).',
+    fuentes=[('https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458', 'BOE, Real Decreto 1089/2026: cifras oficiales de población a 1 de enero de 2026'), ('https://www.ine.es/jaxiT3/Tabla.htm?t=2881', 'INE, población por municipios (padrón municipal), tablas por provincia'), ('https://www.boe.es/buscar/act.php?id=BOE-A-1983-6317', 'BOE, Estatuto de Autonomía de la Comunidad de Madrid (texto consolidado)'), ('https://www.elespanol.com/madrid/comunidad/20260707/asamblea-madrid-escanos-numero-diputados-aumentara-elecciones/1003744312661_0.html', 'El Español, la Asamblea de Madrid aumentará su número de diputados (7-7-2026)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['asamblea-madrid-143-diputados-23m'] = 'La Asamblea de Madrid'
+PIEZAS += [dict(
+    slug='calendario-elecciones-mayo-2027-23m', fecha='2026-12-11',
+    titulo='Del 30 de marzo al 12 de junio: los 74 días de las elecciones del 23-M', serie='29n', figura=0,
+    descripcion='La fecha la pone la ley, no un Gobierno: el cuarto domingo de mayo. Las listas se presentan del 14 al 19 de abril, la campaña va del 7 al 21 de mayo y los alcaldes se eligen el 12 de junio.',
+    compara='Las fechas legales de las municipales y autonómicas del 23 de mayo de 2027.',
+    limites='Las fechas de las autonómicas pueden tener matices propios en la ley de cada comunidad; las que da la pieza son las de la Ley Electoral general, que se aplican a todas.',
+    calculo='Plazos de la Ley Electoral contados desde la publicación del decreto de convocatoria, como en 2023 (decreto publicado el 4-4-2023 para votar el 28-5-2023). Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).',
+    fuentes=[('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)'), ('https://www.ine.es/prensa/elec_mayo_2023.pdf', 'INE, elecciones de mayo de 2023')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['calendario-elecciones-mayo-2027-23m'] = 'El calendario del 23-M'
+PIEZAS += [dict(
+    slug='mas-concejales-madrid-ayuntamientos-23m', fecha='2026-12-11',
+    titulo='435 ayuntamientos elegirán otro número de concejales el 23-M', serie='29n', figura=1,
+    descripcion='238 tendrán más y 197 menos, porque su población ha cruzado un tramo de la ley desde 2022. Madrid pasa de 57 a 59, y Barcelona, de 41 a 43.',
+    compara='El número de concejales de cada municipio con el padrón de 2022 (municipales de 2023) y con el de 2026 (municipales de 2027).',
+    limites='Es la escala de la ley con las cifras oficiales; el número de cada municipio lo recoge el decreto de convocatoria. No se aplica a los municipios en concejo abierto.',
+    calculo='Escala del art. 179.1 de la Ley Electoral con las cifras oficiales de población a 1-1-2022 y a 1-1-2026. Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).',
+    fuentes=[('https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458', 'BOE, Real Decreto 1089/2026: cifras oficiales de población a 1 de enero de 2026'), ('https://www.ine.es/jaxiT3/Tabla.htm?t=2881', 'INE, población por municipios (padrón municipal), tablas por provincia'), ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['mas-concejales-madrid-ayuntamientos-23m'] = 'Concejales'
+PIEZAS += [dict(
+    slug='mayorias-absolutas-ayuntamientos-23m', fecha='2026-12-11',
+    titulo='Tres de cada cuatro ayuntamientos tienen una lista con mayoría absoluta', serie='29n', figura=0,
+    descripcion='Fue el resultado de las municipales de 2023 en el 74,0 % de los municipios de más de 250 habitantes. En los de más de 20.000, solo en el 35,5 %: en las ciudades, el alcalde suele depender de un pacto.',
+    compara='Los ayuntamientos donde una lista sacó más de la mitad de los concejales en las municipales de 2023.',
+    limites='Reparto calculado por nosotros con los votos por mesa de Interior, no la proclamación oficial: en 28 municipios el último concejal fue a sorteo y puede no coincidir. No recoge mociones de censura ni cambios de grupo posteriores. Los municipios de 250 habitantes o menos (listas abiertas) no entran.',
+    calculo="Concejales por municipio con la escala del art. 179 y el padrón a 1-1-2022; ley D'Hondt entre las listas con al menos el 5 % de los votos válidos (candidaturas y blancos), arts. 163 y 180. Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).",
+    fuentes=[INTERIOR, ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['mayorias-absolutas-ayuntamientos-23m'] = 'Mayorías absolutas'
 PORTADA_DELANTE = {'mesa-congreso-pp-vox-cuentas-23d': '2026-12-11', 'sucesion-psoe-calendario-23m': '2026-12-10', 'capitales-pp-vox-ranking-29n': '2026-12-04', 'bipartidismo-pp-psoe-provincias-29n': '2026-12-04', 'vox-sube-ciudades-grandes-29n': '2026-12-04', 'psoe-capitales-ranking-29n': '2026-12-04', 'vox-empleo-secciones-29n': '2026-12-03', 'rarezas-elecciones-generales-29n': '2026-12-03', 'izquierda-psoe-serie-historica-29n': '2026-12-03', 'desgaste-gobernar-pp-psoe-29n': '2026-12-03', 'vox-vuelve-2019-comunidades-29n': '2026-12-03', 'ceuta-melilla-participacion-mesa-a-mesa-29n': '2026-12-02', 'vox-gobierna-ayuntamientos-29n': '2026-12-02', 'abstencion-psoe-investidura-feijoo-29n': '2026-12-02', 'sanchez-116-diputados-psoe-29n': '2026-12-02', 'voto-exterior-escanos-viernes-29n': '2026-12-02', 'derecha-techo-12-millones-pp-vox-29n': '2026-12-02', 'izquierda-europa-consejo-europeo-29n': '2026-12-01', 'vox-renta-estudios-29n': '2026-12-01', 'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
    # slug: último día en que va la primera del carrusel, delante de las externas
 

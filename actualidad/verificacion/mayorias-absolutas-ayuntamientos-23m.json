@@ -1,0 +1,119 @@
+{
+  "pieza": "mayorias-absolutas-ayuntamientos-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "municipales de 2023 en el 74,0 % de los municipios",
+      "cifra": "74,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['PCT_MA'])"
+    },
+    {
+      "texto": "más de 20.000, solo en el 35,5 %: en las ciudades,",
+      "cifra": "35,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['PCT20A'])"
+    },
+    {
+      "texto": "mitad de los concejales en 3.903 de los 5.272 municipios",
+      "cifra": "3.903",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['N_MA_ABS'])"
+    },
+    {
+      "texto": "concejales en 3.903 de los 5.272 municipios de más de",
+      "cifra": "5.272",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['N_MA'])"
+    },
+    {
+      "texto": "más de 250 habitantes, el 74,0 %. Allí el alcalde no",
+      "cifra": "74,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['PCT_MA'])"
+    },
+    {
+      "texto": "hubo mayoría absoluta en el 90,4 %. En los de más de",
+      "cifra": "90,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['TA0'])"
+    },
+    {
+      "texto": "los de más de 20.000, en el 35,5 %.",
+      "cifra": "35,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['PCT20A'])"
+    },
+    {
+      "texto": "El PP sumó 1.473 mayorías absolutas y",
+      "cifra": "1.473",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['FA_PP'])"
+    },
+    {
+      "texto": "mayorías absolutas y el PSOE, 1.263. Entre las capitales",
+      "cifra": "1.263",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['FA_PSOE'])"
+    },
+    {
+      "texto": "lista con mayoría absoluta en 15: Almería, Badajoz, Cádiz,",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['CAP_ABS'])"
+    },
+    {
+      "texto": "por mesa de Interior; en 28 municipios el último",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['N_EMP_R'])"
+    },
+    {
+      "texto": "Tres de cada cuatro ayuntamientos",
+      "condicion": "0.72 < json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['PCT_MA'] / 100 < 0.78"
+    },
+    {
+      "texto": "Tres de cada cuatro ayuntamientos tienen",
+      "condicion": "0.72 < json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['PCT_MA'] / 100 < 0.78"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "los municipios de más de 250 habitantes. En los de",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "habitantes. En los de más de 20.000, solo en el 35,5 %:",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "5.272 municipios de más de 250 habitantes, el 74,0",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "D'Hondt con la barrera del 5 %, como manda la Ley",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "manda la Ley Electoral (arts. 163 y 180).",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "Ley Electoral (arts. 163 y 180).",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "tamaño. En los municipios de 251 a 1.000 habitantes,",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "En los municipios de 251 a 1.000 habitantes, que eligen",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "1.000 habitantes, que eligen siete concejales, hubo mayoría",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "90,4 %. En los de más de 20.000, en el 35,5 %.",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "oficial. En los municipios de 250 habitantes o menos se",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    }
+  ],
+  "permitir_espana": []
+}

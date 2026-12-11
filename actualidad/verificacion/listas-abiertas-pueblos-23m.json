@@ -1,0 +1,175 @@
+{
+  "pieza": "listas-abiertas-pueblos-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "2.866 municipios votarán con",
+      "cifra": "2.866",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['N_AB'])"
+    },
+    {
+      "texto": "Son el 35,2 % de los ayuntamientos",
+      "cifra": "35,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['PCT_AB_MUN'])"
+    },
+    {
+      "texto": "ayuntamientos de España, pero solo el 0,64 % de la población. En",
+      "cifra": "0,64",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['PCT_AB_POB'])"
+    },
+    {
+      "texto": "el 2 de diciembre (BOE), 2.866 de los 8.132 municipios",
+      "cifra": "2.866",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['N_AB'])"
+    },
+    {
+      "texto": "diciembre (BOE), 2.866 de los 8.132 municipios de España",
+      "cifra": "8.132",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['N_MUN26'])"
+    },
+    {
+      "texto": "habitantes o menos. Juntos suman 315.769 habitantes, el 0,64",
+      "cifra": "315.769",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['POB_AB'])"
+    },
+    {
+      "texto": "suman 315.769 habitantes, el 0,64 % de la población. En",
+      "cifra": "0,64",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['PCT_AB_POB'])"
+    },
+    {
+      "texto": "De ellos, 1.423 tienen 100 habitantes",
+      "cifra": "1.423",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['N_100'])"
+    },
+    {
+      "texto": "provincias con más son Burgos (267), Salamanca (243) y",
+      "cifra": "267",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['P1'])"
+    },
+    {
+      "texto": "Burgos (267), Salamanca (243) y Guadalajara (227).",
+      "cifra": "243",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['P2'])"
+    },
+    {
+      "texto": "Salamanca (243) y Guadalajara (227). Respecto a las municipales",
+      "cifra": "227",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['P3'])"
+    },
+    {
+      "texto": "hicieron con el padrón de 2022, 62 municipios bajan de",
+      "cifra": "62",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['ENTRAN'])"
+    },
+    {
+      "texto": "bajan de los 250 habitantes y 41 los superan: en 2023",
+      "cifra": "41",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['SALEN'])"
+    },
+    {
+      "texto": "los superan: en 2023 eran 2.845.",
+      "cifra": "2.845",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['N_AB22'])"
+    },
+    {
+      "texto": "Los 2.866 municipios de listas",
+      "cifra": "2.866",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['listas_abiertas']['N_AB'])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "votarán con listas abiertas el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "municipios de España tienen 250 habitantes o menos.",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "La Ley Electoral (art. 184) prevé otro sistema",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "candidatura lleva como máximo tres nombres donde hay hasta",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "tres nombres donde hay hasta 100 vecinos y cinco donde",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "donde hay hasta 100 vecinos y cinco donde hay de 101 a 250.",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "vecinos y cinco donde hay de 101 a 250. Cada elector",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "cinco donde hay de 101 a 250. Cada elector puede",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "candidatos en los primeros y a cuatro en los segundos, de",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "uno, hasta completar los tres o cinco concejales que",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "hasta completar los tres o cinco concejales que corresponden",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "concejales que corresponden (art. 179). El alcalde lo eligen",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "De ellos, 1.423 tienen 100 habitantes o menos.",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "62 municipios bajan de los 250 habitantes y 41 los",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "directamente al alcalde (art. 179.2). Las estadísticas",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "listas abiertasMunicipios con 250 habitantes o menos en",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "2026. Más oscuros, los de 100 o menos, que eligen",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "de 100 o menos, que eligen tres concejales; más claros,",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "concejales; más claros, los de 101 a 250, que eligen cinco.",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "más claros, los de 101 a 250, que eligen cinco. Pasa",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "de 101 a 250, que eligen cinco. Pasa el dedo o el ratón",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "estánProvincias con más municipios de 250 habitantes o menos",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    }
+  ],
+  "permitir_espana": []
+}

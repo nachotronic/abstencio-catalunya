@@ -1,0 +1,101 @@
+{
+  "pieza": "participacion-municipales-pueblos-ciudades-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "En las ciudades se vota 8,4 puntos menos al alcalde",
+      "cifra": "8,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['DIF20'])"
+    },
+    {
+      "texto": "habitantes, en mayo de 2023 votó el 61,5 % del censo para elegir",
+      "cifra": "61,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PM20'])"
+    },
+    {
+      "texto": "alcalde; dos meses después, el 69,8 % para elegir Gobierno.",
+      "cifra": "69,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PG20'])"
+    },
+    {
+      "texto": "casi el mismo censo. En los 415 municipios de más de",
+      "cifra": "415",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['N20'])"
+    },
+    {
+      "texto": "la participación fue del 61,5 % en las municipales",
+      "cifra": "61,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PM20'])"
+    },
+    {
+      "texto": "en las municipales y del 69,8 % en las generales:",
+      "cifra": "69,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PG20'])"
+    },
+    {
+      "texto": "69,8 % en las generales: 8,4 puntos menos para elegir",
+      "cifra": "8,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['DIF20'])"
+    },
+    {
+      "texto": "1.000 habitantes votó el 78,8 % en las municipales",
+      "cifra": "78,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PMP'])"
+    },
+    {
+      "texto": "% en las municipales y el 76,0 % en las generales.",
+      "cifra": "76,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PGP'])"
+    },
+    {
+      "texto": "las generales. En total, en 4.443 de los 8.084 municipios",
+      "cifra": "4.443",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['N_MAS'])"
+    },
+    {
+      "texto": "En total, en 4.443 de los 8.084 municipios votó más",
+      "cifra": "8.084",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['N_P'])"
+    },
+    {
+      "texto": "de las municipales es un 1,5 % mayor que el oficial,",
+      "cifra": "1,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['SOBRE'])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "inscribieron para votar (414.581 en 2023, según el INE),",
+      "fuente": "https://www.ine.es/prensa/elec_mayo_2023.pdf"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "los municipios de más de 20.000 habitantes, en mayo",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "En los pueblos de menos de 1.000 habitantes pasa lo contrario:",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "415 municipios de más de 20.000 habitantes, donde vive",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "los municipios de menos de 1.000 habitantes votó el 78,8",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "diferencia se abre a partir de los 5.000 habitantes. Entre las",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "Entre las ciudades de más de 100.000 habitantes, las que",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    }
+  ],
+  "permitir_espana": []
+}

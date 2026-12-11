@@ -1,0 +1,164 @@
+{
+ "variables": {
+  "participacion": {
+   "DIF20": 8.362059130568014,
+   "PM20": 61.463820165932134,
+   "PG20": 69.82587929650015,
+   "N20": 415,
+   "PMP": 78.82142982606693,
+   "PGP": 76.00090628555854,
+   "N_MAS": 4443,
+   "N_P": 8084,
+   "PM_ES": 63.95351020643855,
+   "PG_ES": 70.47629878346197,
+   "SOBRE": 1.4741778509489878
+  },
+  "una_lista": {
+   "UNA_1000": 278,
+   "N_TOT": 343,
+   "N_UNA": 299,
+   "N_SIN": 44,
+   "SIN_NAV": 38,
+   "UNA_250": 115,
+   "PCT_MUN": 4.218423318165048,
+   "UNA_OTRO": 153,
+   "UNA_PP": 49,
+   "UNA_JUNTS": 26,
+   "UNA_PSOE": 23,
+   "UNA_BILDU": 22,
+   "UNA_ERC": 16,
+   "UNA_IZQ": 9,
+   "UNA_PNV": 1
+  },
+  "psoe_pp": {
+   "N_A_PP": 717,
+   "N_A_PS": 307,
+   "N_PS_M": 1668,
+   "N_PS_KEEP": 922,
+   "N_C3": 5088,
+   "N_LOC": 708
+  },
+  "listas_abiertas": {
+   "P1": 267,
+   "P2": 243,
+   "P3": 227,
+   "N_AB": 2866,
+   "N_AB22": 2845,
+   "N_MUN26": 8132,
+   "POB_AB": 315769,
+   "PCT_AB_MUN": 35.243482538121,
+   "PCT_AB_POB": 0.6370012411446774,
+   "N_100": 1423,
+   "ENTRAN": 62,
+   "SALEN": 41
+  },
+  "comunidades": {
+   "N_PP12": 9,
+   "pp_asturias": 33.866365318830205,
+   "pp_baleares": 34.549656061908856,
+   "pp_canarias": 28.89146458073799,
+   "pp_cantabria": 43.37426100371413,
+   "pp_castilla-la-mancha": 39.38019006564123,
+   "pp_comunidad-valenciana": 34.23057299363117,
+   "pp_madrid": 40.04673577908722,
+   "pp_murcia": 40.39044991452678,
+   "pp_navarra": 29.92973304617218,
+   "pp_la-rioja": 39.196729720067765,
+   "pp_ceuta": 44.65328986236625,
+   "pp_melilla": 38.29680776543581,
+   "psoe_asturias": 32.94346201437944,
+   "psoe_baleares": 27.436116186586414,
+   "psoe_canarias": 29.44179377215161,
+   "psoe_cantabria": 34.681709874945184,
+   "psoe_castilla-la-mancha": 32.408739100617225,
+   "psoe_comunidad-valenciana": 27.217256106937104,
+   "psoe_madrid": 25.19460780341356,
+   "psoe_murcia": 26.307877743507014,
+   "psoe_navarra": 31.69158286223587,
+   "psoe_la-rioja": 36.82173554875111,
+   "psoe_ceuta": 37.68188879893219,
+   "psoe_melilla": 50.010007004903436
+  },
+  "madrid": {
+   "E23": 135,
+   "MAS": 8,
+   "E27": 143,
+   "MAD2026": 7168732,
+   "MAD2022": 6750336,
+   "CRECE": 418396,
+   "MAY23": 68,
+   "MAY27": 72
+  },
+  "calendario": {
+   "DIAS7": 74
+  },
+  "concejales": {
+   "MAY_MAD22": 29,
+   "MAY_MAD26": 30,
+   "N_CAMB": 435,
+   "N_SUB": 238,
+   "N_BAJ": 197,
+   "SALDO": 178,
+   "N_NUEVOS": 1
+  },
+  "mayorias": {
+   "TA0": 90.36201222378938,
+   "N_MA": 5272,
+   "N_MA_ABS": 3903,
+   "PCT_MA": 74.03262518968134,
+   "PCT20A": 35.4916067146283,
+   "N_EMP_R": 28,
+   "CAP_ABS": 15,
+   "FA_PP": 1473,
+   "FA_PSOE": 1263,
+   "FA_OTRO": 574,
+   "FA_IZQ": 152,
+   "FA_JUNTS": 141,
+   "FA_BILDU": 112,
+   "FA_ERC": 76,
+   "FA_PNV": 52,
+   "FA_CS": 32,
+   "FA_BNG": 18,
+   "FA_CC": 8,
+   "FA_VOX": 2
+  }
+ },
+ "titulos": {
+  "participacion-municipales-pueblos-ciudades-23m": [
+   "En las ciudades se vota 8,4 puntos menos al alcalde que al Gobierno",
+   "En los municipios de más de 20.000 habitantes, en mayo de 2023 votó el 61,5 % del censo para elegir alcalde; dos meses después, el 69,8 % para elegir Gobierno. En los pueblos de menos de 1.000 habitantes pasa lo contrario: se vota más al alcalde."
+  ],
+  "municipios-una-sola-lista-23m": [
+   "En 343 municipios no hubo entre quién elegir en las municipales de 2023",
+   "En 299 solo se presentó una lista, y en 44 no se presentó nadie: allí se votó en noviembre. Son pueblos pequeños: juntos suman menos del 0,3 % de la población."
+  ],
+  "municipios-psoe-municipales-pp-29n-23m": [
+   "El PP ganó el 29N en 717 municipios donde el PSOE fue el más votado en las municipales",
+   "Al revés solo pasó en 307. Entre ellos están Las Palmas de Gran Canaria, Valladolid, Elche y Alcalá de Henares. El voto al alcalde va por su lado, pero el mapa da la medida de lo que el PSOE se juega en mayo."
+  ],
+  "listas-abiertas-pueblos-23m": [
+   "2.866 municipios votarán con listas abiertas el 23-M",
+   "Son el 35,2 % de los ayuntamientos de España, pero solo el 0,64 % de la población. En ellos no se vota a una lista cerrada: cada elector marca a los candidatos que quiere, sean del partido que sean."
+  ],
+  "comunidades-quien-gano-29n-23m": [
+   "El PP ganó el 29N en 9 de las 12 comunidades y ciudades que votan el 23-M",
+   "El PSOE solo fue el más votado en Canarias, Navarra y Melilla. En Asturias y Castilla-La Mancha, que gobiernan Adrián Barbón y Emiliano García-Page, ganó el PP."
+  ],
+  "asamblea-madrid-143-diputados-23m": [
+   "La Asamblea de Madrid pasará de 135 a 143 diputados el 23-M",
+   "La Comunidad de Madrid tiene 7.168.732 habitantes según el padrón oficial de 2026, 418.396 más que en el de 2022, con el que se votó en 2023. El Estatuto da un diputado por cada 50.000. La mayoría absoluta sube de 68 a 72 escaños."
+  ],
+  "calendario-elecciones-mayo-2027-23m": [
+   "Del 30 de marzo al 12 de junio: los 74 días de las elecciones del 23-M",
+   "La fecha la pone la ley, no un Gobierno: el cuarto domingo de mayo. Las listas se presentan del 14 al 19 de abril, la campaña va del 7 al 21 de mayo y los alcaldes se eligen el 12 de junio."
+  ],
+  "mas-concejales-madrid-ayuntamientos-23m": [
+   "435 ayuntamientos elegirán otro número de concejales el 23-M",
+   "238 tendrán más y 197 menos, porque su población ha cruzado un tramo de la ley desde 2022. Madrid pasa de 57 a 59, y Barcelona, de 41 a 43."
+  ],
+  "mayorias-absolutas-ayuntamientos-23m": [
+   "Tres de cada cuatro ayuntamientos tienen una lista con mayoría absoluta",
+   "Fue el resultado de las municipales de 2023 en el 74,0 % de los municipios de más de 250 habitantes. En los de más de 20.000, solo en el 35,5 %: en las ciudades, el alcalde suele depender de un pacto."
+  ]
+ }
+}

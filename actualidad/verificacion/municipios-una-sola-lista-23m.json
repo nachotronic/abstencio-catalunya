@@ -1,0 +1,151 @@
+{
+  "pieza": "municipios-una-sola-lista-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "En 343 municipios no hubo entre",
+      "cifra": "343",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['N_TOT'])"
+    },
+    {
+      "texto": "En 299 solo se presentó una",
+      "cifra": "299",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['N_UNA'])"
+    },
+    {
+      "texto": "se presentó una lista, y en 44 no se presentó",
+      "cifra": "44",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['N_SIN'])"
+    },
+    {
+      "texto": "del 28 de mayo de 2023 hubo 343 municipios, el 4,2 %",
+      "cifra": "343",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['N_TOT'])"
+    },
+    {
+      "texto": "2023 hubo 343 municipios, el 4,2 % de los de España,",
+      "cifra": "4,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['PCT_MUN'])"
+    },
+    {
+      "texto": "escoger entre candidaturas. En 299 solo se presentó una",
+      "cifra": "299",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['N_UNA'])"
+    },
+    {
+      "texto": "se presentó una lista. En 44 no se presentó ninguna:",
+      "cifra": "44",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['N_SIN'])"
+    },
+    {
+      "texto": "44 no se presentó ninguna: 38 de ellos en Navarra,",
+      "cifra": "38",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['SIN_NAV'])"
+    },
+    {
+      "texto": "mitad de esas listas únicas, 153, eran agrupaciones de",
+      "cifra": "153",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_OTRO'])"
+    },
+    {
+      "texto": "fue el que más presentó: 49. Le siguen Junts (26),",
+      "cifra": "49",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_PP'])"
+    },
+    {
+      "texto": "presentó: 49. Le siguen Junts (26), el PSOE (23) y EH",
+      "cifra": "26",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_JUNTS'])"
+    },
+    {
+      "texto": "siguen Junts (26), el PSOE (23) y EH Bildu (22).",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_PSOE'])"
+    },
+    {
+      "texto": "el PSOE (23) y EH Bildu (22).",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_BILDU'])"
+    },
+    {
+      "texto": "Son pueblos pequeños: 278 de los 299 con una sola",
+      "cifra": "278",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_1000'])"
+    },
+    {
+      "texto": "pueblos pequeños: 278 de los 299 con una sola lista tenían",
+      "cifra": "299",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['N_UNA'])"
+    },
+    {
+      "texto": "menos de 1.000 habitantes, y 115, 250 o menos. Los mayores",
+      "cifra": "115",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_250'])"
+    },
+    {
+      "texto": "seis meses. Las listas del 23-M se presentan del 14",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_PSOE'])"
+    },
+    {
+      "texto": "quién era la única lista en 299 municipiosMunicipios",
+      "cifra": "299",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['N_UNA'])"
+    },
+    {
+      "texto": "Los 343 municipios sin elección",
+      "cifra": "343",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['N_TOT'])"
+    },
+    {
+      "texto": "pequeños: juntos suman menos del 0,3 % de la población.",
+      "condicion": "sum(float(r['pob22'] or 0) for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if r['listas'] in ('0','1')) / sum(float(r['pob22'] or 0) for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv')) < 0.003"
+    },
+    {
+      "texto": "Los mayores fueron Agoitz (2.892 habitantes), Sant Pere",
+      "cifra": "2.892",
+      "calculo": "[r['pob22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Agoitz'][0]"
+    },
+    {
+      "texto": "habitantes), Sant Pere de Torelló (2.514 habitantes) y Avinyonet",
+      "cifra": "2.514",
+      "calculo": "[r['pob22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Sant Pere de Torelló'][0]"
+    },
+    {
+      "texto": "Avinyonet de Puigventós (1.676 habitantes).",
+      "cifra": "1.676",
+      "calculo": "[r['pob22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Avinyonet de Puigventós'][0]"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "cuatro en Burgos, uno en Segovia y otro en Teruel",
+      "fuente": "https://www.boe.es/boe/dias/2023/10/03/pdfs/BOE-A-2023-20501.pdf"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "sola lista tenían menos de 1.000 habitantes, y 115, 250",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "1.000 habitantes, y 115, 250 o menos. Los mayores",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "los concejales si supera el 5 % de los votos válidos",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "válidos (Ley Electoral, art. 180), y los electores pueden",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "convocar elecciones parciales en seis meses. Las listas del",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    }
+  ],
+  "permitir_espana": []
+}

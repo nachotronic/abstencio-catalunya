@@ -1,0 +1,75 @@
+{
+  "pieza": "municipios-psoe-municipales-pp-29n-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "El PP ganó el 29N en 717 municipios donde el",
+      "cifra": "717",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PP'])"
+    },
+    {
+      "texto": "Al revés solo pasó en 307. Entre ellos están Las",
+      "cifra": "307",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PS'])"
+    },
+    {
+      "texto": "federaciones) fue la más votada en 1.668 de los 5.088 municipios",
+      "cifra": "1.668",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_PS_M'])"
+    },
+    {
+      "texto": "más votada en 1.668 de los 5.088 municipios de más de",
+      "cifra": "5.088",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_C3'])"
+    },
+    {
+      "texto": "lista. El 29N, el PP ganó en 717 de ellos. El cambio",
+      "cifra": "717",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PP'])"
+    },
+    {
+      "texto": "PSOE ganó el 29N, se dio en 307.",
+      "cifra": "307",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PS'])"
+    },
+    {
+      "texto": "como el más votado el 29N en 922 de sus 1.668 municipios.",
+      "cifra": "922",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_PS_KEEP'])"
+    },
+    {
+      "texto": "votado el 29N en 922 de sus 1.668 municipios.",
+      "cifra": "1.668",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_PS_M'])"
+    },
+    {
+      "texto": "presenta a las generales (708 de los 5.088), así que",
+      "cifra": "708",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_LOC'])"
+    },
+    {
+      "texto": "las generales (708 de los 5.088), así que no entran",
+      "cifra": "5.088",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_C3'])"
+    },
+    {
+      "texto": "Los 1.024 municipios que cambian",
+      "cifra": "1.024",
+      "calculo": "json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PP'] + json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PS']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "5.088 municipios de más de 250 habitantes que tuvieron",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "PSOE y el calendario del 23-M, en esta pieza; los",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    }
+  ],
+  "permitir_espana": []
+}
