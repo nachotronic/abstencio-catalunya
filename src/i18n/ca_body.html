@@ -3,7 +3,7 @@
   <div class="topbar"><nav class="site" aria-label="Seccions del lloc"><a href="ca.html" aria-current="page">Catalunya</a><a href="girona-ca.html">Girona</a><a href="./">Mapa de resultats</a><a href="atlas/">Atles</a><a href="mapa.html">Mapa 2D</a></nav><nav class="lang" aria-label="Idioma"><a href="abstencion.html" hreflang="es" lang="es">ES</a><a href="ca.html" hreflang="ca" lang="ca" aria-current="page">CA</a></nav></div>
   <div class="kicker">Catalunya · eleccions generals 2015–2023 · 5.115 seccions censals</div>
   <h1>Qui no vota a Catalunya?</h1>
-  <p class="byline">Per <a href="sobre-mi-ca.html" rel="author">Nacho G. del Álamo</a> · <time datetime="2026-10-05">5 d'octubre de 2026</time></p>
+  <p class="byline">Per <a href="sobre-mi-ca.html" rel="author">Nacho G. del Álamo</a> · <time datetime="2026-10-05">5 d'octubre de 2026</time> · Actualitzat l'<time datetime="2026-12-11T13:45+01:00">11 de desembre de 2026, a les 13.45</time></p>
   <p class="lede">El 23 de juliol de 2023, de cada 100 adults que vivien a Catalunya, <span class="c-vote num" id="l-vote">54</span> van votar. Uns altres <span class="c-no num" id="l-no">17</span> no podien fer-ho perquè no tenen la nacionalitat espanyola. I <span class="c-abst num" id="l-abst">29</span> podien votar i no ho van fer. Les dades de participació només compten l'últim grup. Aquest mapa separa els tres, secció a secció, i els creua amb la renda, l'edat, els estudis i la població estrangera.</p>
   <div class="hundred" id="hundred" aria-label="100 adults residents a Catalunya"></div>
   <div class="legend3"><span><b style="background:var(--vote)"></b>va votar</span><span><b style="background:var(--noright)"></b>sense dret a vot</span><span><b style="background:var(--abst)"></b>podia votar i no va votar</span></div>
@@ -72,8 +72,8 @@
       <blockquote class="q"><div class="qt">«En totes les eleccions hi ha una enorme abstenció diferencial entre barris i municipis rics i barris i municipis pobres»</div><cite><b>Ricard Gomà</b>, politòleg (UAB). A <a href="https://www.elcritic.cat/entrevistes/ismael-blanco-ricard-goma-i-oriol-nel-lo-els-perques-duna-catalunya-desigual-168976" target="_blank" rel="noopener">Crític</a>, juny de 2023</cite></blockquote>
     </div></div>
     <div class="step" data-step="edu"><div class="card">
-      <div class="kicker">El que pesa més: els estudis</div>
-      <p>Amb el color canviat a adults sense estudis superiors, el mapa encaixa encara millor. Quan es posen totes les variables alhora en un model, l'educació és la que explica més la participació, seguida de l'atur. La renda deixa de sumar quan es tenen en compte aquestes dues.</p>
+      <div class="kicker">Renda, estudis i atur</div>
+      <p>Amb el color canviat a adults sense estudis superiors, el mapa s'assembla molt al de l'abstenció. Amb totes les variables alhora en un model, l'educació és la que explica més la participació, seguida de l'atur, i la renda deixa de sumar. Però la renda i els estudis van tan junts (una correlació de 0,85) que això depèn de quines variables hi entrin: amb la renda, els estudis i l'atur, la renda continua sumant. El que pesa en totes les versions és l'atur.</p>
     </div></div>
     <div class="step" data-step="drop"><div class="card">
       <div class="kicker">2023: l'altra abstenció</div>
@@ -169,7 +169,9 @@
   <h2>El que pesa quan es mira tot alhora</h2>
   <p>Aquestes variables van juntes: les seccions pobres també tenen menys universitaris, més atur i més estrangers. Un model que les considera alhora (regressió ponderada pel cens, 5.041 seccions) explica <span class="num" id="r2">72%</span> de les diferències de participació entre seccions. Cada barra indica quants punts canvia la participació quan la variable puja una desviació típica i les altres es mantenen fixes.</p>
   <div id="coef"></div>
-  <p class="callout">El que pesa més és l'educació, a molta distància de tota la resta, seguida de l'atur. La renda, que per si sola és el que s'assembla més al mapa de l'abstenció, deixa d'afegir informació quan es tenen en compte els estudis i la feina. El model descriu associacions entre seccions, no causes.</p>
+  <p class="callout">Amb totes les variables alhora, el que pesa més és l'educació, a molta distància de tota la resta, seguida de l'atur, i la renda no hi afegeix res. Però aquest repartiment depèn de quines variables hi entrin, perquè la renda i els estudis van molt junts (0,85). Si el model només té aquestes dues, pesen semblant (2,4 punts la renda i 2,1 els estudis), i si s'hi afegeix l'atur, la renda continua sumant (1,1 davant de 0,8). El que es manté en totes les versions, també comparant només seccions de la mateixa província o del mateix municipi, és l'atur. El model descriu associacions entre seccions, no causes.</p>
+  <p>Sense model es veu el mateix. Entre seccions amb un nivell d'estudis semblant, les de més renda van votar entre 4 i 9 punts més que les de menys; entre seccions amb una renda semblant, les de més estudis van votar entre 2 i 5 punts més.</p>
+  <p class="nota"><b>Correcció (11 de desembre de 2026):</b> una versió anterior deia que la renda deixa d'afegir informació quan es tenen en compte els estudis i la feina. Amb aquestes tres variables, la renda continua sumant; només deixa de fer-ho en el model complet.</p>
   <p>És el que la ciència política fa dècades que descriu. En un article de 1995 que continua sent la referència, Henry Brady, Sidney Verba i Kay Lehman Schlozman van explicar la participació amb tres recursos: temps, diners i habilitats cíviques, és a dir, saber informar-se, expressar-se i organitzar-se. S'aprenen a casa i a l'escola i s'exerciten a la feina i a les associacions. Així resumien per què hi ha qui no participa:</p>
   <blockquote class="q"><div class="qt">«Perquè no poden, perquè no volen o perquè ningú no els ho ha demanat»</div><cite><b>Henry E. Brady, Sidney Verba i Kay L. Schlozman</b>, politòlegs (Berkeley, Harvard i Boston College). A <a href="https://www.jstor.org/stable/2082425" target="_blank" rel="noopener">«Beyond SES: A Resource Model of Political Participation»</a>, American Political Science Review, 1995 · traduït de l'anglès</cite></blockquote>
   <p>Estudis i feina són justament el que pesa més en aquest mapa. Informar-se, entendre què es vota i sentir que l'opinió pròpia compta exigeix temps i una certa seguretat. Sense això, és més fàcil pensar que la política és cosa d'altres.</p>
@@ -224,7 +226,7 @@
   <h3>Voten menys els barris pobres?</h3>
   <p>Sí: el 10% de seccions més riques va votar 18 punts més que el 10% més pobre al Congrés del 2023, 19 punts més a les municipals del 2023 i 24 més al Parlament del 2024.</p>
   <h3>Què explica més l'abstenció: la renda, la immigració o els estudis?</h3>
-  <p>Els estudis, seguits de l'atur: un model amb totes les variables explica el 72% de les diferències entre seccions, i amb aquestes dues a dins la renda deixa de sumar.</p>
+  <p>Amb totes les variables alhora, els estudis, seguits de l'atur: el model explica el 72% de les diferències entre seccions i la renda deixa de sumar. Però la renda i els estudis van tan junts que aquestes dades no els separen bé: només amb la renda, els estudis i l'atur, la renda continua sumant. L'atur pesa en totes les versions.</p>
   <h3>En quines eleccions es vota menys a Catalunya?</h3>
   <p>A les municipals (56% el 2023) i al Parlament (58% el 2024), davant del 65% del Congrés del 2023; només els 589 municipis de menys de 2.000 habitants voten més a l'ajuntament (69% davant del 67%).</p>
   <h3>Per què va baixar la participació a les generals del 2023?</h3>
@@ -250,7 +252,8 @@
   </ul>
   <h2 id="sobre-la-peca">Sobre aquesta peça</h2>
   <ul class="method">
-    <li><b>Publicada:</b> 5 d'octubre de 2026. <b>Actualitzada:</b> 8 d'octubre de 2026, amb les correccions que s'indiquen a sota.</li>
+    <li><b>Publicada:</b> 5 d'octubre de 2026. <b>Actualitzada:</b> 8 d'octubre i 11 de desembre de 2026, amb les correccions que s'indiquen a sota.</li>
+    <li><b>Correccions (11 de desembre de 2026):</b> la peça deia que la renda deixa de sumar quan es tenen en compte els estudis i l'atur. No és així: amb aquestes tres variables, la renda continua pesant (1,1 punts davant de 0,8 dels estudis). Només deixa de sumar en el model complet, amb les vuit variables. S'han corregit la targeta dels estudis, el comentari del model i la pregunta freqüent.</li>
     <li><b>Què es compara:</b> a cadascuna de les 5.115 seccions censals de 2023, quants adults residents van votar, quants no tenien dret a vot i quants podien votar i no ho van fer al Congrés del 23 de juliol de 2023, juntament amb la renda, l'edat i la nacionalitat (Atlas de Renda de l'INE, 2023) i els estudis, l'atur i l'habitatge (Cens 2021). L'evolució compara dotze eleccions, del 2015 al 2024, sobre aquestes mateixes seccions.</li>
     <li><b>Límits:</b> són dades agregades per secció, no per persona. Les relacions que es descriuen són associacions: el model estadístic diu què va junt, no què causa què. «Sense dret a vot» és una estimació (adults residents menys cens electoral), no un recompte d'estrangers. Les cites d'experts parlen de l'abstenció en general, no d'aquestes dades. Detall a la <a href="metodologia-ca.html">metodologia completa</a>.</li>
     <li><b>Autoria i revisió:</b> dades, text i gràfics de Nacho G. del Álamo, que també en revisa les dades i el text abans de publicar. Cada xifra del text es recalcula amb un script a partir de les dades publicades, i els totals es contrasten amb els resultats oficials de la Generalitat.</li>

@@ -3,7 +3,7 @@
   <div class="topbar"><nav class="site" aria-label="Secciones del sitio"><a href="abstencion.html" aria-current="page">Cataluña</a><a href="girona.html">Girona</a><a href="./">Mapa de resultados</a><a href="atlas/">Atlas</a><a href="mapa.html">Mapa 2D</a></nav><nav class="lang" aria-label="Idioma"><a href="abstencion.html" hreflang="es" lang="es" aria-current="page">ES</a><a href="ca.html" hreflang="ca" lang="ca">CA</a></nav></div>
   <div class="kicker">Cataluña · elecciones generales 2015–2023 · 5.115 secciones censales</div>
   <h1>¿Quién no vota en Cataluña?</h1>
-  <p class="byline">Por <a href="sobre-mi.html" rel="author">Nacho G. del Álamo</a> · <time datetime="2026-10-05">5 de octubre de 2026</time></p>
+  <p class="byline">Por <a href="sobre-mi.html" rel="author">Nacho G. del Álamo</a> · <time datetime="2026-10-05">5 de octubre de 2026</time> · Actualizado el <time datetime="2026-12-11T13:45+01:00">11 de diciembre de 2026, a las 13.45</time></p>
   <p class="lede">El 23 de julio de 2023, de cada 100 adultos que vivían en Cataluña, <span class="c-vote num" id="l-vote">54</span> votaron. Otros <span class="c-no num" id="l-no">17</span> no podían hacerlo porque no tienen la nacionalidad española. Y <span class="c-abst num" id="l-abst">29</span> podían votar y no lo hicieron. Las cifras de participación solo cuentan el último grupo. Este mapa separa los tres, sección a sección, y los cruza con la renta, la edad, los estudios y la población extranjera.</p>
   <div class="hundred" id="hundred" aria-label="100 adultos residentes en Cataluña"></div>
   <div class="legend3"><span><b style="background:var(--vote)"></b>votó</span><span><b style="background:var(--noright)"></b>sin derecho a voto</span><span><b style="background:var(--abst)"></b>pudo votar y no votó</span></div>
@@ -72,8 +72,8 @@
       <blockquote class="q"><div class="qt">«En todas las elecciones hay una enorme abstención diferencial entre barrios y municipios ricos y barrios y municipios pobres»</div><cite><b>Ricard Gomà</b>, politólogo (UAB). En <a href="https://www.elcritic.cat/entrevistes/ismael-blanco-ricard-goma-i-oriol-nel-lo-els-perques-duna-catalunya-desigual-168976" target="_blank" rel="noopener">Crític</a>, junio de 2023 · traducido del catalán</cite></blockquote>
     </div></div>
     <div class="step" data-step="edu"><div class="card">
-      <div class="kicker">Lo que más pesa: los estudios</div>
-      <p>Con el color cambiado a adultos sin estudios superiores, el mapa encaja todavía mejor. Al poner todas las variables a la vez en un modelo, la educación es la que más explica la participación, seguida del paro. La renta deja de sumar cuando se tienen en cuenta esas dos.</p>
+      <div class="kicker">Renta, estudios y paro</div>
+      <p>Con el color cambiado a adultos sin estudios superiores, el mapa se parece mucho al de la abstención. Con todas las variables a la vez en un modelo, la educación es la que más explica la participación, seguida del paro, y la renta deja de sumar. Pero la renta y los estudios van tan juntos (una correlación de 0,85) que eso depende de qué variables entren: con la renta, los estudios y el paro, la renta sigue sumando. Lo que pesa en todas las versiones es el paro.</p>
     </div></div>
     <div class="step" data-step="drop"><div class="card">
       <div class="kicker">2023: la otra abstención</div>
@@ -169,7 +169,9 @@
   <h2>Lo que pesa cuando se mira todo a la vez</h2>
   <p>Estas variables van juntas: las secciones pobres también tienen menos universitarios, más paro y más extranjeros. Un modelo que las considera a la vez (regresión ponderada por censo, 5.041 secciones) explica <span class="num" id="r2">72%</span> de las diferencias de participación entre secciones. Cada barra indica cuántos puntos cambia la participación cuando la variable sube una desviación típica y las demás se mantienen fijas.</p>
   <div id="coef"></div>
-  <p class="callout">Lo que más pesa es la educación, a mucha distancia de todo lo demás, seguida del paro. La renta, que por sí sola es lo que más se parece al mapa de la abstención, deja de añadir información cuando se tienen en cuenta los estudios y el empleo. El modelo describe asociaciones entre secciones, no causas.</p>
+  <p class="callout">Con todas las variables a la vez, lo que más pesa es la educación, a mucha distancia de todo lo demás, seguida del paro, y la renta no añade nada. Pero ese reparto depende de qué variables entren, porque la renta y los estudios van muy juntos (0,85). Si el modelo solo tiene esas dos, pesan parecido (2,4 puntos la renta y 2,1 los estudios), y si se añade el paro, la renta sigue sumando (1,1 frente a 0,8). Lo que se mantiene en todas las versiones, también comparando solo secciones de la misma provincia o del mismo municipio, es el paro. El modelo describe asociaciones entre secciones, no causas.</p>
+  <p>Sin modelo se ve lo mismo. Entre secciones con un nivel de estudios parecido, las de más renta votaron entre 4 y 9 puntos más que las de menos; entre secciones con una renta parecida, las de más estudios votaron entre 2 y 5 puntos más.</p>
+  <p class="nota"><b>Corrección (11 de diciembre de 2026):</b> una versión anterior decía que la renta deja de añadir información cuando se tienen en cuenta los estudios y el empleo. Con esas tres variables, la renta sigue sumando; solo deja de hacerlo en el modelo completo.</p>
   <p>Es lo que la ciencia política lleva décadas describiendo. En un artículo de 1995 que sigue siendo la referencia, Henry Brady, Sidney Verba y Kay Lehman Schlozman explicaron la participación con tres recursos: tiempo, dinero y habilidades cívicas, es decir, saber informarse, expresarse y organizarse. Se aprenden en casa y en la escuela y se ejercitan en el trabajo y en las asociaciones. Así resumían por qué hay quien no participa:</p>
   <blockquote class="q"><div class="qt">«Porque no pueden, porque no quieren o porque nadie se lo ha pedido»</div><cite><b>Henry E. Brady, Sidney Verba y Kay L. Schlozman</b>, politólogos (Berkeley, Harvard y Boston College). En <a href="https://www.jstor.org/stable/2082425" target="_blank" rel="noopener">«Beyond SES: A Resource Model of Political Participation»</a>, American Political Science Review, 1995 · traducido del inglés</cite></blockquote>
   <p>Estudios y empleo son justo lo que más pesa en este mapa. Informarse, entender qué se vota y sentir que la opinión propia cuenta exige tiempo y una cierta seguridad. Sin ellos, es más fácil pensar que la política es cosa de otros.</p>
@@ -224,7 +226,7 @@
   <h3>¿Votan menos los barrios pobres?</h3>
   <p>Sí: el 10% de secciones más ricas votó 18 puntos más que el 10% más pobre en el Congreso de 2023, 19 puntos más en las municipales de 2023 y 24 más en el Parlament de 2024.</p>
   <h3>¿Qué explica más la abstención: la renta, la inmigración o los estudios?</h3>
-  <p>Los estudios, seguidos del paro: un modelo con todas las variables explica el 72% de las diferencias entre secciones, y con esas dos dentro la renta deja de sumar.</p>
+  <p>Con todas las variables a la vez, los estudios, seguidos del paro: el modelo explica el 72% de las diferencias entre secciones y la renta deja de sumar. Pero la renta y los estudios van tan juntos que estos datos no los separan bien: con solo la renta, los estudios y el paro, la renta sigue sumando. El paro pesa en todas las versiones.</p>
   <h3>¿En qué elecciones se vota menos en Cataluña?</h3>
   <p>En las municipales (56% en 2023) y en el Parlament (58% en 2024), frente al 65% del Congreso de 2023; solo los 589 municipios de menos de 2.000 habitantes votan más al ayuntamiento (69% frente a 67%).</p>
   <h3>¿Por qué bajó la participación en las generales de 2023?</h3>
@@ -250,7 +252,8 @@
   </ul>
   <h2 id="sobre-la-pieza">Sobre esta pieza</h2>
   <ul class="method">
-    <li><b>Publicada:</b> 5 de octubre de 2026. <b>Actualizada:</b> 8 de octubre de 2026, con las correcciones que se indican abajo.</li>
+    <li><b>Publicada:</b> 5 de octubre de 2026. <b>Actualizada:</b> 8 de octubre y 11 de diciembre de 2026, con las correcciones que se indican abajo.</li>
+    <li><b>Correcciones (11 de diciembre de 2026):</b> la pieza decía que la renta deja de sumar cuando se tienen en cuenta los estudios y el paro. No es así: con esas tres variables, la renta sigue pesando (1,1 puntos frente a 0,8 de los estudios). Solo deja de sumar en el modelo completo, con las ocho variables. Se han corregido la tarjeta de los estudios, el comentario del modelo y la pregunta frecuente.</li>
     <li><b>Qué se compara:</b> en cada una de las 5.115 secciones censales de 2023, cuántos adultos residentes votaron, cuántos no tenían derecho a voto y cuántos pudieron votar y no lo hicieron en el Congreso del 23 de julio de 2023, junto con la renta, la edad y la nacionalidad (Atlas de Renta del INE, 2023) y los estudios, el paro y la vivienda (Censo 2021). La evolución compara doce elecciones, de 2015 a 2024, sobre esas mismas secciones.</li>
     <li><b>Límites:</b> son datos agregados por sección, no por persona. Las relaciones que se describen son asociaciones: el modelo estadístico dice qué va junto, no qué causa qué. «Sin derecho a voto» es una estimación (adultos residentes menos censo electoral), no un recuento de extranjeros. Las citas de expertos hablan de la abstención en general, no de estos datos. Detalle en la <a href="metodologia.html">metodología completa</a>.</li>
     <li><b>Autoría y revisión:</b> datos, texto y gráficos de Nacho G. del Álamo, que también revisa los datos y el texto antes de publicar. Cada cifra del texto se recalcula con un script a partir de los datos publicados, y los totales se contrastan con los resultados oficiales de la Generalitat.</li>
