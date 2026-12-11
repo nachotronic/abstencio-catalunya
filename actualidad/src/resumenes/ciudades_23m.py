@@ -19,6 +19,7 @@ import sys
 import numpy as np
 import pandas as pd
 
+import os
 import ciudades_23m_textos as T
 import resultados_29n as R
 from ciudades_23m_datos import CIUDADES, familia
@@ -197,8 +198,10 @@ def nombre_sec(t):
 # ------------------------------------------------------------------ una ciudad
 def ciudad(cod):
     D = json.loads((DATOS / f'{cod}.json').read_text(encoding='utf-8'))
-    TX = T.TEXTOS[cod]
     nombre, slug_c = D['nombre'], D['slug']
+    EXPLORA = os.environ.get('EXPLORA')   # EXPLORA=1: sin textos, imprime las cifras para escribirlos
+    TX = T.TEXTOS[cod] if not EXPLORA else T.TEXTOS.get(cod, dict(slug=f'{slug_c}-municipales-23m', alcaldes=[], fuente_alcaldes='', lugar=nombre,
+                                                                    antetitulo='', fuentes=[]))
     SLUG = TX['slug']
     C = {}                         # cifras de la pieza (las guarda para la verificación)
     alias = TX.get('alias', {})    # siglas de una misma lista en distintos años -> clave
@@ -257,6 +260,7 @@ def ciudad(cod):
     C['may27'] = C['n_esc27'] // 2 + 1
     ganadores = [(h['anio'], h['listas'][0]) for h in HIST]
     C['gana_mun'] = {a: l['clave'] for a, l in ganadores}
+    C['mun_cuenta'] = {k: sum(1 for v in C['gana_mun'].values() if v == k) for k in set(C['gana_mun'].values())}
 
     # ---------------- generales
     GEN = D['generales']
@@ -282,6 +286,7 @@ def ciudad(cod):
     C['gen_n_pp'] = sum(1 for x in GH if x[3] == 'PP')
     C['gen_n_psoe'] = sum(1 for x in GH if x[3] == 'PSOE')
     C['gen_n'] = len(GH)
+    C['gen_cuenta'] = {k: sum(1 for x in GH if x[3] == k) for k in {x[3] for x in GH}}
 
     # ---------------- participación: municipales frente a generales del mismo ciclo
     PART = []
@@ -363,6 +368,21 @@ def ciudad(cod):
     C['sec_sin_m23'] = sum(1 for x in ganan23 if x is None)
     cuenta23 = pd.Series([gana23(S23[t][3]) for t in S23]).value_counts().to_dict()
     C['sec_gana_m23'] = cuenta23
+
+    def barrios(ganadores):
+        """Barrios (nombre de la sección) con 3 secciones o más donde una lista ganó en el 75 % o más: {lista: [[barrio, ganadas, total]]}."""
+        bar = {}
+        for t, g in ganadores.items():
+            b = nombre_sec(t).split(' · ')[0]
+            if not b.startswith('Sección'):
+                bar.setdefault(b, []).append(g)
+        out = {}
+        for b, gs in bar.items():
+            top = max(set(gs), key=gs.count)
+            if len(gs) >= 3 and top != 'EMPATE' and gs.count(top) >= 0.75 * len(gs):
+                out.setdefault(top, []).append([b, gs.count(top), len(gs)])
+        return {k: sorted(v, key=lambda r: (-r[2], -r[1])) for k, v in out.items()}
+    C['barrios_m23'] = barrios({t: gana23(S23[t][3]) for t in S23})
     C['empates_m23'] = cuenta23.get('EMPATE', 0)
 
     # 29N por sección (votos del Worker por mesa, como los reportajes del 30-11)
@@ -404,6 +424,7 @@ def ciudad(cod):
     C['secciones_g26'] = len(S26v)
     cuenta26 = pd.Series([gana26(r) for r in S26v.values()]).value_counts().to_dict()
     C['sec_gana_g26'] = cuenta26
+    C['barrios_g26'] = barrios({t: gana26(r) for t, r in S26v.items()})
     C['sec_sin_g26'] = sum(1 for x in ganan26 if x is None)
 
     # renta por sección (Atlas de Distribución de Renta de los Hogares) y participación en las municipales
@@ -580,9 +601,19 @@ def ciudad(cod):
     C['edad_dif'] = C['ciudad_edad_media'] - C['espana_edad_media']
     C['crec96_abs'] = PAD[2026] - PAD[1996]
     enc = TX.get('encuestas')
+    if enc and not (pathlib.Path(__file__).resolve().parents[3] / 'encuestas' / 'municipales-2027' / enc / 'index.html').exists():
+        enc = None  # sin página de encuestas de la ciudad: solo el enlace general
     ctx = dict(C=C, G=G, n=n, p1=p1, sg=sg, H=HIST, H23=H23, GH=GH, PART=PART, QP=QP, nombre=nombre, ficha=ficha, nl=nombre_lista,
                enc=f'<a href="{BASE}encuestas/municipales-2027/{enc}/">las encuestas de {nombre}</a>' if enc else None, top26=top26, pct26=pct26,
                NOM26=dict(R.NOMBRE, FA='Frente Amplio'))
+    if EXPLORA:
+        print('=====', cod, nombre, SLUG)
+        for h in HIST:
+            print('  ', h['anio'], f"part {h['part']:.1f}", ' | '.join(f"{l['clave']}:{l['siglas']}[{l['fam']}] {l['pct']:.1f}% {l['esc'] or ''}" for l in h['listas'][:6]))
+        print('  23 todas:', [(l['clave'], l['siglas'], l['nombre'][:40], l['votos'], l['esc']) for l in H23['listas'] if l['pct'] > 1])
+        print('  GEN:', [(GEN_ET[e], gana, round(pg, 1)) for e, pp, ps, gana, pg, part in GH])
+        print('  C:', {k: (round(v, 2) if isinstance(v, float) else v) for k, v in C.items() if not k.startswith('m23_') and k != 'hist'})
+        return
     P = TX['pieza'](ctx)
     # construir.py solo se queda con <main>: el script de los mapas va dentro del cuerpo
     cuerpo = ('<style>.mapa-sec .m-bot{display:none}</style>\n' + P['cuerpo']

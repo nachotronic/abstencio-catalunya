@@ -1,0 +1,953 @@
+{
+ "slug": "sevilla-municipales-23m",
+ "cod": "41091",
+ "nombre": "Sevilla",
+ "titulo": "El PSOE ganó en más secciones de Sevilla que el PP, pero el PP sacó 22.574 votos más",
+ "entradilla": "En mayo de 2023, los socialistas fueron los más votados en 277 de las 521 secciones y el PP en 244, pero el PP ganó la ciudad con el 41,2 % y José Luis Sanz es alcalde.",
+ "tuit": "Sevilla, mayo de 2023: el PSOE gana en 277 secciones y el PP en 244. Pero el PP saca 22.574 votos más.\n\nCómo puede ser, en el mapa:",
+ "lugar": "Sevilla",
+ "antetitulo": "Sevilla, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Sevilla",
+   "Wikipedia, anexo de alcaldes de Sevilla"
+  ],
+  [
+   "https://vivirediciones.es/destacado/jose-luis-sanz-es-investido-alcalde-obteniendo-la-mayoria-de-votos/",
+   "Vivir Ediciones, José Luis Sanz es investido alcalde (17-6-2023)"
+  ]
+ ],
+ "variables": {
+  "pob26": 700722,
+  "pob22": 681998,
+  "pob96": 697487,
+  "crec96": 0.46380792760294387,
+  "crec22": 18724,
+  "puesto": 5,
+  "m23_part": 61.19213946759585,
+  "m23_censo": 532941,
+  "m23_votantes": 326118,
+  "m23_esc": 31,
+  "m23_may": 16,
+  "m23_g1_pct": 41.17236653198674,
+  "m23_g1_votos": 132778,
+  "m23_g1_esc": 14,
+  "m23_g2_pct": 34.17252467495418,
+  "m23_g2_votos": 110204,
+  "m23_g2_esc": 12,
+  "m23_dif_votos": 22574,
+  "m23_n_listas": 11,
+  "m23_PP_pct": 41.17236653198674,
+  "m23_PP_votos": 132778,
+  "m23_PP_esc": 14,
+  "m23_PSOE-A_pct": 34.17252467495418,
+  "m23_PSOE-A_votos": 110204,
+  "m23_PSOE-A_esc": 12,
+  "m23_VOX_pct": 8.907790246610004,
+  "m23_VOX_votos": 28727,
+  "m23_VOX_esc": 3,
+  "m23_CON ANDALUCÍA_pct": 7.070851150257525,
+  "m23_CON ANDALUCÍA_votos": 22803,
+  "m23_CON ANDALUCÍA_esc": 2,
+  "m23_ADELANTE ANDALUCÍA_pct": 3.7129488081911854,
+  "m23_ADELANTE ANDALUCÍA_votos": 11974,
+  "m23_ADELANTE ANDALUCÍA_esc": 0,
+  "m23_CS_pct": 1.5718170626959345,
+  "m23_CS_votos": 5069,
+  "m23_CS_esc": 0,
+  "m23_PACMA_pct": 1.3470059815251805,
+  "m23_PACMA_votos": 4344,
+  "m23_PACMA_esc": 0,
+  "m23_ESCAÑOS EN BLANCO_pct": 0.33892208513052996,
+  "m23_ESCAÑOS EN BLANCO_votos": 1093,
+  "m23_ESCAÑOS EN BLANCO_esc": 0,
+  "m23_PUM+J_pct": 0.2629514439073096,
+  "m23_PUM+J_votos": 848,
+  "m23_PUM+J_esc": 0,
+  "m23_PCTE_pct": 0.18170937043594745,
+  "m23_PCTE_votos": 586,
+  "m23_PCTE_esc": 0,
+  "m23_FE DE LAS JONS_pct": 0.06511769247704602,
+  "m23_FE DE LAS JONS_votos": 210,
+  "m23_FE DE LAS JONS_esc": 0,
+  "dif_1_4": 34.101515381729214,
+  "rank_dif_1_4": 20,
+  "rank_g1_pct": 12,
+  "n_esc27": 33,
+  "may27": 17,
+  "gana_mun": {
+   "1979": "UCD",
+   "1983": "PSOE",
+   "1987": "PSOE",
+   "1991": "PSOE",
+   "1995": "PP",
+   "1999": "PP",
+   "2003": "PSOE",
+   "2007": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2019": "PSOE",
+   "2023": "PP"
+  },
+  "mun_cuenta": {
+   "UCD": 1,
+   "PSOE": 5,
+   "PP": 6
+  },
+  "g26_part": 81.8345179126721,
+  "g26_g1": "PP",
+  "g26_g1_pct": 35.743774536328154,
+  "g26_g2": "PSOE",
+  "g26_g2_pct": 26.4436283257158,
+  "g26_g1_votos": 155237,
+  "g26_g2_votos": 114846,
+  "g26_PP_pct": 35.743774536328154,
+  "g26_PP_votos": 155237,
+  "g26_PSOE_pct": 26.4436283257158,
+  "g26_PSOE_votos": 114846,
+  "g26_AA_pct": 15.887682619357363,
+  "g26_AA_votos": 69001,
+  "g26_VOX_pct": 15.12554541163468,
+  "g26_VOX_votos": 65691,
+  "g26_FA_pct": 2.7535948239140695,
+  "g26_FA_votos": 11959,
+  "g26_SALF_pct": 1.9087968132994093,
+  "g26_SALF_votos": 8290,
+  "g23_part": 71.62582685734691,
+  "gen_gana": {
+   "1977": "PSOE",
+   "1979": "UCD",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PSOE",
+   "1993": "PSOE",
+   "1996": "PSOE",
+   "2000": "PSOE",
+   "2004": "PSOE",
+   "2008": "PSOE",
+   "2011": "PP",
+   "2015": "PP",
+   "2016": "PP",
+   "abr. 2019": "PSOE",
+   "nov. 2019": "PSOE",
+   "2023": "PP",
+   "29N": "PP"
+  },
+  "gen_n_pp": 5,
+  "gen_n_psoe": 11,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "UCD": 1,
+   "PSOE": 11,
+   "PP": 5
+  },
+  "part_m_menos": 12,
+  "part_n": 12,
+  "dif_part_23": 10.433687389751057,
+  "dif_part_23_26": 20.642378445076247,
+  "secciones": 521,
+  "secciones_mapa": 521,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "PSOE": 277,
+   "PP": 244
+  },
+  "barrios_m23": {
+   "PP": [
+    [
+     "Los Remedios",
+     18,
+     18
+    ],
+    [
+     "Nervión",
+     13,
+     14
+    ],
+    [
+     "Triana Este",
+     12,
+     12
+    ],
+    [
+     "Elcano-Los Bermejales",
+     7,
+     8
+    ],
+    [
+     "San José Obrero",
+     6,
+     8
+    ],
+    [
+     "La Buhaira",
+     7,
+     7
+    ],
+    [
+     "Triana Casco Antiguo",
+     7,
+     7
+    ],
+    [
+     "San Vicente",
+     5,
+     5
+    ],
+    [
+     "Huerta del Pilar",
+     5,
+     5
+    ],
+    [
+     "Huerta de Santa Teresa",
+     5,
+     5
+    ],
+    [
+     "Santa Clara",
+     5,
+     5
+    ],
+    [
+     "Sector Sur-La Palmera-Reina Mercedes",
+     5,
+     5
+    ],
+    [
+     "León XIII-Los Naranjos",
+     4,
+     5
+    ],
+    [
+     "Cruz Roja-Capuchinos",
+     4,
+     5
+    ],
+    [
+     "El Juncal-Híspalis",
+     4,
+     5
+    ],
+    [
+     "Santa Catalina",
+     4,
+     4
+    ],
+    [
+     "Encarnación-Regina",
+     4,
+     4
+    ],
+    [
+     "Museo",
+     4,
+     4
+    ],
+    [
+     "Alfalfa",
+     4,
+     4
+    ],
+    [
+     "La Calzada",
+     4,
+     4
+    ],
+    [
+     "Huerta de la Salud",
+     4,
+     4
+    ],
+    [
+     "El Porvenir",
+     4,
+     4
+    ],
+    [
+     "Tabladilla-La Estrella",
+     4,
+     4
+    ],
+    [
+     "Tiro de Línea-Santa Genoveva",
+     3,
+     4
+    ],
+    [
+     "El Plantinar",
+     3,
+     4
+    ],
+    [
+     "San Lorenzo",
+     3,
+     3
+    ],
+    [
+     "El Arenal",
+     3,
+     3
+    ],
+    [
+     "San Bartolomé",
+     3,
+     3
+    ],
+    [
+     "San Roque",
+     3,
+     3
+    ],
+    [
+     "Barrio León",
+     3,
+     3
+    ],
+    [
+     "El Fontanal-María Auxiliadora-Carretera de Carmona",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Pino Montano",
+     20,
+     20
+    ],
+    [
+     "Parque Alcosa",
+     16,
+     17
+    ],
+    [
+     "Polígono Sur",
+     12,
+     12
+    ],
+    [
+     "Torreblanca",
+     12,
+     12
+    ],
+    [
+     "Los Pájaros",
+     11,
+     11
+    ],
+    [
+     "Palmete",
+     11,
+     11
+    ],
+    [
+     "Cerro del Águila",
+     11,
+     11
+    ],
+    [
+     "La Plata",
+     9,
+     9
+    ],
+    [
+     "San Jerónimo",
+     9,
+     9
+    ],
+    [
+     "Santa Aurelia-Cantábrico-Atlántico-La Romería",
+     8,
+     8
+    ],
+    [
+     "Juan XXIII",
+     7,
+     7
+    ],
+    [
+     "San Pablo A y B",
+     7,
+     7
+    ],
+    [
+     "San Pablo D y E",
+     6,
+     7
+    ],
+    [
+     "Hermandades-La Carrasca",
+     5,
+     5
+    ],
+    [
+     "Rochelambert",
+     5,
+     5
+    ],
+    [
+     "Pío XII",
+     4,
+     4
+    ],
+    [
+     "Polígono Norte",
+     4,
+     4
+    ],
+    [
+     "Amate",
+     4,
+     4
+    ],
+    [
+     "Consolación",
+     4,
+     4
+    ],
+    [
+     "San Pablo C",
+     4,
+     4
+    ],
+    [
+     "Los Príncipes-La Fontanilla",
+     3,
+     4
+    ],
+    [
+     "Ciudad Jardín",
+     3,
+     4
+    ],
+    [
+     "San Diego",
+     3,
+     4
+    ],
+    [
+     "Las Avenidas",
+     3,
+     3
+    ],
+    [
+     "Villegas",
+     3,
+     3
+    ],
+    [
+     "La Oliva",
+     3,
+     3
+    ],
+    [
+     "San Carlos-Tartessos",
+     3,
+     3
+    ]
+   ]
+  },
+  "empates_m23": 0,
+  "secciones_g26": 524,
+  "sec_gana_g26": {
+   "PP": 268,
+   "PSOE": 246,
+   "AA": 9,
+   "VOX": 1
+  },
+  "barrios_g26": {
+   "PP": [
+    [
+     "Los Remedios",
+     18,
+     18
+    ],
+    [
+     "Nervión",
+     14,
+     14
+    ],
+    [
+     "Triana Este",
+     12,
+     12
+    ],
+    [
+     "San José Obrero",
+     7,
+     8
+    ],
+    [
+     "Elcano-Los Bermejales",
+     7,
+     8
+    ],
+    [
+     "La Buhaira",
+     7,
+     7
+    ],
+    [
+     "Triana Casco Antiguo",
+     7,
+     7
+    ],
+    [
+     "San Vicente",
+     5,
+     5
+    ],
+    [
+     "Huerta del Pilar",
+     5,
+     5
+    ],
+    [
+     "Huerta de Santa Teresa",
+     5,
+     5
+    ],
+    [
+     "Santa Clara",
+     5,
+     5
+    ],
+    [
+     "Sector Sur-La Palmera-Reina Mercedes",
+     5,
+     5
+    ],
+    [
+     "Feria",
+     4,
+     5
+    ],
+    [
+     "San Gil",
+     4,
+     5
+    ],
+    [
+     "León XIII-Los Naranjos",
+     4,
+     5
+    ],
+    [
+     "Cruz Roja-Capuchinos",
+     4,
+     5
+    ],
+    [
+     "El Juncal-Híspalis",
+     4,
+     5
+    ],
+    [
+     "Santa Catalina",
+     4,
+     4
+    ],
+    [
+     "Encarnación-Regina",
+     4,
+     4
+    ],
+    [
+     "Museo",
+     4,
+     4
+    ],
+    [
+     "Alfalfa",
+     4,
+     4
+    ],
+    [
+     "La Calzada",
+     4,
+     4
+    ],
+    [
+     "Huerta de la Salud",
+     4,
+     4
+    ],
+    [
+     "El Porvenir",
+     4,
+     4
+    ],
+    [
+     "Tabladilla-La Estrella",
+     4,
+     4
+    ],
+    [
+     "El Plantinar",
+     4,
+     4
+    ],
+    [
+     "Tiro de Línea-Santa Genoveva",
+     3,
+     4
+    ],
+    [
+     "San Lorenzo",
+     3,
+     3
+    ],
+    [
+     "El Arenal",
+     3,
+     3
+    ],
+    [
+     "San Bartolomé",
+     3,
+     3
+    ],
+    [
+     "San Roque",
+     3,
+     3
+    ],
+    [
+     "Barrio León",
+     3,
+     3
+    ],
+    [
+     "El Fontanal-María Auxiliadora-Carretera de Carmona",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Pino Montano",
+     20,
+     20
+    ],
+    [
+     "Parque Alcosa",
+     15,
+     17
+    ],
+    [
+     "Polígono Sur",
+     12,
+     12
+    ],
+    [
+     "Torreblanca",
+     12,
+     12
+    ],
+    [
+     "Los Pájaros",
+     11,
+     11
+    ],
+    [
+     "Palmete",
+     10,
+     11
+    ],
+    [
+     "Cerro del Águila",
+     10,
+     11
+    ],
+    [
+     "La Plata",
+     9,
+     9
+    ],
+    [
+     "San Jerónimo",
+     8,
+     9
+    ],
+    [
+     "Santa Aurelia-Cantábrico-Atlántico-La Romería",
+     8,
+     8
+    ],
+    [
+     "Juan XXIII",
+     7,
+     7
+    ],
+    [
+     "San Pablo A y B",
+     7,
+     7
+    ],
+    [
+     "San Pablo D y E",
+     6,
+     7
+    ],
+    [
+     "Hermandades-La Carrasca",
+     5,
+     5
+    ],
+    [
+     "Rochelambert",
+     5,
+     5
+    ],
+    [
+     "Los Príncipes-La Fontanilla",
+     4,
+     4
+    ],
+    [
+     "Polígono Norte",
+     4,
+     4
+    ],
+    [
+     "Amate",
+     4,
+     4
+    ],
+    [
+     "Consolación",
+     4,
+     4
+    ],
+    [
+     "San Pablo C",
+     4,
+     4
+    ],
+    [
+     "Pío XII",
+     3,
+     4
+    ],
+    [
+     "Ciudad Jardín",
+     3,
+     4
+    ],
+    [
+     "San Diego",
+     3,
+     4
+    ],
+    [
+     "Las Avenidas",
+     3,
+     3
+    ],
+    [
+     "Villegas",
+     3,
+     3
+    ],
+    [
+     "La Oliva",
+     3,
+     3
+    ]
+   ]
+  },
+  "sec_sin_g26": 0,
+  "renta_anyo": 2024,
+  "part_q1": 43.881670703956544,
+  "part_q5": 73.46844312138099,
+  "renta_q1_max": 16137.0,
+  "renta_q5_min": 30808.0,
+  "renta_min": 9414.0,
+  "renta_max": 49168.0,
+  "renta_min_sec": "Polígono Sur · secc. 05-013",
+  "renta_max_sec": "Tabladilla-La Estrella · secc. 05-048",
+  "part_sec_min": 16.346153846153847,
+  "part_sec_max": 81.2,
+  "part_sec_min_nom": "Polígono Sur · secc. 05-045",
+  "part_sec_max_nom": "La Buhaira · secc. 03-028",
+  "ciudad_renta_uc": 23336.12743532555,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 43.946048007017865,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.1174179496334243,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.37744657298740947,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.20974341358392767,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 56.97544812373379,
+    "n_esc": 0,
+    "l1_pct": 27.127479548625157,
+    "l1_esc": 0,
+    "l1_votos": 65725,
+    "l2_pct": 24.812408680793457,
+    "l2_esc": 0,
+    "l2_votos": 60116,
+    "l3_pct": 23.508556145318266,
+    "l3_esc": 0,
+    "l3_votos": 56957
+   },
+   "1983": {
+    "part": 59.561043066850466,
+    "n_esc": 0,
+    "l1_pct": 56.476224927467754,
+    "l1_esc": 0,
+    "l1_votos": 153002,
+    "l2_pct": 29.72972972972973,
+    "l2_esc": 0,
+    "l2_votos": 80542,
+    "l3_pct": 8.895442834257366,
+    "l3_esc": 0,
+    "l3_votos": 24099
+   },
+   "1987": {
+    "part": 61.461229630466484,
+    "n_esc": 0,
+    "l1_pct": 38.760245195950134,
+    "l1_esc": 0,
+    "l1_votos": 112552,
+    "l2_pct": 24.578827742957504,
+    "l2_esc": 0,
+    "l2_votos": 71372,
+    "l3_pct": 20.815827536331703,
+    "l3_esc": 0,
+    "l3_votos": 60445
+   },
+   "1991": {
+    "part": 54.84903612670503,
+    "n_esc": 0,
+    "l1_pct": 38.53632238324247,
+    "l1_esc": 0,
+    "l1_votos": 107936,
+    "l2_pct": 27.510184262859305,
+    "l2_esc": 0,
+    "l2_votos": 77053,
+    "l3_pct": 24.33262284488145,
+    "l3_esc": 0,
+    "l3_votos": 68153
+   },
+   "1995": {
+    "part": 63.132583088940954,
+    "n_esc": 0,
+    "l1_pct": 30.475015773229277,
+    "l1_esc": 0,
+    "l1_votos": 107230,
+    "l2_pct": 28.652710437614747,
+    "l2_esc": 0,
+    "l2_votos": 100818,
+    "l3_pct": 26.265695073636824,
+    "l3_esc": 0,
+    "l3_votos": 92419
+   },
+   "1999": {
+    "part": 56.47928267278087,
+    "n_esc": 33,
+    "l1_pct": 35.84804838357096,
+    "l1_esc": 13,
+    "l1_votos": 118072,
+    "l2_pct": 35.20924922882612,
+    "l2_esc": 12,
+    "l2_votos": 115968,
+    "l3_pct": 17.63771829685944,
+    "l3_esc": 6,
+    "l3_votos": 58093
+   },
+   "2003": {
+    "part": 58.46462405492145,
+    "n_esc": 33,
+    "l1_pct": 38.63329960439794,
+    "l1_esc": 14,
+    "l1_votos": 130958,
+    "l2_pct": 35.15784256748983,
+    "l2_esc": 12,
+    "l2_votos": 119177,
+    "l3_pct": 12.332695138608225,
+    "l3_esc": 4,
+    "l3_votos": 41805
+   },
+   "2007": {
+    "part": 54.51419578951454,
+    "n_esc": 33,
+    "l1_pct": 41.837285007894685,
+    "l1_esc": 15,
+    "l1_votos": 128776,
+    "l2_pct": 40.4591263214664,
+    "l2_esc": 15,
+    "l2_votos": 124534,
+    "l3_pct": 8.372915055782613,
+    "l3_esc": 3,
+    "l3_votos": 25772
+   },
+   "2011": {
+    "part": 62.57395478453716,
+    "n_esc": 33,
+    "l1_pct": 49.31129312956242,
+    "l1_esc": 20,
+    "l1_votos": 166040,
+    "l2_pct": 29.451350982127476,
+    "l2_esc": 11,
+    "l2_votos": 99168,
+    "l3_pct": 7.147227056468617,
+    "l3_esc": 2,
+    "l3_votos": 24066
+   },
+   "2015": {
+    "part": 59.299586270471565,
+    "n_esc": 31,
+    "l1_pct": 33.05137961477723,
+    "l1_esc": 12,
+    "l1_votos": 106321,
+    "l2_pct": 32.162308352296044,
+    "l2_esc": 11,
+    "l2_votos": 103461,
+    "l3_pct": 9.291105557006254,
+    "l3_esc": 3,
+    "l3_votos": 29888
+   },
+   "2019": {
+    "part": 58.602290305748994,
+    "n_esc": 31,
+    "l1_pct": 39.2409111346121,
+    "l1_esc": 13,
+    "l1_votos": 123933,
+    "l2_pct": 23.145972782481493,
+    "l2_esc": 8,
+    "l2_votos": 73101,
+    "l3_pct": 14.10460190104678,
+    "l3_esc": 4,
+    "l3_votos": 44546
+   },
+   "2023": {
+    "part": 61.19213946759585,
+    "n_esc": 31,
+    "l1_pct": 41.17236653198674,
+    "l1_esc": 14,
+    "l1_votos": 132778,
+    "l2_pct": 34.17252467495418,
+    "l2_esc": 12,
+    "l2_votos": 110204,
+    "l3_pct": 8.907790246610004,
+    "l3_esc": 3,
+    "l3_votos": 28727
+   }
+  },
+  "max_g1_pct": 56.476224927467754,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 11.74179496334243,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 37.74465729874095,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 20.974341358392767,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": -0.1226481002838753,
+  "crec96_abs": 3235
+ }
+}

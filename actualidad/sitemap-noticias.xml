@@ -113,6 +113,70 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/barcelona-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Trias ganó Barcelona por 17.556 votos y gobierna Collboni</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/las-palmas-de-gran-canaria-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PSOE ganó en 209 de las 277 secciones de Las Palmas de Gran Canaria</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/madrid-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Almeida ganó en 2.137 de las 2.450 secciones de Madrid</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/malaga-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>De la Torre ganó en 353 de las 435 secciones de Málaga</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/murcia-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PP ganó en 360 de las 387 secciones de Murcia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/palma-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PP gobierna Palma con 11 de 29 concejales y Vox fue tercero con el 20,5 %</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/sevilla-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PSOE ganó en más secciones de Sevilla que el PP, pero el PP sacó 22.574 votos más</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/valencia-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Catalá gobierna València con 13 concejales de 33: el PP ganó en 464 de 591 secciones</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/valladolid-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -126,6 +190,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>EH Bildu ganó Vitoria por 936 votos y gobierna el PSE</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/zaragoza-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>En Zaragoza, la lista más votada se quedó sin alcaldía en 2011, 2015 y 2019</news:title>
     </news:news>
   </url>
 </urlset>

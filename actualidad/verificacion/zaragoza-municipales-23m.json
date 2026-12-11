@@ -1,0 +1,345 @@
+{
+  "pieza": "zaragoza-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "recuperó la primera plaza con el 37,9 % y 15 de 31 concejales,",
+      "cifra": "37,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "primera plaza con el 37,9 % y 15 de 31 concejales, y",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "plaza con el 37,9 % y 15 de 31 concejales, y Natalia",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "El PP fue el más votado en 320 de las 497 secciones.",
+      "cifra": "320",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado en 320 de las 497 secciones. En 2027 el",
+      "cifra": "497",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones. En 2027 el pleno pasa a 33.",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "del PP de Natalia Chueca: 125.751 votos, el 37,9 % de",
+      "cifra": "125.751",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Chueca: 125.751 votos, el 37,9 % de los válidos, y",
+      "cifra": "37,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "37,9 % de los válidos, y 15 de los 31 concejales.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 15 de los 31 concejales. Entraron",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (26,4 %, 10), Vox (12,4 %,",
+      "cifra": "26,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (26,4 %, 10), Vox (12,4 %, 4) y",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (26,4 %, 10), Vox (12,4 %, 4) y Zaragoza en",
+      "cifra": "12,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(26,4 %, 10), Vox (12,4 %, 4) y Zaragoza en Común",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "%, 4) y Zaragoza en Común (5,8 %, 2). La mayoría absoluta",
+      "cifra": "5,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_ZEC_pct\"])"
+    },
+    {
+      "texto": "Zaragoza en Común (5,8 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_ZEC_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 16.",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "el 17 de junio de 2023 con 15 votos, los de su grupo,",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "de su grupo, frente a los 10 de Lola Ranera (PSOE),",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables']['m23_PSOE_esc']"
+    },
+    {
+      "texto": "de Julio Calvo (Vox) y los 2 de Elena Tomás (Zaragoza",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables']['m23_ZEC_esc']"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 52,4 %.",
+      "cifra": "52,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 320 de las 497 secciones",
+      "cifra": "320",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votada en 320 de las 497 secciones censales;",
+      "cifra": "497",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 173, y en 4 hubo empate.",
+      "cifra": "173",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "censales; el PSOE, en 173, y en 4 hubo empate. El PSOE",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "hubo empate. El PSOE ganó en 28 de las 35 secciones",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][1])"
+    },
+    {
+      "texto": "El PSOE ganó en 28 de las 35 secciones de Las Fuentes.",
+      "cifra": "35",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][2])"
+    },
+    {
+      "texto": "votado en Zaragoza, con el 36,9 %, por delante del PSOE",
+      "cifra": "36,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (26,3 %), Vox (17,6 %) y Frente",
+      "cifra": "26,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (26,3 %), Vox (17,6 %) y Frente Amplio (14,6",
+      "cifra": "17,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(17,6 %) y Frente Amplio (14,6 %). El PP ganó en 322",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (14,6 %). El PP ganó en 322 de las 504 secciones;",
+      "cifra": "322",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 322 de las 504 secciones; el PSOE,",
+      "cifra": "504",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "504 secciones; el PSOE, en 179 y Vox, en 1, y en 2",
+      "cifra": "179",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 179 y Vox, en 1, y en 2 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "en 179 y Vox, en 1, y en 2 hubo empate. Generales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Zaragoza en 8; el PP, en 8 y la UCD,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Zaragoza en 8; el PP, en 8 y la UCD, en 1 (1979).",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][5][2])"
+    },
+    {
+      "texto": "el PP, en 8 y la UCD, en 1 (1979).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 66,2 % del censo, 6,2 puntos",
+      "cifra": "66,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 66,2 % del censo, 6,2 puntos menos que en",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 55,1 % del censo; en el de",
+      "cifra": "55,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 75,8 %. La sección que menos",
+      "cifra": "75,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Oliver-Valdefierro, se quedó en el 34,8 %. Son datos de barrios,",
+      "cifra": "34,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "Zaragoza tenía 601.674 habitantes en 1996 y",
+      "cifra": "601.674",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "601.674 habitantes en 1996 y 702.435 en el padrón oficial",
+      "cifra": "702.435",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 16,7 % más. Es la 4.ª ciudad",
+      "cifra": "16,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 25.049 euros, está por encima",
+      "cifra": "25.049",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 19,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 19,3 % de sus vecinos nació",
+      "cifra": "19,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 39,2 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 39,2 % de los mayores de",
+      "cifra": "39,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 702.435 habitantes en el padrón",
+      "cifra": "702.435",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Zaragoza elegirá 33 concejales en mayo de",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "concejales en mayo de 2027, 2 más que en 2023, y la",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables']['n_esc27'] - json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "la mayoría absoluta pasa a 17. Es la escala del artículo",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (31 en total)",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Zaragoza, de 601.674 a 702.435 habitantesPoblación",
+      "cifra": "601.674",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Zaragoza, de 601.674 a 702.435 habitantesPoblación",
+      "cifra": "702.435",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "(PP), cuando ganó el PSOE: tres elecciones seguidas",
+      "fuente": "https://es.wikipedia.org/wiki/Ayuntamiento_de_Zaragoza"
+    },
+    {
+      "texto": "Tres elecciones seguidas",
+      "fuente": "https://es.wikipedia.org/wiki/Ayuntamiento_de_Zaragoza"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "39,2 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

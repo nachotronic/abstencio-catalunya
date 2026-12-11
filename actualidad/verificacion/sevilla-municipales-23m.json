@@ -1,0 +1,367 @@
+{
+  "pieza": "sevilla-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "que el PP, pero el PP sacó 22.574 votos más",
+      "cifra": "22.574",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "fueron los más votados en 277 de las 521 secciones",
+      "cifra": "277",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votados en 277 de las 521 secciones y el PP en",
+      "cifra": "521",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "521 secciones y el PP en 244, pero el PP ganó la",
+      "cifra": "244",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "PP ganó la ciudad con el 41,2 % y José Luis Sanz es",
+      "cifra": "41,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de José Luis Sanz: 132.778 votos, el 41,2 % de",
+      "cifra": "132.778",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Luis Sanz: 132.778 votos, el 41,2 % de los válidos, y",
+      "cifra": "41,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "41,2 % de los válidos, y 14 de los 31 concejales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 14 de los 31 concejales. Entraron",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (34,2 %, 12), Vox (8,9 %,",
+      "cifra": "34,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (34,2 %, 12), Vox (8,9 %, 3) y Con",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "el PSOE (34,2 %, 12), Vox (8,9 %, 3) y Con Andalucía",
+      "cifra": "8,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(34,2 %, 12), Vox (8,9 %, 3) y Con Andalucía (7,1",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(8,9 %, 3) y Con Andalucía (7,1 %, 2). La mayoría absoluta",
+      "cifra": "7,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "3) y Con Andalucía (7,1 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 16.",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "de junio de 2023 con los 14 votos de su grupo, como",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 56,5 %.",
+      "cifra": "56,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 277 de las 521 secciones",
+      "cifra": "277",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votada en 277 de las 521 secciones censales;",
+      "cifra": "521",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 244. El PSOE ganó en 20",
+      "cifra": "244",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "PP, en 244. El PSOE ganó en 20 de las 20 secciones",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][1])"
+    },
+    {
+      "texto": "El PSOE ganó en 20 de las 20 secciones de Pino Montano",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][1])"
+    },
+    {
+      "texto": "secciones de Pino Montano y en 16 de las 17 de Parque",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][1][1])"
+    },
+    {
+      "texto": "Pino Montano y en 16 de las 17 de Parque Alcosa. El",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][1][2])"
+    },
+    {
+      "texto": "Parque Alcosa. El PP ganó en 18 de las 18 secciones",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][0][1])"
+    },
+    {
+      "texto": "Alcosa. El PP ganó en 18 de las 18 secciones de Los Remedios",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][0][1])"
+    },
+    {
+      "texto": "secciones de Los Remedios y en 13 de las 14 de Nervión.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][1][1])"
+    },
+    {
+      "texto": "Los Remedios y en 13 de las 14 de Nervión. Toca una",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][1][2])"
+    },
+    {
+      "texto": "votado en Sevilla, con el 35,7 %, por delante del PSOE",
+      "cifra": "35,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (26,4 %), Adelante Andalucía",
+      "cifra": "26,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "(26,4 %), Adelante Andalucía (15,9 %) y Vox (15,1 %). El",
+      "cifra": "15,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (15,9 %) y Vox (15,1 %). El PP ganó en 268",
+      "cifra": "15,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (15,1 %). El PP ganó en 268 de las 524 secciones;",
+      "cifra": "268",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 268 de las 524 secciones; el PSOE,",
+      "cifra": "524",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "524 secciones; el PSOE, en 246; Adelante Andalucía,",
+      "cifra": "246",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "246; Adelante Andalucía, en 9 y Vox, en 1. Generales",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"AA\"])"
+    },
+    {
+      "texto": "Andalucía, en 9 y Vox, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Sevilla en 11; el PP, en 5 y la UCD,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Sevilla en 11; el PP, en 5 y la UCD, en 1 (1979).",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][7][1])"
+    },
+    {
+      "texto": "el PP, en 5 y la UCD, en 1 (1979).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 61,2 % del censo, 10,4 puntos",
+      "cifra": "61,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 61,2 % del censo, 10,4 puntos menos que en",
+      "cifra": "10,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 43,9 % del censo; en el de",
+      "cifra": "43,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 73,5 %. La sección que menos",
+      "cifra": "73,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Polígono Sur, se quedó en el 16,3 %. Son datos de barrios,",
+      "cifra": "16,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "Sevilla tenía 697.487 habitantes en 1996 y",
+      "cifra": "697.487",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "697.487 habitantes en 1996 y 700.722 en el padrón oficial",
+      "cifra": "700.722",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 0,5 % más. Es la 5.ª ciudad",
+      "cifra": "0,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.336 euros, está por debajo",
+      "cifra": "23.336",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 11,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 11,7 % de sus vecinos nació",
+      "cifra": "11,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 37,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 37,7 % de los mayores de",
+      "cifra": "37,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 700.722 habitantes en el padrón",
+      "cifra": "700.722",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Sevilla elegirá 33 concejales en mayo de",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "concejales en mayo de 2027, 2 más que en 2023, y la",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables']['n_esc27'] - json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "la mayoría absoluta pasa a 17. Es la escala del artículo",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (31 en total)",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sevilla, de 697.487 a 700.722 habitantesPoblación",
+      "cifra": "697.487",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Sevilla, de 697.487 a 700.722 habitantesPoblación",
+      "cifra": "700.722",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "alcalde saliente, recibió 12; Cristina Peláez (Vox),",
+      "fuente": "https://vivirediciones.es/destacado/jose-luis-sanz-es-investido-alcalde-obteniendo-la-mayoria-de-votos/"
+    },
+    {
+      "texto": "12; Cristina Peláez (Vox), 3, y Susana Hornillo (Con",
+      "fuente": "https://vivirediciones.es/destacado/jose-luis-sanz-es-investido-alcalde-obteniendo-la-mayoria-de-votos/"
+    },
+    {
+      "texto": "Hornillo (Con Andalucía), 1.",
+      "fuente": "https://vivirediciones.es/destacado/jose-luis-sanz-es-investido-alcalde-obteniendo-la-mayoria-de-votos/"
+    },
+    {
+      "texto": "más votada se ha quedado cinco veces sin la alcaldía:",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Sevilla"
+    },
+    {
+      "texto": "Cinco veces sin la lista más",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Sevilla"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "37,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

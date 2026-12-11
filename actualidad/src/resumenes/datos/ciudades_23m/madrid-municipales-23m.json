@@ -1,0 +1,1473 @@
+{
+ "slug": "madrid-municipales-23m",
+ "cod": "28079",
+ "nombre": "Madrid",
+ "titulo": "Almeida ganó en 2.137 de las 2.450 secciones de Madrid",
+ "entradilla": "El PP sacó en mayo de 2023 el 44,5 % y 29 de los 57 concejales. Más Madrid y el PSOE ganaron sobre todo en Centro, Puente de Vallecas, Usera y Villaverde. En 2027 el pleno pasa a 59 concejales.",
+ "tuit": "Madrid, mayo de 2023: la lista de Almeida fue la más votada en 2.137 de las 2.450 secciones.\n\nEl mapa, sección a sección, y 44 años de alcaldes:",
+ "lugar": "Madrid",
+ "antetitulo": "Madrid, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Madrid",
+   "Wikipedia, anexo de alcaldes de Madrid"
+  ],
+  [
+   "https://www.ultimahora.es/noticias/elecciones-28m/2023/06/17/1958799/madrid-ose-luis-martinez-almeida-proclamado-alcalde-mayoria-absoluta.html",
+   "Última Hora, Almeida, proclamado alcalde con mayoría absoluta (17-6-2023)"
+  ]
+ ],
+ "variables": {
+  "pob26": 3486621,
+  "pob22": 3280782,
+  "pob96": 2866850,
+  "crec96": 21.618536023858947,
+  "crec22": 205839,
+  "puesto": 1,
+  "m23_part": 68.53506282463754,
+  "m23_censo": 2409803,
+  "m23_votantes": 1651560,
+  "m23_esc": 57,
+  "m23_may": 29,
+  "m23_g1_pct": 44.490726421660945,
+  "m23_g1_votos": 729304,
+  "m23_g1_esc": 29,
+  "m23_g2_pct": 19.1378009269003,
+  "m23_g2_votos": 313712,
+  "m23_g2_esc": 12,
+  "m23_dif_votos": 415592,
+  "m23_n_listas": 21,
+  "m23_PP_pct": 44.490726421660945,
+  "m23_PP_votos": 729304,
+  "m23_PP_esc": 29,
+  "m23_MM-VQ_pct": 19.1378009269003,
+  "m23_MM-VQ_votos": 313712,
+  "m23_MM-VQ_esc": 12,
+  "m23_PSOE_pct": 16.763145067766697,
+  "m23_PSOE_votos": 274786,
+  "m23_PSOE_esc": 11,
+  "m23_VOX_pct": 9.089284156495713,
+  "m23_VOX_votos": 148994,
+  "m23_VOX_esc": 5,
+  "m23_PODEMOS-IU-AV_pct": 4.893709047008133,
+  "m23_PODEMOS-IU-AV_votos": 80219,
+  "m23_PODEMOS-IU-AV_esc": 0,
+  "m23_CS_pct": 2.8933759631826463,
+  "m23_CS_votos": 47429,
+  "m23_CS_esc": 0,
+  "m23_PACMA_pct": 0.5203672218673802,
+  "m23_PACMA_votos": 8530,
+  "m23_PACMA_esc": 0,
+  "m23_PROFESIONALES_pct": 0.39299011058260996,
+  "m23_PROFESIONALES_votos": 6442,
+  "m23_PROFESIONALES_esc": 0,
+  "m23_PUM+J_pct": 0.1614785505607216,
+  "m23_PUM+J_votos": 2647,
+  "m23_PUM+J_esc": 0,
+  "m23_ESCAÑOS EN BLANCO_pct": 0.15226689165075977,
+  "m23_ESCAÑOS EN BLANCO_votos": 2496,
+  "m23_ESCAÑOS EN BLANCO_esc": 0,
+  "m23_PFE_pct": 0.1262180283755697,
+  "m23_PFE_votos": 2069,
+  "m23_PFE_esc": 0,
+  "m23_3E_pct": 0.09955912146395832,
+  "m23_3E_votos": 1632,
+  "m23_3E_esc": 0,
+  "m23_PC-LV_pct": 0.08760226619010057,
+  "m23_PC-LV_votos": 1436,
+  "m23_PC-LV_esc": 0,
+  "m23_PCTE_pct": 0.06954497455202971,
+  "m23_PCTE_votos": 1140,
+  "m23_PCTE_esc": 0,
+  "m23_FE DE LAS JONS_pct": 0.059174232732867385,
+  "m23_FE DE LAS JONS_votos": 970,
+  "m23_FE DE LAS JONS_esc": 0,
+  "m23_PH_pct": 0.049718556368337025,
+  "m23_PH_votos": 815,
+  "m23_PH_esc": 0,
+  "m23_PCPE_pct": 0.04526523782246144,
+  "m23_PCPE_votos": 742,
+  "m23_PCPE_esc": 0,
+  "m23_PCAS-TC_pct": 0.04471619854968226,
+  "m23_PCAS-TC_votos": 733,
+  "m23_PCAS-TC_esc": 0,
+  "m23_CMC_pct": 0.024157728002284003,
+  "m23_CMC_votos": 396,
+  "m23_CMC_esc": 0,
+  "m23_ULEG_pct": 0.020436461820113994,
+  "m23_ULEG_votos": 335,
+  "m23_ULEG_esc": 0,
+  "m23_PROGRESO DE CIUDADES_pct": 0.018728339638134316,
+  "m23_PROGRESO DE CIUDADES_votos": 307,
+  "m23_PROGRESO DE CIUDADES_esc": 0,
+  "dif_1_4": 35.40144226516523,
+  "rank_dif_1_4": 22,
+  "rank_g1_pct": 9,
+  "n_esc27": 59,
+  "may27": 30,
+  "gana_mun": {
+   "1979": "UCD",
+   "1983": "PSOE",
+   "1987": "PSOE",
+   "1991": "PP",
+   "1995": "PP",
+   "1999": "PP",
+   "2003": "PP",
+   "2007": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2019": "MM",
+   "2023": "PP"
+  },
+  "mun_cuenta": {
+   "MM": 1,
+   "UCD": 1,
+   "PSOE": 2,
+   "PP": 8
+  },
+  "g26_part": 82.02567925108922,
+  "g26_g1": "PP",
+  "g26_g1_pct": 41.39548598216543,
+  "g26_g2": "PSOE",
+  "g26_g2_pct": 25.435060266783935,
+  "g26_g1_votos": 817067,
+  "g26_g2_votos": 502039,
+  "g26_PP_pct": 41.39548598216543,
+  "g26_PP_votos": 817067,
+  "g26_PSOE_pct": 25.435060266783935,
+  "g26_PSOE_votos": 502039,
+  "g26_VOX_pct": 13.710459026642422,
+  "g26_VOX_votos": 270618,
+  "g26_FA_pct": 13.612881097290668,
+  "g26_FA_votos": 268692,
+  "g26_D21_pct": 1.0893162300062773,
+  "g26_D21_votos": 21501,
+  "g26_SALF_pct": 1.0886069408001897,
+  "g26_SALF_votos": 21487,
+  "g23_part": 73.38647808307141,
+  "gen_gana": {
+   "1977": "UCD",
+   "1979": "UCD",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PP",
+   "1993": "PP",
+   "1996": "PP",
+   "2000": "PP",
+   "2004": "PP",
+   "2008": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2016": "PP",
+   "abr. 2019": "PSOE",
+   "nov. 2019": "PP",
+   "2023": "PP",
+   "29N": "PP"
+  },
+  "gen_n_pp": 12,
+  "gen_n_psoe": 3,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "UCD": 2,
+   "PSOE": 3,
+   "PP": 12
+  },
+  "part_m_menos": 12,
+  "part_n": 12,
+  "dif_part_23": 4.8514152584338746,
+  "dif_part_23_26": 13.49061642645168,
+  "secciones": 2450,
+  "secciones_mapa": 2450,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "PP": 2137,
+   "MM": 158,
+   "PSOE": 143,
+   "EMPATE": 12
+  },
+  "barrios_m23": {
+   "MM": [
+    [
+     "Embajadores",
+     34,
+     36
+    ],
+    [
+     "Orcasitas",
+     15,
+     18
+    ]
+   ],
+   "PP": [
+    [
+     "Aluche",
+     57,
+     57
+    ],
+    [
+     "Pueblo Nuevo",
+     46,
+     46
+    ],
+    [
+     "Pilar",
+     45,
+     45
+    ],
+    [
+     "Valverde",
+     41,
+     42
+    ],
+    [
+     "Las Águilas",
+     41,
+     42
+    ],
+    [
+     "Ventas",
+     41,
+     41
+    ],
+    [
+     "Pinar del Rey",
+     37,
+     38
+    ],
+    [
+     "Peñagrande",
+     36,
+     36
+    ],
+    [
+     "Puerta del Ángel",
+     34,
+     36
+    ],
+    [
+     "Guindalera",
+     34,
+     34
+    ],
+    [
+     "Vista Alegre",
+     34,
+     34
+    ],
+    [
+     "Valdefuentes",
+     32,
+     32
+    ],
+    [
+     "Canillas",
+     30,
+     31
+    ],
+    [
+     "Buenavista",
+     30,
+     30
+    ],
+    [
+     "Cuatro Caminos",
+     29,
+     29
+    ],
+    [
+     "Lucero",
+     28,
+     29
+    ],
+    [
+     "Goya",
+     27,
+     27
+    ],
+    [
+     "Prosperidad",
+     27,
+     27
+    ],
+    [
+     "Los Ángeles",
+     26,
+     27
+    ],
+    [
+     "Casco Histórico de Vicálvaro",
+     23,
+     27
+    ],
+    [
+     "Las Acacias",
+     22,
+     27
+    ],
+    [
+     "San Isidro",
+     22,
+     27
+    ],
+    [
+     "La Paz",
+     26,
+     26
+    ],
+    [
+     "Opañel",
+     26,
+     26
+    ],
+    [
+     "Pacífico",
+     25,
+     26
+    ],
+    [
+     "Puerta Bonita",
+     23,
+     26
+    ],
+    [
+     "Valdezarza",
+     24,
+     24
+    ],
+    [
+     "Marroquina",
+     24,
+     24
+    ],
+    [
+     "Trafalgar",
+     23,
+     23
+    ],
+    [
+     "Bellas Vistas",
+     22,
+     22
+    ],
+    [
+     "Arapiles",
+     22,
+     22
+    ],
+    [
+     "Ríos Rosas",
+     22,
+     22
+    ],
+    [
+     "Mirasierra",
+     22,
+     22
+    ],
+    [
+     "Hispanoamérica",
+     21,
+     21
+    ],
+    [
+     "Abrantes",
+     20,
+     21
+    ],
+    [
+     "Simancas",
+     17,
+     21
+    ],
+    [
+     "Delicias",
+     20,
+     20
+    ],
+    [
+     "Estrella",
+     20,
+     20
+    ],
+    [
+     "Argüelles",
+     20,
+     20
+    ],
+    [
+     "Quintana",
+     20,
+     20
+    ],
+    [
+     "Canillejas",
+     19,
+     20
+    ],
+    [
+     "Arcos",
+     15,
+     20
+    ],
+    [
+     "Ibiza",
+     19,
+     19
+    ],
+    [
+     "Gaztambide",
+     19,
+     19
+    ],
+    [
+     "Palos de la Frontera",
+     18,
+     18
+    ],
+    [
+     "Lista",
+     18,
+     18
+    ],
+    [
+     "Almagro",
+     18,
+     18
+    ],
+    [
+     "Concepción",
+     18,
+     18
+    ],
+    [
+     "Santa Eugenia",
+     16,
+     18
+    ],
+    [
+     "Imperial",
+     17,
+     17
+    ],
+    [
+     "Fuente del Berro",
+     17,
+     17
+    ],
+    [
+     "Valdeacederas",
+     17,
+     17
+    ],
+    [
+     "Berruguete",
+     17,
+     17
+    ],
+    [
+     "Vallehermoso",
+     17,
+     17
+    ],
+    [
+     "Comillas",
+     17,
+     17
+    ],
+    [
+     "Fontarrón",
+     17,
+     17
+    ],
+    [
+     "Rosas",
+     17,
+     17
+    ],
+    [
+     "Moscardó",
+     15,
+     17
+    ],
+    [
+     "Castillejos",
+     16,
+     16
+    ],
+    [
+     "Almenara",
+     16,
+     16
+    ],
+    [
+     "Aravaca",
+     15,
+     16
+    ],
+    [
+     "Media Legua",
+     15,
+     16
+    ],
+    [
+     "Chopera",
+     14,
+     16
+    ],
+    [
+     "Costillares",
+     15,
+     15
+    ],
+    [
+     "Los Cármenes",
+     14,
+     15
+    ],
+    [
+     "Vinateros",
+     14,
+     15
+    ],
+    [
+     "Recoletos",
+     14,
+     14
+    ],
+    [
+     "Castellana",
+     14,
+     14
+    ],
+    [
+     "Nueva España",
+     14,
+     14
+    ],
+    [
+     "Campamento",
+     14,
+     14
+    ],
+    [
+     "Alameda de Osuna",
+     14,
+     14
+    ],
+    [
+     "San Fermín",
+     13,
+     14
+    ],
+    [
+     "Almendrales",
+     13,
+     14
+    ],
+    [
+     "Adelfas",
+     13,
+     13
+    ],
+    [
+     "El Viso",
+     13,
+     13
+    ],
+    [
+     "Ciudad Jardín",
+     13,
+     13
+    ],
+    [
+     "Castilla",
+     13,
+     13
+    ],
+    [
+     "San Pascual",
+     13,
+     13
+    ],
+    [
+     "Justicia",
+     12,
+     12
+    ],
+    [
+     "Legazpi",
+     12,
+     12
+    ],
+    [
+     "Ciudad Universitaria",
+     12,
+     12
+    ],
+    [
+     "Casa de Campo",
+     11,
+     12
+    ],
+    [
+     "Niño Jesús",
+     11,
+     11
+    ],
+    [
+     "Apóstol Santiago",
+     11,
+     11
+    ],
+    [
+     "Pradolongo",
+     10,
+     11
+    ],
+    [
+     "Zofío",
+     9,
+     10
+    ],
+    [
+     "Valdebernardo",
+     9,
+     10
+    ],
+    [
+     "San Juan Bautista",
+     9,
+     9
+    ],
+    [
+     "Valderrivas",
+     9,
+     9
+    ],
+    [
+     "Rejas",
+     8,
+     9
+    ],
+    [
+     "El Goloso",
+     8,
+     8
+    ],
+    [
+     "Pavones",
+     8,
+     8
+    ],
+    [
+     "Salvador",
+     8,
+     8
+    ],
+    [
+     "Timón",
+     8,
+     8
+    ],
+    [
+     "Hellín",
+     7,
+     8
+    ],
+    [
+     "Sol",
+     7,
+     7
+    ],
+    [
+     "Piovera",
+     7,
+     7
+    ],
+    [
+     "Jerónimos",
+     6,
+     6
+    ],
+    [
+     "Colina",
+     5,
+     5
+    ],
+    [
+     "El Cañaveral",
+     5,
+     5
+    ],
+    [
+     "Casco Histórico de Barajas",
+     5,
+     5
+    ],
+    [
+     "El Pardo",
+     4,
+     4
+    ],
+    [
+     "Valdemarín",
+     4,
+     4
+    ],
+    [
+     "Cuatro Vientos",
+     4,
+     4
+    ],
+    [
+     "Horcajo",
+     4,
+     4
+    ],
+    [
+     "Palomas",
+     4,
+     4
+    ],
+    [
+     "Corralejos",
+     4,
+     4
+    ],
+    [
+     "Fuentelarreina",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Entrevías",
+     22,
+     29
+    ]
+   ]
+  },
+  "empates_m23": 12,
+  "secciones_g26": 2462,
+  "sec_gana_g26": {
+   "PP": 1677,
+   "PSOE": 747,
+   "SUMAR": 32,
+   "EMPATE": 6
+  },
+  "barrios_g26": {
+   "PP": [
+    [
+     "Pilar",
+     38,
+     44
+    ],
+    [
+     "Valverde",
+     34,
+     42
+    ],
+    [
+     "Las Águilas",
+     32,
+     42
+    ],
+    [
+     "Pinar del Rey",
+     31,
+     38
+    ],
+    [
+     "Peñagrande",
+     35,
+     36
+    ],
+    [
+     "Guindalera",
+     34,
+     34
+    ],
+    [
+     "Valdefuentes",
+     32,
+     32
+    ],
+    [
+     "Canillas",
+     29,
+     31
+    ],
+    [
+     "Cuatro Caminos",
+     29,
+     29
+    ],
+    [
+     "Goya",
+     27,
+     27
+    ],
+    [
+     "Prosperidad",
+     27,
+     27
+    ],
+    [
+     "Las Acacias",
+     24,
+     27
+    ],
+    [
+     "La Paz",
+     26,
+     26
+    ],
+    [
+     "Pacífico",
+     25,
+     26
+    ],
+    [
+     "Ensanche de Vallecas",
+     22,
+     26
+    ],
+    [
+     "Valdezarza",
+     23,
+     24
+    ],
+    [
+     "Marroquina",
+     22,
+     24
+    ],
+    [
+     "Trafalgar",
+     23,
+     23
+    ],
+    [
+     "Arapiles",
+     22,
+     22
+    ],
+    [
+     "Ríos Rosas",
+     22,
+     22
+    ],
+    [
+     "Mirasierra",
+     22,
+     22
+    ],
+    [
+     "Hispanoamérica",
+     21,
+     21
+    ],
+    [
+     "Delicias",
+     20,
+     20
+    ],
+    [
+     "Estrella",
+     20,
+     20
+    ],
+    [
+     "Argüelles",
+     20,
+     20
+    ],
+    [
+     "Quintana",
+     20,
+     20
+    ],
+    [
+     "Canillejas",
+     15,
+     20
+    ],
+    [
+     "Ibiza",
+     19,
+     19
+    ],
+    [
+     "Gaztambide",
+     19,
+     19
+    ],
+    [
+     "Lista",
+     18,
+     18
+    ],
+    [
+     "Almagro",
+     18,
+     18
+    ],
+    [
+     "Concepción",
+     18,
+     18
+    ],
+    [
+     "Palos de la Frontera",
+     17,
+     18
+    ],
+    [
+     "Palacio",
+     15,
+     18
+    ],
+    [
+     "Santa Eugenia",
+     14,
+     18
+    ],
+    [
+     "Imperial",
+     17,
+     17
+    ],
+    [
+     "Fuente del Berro",
+     17,
+     17
+    ],
+    [
+     "Vallehermoso",
+     17,
+     17
+    ],
+    [
+     "Rosas",
+     17,
+     17
+    ],
+    [
+     "Valdeacederas",
+     13,
+     17
+    ],
+    [
+     "Castillejos",
+     16,
+     16
+    ],
+    [
+     "Aravaca",
+     16,
+     16
+    ],
+    [
+     "Chopera",
+     13,
+     16
+    ],
+    [
+     "Media Legua",
+     12,
+     16
+    ],
+    [
+     "Costillares",
+     15,
+     15
+    ],
+    [
+     "Vinateros",
+     12,
+     15
+    ],
+    [
+     "Recoletos",
+     14,
+     14
+    ],
+    [
+     "Castellana",
+     14,
+     14
+    ],
+    [
+     "Nueva España",
+     14,
+     14
+    ],
+    [
+     "Alameda de Osuna",
+     14,
+     14
+    ],
+    [
+     "Adelfas",
+     13,
+     13
+    ],
+    [
+     "El Viso",
+     13,
+     13
+    ],
+    [
+     "Ciudad Jardín",
+     13,
+     13
+    ],
+    [
+     "Castilla",
+     13,
+     13
+    ],
+    [
+     "San Pascual",
+     12,
+     13
+    ],
+    [
+     "Justicia",
+     12,
+     12
+    ],
+    [
+     "Legazpi",
+     12,
+     12
+    ],
+    [
+     "Casa de Campo",
+     12,
+     12
+    ],
+    [
+     "Ciudad Universitaria",
+     12,
+     12
+    ],
+    [
+     "Cortes",
+     11,
+     11
+    ],
+    [
+     "Apóstol Santiago",
+     10,
+     11
+    ],
+    [
+     "Niño Jesús",
+     10,
+     10
+    ],
+    [
+     "San Juan Bautista",
+     9,
+     9
+    ],
+    [
+     "Valderrivas",
+     9,
+     9
+    ],
+    [
+     "Rejas",
+     7,
+     9
+    ],
+    [
+     "El Goloso",
+     8,
+     8
+    ],
+    [
+     "Salvador",
+     8,
+     8
+    ],
+    [
+     "Timón",
+     7,
+     8
+    ],
+    [
+     "Piovera",
+     7,
+     7
+    ],
+    [
+     "Sol",
+     6,
+     6
+    ],
+    [
+     "Jerónimos",
+     5,
+     5
+    ],
+    [
+     "Colina",
+     5,
+     5
+    ],
+    [
+     "El Cañaveral",
+     5,
+     5
+    ],
+    [
+     "Casco Histórico de Barajas",
+     5,
+     5
+    ],
+    [
+     "El Pardo",
+     4,
+     4
+    ],
+    [
+     "Valdemarín",
+     4,
+     4
+    ],
+    [
+     "Horcajo",
+     4,
+     4
+    ],
+    [
+     "Palomas",
+     4,
+     4
+    ],
+    [
+     "Corralejos",
+     4,
+     4
+    ],
+    [
+     "Cuatro Vientos",
+     3,
+     4
+    ],
+    [
+     "Fuentelarreina",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Numancia",
+     30,
+     34
+    ],
+    [
+     "San Diego",
+     33,
+     33
+    ],
+    [
+     "Villaverde Alto, Casco Histórico de Villaverde",
+     32,
+     33
+    ],
+    [
+     "Palomeras Sureste",
+     31,
+     33
+    ],
+    [
+     "Entrevías",
+     29,
+     29
+    ],
+    [
+     "Casco Histórico de Vallecas",
+     27,
+     27
+    ],
+    [
+     "San Isidro",
+     21,
+     27
+    ],
+    [
+     "Puerta Bonita",
+     20,
+     26
+    ],
+    [
+     "Los Rosales",
+     20,
+     26
+    ],
+    [
+     "Palomeras Bajas",
+     21,
+     23
+    ],
+    [
+     "Portazgo",
+     21,
+     22
+    ],
+    [
+     "Abrantes",
+     16,
+     21
+    ],
+    [
+     "Arcos",
+     15,
+     20
+    ],
+    [
+     "Orcasitas",
+     15,
+     18
+    ],
+    [
+     "Fontarrón",
+     13,
+     17
+    ],
+    [
+     "Almendrales",
+     12,
+     14
+    ],
+    [
+     "San Fermín",
+     11,
+     14
+    ],
+    [
+     "Pradolongo",
+     11,
+     11
+    ],
+    [
+     "San Cristóbal",
+     11,
+     11
+    ],
+    [
+     "Zofío",
+     10,
+     10
+    ],
+    [
+     "Amposta",
+     7,
+     9
+    ],
+    [
+     "Hellín",
+     8,
+     8
+    ]
+   ]
+  },
+  "sec_sin_g26": 7,
+  "renta_anyo": 2024,
+  "part_q1": 54.59484070404141,
+  "part_q5": 77.48987959793979,
+  "renta_q1_max": 19297.0,
+  "renta_q5_min": 40442.0,
+  "renta_min": 9414.0,
+  "renta_max": 63712.0,
+  "renta_min_sec": "Cañada Real, Villa de Vallecas · secc. 18-045",
+  "renta_max_sec": "Jerónimos · secc. 03-069",
+  "part_sec_min": 7.473841554559043,
+  "part_sec_max": 94.69964664310955,
+  "part_sec_min_nom": "Cañada Real, Villa de Vallecas · secc. 18-045",
+  "part_sec_max_nom": "Pilar · secc. 08-066",
+  "ciudad_renta_uc": 30456.160283633213,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 43.941285134293786,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.2914691908763491,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.4677168905725151,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.2028589789041924,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 65.9793580420868,
+    "n_esc": 0,
+    "l1_pct": 40.28573976975172,
+    "l1_esc": 0,
+    "l1_votos": 632329,
+    "l2_pct": 39.48573212454049,
+    "l2_esc": 0,
+    "l2_votos": 619772,
+    "l3_pct": 14.694796796656494,
+    "l3_esc": 0,
+    "l3_votos": 230651
+   },
+   "1983": {
+    "part": 69.37198290698748,
+    "n_esc": 0,
+    "l1_pct": 48.64896428158664,
+    "l1_esc": 0,
+    "l1_votos": 803983,
+    "l2_pct": 37.95116968742379,
+    "l2_esc": 0,
+    "l2_votos": 627189,
+    "l3_pct": 6.846699878556548,
+    "l3_esc": 0,
+    "l3_votos": 113150
+   },
+   "1987": {
+    "part": 69.78111384345162,
+    "n_esc": 0,
+    "l1_pct": 40.50476200354992,
+    "l1_esc": 0,
+    "l1_votos": 663837,
+    "l2_pct": 33.79176782631882,
+    "l2_esc": 0,
+    "l2_votos": 553817,
+    "l3_pct": 14.991235033507005,
+    "l3_esc": 0,
+    "l3_votos": 245693
+   },
+   "1991": {
+    "part": 59.13874627863476,
+    "n_esc": 0,
+    "l1_pct": 47.1706699325537,
+    "l1_esc": 0,
+    "l1_votos": 701759,
+    "l2_pct": 34.2887218004681,
+    "l2_esc": 0,
+    "l2_votos": 510114,
+    "l3_pct": 9.710076345934871,
+    "l3_esc": 0,
+    "l3_votos": 144457
+   },
+   "1995": {
+    "part": 71.10858295476802,
+    "n_esc": 0,
+    "l1_pct": 52.714191006205255,
+    "l1_esc": 0,
+    "l1_votos": 945419,
+    "l2_pct": 27.698815878172113,
+    "l2_esc": 0,
+    "l2_votos": 496773,
+    "l3_pct": 15.557176239949015,
+    "l3_esc": 0,
+    "l3_votos": 279015
+   },
+   "1999": {
+    "part": 60.44603574354462,
+    "n_esc": 53,
+    "l1_pct": 49.475170219612586,
+    "l1_esc": 28,
+    "l1_votos": 734921,
+    "l2_pct": 35.9962139011225,
+    "l2_esc": 20,
+    "l2_votos": 534700,
+    "l3_pct": 8.666221454470545,
+    "l3_esc": 5,
+    "l3_votos": 128731
+   },
+   "2003": {
+    "part": 68.7062560914321,
+    "n_esc": 55,
+    "l1_pct": 51.30232768297928,
+    "l1_esc": 30,
+    "l1_votos": 874264,
+    "l2_pct": 36.684053725601345,
+    "l2_esc": 21,
+    "l2_votos": 625148,
+    "l3_pct": 7.218592827706158,
+    "l3_esc": 4,
+    "l3_votos": 123015
+   },
+   "2007": {
+    "part": 65.49940652340875,
+    "n_esc": 57,
+    "l1_pct": 55.645323395671994,
+    "l1_esc": 34,
+    "l1_votos": 877544,
+    "l2_pct": 30.93743876943446,
+    "l2_esc": 18,
+    "l2_votos": 487893,
+    "l3_pct": 8.679664508814348,
+    "l3_esc": 5,
+    "l3_votos": 136881
+   },
+   "2011": {
+    "part": 66.41715496735459,
+    "n_esc": 57,
+    "l1_pct": 49.68917678784067,
+    "l1_esc": 31,
+    "l1_votos": 756952,
+    "l2_pct": 23.933715555077086,
+    "l2_esc": 15,
+    "l2_votos": 364600,
+    "l3_pct": 10.746277670486696,
+    "l3_esc": 6,
+    "l3_votos": 163706
+   },
+   "2015": {
+    "part": 68.16783523188876,
+    "n_esc": 57,
+    "l1_pct": 34.550372619376205,
+    "l1_esc": 21,
+    "l1_votos": 563292,
+    "l2_pct": 31.846536019873035,
+    "l2_esc": 20,
+    "l2_votos": 519210,
+    "l3_pct": 15.282117336768179,
+    "l3_esc": 9,
+    "l3_votos": 249152
+   },
+   "2019": {
+    "part": 67.55760197392193,
+    "n_esc": 57,
+    "l1_pct": 30.98908729976155,
+    "l1_esc": 19,
+    "l1_votos": 505159,
+    "l2_pct": 24.25246255028007,
+    "l2_esc": 15,
+    "l2_votos": 395344,
+    "l3_pct": 19.172588013513124,
+    "l3_esc": 11,
+    "l3_votos": 312536
+   },
+   "2023": {
+    "part": 68.53506282463754,
+    "n_esc": 57,
+    "l1_pct": 44.490726421660945,
+    "l1_esc": 29,
+    "l1_votos": 729304,
+    "l2_pct": 19.1378009269003,
+    "l2_esc": 12,
+    "l2_votos": 313712,
+    "l3_pct": 16.763145067766697,
+    "l3_esc": 11,
+    "l3_votos": 274786
+   }
+  },
+  "max_g1_pct": 55.645323395671994,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 29.14691908763491,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 46.77168905725151,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 20.285897890419243,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": -0.12741097300795445,
+  "crec96_abs": 619771
+ }
+}

@@ -1,0 +1,329 @@
+{
+  "pieza": "malaga-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "De la Torre ganó en 353 de las 435 secciones",
+      "cifra": "353",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Torre ganó en 353 de las 435 secciones de Málaga",
+      "cifra": "435",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 49,2 % y 17 de los 31 concejales,",
+      "cifra": "49,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 49,2 % y 17 de los 31 concejales,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "2023 el 49,2 % y 17 de los 31 concejales, y Francisco",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "solo fue el más votado en 80 secciones.",
+      "cifra": "80",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "de Francisco de la Torre: 117.578 votos, el 49,2 % de",
+      "cifra": "117.578",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Torre: 117.578 votos, el 49,2 % de los válidos, y",
+      "cifra": "49,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "49,2 % de los válidos, y 17 de los 31 concejales.",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "los válidos, y 17 de los 31 concejales. Entraron",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "también en el pleno el PSOE (29,2 %, 10), Vox (7,7 %,",
+      "cifra": "29,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (29,2 %, 10), Vox (7,7 %, 2) y Con",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "el PSOE (29,2 %, 10), Vox (7,7 %, 2) y Con Andalucía",
+      "cifra": "7,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(29,2 %, 10), Vox (7,7 %, 2) y Con Andalucía (7,4",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(7,7 %, 2) y Con Andalucía (7,4 %, 2). La mayoría absoluta",
+      "cifra": "7,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "2) y Con Andalucía (7,4 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 16.",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 63,3 %.",
+      "cifra": "63,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 353 de las 435 secciones",
+      "cifra": "353",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votada en 353 de las 435 secciones censales;",
+      "cifra": "435",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 80, y en 2 hubo empate.",
+      "cifra": "80",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "censales; el PSOE, en 80, y en 2 hubo empate. El PSOE",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "hubo empate. El PSOE ganó en 6 de las 8 secciones de",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][1][1])"
+    },
+    {
+      "texto": "El PSOE ganó en 6 de las 8 secciones de La Luz",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][1][2])"
+    },
+    {
+      "texto": "secciones de La Luz y en 5 de las 6 de La Palma.",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][6][1])"
+    },
+    {
+      "texto": "secciones de La Luz y en 5 de las 6 de La Palma. Toca una",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][6][2])"
+    },
+    {
+      "texto": "votado en Málaga, con el 35,8 %, por delante del PSOE",
+      "cifra": "35,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (23,2 %), Vox (20,0 %) y Adelante",
+      "cifra": "23,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (23,2 %), Vox (20,0 %) y Adelante Andalucía",
+      "cifra": "20,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (13,3 %). El PP ganó en 322",
+      "cifra": "13,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (13,3 %). El PP ganó en 322 de las 441 secciones;",
+      "cifra": "322",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 322 de las 441 secciones; el PSOE,",
+      "cifra": "441",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "441 secciones; el PSOE, en 107 y Vox, en 10, y en 2",
+      "cifra": "107",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 107 y Vox, en 10, y en 2 hubo empate.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "en 107 y Vox, en 10, y en 2 hubo empate. Generales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Málaga en 10; el PP, en 7.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Málaga en 10; el PP, en 7.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][2][1])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 55,0 % del censo, 12,5 puntos",
+      "cifra": "55,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 55,0 % del censo, 12,5 puntos menos que en",
+      "cifra": "12,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 41,4 % del censo; en el de",
+      "cifra": "41,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 65,1 %. Son datos de barrios,",
+      "cifra": "65,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Málaga tenía 549.135 habitantes en 1996 y",
+      "cifra": "549.135",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "549.135 habitantes en 1996 y 603.715 en el padrón oficial",
+      "cifra": "603.715",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 9,9 % más. Es la 6.ª ciudad",
+      "cifra": "9,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.961 euros, está por debajo",
+      "cifra": "21.961",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 16,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 16,8 % de sus vecinos nació",
+      "cifra": "16,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 33,3 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 33,3 % de los mayores de",
+      "cifra": "33,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 603.715 habitantes en el padrón",
+      "cifra": "603.715",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Málaga elegirá 31 concejales en mayo de",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 16. Es la escala del artículo",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (31 en total)",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Málaga, de 549.135 a 603.715 habitantesPoblación",
+      "cifra": "549.135",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Málaga, de 549.135 a 603.715 habitantesPoblación",
+      "cifra": "603.715",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Málaga ha tenido tres alcaldes desde 1979:",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Málaga"
+    },
+    {
+      "texto": "Tres alcaldes en 44 años",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Málaga"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "33,3 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Tres alcaldes en 44 años",
+      "motivo": "de 1979 a 2023"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -359,3 +359,455 @@ TEXTOS['08015'] = dict(
     lugar='Badalona', antetitulo='Badalona, ante el 23-M',
     enlaces_internos=['albiol-badalona-pp-29n'],
 )
+
+
+# =====================================================================================================================
+# PIEZA COMÚN (tandas 1-3): el texto sale de los datos; cada ciudad aporta su titular, la investidura y los alcaldes con fuentes
+# =====================================================================================================================
+GEN_NOMBRE = {'PP': 'el PP', 'PSOE': 'el PSOE', 'UCD': 'la UCD', 'SUMAR': 'Podemos y sus aliados', 'JUNTS': 'CiU', 'ERC': 'ERC', 'PNV': 'el PNV',
+              'BILDU': 'EH Bildu', 'CC': 'Coalición Canaria', 'BNG': 'el BNG', 'UPN': 'UPN', 'CS': 'Ciudadanos'}
+NOM26 = {'PP': 'el PP', 'PSOE': 'el PSOE', 'VOX': 'Vox', 'SUMAR': 'Frente Amplio', 'FA': 'Frente Amplio', 'PODEMOS': 'Podemos', 'ERC': 'ERC',
+         'JUNTS': 'Junts', 'PNV': 'el PNV', 'BILDU': 'EH Bildu', 'BNG': 'el BNG', 'AA': 'Adelante Andalucía', 'CC': 'Coalición Canaria', 'CUP': 'la CUP', 'SALF': 'SALF'}
+
+
+ARTICULO = {'PP': 'el', 'PSOE': 'el', 'PSC': 'el', 'PNV': 'el', 'BNG': 'el', 'CDS': 'el', 'PSIB-PSOE': 'el', 'PSE-EE': 'el', 'PSE': 'el', 'UCD': 'la',
+            'CUP': 'la', 'PAR': 'el', 'CHA': 'la', 'PA': 'el', 'UPN': 'el'}
+
+
+def art(nm, may=False):
+    a = ARTICULO.get(nm)
+    t = f'{a} {nm}' if a else nm
+    return t[0].upper() + t[1:] if may else t
+
+
+def contrae(t):
+    return t.replace(' de el ', ' del ').replace(' a el ', ' al ').replace(' por delante del ', ' por delante del ')
+
+
+def lista_pc(xs):
+    xs = list(xs)
+    return xs[0] if len(xs) == 1 else '; '.join(xs[:-1]) + ' y ' + xs[-1]
+
+
+def lista_y(xs):
+    xs = list(xs)
+    return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' y ' + xs[-1]
+
+
+def generica(x, TX):
+    C, G, n, p1, nl, nombre = x['C'], x['G'], x['n'], x['p1'], x['nl'], x['nombre']
+    corto = TX.get('corto_nombre', nombre)
+    gen_nombre = dict(GEN_NOMBRE, **TX.get('gen_nombres', {}))
+    nom26 = dict(NOM26, **TX.get('nom26', {}))
+    H23 = x['H23']
+    L = H23['listas']
+    nom = lambda l: TX.get('nombres', {}).get(l['clave']) or nl(l['siglas'], l['nombre'])
+    nomk = lambda k: TX.get('nombres', {}).get(k) or nl(k)
+    con = [l for l in L if l['esc']]
+    g1 = L[0]
+    s23, s26 = C['sec_gana_m23'], C['sec_gana_g26']
+    c = ''
+    # 1. mayo de 2023
+    t = (f'En las municipales del 28 de mayo de 2023, la lista más votada en {corto} fue {TX.get("lista_g1", nom(g1))}: {n(g1["votos"])} votos, '
+         f'el {p1(g1["pct"])} % de los válidos, y {g1["esc"]} de los {H23["n_esc"]} concejales. ')
+    resto = [f'{art(nom(l))} ({p1(l["pct"])} %, {l["esc"]})' for l in con[1:]]
+    if resto:
+        t += f'Entraron también en el pleno {lista_y(resto)}. '
+    t += f'La mayoría absoluta estaba en {C["m23_may"]}.'
+    c += par('dato', t)
+    c += par('contexto', TX['investidura'])
+    c += G['esc']
+    # 2. alcaldes
+    c += h2(TX['h2_alcaldes'])
+    for p in TX['alcaldes_txt']:
+        c += par('contexto', p)
+    c += G['alcaldes']
+    # 3. historia de las municipales
+    gm = C['gana_mun']
+    por = {}
+    for y, k in gm.items():
+        por.setdefault(k, []).append(y)
+    orden = sorted(por, key=lambda k: min(por[k]))
+    t = 'Desde 1979, la lista más votada en las municipales de ' + corto + ' ha sido ' + lista_y(
+        f'{TX.get("hist_nombres", {}).get(k) or art(nomk(k))} ({lista_y(por[k])})' for k in orden) + '. '
+    top = max(x['H'], key=lambda h: h['listas'][0]['pct'])
+    t += f'El resultado más alto es el de {TX.get("hist_nombres", {}).get(top["listas"][0]["clave"]) or art(nom(top["listas"][0]))} en {top["anio"]}: el {p1(top["listas"][0]["pct"])} %.'
+    c += h2(TX['h2_hist'])
+    c += par('dato', contrae(t))
+    c += G['hist']
+    # 4. el mapa por secciones
+    c += h2(f'{corto}, sección a sección')
+    ks = [k for k in sorted(s23, key=lambda k: -s23[k]) if k != 'EMPATE']
+    t = (f'En el mapa de 2023, {art(nomk(ks[0]))} fue la lista más votada en {n(s23[ks[0]])} de las {n(C["secciones"])} secciones censales'
+         + (f'; {lista_pc(f"{art(nomk(k))}, en {n(s23[k])}" for k in ks[1:])}' if ks[1:] else '')
+         + (f', y en {s23["EMPATE"]} hubo empate' if s23.get('EMPATE') else '') + '. ')
+    frases = []
+    for k in ks[:3]:
+        if k == ks[0] and s23[k] >= 0.6 * C['secciones']:
+            continue
+        bs = [(b, g, tot) for b, g, tot in C['barrios_m23'].get(k, []) if tot >= 5 and g >= 0.75 * tot][:2]
+        if bs:
+            frases.append(f'{art(nomk(k))} ganó en ' + lista_y(f'{g} de las {tot} secciones de {b}' if i == 0 else f'en {g} de las {tot} de {b}'
+                                                                for i, (b, g, tot) in enumerate(bs)))
+    for f0 in frases:
+        t += f0[0].upper() + f0[1:] + '. '
+    t += 'Toca una sección para ver los votos y el porcentaje de cada lista y su cambio desde 2019, allí donde la sección no cambió de límites ni de tamaño.'
+    c += par('dato', contrae(t))
+    c += G['mapa_m23']
+    # 5. el 29N
+    c += h2('El 29N, otra elección')
+    o26 = sorted([(C[f'g26_{f}_pct'], f) for f in ('PP', 'PSOE', 'VOX', 'FA', 'ERC', 'JUNTS', 'PNV', 'BILDU', 'BNG', 'CC', 'PODEMOS', 'AA', 'CUP')
+                  if f'g26_{f}_pct' in C], reverse=True)
+    t = (f'En las generales del 29N, {nom26[o26[0][1]]} fue el más votado en {corto}, con el {p1(o26[0][0])} %, por delante de '
+         + lista_y(f'{nom26[f]} ({p1(v)} %)' for v, f in o26[1:4]) + '. ')
+    k26 = [k for k in sorted(s26, key=lambda k: -s26[k]) if k != 'EMPATE']
+    t += (f'{nom26[k26[0]][0].upper() + nom26[k26[0]][1:]} ganó en {n(s26[k26[0]])} de las {n(C["secciones_g26"])} secciones'
+          + (f'; {lista_pc(f"{nom26[k]}, en {n(s26[k])}" for k in k26[1:])}' if k26[1:] else '')
+          + (f', y en {s26["EMPATE"]} hubo empate' if s26.get('EMPATE') else '') + '. ')
+    t += 'Generales y municipales no se comparan uno a uno: el voto al alcalde va por su lado.'
+    c += par('dato', contrae(t))
+    c += G['mapa_g26']
+    gg = {}
+    for e, k in C['gen_gana'].items():
+        gg.setdefault(k, []).append(e)
+    og = sorted(gg, key=lambda k: -len(gg[k]))
+    t = (f'En las {C["gen_n"]} generales desde 1977, {gen_nombre.get(og[0], og[0])} fue el más votado en {corto} en {len(gg[og[0]])}; '
+         + lista_pc(f'{gen_nombre.get(k, k)}, en {len(gg[k])} ({lista_y(gg[k])})' if len(gg[k]) <= 3 else f'{gen_nombre.get(k, k)}, en {len(gg[k])}' for k in og[1:]) + '.')
+    c += par('dato', t)
+    c += G['gen']
+    # 6. participación
+    c += h2('Quién vota y quién no')
+    d = C['dif_part_23']
+    t = (f'En {corto}, la participación de las municipales quedó por debajo de la de las generales más cercanas '
+         + (f'en las {C["part_n"]} elecciones' if C["part_m_menos"] == C["part_n"] else f'en {C["part_m_menos"]} de las {C["part_n"]} elecciones')
+         + f' desde 1979. En 2023 votó el {p1(C["m23_part"])} % del censo, {p1(abs(d))} puntos {"menos" if d > 0 else "más"} que en las generales de julio.')
+    c += par('dato', t)
+    c += G['part']
+    t = (f'Dentro de la ciudad, la participación sube con la renta del barrio. En el quinto de secciones con menos renta por unidad de consumo votó en las municipales '
+         f'de 2023 el {p1(C["part_q1"])} % del censo; en el de más renta, el {p1(C["part_q5"])} %.') if C['part_q1'] < C['part_q5'] else \
+        (f'En el quinto de secciones con menos renta por unidad de consumo votó en las municipales de 2023 el {p1(C["part_q1"])} % del censo; en el de más renta, '
+         f'el {p1(C["part_q5"])} %.')
+    bmin = C['part_sec_min_nom'].split(' · ')[0]
+    if not bmin.startswith('Sección'):
+        t += f' La sección que menos votó, en {bmin}, se quedó en el {p1(C["part_sec_min"])} %.'
+    t += ' Son datos de barrios, no de personas.'
+    c += par('dato', t)
+    c += G['mapa_renta'] + G['renta']
+    # 7. población
+    c += h2(TX.get('h2_pob', f'{corto} en cifras'))
+    cr = C['crec96']
+    t = (f'{corto} tenía {n(C["pob96"])} habitantes en 1996 y {n(C["pob26"])} en el padrón oficial de 2026, un {p1(abs(cr))} % {"más" if cr >= 0 else "menos"}. '
+         + ('Es la ciudad más poblada de España. ' if C['puesto'] == 1 else f'Es la {C["puesto"]}.ª ciudad de España por población. '))
+    ru, re_ = C['ciudad_renta_uc'], C['espana_renta_uc']
+    t += (f'Su renta media por unidad de consumo, {n(ru)} euros, está {"por encima" if ru > re_ else "por debajo"} de la de España ({n(re_)}); '
+          f'el {p1(C["ciudad_nacidos_fuera_pct"])} % de sus vecinos nació fuera de España (en el conjunto de España, el {p1(C["espana_nacidos_fuera_pct"])} %), '
+          f'y el {p1(C["ciudad_est_superior_pct"])} % de los mayores de 15 años tiene estudios superiores (en España, el {p1(C["espana_est_superior_pct"])} %).')
+    c += par('dato', t)
+    c += G['pad'] + G['perfil']
+    # 8. el 23-M
+    c += h2('Lo que se juega el 23-M')
+    dif = C['n_esc27'] - C['m23_esc']
+    t = (f'Con {n(C["pob26"])} habitantes en el padrón oficial de 2026, {corto} elegirá {C["n_esc27"]} concejales en mayo de 2027'
+         + (f', {dif} más que en 2023, y la mayoría absoluta pasa a {C["may27"]}' if dif > 0 else f', como en 2023, con la mayoría absoluta en {C["may27"]}')
+         + '. Es la escala del artículo 179 de la Ley Electoral; el número exacto lo fijará el decreto de convocatoria. ')
+    c += par('dato', t)
+    if TX.get('candidatos'):
+        c += par('contexto', TX['candidatos'])
+    c += par('dato', (f'Las encuestas publicadas están en {x["enc"]}, y los resultados de cada elección, en {x["ficha"]}.' if x['enc']
+                      else f'Los resultados de cada elección están en {x["ficha"]}.'))
+    preguntas = [
+        (f'¿Quién ganó las municipales de 2023 en {corto}?',
+         f'{TX.get("lista_g1", nom(g1))[0].upper() + TX.get("lista_g1", nom(g1))[1:]}, con {n(g1["votos"])} votos ({p1(g1["pct"])} %) y {g1["esc"]} de los {H23["n_esc"]} concejales.'),
+        (f'¿Quién gobierna {corto}?', TX['faq_alcalde']),
+        (f'¿Cuántos concejales elegirá {corto} en 2027?',
+         f'{C["n_esc27"]}' + (f', {dif} más que en 2023' if dif > 0 else ', como en 2023') + f'. La mayoría absoluta será de {C["may27"]}.'),
+    ]
+    return dict(corto=f'{corto} ante el 23-M', titulo=TX['titulo'](x), entradilla=TX['entradilla'](x), cuerpo=c, preguntas=preguntas, tuit=TX['tuit'](x))
+
+
+def ciudad_generica(cod, **kw):
+    kw.setdefault('h2_alcaldes', f'Los alcaldes de {kw.get("corto_nombre", kw["lugar"])} desde 1979')
+    kw.setdefault('h2_hist', 'Quién ha ganado las municipales')
+    kw.setdefault('antetitulo', f'{kw.get("corto_nombre", kw["lugar"])}, ante el 23-M')
+    TEXTOS[cod] = dict(kw, pieza=lambda x: generica(x, TEXTOS[cod]))
+
+
+def _fa(urls):
+    """«Fuente: …» de la tabla de alcaldes: [(url, texto)]."""
+    return 'Fuente: ' + lista_y(f'<a href="{u}">{t}</a>' for u, t in urls) + '.'
+
+
+# ----------------------------------------------------------------------------------------------------------- MADRID
+MAD_23 = 'https://www.ultimahora.es/noticias/elecciones-28m/2023/06/17/1958799/madrid-ose-luis-martinez-almeida-proclamado-alcalde-mayoria-absoluta.html'
+ciudad_generica(
+    '28079', slug='madrid-municipales-23m', encuestas='madrid', lugar='Madrid',
+    alias={'MM-VQ': 'MM', 'AhoraMadrid': 'AM'},
+    nombres={'MM': 'Más Madrid', 'AM': 'Ahora Madrid', 'PODEMOS-IU-AV': 'Podemos-IU', 'IU-LV': 'IU', 'IU-MpM': 'IU-Madrid en Pie'},
+    lista_g1='la del PP de José Luis Martínez-Almeida',
+    investidura=(f'El 17 de junio de 2023, {lk(MAD_23, "Martínez-Almeida fue elegido alcalde con los votos de los 29 concejales del PP")}, la mayoría '
+                 'absoluta, sin necesidad de apoyos de otros grupos.'),
+    h2_alcaldes='Ocho alcaldes desde 1979',
+    alcaldes_txt=[
+        f'Enrique Tierno Galván (PSOE) fue alcalde desde 1979 aunque la UCD había sido la lista más votada, y murió en el cargo en 1986. Le sucedió Juan Barranco, '
+        f'hasta que una moción de censura dio la alcaldía en 1989 a Agustín Rodríguez Sahagún, del CDS. Desde 1991 el PP ha gobernado Madrid salvo entre 2015 y 2019: '
+        f'José María Álvarez del Manzano, Alberto Ruiz-Gallardón y Ana Botella. En 2015, Manuela Carmena (Ahora Madrid) fue investida con los votos de Ahora Madrid y '
+        f'del PSOE; en 2019, Martínez-Almeida, con los de PP, Ciudadanos y Vox ({lk(WIKI_ALC + "Madrid", "anexo de alcaldes de Madrid")}).'],
+    alcaldes=[('Enrique Tierno Galván', 'PSOE', 'PSOE', '1979', '1986'), ('Juan Barranco', 'PSOE', 'PSOE', '1986', '1989'),
+              ('Agustín Rodríguez Sahagún', 'CDS', 'CDS', '1989', '1991'), ('José María Álvarez del Manzano', 'PP', 'PP', '1991', '2003'),
+              ('Alberto Ruiz-Gallardón', 'PP', 'PP', '2003', '2011'), ('Ana Botella', 'PP', 'PP', '2011', '2015'),
+              ('Manuela Carmena', 'Ahora Madrid', 'IZQ', '2015', '2019'), ('José Luis Martínez-Almeida', 'PP', 'PP', '2019', 'en el cargo')],
+    fuente_alcaldes=_fa([(WIKI_ALC + 'Madrid', 'Wikipedia, alcaldes de Madrid'), (MAD_23, 'Última Hora (17-6-2023)')]),
+    fuentes=[(WIKI_ALC + 'Madrid', 'Wikipedia, anexo de alcaldes de Madrid'), (MAD_23, 'Última Hora, Almeida, proclamado alcalde con mayoría absoluta (17-6-2023)')],
+    faq_alcalde='José Luis Martínez-Almeida (PP), alcalde desde 2019. En 2023 fue reelegido con los 29 concejales de su grupo, la mayoría absoluta.',
+    titulo=lambda x: f'Almeida ganó en {x["n"](x["C"]["sec_gana_m23"]["PP"])} de las {x["n"](x["C"]["secciones"])} secciones de Madrid',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 29 de los 57 concejales. Más Madrid y el PSOE ganaron sobre todo '
+                          f'en Centro, Puente de Vallecas, Usera y Villaverde. En 2027 el pleno pasa a {x["C"]["n_esc27"]} concejales.'),
+    tuit=lambda x: (f'Madrid, mayo de 2023: la lista de Almeida fue la más votada en {x["n"](x["C"]["sec_gana_m23"]["PP"])} de las '
+                    f'{x["n"](x["C"]["secciones"])} secciones.\n\nEl mapa, sección a sección, y 44 años de alcaldes:'),
+)
+
+# -------------------------------------------------------------------------------------------------------- BARCELONA
+BCN_23 = 'https://naciodigital.cat/politica/els-vots-dels-comuns-i-el-pp-fan-alcalde-collboni.html'
+ciudad_generica(
+    '08019', slug='barcelona-municipales-23m', encuestas='barcelona', lugar='Barcelona',
+    alias={'BARCELONA E': 'BEC', 'BARCELONA EN COMÚ - C': 'BEC', 'BCN Canvi-Cs': 'BCNCANVI', 'PSUC': 'PSUC'},
+    nombres={'BEC': 'Barcelona en Comú', 'JUNTS': 'Junts', 'PSOE': 'PSC', 'BCNCANVI': 'Barcelona pel Canvi-Cs', 'PSUC': 'PSUC', 'VALENTS': 'Valents',
+             'IC': 'IC', 'IPC': 'IPC'},
+    cortos={'BEC': 'BComú', 'BCNCANVI': 'BCN Canvi-Cs'},
+    hist_nombres={'JUNTS': 'CiU y Junts', 'PSOE': 'el PSC', 'BEC': 'Barcelona en Comú'},
+    gen_nombres={'PSOE': 'el PSC', 'SUMAR': 'En Comú Podem'}, nom26={'PSOE': 'el PSC'},
+    lista_g1='la de Xavier Trias (Trias per Barcelona, con Junts)',
+    investidura=(f'Trias no fue alcalde. El 17 de junio de 2023, {lk(BCN_23, "Jaume Collboni (PSC) fue elegido con 23 votos")}: los 10 de su grupo, los 9 de '
+                 'Barcelona en Comú y los 4 del PP. Trias sumó los suyos y los de ERC, 16.'),
+    h2_alcaldes='Del PSC a Trias, Colau y Collboni',
+    alcaldes_txt=[
+        f'Los socialistas gobernaron Barcelona de 1979 a 2011 con Narcís Serra, Pasqual Maragall, Joan Clos y Jordi Hereu. Xavier Trias (CiU) les sucedió en 2011, '
+        f'Ada Colau (Barcelona en Comú) en 2015 y Jaume Collboni (PSC) en 2023 ({lk(WIKI_ALC + "Barcelona", "anexo de alcaldes de Barcelona")}).'],
+    alcaldes=[('Narcís Serra', 'PSC', 'PSOE', '1979', '1982'), ('Pasqual Maragall', 'PSC', 'PSOE', '1982', '1997'), ('Joan Clos', 'PSC', 'PSOE', '1997', '2006'),
+              ('Jordi Hereu', 'PSC', 'PSOE', '2006', '2011'), ('Xavier Trias', 'CiU', 'JUNTS', '2011', '2015'),
+              ('Ada Colau', 'Barcelona en Comú', 'IZQ', '2015', '2023'), ('Jaume Collboni', 'PSC', 'PSOE', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(WIKI_ALC + 'Barcelona', 'Wikipedia, alcaldes de Barcelona'), (BCN_23, 'NacióDigital (17-6-2023)')]),
+    fuentes=[(WIKI_ALC + 'Barcelona', 'Wikipedia, anexo de alcaldes de Barcelona'), (BCN_23, 'NacióDigital, los votos de los comunes y el PP hacen alcalde a Collboni (17-6-2023)')],
+    faq_alcalde='Jaume Collboni (PSC), alcalde desde junio de 2023 con los votos del PSC, Barcelona en Comú y el PP, aunque la lista de Xavier Trias fue la más votada.',
+    titulo=lambda x: f'Trias ganó Barcelona por {x["n"](x["C"]["m23_dif_votos"])} votos y gobierna Collboni',
+    entradilla=lambda x: (f'En mayo de 2023, tres listas quedaron entre el {x["p1"](x["C"]["m23_BARCELONA EN COMÚ - C_pct"])} % y el '
+                          f'{x["p1"](x["C"]["m23_TRIASXBCN-CM_pct"])} %. Collboni, segundo, es alcalde con los votos de los comunes y el PP. '
+                          f'En 2027 el pleno pasa de 41 a {x["C"]["n_esc27"]} concejales.'),
+    tuit=lambda x: (f'Barcelona, mayo de 2023: Trias, Collboni y Colau, en {x["p1"](x["C"]["m23_TRIASXBCN-CM_pct"] - x["C"]["m23_BARCELONA EN COMÚ - C_pct"])} puntos.\n\n'
+                    'Ganó Trias, gobierna Collboni. El mapa, sección a sección:'),
+)
+
+# ---------------------------------------------------------------------------------------------------------- VALÈNCIA
+VAL_23 = 'https://www.vilaweb.cat/noticies/pp-recupera-batllia-valencia-maria-jose-catala/'
+ciudad_generica(
+    '46250', slug='valencia-municipales-23m', encuestas='valencia', lugar='València',
+    alias={'COMPROMÍS': 'COMP', 'COMPROMÍS M': 'COMP', 'ACORD PER GUANYAR': 'COMP', 'C.M. COMPROMÍS': 'COMP', 'U.V.': 'UV', 'UV-CCV': 'UV', 'UV-LVE': 'UV'},
+    nombres={'COMP': 'Compromís', 'UV': 'Unió Valenciana', 'PODEM-EUPV:UNIDAS': 'Unides Podem-EU', 'PODEM - EUPV': 'Podem-EUPV', 'VALC': 'València en Comú',
+             'PCPV': 'PCPV', 'EUPV': 'EUPV'},
+    lista_g1='la del PP de María José Catalá',
+    investidura=(f'Nadie sumó la mayoría absoluta en la votación de alcalde. {lk(VAL_23, "Catalá fue proclamada alcaldesa con los 13 votos de su grupo")}, '
+                 'como cabeza de la lista más votada, porque los 4 concejales de Vox votaron a su propio candidato, Juan Manuel Badenas.'),
+    h2_alcaldes='De los socialistas a Barberá, Ribó y Catalá',
+    alcaldes_txt=[
+        f'Fernando Martínez Castellano (PSOE) fue alcalde en 1979, aunque la UCD había sido la lista más votada, y le siguieron Ricard Pérez Casado y '
+        f'Clementina Ródenas, también socialistas. Rita Barberá (PP) gobernó de 1991 a 2015; en 1991 la lista más votada había sido la del PSOE. '
+        f'Joan Ribó (Compromís) fue alcalde de 2015 a 2023 y María José Catalá (PP) lo es desde 2023 ({lk(WIKI_ALC + "Valencia", "anexo de alcaldes de Valencia")}).'],
+    alcaldes=[('Fernando Martínez Castellano', 'PSOE', 'PSOE', '1979', '1979'), ('Ricard Pérez Casado', 'PSOE', 'PSOE', '1979', '1988'),
+              ('Clementina Ródenas', 'PSOE', 'PSOE', '1988', '1991'), ('Rita Barberá', 'PP', 'PP', '1991', '2015'),
+              ('Joan Ribó', 'Compromís', 'IZQ', '2015', '2023'), ('María José Catalá', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(WIKI_ALC + 'Valencia', 'Wikipedia, alcaldes de Valencia'), (VAL_23, 'VilaWeb (17-6-2023)')]),
+    fuentes=[(WIKI_ALC + 'Valencia', 'Wikipedia, anexo de alcaldes de Valencia'), (VAL_23, 'VilaWeb, el PP recupera la alcaldía de València con María José Catalá (17-6-2023)')],
+    faq_alcalde='María José Catalá (PP), alcaldesa desde junio de 2023. Fue proclamada como cabeza de la lista más votada, con los 13 votos de su grupo.',
+    titulo=lambda x: f'Catalá gobierna València con 13 concejales de 33: el PP ganó en {x["C"]["sec_gana_m23"]["PP"]} de {x["C"]["secciones"]} secciones',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} %, 4 concejales menos que la mayoría absoluta. Compromís, '
+                          f'que tenía la alcaldía, se quedó en el {x["p1"](x["C"]["m23_ACORD PER GUANYAR_pct"])} %. En 2027 el pleno sigue en {x["C"]["n_esc27"]}.'),
+    tuit=lambda x: (f'València, mayo de 2023: el PP gana en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} secciones, pero se queda en 13 de 33 concejales.\n\n'
+                    'El mapa, sección a sección, y 44 años de alcaldes:'),
+)
+
+# ---------------------------------------------------------------------------------------------------------- ZARAGOZA
+ZGZ_WIKI = 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Zaragoza'
+ZGZ_23 = 'https://www.zaragoza.es/sede/servicio/agenda-institucional/attachment/5027'
+ZGZ_VOX = 'https://www.ultimahora.es/noticias/comunidades/2023/06/07/1952291/chueca-rechaza-formar-gobierno-coalicion-vox-posible-pide-responsabilidad.html'
+ciudad_generica(
+    '50297', slug='zaragoza-municipales-23m', encuestas='zaragoza', lugar='Zaragoza',
+    alias={'ZGZ': 'ZEC'},
+    nombres={'ZEC': 'Zaragoza en Común', 'PAR': 'PAR', 'CHA': 'CHA', 'PODEMOS-AV': 'Podemos', 'PODEMOS-EQUO': 'Podemos-Equo', 'EXISTE': 'Aragón Existe',
+             'CAA-IU': 'IU', 'PCE': 'PCE'},
+    cortos={'ZEC': 'ZeC'},
+    lista_g1='la del PP de Natalia Chueca',
+    investidura=(f'Natalia Chueca {lk(ZGZ_VOX, "rechazó un gobierno de coalición con Vox")} y {lk(ZGZ_23, "fue proclamada alcaldesa el 17 de junio de 2023 con 15 votos")}, '
+                 'los de su grupo, frente a los 10 de Lola Ranera (PSOE), los 4 de Julio Calvo (Vox) y los 2 de Elena Tomás (Zaragoza en Común).'),
+    h2_alcaldes='Tres elecciones seguidas sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'Los socialistas Ramón Sainz de Varanda y Antonio González Triviño gobernaron de 1979 a 1995, y Luisa Fernanda Rudi y José Atarés (PP), de 1995 a 2003. '
+        f'Juan Alberto Belloch (PSOE) fue alcalde de 2003 a 2015, también después de 2011, cuando la lista más votada fue la del PP. Lo mismo pasó en 2015 con '
+        f'Pedro Santisteve (Zaragoza en Común) y en 2019 con Jorge Azcón (PP), cuando ganó el PSOE: tres elecciones seguidas en las que la lista más votada no '
+        f'se quedó la alcaldía ({lk(ZGZ_WIKI, "alcaldes de Zaragoza")}).'],
+    alcaldes=[('Ramón Sainz de Varanda', 'PSOE', 'PSOE', '1979', '1986'), ('Antonio González Triviño', 'PSOE', 'PSOE', '1986', '1995'),
+              ('Luisa Fernanda Rudi', 'PP', 'PP', '1995', '2000'), ('José Atarés', 'PP', 'PP', '2000', '2003'),
+              ('Juan Alberto Belloch', 'PSOE', 'PSOE', '2003', '2015'), ('Pedro Santisteve', 'Zaragoza en Común', 'IZQ', '2015', '2019'),
+              ('Jorge Azcón', 'PP', 'PP', '2019', '2023'), ('Natalia Chueca', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(ZGZ_WIKI, 'Wikipedia (artículo «Ayuntamiento de Zaragoza»)'), (ZGZ_23, 'Ayuntamiento de Zaragoza, acuerdos del pleno del 17-6-2023')]),
+    fuentes=[(ZGZ_WIKI, 'Wikipedia, Ayuntamiento de Zaragoza (alcaldes)'), (ZGZ_23, 'Ayuntamiento de Zaragoza, extracto de acuerdos del pleno del 17-6-2023'),
+             (ZGZ_VOX, 'Última Hora (Europa Press), Chueca rechaza un gobierno de coalición con Vox (7-6-2023)')],
+    faq_alcalde='Natalia Chueca (PP), alcaldesa desde junio de 2023, con los 15 concejales de su grupo, a 1 de la mayoría absoluta.',
+    titulo=lambda x: 'En Zaragoza, la lista más votada se quedó sin alcaldía en 2011, 2015 y 2019',
+    entradilla=lambda x: (f'En 2023 el PP recuperó la primera plaza con el {x["p1"](x["C"]["m23_PP_pct"])} % y 15 de 31 concejales, y Natalia Chueca gobierna en minoría. '
+                          f'El PP fue el más votado en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} secciones. En 2027 el pleno pasa a {x["C"]["n_esc27"]}.'),
+    tuit=lambda x: ('Zaragoza: en 2011, 2015 y 2019 la lista más votada no se quedó la alcaldía.\n\n'
+                    f'En 2023, el PP ganó con 15 de 31 concejales y gobierna en minoría. El mapa, sección a sección:'),
+)
+
+# ----------------------------------------------------------------------------------------------------------- SEVILLA
+SEV_23 = 'https://vivirediciones.es/destacado/jose-luis-sanz-es-investido-alcalde-obteniendo-la-mayoria-de-votos/'
+ciudad_generica(
+    '41091', slug='sevilla-municipales-23m', encuestas='sevilla', lugar='Sevilla',
+    alias={'PSA': 'PA'},
+    nombres={'PA': 'Partido Andalucista', 'CON ANDALUCÍA': 'Con Andalucía', 'ADELANTE ANDALUCÍA': 'Adelante Andalucía', 'ADELANTE': 'Adelante Sevilla',
+             'PARTICIPA S': 'Participa Sevilla', 'GANEMOS': 'Ganemos', 'IU-CA': 'IU', 'IULV-CA': 'IU', 'IU-LV-CA': 'IU', 'PCE': 'PCE'},
+    lista_g1='la del PP de José Luis Sanz',
+    investidura=(f'Sin mayoría absoluta, {lk(SEV_23, "Sanz fue proclamado alcalde el 17 de junio de 2023 con los 14 votos de su grupo")}, como cabeza de la lista '
+                 'más votada. Antonio Muñoz (PSOE), el alcalde saliente, recibió 12; Cristina Peláez (Vox), 3, y Susana Hornillo (Con Andalucía), 1.'),
+    h2_alcaldes='Cinco veces sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'En Sevilla, la lista más votada se ha quedado cinco veces sin la alcaldía: en 1979 gobernó Luis Uruñuela (PSA) aunque ganó la UCD; '
+        f'en 1991, Alejandro Rojas-Marcos (PA) aunque ganó el PSOE; en 1999 y 2007, Alfredo Sánchez Monteseirín (PSOE) aunque ganó el PP, y en 2015, Juan Espadas '
+        f'(PSOE), también con el PP primero ({lk(WIKI_ALC + "Sevilla", "anexo de alcaldes de Sevilla")}).'],
+    alcaldes=[('Luis Uruñuela', 'PSA', 'LOCAL', '1979', '1983'), ('Manuel del Valle', 'PSOE', 'PSOE', '1983', '1991'),
+              ('Alejandro Rojas-Marcos', 'Partido Andalucista', 'LOCAL', '1991', '1995'), ('Soledad Becerril', 'PP', 'PP', '1995', '1999'),
+              ('Alfredo Sánchez Monteseirín', 'PSOE', 'PSOE', '1999', '2011'), ('Juan Ignacio Zoido', 'PP', 'PP', '2011', '2015'),
+              ('Juan Espadas', 'PSOE', 'PSOE', '2015', '2022'), ('Antonio Muñoz', 'PSOE', 'PSOE', '2022', '2023'), ('José Luis Sanz', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(WIKI_ALC + 'Sevilla', 'Wikipedia, alcaldes de Sevilla'), (SEV_23, 'Vivir Ediciones (17-6-2023)')]),
+    fuentes=[(WIKI_ALC + 'Sevilla', 'Wikipedia, anexo de alcaldes de Sevilla'), (SEV_23, 'Vivir Ediciones, José Luis Sanz es investido alcalde (17-6-2023)')],
+    faq_alcalde='José Luis Sanz (PP), alcalde desde junio de 2023, proclamado como cabeza de la lista más votada con los 14 votos de su grupo.',
+    titulo=lambda x: (f'El PSOE ganó en más secciones de Sevilla que el PP, pero el PP sacó {x["n"](x["C"]["m23_dif_votos"])} votos más'),
+    entradilla=lambda x: (f'En mayo de 2023, los socialistas fueron los más votados en {x["C"]["sec_gana_m23"]["PSOE"]} de las {x["C"]["secciones"]} secciones y '
+                          f'el PP en {x["C"]["sec_gana_m23"]["PP"]}, pero el PP ganó la ciudad con el {x["p1"](x["C"]["m23_PP_pct"])} % y José Luis Sanz es alcalde.'),
+    tuit=lambda x: (f'Sevilla, mayo de 2023: el PSOE gana en {x["C"]["sec_gana_m23"]["PSOE"]} secciones y el PP en {x["C"]["sec_gana_m23"]["PP"]}. '
+                    f'Pero el PP saca {x["n"](x["C"]["m23_dif_votos"])} votos más.\n\nCómo puede ser, en el mapa:'),
+)
+
+# ------------------------------------------------------------------------------------------------------------ MÁLAGA
+MAL_23 = 'https://vivirediciones.es/?p=346857'
+ciudad_generica(
+    '29067', slug='malaga-municipales-23m', encuestas='malaga', lugar='Málaga',
+    nombres={'CON ANDALUCÍA': 'Con Andalucía', 'ADELANTE': 'Adelante Málaga', 'MalagaAhora': 'Málaga Ahora', 'PA': 'Partido Andalucista', 'PSA': 'PSA',
+             'IU-CA': 'IU', 'IULV-CA': 'IU', 'IU-LV-CA': 'IU', 'IULV-CA-CLI': 'IU', 'PCE': 'PCE', 'PCE-PCA': 'PCE'},
+    lista_g1='la del PP de Francisco de la Torre',
+    investidura=(f'El 17 de junio de 2023 {lk(MAL_23, "De la Torre fue investido alcalde por séptima vez consecutiva")}, con su cuarta mayoría absoluta.'),
+    h2_alcaldes='Tres alcaldes en 44 años',
+    alcaldes_txt=[
+        f'Málaga ha tenido tres alcaldes desde 1979: Pedro Aparicio (PSOE) hasta 1995, Celia Villalobos (PP) hasta 2000 y, desde entonces, Francisco de la Torre (PP) '
+        f'({lk(WIKI_ALC + "Málaga", "anexo de alcaldes de Málaga")}).'],
+    alcaldes=[('Pedro Aparicio', 'PSOE', 'PSOE', '1979', '1995'), ('Celia Villalobos', 'PP', 'PP', '1995', '2000'),
+              ('Francisco de la Torre', 'PP', 'PP', '2000', 'en el cargo')],
+    fuente_alcaldes=_fa([(WIKI_ALC + 'Málaga', 'Wikipedia, alcaldes de Málaga'), (MAL_23, 'Vivir Ediciones (17-6-2023)')]),
+    fuentes=[(WIKI_ALC + 'Málaga', 'Wikipedia, anexo de alcaldes de Málaga'), (MAL_23, 'Vivir Ediciones (EFE), De la Torre, reelegido alcalde por séptima vez (17-6-2023)')],
+    faq_alcalde='Francisco de la Torre (PP), alcalde desde 2000. En 2023 fue investido por séptima vez, con mayoría absoluta.',
+    titulo=lambda x: f'De la Torre ganó en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} secciones de Málaga',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 17 de los 31 concejales, y Francisco de la Torre, alcalde desde 2000, '
+                          f'recuperó la mayoría absoluta. El PSOE solo fue el más votado en {x["C"]["sec_gana_m23"]["PSOE"]} secciones.'),
+    tuit=lambda x: (f'Málaga, mayo de 2023: De la Torre gana en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} secciones y recupera la mayoría absoluta.\n\n'
+                    'Alcalde desde 2000. El mapa, sección a sección:'),
+)
+
+# ------------------------------------------------------------------------------------------------------------ MURCIA
+MUR_WIKI = 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Murcia'
+MUR_BALLESTA = 'https://www.elespanol.com/espana/20260510/muere-alcalde-murcia-jose-ballesta-anos/1003744240201_0.html'
+MUR_PEREZ = 'https://www.elespanol.com/espana/20260511/rebeca-perez-convertira-primera-alcaldesa-historia-ayuntamiento-murcia-muerte-jose-ballesta/1003744240343_0.html'
+MUR_MOCION = 'https://www.que.es/2021/03/25/triunfa-mocion-censura-ayuntamiento-murcia-voto/'
+ciudad_generica(
+    '30030', slug='murcia-municipales-23m', encuestas='murcia', lugar='Murcia',
+    nombres={'PODEMOS+IU-VERDES+AV': 'Podemos-IU', 'MR-VE': 'Más Región', 'Es Ahora Mu': 'Ahora Murcia', 'CAMBIEMOS M': 'Cambiemos Murcia',
+             'PODEMOS-EQUO': 'Podemos-Equo', 'CM': 'Cambiemos Murcia', 'IURM': 'IU', 'IUV-RM': 'IU', 'IU-LV-RM': 'IU', '(IU+LV)RM': 'IU', 'PCE': 'PCE'},
+    lista_g1='la del PP de José Ballesta',
+    investidura=(f'José Ballesta (PP) recuperó así la alcaldía con mayoría absoluta. {lk(MUR_BALLESTA, "Murió el 10 de mayo de 2026")}, y '
+                 f'{lk(MUR_PEREZ, "Rebeca Pérez, también del PP, le sucedió")}: es la primera alcaldesa de Murcia.'),
+    h2_alcaldes='Del PSOE al PP, con una moción de censura en medio',
+    alcaldes_txt=[
+        f'Los socialistas José María Aroca, Antonio Bódalo y José Méndez gobernaron de 1979 a 1995, también tras las municipales de 1991, en las que el PP fue la lista más votada. Miguel Ángel Cámara (PP) fue alcalde 20 años, hasta 2015, y '
+        f'José Ballesta le sucedió. En 2021 {lk(MUR_MOCION, "una moción de censura")} dio la alcaldía al socialista José Antonio Serrano hasta 2023 '
+        f'({lk(MUR_WIKI, "alcaldes de Murcia")}).'],
+    alcaldes=[('José María Aroca', 'PSOE', 'PSOE', '1979', '1983'), ('Antonio Bódalo', 'PSOE', 'PSOE', '1983', '1987'),
+              ('José Méndez', 'PSOE', 'PSOE', '1987', '1995'), ('Miguel Ángel Cámara', 'PP', 'PP', '1995', '2015'),
+              ('José Ballesta', 'PP', 'PP', '2015', '2021'), ('José Antonio Serrano', 'PSOE', 'PSOE', '2021', '2023'),
+              ('José Ballesta', 'PP', 'PP', '2023', '2026'), ('Rebeca Pérez', 'PP', 'PP', '2026', 'en el cargo')],
+    fuente_alcaldes=_fa([(MUR_WIKI, 'Wikipedia, Ayuntamiento de Murcia'), (MUR_MOCION, 'Qué! (25-3-2021)'), (MUR_PEREZ, 'El Español (11-5-2026)')]),
+    fuentes=[(MUR_WIKI, 'Wikipedia, Ayuntamiento de Murcia (alcaldes)'), (MUR_MOCION, 'Qué!, triunfa la moción de censura en el Ayuntamiento de Murcia (25-3-2021)'),
+             (MUR_BALLESTA, 'El Español, muere el alcalde de Murcia, José Ballesta (10-5-2026)'),
+             (MUR_PEREZ, 'El Español, Rebeca Pérez será la primera alcaldesa de Murcia (11-5-2026)')],
+    faq_alcalde='Rebeca Pérez (PP), alcaldesa desde mayo de 2026, tras la muerte de José Ballesta, que había ganado las municipales de 2023 con mayoría absoluta.',
+    titulo=lambda x: f'El PP ganó en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} secciones de Murcia',
+    entradilla=lambda x: (f'José Ballesta sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 15 de 29 concejales. Vox fue tercero con el '
+                          f'{x["p1"](x["C"]["m23_VOX_pct"])} %. Desde mayo de 2026, tras la muerte de Ballesta, gobierna Rebeca Pérez.'),
+    tuit=lambda x: (f'Murcia, mayo de 2023: el PP gana en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} secciones.\n\n'
+                    'El mapa, sección a sección, y 44 años de alcaldes:'),
+)
+
+# ------------------------------------------------------------------------------------------------------------- PALMA
+PAL_WIKI = 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Palma'
+PAL_23 = 'https://www.ultimahora.es/noticias/elecciones-28m/2023/06/17/1958735/alcaldes-mallorca-jaime-martinez-nuevo-alcalde-palma.html'
+ciudad_generica(
+    '07040', slug='palma-municipales-23m', encuestas='palma', lugar='Palma',
+    alias={'MÉS-APIB': 'MÉS', 'PSM-IV-EN-APIB': 'MÉS', 'PSM-EN': 'PSM', 'PSM-NM': 'PSM', 'PSM-PSI': 'PSM', 'PSM-EN,ALT.': 'PSM'},
+    nombres={'MÉS': 'Més per Palma', 'PSM': 'PSM', 'EUIB - UNIDAS PODEMOS': 'Unidas Podemos', 'PODEMOS-EUIB': 'Podemos-EUIB', 'SOMPALMA': 'Som Palma',
+             'EL PI': 'El Pi', 'UM': 'Unió Mallorquina', 'PCIB': 'PCIB', 'EU-EV': 'EU-EV', 'GUANYEM PAL': 'Guanyem Palma'},
+    cortos={'EUIB - UNIDAS PODEMOS': 'Podemos', 'MÉS': 'Més'},
+    gen_nombres={'PSOE': 'el PSOE'},
+    lista_g1='la del PP de Jaime Martínez',
+    investidura=(f'Ningún candidato reunió la mayoría absoluta y {lk(PAL_23, "Jaime Martínez fue proclamado alcalde con los 11 votos de su grupo")}: Vox, con 6, '
+                 'votó a su candidato, Fulgencio Coll. Martínez gobierna en minoría.'),
+    h2_alcaldes='Tres veces sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'Ramón Aguiló (PSOE) fue alcalde de 1979 a 1991 aunque en 1979 la lista más votada había sido la de la UCD. Después gobernaron Joan Fageda y Catalina Cirer, '
+        f'del PP. En 2007 y en 2015, con el PP primero, la alcaldía fue para la izquierda: Aina Calvo (PSOE) en 2007, y José Hila (PSOE) y Antoni Noguera (Més) '
+        f'en 2015 ({lk(PAL_WIKI, "alcaldes de Palma")}).'],
+    alcaldes=[('Ramón Aguiló', 'PSOE', 'PSOE', '1979', '1991'), ('Joan Fageda', 'PP', 'PP', '1991', '2003'), ('Catalina Cirer', 'PP', 'PP', '2003', '2007'),
+              ('Aina Calvo', 'PSOE', 'PSOE', '2007', '2011'), ('Mateu Isern', 'PP', 'PP', '2011', '2015'), ('José Hila', 'PSOE', 'PSOE', '2015', '2017'),
+              ('Antoni Noguera', 'Més', 'IZQ', '2017', '2019'), ('José Hila', 'PSOE', 'PSOE', '2019', '2023'), ('Jaime Martínez', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(PAL_WIKI, 'Wikipedia, Ayuntamiento de Palma'), (PAL_23, 'Última Hora (17-6-2023)')]),
+    fuentes=[(PAL_WIKI, 'Wikipedia, Ayuntamiento de Palma (alcaldes)'), (PAL_23, 'Última Hora, Jaime Martínez, nuevo alcalde de Palma (17-6-2023)')],
+    faq_alcalde='Jaime Martínez (PP), alcalde desde junio de 2023. Fue proclamado como cabeza de la lista más votada, con los 11 votos de su grupo, y gobierna en minoría.',
+    titulo=lambda x: f'El PP gobierna Palma con 11 de 29 concejales y Vox fue tercero con el {x["p1"](x["C"]["m23_VOX_pct"])} %',
+    entradilla=lambda x: (f'En mayo de 2023 el PP sacó el {x["p1"](x["C"]["m23_PP_pct"])} % y ganó en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} '
+                          f'secciones; el PSOE, en {x["C"]["sec_gana_m23"]["PSOE"]}. Jaime Martínez es alcalde en minoría.'),
+    tuit=lambda x: (f'Palma, mayo de 2023: PP {x["p1"](x["C"]["m23_PP_pct"])} %, PSOE {x["p1"](x["C"]["m23_PSIB-PSOE_pct"])} %, Vox {x["p1"](x["C"]["m23_VOX_pct"])} %.\n\n'
+                    'El PP gobierna en minoría con 11 de 29. El mapa, sección a sección:'),
+)
+
+# ----------------------------------------------------------------------------------------------- LAS PALMAS DE G. C.
+LPA_WIKI = 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Las_Palmas_de_Gran_Canaria'
+LPA_23 = 'https://diariodeavisos.elespanol.com/2023/06/los-ayuntamientos-canarios-se-constituyen-menos-uno-y-sin-sorpresa-en-las-grandes-ciudades/'
+ciudad_generica(
+    '35016', slug='las-palmas-de-gran-canaria-municipales-23m', encuestas='las-palmas-de-gran-canaria', lugar='Las Palmas de Gran Canaria',
+    corto_nombre='Las Palmas de Gran Canaria',
+    nombres={'NC-FAC': 'Nueva Canarias', 'NC-FA': 'Nueva Canarias', 'USP': 'Unidas Sí Podemos', 'UPC': 'UPC', 'UXGC': 'Unidos por Gran Canaria',
+             'LPGC PUEDE': 'LPGC Puede', 'PODEMOS-IU-EQUO': 'Podemos-IU', 'ICAN': 'ICAN', 'ICU': 'ICU', 'CGCA': 'Compromiso por Gran Canaria'},
+    cortos={'NC-FAC': 'NC', 'USP': 'Podemos', 'UXGC': 'UxGC'},
+    lista_g1='la del PSOE de Carolina Darias',
+    investidura=(f'Darias es alcaldesa {lk(LPA_23, "con los 12 concejales del PSOE, los 2 de Nueva Canarias y el de Unidas Sí Podemos")}: 15, la mayoría '
+                 'absoluta justa.'),
+    h2_alcaldes='Siete alcaldes en los primeros 16 años',
+    alcaldes_txt=[
+        f'Entre 1979 y 1995, la alcaldía de Las Palmas de Gran Canaria pasó por 7 alcaldes de 5 partidos: UPC, PSOE, UCD, CDS y PP. José Manuel Soria (PP) '
+        f'gobernó de 1995 a 2003, y desde entonces se han alternado el PP y el PSOE ({lk(LPA_WIKI, "alcaldes de Las Palmas de Gran Canaria")}).'],
+    alcaldes=[('Manuel Bermejo', 'UPC', 'LOCAL', '1979', '1980'), ('Francisco Zumaquero', 'PSOE', 'PSOE', '1980', '1980'),
+              ('Juan Rodríguez Doreste', 'PSOE', 'PSOE', '1980', '1982'), ('Diego Villegas', 'UCD', 'UCD', '1982', '1983'),
+              ('Juan Rodríguez Doreste', 'PSOE', 'PSOE', '1983', '1987'), ('José Vicente León', 'CDS', 'CDS', '1987', '1990'),
+              ('Emilio Mayoral', 'PSOE', 'PSOE', '1990', '1991'), ('José Vicente León', 'CDS', 'CDS', '1991', '1992'),
+              ('José Sintes', 'PP', 'PP', '1992', '1993'), ('Emilio Mayoral', 'PSOE', 'PSOE', '1993', '1995'),
+              ('José Manuel Soria', 'PP', 'PP', '1995', '2003'), ('Josefa Luzardo', 'PP', 'PP', '2003', '2007'),
+              ('Jerónimo Saavedra', 'PSOE', 'PSOE', '2007', '2011'), ('Juan José Cardona', 'PP', 'PP', '2011', '2015'),
+              ('Augusto Hidalgo', 'PSOE', 'PSOE', '2015', '2023'), ('Carolina Darias', 'PSOE', 'PSOE', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(LPA_WIKI, 'Wikipedia, Ayuntamiento de Las Palmas de Gran Canaria'), (LPA_23, 'Diario de Avisos (junio de 2023)')]),
+    fuentes=[(LPA_WIKI, 'Wikipedia, Ayuntamiento de Las Palmas de Gran Canaria (alcaldes)'),
+             (LPA_23, 'Diario de Avisos, los ayuntamientos canarios se constituyen sin sorpresa en las grandes ciudades (junio de 2023)')],
+    faq_alcalde='Carolina Darias (PSOE), alcaldesa desde junio de 2023, con los votos del PSOE, Nueva Canarias y Unidas Sí Podemos.',
+    titulo=lambda x: f'El PSOE ganó en {x["C"]["sec_gana_m23"]["PSOE"]} de las {x["C"]["secciones"]} secciones de Las Palmas de Gran Canaria',
+    entradilla=lambda x: (f'Carolina Darias sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PSOE_pct"])} % y 12 de 29 concejales, y es alcaldesa con los votos de '
+                          f'Nueva Canarias y Podemos. En el 29N, el PP fue el más votado por {x["n"](x["C"]["g26_PP_votos"] - x["C"]["g26_PSOE_votos"])} votos, pero el PSOE '
+                          f'ganó en {x["C"]["sec_gana_g26"]["PSOE"]} de las {x["n"](x["C"]["secciones_g26"])} secciones.'),
+    tuit=lambda x: (f'Las Palmas de Gran Canaria, mayo de 2023: el PSOE gana en {x["C"]["sec_gana_m23"]["PSOE"]} de las {x["C"]["secciones"]} secciones.\n\n'
+                    'Y solo vota la mitad del censo. El mapa, sección a sección:'),
+)

@@ -1,0 +1,846 @@
+{
+ "slug": "murcia-municipales-23m",
+ "cod": "30030",
+ "nombre": "Murcia",
+ "titulo": "El PP ganó en 360 de las 387 secciones de Murcia",
+ "entradilla": "José Ballesta sacó en mayo de 2023 el 45,4 % y 15 de 29 concejales. Vox fue tercero con el 18,8 %. Desde mayo de 2026, tras la muerte de Ballesta, gobierna Rebeca Pérez.",
+ "tuit": "Murcia, mayo de 2023: el PP gana en 360 de las 387 secciones.\n\nEl mapa, sección a sección, y 44 años de alcaldes:",
+ "lugar": "Murcia",
+ "antetitulo": "Murcia, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Ayuntamiento_de_Murcia",
+   "Wikipedia, Ayuntamiento de Murcia (alcaldes)"
+  ],
+  [
+   "https://www.que.es/2021/03/25/triunfa-mocion-censura-ayuntamiento-murcia-voto/",
+   "Qué!, triunfa la moción de censura en el Ayuntamiento de Murcia (25-3-2021)"
+  ],
+  [
+   "https://www.elespanol.com/espana/20260510/muere-alcalde-murcia-jose-ballesta-anos/1003744240201_0.html",
+   "El Español, muere el alcalde de Murcia, José Ballesta (10-5-2026)"
+  ],
+  [
+   "https://www.elespanol.com/espana/20260511/rebeca-perez-convertira-primera-alcaldesa-historia-ayuntamiento-murcia-muerte-jose-ballesta/1003744240343_0.html",
+   "El Español, Rebeca Pérez será la primera alcaldesa de Murcia (11-5-2026)"
+  ]
+ ],
+ "variables": {
+  "pob26": 486453,
+  "pob22": 462979,
+  "pob96": 345759,
+  "crec96": 40.691348598301126,
+  "crec22": 23474,
+  "puesto": 7,
+  "m23_part": 65.67610339370493,
+  "m23_censo": 335533,
+  "m23_votantes": 220365,
+  "m23_esc": 29,
+  "m23_may": 15,
+  "m23_g1_pct": 45.35813885219434,
+  "m23_g1_votos": 98888,
+  "m23_g1_esc": 15,
+  "m23_g2_pct": 24.321150741230003,
+  "m23_g2_votos": 53024,
+  "m23_g2_esc": 8,
+  "m23_dif_votos": 45864,
+  "m23_n_listas": 12,
+  "m23_PP_pct": 45.35813885219434,
+  "m23_PP_votos": 98888,
+  "m23_PP_esc": 15,
+  "m23_PSOE_pct": 24.321150741230003,
+  "m23_PSOE_votos": 53024,
+  "m23_PSOE_esc": 8,
+  "m23_VOX_pct": 18.754128137384413,
+  "m23_VOX_votos": 40887,
+  "m23_VOX_esc": 6,
+  "m23_PODEMOS+IU-VERDES+AV_pct": 4.546913987964186,
+  "m23_PODEMOS+IU-VERDES+AV_votos": 9913,
+  "m23_PODEMOS+IU-VERDES+AV_esc": 0,
+  "m23_MR-VE_pct": 1.7806032584764422,
+  "m23_MR-VE_votos": 3882,
+  "m23_MR-VE_esc": 0,
+  "m23_CS_pct": 1.7246440628210773,
+  "m23_CS_votos": 3760,
+  "m23_CS_esc": 0,
+  "m23_H.O.P.E._pct": 1.0980845442536327,
+  "m23_H.O.P.E._votos": 2394,
+  "m23_H.O.P.E._esc": 0,
+  "m23_POR MI REGIÓN_pct": 0.4316196976368707,
+  "m23_POR MI REGIÓN_votos": 941,
+  "m23_POR MI REGIÓN_esc": 0,
+  "m23_ML_pct": 0.2811720240716278,
+  "m23_ML_votos": 613,
+  "m23_ML_esc": 0,
+  "m23_3E_pct": 0.27199838543960075,
+  "m23_3E_votos": 593,
+  "m23_3E_esc": 0,
+  "m23_VALORES_pct": 0.22979964773227654,
+  "m23_VALORES_votos": 501,
+  "m23_VALORES_esc": 0,
+  "m23_P.C.P.E._pct": 0.1839314545721415,
+  "m23_P.C.P.E._votos": 401,
+  "m23_P.C.P.E._esc": 0,
+  "dif_1_4": 40.81122486423015,
+  "rank_dif_1_4": 26,
+  "rank_g1_pct": 7,
+  "n_esc27": 29,
+  "may27": 15,
+  "gana_mun": {
+   "1979": "PSOE",
+   "1983": "PSOE",
+   "1987": "PSOE",
+   "1991": "PP",
+   "1995": "PP",
+   "1999": "PP",
+   "2003": "PP",
+   "2007": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2019": "PP",
+   "2023": "PP"
+  },
+  "mun_cuenta": {
+   "PP": 9,
+   "PSOE": 3
+  },
+  "g26_part": 82.23587644926799,
+  "g26_g1": "PP",
+  "g26_g1_pct": 42.429632692636744,
+  "g26_g2": "PSOE",
+  "g26_g2_pct": 24.82711173216221,
+  "g26_g1_votos": 119027,
+  "g26_g2_votos": 69647,
+  "g26_PP_pct": 42.429632692636744,
+  "g26_PP_votos": 119027,
+  "g26_PSOE_pct": 24.82711173216221,
+  "g26_PSOE_votos": 69647,
+  "g26_VOX_pct": 24.026122169622997,
+  "g26_VOX_votos": 67400,
+  "g26_FA_pct": 4.2338019734215475,
+  "g26_FA_votos": 11877,
+  "g26_SALF_pct": 1.8932156504876518,
+  "g26_SALF_votos": 5311,
+  "g26_ESCAÑOS EN BLANCO_pct": 0.5104659784406548,
+  "g26_ESCAÑOS EN BLANCO_votos": 1432,
+  "g23_part": 72.87287920992657,
+  "gen_gana": {
+   "1977": "UCD",
+   "1979": "UCD",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PSOE",
+   "1993": "PP",
+   "1996": "PP",
+   "2000": "PP",
+   "2004": "PP",
+   "2008": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2016": "PP",
+   "abr. 2019": "PP",
+   "nov. 2019": "PP",
+   "2023": "PP",
+   "29N": "PP"
+  },
+  "gen_n_pp": 12,
+  "gen_n_psoe": 3,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "PP": 12,
+   "PSOE": 3,
+   "UCD": 2
+  },
+  "part_m_menos": 12,
+  "part_n": 12,
+  "dif_part_23": 7.196775816221631,
+  "dif_part_23_26": 16.559773055563056,
+  "secciones": 387,
+  "secciones_mapa": 387,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "PP": 360,
+   "PSOE": 22,
+   "VOX": 5
+  },
+  "barrios_m23": {
+   "PP": [
+    [
+     "El Palmar",
+     19,
+     20
+    ],
+    [
+     "El Carmen",
+     19,
+     19
+    ],
+    [
+     "Santa María de Gracia",
+     13,
+     13
+    ],
+    [
+     "Vista Alegre",
+     13,
+     13
+    ],
+    [
+     "Infante Juan Manuel",
+     13,
+     13
+    ],
+    [
+     "Puente Tocinos",
+     12,
+     13
+    ],
+    [
+     "Cabezo de Torres",
+     11,
+     11
+    ],
+    [
+     "La Alberca",
+     10,
+     10
+    ],
+    [
+     "Beniaján",
+     10,
+     10
+    ],
+    [
+     "San Antón",
+     9,
+     9
+    ],
+    [
+     "Sangonera la Verde",
+     9,
+     9
+    ],
+    [
+     "San Miguel",
+     8,
+     8
+    ],
+    [
+     "La Fama",
+     7,
+     7
+    ],
+    [
+     "Santiago y Zaraiche",
+     7,
+     7
+    ],
+    [
+     "Garres y Lages",
+     7,
+     7
+    ],
+    [
+     "Torreagüera",
+     7,
+     7
+    ],
+    [
+     "Churra",
+     6,
+     7
+    ],
+    [
+     "La Flota",
+     6,
+     6
+    ],
+    [
+     "El Esparragal",
+     6,
+     6
+    ],
+    [
+     "Zarandona",
+     6,
+     6
+    ],
+    [
+     "El Raal",
+     6,
+     6
+    ],
+    [
+     "Aljucer",
+     6,
+     6
+    ],
+    [
+     "San Antolín",
+     5,
+     5
+    ],
+    [
+     "El Puntal",
+     5,
+     5
+    ],
+    [
+     "Santo Ángel",
+     5,
+     5
+    ],
+    [
+     "San Benito - Progreso",
+     5,
+     5
+    ],
+    [
+     "San Benito - Patiño",
+     5,
+     5
+    ],
+    [
+     "Alquerías",
+     5,
+     5
+    ],
+    [
+     "La Ñora",
+     5,
+     5
+    ],
+    [
+     "San Basilio",
+     4,
+     5
+    ],
+    [
+     "El Ranero",
+     4,
+     4
+    ],
+    [
+     "San Juan",
+     4,
+     4
+    ],
+    [
+     "Llano de Brujas",
+     4,
+     4
+    ],
+    [
+     "Los Dolores",
+     4,
+     4
+    ],
+    [
+     "San José de la Vega",
+     4,
+     4
+    ],
+    [
+     "Sangonera la Seca",
+     4,
+     4
+    ],
+    [
+     "La Paz",
+     3,
+     4
+    ],
+    [
+     "Vistabella",
+     3,
+     4
+    ],
+    [
+     "San Nicolás",
+     3,
+     3
+    ],
+    [
+     "San Lorenzo",
+     3,
+     3
+    ],
+    [
+     "Santa Eulalia",
+     3,
+     3
+    ],
+    [
+     "La Purísima-Barriomar",
+     3,
+     3
+    ],
+    [
+     "Monteagudo",
+     3,
+     3
+    ],
+    [
+     "Casillas",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Javalí Nuevo",
+     3,
+     4
+    ]
+   ],
+   "VOX": [
+    [
+     "Era Alta",
+     3,
+     3
+    ]
+   ]
+  },
+  "empates_m23": 0,
+  "secciones_g26": 389,
+  "sec_gana_g26": {
+   "PP": 354,
+   "PSOE": 25,
+   "VOX": 9,
+   "EMPATE": 1
+  },
+  "barrios_g26": {
+   "PP": [
+    [
+     "El Palmar",
+     18,
+     20
+    ],
+    [
+     "El Carmen",
+     16,
+     19
+    ],
+    [
+     "Santa María de Gracia",
+     13,
+     13
+    ],
+    [
+     "Vista Alegre",
+     13,
+     13
+    ],
+    [
+     "Infante Juan Manuel",
+     12,
+     13
+    ],
+    [
+     "Puente Tocinos",
+     12,
+     13
+    ],
+    [
+     "Cabezo de Torres",
+     10,
+     11
+    ],
+    [
+     "La Alberca",
+     9,
+     10
+    ],
+    [
+     "Beniaján",
+     9,
+     10
+    ],
+    [
+     "San Antón",
+     9,
+     9
+    ],
+    [
+     "Sangonera la Verde",
+     9,
+     9
+    ],
+    [
+     "San Miguel",
+     8,
+     8
+    ],
+    [
+     "Churra",
+     7,
+     7
+    ],
+    [
+     "Santiago y Zaraiche",
+     7,
+     7
+    ],
+    [
+     "Garres y Lages",
+     7,
+     7
+    ],
+    [
+     "Torreagüera",
+     7,
+     7
+    ],
+    [
+     "La Fama",
+     6,
+     7
+    ],
+    [
+     "Santiago el Mayor",
+     6,
+     7
+    ],
+    [
+     "La Flota",
+     6,
+     6
+    ],
+    [
+     "El Esparragal",
+     6,
+     6
+    ],
+    [
+     "Zarandona",
+     6,
+     6
+    ],
+    [
+     "El Raal",
+     6,
+     6
+    ],
+    [
+     "Algezares",
+     6,
+     6
+    ],
+    [
+     "Aljucer",
+     6,
+     6
+    ],
+    [
+     "El Puntal",
+     5,
+     5
+    ],
+    [
+     "Santo Ángel",
+     5,
+     5
+    ],
+    [
+     "San Benito - Progreso",
+     5,
+     5
+    ],
+    [
+     "San Benito - Patiño",
+     5,
+     5
+    ],
+    [
+     "Alquerías",
+     5,
+     5
+    ],
+    [
+     "La Ñora",
+     5,
+     5
+    ],
+    [
+     "San Basilio",
+     4,
+     5
+    ],
+    [
+     "San Antolín",
+     4,
+     5
+    ],
+    [
+     "El Ranero",
+     4,
+     4
+    ],
+    [
+     "San Juan",
+     4,
+     4
+    ],
+    [
+     "Llano de Brujas",
+     4,
+     4
+    ],
+    [
+     "Los Dolores",
+     4,
+     4
+    ],
+    [
+     "San José de la Vega",
+     4,
+     4
+    ],
+    [
+     "Javalí Nuevo",
+     4,
+     4
+    ],
+    [
+     "San Nicolás",
+     3,
+     3
+    ],
+    [
+     "San Lorenzo",
+     3,
+     3
+    ],
+    [
+     "Santa Eulalia",
+     3,
+     3
+    ],
+    [
+     "La Purísima-Barriomar",
+     3,
+     3
+    ],
+    [
+     "Monteagudo",
+     3,
+     3
+    ],
+    [
+     "Casillas",
+     3,
+     3
+    ],
+    [
+     "San Ginés",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "La Paz",
+     3,
+     4
+    ],
+    [
+     "Vistabella",
+     3,
+     4
+    ]
+   ]
+  },
+  "sec_sin_g26": 0,
+  "renta_anyo": 2024,
+  "part_q1": 59.5669749494702,
+  "part_q5": 73.50516555490009,
+  "renta_q1_max": 17980.0,
+  "renta_q5_min": 27512.0,
+  "renta_min": 10431.0,
+  "renta_max": 57769.0,
+  "renta_min_sec": "La Paz · secc. 02-039",
+  "renta_max_sec": "San Miguel · secc. 02-011",
+  "part_sec_min": 30.89005235602094,
+  "part_sec_max": 85.60767590618337,
+  "part_sec_min_nom": "La Paz · secc. 02-039",
+  "part_sec_max_nom": "Sección 06-026",
+  "ciudad_renta_uc": 22412.77653552222,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 41.599834608446585,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.17197665760978906,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.346546090510439,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.17132454131831643,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 61.523401881590665,
+    "n_esc": 0,
+    "l1_pct": 44.14205344585091,
+    "l1_esc": 0,
+    "l1_votos": 50216,
+    "l2_pct": 40.898382559774966,
+    "l2_esc": 0,
+    "l2_votos": 46526,
+    "l3_pct": 9.868143459915611,
+    "l3_esc": 0,
+    "l3_votos": 11226
+   },
+   "1983": {
+    "part": 64.6537442836311,
+    "n_esc": 0,
+    "l1_pct": 48.614126473905074,
+    "l1_esc": 0,
+    "l1_votos": 63369,
+    "l2_pct": 41.098265452509,
+    "l2_esc": 0,
+    "l2_votos": 53572,
+    "l3_pct": 7.085484576259484,
+    "l3_esc": 0,
+    "l3_votos": 9236
+   },
+   "1987": {
+    "part": 71.49439619006549,
+    "n_esc": 0,
+    "l1_pct": 37.71643264662421,
+    "l1_esc": 0,
+    "l1_votos": 56919,
+    "l2_pct": 34.53910531233227,
+    "l2_esc": 0,
+    "l2_votos": 52124,
+    "l3_pct": 16.97666867665476,
+    "l3_esc": 0,
+    "l3_votos": 25620
+   },
+   "1991": {
+    "part": 65.61716296811447,
+    "n_esc": 0,
+    "l1_pct": 40.871171031561545,
+    "l1_esc": 0,
+    "l1_votos": 63298,
+    "l2_pct": 39.854202179864664,
+    "l2_esc": 0,
+    "l2_votos": 61723,
+    "l3_pct": 9.765483754326153,
+    "l3_esc": 0,
+    "l3_votos": 15124
+   },
+   "1995": {
+    "part": 76.51692270261434,
+    "n_esc": 0,
+    "l1_pct": 59.13555403536279,
+    "l1_esc": 0,
+    "l1_votos": 118429,
+    "l2_pct": 25.056549506408945,
+    "l2_esc": 0,
+    "l2_votos": 50180,
+    "l3_pct": 13.285763505719864,
+    "l3_esc": 0,
+    "l3_votos": 26607
+   },
+   "1999": {
+    "part": 65.89933122140091,
+    "n_esc": 29,
+    "l1_pct": 57.68350718129962,
+    "l1_esc": 18,
+    "l1_votos": 107394,
+    "l2_pct": 31.20186058503153,
+    "l2_esc": 9,
+    "l2_votos": 58091,
+    "l3_pct": 7.2221207661485245,
+    "l3_esc": 2,
+    "l3_votos": 13446
+   },
+   "2003": {
+    "part": 69.3051217669994,
+    "n_esc": 29,
+    "l1_pct": 60.05557228098056,
+    "l1_esc": 19,
+    "l1_votos": 121684,
+    "l2_pct": 30.61558886382817,
+    "l2_esc": 10,
+    "l2_votos": 62033,
+    "l3_pct": 4.937345461185772,
+    "l3_esc": 0,
+    "l3_votos": 10004
+   },
+   "2007": {
+    "part": 66.23766240639306,
+    "n_esc": 29,
+    "l1_pct": 61.28238043183938,
+    "l1_esc": 19,
+    "l1_votos": 122213,
+    "l2_pct": 29.712775666161885,
+    "l2_esc": 9,
+    "l2_votos": 59255,
+    "l3_pct": 5.779085976753282,
+    "l3_esc": 1,
+    "l3_votos": 11525
+   },
+   "2011": {
+    "part": 66.43736691944568,
+    "n_esc": 29,
+    "l1_pct": 60.710655891378785,
+    "l1_esc": 19,
+    "l1_votos": 123052,
+    "l2_pct": 19.482845386459843,
+    "l2_esc": 6,
+    "l2_votos": 39489,
+    "l3_pct": 7.801229487976476,
+    "l3_esc": 2,
+    "l3_votos": 15812
+   },
+   "2015": {
+    "part": 64.73278196866892,
+    "n_esc": 29,
+    "l1_pct": 37.559431831689054,
+    "l1_esc": 12,
+    "l1_votos": 75837,
+    "l2_pct": 19.59368437735251,
+    "l2_esc": 6,
+    "l2_votos": 39562,
+    "l3_pct": 15.439399342287729,
+    "l3_esc": 5,
+    "l3_votos": 31174
+   },
+   "2019": {
+    "part": 63.930317043983386,
+    "n_esc": 29,
+    "l1_pct": 34.929935202690025,
+    "l1_esc": 11,
+    "l1_votos": 72612,
+    "l2_pct": 28.8946935476888,
+    "l2_esc": 9,
+    "l2_votos": 60066,
+    "l3_pct": 13.475627648776452,
+    "l3_esc": 4,
+    "l3_votos": 28013
+   },
+   "2023": {
+    "part": 65.67610339370493,
+    "n_esc": 29,
+    "l1_pct": 45.35813885219434,
+    "l1_esc": 15,
+    "l1_votos": 98888,
+    "l2_pct": 24.321150741230003,
+    "l2_esc": 8,
+    "l2_votos": 53024,
+    "l3_pct": 18.754128137384413,
+    "l3_esc": 6,
+    "l3_votos": 40887
+   }
+  },
+  "max_g1_pct": 61.28238043183938,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 17.197665760978907,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 34.6546090510439,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 17.132454131831643,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": -2.468861498855155,
+  "crec96_abs": 140694
+ }
+}

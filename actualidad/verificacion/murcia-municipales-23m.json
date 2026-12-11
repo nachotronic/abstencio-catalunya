@@ -1,0 +1,301 @@
+{
+  "pieza": "murcia-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 360 de las 387 secciones",
+      "cifra": "360",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 360 de las 387 secciones de Murcia",
+      "cifra": "387",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Ballesta sacó en mayo de 2023 el 45,4 % y 15 de 29 concejales.",
+      "cifra": "45,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 45,4 % y 15 de 29 concejales. Vox",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "de 2023 el 45,4 % y 15 de 29 concejales. Vox fue",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "concejales. Vox fue tercero con el 18,8 %. Desde mayo de 2026,",
+      "cifra": "18,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "del PP de José Ballesta: 98.888 votos, el 45,4 % de",
+      "cifra": "98.888",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Ballesta: 98.888 votos, el 45,4 % de los válidos, y",
+      "cifra": "45,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "45,4 % de los válidos, y 15 de los 29 concejales.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "los válidos, y 15 de los 29 concejales. Entraron",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (24,3 %, 8) y Vox (18,8 %,",
+      "cifra": "24,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (24,3 %, 8) y Vox (18,8 %, 6).",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (24,3 %, 8) y Vox (18,8 %, 6). La mayoría absoluta",
+      "cifra": "18,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(24,3 %, 8) y Vox (18,8 %, 6). La mayoría absoluta",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 15.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "es el del PP en 2007: el 61,3 %.",
+      "cifra": "61,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 360 de las 387 secciones",
+      "cifra": "360",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votada en 360 de las 387 secciones censales;",
+      "cifra": "387",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 22 y Vox, en 5. Toca una",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 22 y Vox, en 5. Toca una sección para",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"VOX\"])"
+    },
+    {
+      "texto": "votado en Murcia, con el 42,4 %, por delante del PSOE",
+      "cifra": "42,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (24,8 %), Vox (24,0 %) y Frente",
+      "cifra": "24,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (24,8 %), Vox (24,0 %) y Frente Amplio (4,2",
+      "cifra": "24,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(24,0 %) y Frente Amplio (4,2 %). El PP ganó en 354",
+      "cifra": "4,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (4,2 %). El PP ganó en 354 de las 389 secciones;",
+      "cifra": "354",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 354 de las 389 secciones; el PSOE,",
+      "cifra": "389",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "389 secciones; el PSOE, en 25 y Vox, en 9, y en 1",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 25 y Vox, en 9, y en 1 hubo empate.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "PSOE, en 25 y Vox, en 9, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Murcia en 12; el PSOE, en 3 (1982,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Murcia en 12; el PSOE, en 3 (1982, 1986 y 1989)",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][36][1])"
+    },
+    {
+      "texto": "1986 y 1989) y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 65,7 % del censo, 7,2 puntos",
+      "cifra": "65,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 65,7 % del censo, 7,2 puntos menos que en",
+      "cifra": "7,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 59,6 % del censo; en el de",
+      "cifra": "59,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 73,5 %. La sección que menos",
+      "cifra": "73,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "en La Paz, se quedó en el 30,9 %. Son datos de barrios,",
+      "cifra": "30,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "Murcia tenía 345.759 habitantes en 1996 y",
+      "cifra": "345.759",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "345.759 habitantes en 1996 y 486.453 en el padrón oficial",
+      "cifra": "486.453",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 40,7 % más. Es la 7.ª ciudad",
+      "cifra": "40,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.413 euros, está por debajo",
+      "cifra": "22.413",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 17,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,2 % de sus vecinos nació",
+      "cifra": "17,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 34,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 34,7 % de los mayores de",
+      "cifra": "34,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 486.453 habitantes en el padrón",
+      "cifra": "486.453",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Murcia elegirá 29 concejales en mayo de",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 15. Es la escala del artículo",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (29 en total)",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Murcia, de 345.759 a 486.453 habitantesPoblación",
+      "cifra": "345.759",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Murcia, de 345.759 a 486.453 habitantesPoblación",
+      "cifra": "486.453",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/murcia-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Ángel Cámara (PP) fue alcalde 20 años, hasta 2015, y",
+      "fuente": "https://es.wikipedia.org/wiki/Ayuntamiento_de_Murcia"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "34,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

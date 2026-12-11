@@ -1,0 +1,903 @@
+{
+ "slug": "barcelona-municipales-23m",
+ "cod": "08019",
+ "nombre": "Barcelona",
+ "titulo": "Trias ganó Barcelona por 17.556 votos y gobierna Collboni",
+ "entradilla": "En mayo de 2023, tres listas quedaron entre el 19,8 % y el 22,5 %. Collboni, segundo, es alcalde con los votos de los comunes y el PP. En 2027 el pleno pasa de 41 a 43 concejales.",
+ "tuit": "Barcelona, mayo de 2023: Trias, Collboni y Colau, en 2,7 puntos.\n\nGanó Trias, gobierna Collboni. El mapa, sección a sección:",
+ "lugar": "Barcelona",
+ "antetitulo": "Barcelona, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Barcelona",
+   "Wikipedia, anexo de alcaldes de Barcelona"
+  ],
+  [
+   "https://naciodigital.cat/politica/els-vots-dels-comuns-i-el-pp-fan-alcalde-collboni.html",
+   "NacióDigital, los votos de los comunes y el PP hacen alcalde a Collboni (17-6-2023)"
+  ]
+ ],
+ "variables": {
+  "pob26": 1729553,
+  "pob22": 1636193,
+  "pob96": 1508805,
+  "crec96": 14.630651409559214,
+  "crec22": 93360,
+  "puesto": 2,
+  "m23_part": 59.510265596747026,
+  "m23_censo": 1129306,
+  "m23_votantes": 672053,
+  "m23_esc": 41,
+  "m23_may": 21,
+  "m23_g1_pct": 22.452857396063965,
+  "m23_g1_votos": 149479,
+  "m23_g1_esc": 11,
+  "m23_g2_pct": 19.815815641400775,
+  "m23_g2_votos": 131923,
+  "m23_g2_esc": 10,
+  "m23_dif_votos": 17556,
+  "m23_n_listas": 24,
+  "m23_TRIASXBCN-CM_pct": 22.452857396063965,
+  "m23_TRIASXBCN-CM_votos": 149479,
+  "m23_TRIASXBCN-CM_esc": 11,
+  "m23_PSC-CP_pct": 19.815815641400775,
+  "m23_PSC-CP_votos": 131923,
+  "m23_PSC-CP_esc": 10,
+  "m23_BARCELONA EN COMÚ - C_pct": 19.764444698128116,
+  "m23_BARCELONA EN COMÚ - C_votos": 131581,
+  "m23_BARCELONA EN COMÚ - C_esc": 9,
+  "m23_ERC - AM_pct": 11.236117077684282,
+  "m23_ERC - AM_votos": 74804,
+  "m23_ERC - AM_esc": 5,
+  "m23_PP_pct": 9.217028716657705,
+  "m23_PP_votos": 61362,
+  "m23_PP_esc": 4,
+  "m23_VOX_pct": 5.706380511486363,
+  "m23_VOX_votos": 37990,
+  "m23_VOX_esc": 2,
+  "m23_CUP-L'A-AMUNT_pct": 3.7871800957121784,
+  "m23_CUP-L'A-AMUNT_votos": 25213,
+  "m23_CUP-L'A-AMUNT_esc": 0,
+  "m23_VALENTS_pct": 2.3142459736896654,
+  "m23_VALENTS_votos": 15407,
+  "m23_VALENTS_esc": 0,
+  "m23_CS_pct": 1.0866005954222782,
+  "m23_CS_votos": 7234,
+  "m23_CS_esc": 0,
+  "m23_BCNETSTU_pct": 1.0808927128364272,
+  "m23_BCNETSTU_votos": 7196,
+  "m23_BCNETSTU_esc": 0,
+  "m23_PACMA_pct": 1.0741333781952878,
+  "m23_PACMA_votos": 7151,
+  "m23_PACMA_esc": 0,
+  "m23_EV-AV_pct": 0.3391683915487288,
+  "m23_EV-AV_votos": 2258,
+  "m23_EV-AV_esc": 0,
+  "m23_ESCONS EN BLANC_pct": 0.25580326430800937,
+  "m23_ESCONS EN BLANC_votos": 1703,
+  "m23_ESCONS EN BLANC_esc": 0,
+  "m23_NOVAPRIMÀRIES_pct": 0.2134447672235357,
+  "m23_NOVAPRIMÀRIES_votos": 1421,
+  "m23_NOVAPRIMÀRIES_esc": 0,
+  "m23_PC-LV_pct": 0.1401435382262905,
+  "m23_PC-LV_votos": 933,
+  "m23_PC-LV_esc": 0,
+  "m23_FNC_pct": 0.13864146386159287,
+  "m23_FNC_votos": 923,
+  "m23_FNC_esc": 0,
+  "m23_PCTC_pct": 0.10965142862292826,
+  "m23_PCTC_votos": 730,
+  "m23_PCTC_esc": 0,
+  "m23_AIRES-LA IZQUIERDA_pct": 0.055276336620873424,
+  "m23_AIRES-LA IZQUIERDA_votos": 368,
+  "m23_AIRES-LA IZQUIERDA_esc": 0,
+  "m23_PH_pct": 0.04701492761503637,
+  "m23_PH_votos": 313,
+  "m23_PH_esc": 0,
+  "m23_PFIV_pct": 0.04446140119505036,
+  "m23_PFIV_votos": 296,
+  "m23_PFIV_esc": 0,
+  "m23_UNIDOS SI_pct": 0.03439750295157613,
+  "m23_UNIDOS SI_votos": 229,
+  "m23_UNIDOS SI_esc": 0,
+  "m23_SOMI_pct": 0.030041487293952947,
+  "m23_SOMI_votos": 200,
+  "m23_SOMI_esc": 0,
+  "m23_JES-UEP_pct": 0.022981737779874008,
+  "m23_JES-UEP_votos": 153,
+  "m23_JES-UEP_esc": 0,
+  "m23_PTDCERV_pct": 0.013668876718748592,
+  "m23_PTDCERV_votos": 91,
+  "m23_PTDCERV_esc": 0,
+  "dif_1_4": 11.216740318379683,
+  "rank_dif_1_4": 2,
+  "rank_g1_pct": 30,
+  "n_esc27": 43,
+  "may27": 22,
+  "gana_mun": {
+   "1979": "PSOE",
+   "1983": "PSOE",
+   "1987": "PSOE",
+   "1991": "PSOE",
+   "1995": "PSOE",
+   "1999": "PSOE",
+   "2003": "PSOE",
+   "2007": "PSOE",
+   "2011": "JUNTS",
+   "2015": "BEC",
+   "2019": "ERC",
+   "2023": "JUNTS"
+  },
+  "mun_cuenta": {
+   "BEC": 1,
+   "JUNTS": 2,
+   "ERC": 1,
+   "PSOE": 8
+  },
+  "g26_part": 78.26087752308018,
+  "g26_g1": "PSOE",
+  "g26_g1_pct": 28.620354035417666,
+  "g26_g2": "PP",
+  "g26_g2_pct": 18.898914779407523,
+  "g26_g1_votos": 243184,
+  "g26_g2_votos": 160582,
+  "g26_PSOE_pct": 28.620354035417666,
+  "g26_PSOE_votos": 243184,
+  "g26_PP_pct": 18.898914779407523,
+  "g26_PP_votos": 160582,
+  "g26_ERC_pct": 18.05095746796769,
+  "g26_ERC_votos": 153377,
+  "g26_FA_pct": 13.312870944545592,
+  "g26_FA_votos": 113118,
+  "g26_JUNTS_pct": 9.24126356819966,
+  "g26_JUNTS_votos": 78522,
+  "g26_VOX_pct": 7.504275093593067,
+  "g26_VOX_votos": 63763,
+  "g23_part": 67.38882438490404,
+  "gen_gana": {
+   "1977": "PSOE",
+   "1979": "PSOE",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "JUNTS",
+   "1993": "JUNTS",
+   "1996": "PSOE",
+   "2000": "PSOE",
+   "2004": "PSOE",
+   "2008": "PSOE",
+   "2011": "JUNTS",
+   "2015": "SUMAR",
+   "2016": "SUMAR",
+   "abr. 2019": "ERC",
+   "nov. 2019": "ERC",
+   "2023": "PSOE",
+   "29N": "PSOE"
+  },
+  "gen_n_pp": 0,
+  "gen_n_psoe": 10,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "JUNTS": 3,
+   "SUMAR": 2,
+   "ERC": 2,
+   "PSOE": 10
+  },
+  "part_m_menos": 11,
+  "part_n": 12,
+  "dif_part_23": 7.878558788157015,
+  "dif_part_23_26": 18.750611926333157,
+  "secciones": 1068,
+  "secciones_mapa": 1068,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "JUNTS": 406,
+   "PSOE": 357,
+   "BEC": 295,
+   "EMPATE": 6,
+   "ERC": 2,
+   "CS": 1,
+   "PP": 1
+  },
+  "barrios_m23": {
+   "BEC": [
+    [
+     "el Poble-sec",
+     22,
+     24
+    ],
+    [
+     "el Raval",
+     19,
+     21
+    ],
+    [
+     "el Poblenou",
+     17,
+     20
+    ],
+    [
+     "Sant Pere, Santa Caterina i la Ribera",
+     11,
+     13
+    ],
+    [
+     "el Gòtic",
+     9,
+     9
+    ],
+    [
+     "el Congrés i els Indians",
+     8,
+     9
+    ]
+   ],
+   "JUNTS": [
+    [
+     "la Nova Esquerra de l'Eixample",
+     32,
+     40
+    ],
+    [
+     "les Corts",
+     35,
+     35
+    ],
+    [
+     "la Sagrada Família",
+     27,
+     34
+    ],
+    [
+     "Sant Gervasi - Galvany",
+     31,
+     31
+    ],
+    [
+     "la Dreta de l'Eixample",
+     28,
+     29
+    ],
+    [
+     "l'Antiga Esquerra de l'Eixample",
+     24,
+     26
+    ],
+    [
+     "el Putxet i el Farró",
+     19,
+     19
+    ],
+    [
+     "Sant Gervasi - la Bonanova",
+     18,
+     18
+    ],
+    [
+     "Sarrià",
+     16,
+     16
+    ],
+    [
+     "les Tres Torres",
+     11,
+     11
+    ],
+    [
+     "Vallcarca i els Penitents",
+     9,
+     11
+    ],
+    [
+     "Pedralbes",
+     7,
+     7
+    ],
+    [
+     "la Vila Olímpica del Poblenou",
+     4,
+     5
+    ]
+   ],
+   "PSOE": [
+    [
+     "el Carmel",
+     22,
+     22
+    ],
+    [
+     "la Verneda i la Pau",
+     21,
+     21
+    ],
+    [
+     "la Prosperitat",
+     20,
+     20
+    ],
+    [
+     "Vilapicina i la Torre Llobeta",
+     19,
+     19
+    ],
+    [
+     "Porta",
+     18,
+     18
+    ],
+    [
+     "Sant Martí de Provençals",
+     14,
+     18
+    ],
+    [
+     "la Marina de Port",
+     16,
+     17
+    ],
+    [
+     "el Besòs i el Maresme",
+     13,
+     13
+    ],
+    [
+     "Provençals del Poblenou",
+     9,
+     12
+    ],
+    [
+     "la Guineueta",
+     11,
+     11
+    ],
+    [
+     "el Turó de la Peira",
+     10,
+     10
+    ],
+    [
+     "les Roquetes",
+     10,
+     10
+    ],
+    [
+     "la Teixonera",
+     8,
+     8
+    ],
+    [
+     "Verdun",
+     8,
+     8
+    ],
+    [
+     "el Bon Pastor",
+     7,
+     7
+    ],
+    [
+     "Ciutat Meridiana",
+     6,
+     6
+    ],
+    [
+     "Canyelles",
+     5,
+     5
+    ],
+    [
+     "la Trinitat Nova",
+     5,
+     5
+    ],
+    [
+     "la Trinitat Vella",
+     5,
+     5
+    ],
+    [
+     "Sant Genís dels Agudells",
+     4,
+     5
+    ],
+    [
+     "la Vall d'Hebron",
+     4,
+     4
+    ]
+   ]
+  },
+  "empates_m23": 6,
+  "secciones_g26": 1068,
+  "sec_gana_g26": {
+   "PSOE": 869,
+   "PP": 135,
+   "ERC": 40,
+   "SUMAR": 17,
+   "EMPATE": 4,
+   "JUNTS": 3
+  },
+  "barrios_g26": {
+   "PSOE": [
+    [
+     "la Nova Esquerra de l'Eixample",
+     36,
+     40
+    ],
+    [
+     "Sant Andreu de Palomar",
+     35,
+     39
+    ],
+    [
+     "la Sagrada Família",
+     33,
+     34
+    ],
+    [
+     "Sants",
+     25,
+     29
+    ],
+    [
+     "el Camp de l'Arpa del Clot",
+     25,
+     25
+    ],
+    [
+     "el Guinardó",
+     24,
+     25
+    ],
+    [
+     "el Camp d'en Grassot i Gràcia Nova",
+     20,
+     25
+    ],
+    [
+     "Sant Antoni",
+     23,
+     24
+    ],
+    [
+     "el Poble-sec",
+     23,
+     24
+    ],
+    [
+     "el Carmel",
+     22,
+     22
+    ],
+    [
+     "el Raval",
+     21,
+     21
+    ],
+    [
+     "la Verneda i la Pau",
+     21,
+     21
+    ],
+    [
+     "Horta",
+     19,
+     21
+    ],
+    [
+     "el Fort Pienc",
+     20,
+     20
+    ],
+    [
+     "la Prosperitat",
+     20,
+     20
+    ],
+    [
+     "la Sagrera",
+     20,
+     20
+    ],
+    [
+     "el Poblenou",
+     15,
+     20
+    ],
+    [
+     "Vilapicina i la Torre Llobeta",
+     19,
+     19
+    ],
+    [
+     "el Baix Guinardó",
+     18,
+     19
+    ],
+    [
+     "Porta",
+     18,
+     18
+    ],
+    [
+     "Sant Martí de Provençals",
+     17,
+     18
+    ],
+    [
+     "la Marina de Port",
+     17,
+     17
+    ],
+    [
+     "el Clot",
+     16,
+     17
+    ],
+    [
+     "Sants-Badal",
+     16,
+     16
+    ],
+    [
+     "Sant Pere, Santa Caterina i la Ribera",
+     13,
+     13
+    ],
+    [
+     "la Bordeta",
+     13,
+     13
+    ],
+    [
+     "Navas",
+     13,
+     13
+    ],
+    [
+     "el Besòs i el Maresme",
+     13,
+     13
+    ],
+    [
+     "Provençals del Poblenou",
+     12,
+     12
+    ],
+    [
+     "la Barceloneta",
+     11,
+     11
+    ],
+    [
+     "Vallcarca i els Penitents",
+     11,
+     11
+    ],
+    [
+     "la Guineueta",
+     11,
+     11
+    ],
+    [
+     "Hostafrancs",
+     10,
+     10
+    ],
+    [
+     "el Turó de la Peira",
+     10,
+     10
+    ],
+    [
+     "les Roquetes",
+     10,
+     10
+    ],
+    [
+     "el Congrés i els Indians",
+     9,
+     9
+    ],
+    [
+     "el Parc i la Llacuna del Poblenou",
+     8,
+     9
+    ],
+    [
+     "la Teixonera",
+     8,
+     8
+    ],
+    [
+     "Verdun",
+     8,
+     8
+    ],
+    [
+     "la Font de la Guatlla",
+     7,
+     7
+    ],
+    [
+     "Can Baró",
+     7,
+     7
+    ],
+    [
+     "el Bon Pastor",
+     6,
+     7
+    ],
+    [
+     "Diagonal Mar i el Front Marítim del Poblenou",
+     6,
+     7
+    ],
+    [
+     "Ciutat Meridiana",
+     6,
+     6
+    ],
+    [
+     "el Coll",
+     5,
+     5
+    ],
+    [
+     "Sant Genís dels Agudells",
+     5,
+     5
+    ],
+    [
+     "Canyelles",
+     5,
+     5
+    ],
+    [
+     "la Trinitat Nova",
+     5,
+     5
+    ],
+    [
+     "la Trinitat Vella",
+     5,
+     5
+    ],
+    [
+     "la Vila Olímpica del Poblenou",
+     5,
+     5
+    ],
+    [
+     "Montbau",
+     4,
+     4
+    ],
+    [
+     "la Vall d'Hebron",
+     4,
+     4
+    ]
+   ],
+   "PP": [
+    [
+     "Sant Gervasi - Galvany",
+     31,
+     31
+    ],
+    [
+     "Sant Gervasi - la Bonanova",
+     18,
+     18
+    ],
+    [
+     "Sarrià",
+     15,
+     16
+    ],
+    [
+     "les Tres Torres",
+     11,
+     11
+    ],
+    [
+     "Pedralbes",
+     7,
+     7
+    ]
+   ]
+  },
+  "sec_sin_g26": 0,
+  "renta_anyo": 2024,
+  "part_q1": 47.904319059846856,
+  "part_q5": 67.95334951352048,
+  "renta_q1_max": 22812.0,
+  "renta_q5_min": 34800.0,
+  "renta_min": 13431.0,
+  "renta_max": 63712.0,
+  "renta_min_sec": "el Besòs i el Maresme · secc. 10-083",
+  "renta_max_sec": "Pedralbes · secc. 04-052",
+  "part_sec_min": 26.485862665897287,
+  "part_sec_max": 78.66795366795367,
+  "part_sec_min_nom": "el Gòtic · secc. 01-026",
+  "part_sec_max_nom": "les Tres Torres · secc. 05-027",
+  "ciudad_renta_uc": 29651.3917560955,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 44.3420820390692,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.3348301101034249,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.516851657239103,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.21517704371417268,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 53.44078763365676,
+    "n_esc": 0,
+    "l1_pct": 33.88983655132621,
+    "l1_esc": 0,
+    "l1_votos": 269006,
+    "l2_pct": 19.054104106247937,
+    "l2_esc": 0,
+    "l2_votos": 151245,
+    "l3_pct": 18.22967977968318,
+    "l3_esc": 0,
+    "l3_votos": 144701
+   },
+   "1983": {
+    "part": 66.00722718409754,
+    "n_esc": 0,
+    "l1_pct": 45.941564049220716,
+    "l1_esc": 0,
+    "l1_votos": 412292,
+    "l2_pct": 27.546753106380798,
+    "l2_esc": 0,
+    "l2_votos": 247212,
+    "l3_pct": 12.960162776470955,
+    "l3_esc": 0,
+    "l3_votos": 116308
+   },
+   "1987": {
+    "part": 68.80190213766953,
+    "n_esc": 0,
+    "l1_pct": 43.68376245620546,
+    "l1_esc": 0,
+    "l1_votos": 400235,
+    "l2_pct": 35.413606051014504,
+    "l2_esc": 0,
+    "l2_votos": 324463,
+    "l3_pct": 7.626090088516825,
+    "l3_esc": 0,
+    "l3_votos": 69871
+   },
+   "1991": {
+    "part": 55.50702832326667,
+    "n_esc": 0,
+    "l1_pct": 42.95620137138102,
+    "l1_esc": 0,
+    "l1_votos": 328331,
+    "l2_pct": 34.046673007657596,
+    "l2_esc": 0,
+    "l2_votos": 260232,
+    "l3_pct": 9.777075355307003,
+    "l3_esc": 0,
+    "l3_votos": 74730
+   },
+   "1995": {
+    "part": 66.23762296633652,
+    "n_esc": 0,
+    "l1_pct": 38.34130760331712,
+    "l1_esc": 0,
+    "l1_votos": 346666,
+    "l2_pct": 30.54355544053141,
+    "l2_esc": 0,
+    "l2_votos": 276162,
+    "l3_pct": 16.59765218026053,
+    "l3_esc": 0,
+    "l3_votos": 150069
+   },
+   "1999": {
+    "part": 51.42947151127575,
+    "n_esc": 41,
+    "l1_pct": 45.186987793492165,
+    "l1_esc": 20,
+    "l1_votos": 313623,
+    "l2_pct": 21.686722685201193,
+    "l2_esc": 10,
+    "l2_votos": 150518,
+    "l3_pct": 14.865803335753887,
+    "l3_esc": 6,
+    "l3_votos": 103177
+   },
+   "2003": {
+    "part": 58.57562822320514,
+    "n_esc": 41,
+    "l1_pct": 33.55241646710907,
+    "l1_esc": 15,
+    "l1_votos": 253462,
+    "l2_pct": 21.395883884615333,
+    "l2_esc": 9,
+    "l2_votos": 161629,
+    "l3_pct": 16.133785002005503,
+    "l3_esc": 7,
+    "l3_votos": 121878
+   },
+   "2007": {
+    "part": 49.02723392810832,
+    "n_esc": 41,
+    "l1_pct": 29.90540088099943,
+    "l1_esc": 14,
+    "l1_votos": 182216,
+    "l2_pct": 25.45527056923592,
+    "l2_esc": 12,
+    "l2_votos": 155101,
+    "l3_pct": 15.605079861088317,
+    "l3_esc": 7,
+    "l3_votos": 95083
+   },
+   "2011": {
+    "part": 52.04719683328395,
+    "n_esc": 41,
+    "l1_pct": 28.733809364289097,
+    "l1_esc": 15,
+    "l1_votos": 174122,
+    "l2_pct": 22.144680626354205,
+    "l2_esc": 11,
+    "l2_votos": 134193,
+    "l3_pct": 17.23018632535896,
+    "l3_esc": 8,
+    "l3_votos": 104412
+   },
+   "2015": {
+    "part": 59.57708147276552,
+    "n_esc": 41,
+    "l1_pct": 25.20798003848416,
+    "l1_esc": 11,
+    "l1_votos": 176594,
+    "l2_pct": 22.728207060758148,
+    "l2_esc": 10,
+    "l2_votos": 159222,
+    "l3_pct": 11.060484078178797,
+    "l3_esc": 5,
+    "l3_votos": 77484
+   },
+   "2019": {
+    "part": 64.87208927149408,
+    "n_esc": 41,
+    "l1_pct": 21.365298637537894,
+    "l1_esc": 10,
+    "l1_votos": 161189,
+    "l2_pct": 20.742852674092013,
+    "l2_esc": 10,
+    "l2_votos": 156493,
+    "l3_pct": 18.408945407406524,
+    "l3_esc": 8,
+    "l3_votos": 138885
+   },
+   "2023": {
+    "part": 59.510265596747026,
+    "n_esc": 41,
+    "l1_pct": 22.452857396063965,
+    "l1_esc": 11,
+    "l1_votos": 149479,
+    "l2_pct": 19.815815641400775,
+    "l2_esc": 10,
+    "l2_votos": 131923,
+    "l3_pct": 19.764444698128116,
+    "l3_esc": 9,
+    "l3_votos": 131581
+   }
+  },
+  "max_g1_pct": 45.941564049220716,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 33.48301101034249,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 51.685165723910295,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 21.517704371417267,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": 0.2733859317674572,
+  "crec96_abs": 220748
+ }
+}

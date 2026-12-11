@@ -469,6 +469,7 @@ UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 
 def probar_url(url):
     import socket, ssl
+    url = urllib.parse.quote(url, safe=':/?#[]@!$&\'()*+,;=%~')  # enlaces con tildes (p. ej. …/Alcaldes_de_Málaga)
     for metodo in ('HEAD', 'GET'):
         try:
             req = urllib.request.Request(url, method=metodo, headers={'User-Agent': UA, 'Accept': '*/*', 'Accept-Language': 'es,en'})

@@ -1,0 +1,356 @@
+{
+  "pieza": "madrid-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Almeida ganó en 2.137 de las 2.450 secciones",
+      "cifra": "2.137",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Almeida ganó en 2.137 de las 2.450 secciones de Madrid",
+      "cifra": "2.450",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 44,5 % y 29 de los 57 concejales.",
+      "cifra": "44,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 44,5 % y 29 de los 57 concejales.",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "2023 el 44,5 % y 29 de los 57 concejales. Más Madrid",
+      "cifra": "57",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Villaverde. En 2027 el pleno pasa a 59 concejales.",
+      "cifra": "59",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "José Luis Martínez-Almeida: 729.304 votos, el 44,5 % de",
+      "cifra": "729.304",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Martínez-Almeida: 729.304 votos, el 44,5 % de los válidos, y",
+      "cifra": "44,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "44,5 % de los válidos, y 29 de los 57 concejales.",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "los válidos, y 29 de los 57 concejales. Entraron",
+      "cifra": "57",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno Más Madrid (19,1 %, 12), el PSOE (16,8",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "pleno Más Madrid (19,1 %, 12), el PSOE (16,8 %, 11)",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_MM-VQ_esc\"])"
+    },
+    {
+      "texto": "Madrid (19,1 %, 12), el PSOE (16,8 %, 11) y Vox (9,1 %,",
+      "cifra": "16,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "%, 12), el PSOE (16,8 %, 11) y Vox (9,1 %, 5). La",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "PSOE (16,8 %, 11) y Vox (9,1 %, 5). La mayoría absoluta",
+      "cifra": "9,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(16,8 %, 11) y Vox (9,1 %, 5). La mayoría absoluta",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 29.",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "alcalde con los votos de los 29 concejales del PP, la",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "es el del PP en 2007: el 55,6 %.",
+      "cifra": "55,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 2.137 de las 2.450 secciones",
+      "cifra": "2.137",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votada en 2.137 de las 2.450 secciones censales;",
+      "cifra": "2.450",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "censales; Más Madrid, en 158 y el PSOE, en 143, y",
+      "cifra": "158",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"MM\"])"
+    },
+    {
+      "texto": "Madrid, en 158 y el PSOE, en 143, y en 12 hubo empate.",
+      "cifra": "143",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "158 y el PSOE, en 143, y en 12 hubo empate. Más Madrid",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "empate. Más Madrid ganó en 34 de las 36 secciones",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"barrios_m23\"][\"MM\"][0][1])"
+    },
+    {
+      "texto": "Madrid ganó en 34 de las 36 secciones de Embajadores",
+      "cifra": "36",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"barrios_m23\"][\"MM\"][0][2])"
+    },
+    {
+      "texto": "secciones de Embajadores y en 15 de las 18 de Orcasitas.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"barrios_m23\"][\"MM\"][1][1])"
+    },
+    {
+      "texto": "Embajadores y en 15 de las 18 de Orcasitas. El PSOE",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"barrios_m23\"][\"MM\"][1][2])"
+    },
+    {
+      "texto": "Orcasitas. El PSOE ganó en 22 de las 29 secciones",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][1])"
+    },
+    {
+      "texto": "El PSOE ganó en 22 de las 29 secciones de Entrevías.",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][2])"
+    },
+    {
+      "texto": "votado en Madrid, con el 41,4 %, por delante del PSOE",
+      "cifra": "41,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (25,4 %), Vox (13,7 %) y Frente",
+      "cifra": "25,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (25,4 %), Vox (13,7 %) y Frente Amplio (13,6",
+      "cifra": "13,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,7 %) y Frente Amplio (13,6 %). El PP ganó en 1.677",
+      "cifra": "13,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (13,6 %). El PP ganó en 1.677 de las 2.462 secciones;",
+      "cifra": "1.677",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 1.677 de las 2.462 secciones; el PSOE,",
+      "cifra": "2.462",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "2.462 secciones; el PSOE, en 747 y Frente Amplio, en",
+      "cifra": "747",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 747 y Frente Amplio, en 32, y en 6 hubo empate.",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "Frente Amplio, en 32, y en 6 hubo empate. Generales",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Madrid en 12; el PSOE, en 3 (1982,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Madrid en 12; el PSOE, en 3 (1982, 1986 y abr. 2019)",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][107][1])"
+    },
+    {
+      "texto": "y abr. 2019) y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 68,5 % del censo, 4,9 puntos",
+      "cifra": "68,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 68,5 % del censo, 4,9 puntos menos que en",
+      "cifra": "4,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 54,6 % del censo; en el de",
+      "cifra": "54,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 77,5 %. La sección que menos",
+      "cifra": "77,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Vallecas, se quedó en el 7,5 %. Son datos de barrios,",
+      "cifra": "7,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "Madrid tenía 2.866.850 habitantes en 1996 y",
+      "cifra": "2.866.850",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "2.866.850 habitantes en 1996 y 3.486.621 en el padrón oficial",
+      "cifra": "3.486.621",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 21,6 % más. Es la ciudad",
+      "cifra": "21,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 30.456 euros, está por encima",
+      "cifra": "30.456",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 29,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 29,1 % de sus vecinos nació",
+      "cifra": "29,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 46,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 46,8 % de los mayores de",
+      "cifra": "46,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 3.486.621 habitantes en el padrón",
+      "cifra": "3.486.621",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Madrid elegirá 59 concejales en mayo de",
+      "cifra": "59",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "concejales en mayo de 2027, 2 más que en 2023, y la",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables']['n_esc27'] - json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "la mayoría absoluta pasa a 30. Es la escala del artículo",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (57 en total)",
+      "cifra": "57",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Madrid, de 2.866.850 a 3.486.621 habitantesPoblación",
+      "cifra": "2.866.850",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Madrid, de 2.866.850 a 3.486.621 habitantesPoblación",
+      "cifra": "3.486.621",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Ocho alcaldes desde 1979",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Madrid"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "46,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -58,9 +58,9 @@ def familia(a, nombre=''):
         return 'UPN'
     if 'PSOE' in a or re.match(r'^PSC|^PSE|^PSDEG|^PSIB|^PSN', a) or 'PARTIT DELS SOCIALISTES' in nm or 'PARTIDO SOCIALISTA OBRERO' in nm:
         return 'PSOE'
-    if a == 'VOX':
+    if a == 'VOX' or a.startswith('VOX '):
         return 'VOX'
-    if a == 'UCD' or 'UNIÓN DE CENTRO DEMOCRÁTICO' in nm or 'UNION DE CENTRO DEMOCRATICO' in nm:
+    if a == 'UCD' or re.search(r'(^|-)UCD\b', a) or 'UNIÓN DE CENTRO DEMOCRÁTICO' in nm or 'UNION DE CENTRO DEMOCRATICO' in nm:
         return 'UCD'
     if a.startswith('CDS') or 'CENTRO DEMOCRÁTICO Y SOCIAL' in nm or 'CENTRO DEMOCRATICO Y SOCIAL' in nm:
         return 'CDS'
@@ -82,12 +82,12 @@ def familia(a, nombre=''):
         return 'CUP'
     if a in ('BNG', 'BNPG') or 'BLOQUE NACIONALISTA GALEGO' in nm:
         return 'BNG'
-    if a in ('CCA', 'CC', 'CC-PNC', 'ATI') or 'COALICIÓN CANARIA' in nm:
+    if a in ('CCA', 'CC', 'CC-PNC', 'ATI') or a.startswith('CC-') or 'COALICIÓN CANARIA' in nm:
         return 'CC'
-    if re.search(r'^IPC$|^PCE|^PSUC|^IU\b|^IU-|IZQUIERDA UNIDA|^IC\b|^IC-|^ICV|^EUIA|^EB-|^EB$|^EUPV|^EU\b|^ESQUERRA UNIDA|^EZKER', a + ' ' + nm[:1] ) \
-            or 'IZQUIERDA UNIDA' in nm or 'EZKER ANITZA' in nm or 'EZKER BATUA' in nm or 'PARTIDO COMUNISTA DE ESPAÑA' in nm or 'INICIATIVA PER CATALUNYA' in nm:
+    if re.search(r'^IPC$|^PCE|^PSUC|^IU\b|^IU-|IZQUIERDA UNIDA|^IC\b|^IC-|^ICV|^EUIA|^EB-|^EB$|^EUPV|^EU\b|^ESQUERRA UNIDA|^EZKER|^PCPV|^PCPE\b|^PCIB', a + ' ' + nm[:1] ) \
+            or 'IZQUIERDA UNIDA' in nm or 'EZKER ANITZA' in nm or 'EZKER BATUA' in nm or 'PARTIDO COMUNISTA DE ESPAÑA' in nm or 'INICIATIVA PER CATALUNYA' in nm or 'PARTIT COMUNISTA' in nm:
         return 'IU'
-    if re.search(r'PODEMOS|^COMUNS|^BCOMU|^BCN EN COM|EN COMÚ|MÁS MADRID|MAS MADRID|^MM\b|COMPROM|^SUMAR|AHORA MADRID|^AM$|ZARAGOZA EN COMÚN|^ZEC|^VTLP|TOMA LA PALABRA|MAREA|ADELANTE|CON MÁLAGA|CONMÁLAGA|CONTIGO|^EUSKAL HERRIA$|^DRAGO|NUEVA CANARIAS|^NC\b|^NC-|^MÉS|^MES\b|^MES-|GUANYEM|^ELKARREKIN', a + ' ' + nm):
+    if re.search(r'PODEMOS|^PODEM\b|^PODEM-|UNIDES PODEM|^COMUNS|^BCOMU|^BCN EN COM|EN COMÚ|MÁS MADRID|MAS MADRID|^MM\b|COMPROMÍS\b|COMPROMIS\b|\bPUEDE\b|^SUMAR|AHORA MADRID|^AM$|ZARAGOZA EN COMÚN|^ZEC|^VTLP|TOMA LA PALABRA|MAREA|ADELANTE|CON MÁLAGA|CONMÁLAGA|CONTIGO(?! AVANZAMOS)|^EUSKAL HERRIA$|^DRAGO|NUEVA CANARIAS|^NC\b|^NC-|^MÉS|^MES\b|^MES-|GUANYEM|^ELKARREKIN', a + ' ' + nm):
         return 'IZQ'
     return 'LOCAL'
 

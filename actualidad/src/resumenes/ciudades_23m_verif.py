@@ -24,7 +24,9 @@ COMUNES = {'cinco grupos de secciones': ('i', 'método: quintiles de secciones p
            'veces de 17': {'17': ('c', "{V}['gen_n']")},
            'de las 17 generales': {'17': ('c', "{V}['gen_n']")},
            'de las 12 elecciones': {'12': ('c', "{V}['n_mun']")},
-           'las 12 municipales': {'12': ('c', "{V}['n_mun']")}}
+           'las 12 municipales': {'12': ('c', "{V}['n_mun']")},
+           'generales desde 1977': {'17': ('c', "{V}['gen_n']")},
+           'en las 12 elecciones': {'12': ('c', "{V}['part_n']")}}
 MANUAL = {
     'valladolid-municipales-23m': {
         'más de 241.000 electores': ('c', "{V}['m23_censo']"),
@@ -91,6 +93,82 @@ MANUAL = {
         'en 15 de las 17 generales': {'15': ('c', "{V}['gen_n_psoe']")},
     },
 }
+LPAW = 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Las_Palmas_de_Gran_Canaria'
+SEVS = 'https://vivirediciones.es/destacado/jose-luis-sanz-es-investido-alcalde-obteniendo-la-mayoria-de-votos/'
+LPA23 = 'https://diariodeavisos.elespanol.com/2023/06/los-ayuntamientos-canarios-se-constituyen-menos-uno-y-sin-sorpresa-en-las-grandes-ciudades/'
+MANUAL.update({
+    'madrid-municipales-23m': {
+        'Ocho alcaldes desde 1979': ('e', WIKI + 'Madrid'),
+        'los 29 concejales del PP': {'29': ('c', "{V}['m23_PP_esc']")},
+        'el 44,5 % y 29 de los 57': {'29': ('c', "{V}['m23_PP_esc']")},
+    },
+    'barcelona-municipales-23m': {
+        'tres listas quedaron entre': ('c', "len([k for k in {V} if k.startswith('m23_') and k.endswith('_pct') and not k.startswith(('m23_g1_', 'm23_g2_')) and 19.5 <= {V}[k] <= 22.5])"),
+        'elegido con 23 votos': {'23': ('c', "{V}['m23_PSC-CP_esc'] + {V}['m23_BARCELONA EN COMÚ - C_esc'] + {V}['m23_PP_esc']"), '10': ('c', "{V}['m23_PSC-CP_esc']")},
+        'los 10 de su grupo': {'10': ('c', "{V}['m23_PSC-CP_esc']"), '9': ('c', "{V}['m23_BARCELONA EN COMÚ - C_esc']"), '23': ('c', "{V}['m23_PSC-CP_esc'] + {V}['m23_BARCELONA EN COMÚ - C_esc'] + {V}['m23_PP_esc']")},
+        'los 9 de Barcelona en Comú': {'9': ('c', "{V}['m23_BARCELONA EN COMÚ - C_esc']"), '10': ('c', "{V}['m23_PSC-CP_esc']"), '4': ('c', "{V}['m23_PP_esc']")},
+        'los 4 del PP': {'4': ('c', "{V}['m23_PP_esc']")},
+        'los de ERC, 16': {'16': ('c', "{V}['m23_TRIASXBCN-CM_esc'] + {V}['m23_ERC - AM_esc']")},
+        'pasa de 41 a': {'41': ('c', "{V}['m23_esc']")},
+        'Barcelona en Comú (19,8 %': {'19,8': ('c', "{V}['m23_BARCELONA EN COMÚ - C_pct']")},
+    },
+    'valencia-municipales-23m': {
+        'con 13 concejales de 33': {'13': ('c', "{V}['m23_PP_esc']"), '33': ('c', "{V}['m23_esc']")},
+        'concejales de 33: el PP': {'33': ('c', "{V}['m23_esc']")},
+        '4 concejales menos': {'4': ('c', "{V}['m23_may'] - {V}['m23_PP_esc']")},
+        'con los 13 votos de su grupo': {'13': ('c', "{V}['m23_PP_esc']")},
+        'los 4 concejales de Vox': {'4': ('c', "{V}['m23_VOX_esc']")},
+        'pleno sigue en 33': {'33': ('c', "{V}['n_esc27']")},
+    },
+    'zaragoza-municipales-23m': {
+        '37,9 % y 15 de 31': {'15': ('c', "{V}['m23_PP_esc']"), '31': ('c', "{V}['m23_esc']")},
+        'y 15 de 31 concejales': {'15': ('c', "{V}['m23_PP_esc']"), '31': ('c', "{V}['m23_esc']")},
+        'con 15 votos, los de su grupo': {'15': ('c', "{V}['m23_PP_esc']")},
+        'los 10 de Lola Ranera': {'10': ('c', "{V}['m23_PSOE_esc']")},
+        'los 2 de Elena Tomás': {'2': ('c', "{V}['m23_ZEC_esc']")},
+        'tres elecciones seguidas': ('e', 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Zaragoza'),
+        'Tres elecciones seguidas': ('e', 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Zaragoza'),
+    },
+    'sevilla-municipales-23m': {
+        'con los 14 votos de su grupo': {'14': ('c', "{V}['m23_PP_esc']")},
+        'recibió 12': {'12': ('e', SEVS)},
+        'Peláez (Vox), 3': {'3': ('e', SEVS)},
+        '(Con Andalucía), 1': {'1': ('e', SEVS)},
+        'cinco veces sin la alcaldía': ('e', WIKI + 'Sevilla'),
+        'Cinco veces sin la lista': ('e', WIKI + 'Sevilla'),
+    },
+    'malaga-municipales-23m': {
+        'y 17 de los 31': {'17': ('c', "{V}['m23_PP_esc']"), '31': ('c', "{V}['m23_esc']")},
+        'tres alcaldes desde 1979': ('e', WIKI + 'Málaga'),
+        'Tres alcaldes en 44 años': {'Tres': ('e', WIKI + 'Málaga'), '44': ('i', 'de 1979 a 2023')},
+    },
+    'murcia-municipales-23m': {
+        '45,4 % y 15 de 29': {'15': ('c', "{V}['m23_PP_esc']"), '29': ('c', "{V}['m23_esc']")},
+        'y 15 de 29 concejales': {'15': ('c', "{V}['m23_PP_esc']"), '29': ('c', "{V}['m23_esc']")},
+        'alcalde 20 años': ('e', 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Murcia'),
+    },
+    'palma-municipales-23m': {
+        'con 11 de 29 concejales': {'11': ('c', "{V}['m23_PP_esc']"), '29': ('c', "{V}['m23_esc']")},
+        'Palma con 11 de 29': {'11': ('c', "{V}['m23_PP_esc']"), '29': ('c', "{V}['m23_esc']")},
+        'los 11 votos de su grupo': {'11': ('c', "{V}['m23_PP_esc']")},
+        'Vox, con 6': {'6': ('c', "{V}['m23_VOX_esc']")},
+        'Tres veces sin la lista': ('e', 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Palma'),
+        'el PSOE, en 87': {'87': ('c', "{V}['sec_gana_m23']['PSOE']")},
+    },
+    'las-palmas-de-gran-canaria-municipales-23m': {
+        'y 12 de 29 concejales': {'12': ('c', "{V}['m23_PSOE_esc']"), '29': ('c', "{V}['m23_esc']")},
+        '33,1 % y 12 de 29': {'12': ('c', "{V}['m23_PSOE_esc']"), '29': ('c', "{V}['m23_esc']")},
+        'más votado por 529 votos': {'529': ('c', "{V}['g26_PP_votos'] - {V}['g26_PSOE_votos']")},
+        'PSOE ganó en 175 de las 283': {'175': ('c', "{V}['sec_gana_g26']['PSOE']"), '283': ('c', "{V}['secciones_g26']")},
+        'los 12 concejales del PSOE': {'12': ('c', "{V}['m23_PSOE_esc']")},
+        'los 2 de Nueva Canarias': {'2': ('e', LPA23)},
+        'Podemos: 15, la mayoría': {'15': ('c', "{V}['m23_may']")},
+        'pasó por 7 alcaldes de 5 partidos': ('e', LPAW),
+        'Gran Canaria en 8;': {'8': ('c', "{V}['gen_cuenta']['PP']")},
+        'alcaldes en los primeros 16 años': {'16': ('i', 'de 1979 a 1995')},
+        'Siete alcaldes en los primeros': {'Siete': ('e', LPAW), '16': ('i', 'de 1979 a 1995')},
+    },
+})
 
 
 def planas(d, ruta=''):
@@ -103,6 +181,43 @@ def planas(d, ruta=''):
             yield from planas(v, f'{ruta}[{i}]')
     elif isinstance(d, (int, float)) and not isinstance(d, bool):
         yield ruta, float(d)
+
+
+def preferidas(t, c, V):
+    """Prefijos de variable que encajan con el contexto de la cifra, de más a menos probable."""
+    pre = []
+    if re.search(rf'%, {re.escape(c)}\)', t):
+        pre += [r'\["m23_(?!g1_|g2_).*_esc"\]']
+    if 'más votado en' in t:
+        pre += [re.escape('["gen_cuenta"]')]
+    if 'del censo' in t:
+        pre += [re.escape('["part_q'), re.escape('["m23_part"]')]
+    m = re.search(rf'(?<![\d.,]){re.escape(c)} de las ([\d.]+)(?: secciones)? de ', t) or re.search(rf'de las {re.escape(c)}(?: secciones)? de ', t)
+    if m:
+        pre += ['["barrios_m23"]', '["barrios_g26"]']
+    if 'hubo empate' in t or 'secci' in t or re.search(rf', en {re.escape(c)}\b', t):
+        pre += ['["sec_gana_m23"]', '["sec_gana_g26"]', '["secciones', '["barrios']
+    if 'generales' in t or re.search(r'\(\d{4}', t):
+        pre += ['["gen_cuenta"]', '["gen_', '["g26_', '["g23_']
+    if 'puntos' in t:
+        pre += ['["dif_part', '["dif_']
+    if 'España' in t:
+        pre += ['["espana_']
+    if 'habitantes' in t or 'padrón' in t:
+        pre += ['["pob']
+    if 'concejal' in t or 'pleno' in t or 'mayoría absoluta' in t:
+        pre += ['["n_esc27"]', '["may27"]', '["m23_may"]', '["m23_esc"]']
+    return [q if q.startswith('\\') or q.startswith('\\[') else q for q in pre]
+
+
+def barrio_par(t, c, V):
+    """«N de las M secciones de <barrio>»: la ruta exacta de N o M en barrios_*."""
+    for el in ('barrios_m23', 'barrios_g26'):
+        for k, bs in V.get(el, {}).items():
+            for i, (b, g, tot) in enumerate(bs):
+                if f'{g} de las {tot}' in t and str(c) in (str(g), str(tot)):
+                    return f'[{json.dumps(el)}][{json.dumps(k, ensure_ascii=False)}][{i}][{1 if str(c) == str(g) else 2}]'
+    return None
 
 
 def valor(c):
@@ -127,7 +242,9 @@ def rellenar(slug):
             continue
         t, c = e['texto'], e['cifra']
         spec = None
-        for k, sp in man.items():
+        if re.search(rf'(?<![\d.,]){re.escape(c)} más que en 2023', t):
+            spec = ('c', "{V}['n_esc27'] - {V}['m23_esc']")
+        for k, sp in ({} if spec else man).items():
             if k not in t:
                 continue
             if isinstance(sp, dict):
@@ -152,10 +269,12 @@ def rellenar(slug):
         if re.search(rf'art[íi]culo\s+{re.escape(c)}\b', t):
             D['ignorar'].append({'texto': t, 'motivo': 'artículo de la Ley Electoral, no un dato calculado'})
             continue
-        hit = None
-        if v is not None:
+        hit = barrio_par(t, c, V) if v is not None and dec == 0 else None
+        if v is not None and not hit:
             tol = 0.5 * 10 ** -dec + 1e-9
-            for ruta, x in vs:
+            pre = preferidas(t, c, V)
+            orden = sorted(vs, key=lambda rx: next((i for i, q in enumerate(pre) if (re.match(q, rx[0]) if q.startswith('\\') else rx[0].startswith(q))), len(pre)))
+            for ruta, x in orden:
                 if abs(abs(x) - v) <= tol:
                     hit = ruta
                     break
