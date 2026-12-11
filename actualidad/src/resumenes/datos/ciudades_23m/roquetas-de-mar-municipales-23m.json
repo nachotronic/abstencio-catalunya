@@ -97,8 +97,8 @@
   },
   "mun_cuenta": {
    "AIDA": 1,
-   "PP": 8,
-   "PSOE": 3
+   "PSOE": 3,
+   "PP": 8
   },
   "g26_part": 78.01372938987618,
   "g26_g1": "PP",
@@ -143,10 +143,10 @@
   "gen_n_psoe": 4,
   "gen_n": 17,
   "gen_cuenta": {
-   "UCD": 2,
    "VOX": 1,
-   "PP": 10,
-   "PSOE": 4
+   "UCD": 2,
+   "PSOE": 4,
+   "PP": 10
   },
   "part_m_menos": 12,
   "part_n": 12,

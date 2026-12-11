@@ -14,7 +14,11 @@
   ],
   [
    "https://www.vozpopuli.com/espana/andalucia/el-alcalde-de-algeciras-dimite-tras-la-imputacion-por-agresion-sexual-y-no-pasara-por-la-mocion-de-censura.html",
-   "Vozpópuli, Landaluce dimite (19-10-2026)"
+   "Vozpópuli, Landaluce, imputado, anuncia su dimisión (19-10-2026)"
+  ],
+  [
+   "https://www.articulo14.es/espana-por-la-igualdad/andalucia/jacinto-munoz-pp-se-convierte-en-nuevo-alcalde-de-algeciras-tras-salir-adelante-la-mocion-de-censura-contra-landaluce-20261028.html",
+   "Artículo 14, Jacinto Muñoz, alcalde tras la moción de censura (28-10-2026)"
   ]
  ],
  "variables": {
@@ -78,9 +82,9 @@
    "2023": "PP"
   },
   "mun_cuenta": {
+   "PA": 2,
    "PSOE": 5,
    "PP": 4,
-   "PA": 2,
    "PCE": 1
   },
   "g26_part": 73.59178653547939,
@@ -126,10 +130,10 @@
   "gen_n_psoe": 9,
   "gen_n": 17,
   "gen_cuenta": {
-   "UCD": 1,
    "VOX": 1,
-   "PP": 6,
-   "PSOE": 9
+   "UCD": 1,
+   "PSOE": 9,
+   "PP": 6
   },
   "part_m_menos": 12,
   "part_n": 12,

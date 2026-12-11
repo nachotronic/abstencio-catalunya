@@ -2042,13 +2042,16 @@ ciudad_generica(
 # --------------------------------------------------------------------------------------------------------- ALGECIRAS
 ALG_WIKI = 'https://es.wikipedia.org/wiki/Algeciras'
 ALG_26 = 'https://www.vozpopuli.com/espana/andalucia/el-alcalde-de-algeciras-dimite-tras-la-imputacion-por-agresion-sexual-y-no-pasara-por-la-mocion-de-censura.html'
+ALG_MOC = 'https://www.articulo14.es/espana-por-la-igualdad/andalucia/jacinto-munoz-pp-se-convierte-en-nuevo-alcalde-de-algeciras-tras-salir-adelante-la-mocion-de-censura-contra-landaluce-20261028.html'
 ciudad_generica(
     '11004', slug='algeciras-municipales-23m', encuestas='algeciras', lugar='Algeciras',
     alias={'PAP': 'PA', 'P.A.': 'PA', 'PA - EP-And': 'PA', 'AGRUPACIÓN': 'ADELANTE'},
     nombres={'PA': 'los andalucistas', 'ADELANTE': 'Adelante Algeciras', 'PARA LA GENTE': 'Para la Gente', 'ADELANTE ANDALUCÍA': 'Adelante Andalucía', 'LA': 'Libertad Algecireña'},
     lista_g1='la del PP de José Ignacio Landaluce',
-    investidura=(f'José Ignacio Landaluce (PP), alcalde desde 2011, siguió en el cargo con mayoría absoluta. En octubre de 2026 {lk(ALG_26, "dimitió")}, tras perder el '
-                 f'apoyo de la mayoría de su grupo y antes de que se votara una moción de censura de PP y Vox; le sustituyó Jacinto Muñoz (PP).'),
+    investidura=(f'José Ignacio Landaluce (PP), alcalde desde 2011, siguió en el cargo con mayoría absoluta. En octubre de 2026, imputado por presuntos delitos '
+                 f'contra la libertad sexual tras las denuncias de dos militantes del PP, que él llama falsas, se negó a dimitir; los doce concejales del PP dejaron '
+                 f'el gobierno y su partido presentó con Vox una moción de censura. Landaluce {lk(ALG_26, "anunció su dimisión")} y el 28 de octubre la moción '
+                 f'{lk(ALG_MOC, "salió adelante con 15 votos y la abstención del PSOE")}: Jacinto Muñoz (PP) es el alcalde.'),
     h2_alcaldes='Del PCE al PP, con una moción en 1992',
     alcaldes_txt=[
         f'Francisco Esteban (PCE) fue el primer alcalde de la democracia. El PSOE gobernó desde 1983 con Ernesto Delgado, hasta que una moción de censura de los '
@@ -2058,9 +2061,11 @@ ciudad_generica(
               ('Patricio González', 'andalucista', 'LOCAL', '1992', '2003'), ('Juan Antonio Palacios', 'PSOE', 'PSOE', '2003', '2005'),
               ('Tomás Herrera', 'PSOE', 'PSOE', '2005', '2010'), ('Diego Sánchez Rull', 'PSOE', 'PSOE', '2010', '2011'),
               ('José Ignacio Landaluce', 'PP', 'PP', '2011', '2026'), ('Jacinto Muñoz', 'PP', 'PP', '2026', 'en el cargo')],
-    fuente_alcaldes=_fa([(ALG_WIKI, 'Wikipedia, Algeciras'), (ALG_26, 'Vozpópuli (19-10-2026)')]),
-    fuentes=[(ALG_WIKI, 'Wikipedia, Algeciras (alcaldes desde 1979)'), (ALG_26, 'Vozpópuli, Landaluce dimite (19-10-2026)')],
-    faq_alcalde='Jacinto Muñoz (PP), desde octubre de 2026, tras la dimisión de José Ignacio Landaluce, alcalde desde 2011. En 2023 el PP sacó 16 de los 27 concejales.',
+    fuente_alcaldes=_fa([(ALG_WIKI, 'Wikipedia, Algeciras'), (ALG_26, 'Vozpópuli (19-10-2026)'), (ALG_MOC, 'Artículo 14 (28-10-2026)')]),
+    fuentes=[(ALG_WIKI, 'Wikipedia, Algeciras (alcaldes desde 1979)'), (ALG_26, 'Vozpópuli, Landaluce, imputado, anuncia su dimisión (19-10-2026)'),
+             (ALG_MOC, 'Artículo 14, Jacinto Muñoz, alcalde tras la moción de censura (28-10-2026)')],
+    faq_alcalde=('Jacinto Muñoz (PP), elegido el 28 de octubre de 2026 en una moción de censura de PP y Vox. José Ignacio Landaluce, alcalde desde 2011, había '
+                 'anunciado su dimisión tras ser imputado por presuntos delitos contra la libertad sexual, que niega. En 2023 el PP sacó 16 de los 27 concejales.'),
     titulo=lambda x: (f'El PP ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Algeciras; en el 29N, Vox ganó en {_sec(x, "VOX", "g26")}'),
     entradilla=lambda x: (f'El PP de Landaluce sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 16 de 27 concejales. En el 29N fue también el más votado, '
                           f'pero Vox fue primero en {_sec(x, "VOX", "g26")} secciones.'),
@@ -2165,7 +2170,7 @@ ciudad_generica(
              'CON ANDALUCÍA': 'Con Andalucía', 'COALICION ELECTORAL UNION POR AGUADULCE': 'Unión por Aguadulce', 'TÚ DECIDES': 'Tú Decides', 'PIAP': 'PIAP'},
     cortos={'COALICION ELECTORAL UNION POR AGUADULCE': 'Aguadulce'},
     lista_g1='la del PP de Gabriel Amat',
-    investidura=(f'Con 15 de los 27 concejales, el PP tiene mayoría absoluta, y Gabriel Amat siguió de alcalde; en 2026 {lk(ROQ_26, "sigue firmando como alcalde")}.'),
+    investidura=(f'Con 15 de los 27 concejales, el PP tiene mayoría absoluta, y Gabriel Amat siguió de alcalde; en 2026 {lk(ROQ_26, "sigue en el cargo")}.'),
     h2_alcaldes='Amat, alcalde desde 1995',
     alcaldes_txt=[
         f'El PSOE gobernó Roquetas de 1979 a 1987, con Juan Emeterio Martínez y Juan Antonio Pérez. Martínez volvió de 1987 a 1991 con la Agrupación Independiente de '
@@ -2799,14 +2804,14 @@ ciudad_generica(
 # ----------------------------------------------------------------------------------------------------------- TORRENT
 TOR_WIKI = 'https://es.wikipedia.org/wiki/Torrent_(Valencia)'
 TOR_23 = 'https://valenciaplaza.com/pp-vox-acuerdan-pacto-gobierno-torrent-amparo-folgado-alcaldesa'
-TOR_25 = 'https://valenciaplaza.com/valenciaplaza/comarca-y-empresa/el-teniente-de-alcalde-de-torrent'
+TOR_25 = 'https://www.esdiario.com/comunidad-valenciana/valencia/250423/157705/lider-vox-torrent-abandona-partido-seguira-gobierno-municipal.html'
 ciudad_generica(
     '46244', slug='torrent-municipales-23m', encuestas='torrent', lugar='Torrent',
     alias={'ACORD PER GUANYAR': 'COMPROMÍS', 'COMPROMÍS M': 'COMPROMÍS', '+XTORRENT - DECIDIX': 'XT', 'GT-EUPV-EV-': 'GT'},
     nombres={'COMPROMÍS': 'Compromís', 'XT': 'Més per Torrent', 'GT': 'Guanyem Torrent', 'PODEM': 'Podem', 'GANEMOS': 'Ganemos'},
     lista_g1='la del PSOE',
     investidura=(f'El PSOE se quedó a tres concejales de la mayoría. {lk(TOR_23, "PP y Vox pactaron un gobierno")} y Amparo Folgado (PP) volvió a ser alcaldesa, con los 9 '
-                 f'concejales del PP y los 4 de Vox. En abril de 2025, {lk(TOR_25, "el portavoz de Vox dejó el partido")} y el PP pasó a gobernar en minoría.'),
+                 f'concejales del PP y los 4 de Vox. En abril de 2025, {lk(TOR_25, "el portavoz de Vox, Guillermo Alonso, dejó el partido")} y pasó a concejal no adscrito, sin salir del gobierno municipal.'),
     h2_alcaldes='Jesús Ros, dos veces alcalde',
     alcaldes_txt=[
         f'El PSOE gobernó Torrent de 1979 a 2007: Rafael Marín y, de 1987 a 2004, Jesús Ros. María José Catalá (PP) fue alcaldesa de 2007 a 2012 y Amparo Folgado, de 2012 '
@@ -2818,8 +2823,8 @@ ciudad_generica(
               ('Amparo Folgado', 'PP', 'PP', '2023', 'en el cargo')],
     fuente_alcaldes=_fa([(TOR_WIKI, 'Wikipedia, Torrent'), (TOR_23, 'Valencia Plaza (2023)')]),
     fuentes=[(TOR_WIKI, 'Wikipedia, Torrent (alcaldes desde 1979)'), (TOR_23, 'Valencia Plaza, pacto de PP y Vox en Torrent (16-6-2023)'),
-             (TOR_25, 'Valencia Plaza, el líder de Vox en Torrent rompe con el partido (24-4-2025)')],
-    faq_alcalde='Amparo Folgado (PP), alcaldesa desde 2023 con un pacto con Vox, aunque la lista más votada fue la del PSOE. Desde abril de 2025 gobierna en minoría.',
+             (TOR_25, 'ESdiario, el líder de Vox en Torrent deja el partido y seguirá en el gobierno municipal (23-4-2025)')],
+    faq_alcalde='Amparo Folgado (PP), alcaldesa desde 2023 con un pacto con Vox, aunque la lista más votada fue la del PSOE. En abril de 2025, el portavoz de Vox dejó el partido y siguió en el gobierno como no adscrito.',
     titulo=lambda x: f'El PSOE ganó Torrent por {_n(x, x["C"]["m23_dif_votos"])} votos y gobierna el PP',
     entradilla=lambda x: (f'El PSOE sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 10 de 25 concejales; el PP, el {x["p1"](x["C"]["m23_g2_pct"])} % y 9. '
                           f'PP y Vox hicieron alcaldesa a Amparo Folgado. En el 29N, el PP ganó en {_sec(x, "PP", "g26")} secciones.'),

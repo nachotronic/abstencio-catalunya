@@ -482,7 +482,10 @@ MANUAL['jaen-municipales-23m'] = {'con 14 votos a favor y 13 en contra': ('e', '
                                   'Cuatro veces sin la lista': ('e', 'https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Jaén')}
 MANUAL['cadiz-municipales-23m'] = {'tras los ocho años de Kichi': ('c', "2023 - 2015")}
 
-MANUAL['algeciras-municipales-23m'] = {'el 29N, Vox ganó en 29': {'29': ('c', "{V}['sec_gana_g26']['VOX']")}}
+MANUAL['algeciras-municipales-23m'] = {'el 29N, Vox ganó en 29': {'29': ('c', "{V}['sec_gana_g26']['VOX']")},
+                                      'la UCD, en 1': {'1': ('c', "{V}['gen_cuenta']['UCD']")}, 'Vox, en 1 (nov': {'1': ('c', "{V}['gen_cuenta']['VOX']")},
+                                      'los doce concejales del PP': ('e', 'https://www.vozpopuli.com/espana/andalucia/el-alcalde-de-algeciras-dimite-tras-la-imputacion-por-agresion-sexual-y-no-pasara-por-la-mocion-de-censura.html'), 'de dos militantes del PP': ('e', 'https://www.vozpopuli.com/espana/andalucia/el-alcalde-de-algeciras-dimite-tras-la-imputacion-por-agresion-sexual-y-no-pasara-por-la-mocion-de-censura.html'),
+                                      'con 15 votos y la abstención': ('e', 'https://www.articulo14.es/espana-por-la-igualdad/andalucia/jacinto-munoz-pp-se-convierte-en-nuevo-alcalde-de-algeciras-tras-salir-adelante-la-mocion-de-censura-contra-landaluce-20261028.html'), 'el 28 de octubre': ('i', 'fecha de la moción de censura')}
 MANUAL['santa-coloma-de-gramenet-municipales-23m'] = {'El PSC ganó en las 88 secciones. Generales': {'88': ('c', "{V}['sec_gana_g26']['PSOE']")}}
 
 # Tanda 7

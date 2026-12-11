@@ -160,12 +160,12 @@
     {
       "texto": "9; el PP, en 6; la UCD, en 1 (1977), y Vox, en 1",
       "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables']['gen_cuenta']['UCD']"
     },
     {
       "texto": "UCD, en 1 (1977), y Vox, en 1 (nov. 2019).",
       "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables']['gen_cuenta']['VOX']"
     },
     {
       "texto": "generales más cercanas en las 12 elecciones desde 1979.",
@@ -268,7 +268,16 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"pob26\"])"
     }
   ],
-  "externas": [],
+  "externas": [
+    {
+      "texto": "falsas, se negó a dimitir; los doce concejales del PP dejaron",
+      "fuente": "https://www.vozpopuli.com/espana/andalucia/el-alcalde-de-algeciras-dimite-tras-la-imputacion-por-agresion-sexual-y-no-pasara-por-la-mocion-de-censura.html"
+    },
+    {
+      "texto": "moción salió adelante con 15 votos y la abstención",
+      "fuente": "https://www.articulo14.es/espana-por-la-igualdad/andalucia/jacinto-munoz-pp-se-convierte-en-nuevo-alcalde-de-algeciras-tras-salir-adelante-la-mocion-de-censura-contra-landaluce-20261028.html"
+    }
+  ],
   "ignorar": [
     {
       "texto": "26,1 % de los mayores de 15 años tiene estudios",

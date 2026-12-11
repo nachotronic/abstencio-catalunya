@@ -17,8 +17,8 @@
    "Valencia Plaza, pacto de PP y Vox en Torrent (16-6-2023)"
   ],
   [
-   "https://valenciaplaza.com/valenciaplaza/comarca-y-empresa/el-teniente-de-alcalde-de-torrent",
-   "Valencia Plaza, el líder de Vox en Torrent rompe con el partido (24-4-2025)"
+   "https://www.esdiario.com/comunidad-valenciana/valencia/250423/157705/lider-vox-torrent-abandona-partido-seguira-gobierno-municipal.html",
+   "ESdiario, el líder de Vox en Torrent deja el partido y seguirá en el gobierno municipal (23-4-2025)"
   ]
  ],
  "variables": {
@@ -79,8 +79,8 @@
    "2023": "PSOE"
   },
   "mun_cuenta": {
-   "PP": 3,
-   "PSOE": 9
+   "PSOE": 9,
+   "PP": 3
   },
   "g26_part": 81.04296593437589,
   "g26_g1": "PP",
@@ -125,8 +125,8 @@
   "gen_n_psoe": 10,
   "gen_n": 17,
   "gen_cuenta": {
-   "PP": 7,
-   "PSOE": 10
+   "PSOE": 10,
+   "PP": 7
   },
   "part_m_menos": 12,
   "part_n": 12,
