@@ -208,37 +208,37 @@
     {
       "texto": "té dues seccions i poc més de 1.400 electors. Hi va votar el 54,6%",
       "cifra": "54,6",
-      "calculo": "[r for r in DI if r[0]=='04'][0][10]"
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i] for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
     },
     {
       "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
       "cifra": "24,9",
-      "calculo": "[r for r in DI if r[0]=='04'][0][4]"
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_PSOE'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
     },
     {
       "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
       "cifra": "17,1",
-      "calculo": "[r for r in DI if r[0]=='04'][0][8]"
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_JUNTS'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
     },
     {
       "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
       "cifra": "16,4",
-      "calculo": "[r for r in DI if r[0]=='04'][0][9]"
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_CUP'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
     },
     {
       "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
       "cifra": "15,3",
-      "calculo": "[r for r in DI if r[0]=='04'][0][6]"
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_SUMAR'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
     },
     {
       "texto": "El 2019 hi havia quedat primera la CUP, amb el 23,1%, per davant de Junts (22,4%)",
       "cifra": "23,1",
-      "calculo": "[r for r in DI if r[0]=='04'][0][18]"
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_CUP'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
     },
     {
       "texto": "El 2019 hi havia quedat primera la CUP, amb el 23,1%, per davant de Junts (22,4%)",
       "cifra": "22,4",
-      "calculo": "[r for r in DI if r[0]=='04'][0][17]"
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_JUNTS'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
     },
     {
       "texto": "el PSC i Sumar van empatar al 20,6% cadascun amb un decimal, i Junts en va quedar a menys de tres punts",
@@ -259,16 +259,6 @@
       "texto": "el PSC va guanyar la CUP per quatre dècimes: 20,8% contra 20,4%",
       "cifra": "20,4",
       "calculo": "[p for p in P if p[0]=='05-004'][0][5][6]"
-    },
-    {
-      "texto": "el PSC va guanyar la CUP per quatre dècimes: 20,8% contra 20,4%",
-      "cifra": "quatre",
-      "calculo": "[p for p in P if p[0]=='05-004'][0][4]*10"
-    },
-    {
-      "texto": "En nou seccions, els dos primers van quedar a menys de dos punts, i en set d'elles el duel era entre el PSC i Junts",
-      "cifra": "nou",
-      "calculo": "len([p for p in P if p[4]<2])"
     }
   ],
   "externas": [],
