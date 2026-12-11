@@ -680,6 +680,8 @@ def principal():
         pagina_base = git('show', f'{a.base}:actualidad/{slug}/index.html') if not completa else None
         mb = re.search(r'<main>.*?</main>', pagina_base or '', re.S)
         pb = base.get(slug)
+        if mb is None:   # sin página en la base, la pieza no está publicada (construir.py de la base lee los datos de la rama)
+            pb = None
         parrafos_base = set()
         if mb and pb:
             parrafos_base = {norm(t) for _, t in bloques(mb.group(0))} | {norm(pb['titulo']), norm(pb['descripcion'])}

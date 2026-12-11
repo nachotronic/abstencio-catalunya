@@ -1,0 +1,335 @@
+{
+  "pieza": "leganes-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Recuenco ganó en 85 de las 142 secciones",
+      "cifra": "85",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Recuenco ganó en 85 de las 142 secciones de Leganés;",
+      "cifra": "142",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PSOE ganó en 86",
+      "cifra": "86",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 31,7 % y 9 de 27 concejales,",
+      "cifra": "31,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 31,7 % y 9 de 27 concejales, y",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 31,7 % y 9 de 27 concejales, y Miguel",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de Miguel Ángel Recuenco: 30.611 votos, el 31,7 % de",
+      "cifra": "30.611",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Recuenco: 30.611 votos, el 31,7 % de los válidos, y",
+      "cifra": "31,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "31,7 % de los válidos, y 9 de los 27 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (27,4 %, 8), ULEG (11,5 %,",
+      "cifra": "27,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (27,4 %, 8), ULEG (11,5 %, 3),",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (27,4 %, 8), ULEG (11,5 %, 3), Más Madrid (10,6",
+      "cifra": "11,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_ULEG_pct\"])"
+    },
+    {
+      "texto": "(27,4 %, 8), ULEG (11,5 %, 3), Más Madrid (10,6 %,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_ULEG_esc\"])"
+    },
+    {
+      "texto": "(11,5 %, 3), Más Madrid (10,6 %, 3), Vox (7,9 %, 2)",
+      "cifra": "10,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_MM-VQ LEGANÉS_pct\"])"
+    },
+    {
+      "texto": "%, 3), Más Madrid (10,6 %, 3), Vox (7,9 %, 2) y Podemos-IU",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables']['m23_MM-VQ LEGANÉS_esc']"
+    },
+    {
+      "texto": "Madrid (10,6 %, 3), Vox (7,9 %, 2) y Podemos-IU (6,6",
+      "cifra": "7,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,6 %, 3), Vox (7,9 %, 2) y Podemos-IU (6,6 %,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(7,9 %, 2) y Podemos-IU (6,6 %, 2). La mayoría absoluta",
+      "cifra": "6,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_PODEMOS-IU-AV_pct\"])"
+    },
+    {
+      "texto": "%, 2) y Podemos-IU (6,6 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables']['m23_PODEMOS-IU-AV_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "fue elegido alcalde con los 9 votos de su grupo, como",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "votada: ningún candidato sumó 14 apoyos, porque los 3",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "sumó 14 apoyos, porque los 3 concejales de ULEG votaron",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_ULEG_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 69,9 %.",
+      "cifra": "69,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 85 de las 142 secciones",
+      "cifra": "85",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 85 de las 142 secciones censales;",
+      "cifra": "142",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 55, y en 2 hubo empate.",
+      "cifra": "55",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "censales; el PSOE, en 55, y en 2 hubo empate. Toca una",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "votado en Leganés, con el 33,0 %, por delante del PSOE",
+      "cifra": "33,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (33,0 %), Vox (14,4 %) y Frente",
+      "cifra": "33,0",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables']['g26_PSOE_pct']"
+    },
+    {
+      "texto": "delante del PSOE (33,0 %), Vox (14,4 %) y Frente Amplio (12,8",
+      "cifra": "14,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(14,4 %) y Frente Amplio (12,8 %). El PSOE ganó en",
+      "cifra": "12,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(12,8 %). El PSOE ganó en 86 de las 142 secciones;",
+      "cifra": "86",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 86 de las 142 secciones; el PP, en",
+      "cifra": "142",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "142 secciones; el PP, en 56. Generales y municipales",
+      "cifra": "56",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Leganés en 13; el PP, en 3 (2011,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Leganés en 13; el PP, en 3 (2011, 2016 y 29N),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 69,1 % del censo, 4,2 puntos",
+      "cifra": "69,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 69,1 % del censo, 4,2 puntos menos que en",
+      "cifra": "4,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 59,2 % del censo; en el de",
+      "cifra": "59,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 76,2 %. Son datos de barrios,",
+      "cifra": "76,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Leganés tenía 174.593 habitantes en 1996 y",
+      "cifra": "174.593",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "174.593 habitantes en 1996 y 197.096 en el padrón oficial",
+      "cifra": "197.096",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 12,9 % más. Es la 32.ª ciudad",
+      "cifra": "12,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.933 euros, está por debajo",
+      "cifra": "22.933",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 20,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 20,6 % de sus vecinos nació",
+      "cifra": "20,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 29,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 29,0 % de los mayores de",
+      "cifra": "29,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 197.096 habitantes en el padrón",
+      "cifra": "197.096",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Leganés elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Leganés, de 174.593 a 197.096 habitantesPoblación",
+      "cifra": "174.593",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Leganés, de 174.593 a 197.096 habitantesPoblación",
+      "cifra": "197.096",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Leganés de 2011 a 2015 y 23 días de 2007.",
+      "fuente": "https://es.wikipedia.org/wiki/Legan%C3%A9s"
+    },
+    {
+      "texto": "Bragado (PP) fue alcaldesa 23 días: una moción de",
+      "fuente": "https://es.wikipedia.org/wiki/Legan%C3%A9s"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "29,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

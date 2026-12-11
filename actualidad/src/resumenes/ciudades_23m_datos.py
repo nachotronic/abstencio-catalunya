@@ -45,6 +45,14 @@ CIUDADES = [
     ('08015', 'Badalona', 'badalona'), ('08187', 'Sabadell', 'sabadell'), ('33044', 'Oviedo', 'oviedo'),
     ('30016', 'Cartagena', 'cartagena'), ('28092', 'Móstoles', 'mostoles'), ('11020', 'Jerez de la Frontera', 'jerez'),
     ('38038', 'Santa Cruz de Tenerife', 'santa-cruz-de-tenerife'), ('31201', 'Pamplona', 'pamplona'), ('04013', 'Almería', 'almeria'),
+    # de la 31 a la 50 (Nacho, 11-12: «Sigue con 20 mas»)
+    ('28005', 'Alcalá de Henares', 'alcala-de-henares'), ('28074', 'Leganés', 'leganes'), ('28065', 'Getafe', 'getafe'),
+    ('28058', 'Fuenlabrada', 'fuenlabrada'), ('20069', 'Donostia', 'donostia'), ('12040', 'Castelló de la Plana', 'castello'),
+    ('09059', 'Burgos', 'burgos'), ('28007', 'Alcorcón', 'alcorcon'), ('39075', 'Santander', 'santander'),
+    ('02003', 'Albacete', 'albacete'), ('38023', 'La Laguna', 'la-laguna'), ('29069', 'Marbella', 'marbella'),
+    ('26089', 'Logroño', 'logrono'), ('06015', 'Badajoz', 'badajoz'), ('25120', 'Lleida', 'lleida'),
+    ('37274', 'Salamanca', 'salamanca'), ('28148', 'Torrejón de Ardoz', 'torrejon-de-ardoz'), ('43148', 'Tarragona', 'tarragona'),
+    ('41038', 'Dos Hermanas', 'dos-hermanas'), ('21041', 'Huelva', 'huelva'),
 ]
 CODS = [c for c, *_ in CIUDADES]
 
@@ -170,7 +178,7 @@ def padron():
                 if serie.get('2026') == M.at[c, 'pob26'] and serie.get('2022') == M.at[c, 'pob22']:
                     assert c not in out, c
                     out[c] = {int(k): int(v) for k, v in serie.items() if v is not None}
-    assert len(out) == 30
+    assert len(out) == len(CODS), sorted(set(CODS) - set(out))
     return out
 
 
@@ -187,7 +195,10 @@ if __name__ == '__main__':
     VARS = ['renta_anyo', 'renta_uc', 'pobreza', 'edad_media', 'mayores65', 'menores18', 'poblacion', 'nacidos_fuera', 'extranjeros',
             'est_superior', 'est_primaria', 'censo_est_anyo', 'ocup_alta', 'ocup_elemental', 'paro', 'alq_m2_pisos']
     RARAS = set(pd.read_csv(CR + 'salida/2026_11/raras.csv', dtype=str).tract_code)
+    SOLO = sys.argv[2:] or CODS
     for c, corto, slug in CIUDADES:
+        if c not in SOLO:
+            continue
         mun = {**MA.get(c, {}), **MN.get(c, {})}
         d = dict(cod=c, nombre=corto, slug=slug, municipales=mun, generales=GE[c], padron=PA.get(c, {}))
         # secciones de las municipales de 2019 y 2023

@@ -1,0 +1,415 @@
+{
+ "slug": "getafe-municipales-23m",
+ "cod": "28065",
+ "nombre": "Getafe",
+ "titulo": "Sara Hernández ganó en 83 de las 122 secciones de Getafe; en el 29N, el PP ganó en 66",
+ "entradilla": "El PSOE sacó en mayo de 2023 el 36,3 % y empató a 10 concejales con el PP, pero gobierna con Más Madrid y Podemos. En el 29N, el PP fue el más votado en Getafe.",
+ "tuit": "Getafe, mayo de 2023: el PSOE gana en 83 de las 122 secciones.\nGetafe, 29N: el PP gana en 66.\n\nEl mapa de las dos elecciones, sección a sección:",
+ "lugar": "Getafe",
+ "antetitulo": "Getafe, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Getafe",
+   "Wikipedia, Getafe (alcaldes desde 1979)"
+  ],
+  [
+   "https://vivirediciones.es/?p=347859",
+   "Vivir Ediciones, Sara Hernández repite como alcaldesa de Getafe (junio de 2023)"
+  ]
+ ],
+ "variables": {
+  "pob26": 196337,
+  "pob22": 183219,
+  "pob96": 143153,
+  "crec96": 37.151858501044345,
+  "crec22": 13118,
+  "puesto": 33,
+  "m23_part": 69.59451977943293,
+  "m23_censo": 135469,
+  "m23_votantes": 94279,
+  "m23_esc": 27,
+  "m23_may": 14,
+  "m23_g1_pct": 36.28267120410955,
+  "m23_g1_votos": 33691,
+  "m23_g1_esc": 10,
+  "m23_g2_pct": 33.574205498777694,
+  "m23_g2_votos": 31176,
+  "m23_g2_esc": 10,
+  "m23_dif_votos": 2515,
+  "m23_n_listas": 6,
+  "m23_PSOE_pct": 36.28267120410955,
+  "m23_PSOE_votos": 33691,
+  "m23_PSOE_esc": 10,
+  "m23_PP_pct": 33.574205498777694,
+  "m23_PP_votos": 31176,
+  "m23_PP_esc": 10,
+  "m23_MMCCG_pct": 10.832785896593688,
+  "m23_MMCCG_votos": 10059,
+  "m23_MMCCG_esc": 3,
+  "m23_PODEMOS-IU-AV_pct": 8.314935869132107,
+  "m23_PODEMOS-IU-AV_votos": 7721,
+  "m23_PODEMOS-IU-AV_esc": 2,
+  "m23_VOX_pct": 7.902473696113379,
+  "m23_VOX_votos": 7338,
+  "m23_VOX_esc": 2,
+  "m23_CS_pct": 1.9352337465134561,
+  "m23_CS_votos": 1797,
+  "m23_CS_esc": 0,
+  "dif_1_4": 27.96773533497744,
+  "rank_dif_1_4": 20,
+  "rank_g1_pct": 34,
+  "n_esc27": 27,
+  "may27": 14,
+  "gana_mun": {
+   "1979": "PSOE",
+   "1983": "PSOE",
+   "1987": "PSOE",
+   "1991": "PSOE",
+   "1995": "PSOE",
+   "1999": "PSOE",
+   "2003": "PSOE",
+   "2007": "PSOE",
+   "2011": "PP",
+   "2015": "PP",
+   "2019": "PSOE",
+   "2023": "PSOE"
+  },
+  "mun_cuenta": {
+   "PP": 2,
+   "PSOE": 10
+  },
+  "g26_part": 85.0087196159063,
+  "g26_g1": "PP",
+  "g26_g1_pct": 33.3296316544796,
+  "g26_g2": "PSOE",
+  "g26_g2_pct": 30.23645185539534,
+  "g26_g1_votos": 39017,
+  "g26_g2_votos": 35396,
+  "g26_PP_pct": 33.3296316544796,
+  "g26_PP_votos": 39017,
+  "g26_PSOE_pct": 30.23645185539534,
+  "g26_PSOE_votos": 35396,
+  "g26_VOX_pct": 15.070388847126358,
+  "g26_VOX_votos": 17642,
+  "g26_FA_pct": 14.200779061026447,
+  "g26_FA_votos": 16624,
+  "g26_SALF_pct": 1.6478165789653523,
+  "g26_SALF_votos": 1929,
+  "g26_PODEMOS_pct": 1.3812957014966172,
+  "g26_PODEMOS_votos": 1617,
+  "g23_part": 75.39560348776952,
+  "gen_gana": {
+   "1977": "PSOE",
+   "1979": "PSOE",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PSOE",
+   "1993": "PSOE",
+   "1996": "PSOE",
+   "2000": "PSOE",
+   "2004": "PSOE",
+   "2008": "PSOE",
+   "2011": "PP",
+   "2015": "SUMAR",
+   "2016": "PP",
+   "abr. 2019": "PSOE",
+   "nov. 2019": "PSOE",
+   "2023": "PSOE",
+   "29N": "PP"
+  },
+  "gen_n_pp": 3,
+  "gen_n_psoe": 13,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "SUMAR": 1,
+   "PP": 3,
+   "PSOE": 13
+  },
+  "part_m_menos": 12,
+  "part_n": 12,
+  "dif_part_23": 5.801083708336591,
+  "dif_part_23_26": 15.414199836473372,
+  "secciones": 122,
+  "secciones_mapa": 122,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "PSOE": 83,
+   "PP": 39
+  },
+  "barrios_m23": {
+   "PP": [
+    [
+     "Centro",
+     16,
+     19
+    ]
+   ],
+   "PSOE": [
+    [
+     "Juan de la Cierva",
+     20,
+     21
+    ],
+    [
+     "La Alhóndiga",
+     14,
+     15
+    ],
+    [
+     "Getafe Norte",
+     8,
+     9
+    ],
+    [
+     "Las Margaritas",
+     7,
+     8
+    ],
+    [
+     "Los Molinos",
+     5,
+     5
+    ]
+   ]
+  },
+  "empates_m23": 0,
+  "secciones_g26": 123,
+  "sec_gana_g26": {
+   "PP": 66,
+   "PSOE": 57
+  },
+  "barrios_g26": {
+   "PP": [
+    [
+     "Centro",
+     17,
+     19
+    ],
+    [
+     "Sector III",
+     14,
+     18
+    ],
+    [
+     "El Bercial",
+     7,
+     9
+    ],
+    [
+     "Los Molinos",
+     5,
+     5
+    ]
+   ],
+   "PSOE": [
+    [
+     "Juan de la Cierva",
+     16,
+     18
+    ],
+    [
+     "La Alhóndiga",
+     13,
+     15
+    ],
+    [
+     "Las Margaritas",
+     7,
+     8
+    ]
+   ]
+  },
+  "sec_sin_g26": 5,
+  "renta_anyo": 2024,
+  "part_q1": 58.711397243738055,
+  "part_q5": 77.3353656639811,
+  "renta_q1_max": 18570.0,
+  "renta_q5_min": 29847.0,
+  "renta_min": 15263.0,
+  "renta_max": 41044.0,
+  "renta_min_sec": "Las Margaritas · secc. 02-005",
+  "renta_max_sec": "Getafe Norte · secc. 02-017",
+  "part_sec_min": 46.57398212512413,
+  "part_sec_max": 84.77443609022556,
+  "part_sec_min_nom": "Sección 01-014",
+  "part_sec_max_nom": "Sector III · secc. 03-023",
+  "ciudad_renta_uc": 25205.230710485714,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 42.86290654654096,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.20355823464759518,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.3628792329086622,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.19496226463773944,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 61.962417418575356,
+    "n_esc": 0,
+    "l1_pct": 35.18088284102224,
+    "l1_esc": 0,
+    "l1_votos": 16960,
+    "l2_pct": 34.917441088615995,
+    "l2_esc": 0,
+    "l2_votos": 16833,
+    "l3_pct": 17.972120809824094,
+    "l3_esc": 0,
+    "l3_votos": 8664
+   },
+   "1983": {
+    "part": 70.15696428350202,
+    "n_esc": 0,
+    "l1_pct": 62.677026311142505,
+    "l1_esc": 0,
+    "l1_votos": 35494,
+    "l2_pct": 18.476072752957798,
+    "l2_esc": 0,
+    "l2_votos": 10463,
+    "l3_pct": 12.698216493024898,
+    "l3_esc": 0,
+    "l3_votos": 7191
+   },
+   "1987": {
+    "part": 71.36462795718371,
+    "n_esc": 0,
+    "l1_pct": 47.67565306910308,
+    "l1_esc": 0,
+    "l1_votos": 29639,
+    "l2_pct": 16.752991892935274,
+    "l2_esc": 0,
+    "l2_votos": 10415,
+    "l3_pct": 15.384120447818814,
+    "l3_esc": 0,
+    "l3_votos": 9564
+   },
+   "1991": {
+    "part": 58.205468021400876,
+    "n_esc": 0,
+    "l1_pct": 50.02970280224723,
+    "l1_esc": 0,
+    "l1_votos": 29476,
+    "l2_pct": 20.11982959078025,
+    "l2_esc": 0,
+    "l2_votos": 11854,
+    "l3_pct": 19.827893477264627,
+    "l3_esc": 0,
+    "l3_votos": 11682
+   },
+   "1995": {
+    "part": 72.37208569076354,
+    "n_esc": 0,
+    "l1_pct": 38.25821590536055,
+    "l1_esc": 0,
+    "l1_votos": 31467,
+    "l2_pct": 31.257522887816265,
+    "l2_esc": 0,
+    "l2_votos": 25709,
+    "l3_pct": 26.109739936047855,
+    "l3_esc": 0,
+    "l3_votos": 21475
+   },
+   "1999": {
+    "part": 63.31857895519183,
+    "n_esc": 27,
+    "l1_pct": 51.79706811542478,
+    "l1_esc": 15,
+    "l1_votos": 39185,
+    "l2_pct": 29.5845395302111,
+    "l2_esc": 9,
+    "l2_votos": 22381,
+    "l3_pct": 12.302547223433926,
+    "l3_esc": 3,
+    "l3_votos": 9307
+   },
+   "2003": {
+    "part": 70.58512756740062,
+    "n_esc": 27,
+    "l1_pct": 46.450081074820474,
+    "l1_esc": 14,
+    "l1_votos": 40105,
+    "l2_pct": 33.47463516330785,
+    "l2_esc": 10,
+    "l2_votos": 28902,
+    "l3_pct": 13.069261060921937,
+    "l3_esc": 3,
+    "l3_votos": 11284
+   },
+   "2007": {
+    "part": 66.86296885542218,
+    "n_esc": 27,
+    "l1_pct": 44.20090980863942,
+    "l1_esc": 13,
+    "l1_votos": 35271,
+    "l2_pct": 36.36226925824279,
+    "l2_esc": 11,
+    "l2_votos": 29016,
+    "l3_pct": 11.714726117523215,
+    "l3_esc": 3,
+    "l3_votos": 9348
+   },
+   "2011": {
+    "part": 69.9557558377714,
+    "n_esc": 27,
+    "l1_pct": 41.35083532219571,
+    "l1_esc": 12,
+    "l1_votos": 34652,
+    "l2_pct": 31.87470167064439,
+    "l2_esc": 9,
+    "l2_votos": 26711,
+    "l3_pct": 13.70763723150358,
+    "l3_esc": 4,
+    "l3_votos": 11487
+   },
+   "2015": {
+    "part": 69.06058357095426,
+    "n_esc": 27,
+    "l1_pct": 28.573552452510835,
+    "l1_esc": 9,
+    "l1_votos": 24985,
+    "l2_pct": 27.2961196692627,
+    "l2_esc": 8,
+    "l2_votos": 23868,
+    "l3_pct": 23.612492995276817,
+    "l3_esc": 7,
+    "l3_votos": 20647
+   },
+   "2019": {
+    "part": 67.58585624453234,
+    "n_esc": 27,
+    "l1_pct": 35.157187958557515,
+    "l1_esc": 11,
+    "l1_votos": 31626,
+    "l2_pct": 16.12121481613233,
+    "l2_esc": 5,
+    "l2_votos": 14502,
+    "l3_pct": 15.725465783271822,
+    "l3_esc": 4,
+    "l3_votos": 14146
+   },
+   "2023": {
+    "part": 69.59451977943293,
+    "n_esc": 27,
+    "l1_pct": 36.28267120410955,
+    "l1_esc": 10,
+    "l1_votos": 33691,
+    "l2_pct": 33.574205498777694,
+    "l2_esc": 10,
+    "l2_votos": 31176,
+    "l3_pct": 10.832785896593688,
+    "l3_esc": 3,
+    "l3_votos": 10059
+   }
+  },
+  "max_g1_pct": 62.677026311142505,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 20.355823464759517,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 36.28792329086622,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 19.496226463773944,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": -1.2057895607607776,
+  "crec96_abs": 53184
+ }
+}
