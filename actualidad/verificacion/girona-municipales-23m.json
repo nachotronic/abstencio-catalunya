@@ -1,0 +1,336 @@
+{
+  "pieza": "girona-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSC ganó Girona por 655 votos y gobierna Salellas",
+      "cifra": "655",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "PSC sacó en mayo de 2023 el 25,2 % y Guanyem, el 23,3",
+      "cifra": "25,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "2023 el 25,2 % y Guanyem, el 23,3 %: 8 concejales cada",
+      "cifra": "23,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "25,2 % y Guanyem, el 23,3 %: 8 concejales cada uno.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Guanyem, Junts y ERC sumaron 17 de 27 e hicieron alcalde",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['m23_GGI-AMUNT_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['m23_CM_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['m23_ERC - AM_esc']"
+    },
+    {
+      "texto": "Junts y ERC sumaron 17 de 27 e hicieron alcalde a",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "del PSC de Sílvia Paneque: 8.644 votos, el 25,2 % de",
+      "cifra": "8.644",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Paneque: 8.644 votos, el 25,2 % de los válidos, y",
+      "cifra": "25,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "25,2 % de los válidos, y 8 de los 27 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "el pleno Guanyem Girona (23,3 %, 8), Junts (20,3 %,",
+      "cifra": "23,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_GGI-AMUNT_pct\"])"
+    },
+    {
+      "texto": "pleno Guanyem Girona (23,3 %, 8), Junts (20,3 %, 6),",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['m23_GGI-AMUNT_esc']"
+    },
+    {
+      "texto": "Girona (23,3 %, 8), Junts (20,3 %, 6), ERC (9,2 %, 3),",
+      "cifra": "20,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(23,3 %, 8), Junts (20,3 %, 6), ERC (9,2 %, 3), el",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "8), Junts (20,3 %, 6), ERC (9,2 %, 3), el PP (5,2 %,",
+      "cifra": "9,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "(20,3 %, 6), ERC (9,2 %, 3), el PP (5,2 %, 1) y",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "6), ERC (9,2 %, 3), el PP (5,2 %, 1) y Vox (5,1 %,",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(9,2 %, 3), el PP (5,2 %, 1) y Vox (5,1 %, 1). La",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "3), el PP (5,2 %, 1) y Vox (5,1 %, 1). La mayoría absoluta",
+      "cifra": "5,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(5,2 %, 1) y Vox (5,1 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "PSC y Guanyem empataron a 8 concejales, y Guanyem,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Junts y ERC pactaron con 17 de los 27: Lluc Salellas",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['m23_GGI-AMUNT_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['m23_CM_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['m23_ERC - AM_esc']"
+    },
+    {
+      "texto": "ERC pactaron con 17 de los 27: Lluc Salellas (Guanyem)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 51,9 %.",
+      "cifra": "51,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 24 de las 62 secciones",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 24 de las 62 secciones censales;",
+      "cifra": "62",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "censales; Guanyem Girona, en 22, y Junts, en 16. Toca",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"GGI\"])"
+    },
+    {
+      "texto": "Girona, en 22, y Junts, en 16. Toca una sección para",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "votado en Girona, con el 28,5 %, por delante de ERC",
+      "cifra": "28,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "28,5 %, por delante de ERC (19,1 %), Junts (19,0 %) y",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (19,1 %), Junts (19,0 %) y el PP (13,4 %).",
+      "cifra": "19,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"g26_JUNTS_pct\"])"
+    },
+    {
+      "texto": "%), Junts (19,0 %) y el PP (13,4 %). El PSC ganó en 33",
+      "cifra": "13,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "(13,4 %). El PSC ganó en 33 de las 62 secciones;",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 33 de las 62 secciones; Junts, en",
+      "cifra": "62",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 62 secciones; Junts, en 20; ERC, en 8, y en 1 hubo",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "secciones; Junts, en 20; ERC, en 8, y en 1 hubo empate.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "Junts, en 20; ERC, en 8, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Girona en 8; CiU, en 7, y ERC, en",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Girona en 8; CiU, en 7, y ERC, en 2 (2016 y",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "en 8; CiU, en 7, y ERC, en 2 (2016 y abr. 2019).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 49,8 % del censo, 12,8 puntos",
+      "cifra": "49,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 49,8 % del censo, 12,8 puntos menos que en",
+      "cifra": "12,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 40,4 % del censo; en el de",
+      "cifra": "40,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 57,3 %. Son datos de barrios,",
+      "cifra": "57,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Girona tenía 70.576 habitantes en 1996 y",
+      "cifra": "70.576",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "70.576 habitantes en 1996 y 109.229 en el padrón oficial",
+      "cifra": "109.229",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 54,8 % más. Es la 61.ª ciudad",
+      "cifra": "54,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 26.547 euros, está por encima",
+      "cifra": "26.547",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 29,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 29,1 % de sus vecinos nació",
+      "cifra": "29,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 38,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 38,9 % de los mayores de",
+      "cifra": "38,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 109.229 habitantes en el padrón",
+      "cifra": "109.229",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Girona elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Girona, de 70.576 a 109.229 habitantesPoblación",
+      "cifra": "70.576",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Girona, de 70.576 a 109.229 habitantesPoblación",
+      "cifra": "109.229",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "38,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

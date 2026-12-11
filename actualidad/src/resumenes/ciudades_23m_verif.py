@@ -485,6 +485,50 @@ MANUAL['cadiz-municipales-23m'] = {'tras los ocho años de Kichi': ('c', "2023 -
 MANUAL['algeciras-municipales-23m'] = {'el 29N, Vox ganó en 29': {'29': ('c', "{V}['sec_gana_g26']['VOX']")}}
 MANUAL['santa-coloma-de-gramenet-municipales-23m'] = {'El PSC ganó en las 88 secciones. Generales': {'88': ('c', "{V}['sec_gana_g26']['PSOE']")}}
 
+# Tanda 7
+MANUAL['telde-municipales-23m'] = {'pacto de cuatro partidos': ('e', 'https://www.eldiario.es/canariasahora/politica/juan-antonio-pena-ciuca-nuevo-alcalde-telde-gobernara-cuatripartito_1_10304216.html')}
+MANUAL['barakaldo-municipales-23m'] = {'PSE-EE: 18 de 27': {'18': ('c', "{V}['m23_EAJ-PNV_esc'] + {V}['m23_PSE-EE (PSOE)_esc']")}}
+MANUAL['santiago-de-compostela-municipales-23m'] = {'con tres alcaldes': ('e', 'https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Santiago_de_Compostela')}
+MANUAL['lugo-municipales-23m'] = {'alcaldía tres años después': ('c', "2026 - 2023"),
+                                  'Cuatro alcaldes en este mandato': ('e', 'https://gl.wikipedia.org/wiki/Lista_de_alcaldes_de_Lugo')}
+MANUAL['san-sebastian-de-los-reyes-municipales-23m'] = {'Cuatro años antes': ('c', "2023 - 2019")}
+
+MANUAL['girona-municipales-23m'] = {
+    'Junts y ERC sumaron 17': {'17': ('c', "{V}['m23_GGI-AMUNT_esc'] + {V}['m23_CM_esc'] + {V}['m23_ERC - AM_esc']")},
+    'pactaron con 17 de los 27': {'17': ('c', "{V}['m23_GGI-AMUNT_esc'] + {V}['m23_CM_esc'] + {V}['m23_ERC - AM_esc']")},
+    'Guanyem Girona (23,3 %, 8)': {'8': ('c', "{V}['m23_GGI-AMUNT_esc']")},
+    'el PP (5,2 %, 1) y': {'1': ('c', "{V}['m23_PP_esc']")},
+    'Vox (5,1 %, 1). La': {'1': ('c', "{V}['m23_VOX_esc']")}}
+MANUAL['ourense-municipales-23m'] = {'otros 10, con el BNG': {'10': ('c', "{V}['m23_PSDEG-PSOE_esc'] + {V}['m23_B.N.G._esc']")}}
+MANUAL['rivas-vaciamadrid-municipales-23m'] = {
+    'IU-Más Madrid-Equo (30,0 %, 9)': {'9': ('c', "{V}['m23_IU-MÁSMADRID-EQUO_esc']")},
+    'aliados, en 4, y el PP, en 3 (2011': {'4': ('c', "{V}['gen_cuenta']['SUMAR']")}}
+MANUAL['telde-municipales-23m'].update({
+    'el PP (13,5 %, 4), Coalición': {'4': ('c', "{V}['m23_PP_esc']")},
+    'Más por Telde (5,9 %, 2). La': {'2': ('c', "{V}['m23_+XT_esc']")},
+    'Coalición Canaria, en 1, y en 1 hubo empate. Toca': {'1': ('c', "{V}['sec_gana_m23']['EMPATE']")},
+    'el PSOE, en 32, y Vox, en 4. Generales': {'32': ('c', "{V}['sec_gana_g26']['PSOE']")}})
+MANUAL['torrevieja-municipales-23m'] = {'ganó en 23 de las 33 secciones; el PSOE': {'33': ('c', "{V}['secciones_g26']")}}
+MANUAL['barakaldo-municipales-23m'].update({
+    'el PP (7,2 %, 2). La': {'2': ('c', "{V}['m23_PP_esc']")},
+    'los 32 años siguientes': ('c', "2015 - 1983")})
+MANUAL['santiago-de-compostela-municipales-23m'].update({
+    'el PSdeG (21,7 %, 6) y': {'6': ('c', "{V}['m23_PSDEG-PSOE_esc']")},
+    'y los 6 del PSdeG': {'6': ('c', "{V}['m23_PSDEG-PSOE_esc']")},
+    'secciones; el BNG, en 4': {'4': ('c', "{V}['sec_gana_g26']['BNG']")},
+    'BNG, en 4, y el PSdeG, en 4. Generales': {'4': ('c', "{V}['sec_gana_g26']['PSOE']")}})
+MANUAL['lugo-municipales-23m'].update({
+    'PSdeG y BNG sumaron 13': {'13': ('c', "{V}['m23_PSDEG-PSOE_esc'] + {V}['m23_B.N.G._esc']")},
+    'en 73 de las 74 secciones, y en 1': {'74': ('c', "{V}['secciones_g26']")}})
+MANUAL['san-sebastian-de-los-reyes-municipales-23m'].update({
+    'Independiente (12,2 %, 3)': {'3': ('c', "{V}['m23_II-ISSR_esc']")},
+    'Vox (10,1 %, 3), Más': {'3': ('c', "{V}['m23_VOX_esc']")},
+    'Sanse-Ciudadanos (5,5 %, 1). La': {'1': ('c', "{V}['m23_VXSSR-CS_esc']")}})
+MANUAL['lorca-municipales-23m'] = {
+    'Vox, en 1, y en 1 hubo empate. Toca': {'1': ('c', "{V}['sec_gana_m23']['EMPATE']")},
+    'el PSOE, en 24; Vox, en 1, y en 1 hubo empate.': {'1': ('c', "{V}['sec_gana_m23']['VOX']")},
+    'en 8, y la UCD, en 1 (1977)': {'8': ('c', "{V}['gen_cuenta']['PP']")}}
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)

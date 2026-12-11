@@ -1,0 +1,311 @@
+{
+  "pieza": "lorca-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó Lorca por 3.033 votos y gobierna con",
+      "cifra": "3.033",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 40,9 % y el PSOE, el 33,5",
+      "cifra": "40,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "2023 el 40,9 % y el PSOE, el 33,5 %. Vox, con el 17,1",
+      "cifra": "33,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "PSOE, el 33,5 %. Vox, con el 17,1 % y 4 concejales, entró",
+      "cifra": "17,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "33,5 %. Vox, con el 17,1 % y 4 concejales, entró en",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "del PP de Fulgencio Gil: 16.617 votos, el 40,9 % de",
+      "cifra": "16.617",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Fulgencio Gil: 16.617 votos, el 40,9 % de los válidos, y",
+      "cifra": "40,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "40,9 % de los válidos, y 11 de los 25 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (33,5 %, 9), Vox (17,1 %,",
+      "cifra": "33,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (33,5 %, 9), Vox (17,1 %, 4) y",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (33,5 %, 9), Vox (17,1 %, 4) y IU-Verdes (5,3",
+      "cifra": "17,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(33,5 %, 9), Vox (17,1 %, 4) y IU-Verdes (5,3 %,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(17,1 %, 4) y IU-Verdes (5,3 %, 1). La mayoría absoluta",
+      "cifra": "5,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_IU-VERDES + PODEMOS +AV_pct\"])"
+    },
+    {
+      "texto": "%, 4) y IU-Verdes (5,3 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_IU-VERDES + PODEMOS +AV_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "El PP sacó 11 de los 25 concejales,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "El PP sacó 11 de los 25 concejales, a dos de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "coalición con Vox, que tiene 4.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1999: el 63,9 %.",
+      "cifra": "63,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"hist\"][\"1999\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 43 de las 69 secciones",
+      "cifra": "43",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 43 de las 69 secciones censales;",
+      "cifra": "69",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 24; Vox, en 1, y en 1 hubo",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "censales; el PSOE, en 24; Vox, en 1, y en 1 hubo empate.",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables']['sec_gana_m23']['VOX']"
+    },
+    {
+      "texto": "PSOE, en 24; Vox, en 1, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables']['sec_gana_m23']['EMPATE']"
+    },
+    {
+      "texto": "más votado en Lorca, con el 40,5 %, por delante del PSOE",
+      "cifra": "40,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (27,6 %), Vox (25,0 %) y Frente",
+      "cifra": "27,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (27,6 %), Vox (25,0 %) y Frente Amplio (2,8",
+      "cifra": "25,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(25,0 %) y Frente Amplio (2,8 %). El PP ganó en 49",
+      "cifra": "2,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (2,8 %). El PP ganó en 49 de las 68 secciones;",
+      "cifra": "49",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 49 de las 68 secciones; el PSOE,",
+      "cifra": "68",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "68 secciones; el PSOE, en 17, y Vox, en 2. Generales",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 17, y Vox, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Lorca en 8; el PP, en 8, y la UCD,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Lorca en 8; el PP, en 8, y la UCD, en 1 (1977).",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables']['gen_cuenta']['PP']"
+    },
+    {
+      "texto": "el PP, en 8, y la UCD, en 1 (1977).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 65,6 % del censo, 5,7 puntos",
+      "cifra": "65,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 65,6 % del censo, 5,7 puntos menos que en",
+      "cifra": "5,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 59,4 % del censo; en el de",
+      "cifra": "59,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 70,8 %. Son datos de barrios,",
+      "cifra": "70,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Lorca tenía 69.045 habitantes en 1996 y",
+      "cifra": "69.045",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "69.045 habitantes en 1996 y 99.754 en el padrón oficial",
+      "cifra": "99.754",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 44,5 % más. Es la 70.ª ciudad",
+      "cifra": "44,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.998 euros, está por debajo",
+      "cifra": "18.998",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 27,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 27,7 % de sus vecinos nació",
+      "cifra": "27,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 19,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 19,7 % de los mayores de",
+      "cifra": "19,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 99.754 habitantes en el padrón",
+      "cifra": "99.754",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Lorca elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Lorca, de 69.045 a 99.754 habitantesPoblación",
+      "cifra": "69.045",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Lorca, de 69.045 a 99.754 habitantesPoblación",
+      "cifra": "99.754",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lorca-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "19,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

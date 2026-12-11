@@ -1428,6 +1428,10 @@
   "figura": 0
  },
  {
+  "slug": "barakaldo-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "barcelona-municipales-23m",
   "figura": 0
  },
@@ -1480,6 +1484,10 @@
   "figura": 0
  },
  {
+  "slug": "girona-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "granada-municipales-23m",
   "figura": 0
  },
@@ -1524,6 +1532,14 @@
   "figura": 0
  },
  {
+  "slug": "lorca-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "lugo-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "madrid-municipales-23m",
   "figura": 0
  },
@@ -1548,6 +1564,10 @@
   "figura": 0
  },
  {
+  "slug": "ourense-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "oviedo-municipales-23m",
   "figura": 0
  },
@@ -1568,6 +1588,10 @@
   "figura": 0
  },
  {
+  "slug": "rivas-vaciamadrid-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "roquetas-de-mar-municipales-23m",
   "figura": 0
  },
@@ -1577,6 +1601,10 @@
  },
  {
   "slug": "salamanca-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "san-sebastian-de-los-reyes-municipales-23m",
   "figura": 0
  },
  {
@@ -1592,6 +1620,10 @@
   "figura": 0
  },
  {
+  "slug": "santiago-de-compostela-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "sevilla-municipales-23m",
   "figura": 0
  },
@@ -1600,11 +1632,19 @@
   "figura": 0
  },
  {
+  "slug": "telde-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "terrassa-municipales-23m",
   "figura": 0
  },
  {
   "slug": "torrejon-de-ardoz-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "torrevieja-municipales-23m",
   "figura": 0
  },
  {

@@ -1,0 +1,321 @@
+{
+  "pieza": "santiago-de-compostela-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó Santiago por 6.865 votos y gobierna el",
+      "cifra": "6.865",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 37,7 % y 11 de 25 concejales,",
+      "cifra": "37,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 37,7 % y 11 de 25 concejales, pero",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 37,7 % y 11 de 25 concejales, pero BNG,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Compostela Aberta sumaron 14 e hicieron alcaldesa",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "la del PP de Borja Verea: 18.295 votos, el 37,7 % de",
+      "cifra": "18.295",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Borja Verea: 18.295 votos, el 37,7 % de los válidos, y",
+      "cifra": "37,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "37,7 % de los válidos, y 11 de los 25 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el BNG (23,6 %, 6), el PSdeG (21,7",
+      "cifra": "23,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_B.N.G._pct\"])"
+    },
+    {
+      "texto": "el pleno el BNG (23,6 %, 6), el PSdeG (21,7 %,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "BNG (23,6 %, 6), el PSdeG (21,7 %, 6) y Compostela Aberta",
+      "cifra": "21,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_pct\"])"
+    },
+    {
+      "texto": "%, 6), el PSdeG (21,7 %, 6) y Compostela Aberta",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables']['m23_PSDEG-PSOE_esc']"
+    },
+    {
+      "texto": "%, 6) y Compostela Aberta (9,2 %, 2). La mayoría absoluta",
+      "cifra": "9,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_COMPOSTELA ABERTA_pct\"])"
+    },
+    {
+      "texto": "Compostela Aberta (9,2 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_COMPOSTELA ABERTA_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "2023 con los votos de los 6 concejales del BNG,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "6 concejales del BNG, los 2 de Compostela Aberta,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_COMPOSTELA ABERTA_esc\"])"
+    },
+    {
+      "texto": "con la que gobierna, y los 6 del PSdeG, que solo",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables']['m23_PSDEG-PSOE_esc']"
+    },
+    {
+      "texto": "la investidura. El PP sumó 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "el del PSdeG en 1995: el 44,9 %.",
+      "cifra": "44,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 63 de las 76 secciones",
+      "cifra": "63",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 63 de las 76 secciones censales;",
+      "cifra": "76",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el BNG, en 11, y el PSdeG, en 2. Toca",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BNG\"])"
+    },
+    {
+      "texto": "BNG, en 11, y el PSdeG, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Santiago, con el 40,9 %, por delante del PSdeG",
+      "cifra": "40,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSdeG (26,0 %), el BNG (23,2 %)",
+      "cifra": "26,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSdeG (26,0 %), el BNG (23,2 %) y Vox (5,5 %). El",
+      "cifra": "23,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (23,2 %) y Vox (5,5 %). El PP ganó en 67",
+      "cifra": "5,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (5,5 %). El PP ganó en 67 de las 75 secciones;",
+      "cifra": "67",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 67 de las 75 secciones; el BNG, en",
+      "cifra": "75",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"secciones_mapa\"])"
+    },
+    {
+      "texto": "75 secciones; el BNG, en 4, y el PSdeG, en 4. Generales",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables']['sec_gana_g26']['BNG']"
+    },
+    {
+      "texto": "BNG, en 4, y el PSdeG, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Santiago en 14; la UCD, en 2 (1977",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Santiago en 14; la UCD, en 2 (1977 y 1979), y el",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "(1977 y 1979), y el PSdeG, en 1 (abr. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 61,7 % del censo, 14,4 puntos",
+      "cifra": "61,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 61,7 % del censo, 14,4 puntos menos que en",
+      "cifra": "14,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 60,6 % del censo; en el de",
+      "cifra": "60,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 62,9 %. Son datos de barrios,",
+      "cifra": "62,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Santiago tenía 93.672 habitantes en 1996 y",
+      "cifra": "93.672",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "93.672 habitantes en 1996 y 101.694 en el padrón oficial",
+      "cifra": "101.694",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 8,6 % más. Es la 67.ª ciudad",
+      "cifra": "8,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 26.888 euros, está por encima",
+      "cifra": "26.888",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 14,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 14,4 % de sus vecinos nació",
+      "cifra": "14,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 48,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 48,6 % de los mayores de",
+      "cifra": "48,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 101.694 habitantes en el padrón",
+      "cifra": "101.694",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Santiago elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "concejales en mayo de 2027, 2 más que en 2023, y la",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables']['n_esc27'] - json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "la mayoría absoluta pasa a 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Santiago de Compostela, de 93.672 a 101.694 habitantesPoblación",
+      "cifra": "93.672",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de Compostela, de 93.672 a 101.694 habitantesPoblación",
+      "cifra": "101.694",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santiago-de-compostela-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "gobernó de 2011 a 2015, con tres alcaldes; Martiño Noriega,",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Santiago_de_Compostela"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "48,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

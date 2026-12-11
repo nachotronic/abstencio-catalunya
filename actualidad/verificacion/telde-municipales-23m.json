@@ -1,0 +1,356 @@
+{
+  "pieza": "telde-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Ciuca ganó en 39 de las 67 secciones",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CS\"])"
+    },
+    {
+      "texto": "Ciuca ganó en 39 de las 67 secciones de Telde;",
+      "cifra": "67",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "29N, PP y PSOE empataron a 32",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "Peña, sacó en mayo de 2023 el 22,2 % y 7 de 27 concejales,",
+      "cifra": "22,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 22,2 % y 7 de 27 concejales, y",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 22,2 % y 7 de 27 concejales, y fue la",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Ciuca, de Juan Antonio Peña: 10.223 votos, el 22,2 % de",
+      "cifra": "10.223",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Antonio Peña: 10.223 votos, el 22,2 % de los válidos, y",
+      "cifra": "22,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "22,2 % de los válidos, y 7 de los 27 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 7 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (15,1 %, 5), Nueva Canarias",
+      "cifra": "15,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (15,1 %, 5), Nueva Canarias (14,2",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "(15,1 %, 5), Nueva Canarias (14,2 %, 4), el PP (13,5 %,",
+      "cifra": "14,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_NC-FAC_pct\"])"
+    },
+    {
+      "texto": "5), Nueva Canarias (14,2 %, 4), el PP (13,5 %, 4),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_NC-FAC_esc\"])"
+    },
+    {
+      "texto": "Canarias (14,2 %, 4), el PP (13,5 %, 4), Coalición Canaria",
+      "cifra": "13,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(14,2 %, 4), el PP (13,5 %, 4), Coalición Canaria",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "%, 4), Coalición Canaria (9,6 %, 3), Vox (6,3 %, 2)",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_CCA_pct\"])"
+    },
+    {
+      "texto": "Coalición Canaria (9,6 %, 3), Vox (6,3 %, 2) y Más",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_CCA_esc\"])"
+    },
+    {
+      "texto": "Canaria (9,6 %, 3), Vox (6,3 %, 2) y Más por Telde",
+      "cifra": "6,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "Canaria (9,6 %, 3), Vox (6,3 %, 2) y Más por Telde (5,9",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(6,3 %, 2) y Más por Telde (5,9 %, 2). La mayoría absoluta",
+      "cifra": "5,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_+XT_pct\"])"
+    },
+    {
+      "texto": "2) y Más por Telde (5,9 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables']['m23_+XT_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Coalición Canaria en 1999: el 51,1 %.",
+      "cifra": "51,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"hist\"][\"1999\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 39 de las 67 secciones",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CS\"])"
+    },
+    {
+      "texto": "lista más votada en 39 de las 67 secciones censales;",
+      "cifra": "67",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 10; Nueva Canarias, en",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 10; Nueva Canarias, en 9; el PP, en 7; Coalición",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"NC\"])"
+    },
+    {
+      "texto": "Canarias, en 9; el PP, en 7; Coalición Canaria,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "7; Coalición Canaria, en 1, y en 1 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CC\"])"
+    },
+    {
+      "texto": "Coalición Canaria, en 1, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables']['sec_gana_m23']['EMPATE']"
+    },
+    {
+      "texto": "más votado en Telde, con el 26,9 %, por delante del PSOE",
+      "cifra": "26,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (26,8 %), Vox (20,8 %) y Coalición",
+      "cifra": "26,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (26,8 %), Vox (20,8 %) y Coalición Canaria",
+      "cifra": "20,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(20,8 %) y Coalición Canaria (12,0 %). El PP ganó en 32",
+      "cifra": "12,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"g26_CC_pct\"])"
+    },
+    {
+      "texto": "Canaria (12,0 %). El PP ganó en 32 de las 68 secciones;",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 32 de las 68 secciones; el PSOE,",
+      "cifra": "68",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "68 secciones; el PSOE, en 32, y Vox, en 4. Generales",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "el PSOE, en 32, y Vox, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Telde en 10; el PSOE, en 4; la UCD,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Telde en 10; el PSOE, en 4; la UCD, en 2 (1977",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 4; la UCD, en 2 (1977 y 1979), y Podemos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 8 de las 12 elecciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 8 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 54,6 % del censo, 8,5 puntos",
+      "cifra": "54,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 54,6 % del censo, 8,5 puntos menos que en",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 46,7 % del censo; en el de",
+      "cifra": "46,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 56,8 %. Son datos de barrios,",
+      "cifra": "56,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Telde tenía 84.389 habitantes en 1996 y",
+      "cifra": "84.389",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "84.389 habitantes en 1996 y 104.900 en el padrón oficial",
+      "cifra": "104.900",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 24,3 % más. Es la 64.ª ciudad",
+      "cifra": "24,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.153 euros, está por debajo",
+      "cifra": "21.153",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 8,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 8,5 % de sus vecinos nació",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 27,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 27,7 % de los mayores de",
+      "cifra": "27,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 104.900 habitantes en el padrón",
+      "cifra": "104.900",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Telde elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Telde, de 84.389 a 104.900 habitantesPoblación",
+      "cifra": "84.389",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Telde, de 84.389 a 104.900 habitantesPoblación",
+      "cifra": "104.900",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "gobierna con un pacto de cuatro partidos: Ciuca, Coalición",
+      "fuente": "https://www.eldiario.es/canariasahora/politica/juan-antonio-pena-ciuca-nuevo-alcalde-telde-gobernara-cuatripartito_1_10304216.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "27,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
