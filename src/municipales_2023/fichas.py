@@ -169,8 +169,9 @@ def bloque_c(cod, nombre):
         cs = [l for l in r['l'] if l[4]]
         h.append(f'<h3>El ayuntamiento que salió de las urnas en 2023</h3><p><span class="tipo t-dato">Dato</span>{r["n"]} concejales: '
                  + '; '.join(f'{escape(l[0])}, {l[4]}' for l in cs) + '.</p>')
-    h.append('<p><strong>Alcalde o alcaldesa:</strong> pendiente. El nombre y los cambios del mandato (mociones de censura, pactos) '
-             'se añadirán con el registro oficial del Ministerio de Política Territorial.</p></section><!--m23:d-->')
+    # El alcalde se añadirá cuando se cargue el registro del Ministerio de Política Territorial (Nacho 11-12:
+    # mientras tanto, sin línea de «pendiente»).
+    h.append('</section><!--m23:d-->')
     return ''.join(h)
 
 
