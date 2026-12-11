@@ -1,0 +1,247 @@
+{
+  "pieza": "mas-concejales-madrid-ayuntamientos-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "435 ayuntamientos elegirán",
+      "cifra": "435",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['N_CAMB'])"
+    },
+    {
+      "texto": "238 tendrán más y 197 menos,",
+      "cifra": "238",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['N_SUB'])"
+    },
+    {
+      "texto": "238 tendrán más y 197 menos, porque su población",
+      "cifra": "197",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['N_BAJ'])"
+    },
+    {
+      "texto": "Con las dos cifras, 435 municipios cambian de",
+      "cifra": "435",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['N_CAMB'])"
+    },
+    {
+      "texto": "municipios cambian de tramo: 238 elegirán más concejales",
+      "cifra": "238",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['N_SUB'])"
+    },
+    {
+      "texto": "elegirán más concejales y 197 menos. En total, son",
+      "cifra": "197",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['N_BAJ'])"
+    },
+    {
+      "texto": "197 menos. En total, son 178 concejales más en toda",
+      "cifra": "178",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['SALDO'])"
+    },
+    {
+      "texto": "(31 a 33), Valladolid (27 a 29), Rivas-Vaciamadrid",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['MAY_MAD22'])"
+    },
+    {
+      "texto": "absoluta: en Madrid pasa de 29 a 30.",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['MAY_MAD22'])"
+    },
+    {
+      "texto": "absoluta: en Madrid pasa de 29 a 30.",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['MAY_MAD26'])"
+    },
+    {
+      "texto": "Los 435 ayuntamientos que cambian",
+      "cifra": "435",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['concejales']['N_CAMB'])"
+    },
+    {
+      "texto": "desde 2022. Madrid pasa de 57 a 59, y Barcelona, de",
+      "cifra": "57",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Madrid'][0]"
+    },
+    {
+      "texto": "2022. Madrid pasa de 57 a 59, y Barcelona, de 41",
+      "cifra": "59",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Madrid'][0]"
+    },
+    {
+      "texto": "57 a 59, y Barcelona, de 41 a 43.",
+      "cifra": "41",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Barcelona'][0]"
+    },
+    {
+      "texto": "59, y Barcelona, de 41 a 43.",
+      "cifra": "43",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Barcelona'][0]"
+    },
+    {
+      "texto": "habitantes cambian Madrid (57 a 59), Barcelona (41",
+      "cifra": "57",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Madrid'][0]"
+    },
+    {
+      "texto": "habitantes cambian Madrid (57 a 59), Barcelona (41 a 43),",
+      "cifra": "59",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Madrid'][0]"
+    },
+    {
+      "texto": "Madrid (57 a 59), Barcelona (41 a 43), Zaragoza (31",
+      "cifra": "41",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Barcelona'][0]"
+    },
+    {
+      "texto": "(57 a 59), Barcelona (41 a 43), Zaragoza (31 a 33),",
+      "cifra": "43",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Barcelona'][0]"
+    },
+    {
+      "texto": "Barcelona (41 a 43), Zaragoza (31 a 33), Sevilla (31 a",
+      "cifra": "31",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Zaragoza'][0]"
+    },
+    {
+      "texto": "(41 a 43), Zaragoza (31 a 33), Sevilla (31 a 33),",
+      "cifra": "33",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Zaragoza'][0]"
+    },
+    {
+      "texto": "Zaragoza (31 a 33), Sevilla (31 a 33), Valladolid (27",
+      "cifra": "31",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Zaragoza'][0]"
+    },
+    {
+      "texto": "(31 a 33), Sevilla (31 a 33), Valladolid (27 a 29),",
+      "cifra": "33",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Sevilla'][0]"
+    },
+    {
+      "texto": "Sevilla (31 a 33), Valladolid (27 a 29), Rivas-Vaciamadrid",
+      "cifra": "27",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Valladolid'][0]"
+    },
+    {
+      "texto": "a 29), Rivas-Vaciamadrid (25 a 27), Torrevieja (25",
+      "cifra": "25",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Rivas-Vaciamadrid'][0]"
+    },
+    {
+      "texto": "29), Rivas-Vaciamadrid (25 a 27), Torrevieja (25 a 27),",
+      "cifra": "27",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Rivas-Vaciamadrid'][0]"
+    },
+    {
+      "texto": "Rivas-Vaciamadrid (25 a 27), Torrevieja (25 a 27), Santiago de Compostela",
+      "cifra": "25",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Rivas-Vaciamadrid'][0]"
+    },
+    {
+      "texto": "(25 a 27), Torrevieja (25 a 27), Santiago de Compostela",
+      "cifra": "27",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Torrevieja'][0]"
+    },
+    {
+      "texto": "27), Santiago de Compostela (25 a 27), Lugo (25 a 27)",
+      "cifra": "25",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Santiago de Compostela'][0]"
+    },
+    {
+      "texto": "Santiago de Compostela (25 a 27), Lugo (25 a 27) y San",
+      "cifra": "27",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Santiago de Compostela'][0]"
+    },
+    {
+      "texto": "Compostela (25 a 27), Lugo (25 a 27) y San Sebastián",
+      "cifra": "25",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Lugo'][0]"
+    },
+    {
+      "texto": "Compostela (25 a 27), Lugo (25 a 27) y San Sebastián de",
+      "cifra": "27",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'Lugo'][0]"
+    },
+    {
+      "texto": "San Sebastián de los Reyes (25 a 27).",
+      "cifra": "25",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']).split('/')[-1] == 'San Sebastián de los Reyes'][0]"
+    },
+    {
+      "texto": "Sebastián de los Reyes (25 a 27).",
+      "cifra": "25",
+      "calculo": "[r['c22'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']) == 'San Sebastián de los Reyes'][0]"
+    },
+    {
+      "texto": "Sebastián de los Reyes (25 a 27).",
+      "cifra": "27",
+      "calculo": "[r['c26'] for r in csv('actualidad/src/resumenes/datos/municipales_23m.csv') if str(r['municipio']) == 'San Sebastián de los Reyes'][0]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "otro número de concejales el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "de la Ley Electoral (art. 179) según su población.",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "según su población. Va de 3 concejales en los municipios",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "en los municipios de hasta 100 habitantes a 25 en los",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "de hasta 100 habitantes a 25 en los de 50.001 a 100.000;",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "habitantes a 25 en los de 50.001 a 100.000; a partir",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "habitantes a 25 en los de 50.001 a 100.000; a partir de ahí, uno",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "de ahí, uno más por cada 100.000 habitantes o fracción,",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "sale un número par. Para el 23-M cuenta el padrón oficial",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "enero de 2026 (Real Decreto 1089/2026); en 2023 contó",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "Entre las ciudades de más de 100.000 habitantes cambian Madrid",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "pueblos que han bajado de los 1.000, 250 o 100 habitantes.",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "han bajado de los 1.000, 250 o 100 habitantes. Más",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "bajado de los 1.000, 250 o 100 habitantes. Más concejales",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "eligen más concejales el 23-M que en 2023; en naranja,",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    }
+  ],
+  "permitir_espana": []
+}

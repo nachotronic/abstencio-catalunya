@@ -32,4 +32,76 @@
       <news:title>Vox necesita 19 votos del PP para asegurarse un puesto en la Mesa del Congreso</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/participacion-municipales-pueblos-ciudades-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>En las ciudades se vota 8,4 puntos menos al alcalde que al Gobierno</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/municipios-una-sola-lista-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>En 343 municipios no hubo entre quién elegir en las municipales de 2023</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/municipios-psoe-municipales-pp-29n-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PP ganó el 29N en 717 municipios donde el PSOE fue el más votado en las municipales</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/listas-abiertas-pueblos-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>2.866 municipios votarán con listas abiertas el 23-M</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/comunidades-quien-gano-29n-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PP ganó el 29N en 9 de las 12 comunidades y ciudades que votan el 23-M</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/asamblea-madrid-143-diputados-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>La Asamblea de Madrid pasará de 135 a 143 diputados el 23-M</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/calendario-elecciones-mayo-2027-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Del 30 de marzo al 12 de junio: los 74 días de las elecciones del 23-M</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/mas-concejales-madrid-ayuntamientos-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>435 ayuntamientos elegirán otro número de concejales el 23-M</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/mayorias-absolutas-ayuntamientos-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Tres de cada cuatro ayuntamientos tienen una lista con mayoría absoluta</news:title>
+    </news:news>
+  </url>
 </urlset>

@@ -1,0 +1,81 @@
+{
+  "pieza": "comunidades-quien-gano-29n-23m",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "El PP ganó el 29N en 9 de las 12 comunidades",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['comunidades']['N_PP12'])"
+    },
+    {
+      "texto": "el partido más votado en 9 de esas doce. El PSOE",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['comunidades']['N_PP12'])"
+    },
+    {
+      "texto": "Adrián Barbón, el PP sacó el 33,9 % de los votos válidos",
+      "cifra": "33,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['comunidades']['pp_asturias'])"
+    },
+    {
+      "texto": "votos válidos y el PSOE el 32,9 %; en Castilla-La Mancha,",
+      "cifra": "32,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['comunidades']['psoe_asturias'])"
+    },
+    {
+      "texto": "Emiliano García-Page, el 39,4 % frente al 32,4 %.",
+      "cifra": "39,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['comunidades']['pp_castilla-la-mancha'])"
+    },
+    {
+      "texto": "García-Page, el 39,4 % frente al 32,4 %.",
+      "cifra": "32,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['comunidades']['psoe_castilla-la-mancha'])"
+    },
+    {
+      "texto": "PP ganó el 29N en 9 de las 12 comunidades y ciudades",
+      "cifra": "12",
+      "calculo": "len([k for k in json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['comunidades'] if k.startswith('pp_')])"
+    },
+    {
+      "texto": "partido más votado en 9 de esas doce. El PSOE ganó en Canarias,",
+      "cifra": "doce",
+      "calculo": "len([k for k in json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['comunidades'] if k.startswith('pp_')])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "comunidades y ciudades que votan el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "votan sus parlamentos las diez comunidades que no adelantan",
+      "motivo": "número de comunidades y ciudades que votan el 23-M (diez comunidades sin adelanto, más Ceuta y Melilla), contexto institucional"
+    },
+    {
+      "texto": "PP y PSOE el 29N en las doce que votan el 23-MPorcentaje",
+      "motivo": "número de comunidades y ciudades que votan el 23-M (diez comunidades sin adelanto, más Ceuta y Melilla), contexto institucional"
+    },
+    {
+      "texto": "en las doce que votan el 23-MPorcentaje de voto",
+      "motivo": "número de comunidades y ciudades que votan el 23-M (diez comunidades sin adelanto, más Ceuta y Melilla), contexto institucional"
+    },
+    {
+      "texto": "generales del 29N, en las diez comunidades y las dos",
+      "motivo": "número de comunidades y ciudades que votan el 23-M (diez comunidades sin adelanto, más Ceuta y Melilla), contexto institucional"
+    },
+    {
+      "texto": "municipio a municipio, en las doce del 23-MPartido más",
+      "motivo": "número de comunidades y ciudades que votan el 23-M (diez comunidades sin adelanto, más Ceuta y Melilla), contexto institucional"
+    },
+    {
+      "texto": "municipio, en las doce del 23-MPartido más votado",
+      "motivo": "número de comunidades y ciudades que votan el 23-M (diez comunidades sin adelanto, más Ceuta y Melilla), contexto institucional"
+    }
+  ],
+  "permitir_espana": []
+}

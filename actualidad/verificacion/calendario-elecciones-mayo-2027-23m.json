@@ -1,0 +1,52 @@
+{
+  "pieza": "calendario-elecciones-mayo-2027-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "marzo al 12 de junio: los 74 días de las elecciones",
+      "cifra": "74",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['calendario']['DIAS7'])"
+    },
+    {
+      "texto": "Son 74 días desde la convocatoria",
+      "cifra": "74",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['calendario']['DIAS7'])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "días de las elecciones del 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "corresponda», según el artículo 42.3 de la Ley Electoral.",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "de convocatoria se firman 55 días antes y se publican",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "para corregir errores (art. 48). Ese mismo día votan",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "las juntas generales de los tres territorios, como en",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "después de las elecciones (art. 195): el sábado 12 de junio.",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "la lista más votada (art. 196). Los parlamentos autonómicos",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "Las fechas del 23-MCalendario de las municipales",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    }
+  ],
+  "permitir_espana": []
+}

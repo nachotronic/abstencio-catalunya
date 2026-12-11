@@ -1,0 +1,126 @@
+{
+  "pieza": "asamblea-madrid-143-diputados-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Asamblea de Madrid pasará de 135 a 143 diputados el 23-M",
+      "cifra": "135",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['E23'])"
+    },
+    {
+      "texto": "de Madrid pasará de 135 a 143 diputados el 23-M",
+      "cifra": "143",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['E27'])"
+    },
+    {
+      "texto": "Comunidad de Madrid tiene 7.168.732 habitantes según el",
+      "cifra": "7.168.732",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['MAD2026'])"
+    },
+    {
+      "texto": "el padrón oficial de 2026, 418.396 más que en el de 2022,",
+      "cifra": "418.396",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['CRECE'])"
+    },
+    {
+      "texto": "mayoría absoluta sube de 68 a 72 escaños.",
+      "cifra": "68",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['MAY23'])"
+    },
+    {
+      "texto": "mayoría absoluta sube de 68 a 72 escaños.",
+      "cifra": "72",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['MAY27'])"
+    },
+    {
+      "texto": "Comunidad de Madrid tiene 7.168.732 habitantes. Divididos",
+      "cifra": "7.168.732",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['MAD2026'])"
+    },
+    {
+      "texto": "Divididos entre 50.000, salen 143 diputados: ocho más",
+      "cifra": "143",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['E27'])"
+    },
+    {
+      "texto": "50.000, salen 143 diputados: ocho más que los 135 de 2023,",
+      "cifra": "ocho",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['MAS'])"
+    },
+    {
+      "texto": "diputados: ocho más que los 135 de 2023, que se calcularon",
+      "cifra": "135",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['E23'])"
+    },
+    {
+      "texto": "calcularon con el padrón de 2022 (6.750.336 habitantes). La mayoría",
+      "cifra": "6.750.336",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['MAD2022'])"
+    },
+    {
+      "texto": "mayoría absoluta pasa de 68 a 72 escaños.",
+      "cifra": "68",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['MAY23'])"
+    },
+    {
+      "texto": "mayoría absoluta pasa de 68 a 72 escaños.",
+      "cifra": "72",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['MAY27'])"
+    },
+    {
+      "texto": "adelantado en julio esa cifra de 143 y que el hemiciclo se",
+      "cifra": "143",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['E27'])"
+    },
+    {
+      "texto": "Con 135 diputados, el PP de",
+      "cifra": "135",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['madrid']['E23'])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "hemiciclo se ampliaría con diez escaños nuevos, según",
+      "fuente": "https://www.elespanol.com/madrid/comunidad/20260707/asamblea-madrid-escanos-numero-diputados-aumentara-elecciones/1003744312661_0.html"
+    },
+    {
+      "texto": "de Isabel Díaz Ayuso sacó 71 en 2023, cuatro por",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_a_la_Asamblea_de_Madrid_de_2023"
+    },
+    {
+      "texto": "Díaz Ayuso sacó 71 en 2023, cuatro por encima de la mayoría",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_a_la_Asamblea_de_Madrid_de_2023"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "de 135 a 143 diputados el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "Estatuto da un diputado por cada 50.000. La mayoría absoluta",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "Estatuto de Autonomía (art. 10.2) dice que estará compuesta",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "«por un Diputado por cada 50.000 habitantes o fracción",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "habitantes o fracción superior a 25.000, de acuerdo con los",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "enero de 2026 (Real Decreto 1089/2026). Según el INE,",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "habitantes. Divididos entre 50.000, salen 143 diputados:",
+      "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    }
+  ],
+  "permitir_espana": []
+}
