@@ -6711,8 +6711,8 @@ def franja_municipales(todas, pre=''):
 
 def franja_serie(todas, clave, cabecera, sub, pre=''):
     """Carrusel de una serie en la portada, debajo del de Actualidad: la serie entera, en su orden."""
-    if clave == 'mapa':   # el hueco de «El mapa electoral de…» lo ocupan ahora las anomalías del 29N
-        return franja_anomalias(todas, pre)
+    if clave == 'mapa':   # el hueco de «El mapa electoral de…» lo ocuparon las anomalías del 29N; fuera de la portada (Nacho, 11-12-2026: «quitalo»)
+        return ''
     if clave == 'municipales':
         return franja_municipales(todas, pre)
     todas_url = f'{pre}internacional/' if clave == 'internacional' else f'{pre}actualidad/#{"29n" if clave == "mapa" else clave}'   # Internacional tiene página propia (Nacho, 2-11-2026)
