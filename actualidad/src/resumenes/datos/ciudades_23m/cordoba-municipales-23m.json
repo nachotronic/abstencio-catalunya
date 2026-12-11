@@ -4,7 +4,7 @@
  "nombre": "Córdoba",
  "titulo": "Bellido ganó en 210 de las 255 secciones de Córdoba",
  "entradilla": "El PP sacó en mayo de 2023 el 46,3 % y 15 de 29 concejales, y José María Bellido es el primer alcalde del PP que repite. En 1999, 2007 y 2015, la lista más votada se quedó sin la alcaldía.",
- "tuit": "Córdoba, mayo de 2023: el PP gana en 210 de las 255 secciones y logra la mayoría absoluta.\n\nDe Anguita a Bellido: el mapa, sección a sección, y 44 años de alcaldes:",
+ "tuit": "Córdoba, mayo de 2023: el PP gana en 210 de las 255 secciones y logra la mayoría absoluta.\n\nDe Anguita a Bellido: el mapa, sección a sección, y los alcaldes desde 1979:",
  "lugar": "Córdoba",
  "antetitulo": "Córdoba, ante el 23-M",
  "fuentes": [
@@ -96,8 +96,8 @@
    "2023": "PP"
   },
   "mun_cuenta": {
-   "IU": 5,
-   "PP": 7
+   "PP": 7,
+   "IU": 5
   },
   "g26_part": 80.56805676773043,
   "g26_g1": "PP",
@@ -143,8 +143,8 @@
   "gen_n": 17,
   "gen_cuenta": {
    "PSOE": 7,
-   "PP": 9,
-   "UCD": 1
+   "UCD": 1,
+   "PP": 9
   },
   "part_m_menos": 12,
   "part_n": 12,

@@ -4,7 +4,7 @@
  "nombre": "Granada",
  "titulo": "Carazo ganó en 108 de las 179 secciones de Granada",
  "entradilla": "El PP sacó en mayo de 2023 el 45,3 % y 15 de 27 concejales, y Marifrán Carazo es la primera alcaldesa de la ciudad. En 2019 el PSOE fue el más votado y gobernó Ciudadanos.",
- "tuit": "Granada, mayo de 2023: el PP gana en 108 de las 179 secciones y logra la mayoría absoluta.\n\nPrimera alcaldesa de la ciudad. El mapa, sección a sección, y 44 años de alcaldes:",
+ "tuit": "Granada, mayo de 2023: el PP gana en 108 de las 179 secciones y logra la mayoría absoluta.\n\nPrimera alcaldesa de la ciudad. El mapa, sección a sección, y los alcaldes desde 1979:",
  "lugar": "Granada",
  "antetitulo": "Granada, ante el 23-M",
  "fuentes": [
@@ -89,9 +89,9 @@
    "2023": "PP"
   },
   "mun_cuenta": {
+   "PSOE": 3,
    "UCD": 1,
-   "PP": 8,
-   "PSOE": 3
+   "PP": 8
   },
   "g26_part": 82.33148701397823,
   "g26_g1": "PP",
@@ -136,9 +136,9 @@
   "gen_n_psoe": 4,
   "gen_n": 17,
   "gen_cuenta": {
+   "PSOE": 4,
    "UCD": 2,
-   "PP": 11,
-   "PSOE": 4
+   "PP": 11
   },
   "part_m_menos": 12,
   "part_n": 12,

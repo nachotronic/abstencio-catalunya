@@ -570,7 +570,7 @@ ciudad_generica(
     entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 29 de los 57 concejales. Más Madrid y el PSOE ganaron sobre todo '
                           f'en Centro, Puente de Vallecas, Usera y Villaverde. En 2027 el pleno pasa a {x["C"]["n_esc27"]} concejales.'),
     tuit=lambda x: (f'Madrid, mayo de 2023: la lista de Almeida fue la más votada en {x["n"](x["C"]["sec_gana_m23"]["PP"])} de las '
-                    f'{x["n"](x["C"]["secciones"])} secciones.\n\nEl mapa, sección a sección, y 44 años de alcaldes:'),
+                    f'{x["n"](x["C"]["secciones"])} secciones.\n\nEl mapa, sección a sección, y los alcaldes desde 1979:'),
 )
 
 # -------------------------------------------------------------------------------------------------------- BARCELONA
@@ -629,7 +629,7 @@ ciudad_generica(
     entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} %, 4 concejales menos que la mayoría absoluta. Compromís, '
                           f'que tenía la alcaldía, se quedó en el {x["p1"](x["C"]["m23_ACORD PER GUANYAR_pct"])} %. En 2027 el pleno sigue en {x["C"]["n_esc27"]}.'),
     tuit=lambda x: (f'València, mayo de 2023: el PP gana en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} secciones, pero se queda en 13 de 33 concejales.\n\n'
-                    'El mapa, sección a sección, y 44 años de alcaldes:'),
+                    'El mapa, sección a sección, y los alcaldes desde 1979:'),
 )
 
 # ---------------------------------------------------------------------------------------------------------- ZARAGOZA
@@ -749,7 +749,7 @@ ciudad_generica(
     entradilla=lambda x: (f'José Ballesta sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 15 de 29 concejales. Vox fue tercero con el '
                           f'{x["p1"](x["C"]["m23_VOX_pct"])} %. Desde mayo de 2026, tras la muerte de Ballesta, gobierna Rebeca Pérez.'),
     tuit=lambda x: (f'Murcia, mayo de 2023: el PP gana en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} secciones.\n\n'
-                    'El mapa, sección a sección, y 44 años de alcaldes:'),
+                    'El mapa, sección a sección, y los alcaldes desde 1979:'),
 )
 
 # ------------------------------------------------------------------------------------------------------------- PALMA
@@ -857,7 +857,7 @@ ciudad_generica(
     entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 14 de 29 concejales, a uno de la mayoría absoluta. '
                           f'El PSOE solo fue el más votado en {_sec(x, "PSOE")} secciones. En 2027 el pleno sigue en {x["C"]["n_esc27"]}.'),
     tuit=lambda x: (f'Alicante, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y se queda a un concejal de la mayoría absoluta.\n\n'
-                    'El mapa, sección a sección, y 44 años de alcaldes:'),
+                    'El mapa, sección a sección, y los alcaldes desde 1979:'),
 )
 
 # ------------------------------------------------------------------------------------------------------------ BILBAO
@@ -923,7 +923,7 @@ ciudad_generica(
     entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 15 de 29 concejales, y José María Bellido es el primer '
                           f'alcalde del PP que repite. En 1999, 2007 y 2015, la lista más votada se quedó sin la alcaldía.'),
     tuit=lambda x: (f'Córdoba, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y logra la mayoría absoluta.\n\n'
-                    'De Anguita a Bellido: el mapa, sección a sección, y 44 años de alcaldes:'),
+                    'De Anguita a Bellido: el mapa, sección a sección, y los alcaldes desde 1979:'),
 )
 
 # ------------------------------------------------------------------------------------------------------ L'HOSPITALET
@@ -1104,5 +1104,5 @@ ciudad_generica(
     entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 15 de 27 concejales, y Marifrán Carazo es la primera '
                           'alcaldesa de la ciudad. En 2019 el PSOE fue el más votado y gobernó Ciudadanos.'),
     tuit=lambda x: (f'Granada, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y logra la mayoría absoluta.\n\n'
-                    'Primera alcaldesa de la ciudad. El mapa, sección a sección, y 44 años de alcaldes:'),
+                    'Primera alcaldesa de la ciudad. El mapa, sección a sección, y los alcaldes desde 1979:'),
 )
