@@ -1,0 +1,264 @@
+{
+  "pieza": "badalona-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Albiol ganó en 145 de las 149 secciones",
+      "cifra": "145",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Albiol ganó en 145 de las 149 secciones de Badalona;",
+      "cifra": "149",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Badalona; el PP del 29N, en 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "Xavier García Albiol sacó el 55,7 % y 18 de 27 concejales.",
+      "cifra": "55,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "García Albiol sacó el 55,7 % y 18 de 27 concejales. En",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Albiol sacó el 55,7 % y 18 de 27 concejales. En las generales",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Barcelona, el PP se quedó en el 22,9 % en Badalona y ganó",
+      "cifra": "22,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "Xavier García Albiol sacó 50.163 votos, el 55,7 %, y",
+      "cifra": "50.163",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Albiol sacó 50.163 votos, el 55,7 %, y 18 concejales de",
+      "cifra": "55,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "50.163 votos, el 55,7 %, y 18 concejales de 27. El",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "55,7 %, y 18 concejales de 27. El PSC, segundo, se",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "PSC, segundo, se quedó en el 14,6 % y 4 concejales; ERC",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "segundo, se quedó en el 14,6 % y 4 concejales; ERC y Badalona",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Albiol fue la más votada en 145 de las 149 secciones",
+      "cifra": "145",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votada en 145 de las 149 secciones censales de",
+      "cifra": "149",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "ciudad. Solo se le escaparon cuatro: dos de Sant Roc, donde",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['secciones'] - json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['sec_gana_m23']['PP']"
+    },
+    {
+      "texto": "más votada en 1979, con el 34,9 %. El PSC ganó las siete",
+      "cifra": "34,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"hist\"][\"1979\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "el 34,9 %. El PSC ganó las siete municipales siguientes,",
+      "cifra": "siete",
+      "calculo": "len([y for y in json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['gana_mun'] if json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['gana_mun'][y] == 'PSOE'])"
+    },
+    {
+      "texto": "1983 a 2007, y el PP las cuatro últimas, de 2011 a 2023,",
+      "cifra": "cuatro",
+      "calculo": "len([y for y in json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['gana_mun'] if json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['gana_mun'][y] == 'PP'])"
+    },
+    {
+      "texto": "Seis meses antes del 23-M, Badalona votó otra",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "fue el más votado con el 32,4 %, por delante del PP",
+      "cifra": "32,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "32,4 %, por delante del PP (22,9 %), ERC (17,3 %) y Vox",
+      "cifra": "22,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "delante del PP (22,9 %), ERC (17,3 %) y Vox (10,2 %). El",
+      "cifra": "17,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "(22,9 %), ERC (17,3 %) y Vox (10,2 %). El PSC ganó en 121",
+      "cifra": "10,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,2 %). El PSC ganó en 121 de las 149 secciones;",
+      "cifra": "121",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 121 de las 149 secciones; el PP, en",
+      "cifra": "149",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "149 secciones; el PP, en 8. Es el mismo desdoblamiento",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "PSC) fue el más votado en 15 de las 17 generales",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['gen_n_psoe']"
+    },
+    {
+      "texto": "el más votado en 15 de las 17 generales desde 1977;",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "diputado el 29N: el PP sacó seis escaños en la provincia",
+      "cifra": "seis",
+      "calculo": "[c[2] for c in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['08']['c'] if c[0] == 'PP'][0]"
+    },
+    {
+      "texto": "de consumo votó en 2023 el 46,4 % del censo; en el de",
+      "cifra": "46,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 64,4 %. La sección más pobre",
+      "cifra": "64,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Roc: allí fue a votar el 26,2 % del censo. En una",
+      "cifra": "26,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "censo. En una del Gorg, el 70,2 %.",
+      "cifra": "70,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"part_sec_max\"])"
+    },
+    {
+      "texto": "Badalona tenía 210.987 habitantes en 1996 y",
+      "cifra": "210.987",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "210.987 habitantes en 1996 y 233.943 en el padrón oficial",
+      "cifra": "233.943",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "el padrón oficial de 2026, 10.437 más que en 2022. El",
+      "cifra": "10.437",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"crec22\"])"
+    },
+    {
+      "texto": "10.437 más que en 2022. El 24,0 % de sus vecinos nació",
+      "cifra": "24,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "media por unidad de consumo (22.752 euros) está por debajo.",
+      "cifra": "22.752",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "Badalona seguirá eligiendo 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Los resultados de cada",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "Uno de cada cuatro vecinos nació fuera",
+      "cifra": "cuatro",
+      "calculo": "100 / json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['ciudad_nacidos_fuera_pct']"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Badalona, de 210.987 a 233.943 habitantesPoblación",
+      "cifra": "210.987",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Badalona, de 210.987 a 233.943 habitantesPoblación",
+      "cifra": "233.943",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "los municipios de más de 20.000 habitantes, y la mayoría",
+      "fuente": "https://www.moncloa.com/2026/11/03/albiol-alcalde-badalona-diputado-3460462/"
+    },
+    {
+      "texto": "Cinco cambios de alcalde en",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Badalona"
+    },
+    {
+      "texto": "Cinco cambios de alcalde en ocho años",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Badalona"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "De las 30 ciudades más pobladas",
+      "motivo": "las 30 ciudades de la serie"
+    },
+    {
+      "texto": "Seis meses antes del 23-M,",
+      "motivo": "intervalo entre el 29N y el 23-M"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

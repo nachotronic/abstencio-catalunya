@@ -1,0 +1,178 @@
+"""Rellena la declaración de verificación (actualidad/verificacion/<slug>.json) de las piezas de ciudades_23m.py.
+
+Cada cifra del texto se busca entre las variables que guardó el generador (resumenes/datos/ciudades_23m/<slug>.json):
+si una coincide con la cifra a su precisión, el cálculo es esa variable. Los años y los artículos de ley van a «ignorar»;
+las cifras sacadas de una fuente citada, a «externas» (EXTERNAS, abajo). Lo que no encaja queda POR HACER y se imprime.
+Uso: python3 src/verificar_piezas.py --plantilla <slug>; python3 actualidad/src/resumenes/ciudades_23m_verif.py <slug> [...]
+"""
+import json, re, sys, pathlib
+
+RAIZ = pathlib.Path(__file__).resolve().parents[3]
+VER = RAIZ / 'actualidad/verificacion'
+DAT = 'actualidad/src/resumenes/datos/ciudades_23m'
+# por pieza: fragmento del texto -> ('c', cálculo con {V} = variables de la pieza) | ('e', fuente enlazada en la pieza) | ('i', motivo).
+# Va antes que la búsqueda automática.
+WIKI = 'https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_'
+GANA = "len([y for y in {V}['gana_mun'] if {V}['gana_mun'][y] == '%s'])"
+LISTAS = "[k for k in {V} if k.startswith('m23_') and k.endswith('_%s') and not k.startswith(('m23_g1_', 'm23_g2_'))]"
+CUENTA = "len([k for k in " + LISTAS % '{X}' + " if {V}[k] {OP}])"
+COMUNES = {'cinco grupos de secciones': ('i', 'método: quintiles de secciones por renta'),
+           'Seis meses antes': ('i', 'intervalo entre el 29N y el 23-M'),
+           'Lo que se juega el 23-M': ('i', 'fecha: 23-M (23 de mayo)'),
+           'las 30 ciudades más pobladas': ('i', 'las 30 ciudades de la serie'),
+           'mayores de 15 años': ('i', 'definición del INE (población de 15 años o más)'),
+           'veces de 17': {'17': ('c', "{V}['gen_n']")},
+           'de las 17 generales': {'17': ('c', "{V}['gen_n']")},
+           'de las 12 elecciones': {'12': ('c', "{V}['n_mun']")},
+           'las 12 municipales': {'12': ('c', "{V}['n_mun']")}}
+MANUAL = {
+    'valladolid-municipales-23m': {
+        'más de 241.000 electores': ('c', "{V}['m23_censo']"),
+        'ocho años de Óscar Puente': ('e', WIKI + 'Valladolid'),
+        'cuatro alcaldes desde 1979': ('e', WIKI + 'Valladolid'),
+        'Cuatro alcaldes en 44 años': ('e', WIKI + 'Valladolid'),
+        'gobernó dieciséis años': ('e', WIKI + 'Valladolid'),
+        'veinte años y cinco mayorías': ('e', WIKI + 'Valladolid'),
+        'los ocho concejales del PSOE': ('c', "{V}['hist']['2015']['l2_esc']"),
+        'los tres de Sí Se Puede': ('e', 'https://elfarodeceuta.es/el-alcalde-de-valladolid/'),
+        'las siete de 1991 a 2015': ('c', GANA % 'PP'),
+        'supera en cuatro a la de España': ('c', "{V}['edad_dif']"),
+        'pasar de 300.000': ('i', 'umbral de la escala del artículo 179 de la Ley Electoral'),
+        'se quedaban en 13': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_TLP_esc']"),
+        '17 concejales de 29': {'17': ('c', "{V}['hist']['2011']['l1_esc']"), '29': ('c', "{V}['hist']['2011']['n_esc']")},
+        'en 1 empataron. Generales': ('c', "{V}['sec_gana_g26']['EMPATE']"),
+        'el PP en 103': ('c', "{V}['sec_gana_m23']['PP']"),
+        'en 1 empataron': ('c', "{V}['sec_gana_m23']['EMPATE']"),
+        'El PP ganó en 149': ('c', "{V}['sec_gana_g26']['PP']"),
+        'en 11 de las 17 generales': {'11': ('c', "{V}['gen_n_pp']")},
+        'en 11 de las 12 elecciones': {'11': ('c', "{V}['part_m_menos']")},
+    },
+    'vitoria-gasteiz-municipales-23m': {
+        'Cuatro listas quedaron': ('c', CUENTA.replace('{X}', 'pct').replace('{OP}', '> 19')),
+        'Cuatro partidos en 3,1': {'Cuatro': ('c', CUENTA.replace('{X}', 'pct').replace('{OP}', '> 19')), '3,1': ('c', "{V}['dif_1_4']")},
+        'los otros tres, 6 cada uno': {'tres': ('c', CUENTA.replace('{X}', 'esc').replace('{OP}', '== 6')),
+                                       '6': ('c', "{V}['m23_PP_esc']")},
+        'los seis votos de su grupo': ('e', 'https://www.ondavasca.com/maider-etxebarria-pse-proclamada-alcaldesa-de-vitoria-con-el-apoyo-de-pnv-y-pp/'),
+        'seis del PNV': ('e', 'https://www.ondavasca.com/maider-etxebarria-pse-proclamada-alcaldesa-de-vitoria-con-el-apoyo-de-pnv-y-pp/'),
+        'los seis del PP': ('e', 'https://www.ondavasca.com/maider-etxebarria-pse-proclamada-alcaldesa-de-vitoria-con-el-apoyo-de-pnv-y-pp/'),
+        'alcalde veinte años': ('e', 'https://es.wikipedia.org/wiki/Jos%C3%A9_%C3%81ngel_Cuerda'),
+        'los tres al frente de la lista': ('e', WIKI + 'Vitoria'),
+        'con el 29,8 % y nueve concejales': {'29,8': ('c', "{V}['hist']['2015']['l1_pct']"), 'nueve': ('c', "{V}['hist']['2015']['l1_esc']")},
+        'cinco partidos distintos': ('c', "len(set({V}['gana_mun'].values()))"),
+        'Cinco partidos han ganado': ('c', "len(set({V}['gana_mun'].values()))"),
+        'Seis alcaldes y dos pactos': ('e', WIKI + 'Vitoria'),
+        'no llegaban: 9': ('c', "{V}['m23_EH BILDU_esc'] + {V}['m23_PODEMOS, EZKER ANITZA / IU, BERDEAK EQUO, ALIANZA_esc']"),
+        'de 1987 (32,3 %)': ('c', "{V}['hist']['1987']['l1_pct']"),
+        'alcalde con 14 votos': ('e', 'https://orain.eus/es/politica/elecciones/municipales-forales/2015/06/13/urtaran-alcalde-vitoria--el-candidato-jeltzale-gobernara-gasteiz/'),
+        'nunca ha pasado del 35,4': ('c', "{V}['max_g1_pct']"),
+        'secciones; en 1 hubo empate. Generales': {'1': ('c', "{V}['sec_gana_g26']['EMPATE']"), '170': ('c', "{V}['secciones_g26']")},
+        'en 1 hubo empate': ('c', "{V}['sec_gana_m23']['EMPATE']"),
+        'El PP ganó en 31': ('c', "{V}['sec_gana_m23']['PP']"),
+        'PNV solo en 9': ('c', "{V}['sec_gana_m23']['PNV']"),
+        'a 0,4 puntos del PP': ('c', "{V}['m23_PP_pct'] - {V}['m23_EAJ-PNV_pct']"),
+        'Vitoria 11 veces': {'11': ('c', "{V}['gen_n_psoe']")},
+        'el PP, 3; Podemos': {'3': ('c', "{V}['gen_n_pp']")},
+        'segunda vez en tres elecciones': {'tres': ('e', WIKI + 'Vitoria')},
+        'tan cerca las cuatro primeras listas': ('i', 'definición de la comparación: distancia entre la primera y la cuarta lista'),
+        'el 11,4 %, 8,3 puntos menos': {'8,3': ('c', "{V}['m23_EAJ-PNV_pct'] - {V}['g26_PNV_pct']")},
+    },
+    'badalona-municipales-23m': {
+        'se le escaparon cuatro': ('c', "{V}['secciones'] - {V}['sec_gana_m23']['PP']"),
+        'durante tres décadas': ('e', WIKI + 'Badalona'),
+        'ganó las siete municipales': ('c', GANA % 'PSOE'),
+        'las cuatro últimas': ('c', GANA % 'PP'),
+        'sacó seis escaños en la provincia': ('c', "[c[2] for c in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['08']['c'] if c[0] == 'PP'][0]"),
+        'más de 20.000 habitantes': ('e', 'https://www.moncloa.com/2026/11/03/albiol-alcalde-badalona-diputado-3460462/'),
+        'Cinco cambios de alcalde': {'Cinco': ('e', WIKI + 'Badalona'), 'ocho': ('e', WIKI + 'Badalona')},
+        'Uno de cada cuatro vecinos': ('c', "100 / {V}['ciudad_nacidos_fuera_pct']"),
+        'el PP del 29N, en 8': ('c', "{V}['sec_gana_g26']['PP']"),
+        'El PSC ganó en 121 de las 149': {'149': ('c', "{V}['secciones_g26']")},
+        'secciones; el PP, en 8': ('c', "{V}['sec_gana_g26']['PP']"),
+        'en 15 de las 17 generales': {'15': ('c', "{V}['gen_n_psoe']")},
+    },
+}
+
+
+def planas(d, ruta=''):
+    """Todas las variables numéricas, con la ruta para leerlas."""
+    if isinstance(d, dict):
+        for k, v in d.items():
+            yield from planas(v, f'{ruta}[{json.dumps(k, ensure_ascii=False)}]')
+    elif isinstance(d, list):
+        for i, v in enumerate(d):
+            yield from planas(v, f'{ruta}[{i}]')
+    elif isinstance(d, (int, float)) and not isinstance(d, bool):
+        yield ruta, float(d)
+
+
+def valor(c):
+    s = c.replace('.', '').replace(',', '.').replace('−', '-')
+    try:
+        return float(s), (len(s.split('.')[1]) if '.' in s else 0)
+    except ValueError:
+        return None, 0
+
+
+def rellenar(slug):
+    p = VER / f'{slug}.json'
+    D = json.loads(p.read_text(encoding='utf-8'))
+    V = json.loads((RAIZ / DAT / f'{slug}.json').read_text(encoding='utf-8'))['variables']
+    vs = list(planas(V))
+    man = {**MANUAL.get(slug, {}), **COMUNES}
+    VEXP = f"json('{DAT}/{slug}.json')['variables']"
+    cifras, pend = [], []
+    for e in D['cifras']:
+        if not str(e.get('calculo', '')).startswith('POR HACER'):
+            cifras.append(e)
+            continue
+        t, c = e['texto'], e['cifra']
+        spec = None
+        for k, sp in man.items():
+            if k not in t:
+                continue
+            if isinstance(sp, dict):
+                spec = sp.get(c) or sp.get('*')
+            elif re.search(rf'(?<![\w,.]){re.escape(c)}(?![\w]|[,.]\d)', k, re.I):
+                spec = sp
+            if spec:
+                break
+        if spec:
+            tipo, x = spec
+            if tipo == 'c':
+                cifras.append({'texto': t, 'cifra': c, 'calculo': x.replace('{V}', VEXP)})
+            elif tipo == 'e':
+                D['externas'].append({'texto': t, 'fuente': x})
+            else:
+                D['ignorar'].append({'texto': t, 'motivo': x})
+            continue
+        v, dec = valor(c)
+        if v is not None and dec == 0 and 1975 <= v <= 2027 and re.search(rf'(\b(en|de|desde|hasta|del|y|a|las|los|el|que|entre)\s+){re.escape(c)}\b|\b{re.escape(c)}\b\s*(,|y|a|\)|-|\.)|\({re.escape(c)}', t):
+            D['ignorar'].append({'texto': t, 'motivo': 'año'})
+            continue
+        if re.search(rf'art[íi]culo\s+{re.escape(c)}\b', t):
+            D['ignorar'].append({'texto': t, 'motivo': 'artículo de la Ley Electoral, no un dato calculado'})
+            continue
+        hit = None
+        if v is not None:
+            tol = 0.5 * 10 ** -dec + 1e-9
+            for ruta, x in vs:
+                if abs(abs(x) - v) <= tol:
+                    hit = ruta
+                    break
+        if hit:
+            e = {k: e[k] for k in ('texto', 'cifra')}
+            e['calculo'] = f"abs(json('{DAT}/{slug}.json')['variables']{hit})"
+            cifras.append(e)
+        else:
+            cifras.append(e)
+            pend.append((c, t, e.get('_donde')))
+    D['cifras'] = cifras
+    p.write_text(json.dumps(D, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(slug, len(cifras) - len(pend), 'con cálculo,', len(D['externas']), 'externas,', len(D['ignorar']), 'ignoradas,', len(pend), 'POR HACER')
+    for c, t, d in pend:
+        print(f'   {c!r:>10}  {t}  [{d}]')
+
+
+if __name__ == '__main__':
+    for s in sys.argv[1:]:
+        rellenar(s)

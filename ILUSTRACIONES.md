@@ -20,7 +20,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (224)
+## Pendientes (227)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
@@ -35,6 +35,9 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 | 2026-12-11 | [`calendario-elecciones-mayo-2027-23m`](https://mapaelectoral.es/actualidad/calendario-elecciones-mayo-2027-23m/) | Del 30 de marzo al 12 de junio: los 74 días de las elecciones del 23-M | primer gráfico de la pieza |
 | 2026-12-11 | [`mas-concejales-madrid-ayuntamientos-23m`](https://mapaelectoral.es/actualidad/mas-concejales-madrid-ayuntamientos-23m/) | 435 ayuntamientos elegirán otro número de concejales el 23-M | primer gráfico de la pieza |
 | 2026-12-11 | [`mayorias-absolutas-ayuntamientos-23m`](https://mapaelectoral.es/actualidad/mayorias-absolutas-ayuntamientos-23m/) | Tres de cada cuatro ayuntamientos tienen una lista con mayoría absoluta | primer gráfico de la pieza |
+| 2026-12-11 | [`badalona-municipales-23m`](https://mapaelectoral.es/actualidad/badalona-municipales-23m/) | Albiol ganó en 145 de las 149 secciones de Badalona; el PP del 29N, en 8 | primer gráfico de la pieza |
+| 2026-12-11 | [`valladolid-municipales-23m`](https://mapaelectoral.es/actualidad/valladolid-municipales-23m/) | El PSOE ganó Valladolid por 759 votos y gobierna el PP | primer gráfico de la pieza |
+| 2026-12-11 | [`vitoria-gasteiz-municipales-23m`](https://mapaelectoral.es/actualidad/vitoria-gasteiz-municipales-23m/) | EH Bildu ganó Vitoria por 936 votos y gobierna el PSE | primer gráfico de la pieza |
 | 2026-12-10 | [`sucesion-psoe-calendario-23m`](https://mapaelectoral.es/actualidad/sucesion-psoe-calendario-23m/) | El PSOE tiene 110 días para elegir líder antes de que se convoquen las elecciones de mayo | primer gráfico de la pieza |
 | 2026-12-09 | [`sajonia-anhalt-afd-mapa-municipios`](https://mapaelectoral.es/actualidad/sajonia-anhalt-afd-mapa-municipios/) | La AfD ganó en los 218 municipios de Sajonia-Anhalt | gráfico |
 | 2026-12-04 | [`bipartidismo-pp-psoe-provincias-29n`](https://mapaelectoral.es/actualidad/bipartidismo-pp-psoe-provincias-29n/) | PP y PSOE pierden peso en 34 de las 52 provincias: el bipartidismo cae más en Cádiz y crece en Melilla | primer gráfico de la pieza |

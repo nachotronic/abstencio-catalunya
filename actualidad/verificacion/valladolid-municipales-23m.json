@@ -1,0 +1,378 @@
+{
+  "pieza": "valladolid-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "PSOE ganó Valladolid por 759 votos y gobierna el",
+      "cifra": "759",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "socialistas y populares empataron a 11 concejales. El PSOE",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "concejales. El PSOE ganó en 148 de las 252 secciones",
+      "cifra": "148",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 148 de las 252 secciones censales,",
+      "cifra": "252",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "En 2027 el pleno pasa de 27 a 29 concejales.",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "2027 el pleno pasa de 27 a 29 concejales.",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "cruz. La lista del PSOE sacó 58.901 votos, el 36,7 %; la",
+      "cifra": "58.901",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "PSOE sacó 58.901 votos, el 36,7 %; la del PP, 58.142,",
+      "cifra": "36,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "votos, el 36,7 %; la del PP, 58.142, el 36,2 %. Fueron 759",
+      "cifra": "58.142",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_g2_votos\"])"
+    },
+    {
+      "texto": "%; la del PP, 58.142, el 36,2 %. Fueron 759 votos",
+      "cifra": "36,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "58.142, el 36,2 %. Fueron 759 votos de diferencia",
+      "cifra": "759",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "diferencia en una ciudad de más de 241.000 electores, y los dos",
+      "cifra": "241.000",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['m23_censo']"
+    },
+    {
+      "texto": "y los dos se quedaron con 11 concejales cada uno.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "concejales cada uno. Vox, con el 11,7 %, sacó 3, y Valladolid",
+      "cifra": "11,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox, con el 11,7 %, sacó 3, y Valladolid Toma la",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "gobernado con los socialistas, 2.",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_TLP_esc\"])"
+    },
+    {
+      "texto": "decidió. PP y Vox llegaban a 14, justo la mayoría absoluta",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "mayoría absoluta de un pleno de 27; PSOE y Toma la Palabra",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "la Palabra se quedaban en 13. El 17 de junio de 2023",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['m23_PSOE_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['m23_TLP_esc']"
+    },
+    {
+      "texto": "lista más votada, con el 40,7 %, pero Rodríguez Bolaños",
+      "cifra": "40,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "volvió a ser la más votada (35,8 %), pero perdió la mayoría.",
+      "cifra": "35,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"hist\"][\"2015\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "investido con los votos de los ocho concejales del PSOE,",
+      "cifra": "ocho",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['hist']['2015']['l2_esc']"
+    },
+    {
+      "texto": "2023. El PP lo fue en las siete de 1991 a 2015. El techo",
+      "cifra": "siete",
+      "calculo": "len([y for y in json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['gana_mun'] if json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['gana_mun'][y] == 'PP'])"
+    },
+    {
+      "texto": "El techo está en 1983: el 58,6 % para la candidatura",
+      "cifra": "58,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "El del PP, en 2011, con el 50,4 % y 17 concejales de",
+      "cifra": "50,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "en 2011, con el 50,4 % y 17 concejales de 29.",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['hist']['2011']['l1_esc']"
+    },
+    {
+      "texto": "50,4 % y 17 concejales de 29.",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['hist']['2011']['n_esc']"
+    },
+    {
+      "texto": "PSOE fue el más votado en 148 secciones y el PP en",
+      "cifra": "148",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "148 secciones y el PP en 103; en 1 empataron a votos.",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['sec_gana_m23']['PP']"
+    },
+    {
+      "texto": "secciones y el PP en 103; en 1 empataron a votos. Los",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['sec_gana_m23']['EMPATE']"
+    },
+    {
+      "texto": "votado en Valladolid con el 43,8 % y el PSOE se quedó",
+      "cifra": "43,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "y el PSOE se quedó en el 34,8 %; Vox sacó el 13,8",
+      "cifra": "34,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "en el 34,8 %; Vox sacó el 13,8 %. El PP ganó en 149",
+      "cifra": "13,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "el 13,8 %. El PP ganó en 149 de las 256 secciones",
+      "cifra": "149",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "El PP ganó en 149 de las 256 secciones y el PSOE",
+      "cifra": "256",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "256 secciones y el PSOE en 106; en 1 empataron. Generales",
+      "cifra": "106",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "secciones y el PSOE en 106; en 1 empataron. Generales",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['sec_gana_g26']['EMPATE']"
+    },
+    {
+      "texto": "AP) fue el más votado en 11 de las 17 generales",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['gen_n_pp']"
+    },
+    {
+      "texto": "el más votado en 11 de las 17 generales desde 1977;",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "generales desde 1977; el PSOE, en 4: 1982, 1986 y las dos",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"gen_n_psoe\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['part_m_menos']"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979;",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "elecciones desde 1979; en 2023, 8,3 puntos menos que en",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 57,4 % del censo; en el quinto",
+      "cifra": "57,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "en el quinto más rico, el 73,2 %. La sección que menos",
+      "cifra": "73,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "una de Pajarillos Bajos (45,2 %); la que más, una",
+      "cifra": "45,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "más, una de Huerta del Rey (78,6 %).",
+      "cifra": "78,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"part_sec_max\"])"
+    },
+    {
+      "texto": "Valladolid tenía 319.805 habitantes en 1996 y",
+      "cifra": "319.805",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "319.805 habitantes en 1996 y 305.388 a 1 de enero de 2026,",
+      "cifra": "305.388",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "a 1 de enero de 2026, un 4,5 % menos. Perdió población",
+      "cifra": "4,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "2022 y vuelve a ganarla: 9.749 vecinos más desde 2022.",
+      "cifra": "9.749",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"crec22\"])"
+    },
+    {
+      "texto": "2022. Es la ciudad número 13 de España por población.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"puesto\"])"
+    },
+    {
+      "texto": "población. Su edad media, 48,1 años, supera en cuatro",
+      "cifra": "48,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"ciudad_edad_media\"])"
+    },
+    {
+      "texto": "media, 48,1 años, supera en cuatro a la de España, y tiene",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['edad_dif']"
+    },
+    {
+      "texto": "tiene menos nacidos fuera (12,2 %) y más titulados superiores",
+      "cifra": "12,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "más titulados superiores (38,9 %).",
+      "cifra": "38,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "un efecto en el pleno. Con 305.388 habitantes en el padrón",
+      "cifra": "305.388",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "pasar de 300.000 y elegirá 29 concejales en mayo de",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "mayoría absoluta sube de 14 a 15. Es la escala del",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "mayoría absoluta sube de 14 a 15. Es la escala del artículo",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Valladolid, de 319.805 a 305.388 habitantesPoblación",
+      "cifra": "319.805",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Valladolid, de 319.805 a 305.388 habitantesPoblación",
+      "cifra": "305.388",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "vicealcaldesa. Se acababan ocho años de Óscar Puente.",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Valladolid"
+    },
+    {
+      "texto": "Valladolid ha tenido cuatro alcaldes desde 1979.",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Valladolid"
+    },
+    {
+      "texto": "para ser investido; gobernó dieciséis años. En 1991 el PP",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Valladolid"
+    },
+    {
+      "texto": "de la Riva, que encadenó veinte años y cinco mayorías",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Valladolid"
+    },
+    {
+      "texto": "que encadenó veinte años y cinco mayorías absolutas del",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Valladolid"
+    },
+    {
+      "texto": "Valladolid Toma la Palabra y los tres de Sí Se Puede, según",
+      "fuente": "https://elfarodeceuta.es/el-alcalde-de-valladolid/"
+    },
+    {
+      "texto": "Cuatro alcaldes en 44 años",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Valladolid"
+    },
+    {
+      "texto": "Cuatro alcaldes en 44 años",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Valladolid"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "Seis meses antes de las municipales,",
+      "motivo": "intervalo entre el 29N y el 23-M"
+    },
+    {
+      "texto": "Valladolid vuelve a pasar de 300.000 y elegirá 29 concejales",
+      "motivo": "umbral de la escala del artículo 179 de la Ley Electoral"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

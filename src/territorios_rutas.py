@@ -71,6 +71,16 @@ ACTUALIDAD_MUNICIPIO = {
     'calle-que-parte-el-voto': ('46250', 'València'), 'calle-que-parte-madrid': ('28079', 'Madrid'), 'calle-que-parte-barcelona': ('08019', 'Barcelona'),
     'girona-barri-a-barri-29n': ('17079', 'Girona'),
 }
+# Piezas de las 30 ciudades más grandes ante el 23-M (actualidad/src/resumenes/ciudades_23m.py): una por ciudad, ya construida.
+# Solo enlazan su propio municipio: los barrios homónimos de otros municipios («La Victoria», «Delicias») no cuentan.
+SOLO_PROPIO = set()
+for _f in sorted((pathlib.Path(__file__).resolve().parent.parent / 'actualidad/src/resumenes/datos/ciudades_23m').glob('*.json')):
+    _d = json.loads(_f.read_text(encoding='utf-8'))
+    if 'cod' not in _d:
+        continue
+    ACTUALIDAD_MUNICIPIO[_d['slug']] = (_d['cod'], _d['nombre'])
+    ACTUALIDAD_LUGAR[_d['slug']] = [_d['cod'][:2]]
+    SOLO_PROPIO.add(_d['slug'])
 # Piezas de cada página temática
 TEMA_RENTA = ['participacion-renta-municipios-madrid-29n', 'maricarmen-alquiler-y-voto', 'alquiler-ciudad-a-ciudad', 'psoe-barrios-de-alquiler', 'precio-del-alquiler-y-voto',
               'huelga-11n-paro-participacion', 'vox-poblacion-nacida-fuera', 'pisos-turisticos-y-votantes',
@@ -410,6 +420,8 @@ def municipios_citados(html, slug_pieza=None):
                 continue
         cuenta[c] = cuenta.get(c, 0) + 1
         primero.setdefault(c, m.start())
+    if slug_pieza in SOLO_PROPIO:
+        cuenta = {}
     if propio and propio in NOMBRES:
         cuenta[propio] = cuenta.get(propio, 0) + 100   # la ciudad de la pieza, siempre la primera
         primero.setdefault(propio, -1)
