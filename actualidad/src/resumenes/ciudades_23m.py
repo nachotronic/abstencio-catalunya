@@ -353,9 +353,15 @@ def ciudad(cod):
         n_cmp += bool(comparable)
         top = orden_k[0]
         ganan23.append('EMPATE' if len(orden_k) > 1 and kv[orden_k[0]] == kv[orden_k[1]] else top)
-    C['secciones'] = len(COD)
+    # recuentos por sección con TODAS las secciones de Interior, no con los polígonos del mapa (en Badalona faltan 2 de 149)
+    def gana23(vv):
+        kv = claves_sec(vv)
+        o = sorted(kv, key=lambda k: -kv[k])
+        return 'EMPATE' if len(o) > 1 and kv[o[0]] == kv[o[1]] else o[0]
+    C['secciones'] = len(S23)
+    C['secciones_mapa'] = len(COD)
     C['sec_sin_m23'] = sum(1 for x in ganan23 if x is None)
-    cuenta23 = pd.Series([g for g in ganan23 if g]).value_counts().to_dict()
+    cuenta23 = pd.Series([gana23(S23[t][3]) for t in S23]).value_counts().to_dict()
     C['sec_gana_m23'] = cuenta23
     C['empates_m23'] = cuenta23.get('EMPATE', 0)
 
@@ -391,7 +397,12 @@ def ciudad(cod):
         cand = [(r.get(f, 0), f) for f in FAM26]
         cand.sort(reverse=True)
         ganan26.append('EMPATE' if cand[0][0] == cand[1][0] else cand[0][1])
-    cuenta26 = pd.Series([g for g in ganan26 if g]).value_counts().to_dict()
+    def gana26(r):
+        cand = sorted(((r.get(f, 0), f) for f in FAM26), reverse=True)
+        return 'EMPATE' if cand[0][0] == cand[1][0] else cand[0][1]
+    S26v = {t: r for t, r in S26.items() if r and r.get('censo')}
+    C['secciones_g26'] = len(S26v)
+    cuenta26 = pd.Series([gana26(r) for r in S26v.values()]).value_counts().to_dict()
     C['sec_gana_g26'] = cuenta26
     C['sec_sin_g26'] = sum(1 for x in ganan26 if x is None)
 
@@ -443,6 +454,8 @@ def ciudad(cod):
             paleta = [cols[k] for k in ley_claves]
             valores = [ley_claves.index(g) if g in ley_claves else -1 for g in ganan]
             leyenda = [[noms[k], cols[k]] for k in ley_claves]
+        if len(COD) < len(S23):   # secciones sin contorno en la cartografía: cuentan en las cifras del texto, pero no se dibujan
+            nota += f' El mapa dibuja {len(COD)} de las {len(S23)} secciones de 2023: las demás no tienen contorno en la cartografía.'
         o = {'titulo': titulo, 'leyenda': leyenda, 'paleta': paleta, 'v': valores, 'vistas': vistas, 'nota': nota, 'geo': 'geo.json', 'pop': pop}
         if dato:
             o['dato'] = dato

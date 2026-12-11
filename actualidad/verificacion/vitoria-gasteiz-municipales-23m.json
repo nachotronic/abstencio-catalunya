@@ -133,12 +133,17 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['sec_gana_m23']['PP']"
     },
     {
-      "texto": "Mendizorrotza, y el PNV solo en 9, aunque en el conjunto",
+      "texto": "Mendizorrotza, y el PNV solo en 9; en 1 hubo empate. En",
       "cifra": "9",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['sec_gana_m23']['PNV']"
     },
     {
-      "texto": "conjunto de la ciudad quedó a 0,4 puntos del PP: su voto",
+      "texto": "Mendizorrotza, y el PNV solo en 9; en 1 hubo empate. En el conjunto",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['sec_gana_m23']['EMPATE']"
+    },
+    {
+      "texto": "la ciudad, el PNV quedó a 0,4 puntos del PP: su voto",
       "cifra": "0,4",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['m23_PP_pct'] - json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['m23_EAJ-PNV_pct']"
     },
@@ -168,14 +173,19 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['m23_EAJ-PNV_pct'] - json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['g26_PNV_pct']"
     },
     {
-      "texto": "PSOE fue el más votado en 114 de las 166 secciones.",
-      "cifra": "114",
+      "texto": "PSOE fue el más votado en 115 de las 170 secciones;",
+      "cifra": "115",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
     },
     {
-      "texto": "más votado en 114 de las 166 secciones. Generales",
-      "cifra": "166",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"secciones\"])"
+      "texto": "más votado en 115 de las 170 secciones; en 1 hubo",
+      "cifra": "170",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "de las 170 secciones; en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['sec_gana_g26']['EMPATE']"
     },
     {
       "texto": "el más votado en Vitoria 11 veces de 17; el PP,",

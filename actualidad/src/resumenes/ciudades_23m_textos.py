@@ -79,7 +79,7 @@ def valladolid(x):
     c += h2('El 29N, otra ciudad')
     c += par('dato', f'Seis meses antes de las municipales, las generales del 29N dibujaron otro reparto. El PP fue el más votado en Valladolid con el '
                      f'{p1(C["g26_PP_pct"])} % y el PSOE se quedó en el {p1(C["g26_PSOE_pct"])} %; Vox sacó el {p1(C["g26_VOX_pct"])} %. El PP ganó en {s26["PP"]} '
-                     f'secciones y el PSOE en {s26["PSOE"]}. Generales y municipales no son comparables uno a uno: el voto al alcalde va por su lado. Pero es la '
+                     f'de las {C["secciones_g26"]} secciones y el PSOE en {s26["PSOE"]}' + (f'; en {s26["EMPATE"]} empataron' if s26.get("EMPATE") else '') + '. Generales y municipales no son comparables uno a uno: el voto al alcalde va por su lado. Pero es la '
                      f'foto más reciente de la ciudad.')
     c += G['mapa_g26']
     c += par('dato', f'En las generales, Valladolid lleva décadas inclinada a la derecha. El PP (y antes AP) fue el más votado en {C["gen_n_pp"]} de las '
@@ -185,14 +185,14 @@ def vitoria(x):
     c += G['hist']
     c += h2('El voto, barrio a barrio')
     c += par('dato', f'En el mapa de 2023, EH Bildu fue la más votada en {s23["BILDU"]} de las {C["secciones"]} secciones y el PSE-EE, en {s23["PSOE"]}. El PP ganó '
-                     f'en {s23["PP"]}, sobre todo en el Ensanche, Lovaina, San Martín y Mendizorrotza, y el PNV solo en {s23["PNV"]}, aunque en el conjunto de la '
-                     f'ciudad quedó a {p1(PP - PN)} puntos del PP: su voto está repartido por todos los barrios. EH Bildu arrasó en el Casco Viejo y en los barrios '
+                     f'en {s23["PP"]}, sobre todo en el Ensanche, Lovaina, San Martín y Mendizorrotza, y el PNV solo en {s23["PNV"]}; en {s23.get("EMPATE", 0)} hubo empate. En el conjunto de la '
+                     f'ciudad, el PNV quedó a {p1(PP - PN)} puntos del PP: su voto está repartido por todos los barrios. EH Bildu arrasó en el Casco Viejo y en los barrios '
                      f'nuevos de Salburua y Zabalgana; el PSE-EE, en Zaramaga, Aranbizkarra, El Pilar y buena parte de Arriaga-Lakua. Toca una sección para ver los votos y el porcentaje de cada lista y su cambio desde 2019.')
     c += G['mapa_m23']
     c += h2('El 29N, el PSOE por delante')
     c += par('dato', f'En las generales del 29N, Vitoria fue socialista: el PSOE sacó el {p1(C["g26_PSOE_pct"])} %, EH Bildu el {p1(C["g26_BILDU_pct"])} %, el PP el '
                      f'{p1(C["g26_PP_pct"])} % y el PNV el {p1(C["g26_PNV_pct"])} %, {p1(PN - C["g26_PNV_pct"])} puntos menos que en las municipales de 2023. El PSOE fue el más votado en '
-                     f'{s26["PSOE"]} de las {C["secciones"]} secciones. Generales y municipales no se comparan uno a uno: el voto al alcalde va por su lado.')
+                     f'{s26["PSOE"]} de las {C["secciones_g26"]} secciones' + (f'; en {s26["EMPATE"]} hubo empate' if s26.get("EMPATE") else '') + '. Generales y municipales no se comparan uno a uno: el voto al alcalde va por su lado.')
     c += G['mapa_g26']
     c += par('dato', f'En las generales desde 1977, el PSOE fue el más votado en Vitoria {C["gen_n_psoe"]} veces de {C["gen_n"]}; el PP, {C["gen_n_pp"]}; Podemos, '
                      f'en 2015 y 2016, y la UCD, en 1979.')
@@ -297,7 +297,7 @@ def badalona(x):
     c += h2('El 29N, el mapa al revés')
     c += par('dato', f'Seis meses antes del 23-M, Badalona votó otra cosa. Albiol encabezó la lista del PP al Congreso por Barcelona, pero en su ciudad el PSC fue el más '
                      f'votado con el {p1(C["g26_PSOE_pct"])} %, por delante del PP ({p1(C["g26_PP_pct"])} %), ERC ({p1(C["g26_ERC_pct"])} %) y Vox '
-                     f'({p1(C["g26_VOX_pct"])} %). El PSC ganó en {s26["PSOE"]} de las {C["secciones"]} secciones; el PP, en {s26["PP"]}. Es el mismo desdoblamiento '
+                     f'({p1(C["g26_VOX_pct"])} %). El PSC ganó en {s26["PSOE"]} de las {C["secciones_g26"]} secciones; el PP, en {s26["PP"]}. Es el mismo desdoblamiento '
                      f'que ya se vio en 2023, {lk(A + "albiol-badalona-pp-29n/", "cuando el PP sacó en las generales un tercio de los votos de Albiol")}.')
     c += G['mapa_g26']
     c += par('dato', f'En las generales, Badalona nunca ha dado la victoria al PP. El PSOE (el PSC) fue el más votado en {C["gen_n_psoe"]} de las {C["gen_n"]} '

@@ -152,6 +152,7 @@
   "dif_part_23": 8.77121188862106,
   "dif_part_23_26": 21.973860751175188,
   "secciones": 166,
+  "secciones_mapa": 166,
   "sec_sin_m23": 0,
   "sec_gana_m23": {
    "BILDU": 66,
@@ -161,10 +162,11 @@
    "EMPATE": 1
   },
   "empates_m23": 1,
+  "secciones_g26": 170,
   "sec_gana_g26": {
-   "PSOE": 114,
-   "BILDU": 26,
-   "PP": 25,
+   "PSOE": 115,
+   "BILDU": 28,
+   "PP": 26,
    "EMPATE": 1
   },
   "sec_sin_g26": 0,

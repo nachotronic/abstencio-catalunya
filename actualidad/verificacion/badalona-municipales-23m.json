@@ -3,18 +3,18 @@
   "_datos_disponibles": {},
   "cifras": [
     {
-      "texto": "Albiol ganó en 143 de las 147 secciones",
-      "cifra": "143",
+      "texto": "Albiol ganó en 145 de las 149 secciones",
+      "cifra": "145",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
     },
     {
-      "texto": "Albiol ganó en 143 de las 147 secciones de Badalona;",
-      "cifra": "147",
+      "texto": "Albiol ganó en 145 de las 149 secciones de Badalona;",
+      "cifra": "149",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"secciones\"])"
     },
     {
-      "texto": "Badalona; el PP del 29N, en 7",
-      "cifra": "7",
+      "texto": "Badalona; el PP del 29N, en 8",
+      "cifra": "8",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
     },
     {
@@ -68,13 +68,13 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
     },
     {
-      "texto": "Albiol fue la más votada en 143 de las 147 secciones",
-      "cifra": "143",
+      "texto": "Albiol fue la más votada en 145 de las 149 secciones",
+      "cifra": "145",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
     },
     {
-      "texto": "más votada en 143 de las 147 secciones censales de",
-      "cifra": "147",
+      "texto": "más votada en 145 de las 149 secciones censales de",
+      "cifra": "149",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"secciones\"])"
     },
     {
@@ -118,23 +118,23 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
     },
     {
-      "texto": "(22,9 %), ERC (17,3 %) y Vox (10,2 %). El PSC ganó en 120",
+      "texto": "(22,9 %), ERC (17,3 %) y Vox (10,2 %). El PSC ganó en 121",
       "cifra": "10,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
     },
     {
-      "texto": "(10,2 %). El PSC ganó en 120 de las 147 secciones;",
-      "cifra": "120",
+      "texto": "(10,2 %). El PSC ganó en 121 de las 149 secciones;",
+      "cifra": "121",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
     },
     {
-      "texto": "El PSC ganó en 120 de las 147 secciones; el PP, en",
-      "cifra": "147",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"secciones\"])"
+      "texto": "El PSC ganó en 121 de las 149 secciones; el PP, en",
+      "cifra": "149",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['secciones_g26']"
     },
     {
-      "texto": "147 secciones; el PP, en 7. Es el mismo desdoblamiento",
-      "cifra": "7",
+      "texto": "149 secciones; el PP, en 8. Es el mismo desdoblamiento",
+      "cifra": "8",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
     },
     {

@@ -163,19 +163,29 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
     },
     {
-      "texto": "en el 34,8 %; Vox sacó el 13,8 %. El PP ganó en 145",
+      "texto": "en el 34,8 %; Vox sacó el 13,8 %. El PP ganó en 149",
       "cifra": "13,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
     },
     {
-      "texto": "el 13,8 %. El PP ganó en 145 secciones y el PSOE",
-      "cifra": "145",
+      "texto": "el 13,8 %. El PP ganó en 149 de las 256 secciones",
+      "cifra": "149",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
     },
     {
-      "texto": "145 secciones y el PSOE en 106. Generales y municipales",
+      "texto": "El PP ganó en 149 de las 256 secciones y el PSOE",
+      "cifra": "256",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "256 secciones y el PSOE en 106; en 1 empataron. Generales",
       "cifra": "106",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "secciones y el PSOE en 106; en 1 empataron. Generales",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['sec_gana_g26']['EMPATE']"
     },
     {
       "texto": "AP) fue el más votado en 11 de las 17 generales",

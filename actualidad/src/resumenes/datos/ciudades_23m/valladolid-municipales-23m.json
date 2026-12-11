@@ -170,6 +170,7 @@
   "dif_part_23": 8.341821364219243,
   "dif_part_23_26": 15.459949432921476,
   "secciones": 252,
+  "secciones_mapa": 252,
   "sec_sin_m23": 0,
   "sec_gana_m23": {
    "PSOE": 148,
@@ -177,8 +178,9 @@
    "EMPATE": 1
   },
   "empates_m23": 1,
+  "secciones_g26": 256,
   "sec_gana_g26": {
-   "PP": 145,
+   "PP": 149,
    "PSOE": 106,
    "EMPATE": 1
   },

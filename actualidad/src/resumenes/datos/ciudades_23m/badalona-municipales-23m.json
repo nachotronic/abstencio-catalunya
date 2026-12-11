@@ -2,9 +2,9 @@
  "slug": "badalona-municipales-23m",
  "cod": "08015",
  "nombre": "Badalona",
- "titulo": "Albiol ganó en 143 de las 147 secciones de Badalona; el PP del 29N, en 7",
+ "titulo": "Albiol ganó en 145 de las 149 secciones de Badalona; el PP del 29N, en 8",
  "entradilla": "En las municipales de 2023, la lista de Xavier García Albiol sacó el 55,7 % y 18 de 27 concejales. En las generales del 29N, con Albiol de cabeza de lista al Congreso por Barcelona, el PP se quedó en el 22,9 % en Badalona y ganó el PSC.",
- "tuit": "Badalona, 2023: la lista de Albiol gana en 143 de las 147 secciones.\nBadalona, 29N: el PP gana en 7.\n\nLa misma ciudad, dos mapas. Sección a sección:",
+ "tuit": "Badalona, 2023: la lista de Albiol gana en 145 de las 149 secciones.\nBadalona, 29N: el PP gana en 8.\n\nLa misma ciudad, dos mapas. Sección a sección:",
  "lugar": "Badalona",
  "antetitulo": "Badalona, ante el 23-M",
  "fuentes": [
@@ -155,19 +155,21 @@
   "part_n": 12,
   "dif_part_23": 5.817947358797738,
   "dif_part_23_26": 19.438983115769915,
-  "secciones": 147,
+  "secciones": 149,
+  "secciones_mapa": 147,
   "sec_sin_m23": 0,
   "sec_gana_m23": {
-   "PP": 143,
+   "PP": 145,
    "PSOE": 2,
    "VALENTS": 1,
    "GBEC": 1
   },
   "empates_m23": 0,
+  "secciones_g26": 149,
   "sec_gana_g26": {
-   "PSOE": 120,
+   "PSOE": 121,
    "ERC": 20,
-   "PP": 7
+   "PP": 8
   },
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
