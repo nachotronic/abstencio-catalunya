@@ -102,6 +102,9 @@ def main():
     tabla(consulta(s, sitio, ini, fn, ["device"], 5), "Dispositivo")
 
     corte = os.environ.get("GSC_CORTE")
+    if corte == "municipales":
+        municipales(s, sitio)
+        return
     if corte:
         comparar(s, sitio, date.fromisoformat(corte), fin, host)
 
@@ -125,6 +128,52 @@ def comparar(s, sitio, corte, fin, host):
                   f"{num(f['impressions'])} | {pct(b['ctr']) if b else '–'} | {pct(f['ctr'])} | "
                   f"{pos(b['position']) if b else '–'} | {pos(f['position'])} |")
         print()
+
+
+def municipales(s, sitio):
+    """Demanda ligada a municipales/autonómicas: búsquedas filtradas por regex."""
+    fin = date.today()
+    ini = (fin - timedelta(days=480)).isoformat()
+    fn = fin.isoformat()
+    url = f"{API}/sites/{requests_quote(sitio)}/searchAnalytics/query"
+    print(f"## Búsquedas municipales/autonómicas, {ini} a {fn}\n")
+    grupos = {
+        "municipales": "municipal",
+        "autonomicas": "auton[oó]mic",
+        "alcalde/concejales/ayuntamiento": "alcald|concejal|ayuntamiento|pleno|corporaci",
+        "2027": "2027",
+        "2023": "2023",
+        "pactos/gobierna": "pacto|gobiern|coalici",
+        "mayo / 28m / 23m": "mayo|28m|28-m|23m|23-m",
+    }
+    for nombre, rx in grupos.items():
+        body = {"startDate": ini, "endDate": fn, "dimensions": ["query"], "rowLimit": 40,
+                "dataState": "all",
+                "dimensionFilterGroups": [{"filters": [{"dimension": "query",
+                    "operator": "includingRegex", "expression": rx}]}]}
+        r = s.post(url, json=body); r.raise_for_status()
+        filas = sorted(r.json().get("rows", []), key=lambda f: -f["impressions"])
+        body2 = dict(body); body2["dimensions"] = []
+        r2 = s.post(url, json=body2); r2.raise_for_status()
+        t = (r2.json().get("rows") or [{"clicks": 0, "impressions": 0, "ctr": 0, "position": 0}])[0]
+        print(f"### {nombre} (/{rx}/): total {num(t['clicks'])} clics, {num(t['impressions'])} impr, pos {pos(t['position'])}\n")
+        tabla(filas[:30], "Búsqueda")
+    i90 = (fin - timedelta(days=90)).isoformat()
+    for nombre, rx in (("fichas /municipio/", "/municipio/"), ("encuestas 2027", "2027")):
+        body = {"startDate": i90, "endDate": fn, "dimensions": [], "dataState": "all",
+                "dimensionFilterGroups": [{"filters": [{"dimension": "page",
+                    "operator": "contains", "expression": rx}]}]}
+        r = s.post(url, json=body); r.raise_for_status()
+        t = (r.json().get("rows") or [{"clicks": 0, "impressions": 0, "ctr": 0, "position": 0}])[0]
+        print(f"### Páginas {nombre}, 90 días: {num(t['clicks'])} clics, {num(t['impressions'])} impr, pos {pos(t['position'])}\n")
+        body["dimensions"] = ["page"]; body["rowLimit"] = 25
+        r = s.post(url, json=body); r.raise_for_status()
+        tabla(r.json().get("rows", []), "Página", lambda u: u.replace("https://mapaelectoral.es", ""))
+    body = {"startDate": i90, "endDate": fn, "dimensions": ["date"], "rowLimit": 200, "dataState": "all",
+            "dimensionFilterGroups": [{"filters": [{"dimension": "page", "operator": "contains", "expression": "/municipio/"}]}]}
+    r = s.post(url, json=body); r.raise_for_status()
+    print("### Fichas por día\n")
+    tabla(sorted(r.json().get("rows", []), key=lambda f: f["keys"][0]), "Día")
 
 
 if __name__ == "__main__":
