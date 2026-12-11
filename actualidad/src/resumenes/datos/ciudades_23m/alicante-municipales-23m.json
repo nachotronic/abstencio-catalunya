@@ -1,0 +1,640 @@
+{
+ "slug": "alicante-municipales-23m",
+ "cod": "03014",
+ "nombre": "Alicante",
+ "titulo": "Barcala ganó en 205 de las 246 secciones de Alicante y gobierna en minoría",
+ "entradilla": "El PP sacó en mayo de 2023 el 40,7 % y 14 de 29 concejales, a uno de la mayoría absoluta. El PSOE solo fue el más votado en 39 secciones. En 2027 el pleno sigue en 29.",
+ "tuit": "Alicante, mayo de 2023: el PP gana en 205 de las 246 secciones y se queda a un concejal de la mayoría absoluta.\n\nEl mapa, sección a sección, y 44 años de alcaldes:",
+ "lugar": "Alicante",
+ "antetitulo": "Alicante, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Alicante",
+   "Wikipedia, anexo de alcaldes de Alicante"
+  ],
+  [
+   "https://alicanteplaza.es/barcala-rechaza-pacto-vox-alcalde",
+   "Alicante Plaza, Barcala rechaza la oferta de pacto de Vox y será alcalde como candidato de la lista más votada (6-6-2023)"
+  ]
+ ],
+ "variables": {
+  "pob26": 372249,
+  "pob22": 338577,
+  "pob96": 274577,
+  "crec96": 35.571806815574504,
+  "crec22": 33672,
+  "puesto": 10,
+  "m23_part": 60.54536403845212,
+  "m23_censo": 245084,
+  "m23_votantes": 148387,
+  "m23_esc": 29,
+  "m23_may": 15,
+  "m23_g1_pct": 40.74061479869423,
+  "m23_g1_votos": 59905,
+  "m23_g1_esc": 14,
+  "m23_g2_pct": 25.94260065288357,
+  "m23_g2_votos": 38146,
+  "m23_g2_esc": 8,
+  "m23_dif_votos": 21759,
+  "m23_n_listas": 12,
+  "m23_PP_pct": 40.74061479869423,
+  "m23_PP_votos": 59905,
+  "m23_PP_esc": 14,
+  "m23_PSOE_pct": 25.94260065288357,
+  "m23_PSOE_votos": 38146,
+  "m23_PSOE_esc": 8,
+  "m23_VOX_pct": 14.338955386289445,
+  "m23_VOX_votos": 21084,
+  "m23_VOX_esc": 4,
+  "m23_ACORD PER GUANYAR_pct": 7.371463547334058,
+  "m23_ACORD PER GUANYAR_votos": 10839,
+  "m23_ACORD PER GUANYAR_esc": 2,
+  "m23_EUPV - PODEM: UNIDAS_pct": 5.027203482045702,
+  "m23_EUPV - PODEM: UNIDAS_votos": 7392,
+  "m23_EUPV - PODEM: UNIDAS_esc": 1,
+  "m23_CS_pct": 3.2066104461371054,
+  "m23_CS_votos": 4715,
+  "m23_CS_esc": 0,
+  "m23_PACMA_pct": 1.279923830250272,
+  "m23_PACMA_votos": 1882,
+  "m23_PACMA_esc": 0,
+  "m23_A.G._pct": 0.34616430903155604,
+  "m23_A.G._votos": 509,
+  "m23_A.G._esc": 0,
+  "m23_P.C.P.E._pct": 0.24687159956474428,
+  "m23_P.C.P.E._votos": 363,
+  "m23_P.C.P.E._esc": 0,
+  "m23_PUM+J_pct": 0.13737758433079433,
+  "m23_PUM+J_votos": 202,
+  "m23_PUM+J_esc": 0,
+  "m23_A.R.AL._pct": 0.1176550598476605,
+  "m23_A.R.AL._votos": 173,
+  "m23_A.R.AL._esc": 0,
+  "m23_FE DE LAS JONS_pct": 0.08161044613710555,
+  "m23_FE DE LAS JONS_votos": 120,
+  "m23_FE DE LAS JONS_esc": 0,
+  "dif_1_4": 33.36915125136017,
+  "rank_dif_1_4": 19,
+  "rank_g1_pct": 13,
+  "n_esc27": 29,
+  "may27": 15,
+  "gana_mun": {
+   "1979": "PSOE",
+   "1983": "PSOE",
+   "1987": "PSOE",
+   "1991": "PSOE",
+   "1995": "PP",
+   "1999": "PP",
+   "2003": "PP",
+   "2007": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2019": "PP",
+   "2023": "PP"
+  },
+  "mun_cuenta": {
+   "PP": 8,
+   "PSOE": 4
+  },
+  "g26_part": 77.7077010428453,
+  "g26_g1": "PP",
+  "g26_g1_pct": 38.02174155010574,
+  "g26_g2": "PSOE",
+  "g26_g2_pct": 27.494951529381833,
+  "g26_g1_votos": 71736,
+  "g26_g2_votos": 51875,
+  "g26_PP_pct": 38.02174155010574,
+  "g26_PP_votos": 71736,
+  "g26_PSOE_pct": 27.494951529381833,
+  "g26_PSOE_votos": 51875,
+  "g26_VOX_pct": 19.829756560361687,
+  "g26_VOX_votos": 37413,
+  "g26_FA_pct": 9.783697547582829,
+  "g26_FA_votos": 18459,
+  "g26_SALF_pct": 1.9658559079031754,
+  "g26_SALF_votos": 3709,
+  "g26_PACMA_pct": 0.7017506665041262,
+  "g26_PACMA_votos": 1324,
+  "g23_part": 69.82069767925037,
+  "gen_gana": {
+   "1977": "PSOE",
+   "1979": "PSOE",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PSOE",
+   "1993": "PP",
+   "1996": "PP",
+   "2000": "PP",
+   "2004": "PP",
+   "2008": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2016": "PP",
+   "abr. 2019": "PSOE",
+   "nov. 2019": "PSOE",
+   "2023": "PP",
+   "29N": "PP"
+  },
+  "gen_n_pp": 10,
+  "gen_n_psoe": 7,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "PP": 10,
+   "PSOE": 7
+  },
+  "part_m_menos": 11,
+  "part_n": 11,
+  "dif_part_23": 9.275333640798252,
+  "dif_part_23_26": 17.16233700439318,
+  "secciones": 246,
+  "secciones_mapa": 246,
+  "sec_sin_m23": 1,
+  "sec_gana_m23": {
+   "PP": 205,
+   "PSOE": 39,
+   "EMPATE": 2
+  },
+  "barrios_m23": {
+   "PP": [
+    [
+     "Carolinas Altas",
+     12,
+     15
+    ],
+    [
+     "Ensanche - Diputación",
+     13,
+     13
+    ],
+    [
+     "Campoamor",
+     10,
+     10
+    ],
+    [
+     "Polígono de San Blas",
+     9,
+     10
+    ],
+    [
+     "Cabo de las Huertas",
+     9,
+     9
+    ],
+    [
+     "Altozano-Conde Lumiares",
+     8,
+     8
+    ],
+    [
+     "Florida Baja",
+     8,
+     8
+    ],
+    [
+     "Benalúa",
+     8,
+     8
+    ],
+    [
+     "San Blas - Santo Domingo",
+     7,
+     8
+    ],
+    [
+     "Mercado",
+     7,
+     7
+    ],
+    [
+     "Garbinet",
+     7,
+     7
+    ],
+    [
+     "Los Ángeles",
+     6,
+     7
+    ],
+    [
+     "Carolinas Bajas",
+     6,
+     6
+    ],
+    [
+     "Centro",
+     5,
+     5
+    ],
+    [
+     "Albufereta",
+     5,
+     5
+    ],
+    [
+     "Condomina - Playa San Juan",
+     5,
+     5
+    ],
+    [
+     "Lo Morant - San Nicolás de Bari",
+     4,
+     5
+    ],
+    [
+     "Florida Alta",
+     4,
+     5
+    ],
+    [
+     "Sidi Ifni - Nou Alacant",
+     4,
+     4
+    ],
+    [
+     "Playa de San Juan",
+     4,
+     4
+    ],
+    [
+     "San Fernando - Princesa Mercedes",
+     4,
+     4
+    ],
+    [
+     "Vistahermosa",
+     3,
+     3
+    ],
+    [
+     "PAU 2",
+     3,
+     3
+    ],
+    [
+     "San Gabriel",
+     3,
+     3
+    ],
+    [
+     "El Palmeral -Urbanova - Tabarca",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Virgen del Remedio",
+     9,
+     9
+    ],
+    [
+     "Juan XXIII",
+     6,
+     8
+    ],
+    [
+     "Virgen del Carmen",
+     3,
+     3
+    ]
+   ]
+  },
+  "empates_m23": 2,
+  "secciones_g26": 246,
+  "sec_gana_g26": {
+   "PP": 156,
+   "PSOE": 85,
+   "VOX": 3,
+   "EMPATE": 2
+  },
+  "barrios_g26": {
+   "PP": [
+    [
+     "Ensanche - Diputación",
+     13,
+     13
+    ],
+    [
+     "Polígono Babel",
+     9,
+     11
+    ],
+    [
+     "Cabo de las Huertas",
+     9,
+     9
+    ],
+    [
+     "Benalúa",
+     7,
+     8
+    ],
+    [
+     "Altozano-Conde Lumiares",
+     6,
+     8
+    ],
+    [
+     "San Blas - Santo Domingo",
+     6,
+     8
+    ],
+    [
+     "Florida Baja",
+     6,
+     8
+    ],
+    [
+     "Mercado",
+     7,
+     7
+    ],
+    [
+     "Garbinet",
+     7,
+     7
+    ],
+    [
+     "Centro",
+     5,
+     5
+    ],
+    [
+     "Albufereta",
+     5,
+     5
+    ],
+    [
+     "Condomina - Playa San Juan",
+     5,
+     5
+    ],
+    [
+     "Playa de San Juan",
+     4,
+     4
+    ],
+    [
+     "San Fernando - Princesa Mercedes",
+     3,
+     4
+    ],
+    [
+     "Vistahermosa",
+     3,
+     3
+    ],
+    [
+     "PAU 2",
+     3,
+     3
+    ],
+    [
+     "San Gabriel",
+     3,
+     3
+    ],
+    [
+     "El Palmeral -Urbanova - Tabarca",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Plá del Bon Repós",
+     9,
+     12
+    ],
+    [
+     "Virgen del Remedio",
+     9,
+     9
+    ],
+    [
+     "Juan XXIII",
+     6,
+     8
+    ],
+    [
+     "Los Ángeles",
+     6,
+     7
+    ],
+    [
+     "Florida Alta",
+     4,
+     5
+    ],
+    [
+     "Ciudad de Asís",
+     4,
+     4
+    ],
+    [
+     "Sidi Ifni - Nou Alacant",
+     3,
+     4
+    ],
+    [
+     "Virgen del Carmen",
+     3,
+     3
+    ]
+   ]
+  },
+  "sec_sin_g26": 1,
+  "renta_anyo": 2024,
+  "part_q1": 45.84873865036847,
+  "part_q5": 69.8655134030401,
+  "renta_q1_max": 14849.0,
+  "renta_q5_min": 27080.0,
+  "renta_min": 9414.0,
+  "renta_max": 43320.0,
+  "renta_min_sec": "Virgen del Carmen · secc. 04-001",
+  "renta_max_sec": "Cabo de las Huertas · secc. 04-026",
+  "part_sec_min": 30.74433656957929,
+  "part_sec_max": 77.37341772151899,
+  "part_sec_min_nom": "Virgen del Carmen · secc. 04-001",
+  "part_sec_max_nom": "Ensanche - Diputación · secc. 01-008",
+  "ciudad_renta_uc": 20991.685648474515,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 43.37582558705073,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.2890446590366533,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.35321892471456445,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.19801028739118318,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 57.75515468782443,
+    "n_esc": 0,
+    "l1_pct": 43.32531338233194,
+    "l1_esc": 0,
+    "l1_votos": 39436,
+    "l2_pct": 31.365698779429376,
+    "l2_esc": 0,
+    "l2_votos": 28550,
+    "l3_pct": 13.604253869901013,
+    "l3_esc": 0,
+    "l3_votos": 12383
+   },
+   "1983": {
+    "part": null,
+    "n_esc": 0,
+    "l1_pct": 61.683462181636706,
+    "l1_esc": 0,
+    "l1_votos": 70453,
+    "l2_pct": 28.185821725312344,
+    "l2_esc": 0,
+    "l2_votos": 32193,
+    "l3_pct": 4.9458486915257796,
+    "l3_esc": 0,
+    "l3_votos": 5649
+   },
+   "1987": {
+    "part": 66.29507597542556,
+    "n_esc": 0,
+    "l1_pct": 40.7923849151311,
+    "l1_esc": 0,
+    "l1_votos": 49411,
+    "l2_pct": 27.66412390198798,
+    "l2_esc": 0,
+    "l2_votos": 33509,
+    "l3_pct": 17.327950597714814,
+    "l3_esc": 0,
+    "l3_votos": 20989
+   },
+   "1991": {
+    "part": 56.12949368723242,
+    "n_esc": 0,
+    "l1_pct": 38.261417938287174,
+    "l1_esc": 0,
+    "l1_votos": 43077,
+    "l2_pct": 35.538166379478795,
+    "l2_esc": 0,
+    "l2_votos": 40011,
+    "l3_pct": 8.477963512337235,
+    "l3_esc": 0,
+    "l3_votos": 9545
+   },
+   "1995": {
+    "part": 70.18137577088198,
+    "n_esc": 0,
+    "l1_pct": 47.93593759391968,
+    "l1_esc": 0,
+    "l1_votos": 71774,
+    "l2_pct": 36.11391246852647,
+    "l2_esc": 0,
+    "l2_votos": 54073,
+    "l3_pct": 11.586933726933326,
+    "l3_esc": 0,
+    "l3_votos": 17349
+   },
+   "1999": {
+    "part": 57.64011902372621,
+    "n_esc": 27,
+    "l1_pct": 49.10860476273884,
+    "l1_esc": 15,
+    "l1_votos": 64485,
+    "l2_pct": 36.795851071121234,
+    "l2_esc": 11,
+    "l2_votos": 48317,
+    "l3_pct": 6.208923852533299,
+    "l3_esc": 1,
+    "l3_votos": 8153
+   },
+   "2003": {
+    "part": 61.419997735250824,
+    "n_esc": 27,
+    "l1_pct": 47.75737011292139,
+    "l1_esc": 14,
+    "l1_votos": 69529,
+    "l2_pct": 38.27994065444954,
+    "l2_esc": 12,
+    "l2_votos": 55731,
+    "l3_pct": 6.3487375333131855,
+    "l3_esc": 1,
+    "l3_votos": 9243
+   },
+   "2007": {
+    "part": 59.73382572962992,
+    "n_esc": 29,
+    "l1_pct": 44.14649191508237,
+    "l1_esc": 15,
+    "l1_votos": 63695,
+    "l2_pct": 41.325607668369365,
+    "l2_esc": 14,
+    "l2_votos": 59625,
+    "l3_pct": 4.861346954900506,
+    "l3_esc": 0,
+    "l3_votos": 7014
+   },
+   "2011": {
+    "part": 61.189581768094165,
+    "n_esc": 29,
+    "l1_pct": 52.135990102773576,
+    "l1_esc": 18,
+    "l1_votos": 75434,
+    "l2_pct": 25.05753799581165,
+    "l2_esc": 8,
+    "l2_votos": 36255,
+    "l3_pct": 7.60814724197751,
+    "l3_esc": 2,
+    "l3_votos": 11008
+   },
+   "2015": {
+    "part": 62.60705268889952,
+    "n_esc": 29,
+    "l1_pct": 25.582740124823033,
+    "l1_esc": 8,
+    "l1_votos": 38490,
+    "l2_pct": 20.289392700710522,
+    "l2_esc": 6,
+    "l2_votos": 30526,
+    "l3_pct": 18.71414993386639,
+    "l3_esc": 6,
+    "l3_votos": 28156
+   },
+   "2019": {
+    "part": 55.49767686436257,
+    "n_esc": 29,
+    "l1_pct": 29.3323525915359,
+    "l1_esc": 9,
+    "l1_votos": 39479,
+    "l2_pct": 27.633886115073704,
+    "l2_esc": 9,
+    "l2_votos": 37193,
+    "l3_pct": 16.544073941987637,
+    "l3_esc": 5,
+    "l3_votos": 22267
+   },
+   "2023": {
+    "part": 60.54536403845212,
+    "n_esc": 29,
+    "l1_pct": 40.74061479869423,
+    "l1_esc": 14,
+    "l1_votos": 59905,
+    "l2_pct": 25.94260065288357,
+    "l2_esc": 8,
+    "l2_votos": 38146,
+    "l3_pct": 14.338955386289445,
+    "l3_esc": 4,
+    "l3_votos": 21084
+   }
+  },
+  "max_g1_pct": 61.683462181636706,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 28.904465903665326,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 35.321892471456444,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 19.80102873911832,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": -0.692870520251013,
+  "crec96_abs": 97672
+ }
+}

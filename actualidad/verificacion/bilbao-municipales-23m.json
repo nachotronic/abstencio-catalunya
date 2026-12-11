@@ -1,0 +1,381 @@
+{
+  "pieza": "bilbao-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PNV ganó en 244 de las 273 secciones",
+      "cifra": "244",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PNV\"])"
+    },
+    {
+      "texto": "El PNV ganó en 244 de las 273 secciones de Bilbao;",
+      "cifra": "273",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "de Bilbao; en el 29N, en 28",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PNV\"])"
+    },
+    {
+      "texto": "Aburto sacó en mayo de 2023 el 36,6 % y 12 de 29 concejales.",
+      "cifra": "36,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 36,6 % y 12 de 29 concejales. En",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 36,6 % y 12 de 29 concejales. En las generales",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "PSE-EE fue el más votado en 162 secciones. El PNV ha",
+      "cifra": "162",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "secciones. El PNV ha ganado las 12 municipales desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "PNV de Juan Mari Aburto: 54.426 votos, el 36,6 % de",
+      "cifra": "54.426",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Aburto: 54.426 votos, el 36,6 % de los válidos, y",
+      "cifra": "36,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "36,6 % de los válidos, y 12 de los 29 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 29 concejales. Entraron",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno EH Bildu (18,9 %, 6), el PSE-EE (16,4",
+      "cifra": "18,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_EH BILDU_pct\"])"
+    },
+    {
+      "texto": "el pleno EH Bildu (18,9 %, 6), el PSE-EE (16,4 %,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_EH BILDU_esc\"])"
+    },
+    {
+      "texto": "Bildu (18,9 %, 6), el PSE-EE (16,4 %, 5), el PP (12,1 %,",
+      "cifra": "16,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_PSE-EE (PSOE)_pct\"])"
+    },
+    {
+      "texto": "%, 6), el PSE-EE (16,4 %, 5), el PP (12,1 %, 4)",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_PSE-EE (PSOE)_esc\"])"
+    },
+    {
+      "texto": "PSE-EE (16,4 %, 5), el PP (12,1 %, 4) y Elkarrekin Podemos",
+      "cifra": "12,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(16,4 %, 5), el PP (12,1 %, 4) y Elkarrekin Podemos",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "4) y Elkarrekin Podemos (8,0 %, 2). La mayoría absoluta",
+      "cifra": "8,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_ELKARREKIN PODEMOS - EZKER ANITZA / IU - BERDEAK E_pct\"])"
+    },
+    {
+      "texto": "Elkarrekin Podemos (8,0 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_ELKARREKIN PODEMOS - EZKER ANITZA / IU - BERDEAK E_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 15.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "alcalde con la suma de los 12 concejales del PNV y",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "concejales del PNV y los 5 del PSE-EE, la mayoría",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_PSE-EE (PSOE)_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta de un pleno de 29. EH Bildu, segunda fuerza,",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PNV en 2011: el 44,2 %.",
+      "cifra": "44,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 244 de las 273 secciones",
+      "cifra": "244",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PNV\"])"
+    },
+    {
+      "texto": "más votada en 244 de las 273 secciones censales;",
+      "cifra": "273",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; EH Bildu, en 22; el PSE-EE, en 6, y",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "Bildu, en 22; el PSE-EE, en 6, y en 1 hubo empate.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "22; el PSE-EE, en 6, y en 1 hubo empate. EH Bildu",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "empate. EH Bildu ganó en 4 de las 5 secciones de",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"barrios_m23\"][\"BILDU\"][0][1])"
+    },
+    {
+      "texto": "EH Bildu ganó en 4 de las 5 secciones de Casco Viejo",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"barrios_m23\"][\"BILDU\"][0][2])"
+    },
+    {
+      "texto": "secciones de Casco Viejo y en 4 de las 5 de San Francisco.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"barrios_m23\"][\"BILDU\"][1][1])"
+    },
+    {
+      "texto": "Casco Viejo y en 4 de las 5 de San Francisco. Toca",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"barrios_m23\"][\"BILDU\"][1][2])"
+    },
+    {
+      "texto": "votado en Bilbao, con el 28,8 %, por delante de EH",
+      "cifra": "28,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "por delante de EH Bildu (23,5 %), el PNV (19,9 %)",
+      "cifra": "23,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"g26_BILDU_pct\"])"
+    },
+    {
+      "texto": "EH Bildu (23,5 %), el PNV (19,9 %) y el PP (18,5 %).",
+      "cifra": "19,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"g26_PNV_pct\"])"
+    },
+    {
+      "texto": "el PNV (19,9 %) y el PP (18,5 %). El PSE-EE ganó en",
+      "cifra": "18,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "(18,5 %). El PSE-EE ganó en 162 de las 270 secciones;",
+      "cifra": "162",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSE-EE ganó en 162 de las 270 secciones; EH Bildu,",
+      "cifra": "270",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "270 secciones; EH Bildu, en 43; el PP, en 35; el PNV,",
+      "cifra": "43",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"BILDU\"])"
+    },
+    {
+      "texto": "EH Bildu, en 43; el PP, en 35; el PNV, en 28, y en",
+      "cifra": "35",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "el PP, en 35; el PNV, en 28, y en 2 hubo empate.",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PNV\"])"
+    },
+    {
+      "texto": "en 35; el PNV, en 28, y en 2 hubo empate. Generales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Bilbao en 12; el PSOE, en 3 (2008,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PNV\"])"
+    },
+    {
+      "texto": "Bilbao en 12; el PSOE, en 3 (2008, 2023 y 29N);",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "(2008, 2023 y 29N); el PP, en 1 (2000), y Podemos y",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables']['gen_cuenta']['PP']"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 56,0 % del censo, 10,1 puntos",
+      "cifra": "56,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 56,0 % del censo, 10,1 puntos menos que en",
+      "cifra": "10,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 46,2 % del censo; en el de",
+      "cifra": "46,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 62,9 %. La sección que menos",
+      "cifra": "62,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Otxarkoaga, se quedó en el 32,2 %. Son datos de barrios,",
+      "cifra": "32,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "Bilbao tenía 358.875 habitantes en 1996 y",
+      "cifra": "358.875",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "358.875 habitantes en 1996 y 354.095 en el padrón oficial",
+      "cifra": "354.095",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 1,3 % menos. Es la 11.ª",
+      "cifra": "1,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 29.029 euros, está por encima",
+      "cifra": "29.029",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 17,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,5 % de sus vecinos nació",
+      "cifra": "17,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 44,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 44,8 % de los mayores de",
+      "cifra": "44,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 354.095 habitantes en el padrón",
+      "cifra": "354.095",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Bilbao elegirá 29 concejales en mayo de",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 15. Es la escala del artículo",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (29 en total)",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Bilbao, de 358.875 a 354.095 habitantesPoblación",
+      "cifra": "358.875",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Bilbao, de 358.875 a 354.095 habitantesPoblación",
+      "cifra": "354.095",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Ocho alcaldes, todos del",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Bilbao"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "44,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,320 @@
+{
+  "pieza": "vigo-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Caballero ganó en 239 de las 241 secciones",
+      "cifra": "239",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Caballero ganó en 239 de las 241 secciones de Vigo",
+      "cifra": "241",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 60,9 % y 19 de los 27 concejales,",
+      "cifra": "60,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 60,9 % y 19 de los 27 concejales,",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "2023 el 60,9 % y 19 de los 27 concejales, su tercera",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "generales del 29N, el PP ganó en 71 secciones de la ciudad.",
+      "cifra": "71",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "del PSOE de Abel Caballero: 82.313 votos, el 60,9 % de",
+      "cifra": "82.313",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Caballero: 82.313 votos, el 60,9 % de los válidos, y",
+      "cifra": "60,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "60,9 % de los válidos, y 19 de los 27 concejales.",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 19 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (18,6 %, 5) y el BNG (11,1",
+      "cifra": "18,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (18,6 %, 5) y el BNG (11,1 %, 3).",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "PP (18,6 %, 5) y el BNG (11,1 %, 3). La mayoría absoluta",
+      "cifra": "11,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_B.N.G._pct\"])"
+    },
+    {
+      "texto": "(18,6 %, 5) y el BNG (11,1 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "2023, con los votos de los 19 concejales socialistas.",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "socialistas. El PP tiene 5, y el BNG, 3.",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "El PP tiene 5, y el BNG, 3.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "es el del PSOE en 2019: el 67,6 %.",
+      "cifra": "67,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"hist\"][\"2019\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 239 de las 241 secciones",
+      "cifra": "239",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votada en 239 de las 241 secciones censales;",
+      "cifra": "241",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado en Vigo, con el 36,7 %, por delante del PP",
+      "cifra": "36,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "36,7 %, por delante del PP (33,2 %), el BNG (18,5 %)",
+      "cifra": "33,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "del PP (33,2 %), el BNG (18,5 %) y Vox (5,9 %). El",
+      "cifra": "18,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (18,5 %) y Vox (5,9 %). El PSOE ganó en",
+      "cifra": "5,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(5,9 %). El PSOE ganó en 167 de las 240 secciones;",
+      "cifra": "167",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 167 de las 240 secciones; el PP, en",
+      "cifra": "240",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "240 secciones; el PP, en 71; el BNG, en 1, y en",
+      "cifra": "71",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "el PP, en 71; el BNG, en 1, y en 1 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"BNG\"])"
+    },
+    {
+      "texto": "en 71; el BNG, en 1, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"BNG\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Vigo en 8; el PSOE, en 6; la UCD,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en Vigo en 8; el PSOE, en 6; la UCD, en 2 (1977",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 6; la UCD, en 2 (1977 y 1979), y Podemos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 57,3 % del censo, 15,8 puntos",
+      "cifra": "57,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 57,3 % del censo, 15,8 puntos menos que en",
+      "cifra": "15,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 54,1 % del censo; en el de",
+      "cifra": "54,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 57,9 %. Son datos de barrios,",
+      "cifra": "57,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Vigo tenía 286.774 habitantes en 1996 y",
+      "cifra": "286.774",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "286.774 habitantes en 1996 y 295.729 en el padrón oficial",
+      "cifra": "295.729",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 3,1 % más. Es la 15.ª ciudad",
+      "cifra": "3,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.976 euros, está por encima",
+      "cifra": "23.976",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 14,9 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 14,9 % de sus vecinos nació",
+      "cifra": "14,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 38,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 38,1 % de los mayores de",
+      "cifra": "38,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 295.729 habitantes en el padrón",
+      "cifra": "295.729",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Vigo elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Vigo, de 286.774 a 295.729 habitantesPoblación",
+      "cifra": "286.774",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Vigo, de 286.774 a 295.729 habitantesPoblación",
+      "cifra": "295.729",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "la lista más votada en las seis municipales, pero solo",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Vigo"
+    },
+    {
+      "texto": "Seis veces sin la lista más",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Vigo"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "38,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

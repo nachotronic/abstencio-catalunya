@@ -1,0 +1,500 @@
+{
+ "slug": "hospitalet-municipales-23m",
+ "cod": "08101",
+ "nombre": "L'Hospitalet de Llobregat",
+ "titulo": "El PSC ganó en 194 de las 195 secciones de L'Hospitalet y en las 197 del 29N",
+ "entradilla": "Núria Marín sacó en mayo de 2023 el 38,4 % y 13 de 27 concejales; desde 2024 gobierna David Quirós. Ninguna otra lista ha ganado unas municipales en la ciudad desde 1979.",
+ "tuit": "L'Hospitalet: el PSC gana en 194 de las 195 secciones en las municipales de 2023 y en todas en el 29N.\n\nHa ganado las 12 municipales desde 1979. El mapa:",
+ "lugar": "L'Hospitalet de Llobregat",
+ "antetitulo": "L'Hospitalet, ante el 23-M",
+ "fuentes": [
+  [
+   "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_l'Hospitalet_de_Llobregat",
+   "Viquipèdia, llista d'alcaldes de l'Hospitalet de Llobregat"
+  ],
+  [
+   "https://es.ara.cat/politica/nuria-marin-dejara-alcaldia-hospitalet-llobregat_1_5037530.html",
+   "Ara, Núria Marín dejará la alcaldía de L'Hospitalet (22-5-2024)"
+  ],
+  [
+   "https://www.elindependiente.com/espana/cataluna/2024/06/15/david-quiros-investido-nuevo-alcalde-de-lhospitalet-de-llobregat/",
+   "El Independiente, David Quirós, investido nuevo alcalde de L'Hospitalet (15-6-2024)"
+  ]
+ ],
+ "variables": {
+  "pob26": 298535,
+  "pob22": 265444,
+  "pob96": 255050,
+  "crec96": 17.049598118016075,
+  "crec22": 33091,
+  "puesto": 14,
+  "m23_part": 47.22012209571311,
+  "m23_censo": 177238,
+  "m23_votantes": 83692,
+  "m23_esc": 27,
+  "m23_may": 14,
+  "m23_g1_pct": 38.43325552424378,
+  "m23_g1_votos": 31777,
+  "m23_g1_esc": 13,
+  "m23_g2_pct": 12.771979052019207,
+  "m23_g2_votos": 10560,
+  "m23_g2_esc": 4,
+  "m23_dif_votos": 21217,
+  "m23_n_listas": 17,
+  "m23_PSC-CP_pct": 38.43325552424378,
+  "m23_PSC-CP_votos": 31777,
+  "m23_PSC-CP_esc": 13,
+  "m23_ERC-EUIA-AM_pct": 12.771979052019207,
+  "m23_ERC-EUIA-AM_votos": 10560,
+  "m23_ERC-EUIA-AM_esc": 4,
+  "m23_PP_pct": 12.028156408364678,
+  "m23_PP_votos": 9945,
+  "m23_PP_esc": 4,
+  "m23_VOX_pct": 10.273218756425297,
+  "m23_VOX_votos": 8494,
+  "m23_VOX_esc": 3,
+  "m23_LHECP - C_pct": 9.82813463794584,
+  "m23_LHECP - C_votos": 8126,
+  "m23_LHECP - C_esc": 3,
+  "m23_CM_pct": 3.7191132182726383,
+  "m23_CM_votos": 3075,
+  "m23_CM_esc": 0,
+  "m23_CS_pct": 2.4020028785331577,
+  "m23_CS_votos": 1986,
+  "m23_CS_esc": 0,
+  "m23_CUP-AMUNT_pct": 2.267751962361365,
+  "m23_CUP-AMUNT_votos": 1875,
+  "m23_CUP-AMUNT_esc": 0,
+  "m23_V..L'H_pct": 2.1298726430497936,
+  "m23_V..L'H_votos": 1761,
+  "m23_V..L'H_esc": 0,
+  "m23_VALENTS_pct": 1.514253577000762,
+  "m23_VALENTS_votos": 1252,
+  "m23_VALENTS_esc": 0,
+  "m23_AEL'H_pct": 1.0074866051450757,
+  "m23_AEL'H_votos": 833,
+  "m23_AEL'H_esc": 0,
+  "m23_DECIDEIX L'H_pct": 0.5865918409308064,
+  "m23_DECIDEIX L'H_votos": 485,
+  "m23_DECIDEIX L'H_esc": 0,
+  "m23_UEP_pct": 0.43782731219990084,
+  "m23_UEP_votos": 362,
+  "m23_UEP_esc": 0,
+  "m23_RECORTES CERO_pct": 0.42573263506730685,
+  "m23_RECORTES CERO_votos": 352,
+  "m23_RECORTES CERO_esc": 0,
+  "m23_ARA PL_pct": 0.3047858637413674,
+  "m23_ARA PL_votos": 252,
+  "m23_ARA PL_esc": 0,
+  "m23_PROPONEMOS XM_pct": 0.16932547985631524,
+  "m23_PROPONEMOS XM_votos": 140,
+  "m23_PROPONEMOS XM_esc": 0,
+  "m23_PTDEFRV_pct": 0.14029825473808977,
+  "m23_PTDEFRV_votos": 116,
+  "m23_PTDEFRV_esc": 0,
+  "dif_1_4": 28.160036767818486,
+  "rank_dif_1_4": 14,
+  "rank_g1_pct": 15,
+  "n_esc27": 27,
+  "may27": 14,
+  "gana_mun": {
+   "1979": "PSOE",
+   "1983": "PSOE",
+   "1987": "PSOE",
+   "1991": "PSOE",
+   "1995": "PSOE",
+   "1999": "PSOE",
+   "2003": "PSOE",
+   "2007": "PSOE",
+   "2011": "PSOE",
+   "2015": "PSOE",
+   "2019": "PSOE",
+   "2023": "PSOE"
+  },
+  "mun_cuenta": {
+   "PSOE": 12
+  },
+  "g26_part": 75.20439878326829,
+  "g26_g1": "PSOE",
+  "g26_g1_pct": 40.76613979419353,
+  "g26_g2": "PP",
+  "g26_g2_pct": 17.65887725749533,
+  "g26_g1_votos": 54987,
+  "g26_g2_votos": 23819,
+  "g26_PSOE_pct": 40.76613979419353,
+  "g26_PSOE_votos": 54987,
+  "g26_PP_pct": 17.65887725749533,
+  "g26_PP_votos": 23819,
+  "g26_ERC_pct": 14.6259007739984,
+  "g26_ERC_votos": 19728,
+  "g26_VOX_pct": 11.068028824767948,
+  "g26_VOX_votos": 14929,
+  "g26_FA_pct": 8.806826606565641,
+  "g26_FA_votos": 11879,
+  "g26_JUNTS_pct": 2.790545950594585,
+  "g26_JUNTS_votos": 3764,
+  "g23_part": 62.09688462855186,
+  "gen_gana": {
+   "1977": "PSOE",
+   "1979": "PSOE",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PSOE",
+   "1993": "PSOE",
+   "1996": "PSOE",
+   "2000": "PSOE",
+   "2004": "PSOE",
+   "2008": "PSOE",
+   "2011": "PSOE",
+   "2015": "SUMAR",
+   "2016": "SUMAR",
+   "abr. 2019": "PSOE",
+   "nov. 2019": "PSOE",
+   "2023": "PSOE",
+   "29N": "PSOE"
+  },
+  "gen_n_pp": 0,
+  "gen_n_psoe": 15,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "SUMAR": 2,
+   "PSOE": 15
+  },
+  "part_m_menos": 12,
+  "part_n": 12,
+  "dif_part_23": 14.876762532838754,
+  "dif_part_23_26": 27.98427668755518,
+  "secciones": 195,
+  "secciones_mapa": 195,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "PSOE": 194,
+   "ERC": 1
+  },
+  "barrios_m23": {
+   "PSOE": [
+    [
+     "Santa Eulàlia",
+     27,
+     27
+    ],
+    [
+     "la Florida",
+     21,
+     21
+    ],
+    [
+     "Pubilla Cases",
+     21,
+     21
+    ],
+    [
+     "Bellvitge",
+     21,
+     21
+    ],
+    [
+     "Centre",
+     20,
+     21
+    ],
+    [
+     "la Torrassa",
+     20,
+     20
+    ],
+    [
+     "Collblanc",
+     17,
+     17
+    ],
+    [
+     "Sant Josep",
+     16,
+     16
+    ],
+    [
+     "les Planes",
+     10,
+     10
+    ],
+    [
+     "Can Serra",
+     9,
+     9
+    ],
+    [
+     "el Gornal",
+     6,
+     6
+    ],
+    [
+     "Sanfeliu",
+     4,
+     4
+    ]
+   ]
+  },
+  "empates_m23": 0,
+  "secciones_g26": 197,
+  "sec_gana_g26": {
+   "PSOE": 197
+  },
+  "barrios_g26": {
+   "PSOE": [
+    [
+     "Santa Eulàlia",
+     27,
+     27
+    ],
+    [
+     "Centre",
+     21,
+     21
+    ],
+    [
+     "la Florida",
+     21,
+     21
+    ],
+    [
+     "Pubilla Cases",
+     21,
+     21
+    ],
+    [
+     "Bellvitge",
+     21,
+     21
+    ],
+    [
+     "la Torrassa",
+     20,
+     20
+    ],
+    [
+     "Collblanc",
+     17,
+     17
+    ],
+    [
+     "Sant Josep",
+     16,
+     16
+    ],
+    [
+     "les Planes",
+     10,
+     10
+    ],
+    [
+     "Can Serra",
+     9,
+     9
+    ],
+    [
+     "el Gornal",
+     6,
+     6
+    ],
+    [
+     "Sanfeliu",
+     4,
+     4
+    ]
+   ]
+  },
+  "sec_sin_g26": 0,
+  "renta_anyo": 2024,
+  "part_q1": 37.75304957176226,
+  "part_q5": 54.61436967734197,
+  "renta_q1_max": 16682.0,
+  "renta_q5_min": 24033.0,
+  "renta_min": 13311.0,
+  "renta_max": 33828.0,
+  "renta_min_sec": "les Planes · secc. 04-035",
+  "renta_max_sec": "Centre · secc. 01-041",
+  "part_sec_min": 31.25,
+  "part_sec_max": 64.82758620689656,
+  "part_sec_min_nom": "la Torrassa · secc. 02-011",
+  "part_sec_max_nom": "Bellvitge · secc. 06-018",
+  "ciudad_renta_uc": 20562.309853654453,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 42.70265528074843,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.4046804966752328,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.27208763500405625,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.1893084275089178,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 58.20770061029898,
+    "n_esc": 0,
+    "l1_pct": 41.05477127673319,
+    "l1_esc": 0,
+    "l1_votos": 47665,
+    "l2_pct": 34.972136329575115,
+    "l2_esc": 0,
+    "l2_votos": 40603,
+    "l3_pct": 9.036097880293882,
+    "l3_esc": 0,
+    "l3_votos": 10491
+   },
+   "1983": {
+    "part": 62.986666666666665,
+    "n_esc": 0,
+    "l1_pct": 65.10674972783356,
+    "l1_esc": 0,
+    "l1_votos": 86118,
+    "l2_pct": 12.629279061328173,
+    "l2_esc": 0,
+    "l2_votos": 16705,
+    "l3_pct": 8.481764848191606,
+    "l3_esc": 0,
+    "l3_votos": 11219
+   },
+   "1987": {
+    "part": 64.11309858336078,
+    "n_esc": 0,
+    "l1_pct": 57.79139885205934,
+    "l1_esc": 0,
+    "l1_votos": 75616,
+    "l2_pct": 14.187232026168767,
+    "l2_esc": 0,
+    "l2_votos": 18563,
+    "l3_pct": 10.53629158609937,
+    "l3_esc": 0,
+    "l3_votos": 13786
+   },
+   "1991": {
+    "part": 47.996597035351996,
+    "n_esc": 0,
+    "l1_pct": 55.22926027926753,
+    "l1_esc": 0,
+    "l1_votos": 57154,
+    "l2_pct": 15.537517514615645,
+    "l2_esc": 0,
+    "l2_votos": 16079,
+    "l3_pct": 11.915736580180702,
+    "l3_esc": 0,
+    "l3_votos": 12331
+   },
+   "1995": {
+    "part": 59.07327506388652,
+    "n_esc": 0,
+    "l1_pct": 47.8050045581717,
+    "l1_esc": 0,
+    "l1_votos": 60829,
+    "l2_pct": 17.14972808148125,
+    "l2_esc": 0,
+    "l2_votos": 21822,
+    "l3_pct": 16.630253685831946,
+    "l3_esc": 0,
+    "l3_votos": 21161
+   },
+   "1999": {
+    "part": 47.83544845287324,
+    "n_esc": 27,
+    "l1_pct": 55.73786883442821,
+    "l1_esc": 18,
+    "l1_votos": 55744,
+    "l2_pct": 15.309315975242724,
+    "l2_esc": 4,
+    "l2_votos": 15311,
+    "l3_pct": 11.250762416134226,
+    "l3_esc": 3,
+    "l3_votos": 11252
+   },
+   "2003": {
+    "part": 54.74618525901492,
+    "n_esc": 27,
+    "l1_pct": 53.31496114657443,
+    "l1_esc": 16,
+    "l1_votos": 56878,
+    "l2_pct": 15.693221975385018,
+    "l2_esc": 4,
+    "l2_votos": 16742,
+    "l3_pct": 11.721642623473281,
+    "l3_esc": 3,
+    "l3_votos": 12505
+   },
+   "2007": {
+    "part": 46.52393809606673,
+    "n_esc": 27,
+    "l1_pct": 52.75800280885273,
+    "l1_esc": 17,
+    "l1_votos": 43576,
+    "l2_pct": 14.884498038645939,
+    "l2_esc": 5,
+    "l2_votos": 12294,
+    "l3_pct": 10.271683858782508,
+    "l3_esc": 3,
+    "l3_votos": 8484
+   },
+   "2011": {
+    "part": 49.74455887282268,
+    "n_esc": 27,
+    "l1_pct": 38.850769847445235,
+    "l1_esc": 13,
+    "l1_votos": 32954,
+    "l2_pct": 18.57419065808399,
+    "l2_esc": 6,
+    "l2_votos": 15755,
+    "l3_pct": 12.29751715356865,
+    "l3_esc": 4,
+    "l3_votos": 10431
+   },
+   "2015": {
+    "part": 53.14116107690478,
+    "n_esc": 27,
+    "l1_pct": 33.23641747489486,
+    "l1_esc": 11,
+    "l1_votos": 30979,
+    "l2_pct": 13.242425542871857,
+    "l2_esc": 4,
+    "l2_votos": 12343,
+    "l3_pct": 10.218007038022487,
+    "l3_esc": 3,
+    "l3_votos": 9524
+   },
+   "2019": {
+    "part": 57.142695817146986,
+    "n_esc": 27,
+    "l1_pct": 43.345336229900106,
+    "l1_esc": 14,
+    "l1_votos": 43696,
+    "l2_pct": 16.21085418960609,
+    "l2_esc": 5,
+    "l2_votos": 16342,
+    "l3_pct": 11.803509607277128,
+    "l3_esc": 4,
+    "l3_votos": 11899
+   },
+   "2023": {
+    "part": 47.22012209571311,
+    "n_esc": 27,
+    "l1_pct": 38.43325552424378,
+    "l1_esc": 13,
+    "l1_votos": 31777,
+    "l2_pct": 12.771979052019207,
+    "l2_esc": 4,
+    "l2_votos": 10560,
+    "l3_pct": 12.028156408364678,
+    "l3_esc": 4,
+    "l3_votos": 9945
+   }
+  },
+  "max_g1_pct": 65.10674972783356,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 40.46804966752328,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 27.208763500405624,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 18.93084275089178,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": -1.3660408265533093,
+  "crec96_abs": 43485
+ }
+}
