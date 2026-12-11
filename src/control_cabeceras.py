@@ -62,7 +62,32 @@ def principal():
     etiquetado = ETIQUETA in [e.strip() for e in a.etiquetas.split(",")]
 
     fallos = []
-    cambios = git("diff", "--name-status", "-M", a.base, a.cabeza, "--", "*.html").splitlines()
+    # --raw da también los blobs de antes y después. En el clon parcial del CI (filter: blob:none) leer
+    # miles de páginas una a una con git show baja cada blob en una petición y pasa de los 20 minutos;
+    # un solo «git diff» con contenido los descarga todos de golpe y luego se leen con cat-file --batch.
+    crudo = git("diff", "--raw", "--no-abbrev", "-M", a.base, a.cabeza, "--", "*.html").splitlines()
+    cambios, blobs = [], {}
+    for linea in crudo:
+        meta, _, rutas = linea.partition("\t")
+        _, _, sha_a, sha_d, est = meta.lstrip(":").split(" ")
+        cambios.append("\t".join([est, *rutas.split("\t")]))
+        if est.startswith("M"):
+            blobs[rutas] = (sha_a, sha_d)
+    if blobs:
+        subprocess.run(["git", "diff", "--no-ext-diff", a.base, a.cabeza, "--", "*.html"],
+                       stdout=subprocess.DEVNULL, check=True)
+    lector = subprocess.Popen(["git", "cat-file", "--batch"], stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+
+    def blob(sha):
+        lector.stdin.write(sha.encode() + b"\n")
+        lector.stdin.flush()
+        cab = lector.stdout.readline().split()
+        if len(cab) < 3 or cab[1] == b"missing":
+            return None
+        datos = lector.stdout.read(int(cab[2]))
+        lector.stdout.read(1)
+        return datos.decode("utf-8", "replace")
+
     revisadas = 0
     for linea in cambios:
         partes = linea.split("\t")
@@ -77,7 +102,10 @@ def principal():
                 fallos.append(f"{partes[1]} → {partes[2]}: página publicada renombrada (cambia su URL)")
             continue
         ruta = partes[1]
-        antes, despues = leer(a.base, ruta), leer(a.cabeza, ruta)
+        if ruta in blobs:
+            antes, despues = blob(blobs[ruta][0]), blob(blobs[ruta][1])
+        else:
+            antes, despues = leer(a.base, ruta), leer(a.cabeza, ruta)
         if antes is None or despues is None:
             continue
         revisadas += 1
