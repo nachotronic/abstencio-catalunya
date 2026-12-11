@@ -1,0 +1,797 @@
+{
+ "slug": "valencia-municipales-23m",
+ "cod": "46250",
+ "nombre": "València",
+ "titulo": "Catalá gobierna València con 13 concejales de 33: el PP ganó en 464 de 591 secciones",
+ "entradilla": "El PP sacó en mayo de 2023 el 36,6 %, 4 concejales menos que la mayoría absoluta. Compromís, que tenía la alcaldía, se quedó en el 24,0 %. En 2027 el pleno sigue en 33.",
+ "tuit": "València, mayo de 2023: el PP gana en 464 de las 591 secciones, pero se queda en 13 de 33 concejales.\n\nEl mapa, sección a sección, y 44 años de alcaldes:",
+ "lugar": "València",
+ "antetitulo": "València, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Valencia",
+   "Wikipedia, anexo de alcaldes de Valencia"
+  ],
+  [
+   "https://www.vilaweb.cat/noticies/pp-recupera-batllia-valencia-maria-jose-catala/",
+   "VilaWeb, el PP recupera la alcaldía de València con María José Catalá (17-6-2023)"
+  ]
+ ],
+ "variables": {
+  "pob26": 850520,
+  "pob22": 792492,
+  "pob96": 746683,
+  "crec96": 13.906436868122075,
+  "crec22": 58028,
+  "puesto": 3,
+  "m23_part": 71.49888173825482,
+  "m23_censo": 583942,
+  "m23_votantes": 417512,
+  "m23_esc": 33,
+  "m23_may": 17,
+  "m23_g1_pct": 36.61854565462917,
+  "m23_g1_votos": 151737,
+  "m23_g1_esc": 13,
+  "m23_g2_pct": 23.983763381695674,
+  "m23_g2_votos": 99382,
+  "m23_g2_esc": 9,
+  "m23_dif_votos": 52355,
+  "m23_n_listas": 15,
+  "m23_PP_pct": 36.61854565462917,
+  "m23_PP_votos": 151737,
+  "m23_PP_esc": 13,
+  "m23_ACORD PER GUANYAR_pct": 23.983763381695674,
+  "m23_ACORD PER GUANYAR_votos": 99382,
+  "m23_ACORD PER GUANYAR_esc": 9,
+  "m23_PSOE_pct": 18.981736217698106,
+  "m23_PSOE_votos": 78655,
+  "m23_PSOE_esc": 7,
+  "m23_VOX_pct": 12.72721129806068,
+  "m23_VOX_votos": 52738,
+  "m23_VOX_esc": 4,
+  "m23_PODEM-EUPV:UNIDAS_pct": 2.339443784811715,
+  "m23_PODEM-EUPV:UNIDAS_votos": 9694,
+  "m23_PODEM-EUPV:UNIDAS_esc": 0,
+  "m23_CS_pct": 2.3102429700848512,
+  "m23_CS_votos": 9573,
+  "m23_CS_esc": 0,
+  "m23_PACMA_pct": 0.8854362746517622,
+  "m23_PACMA_votos": 3669,
+  "m23_PACMA_esc": 0,
+  "m23_VLC_pct": 0.42377380711051904,
+  "m23_VLC_votos": 1756,
+  "m23_VLC_esc": 0,
+  "m23_ESCAÑOS EN BLANCO_pct": 0.20923228403463554,
+  "m23_ESCAÑOS EN BLANCO_votos": 867,
+  "m23_ESCAÑOS EN BLANCO_esc": 0,
+  "m23_PUM+J_pct": 0.12983502746324557,
+  "m23_PUM+J_votos": 538,
+  "m23_PUM+J_esc": 0,
+  "m23_DECIDIX_pct": 0.12042319461739692,
+  "m23_DECIDIX_votos": 499,
+  "m23_DECIDIX_esc": 0,
+  "m23_P.C.P.E._pct": 0.11752724604944349,
+  "m23_P.C.P.E._votos": 487,
+  "m23_P.C.P.E._esc": 0,
+  "m23_ERPV-AM_pct": 0.08760244418059135,
+  "m23_ERPV-AM_votos": 363,
+  "m23_ERPV-AM_esc": 0,
+  "m23_ACPS_pct": 0.08012124371337832,
+  "m23_ACPS_votos": 332,
+  "m23_ACPS_esc": 0,
+  "m23_FE DE LAS JONS_pct": 0.04030195090401861,
+  "m23_FE DE LAS JONS_votos": 167,
+  "m23_FE DE LAS JONS_esc": 0,
+  "dif_1_4": 23.891334356568493,
+  "rank_dif_1_4": 8,
+  "rank_g1_pct": 19,
+  "n_esc27": 33,
+  "may27": 17,
+  "gana_mun": {
+   "1979": "UCD",
+   "1983": "PSOE",
+   "1987": "PSOE",
+   "1991": "PSOE",
+   "1995": "PP",
+   "1999": "PP",
+   "2003": "PP",
+   "2007": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2019": "COMP",
+   "2023": "PP"
+  },
+  "mun_cuenta": {
+   "COMP": 1,
+   "UCD": 1,
+   "PSOE": 3,
+   "PP": 7
+  },
+  "g26_part": 82.89220528458782,
+  "g26_g1": "PP",
+  "g26_g1_pct": 36.234848754504284,
+  "g26_g2": "PSOE",
+  "g26_g2_pct": 24.765232903616198,
+  "g26_g1_votos": 173058,
+  "g26_g2_votos": 118279,
+  "g26_PP_pct": 36.234848754504284,
+  "g26_PP_votos": 173058,
+  "g26_PSOE_pct": 24.765232903616198,
+  "g26_PSOE_votos": 118279,
+  "g26_FA_pct": 17.36847284658114,
+  "g26_FA_votos": 82952,
+  "g26_VOX_pct": 17.002267583191827,
+  "g26_VOX_votos": 81203,
+  "g26_SALF_pct": 1.451001987014265,
+  "g26_SALF_votos": 6930,
+  "g26_PACMA_pct": 0.5885666068538382,
+  "g26_PACMA_votos": 2811,
+  "g23_part": 76.09206559612839,
+  "gen_gana": {
+   "1977": "PSOE",
+   "1979": "UCD",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PSOE",
+   "1993": "PP",
+   "1996": "PP",
+   "2000": "PP",
+   "2004": "PP",
+   "2008": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2016": "PP",
+   "abr. 2019": "PSOE",
+   "nov. 2019": "PSOE",
+   "2023": "PP",
+   "29N": "PP"
+  },
+  "gen_n_pp": 10,
+  "gen_n_psoe": 6,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "UCD": 1,
+   "PSOE": 6,
+   "PP": 10
+  },
+  "part_m_menos": 12,
+  "part_n": 12,
+  "dif_part_23": 4.593183857873569,
+  "dif_part_23_26": 11.393323546332994,
+  "secciones": 591,
+  "secciones_mapa": 591,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "PP": 464,
+   "COMP": 73,
+   "PSOE": 53,
+   "EMPATE": 1
+  },
+  "barrios_m23": {
+   "PP": [
+    [
+     "Benicalap",
+     23,
+     27
+    ],
+    [
+     "Nou Moles",
+     18,
+     20
+    ],
+    [
+     "Patraix",
+     15,
+     18
+    ],
+    [
+     "Malilla",
+     15,
+     16
+    ],
+    [
+     "Montolivet",
+     14,
+     14
+    ],
+    [
+     "Gran Via",
+     12,
+     12
+    ],
+    [
+     "la Petxina",
+     12,
+     12
+    ],
+    [
+     "l'Hort de Senabre",
+     9,
+     12
+    ],
+    [
+     "Sant Pau",
+     11,
+     11
+    ],
+    [
+     "la Raïosa",
+     10,
+     11
+    ],
+    [
+     "Mestalla",
+     10,
+     10
+    ],
+    [
+     "Ciutat Jardí",
+     9,
+     10
+    ],
+    [
+     "Campanar",
+     9,
+     9
+    ],
+    [
+     "En Corts",
+     8,
+     9
+    ],
+    [
+     "Marxalenes",
+     7,
+     9
+    ],
+    [
+     "Vara de Quart",
+     8,
+     8
+    ],
+    [
+     "Morvedre",
+     6,
+     8
+    ],
+    [
+     "Sant Antoni",
+     7,
+     7
+    ],
+    [
+     "Penya-roja",
+     7,
+     7
+    ],
+    [
+     "Sant Llorenç",
+     7,
+     7
+    ],
+    [
+     "el Pla del Remei",
+     6,
+     6
+    ],
+    [
+     "Jaume Roig",
+     6,
+     6
+    ],
+    [
+     "Safranar",
+     6,
+     6
+    ],
+    [
+     "Albors",
+     6,
+     6
+    ],
+    [
+     "l'Amistat",
+     5,
+     6
+    ],
+    [
+     "Sant Francesc",
+     5,
+     5
+    ],
+    [
+     "Exposició",
+     5,
+     5
+    ],
+    [
+     "el Castellar - l'Oliveral",
+     5,
+     5
+    ],
+    [
+     "les Tendetes",
+     4,
+     5
+    ],
+    [
+     "Natzaret",
+     4,
+     5
+    ],
+    [
+     "la Xerea",
+     4,
+     4
+    ],
+    [
+     "Soternes",
+     4,
+     4
+    ],
+    [
+     "Ciutat de les Arts i de les Ciències",
+     4,
+     4
+    ],
+    [
+     "Camí Fondo",
+     4,
+     4
+    ],
+    [
+     "la Vega Baixa",
+     4,
+     4
+    ],
+    [
+     "la Seu",
+     3,
+     3
+    ],
+    [
+     "la Roqueta",
+     3,
+     3
+    ],
+    [
+     "la Llum",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Benimàmet",
+     7,
+     9
+    ]
+   ]
+  },
+  "empates_m23": 1,
+  "secciones_g26": 584,
+  "sec_gana_g26": {
+   "PP": 418,
+   "PSOE": 149,
+   "SUMAR": 17
+  },
+  "barrios_g26": {
+   "PP": [
+    [
+     "Patraix",
+     17,
+     18
+    ],
+    [
+     "Malilla",
+     14,
+     16
+    ],
+    [
+     "Montolivet",
+     12,
+     14
+    ],
+    [
+     "la Petxina",
+     12,
+     12
+    ],
+    [
+     "Gran Via",
+     11,
+     11
+    ],
+    [
+     "Sant Pau",
+     10,
+     11
+    ],
+    [
+     "la Raïosa",
+     10,
+     11
+    ],
+    [
+     "Mestalla",
+     10,
+     10
+    ],
+    [
+     "Campanar",
+     9,
+     9
+    ],
+    [
+     "En Corts",
+     8,
+     9
+    ],
+    [
+     "Ciutat Jardí",
+     8,
+     9
+    ],
+    [
+     "Morvedre",
+     7,
+     8
+    ],
+    [
+     "Vara de Quart",
+     6,
+     8
+    ],
+    [
+     "Sant Antoni",
+     7,
+     7
+    ],
+    [
+     "Penya-roja",
+     7,
+     7
+    ],
+    [
+     "Sant Llorenç",
+     7,
+     7
+    ],
+    [
+     "el Pla del Remei",
+     6,
+     6
+    ],
+    [
+     "Jaume Roig",
+     6,
+     6
+    ],
+    [
+     "Safranar",
+     6,
+     6
+    ],
+    [
+     "Albors",
+     6,
+     6
+    ],
+    [
+     "Sant Isidre",
+     5,
+     6
+    ],
+    [
+     "l'Amistat",
+     5,
+     6
+    ],
+    [
+     "Sant Francesc",
+     5,
+     5
+    ],
+    [
+     "les Tendetes",
+     5,
+     5
+    ],
+    [
+     "Trinitat",
+     5,
+     5
+    ],
+    [
+     "Exposició",
+     5,
+     5
+    ],
+    [
+     "el Castellar - l'Oliveral",
+     5,
+     5
+    ],
+    [
+     "el Botànic",
+     4,
+     5
+    ],
+    [
+     "la Xerea",
+     4,
+     4
+    ],
+    [
+     "Ciutat de les Arts i de les Ciències",
+     4,
+     4
+    ],
+    [
+     "Camí Fondo",
+     4,
+     4
+    ],
+    [
+     "la Vega Baixa",
+     4,
+     4
+    ],
+    [
+     "Soternes",
+     3,
+     4
+    ],
+    [
+     "la Seu",
+     3,
+     3
+    ],
+    [
+     "el Pilar",
+     3,
+     3
+    ],
+    [
+     "el Mercat",
+     3,
+     3
+    ],
+    [
+     "la Roqueta",
+     3,
+     3
+    ],
+    [
+     "Camí de Vera",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Torrefiel",
+     14,
+     18
+    ],
+    [
+     "el Cabanyal - el Canyamelar",
+     10,
+     13
+    ],
+    [
+     "Sant Marcel·lí",
+     8,
+     9
+    ],
+    [
+     "la Malva-rosa",
+     7,
+     9
+    ],
+    [
+     "el Calvari",
+     3,
+     4
+    ],
+    [
+     "Ciutat Fallera",
+     3,
+     3
+    ]
+   ]
+  },
+  "sec_sin_g26": 8,
+  "renta_anyo": 2024,
+  "part_q1": 60.62594024336831,
+  "part_q5": 79.36165086855026,
+  "renta_q1_max": 19183.0,
+  "renta_q5_min": 30037.0,
+  "renta_min": 12879.0,
+  "renta_max": 63712.0,
+  "renta_min_sec": "els Orriols · secc. 15-007",
+  "renta_max_sec": "Exposició · secc. 06-006",
+  "part_sec_min": 45.223700120918984,
+  "part_sec_max": 90.5940594059406,
+  "part_sec_min_nom": "Na Rovella · secc. 10-033",
+  "part_sec_max_nom": "Sección 03-034",
+  "ciudad_renta_uc": 24864.948742526874,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 44.37970765465759,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.2635816393700487,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.43599171822930094,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.21569209067628528,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 62.0827702641504,
+    "n_esc": 0,
+    "l1_pct": 36.87755102040816,
+    "l1_esc": 0,
+    "l1_votos": 124683,
+    "l2_pct": 36.22656018929311,
+    "l2_esc": 0,
+    "l2_votos": 122482,
+    "l3_pct": 16.008281573498966,
+    "l3_esc": 0,
+    "l3_votos": 54124
+   },
+   "1983": {
+    "part": 68.73633755042337,
+    "n_esc": 0,
+    "l1_pct": 49.044081671305086,
+    "l1_esc": 0,
+    "l1_votos": 186445,
+    "l2_pct": 37.27108202379011,
+    "l2_esc": 0,
+    "l2_votos": 141689,
+    "l3_pct": 7.592369488475844,
+    "l3_esc": 0,
+    "l3_votos": 28863
+   },
+   "1987": {
+    "part": 71.52888877589749,
+    "n_esc": 0,
+    "l1_pct": 36.784868759650024,
+    "l1_esc": 0,
+    "l1_votos": 142946,
+    "l2_pct": 19.91533710756562,
+    "l2_esc": 0,
+    "l2_votos": 77391,
+    "l3_pct": 19.010036026762737,
+    "l3_esc": 0,
+    "l3_votos": 73873
+   },
+   "1991": {
+    "part": 63.412271150217435,
+    "n_esc": 0,
+    "l1_pct": 37.292256934588046,
+    "l1_esc": 0,
+    "l1_votos": 139256,
+    "l2_pct": 25.484042011900872,
+    "l2_esc": 0,
+    "l2_votos": 95162,
+    "l3_pct": 21.543953424848294,
+    "l3_esc": 0,
+    "l3_votos": 80449
+   },
+   "1995": {
+    "part": 73.04869190677049,
+    "n_esc": 0,
+    "l1_pct": 48.99338267667552,
+    "l1_esc": 0,
+    "l1_votos": 223669,
+    "l2_pct": 24.066160090596654,
+    "l2_esc": 0,
+    "l2_votos": 109869,
+    "l3_pct": 14.792488538515626,
+    "l3_esc": 0,
+    "l3_votos": 67532
+   },
+   "1999": {
+    "part": 63.66566435177151,
+    "n_esc": 33,
+    "l1_pct": 53.24100219176583,
+    "l1_esc": 20,
+    "l1_votos": 214007,
+    "l2_pct": 28.956187073806035,
+    "l2_esc": 11,
+    "l2_votos": 116392,
+    "l3_pct": 6.369306322286602,
+    "l3_esc": 2,
+    "l3_votos": 25602
+   },
+   "2003": {
+    "part": 68.2968332540712,
+    "n_esc": 33,
+    "l1_pct": 51.13524414951951,
+    "l1_esc": 19,
+    "l1_votos": 220082,
+    "l2_pct": 30.860006691574192,
+    "l2_esc": 12,
+    "l2_votos": 132819,
+    "l3_pct": 7.291492406922062,
+    "l3_esc": 2,
+    "l3_votos": 31382
+   },
+   "2007": {
+    "part": 67.98381966758551,
+    "n_esc": 33,
+    "l1_pct": 56.66703616060455,
+    "l1_esc": 21,
+    "l1_votos": 235158,
+    "l2_pct": 33.78146522017823,
+    "l2_esc": 12,
+    "l2_votos": 140187,
+    "l3_pct": 4.773219079381756,
+    "l3_esc": 0,
+    "l3_votos": 19808
+   },
+   "2011": {
+    "part": 68.73568362454328,
+    "n_esc": 33,
+    "l1_pct": 52.542189419417205,
+    "l1_esc": 20,
+    "l1_votos": 208727,
+    "l2_pct": 21.759268582475784,
+    "l2_esc": 8,
+    "l2_votos": 86440,
+    "l3_pct": 9.032210967235233,
+    "l3_esc": 3,
+    "l3_votos": 35881
+   },
+   "2015": {
+    "part": 71.53922613191908,
+    "n_esc": 33,
+    "l1_pct": 25.735341759636775,
+    "l1_esc": 10,
+    "l1_votos": 107242,
+    "l2_pct": 23.283042684258394,
+    "l2_esc": 9,
+    "l2_votos": 97023,
+    "l3_pct": 15.389322576077905,
+    "l3_esc": 6,
+    "l3_votos": 64129
+   },
+   "2019": {
+    "part": 65.79655438920486,
+    "n_esc": 33,
+    "l1_pct": 27.43939382220469,
+    "l1_esc": 10,
+    "l1_votos": 106430,
+    "l2_pct": 21.783160983105294,
+    "l2_esc": 8,
+    "l2_votos": 84491,
+    "l3_pct": 19.29703794798813,
+    "l3_esc": 7,
+    "l3_votos": 74848
+   },
+   "2023": {
+    "part": 71.49888173825482,
+    "n_esc": 33,
+    "l1_pct": 36.61854565462917,
+    "l1_esc": 13,
+    "l1_votos": 151737,
+    "l2_pct": 23.983763381695674,
+    "l2_esc": 9,
+    "l2_votos": 99382,
+    "l3_pct": 18.981736217698106,
+    "l3_esc": 7,
+    "l3_votos": 78655
+   }
+  },
+  "max_g1_pct": 56.66703616060455,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 26.358163937004868,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 43.599171822930096,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 21.569209067628528,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": 0.3110115473558466,
+  "crec96_abs": 103837
+ }
+}

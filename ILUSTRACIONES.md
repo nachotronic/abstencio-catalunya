@@ -20,7 +20,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (227)
+## Pendientes (236)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
@@ -36,8 +36,17 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 | 2026-12-11 | [`mas-concejales-madrid-ayuntamientos-23m`](https://mapaelectoral.es/actualidad/mas-concejales-madrid-ayuntamientos-23m/) | 435 ayuntamientos elegirán otro número de concejales el 23-M | primer gráfico de la pieza |
 | 2026-12-11 | [`mayorias-absolutas-ayuntamientos-23m`](https://mapaelectoral.es/actualidad/mayorias-absolutas-ayuntamientos-23m/) | Tres de cada cuatro ayuntamientos tienen una lista con mayoría absoluta | primer gráfico de la pieza |
 | 2026-12-11 | [`badalona-municipales-23m`](https://mapaelectoral.es/actualidad/badalona-municipales-23m/) | Albiol ganó en 145 de las 149 secciones de Badalona; el PP del 29N, en 8 | primer gráfico de la pieza |
+| 2026-12-11 | [`barcelona-municipales-23m`](https://mapaelectoral.es/actualidad/barcelona-municipales-23m/) | Trias ganó Barcelona por 17.556 votos y gobierna Collboni | primer gráfico de la pieza |
+| 2026-12-11 | [`las-palmas-de-gran-canaria-municipales-23m`](https://mapaelectoral.es/actualidad/las-palmas-de-gran-canaria-municipales-23m/) | El PSOE ganó en 209 de las 277 secciones de Las Palmas de Gran Canaria | primer gráfico de la pieza |
+| 2026-12-11 | [`madrid-municipales-23m`](https://mapaelectoral.es/actualidad/madrid-municipales-23m/) | Almeida ganó en 2.137 de las 2.450 secciones de Madrid | primer gráfico de la pieza |
+| 2026-12-11 | [`malaga-municipales-23m`](https://mapaelectoral.es/actualidad/malaga-municipales-23m/) | De la Torre ganó en 353 de las 435 secciones de Málaga | primer gráfico de la pieza |
+| 2026-12-11 | [`murcia-municipales-23m`](https://mapaelectoral.es/actualidad/murcia-municipales-23m/) | El PP ganó en 360 de las 387 secciones de Murcia | primer gráfico de la pieza |
+| 2026-12-11 | [`palma-municipales-23m`](https://mapaelectoral.es/actualidad/palma-municipales-23m/) | El PP gobierna Palma con 11 de 29 concejales y Vox fue tercero con el 20,5 % | primer gráfico de la pieza |
+| 2026-12-11 | [`sevilla-municipales-23m`](https://mapaelectoral.es/actualidad/sevilla-municipales-23m/) | El PSOE ganó en más secciones de Sevilla que el PP, pero el PP sacó 22.574 votos más | primer gráfico de la pieza |
+| 2026-12-11 | [`valencia-municipales-23m`](https://mapaelectoral.es/actualidad/valencia-municipales-23m/) | Catalá gobierna València con 13 concejales de 33: el PP ganó en 464 de 591 secciones | primer gráfico de la pieza |
 | 2026-12-11 | [`valladolid-municipales-23m`](https://mapaelectoral.es/actualidad/valladolid-municipales-23m/) | El PSOE ganó Valladolid por 759 votos y gobierna el PP | primer gráfico de la pieza |
 | 2026-12-11 | [`vitoria-gasteiz-municipales-23m`](https://mapaelectoral.es/actualidad/vitoria-gasteiz-municipales-23m/) | EH Bildu ganó Vitoria por 936 votos y gobierna el PSE | primer gráfico de la pieza |
+| 2026-12-11 | [`zaragoza-municipales-23m`](https://mapaelectoral.es/actualidad/zaragoza-municipales-23m/) | En Zaragoza, la lista más votada se quedó sin alcaldía en 2011, 2015 y 2019 | primer gráfico de la pieza |
 | 2026-12-10 | [`sucesion-psoe-calendario-23m`](https://mapaelectoral.es/actualidad/sucesion-psoe-calendario-23m/) | El PSOE tiene 110 días para elegir líder antes de que se convoquen las elecciones de mayo | primer gráfico de la pieza |
 | 2026-12-09 | [`sajonia-anhalt-afd-mapa-municipios`](https://mapaelectoral.es/actualidad/sajonia-anhalt-afd-mapa-municipios/) | La AfD ganó en los 218 municipios de Sajonia-Anhalt | gráfico |
 | 2026-12-04 | [`bipartidismo-pp-psoe-provincias-29n`](https://mapaelectoral.es/actualidad/bipartidismo-pp-psoe-provincias-29n/) | PP y PSOE pierden peso en 34 de las 52 provincias: el bipartidismo cae más en Cádiz y crece en Melilla | primer gráfico de la pieza |

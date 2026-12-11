@@ -1,0 +1,715 @@
+{
+ "slug": "malaga-municipales-23m",
+ "cod": "29067",
+ "nombre": "Málaga",
+ "titulo": "De la Torre ganó en 353 de las 435 secciones de Málaga",
+ "entradilla": "El PP sacó en mayo de 2023 el 49,2 % y 17 de los 31 concejales, y Francisco de la Torre, alcalde desde 2000, recuperó la mayoría absoluta. El PSOE solo fue el más votado en 80 secciones.",
+ "tuit": "Málaga, mayo de 2023: De la Torre gana en 353 de las 435 secciones y recupera la mayoría absoluta.\n\nAlcalde desde 2000. El mapa, sección a sección:",
+ "lugar": "Málaga",
+ "antetitulo": "Málaga, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Málaga",
+   "Wikipedia, anexo de alcaldes de Málaga"
+  ],
+  [
+   "https://vivirediciones.es/?p=346857",
+   "Vivir Ediciones (EFE), De la Torre, reelegido alcalde por séptima vez (17-6-2023)"
+  ]
+ ],
+ "variables": {
+  "pob26": 603715,
+  "pob22": 579076,
+  "pob96": 549135,
+  "crec96": 9.939268121682288,
+  "crec22": 24639,
+  "puesto": 6,
+  "m23_part": 54.95261586394911,
+  "m23_censo": 439071,
+  "m23_votantes": 241281,
+  "m23_esc": 31,
+  "m23_may": 16,
+  "m23_g1_pct": 49.1795598944282,
+  "m23_g1_votos": 117578,
+  "m23_g1_esc": 17,
+  "m23_g2_pct": 29.20875526499609,
+  "m23_g2_votos": 69832,
+  "m23_g2_esc": 10,
+  "m23_dif_votos": 47746,
+  "m23_n_listas": 12,
+  "m23_PP_pct": 49.1795598944282,
+  "m23_PP_votos": 117578,
+  "m23_PP_esc": 17,
+  "m23_PSOE-A_pct": 29.20875526499609,
+  "m23_PSOE-A_votos": 69832,
+  "m23_PSOE-A_esc": 10,
+  "m23_VOX_pct": 7.72798949301277,
+  "m23_VOX_votos": 18476,
+  "m23_VOX_esc": 2,
+  "m23_CON ANDALUCÍA_pct": 7.384588357823146,
+  "m23_CON ANDALUCÍA_votos": 17655,
+  "m23_CON ANDALUCÍA_esc": 2,
+  "m23_CS_pct": 1.9708966492247333,
+  "m23_CS_votos": 4712,
+  "m23_CS_esc": 0,
+  "m23_PACMA_pct": 1.463114702671502,
+  "m23_PACMA_votos": 3498,
+  "m23_PACMA_esc": 0,
+  "m23_ADELANTE ANDALUCÍA_pct": 1.1075836857273118,
+  "m23_ADELANTE ANDALUCÍA_votos": 2648,
+  "m23_ADELANTE ANDALUCÍA_esc": 0,
+  "m23_ESCAÑOS EN BLANCO_pct": 0.32248754595761236,
+  "m23_ESCAÑOS EN BLANCO_votos": 771,
+  "m23_ESCAÑOS EN BLANCO_esc": 0,
+  "m23_PCPA_pct": 0.19407810807306372,
+  "m23_PCPA_votos": 464,
+  "m23_PCPA_esc": 0,
+  "m23_PUM+J_pct": 0.17818378025673523,
+  "m23_PUM+J_votos": 426,
+  "m23_PUM+J_esc": 0,
+  "m23_ALTER_pct": 0.10038522831365365,
+  "m23_ALTER_votos": 240,
+  "m23_ALTER_esc": 0,
+  "m23_FE DE LAS JONS_pct": 0.06064940877283241,
+  "m23_FE DE LAS JONS_votos": 145,
+  "m23_FE DE LAS JONS_esc": 0,
+  "dif_1_4": 41.794971536605054,
+  "rank_dif_1_4": 27,
+  "rank_g1_pct": 3,
+  "n_esc27": 31,
+  "may27": 16,
+  "gana_mun": {
+   "1979": "PSOE",
+   "1983": "PSOE",
+   "1987": "PSOE",
+   "1991": "PSOE",
+   "1995": "PP",
+   "1999": "PP",
+   "2003": "PP",
+   "2007": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2019": "PP",
+   "2023": "PP"
+  },
+  "mun_cuenta": {
+   "PP": 8,
+   "PSOE": 4
+  },
+  "g26_part": 77.73188605977303,
+  "g26_g1": "PP",
+  "g26_g1_pct": 35.84487583020082,
+  "g26_g2": "PSOE",
+  "g26_g2_pct": 23.219999941765835,
+  "g26_g1_votos": 123106,
+  "g26_g2_votos": 79747,
+  "g26_PP_pct": 35.84487583020082,
+  "g26_PP_votos": 123106,
+  "g26_PSOE_pct": 23.219999941765835,
+  "g26_PSOE_votos": 79747,
+  "g26_VOX_pct": 19.95451911682065,
+  "g26_VOX_votos": 68532,
+  "g26_AA_pct": 13.332712168902374,
+  "g26_AA_votos": 45790,
+  "g26_FA_pct": 2.8240658511942374,
+  "g26_FA_votos": 9699,
+  "g26_SALF_pct": 2.3392664242184247,
+  "g26_SALF_votos": 8034,
+  "g23_part": 67.4252959021171,
+  "gen_gana": {
+   "1977": "PSOE",
+   "1979": "PSOE",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PSOE",
+   "1993": "PSOE",
+   "1996": "PP",
+   "2000": "PP",
+   "2004": "PSOE",
+   "2008": "PSOE",
+   "2011": "PP",
+   "2015": "PP",
+   "2016": "PP",
+   "abr. 2019": "PSOE",
+   "nov. 2019": "PSOE",
+   "2023": "PP",
+   "29N": "PP"
+  },
+  "gen_n_pp": 7,
+  "gen_n_psoe": 10,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "PP": 7,
+   "PSOE": 10
+  },
+  "part_m_menos": 12,
+  "part_n": 12,
+  "dif_part_23": 12.472680038167987,
+  "dif_part_23_26": 22.77927019582392,
+  "secciones": 435,
+  "secciones_mapa": 435,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "PP": 353,
+   "PSOE": 80,
+   "EMPATE": 2
+  },
+  "barrios_m23": {
+   "PP": [
+    [
+     "La Trinidad (Centro)",
+     8,
+     8
+    ],
+    [
+     "Huelin",
+     6,
+     8
+    ],
+    [
+     "Ciudad Jardín",
+     7,
+     7
+    ],
+    [
+     "La Trinidad (Bailén-Miraflores)",
+     7,
+     7
+    ],
+    [
+     "Camino de Antequera",
+     6,
+     6
+    ],
+    [
+     "Polígono Alameda",
+     6,
+     6
+    ],
+    [
+     "Suárez",
+     5,
+     6
+    ],
+    [
+     "Parque Victoria Eugenia",
+     5,
+     6
+    ],
+    [
+     "El Palo",
+     5,
+     5
+    ],
+    [
+     "Cristo de la Epidemia",
+     5,
+     5
+    ],
+    [
+     "Cruz del Humilladero",
+     4,
+     5
+    ],
+    [
+     "Carranque",
+     4,
+     5
+    ],
+    [
+     "La Malagueta",
+     4,
+     4
+    ],
+    [
+     "Gamarra",
+     4,
+     4
+    ],
+    [
+     "Mármoles (Centro)",
+     4,
+     4
+    ],
+    [
+     "Parque del Sur",
+     3,
+     4
+    ],
+    [
+     "Jardín de la Abadía",
+     3,
+     4
+    ],
+    [
+     "Girón",
+     3,
+     4
+    ],
+    [
+     "Parque Mediterráneo",
+     3,
+     4
+    ],
+    [
+     "Centro Histórico",
+     3,
+     3
+    ],
+    [
+     "Cerrado de Calderón",
+     3,
+     3
+    ],
+    [
+     "Olletas",
+     3,
+     3
+    ],
+    [
+     "El Molinillo",
+     3,
+     3
+    ],
+    [
+     "El Ejido",
+     3,
+     3
+    ],
+    [
+     "Martiricos",
+     3,
+     3
+    ],
+    [
+     "La Roca",
+     3,
+     3
+    ],
+    [
+     "Victoria Eugenia",
+     3,
+     3
+    ],
+    [
+     "Las Virreinas",
+     3,
+     3
+    ],
+    [
+     "Hacienda Bizcochero",
+     3,
+     3
+    ],
+    [
+     "Perchel Sur",
+     3,
+     3
+    ],
+    [
+     "Los Tilos",
+     3,
+     3
+    ],
+    [
+     "Mármoles (Cruz de Humilladero)",
+     3,
+     3
+    ],
+    [
+     "Parque Ayala",
+     3,
+     3
+    ],
+    [
+     "Mainake",
+     3,
+     3
+    ],
+    [
+     "La Paz",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "La Luz",
+     6,
+     8
+    ],
+    [
+     "La Palma",
+     5,
+     6
+    ],
+    [
+     "Santa Marta",
+     4,
+     5
+    ],
+    [
+     "Nuevo San Andrés 1",
+     4,
+     5
+    ]
+   ]
+  },
+  "empates_m23": 2,
+  "secciones_g26": 441,
+  "sec_gana_g26": {
+   "PP": 322,
+   "PSOE": 107,
+   "VOX": 10,
+   "EMPATE": 2
+  },
+  "barrios_g26": {
+   "PP": [
+    [
+     "Ciudad Jardín",
+     7,
+     7
+    ],
+    [
+     "La Trinidad (Bailén-Miraflores)",
+     6,
+     7
+    ],
+    [
+     "Parque Victoria Eugenia",
+     6,
+     6
+    ],
+    [
+     "Polígono Alameda",
+     6,
+     6
+    ],
+    [
+     "Camino de Antequera",
+     5,
+     6
+    ],
+    [
+     "El Palo",
+     5,
+     5
+    ],
+    [
+     "Cristo de la Epidemia",
+     5,
+     5
+    ],
+    [
+     "La Malagueta",
+     4,
+     4
+    ],
+    [
+     "Gamarra",
+     4,
+     4
+    ],
+    [
+     "Mármoles (Centro)",
+     4,
+     4
+    ],
+    [
+     "Parque Mediterráneo",
+     3,
+     4
+    ],
+    [
+     "Centro Histórico",
+     3,
+     3
+    ],
+    [
+     "Cerrado de Calderón",
+     3,
+     3
+    ],
+    [
+     "La Roca",
+     3,
+     3
+    ],
+    [
+     "Victoria Eugenia",
+     3,
+     3
+    ],
+    [
+     "Las Virreinas",
+     3,
+     3
+    ],
+    [
+     "Hacienda Bizcochero",
+     3,
+     3
+    ],
+    [
+     "Perchel Sur",
+     3,
+     3
+    ],
+    [
+     "Mármoles (Cruz de Humilladero)",
+     3,
+     3
+    ],
+    [
+     "Parque Ayala",
+     3,
+     3
+    ],
+    [
+     "Mainake",
+     3,
+     3
+    ],
+    [
+     "El Torcal",
+     3,
+     3
+    ],
+    [
+     "La Paz",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "La Luz",
+     8,
+     8
+    ],
+    [
+     "Vistafranca",
+     6,
+     7
+    ],
+    [
+     "La Palma",
+     5,
+     6
+    ],
+    [
+     "La Unión",
+     5,
+     5
+    ],
+    [
+     "Nuevo San Andrés 1",
+     5,
+     5
+    ],
+    [
+     "Parque del Sur",
+     3,
+     4
+    ],
+    [
+     "Las Delicias",
+     3,
+     3
+    ]
+   ]
+  },
+  "sec_sin_g26": 4,
+  "renta_anyo": 2024,
+  "part_q1": 41.366125314752395,
+  "part_q5": 65.05165397057289,
+  "renta_q1_max": 16868.0,
+  "renta_q5_min": 25888.0,
+  "renta_min": 9414.0,
+  "renta_max": 56536.0,
+  "renta_min_sec": "Sección 07-025",
+  "renta_max_sec": "Sección 02-017",
+  "part_sec_min": 17.67241379310345,
+  "part_sec_max": 75.83444592790387,
+  "part_sec_min_nom": "Sección 08-050",
+  "part_sec_max_nom": "Sección 02-008",
+  "ciudad_renta_uc": 21961.204655947087,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 43.22930288115206,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.1679052545609933,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.3334574883225423,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.1961427559078862,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 50.654082456227044,
+    "n_esc": 0,
+    "l1_pct": 34.17445256918299,
+    "l1_esc": 0,
+    "l1_votos": 51830,
+    "l2_pct": 21.256338065315866,
+    "l2_esc": 0,
+    "l2_votos": 32238,
+    "l3_pct": 20.608190527683085,
+    "l3_esc": 0,
+    "l3_votos": 31255
+   },
+   "1983": {
+    "part": 56.17841373622611,
+    "n_esc": 0,
+    "l1_pct": 63.29847843253642,
+    "l1_esc": 0,
+    "l1_votos": 119436,
+    "l2_pct": 25.6101374233519,
+    "l2_esc": 0,
+    "l2_votos": 48323,
+    "l3_pct": 7.183324765352144,
+    "l3_esc": 0,
+    "l3_votos": 13554
+   },
+   "1987": {
+    "part": 55.82168528670748,
+    "n_esc": 0,
+    "l1_pct": 49.54906674424658,
+    "l1_esc": 0,
+    "l1_votos": 97080,
+    "l2_pct": 22.649252017332987,
+    "l2_esc": 0,
+    "l2_votos": 44376,
+    "l3_pct": 11.862071077493148,
+    "l3_esc": 0,
+    "l3_votos": 23241
+   },
+   "1991": {
+    "part": 47.624127282133884,
+    "n_esc": 0,
+    "l1_pct": 49.400537604174865,
+    "l1_esc": 0,
+    "l1_votos": 87847,
+    "l2_pct": 25.966394115596145,
+    "l2_esc": 0,
+    "l2_votos": 46175,
+    "l3_pct": 12.77597201759023,
+    "l3_esc": 0,
+    "l3_votos": 22719
+   },
+   "1995": {
+    "part": 64.60534724033862,
+    "n_esc": 0,
+    "l1_pct": 45.65018791128804,
+    "l1_esc": 0,
+    "l1_votos": 122925,
+    "l2_pct": 28.439222210668607,
+    "l2_esc": 0,
+    "l2_votos": 76580,
+    "l3_pct": 21.002243051738738,
+    "l3_esc": 0,
+    "l3_votos": 56554
+   },
+   "1999": {
+    "part": 53.595221475895684,
+    "n_esc": 31,
+    "l1_pct": 55.72196323863978,
+    "l1_esc": 19,
+    "l1_votos": 129811,
+    "l2_pct": 27.54097234742147,
+    "l2_esc": 9,
+    "l2_votos": 64160,
+    "l3_pct": 9.234553274783012,
+    "l3_esc": 3,
+    "l3_votos": 21513
+   },
+   "2003": {
+    "part": 56.19668577021767,
+    "n_esc": 31,
+    "l1_pct": 49.133540537560194,
+    "l1_esc": 17,
+    "l1_votos": 120302,
+    "l2_pct": 34.18706375818368,
+    "l2_esc": 12,
+    "l2_votos": 83706,
+    "l3_pct": 8.349704100928335,
+    "l3_esc": 2,
+    "l3_votos": 20444
+   },
+   "2007": {
+    "part": 50.00796885316819,
+    "n_esc": 31,
+    "l1_pct": 51.03102198113294,
+    "l1_esc": 17,
+    "l1_votos": 111761,
+    "l2_pct": 36.28485064336137,
+    "l2_esc": 12,
+    "l2_votos": 79466,
+    "l3_pct": 7.213957608467348,
+    "l3_esc": 2,
+    "l3_votos": 15799
+   },
+   "2011": {
+    "part": 55.37291839812848,
+    "n_esc": 31,
+    "l1_pct": 53.46364705475425,
+    "l1_esc": 19,
+    "l1_votos": 123655,
+    "l2_pct": 24.750527480889627,
+    "l2_esc": 9,
+    "l2_votos": 57245,
+    "l3_pct": 10.962090553768462,
+    "l3_esc": 3,
+    "l3_votos": 25354
+   },
+   "2015": {
+    "part": 54.137948794785835,
+    "n_esc": 31,
+    "l1_pct": 36.599908669841476,
+    "l1_esc": 13,
+    "l1_votos": 84156,
+    "l2_pct": 26.20131776371583,
+    "l2_esc": 9,
+    "l2_votos": 60246,
+    "l3_pct": 13.308543718877074,
+    "l3_esc": 4,
+    "l3_votos": 30601
+   },
+   "2019": {
+    "part": 55.22427938988267,
+    "n_esc": 31,
+    "l1_pct": 39.745774092290134,
+    "l1_esc": 14,
+    "l1_votos": 94711,
+    "l2_pct": 32.52689977003005,
+    "l2_esc": 12,
+    "l2_votos": 77509,
+    "l3_pct": 10.575680257834925,
+    "l3_esc": 3,
+    "l3_votos": 25201
+   },
+   "2023": {
+    "part": 54.95261586394911,
+    "n_esc": 31,
+    "l1_pct": 49.1795598944282,
+    "l1_esc": 17,
+    "l1_votos": 117578,
+    "l2_pct": 29.20875526499609,
+    "l2_esc": 10,
+    "l2_votos": 69832,
+    "l3_pct": 7.72798949301277,
+    "l3_esc": 2,
+    "l3_votos": 18476
+   }
+  },
+  "max_g1_pct": 63.29847843253642,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 16.79052545609933,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 33.34574883225423,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 19.614275590788623,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": -0.8393932261496815,
+  "crec96_abs": 54580
+ }
+}

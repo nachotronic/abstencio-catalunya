@@ -1,0 +1,362 @@
+{
+  "pieza": "las-palmas-de-gran-canaria-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 209 de las 277 secciones",
+      "cifra": "209",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 209 de las 277 secciones de Las Palmas",
+      "cifra": "277",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Darias sacó en mayo de 2023 el 33,1 % y 12 de 29 concejales,",
+      "cifra": "33,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 33,1 % y 12 de 29 concejales, y",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['m23_PSOE_esc']"
+    },
+    {
+      "texto": "de 2023 el 33,1 % y 12 de 29 concejales, y es alcaldesa",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "PP fue el más votado por 529 votos, pero el PSOE",
+      "cifra": "529",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['g26_PP_votos'] - json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['g26_PSOE_votos']"
+    },
+    {
+      "texto": "votos, pero el PSOE ganó en 175 de las 283 secciones.",
+      "cifra": "175",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "el PSOE ganó en 175 de las 283 secciones.",
+      "cifra": "283",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "PSOE de Carolina Darias: 50.494 votos, el 33,1 % de",
+      "cifra": "50.494",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Darias: 50.494 votos, el 33,1 % de los válidos, y",
+      "cifra": "33,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "33,1 % de los válidos, y 12 de los 29 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 29 concejales. Entraron",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (27,2 %, 9), Vox (11,3 %,",
+      "cifra": "27,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (27,2 %, 9), Vox (11,3 %, 4), Nueva",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "pleno el PP (27,2 %, 9), Vox (11,3 %, 4), Nueva Canarias",
+      "cifra": "11,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(27,2 %, 9), Vox (11,3 %, 4), Nueva Canarias (6,1",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(11,3 %, 4), Nueva Canarias (6,1 %, 2), Unidas Sí Podemos",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_NC-FAC_pct\"])"
+    },
+    {
+      "texto": "4), Nueva Canarias (6,1 %, 2), Unidas Sí Podemos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_NC-FAC_esc\"])"
+    },
+    {
+      "texto": "%, 2), Unidas Sí Podemos (5,4 %, 1) y Coalición Canaria",
+      "cifra": "5,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_USP_pct\"])"
+    },
+    {
+      "texto": "Unidas Sí Podemos (5,4 %, 1) y Coalición Canaria",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_USP_esc\"])"
+    },
+    {
+      "texto": "%, 1) y Coalición Canaria (5,2 %, 1). La mayoría absoluta",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_CCA_pct\"])"
+    },
+    {
+      "texto": "Coalición Canaria (5,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_USP_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 15.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Darias es alcaldesa con los 12 concejales del PSOE,",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['m23_PSOE_esc']"
+    },
+    {
+      "texto": "el de Unidas Sí Podemos: 15, la mayoría absoluta",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['m23_may']"
+    },
+    {
+      "texto": "es el del PP en 1999: el 57,8 %.",
+      "cifra": "57,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"hist\"][\"1999\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 209 de las 277 secciones",
+      "cifra": "209",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votada en 209 de las 277 secciones censales;",
+      "cifra": "277",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 67, y en 1 hubo empate.",
+      "cifra": "67",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "censales; el PP, en 67, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "Palmas de Gran Canaria, con el 30,5 %, por delante del PSOE",
+      "cifra": "30,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (30,3 %), Vox (17,4 %) y Frente",
+      "cifra": "30,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (30,3 %), Vox (17,4 %) y Frente Amplio (8,3",
+      "cifra": "17,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(17,4 %) y Frente Amplio (8,3 %). El PSOE ganó en",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(8,3 %). El PSOE ganó en 175 de las 283 secciones;",
+      "cifra": "175",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "El PSOE ganó en 175 de las 283 secciones; el PP, en",
+      "cifra": "283",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "283 secciones; el PP, en 107, y en 1 hubo empate.",
+      "cifra": "107",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones; el PP, en 107, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "Palmas de Gran Canaria en 8; el PSOE, en 6; la UCD,",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['gen_cuenta']['PP']"
+    },
+    {
+      "texto": "Canaria en 8; el PSOE, en 6; la UCD, en 2 (1977",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 6; la UCD, en 2 (1977 y 1979) y Podemos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 50,2 % del censo, 13,5 puntos",
+      "cifra": "50,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 50,2 % del censo, 13,5 puntos menos que en",
+      "cifra": "13,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 41,6 % del censo; en el de",
+      "cifra": "41,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 57,4 %. Son datos de barrios,",
+      "cifra": "57,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Palmas de Gran Canaria tenía 355.563 habitantes en 1996 y",
+      "cifra": "355.563",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "355.563 habitantes en 1996 y 384.340 en el padrón oficial",
+      "cifra": "384.340",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 8,1 % más. Es la 9.ª ciudad",
+      "cifra": "8,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.858 euros, está por encima",
+      "cifra": "23.858",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 16,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 16,4 % de sus vecinos nació",
+      "cifra": "16,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l3_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 33,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 33,8 % de los mayores de",
+      "cifra": "33,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 384.340 habitantes en el padrón",
+      "cifra": "384.340",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "Palmas de Gran Canaria elegirá 29 concejales en mayo de",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 15. Es la escala del artículo",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (29 en total)",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Palmas de Gran Canaria, de 355.563 a 384.340 habitantesPoblación",
+      "cifra": "355.563",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Gran Canaria, de 355.563 a 384.340 habitantesPoblación",
+      "cifra": "384.340",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "concejales del PSOE, los 2 de Nueva Canarias y",
+      "fuente": "https://diariodeavisos.elespanol.com/2023/06/los-ayuntamientos-canarios-se-constituyen-menos-uno-y-sin-sorpresa-en-las-grandes-ciudades/"
+    },
+    {
+      "texto": "de Gran Canaria pasó por 7 alcaldes de 5 partidos:",
+      "fuente": "https://es.wikipedia.org/wiki/Ayuntamiento_de_Las_Palmas_de_Gran_Canaria"
+    },
+    {
+      "texto": "Canaria pasó por 7 alcaldes de 5 partidos: UPC, PSOE,",
+      "fuente": "https://es.wikipedia.org/wiki/Ayuntamiento_de_Las_Palmas_de_Gran_Canaria"
+    },
+    {
+      "texto": "Siete alcaldes en los primeros",
+      "fuente": "https://es.wikipedia.org/wiki/Ayuntamiento_de_Las_Palmas_de_Gran_Canaria"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "33,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "alcaldes en los primeros 16 años",
+      "motivo": "de 1979 a 1995"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
