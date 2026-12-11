@@ -119,6 +119,156 @@
       "texto": "Junts va ser el partit més votat en 34 de les 61 seccions que es poden comparar, el PSC en 12, ERC en 11 i la CUP en 2, i en dues hi va haver empat a vots",
       "cifra": "2",
       "calculo": "len([e for e in P if e[3] == 'CUP'])"
+    },
+    {
+      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
+      "cifra": "16,0",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_PSOE'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
+      "cifra": "29,3",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_PSOE'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
+      "cifra": "25,8",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_JUNTS'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
+      "cifra": "19,1",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_JUNTS'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
+      "cifra": "21,3",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_ERC'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
+      "cifra": "11,9",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_ERC'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
+      "cifra": "11,0",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_CUP'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
+      "cifra": "7,8",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_CUP'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
+      "cifra": "9,1",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_SUMAR'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
+      "cifra": "11,5",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_SUMAR'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
+      "cifra": "5,6",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_PP'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
+      "cifra": "10,8",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_PP'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
+      "cifra": "5,2",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_VOX'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
+      "cifra": "6,3",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_VOX'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "la participació va baixar del 72,8% al 62,5%",
+      "cifra": "72,8",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i] for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "la participació va baixar del 72,8% al 62,5%",
+      "cifra": "62,5",
+      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i] for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
+    },
+    {
+      "texto": "té dues seccions i poc més de 1.400 electors. Hi va votar el 54,6%",
+      "cifra": "1.400",
+      "calculo": "round(sum(d for d,c in zip(json('generales-2026/data/sec/17.json')['2023_07_censo'],json('generales-2026/data/sec/17.json')['cod']) if c.startswith('1707904') and d),-2)"
+    },
+    {
+      "texto": "té dues seccions i poc més de 1.400 electors. Hi va votar el 54,6%",
+      "cifra": "54,6",
+      "calculo": "[r for r in DI if r[0]=='04'][0][10]"
+    },
+    {
+      "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
+      "cifra": "24,9",
+      "calculo": "[r for r in DI if r[0]=='04'][0][4]"
+    },
+    {
+      "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
+      "cifra": "17,1",
+      "calculo": "[r for r in DI if r[0]=='04'][0][8]"
+    },
+    {
+      "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
+      "cifra": "16,4",
+      "calculo": "[r for r in DI if r[0]=='04'][0][9]"
+    },
+    {
+      "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
+      "cifra": "15,3",
+      "calculo": "[r for r in DI if r[0]=='04'][0][6]"
+    },
+    {
+      "texto": "El 2019 hi havia quedat primera la CUP, amb el 23,1%, per davant de Junts (22,4%)",
+      "cifra": "23,1",
+      "calculo": "[r for r in DI if r[0]=='04'][0][18]"
+    },
+    {
+      "texto": "El 2019 hi havia quedat primera la CUP, amb el 23,1%, per davant de Junts (22,4%)",
+      "cifra": "22,4",
+      "calculo": "[r for r in DI if r[0]=='04'][0][17]"
+    },
+    {
+      "texto": "el PSC i Sumar van empatar al 20,6% cadascun amb un decimal, i Junts en va quedar a menys de tres punts",
+      "cifra": "20,6",
+      "calculo": "[p for p in P if p[0]=='01-001'][0][5][1]"
+    },
+    {
+      "texto": "el PSC i Sumar van empatar al 20,6% cadascun amb un decimal, i Junts en va quedar a menys de tres punts",
+      "cifra": "tres",
+      "calculo": "[p for p in P if p[0]=='01-001'][0][5][1]-[p for p in P if p[0]=='01-001'][0][5][5]"
+    },
+    {
+      "texto": "el PSC va guanyar la CUP per quatre dècimes: 20,8% contra 20,4%",
+      "cifra": "20,8",
+      "calculo": "[p for p in P if p[0]=='05-004'][0][5][1]"
+    },
+    {
+      "texto": "el PSC va guanyar la CUP per quatre dècimes: 20,8% contra 20,4%",
+      "cifra": "20,4",
+      "calculo": "[p for p in P if p[0]=='05-004'][0][5][6]"
+    },
+    {
+      "texto": "el PSC va guanyar la CUP per quatre dècimes: 20,8% contra 20,4%",
+      "cifra": "quatre",
+      "calculo": "[p for p in P if p[0]=='05-004'][0][4]*10"
+    },
+    {
+      "texto": "En nou seccions, els dos primers van quedar a menys de dos punts, i en set d'elles el duel era entre el PSC i Junts",
+      "cifra": "nou",
+      "calculo": "len([p for p in P if p[4]<2])"
     }
   ],
   "externas": [],
