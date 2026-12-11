@@ -6391,6 +6391,35 @@ PIEZAS += [dict(
     foto=dict(src='img/actualidad/fotos/sajonia-anhalt-afd-mapa-municipios.jpg', ancho=1280, alto=720, grafico=True,
               pie='Porcentaje de votos de la AfD en cada uno de los 218 municipios de Sajonia-Anhalt en las elecciones regionales de 2026.', fuente='la Oficina Estadística de Sajonia-Anhalt y contornos del BKG'))]
 ANTETITULOS['sajonia-anhalt-afd-mapa-municipios'] = 'Sajonia-Anhalt, municipio a municipio'
+# Gambia: Barrow, tercer mandato (Nacho, 11-12-2026 10:27: «2 y 3 con todos los mapas que puedas en el caso 3. Con mucho contexto pq no tenemos muchas referencias»)
+PIEZAS += [dict(
+    slug='gambia-barrow-darboe-mapa-circunscripciones', fecha='2026-12-11',
+    titulo='Barrow gana en Gambia con 147.745 votos menos que en 2021 y retrocede en 51 de las 53 circunscripciones', serie='internacional',
+    descripcion='Adama Barrow, que sacó del poder a Yahya Jammeh en 2016, gana un tercer mandato con el 39,3 %, frente al 53,2 % de 2021. Darboe se impone en la costa, donde está censado el 56,5 % de los electores, y Barrow, en el interior. El candidato apoyado por Jammeh gana en Foni.',
+    compara='Las presidenciales de Gambia del 5 de diciembre de 2026 en sus 53 circunscripciones, frente a las de 2021 y 2016, con los resultados oficiales de la Comisión Electoral Independiente (IEC).',
+    limites='Datos agregados por circunscripción: dicen dónde sacó más o menos votos cada candidato, no quién le votó ni de dónde vienen los votos que ganó o perdió. Los contornos oficiales de las circunscripciones no están publicados: el mapa usa los distritos administrativos de OCHA, que coinciden con 41 circunscripciones; las siete de Kanifing, las tres de Kombo North y las dos de Brikama se dibujan juntas. El censo de 2026 no es comparable uno a uno con el de 2021, porque la IEC hizo un registro nuevo.',
+    calculo='Votos de cada candidato entre votos emitidos (en 2021 y 2026 todos los votos emitidos fueron para algún candidato; en 2016, porcentajes sobre la suma de votos a candidatos), por circunscripción, a partir de los PDF oficiales de la IEC. Participación: votos emitidos entre electores. Las áreas administrativas suman sus circunscripciones.',
+    fuentes=[('https://iec.gm/ova_doc/the-gambia-presidential-election-results-5th-december-2026/', 'Comisión Electoral Independiente (IEC) de Gambia, resultados oficiales de las presidenciales de 2026 por circunscripción'),
+             ('https://iec.gm/ova_doc/presidential-election-results-4th-december-2021/', 'IEC, resultados oficiales de las presidenciales de 2021 por circunscripción'),
+             ('https://iec.gm/ova_doc/presidential-election-results-1st-december-2016/', 'IEC, resultados definitivos de las presidenciales de 2016 por circunscripción'),
+             ('https://data.humdata.org/dataset/cod-ab-gmb', 'OCHA, límites administrativos de Gambia (distritos), en Humanitarian Data Exchange'),
+             ('https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819', 'DW, con AP, AFP y Reuters, «Gambia: President Adama Barrow wins re-election» (6-12-2026)'),
+             ('https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells', 'Al Jazeera, «Inside The Gambia’s election: Why votes are cast with marbles and bells» (4-12-2026)'),
+             ('https://www.aljazeera.com/news/2026/11/25/the-gambia-election-can-the-next-president-deliver-on-a-decade-of-promise', 'Al Jazeera, «The Gambia election: Can the next president deliver on a decade of promise?» (25-11-2026)'),
+             ('https://www.aljazeera.com/news/2021/11/19/gambias-fomer-leader-defies-president-ahead-of-polls', 'Al Jazeera, «The Gambia’s ex-ruler Jammeh ignores president’s campaign warning» (19-11-2021)'),
+             ('https://www.thestar.com.my/news/world/2016/12/10/us-condemns-gambian-president-jammehs-rejection-of-election-results', 'Reuters (en The Star), EE. UU. condena que Jammeh rechace el resultado (10-12-2016)'),
+             ('https://www.nbcnews.com/news/world/gambia-s-defeated-leader-yahya-jammeh-leaves-country-ends-standoff-n710381', 'AP (en NBC News), Jammeh sale del país (21-1-2017)'),
+             ('https://www.elobservador.com.uy/nota/gambia-cambia-de-presidente-despues-de-22-anos-201612216400', 'AFP (en El Observador), «Gambia cambia de presidente después de 22 años» (2-12-2016)'),
+             ('https://www.aljazeera.com/features/2017/3/28/celebrating-yahya-jammeh-in-his-birthplace', 'Al Jazeera, «Celebrating Yahya Jammeh in his birthplace» (28-3-2017)'),
+             ('https://standard.gm/gibba-vows-to-end-foreign-military-presence-in-6-months-announces-bk-badjies-endorsement/', 'The Standard (Banjul), mitin de Almameh Gibba (30-11-2026)'),
+             ('https://africa.dailynewsegypt.com/gambia-presidential-election-barrow-wins/', 'DNE Africa, con APA, «Barrow wins Gambia presidential election with 39.3%, Darboe concedes» (6-12-2026)'),
+             ('https://thecommonwealth.org/news/joint-statement-ecowas-african-union-commonwealth-observer-missions-and-west-africa-elders', 'Declaración conjunta de las misiones de observación de la CEDEAO, la Unión Africana y la Commonwealth (6-12-2026)'),
+             ('https://en.wikipedia.org/wiki/2026_Gambian_presidential_election', 'Wikipedia, 2026 Gambian presidential election'),
+             ('https://en.wikipedia.org/wiki/Kanilai', 'Wikipedia, Kanilai')],
+    enlaces=[], lugar='Gambia',
+    foto=dict(src='img/actualidad/fotos/gambia-barrow-darboe-mapa-circunscripciones.jpg', ancho=1280, alto=720, grafico=True,
+              pie='El candidato más votado en cada zona de Gambia en las presidenciales de 2026.', fuente='la Comisión Electoral Independiente de Gambia y contornos de OCHA'))]
+ANTETITULOS['gambia-barrow-darboe-mapa-circunscripciones'] = 'Gambia, circunscripción a circunscripción'
 # La sucesión del PSOE y el calendario del 23-M (Nacho, 9-12-2026 23:49: «Tenemos que hacer algún tema chulo sobre la sucesión del PSOE
 # y cómo afecta a la fecha y plazos de elecciones mayo»; 10-12 8:30, enfoque A: los días que quedan hasta la convocatoria)
 PIEZAS += [dict(
@@ -6408,7 +6437,25 @@ PIEZAS += [dict(
              ('https://en.wikipedia.org/wiki/2017_PSOE_federal_party_congress', 'Wikipedia, 2017 PSOE federal party congress')],
     enlaces=[], lugar='España')]
 ANTETITULOS['sucesion-psoe-calendario-23m'] = 'La sucesión del PSOE'
-PORTADA_DELANTE = {'sucesion-psoe-calendario-23m': '2026-12-10', 'capitales-pp-vox-ranking-29n': '2026-12-04', 'bipartidismo-pp-psoe-provincias-29n': '2026-12-04', 'vox-sube-ciudades-grandes-29n': '2026-12-04', 'psoe-capitales-ranking-29n': '2026-12-04', 'vox-empleo-secciones-29n': '2026-12-03', 'rarezas-elecciones-generales-29n': '2026-12-03', 'izquierda-psoe-serie-historica-29n': '2026-12-03', 'desgaste-gobernar-pp-psoe-29n': '2026-12-03', 'vox-vuelve-2019-comunidades-29n': '2026-12-03', 'ceuta-melilla-participacion-mesa-a-mesa-29n': '2026-12-02', 'vox-gobierna-ayuntamientos-29n': '2026-12-02', 'abstencion-psoe-investidura-feijoo-29n': '2026-12-02', 'sanchez-116-diputados-psoe-29n': '2026-12-02', 'voto-exterior-escanos-viernes-29n': '2026-12-02', 'derecha-techo-12-millones-pp-vox-29n': '2026-12-02', 'izquierda-europa-consejo-europeo-29n': '2026-12-01', 'vox-renta-estudios-29n': '2026-12-01', 'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
+# Las cuentas de la Mesa del Congreso (Nacho, 11-12-2026 10:27: «2 y 3», tema 2: las cuentas de la Mesa antes del 23-D)
+PIEZAS += [dict(
+    slug='mesa-congreso-pp-vox-cuentas-23d', fecha='2026-12-11',
+    titulo='Vox necesita 19 votos del PP para asegurarse un puesto en la Mesa del Congreso', serie='29n', figura=1,
+    descripcion='Con sus 52 diputados, Vox no llega a los 71 votos que garantizan una vicepresidencia o una secretaría. PP y Vox juntos se aseguran la presidencia y dos de los cuatro puestos de cada votación. Sin Vox, el PSOE ganaría la presidencia en la segunda votación por 148 a 134.',
+    compara='Los diputados de cada partido tras el 29N frente a las reglas de elección de la Mesa del Congreso (artículo 37 del Reglamento) y a las constituciones de 2019 y 2023.',
+    limites='Las cuentas suponen que votan los 350 diputados y que cada partido vota en bloque; el voto es secreto y una ausencia, un voto en blanco o nulo o un cambio de voto las alteran. El reparto de escaños incluye el cambio de A Coruña tras el voto exterior (PSOE 117, BNG 2), pendiente de la proclamación oficial. El PP incluye los 2 diputados de UPN-PP. Lo que voten Junts, PNV, BNG, Coalición Canaria y Adelante Andalucía no está decidido: se presentan como posibles, no como previsión.',
+    calculo='Con cuatro puestos que se eligen a la vez y un solo nombre por papeleta, un candidato con más de la quinta parte de los votos emitidos no puede quedar fuera, porque cinco candidatos con esa cifra sumarían más votos de los emitidos: con 350 votos, 71 garantizan un puesto, 141 dos y 211 tres (más de dos y tres quintas partes). Presidencia: mayoría absoluta (176) en la primera votación; si nadie llega, segunda entre los dos más votados.',
+    fuentes=[('https://www.boe.es/buscar/act.php?id=BOE-A-1982-5196', 'BOE, Reglamento del Congreso de los Diputados (texto consolidado), artículo 37'), INTERIOR,
+             ('https://www.infobae.com/espana/2026/12/05/el-voto-de-los-espanoles-en-el-extranjero-da-al-psoe-un-ultimo-escano-en-galicia-el-bng-se-queda-sin-el-en-la-provincia-de-a-coruna/', 'Infobae, el voto exterior da al PSOE un último escaño en A Coruña (5-12-2026)'),
+             ('https://www.elindependiente.com/espana/2026/12/06/vox-pp-debate-reparto-mesas-congreso-senado-pacto-programatico-feijoo-abascal/', 'El Independiente, PP y Vox debaten el reparto de las Mesas (6-12-2026)'),
+             ('https://www.eldebate.com/espana/20261205/pp-vox-negocian-tambien-mesa-congreso-vox-no-entro-2023-primero-calendario_488620.html', 'El Debate, PP y Vox negocian también la Mesa del Congreso (5-12-2026)'),
+             ('https://www.eldebate.com/espana/20261211/pistas-pp-vox-dan-seis-lineas-comunicado-conjunto-sobre-estado-negociacion_490501.html', 'El Debate, el comunicado conjunto de PP y Vox (11-12-2026)'),
+             ('https://www.moncloa.com/2019/12/03/vox-vicepresidencia-congreso-64690/', 'Moncloa.com, Vox logra la vicepresidencia cuarta (3-12-2019)'),
+             ('https://www.elobservador.com.uy/espana/socialistas-populares-y-sumar-se-reparten-la-mesa-del-congreso-y-vox-queda-afuera-202381710121/amp', 'El Observador, con agencias, Vox se queda fuera de la Mesa (17-8-2023)'),
+             ('https://maldita.es/malditateexplica/20230817/constitucion-mesa-congreso-2023-xv-legislatura/', 'Maldita.es, la constitución de la Mesa de 2023 (17-8-2023)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['mesa-congreso-pp-vox-cuentas-23d'] = 'La Mesa del Congreso'
+PORTADA_DELANTE = {'mesa-congreso-pp-vox-cuentas-23d': '2026-12-11', 'sucesion-psoe-calendario-23m': '2026-12-10', 'capitales-pp-vox-ranking-29n': '2026-12-04', 'bipartidismo-pp-psoe-provincias-29n': '2026-12-04', 'vox-sube-ciudades-grandes-29n': '2026-12-04', 'psoe-capitales-ranking-29n': '2026-12-04', 'vox-empleo-secciones-29n': '2026-12-03', 'rarezas-elecciones-generales-29n': '2026-12-03', 'izquierda-psoe-serie-historica-29n': '2026-12-03', 'desgaste-gobernar-pp-psoe-29n': '2026-12-03', 'vox-vuelve-2019-comunidades-29n': '2026-12-03', 'ceuta-melilla-participacion-mesa-a-mesa-29n': '2026-12-02', 'vox-gobierna-ayuntamientos-29n': '2026-12-02', 'abstencion-psoe-investidura-feijoo-29n': '2026-12-02', 'sanchez-116-diputados-psoe-29n': '2026-12-02', 'voto-exterior-escanos-viernes-29n': '2026-12-02', 'derecha-techo-12-millones-pp-vox-29n': '2026-12-02', 'izquierda-europa-consejo-europeo-29n': '2026-12-01', 'vox-renta-estudios-29n': '2026-12-01', 'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
 # Carrusel de Actualidad de la portada en tres filas, con las piezas de datos del 29N (Nacho, 29-11-2026 21:29: «Yo pasaría a tres filas el carrusel con todos estos temas»)
@@ -6428,7 +6475,7 @@ PORTADA_EXTERNAS = [
 
 # Nacho, 4-11-2026 21.58: «No podemos perder el 3d y todas las cosas chulas que hemos hecho de usa. Mantengámoslas en internacional»
 # Las de EE. UU. van delante en el carrusel Internacional de la portada y en /internacional/, con un bloque propio.
-INTER_DESTACADAS = ['sajonia-anhalt-afd-mapa-municipios', 'cabo-verde-presidenciales-neves-rosa-mapa', 'paraguay-pena-destituido-mapa-departamentos', 'nueva-zelanda-resultados-mapa', 'eeuu-elecciones-medio-mandato-mapa', 'eeuu-resultados-medio-mandato-2026']
+INTER_DESTACADAS = ['gambia-barrow-darboe-mapa-circunscripciones', 'sajonia-anhalt-afd-mapa-municipios', 'cabo-verde-presidenciales-neves-rosa-mapa', 'paraguay-pena-destituido-mapa-departamentos', 'nueva-zelanda-resultados-mapa', 'eeuu-elecciones-medio-mandato-mapa', 'eeuu-resultados-medio-mandato-2026']
 INTER_FUERA_CARRUSEL = {'nueva-zelanda-elecciones-mapa-circunscripciones', 'eeuu-noche-electoral-guia-horarios'}   # coordinador, 7-11-2026: con los resultados publicados, la previa sale del carrusel Internacional de la portada (sigue en /internacional/)
 INTER_EN_ACTUALIDAD = {'eeuu-resultados-medio-mandato-2026'}   # editor, 4-11-2026 8.20: la de la Cámara sale, para no repetir cifras distintas seguidas   # Nacho, 4-11-2026 6.18: la guía fuera del carrusel de Actualidad   # internacionales que sí van en el carrusel de Actualidad mientras estén fijas (Nacho, 3-11-2026)
 
@@ -6503,6 +6550,7 @@ def es_mapa_ccaa(q):
 
 
 FRANJAS = (('mapa', 'El mapa electoral de…', 'Comunidad a comunidad, municipio a municipio'),   # Nacho, 12-11-2026: fuera del de Actualidad
+           ('municipales', 'Municipales y autonómicas del 23-M', 'Las elecciones del 23 de mayo de 2027'),   # Nacho, 11-12-2026: «Tenemos que preveer un carrusel de municipales»
            ('internacional', 'Internacional', 'Elecciones en el resto del mundo'),   # Nacho, 1-11-2026: sección propia, justo debajo de Actualidad
            ('historia', 'Historia electoral · desde 1977', 'Todas las elecciones generales desde 1977'),
            ('comunidades', 'Las comunidades en las urnas', 'Un reportaje por comunidad, con su mapa municipal'))
@@ -6551,10 +6599,31 @@ def franja_anomalias(todas, pre=''):
             's.querySelector(".da-prev").onclick=m(-1);s.querySelector(".da-next").onclick=m(1)})(document.currentScript.parentNode)</script></section>')
 
 
+# Carrusel de las municipales y autonómicas del 23-5-2027 (Nacho, 11-12-2026): las piezas cuyo slug acaba en -23m, de la más
+# nueva a la más antigua, y al final las páginas de encuestas de las dos elecciones. Con pocas piezas, sigue teniendo contenido.
+MUNICIPALES_ENCUESTAS = [('encuestas/municipales-2027/', 'Encuestas de las municipales de 2027', 'Las 29 capitales con encuestas, cada una con su fuente'),
+                         ('encuestas/autonomicas-2027/', 'Encuestas de las autonómicas de 2027', 'Las comunidades que votan el 23 de mayo')]
+
+
+def franja_municipales(todas, pre=''):
+    serie = sorted([q for q in todas[::-1] if q['slug'].endswith('-23m')], key=lambda q: q['fecha'], reverse=True)
+    li = ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
+                 f'<span class="atlas-k">{html.escape(ANTETITULOS.get(q["slug"]) or q["lugar"])}</span><b>{html.escape(q["titulo"])}</b></a></li>' for q in serie)
+    li += ''.join(f'<li class="todas"><a href="{pre}{u}"><b>{html.escape(t)} →</b><span>{html.escape(s)}</span></a></li>' for u, t, s in MUNICIPALES_ENCUESTAS)
+    return ('<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-municipales"><div class="da-cab"><h2 id="h-del-municipales">'
+            f'<a href="{pre}encuestas/municipales-2027/">Municipales y autonómicas del 23-M</a></h2>'
+            '<span class="da-nav"><button type="button" class="da-prev" aria-label="Piezas anteriores">←</button><button type="button" class="da-next" aria-label="Más piezas">→</button></span></div>'
+            '<ul class="carrusel">' + li + '</ul>'
+            '<script>(s=>{const u=s.querySelector(".carrusel"),m=d=>()=>u.scrollBy({left:d*u.querySelector("li").offsetWidth*1.05,behavior:"smooth"});'
+            's.querySelector(".da-prev").onclick=m(-1);s.querySelector(".da-next").onclick=m(1)})(document.currentScript.parentNode)</script></section>')
+
+
 def franja_serie(todas, clave, cabecera, sub, pre=''):
     """Carrusel de una serie en la portada, debajo del de Actualidad: la serie entera, en su orden."""
     if clave == 'mapa':   # el hueco de «El mapa electoral de…» lo ocupan ahora las anomalías del 29N
         return franja_anomalias(todas, pre)
+    if clave == 'municipales':
+        return franja_municipales(todas, pre)
     todas_url = f'{pre}internacional/' if clave == 'internacional' else f'{pre}actualidad/#{"29n" if clave == "mapa" else clave}'   # Internacional tiene página propia (Nacho, 2-11-2026)
     serie = [q for q in todas if (es_mapa_ccaa(q) if clave == 'mapa' else q['serie'] == clave)]
     if clave == 'mapa':   # la última publicada delante

@@ -1,0 +1,65 @@
+{
+  "pieza": "gambia-barrow-darboe-mapa-circunscripciones",
+  "cifras": [
+    {
+      "texto": "Barrow gana en Gambia con 147.745 votos menos que en 2021",
+      "cifra": "147.745",
+      "calculo": "sum(c[7][0] for c in C)-sum(c[4][0] for c in C)",
+      "_donde": "titular"
+    },
+    {
+      "texto": "que en 2021 y retrocede en 51 de las 53 circunscripciones",
+      "cifra": "51",
+      "calculo": "sum(1 for c in C if c[4][0]/c[3] < c[7][0]/c[6])",
+      "_donde": "titular"
+    },
+    {
+      "texto": "y retrocede en 51 de las 53 circunscripciones",
+      "cifra": "53",
+      "calculo": "len(C)",
+      "_donde": "titular"
+    },
+    {
+      "texto": "un tercer mandato con el 39,3 %, frente al 53,2 %",
+      "cifra": "39,3",
+      "calculo": "100*sum(c[4][0] for c in C)/sum(c[3] for c in C)",
+      "_donde": "entradilla"
+    },
+    {
+      "texto": "con el 39,3 %, frente al 53,2 % de 2021. Darboe se",
+      "cifra": "53,2",
+      "calculo": "100*sum(c[7][0] for c in C)/sum(c[6] for c in C)",
+      "_donde": "entradilla"
+    },
+    {
+      "texto": "costa, donde está censado el 56,5 % de los electores,",
+      "cifra": "56,5",
+      "calculo": "100*sum(c[2] for c in C if c[1] in ('Kanifing','Brikama'))/sum(c[2] for c in C)",
+      "_donde": "entradilla"
+    },
+    {
+      "texto": "Un país de 1,1 millones de electores que vota",
+      "cifra": "1,1 millones",
+      "calculo": "sum(c[2] for c in C)",
+      "_donde": "intertítulo"
+    },
+    {
+      "texto": "de cada candidato en las siete áreas administrativas.",
+      "cifra": "siete",
+      "calculo": "len(set(c[1] for c in C))",
+      "_donde": "pie"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "Tres elecciones, tres mapas",
+      "motivo": "recuento de elecciones (2016, 2021 y 2026) y de mapas del gráfico, no un dato"
+    },
+    {
+      "texto": "Barrow en sus tres elecciones",
+      "motivo": "las tres presidenciales de Barrow: 2016, 2021 y 2026"
+    }
+  ],
+  "permitir_espana": []
+}

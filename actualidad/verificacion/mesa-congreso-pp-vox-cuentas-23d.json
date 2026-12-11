@@ -1,0 +1,312 @@
+{
+  "pieza": "mesa-congreso-pp-vox-cuentas-23d",
+  "_datos_disponibles": {
+    "S": "lista de 11: [\"EH Bildu\", 7, \"bildu\"]",
+    "rad": "list",
+    "pts": "list"
+  },
+  "cifras": [
+    {
+      "texto": "Vox necesita 19 votos del PP para asegurarse",
+      "cifra": "19",
+      "calculo": "(sum(s[1] for s in S)//5+1)-[s[1] for s in S if s[0]==\"Vox\"][0]"
+    },
+    {
+      "texto": "Con sus 52 diputados, Vox no llega",
+      "cifra": "52",
+      "calculo": "[s[1] for s in S if s[0]==\"Vox\"][0]"
+    },
+    {
+      "texto": "diputados, Vox no llega a los 71 votos que garantizan",
+      "cifra": "71",
+      "calculo": "(sum(s[1] for s in S)//5+1)"
+    },
+    {
+      "texto": "en la segunda votación por 148 a 134.",
+      "cifra": "148",
+      "calculo": "([s[1] for s in S if s[0]==\"PSOE\"][0]+[s[1] for s in S if s[0]==\"Frente Amplio\"][0]+[s[1] for s in S if s[0]==\"ERC\"][0]+[s[1] for s in S if s[0]==\"EH Bildu\"][0])"
+    },
+    {
+      "texto": "segunda votación por 148 a 134.",
+      "cifra": "134",
+      "calculo": "[s[1] for s in S if s[0]==\"PP\"][0]"
+    },
+    {
+      "texto": "diciembre, y ese día los 350 diputados eligen la",
+      "cifra": "350",
+      "calculo": "sum(s[1] for s in S)"
+    },
+    {
+      "texto": "tenga la mayoría absoluta, 176 votos; si nadie llega,",
+      "cifra": "176",
+      "calculo": "sum(s[1] for s in S)//2+1"
+    },
+    {
+      "texto": "parte de los votos. Con los 350 diputados votando, 71",
+      "cifra": "350",
+      "calculo": "sum(s[1] for s in S)"
+    },
+    {
+      "texto": "los 350 diputados votando, 71 votos no se pueden quedar",
+      "cifra": "71",
+      "calculo": "(sum(s[1] for s in S)//5+1)"
+    },
+    {
+      "texto": "porque cinco candidatos con 71 votos sumarían 355,",
+      "cifra": "71",
+      "calculo": "(sum(s[1] for s in S)//5+1)"
+    },
+    {
+      "texto": "candidatos con 71 votos sumarían 355, más diputados de los",
+      "cifra": "355",
+      "calculo": "5*(sum(s[1] for s in S)//5+1)"
+    },
+    {
+      "texto": "Dos puestos se aseguran con 141 votos y tres, con 211.",
+      "cifra": "141",
+      "calculo": "2*sum(s[1] for s in S)//5+1"
+    },
+    {
+      "texto": "con 141 votos y tres, con 211.",
+      "cifra": "211",
+      "calculo": "3*sum(s[1] for s in S)//5+1"
+    },
+    {
+      "texto": "Vox tiene 52 diputados, 19 menos",
+      "cifra": "52",
+      "calculo": "[s[1] for s in S if s[0]==\"Vox\"][0]"
+    },
+    {
+      "texto": "Vox tiene 52 diputados, 19 menos de los 71 que",
+      "cifra": "19",
+      "calculo": "(sum(s[1] for s in S)//5+1)-[s[1] for s in S if s[0]==\"Vox\"][0]"
+    },
+    {
+      "texto": "diputados, 19 menos de los 71 que garantizan un puesto.",
+      "cifra": "71",
+      "calculo": "(sum(s[1] for s in S)//5+1)"
+    },
+    {
+      "texto": "no son ni PP ni Vox suman 164 diputados y les basta",
+      "cifra": "164",
+      "calculo": "(sum(s[1] for s in S)-[s[1] for s in S if s[0]==\"PP\"][0]-[s[1] for s in S if s[0]==\"Vox\"][0])"
+    },
+    {
+      "texto": "presentar dos candidatos a 82 votos cada uno, y el",
+      "cifra": "82",
+      "calculo": "(sum(s[1] for s in S)-[s[1] for s in S if s[0]==\"PP\"][0]-[s[1] for s in S if s[0]==\"Vox\"][0])//2"
+    },
+    {
+      "texto": "votos cada uno, y el PP, con 134, puede colocar a dos",
+      "cifra": "134",
+      "calculo": "[s[1] for s in S if s[0]==\"PP\"][0]"
+    },
+    {
+      "texto": "colocar a dos candidatos con 67. Los cuatro superarían",
+      "cifra": "67",
+      "calculo": "[s[1] for s in S if s[0]==\"PP\"][0]//2"
+    },
+    {
+      "texto": "Los cuatro superarían los 52 de Vox. Con 19 votos",
+      "cifra": "52",
+      "calculo": "[s[1] for s in S if s[0]==\"Vox\"][0]"
+    },
+    {
+      "texto": "superarían los 52 de Vox. Con 19 votos del PP, el candidato",
+      "cifra": "19",
+      "calculo": "(sum(s[1] for s in S)//5+1)-[s[1] for s in S if s[0]==\"Vox\"][0]"
+    },
+    {
+      "texto": "candidato de Vox llega a 71 y entra pase lo que",
+      "cifra": "71",
+      "calculo": "(sum(s[1] for s in S)//5+1)"
+    },
+    {
+      "texto": "que pase; al PP le quedan 115, suficiente para asegurar",
+      "cifra": "115",
+      "calculo": "[s[1] for s in S if s[0]==\"PP\"][0]-((sum(s[1] for s in S)//5+1)-[s[1] for s in S if s[0]==\"Vox\"][0])"
+    },
+    {
+      "texto": "Juntos, PP y Vox suman 186 votos: aseguran dos",
+      "cifra": "186",
+      "calculo": "[s[1] for s in S if s[0]==\"PP\"][0]+[s[1] for s in S if s[0]==\"Vox\"][0]"
+    },
+    {
+      "texto": "para lo que harían falta 211. Los 164 diputados restantes",
+      "cifra": "211",
+      "calculo": "3*sum(s[1] for s in S)//5+1"
+    },
+    {
+      "texto": "que harían falta 211. Los 164 diputados restantes",
+      "cifra": "164",
+      "calculo": "(sum(s[1] for s in S)-[s[1] for s in S if s[0]==\"PP\"][0]-[s[1] for s in S if s[0]==\"Vox\"][0])"
+    },
+    {
+      "texto": "ERC y EH Bildu, que suman 148. Si todos votan con",
+      "cifra": "148",
+      "calculo": "([s[1] for s in S if s[0]==\"PSOE\"][0]+[s[1] for s in S if s[0]==\"Frente Amplio\"][0]+[s[1] for s in S if s[0]==\"ERC\"][0]+[s[1] for s in S if s[0]==\"EH Bildu\"][0])"
+    },
+    {
+      "texto": "el candidato del PP tiene 186 votos con Vox, diez",
+      "cifra": "186",
+      "calculo": "[s[1] for s in S if s[0]==\"PP\"][0]+[s[1] for s in S if s[0]==\"Vox\"][0]"
+    },
+    {
+      "texto": "tiene 186 votos con Vox, diez más de los 176 de la",
+      "cifra": "diez",
+      "calculo": "[s[1] for s in S if s[0]==\"PP\"][0]+[s[1] for s in S if s[0]==\"Vox\"][0]-(sum(s[1] for s in S)//2+1)"
+    },
+    {
+      "texto": "con Vox, diez más de los 176 de la mayoría absoluta:",
+      "cifra": "176",
+      "calculo": "sum(s[1] for s in S)//2+1"
+    },
+    {
+      "texto": "votación. Sin Vox, nadie llega a 176 y hay segunda votación",
+      "cifra": "176",
+      "calculo": "sum(s[1] for s in S)//2+1"
+    },
+    {
+      "texto": "a otro, el PP se queda en 134 y al candidato del PSOE",
+      "cifra": "134",
+      "calculo": "[s[1] for s in S if s[0]==\"PP\"][0]"
+    },
+    {
+      "texto": "del PSOE le bastarían los 148 votos de su partido,",
+      "cifra": "148",
+      "calculo": "([s[1] for s in S if s[0]==\"PSOE\"][0]+[s[1] for s in S if s[0]==\"Frente Amplio\"][0]+[s[1] for s in S if s[0]==\"ERC\"][0]+[s[1] for s in S if s[0]==\"EH Bildu\"][0])"
+    },
+    {
+      "texto": "cifras suponen que votan los 350 diputados y que cada",
+      "cifra": "350",
+      "calculo": "sum(s[1] for s in S)"
+    },
+    {
+      "texto": "cuatro puestos si votan los 350 diputados",
+      "cifra": "350",
+      "calculo": "sum(s[1] for s in S)"
+    },
+    {
+      "texto": "absoluta de la primera votación, 176",
+      "cifra": "176",
+      "calculo": "sum(s[1] for s in S)//2+1"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "diciembre de 2019, cuando tenía 52 diputados, los mismos",
+      "fuente": "https://www.moncloa.com/2019/12/03/vox-vicepresidencia-congreso-64690/"
+    },
+    {
+      "texto": "En agosto de 2023, con 33 diputados, Vox se quedó",
+      "fuente": "https://www.elobservador.com.uy/espana/socialistas-populares-y-sumar-se-reparten-la-mesa-del-congreso-y-vox-queda-afuera-202381710121/amp"
+    },
+    {
+      "texto": "fue elegida presidenta con 178 votos en la primera",
+      "fuente": "https://www.elobservador.com.uy/espana/socialistas-populares-y-sumar-se-reparten-la-mesa-del-congreso-y-vox-queda-afuera-202381710121/amp"
+    },
+    {
+      "texto": "presentan: en 2019 bastaron 52 votos porque no hubo",
+      "fuente": "https://www.moncloa.com/2019/12/03/vox-vicepresidencia-congreso-64690/"
+    },
+    {
+      "texto": "proclamación. El PP incluye los 2 de UPN-PP",
+      "fuente": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "presidencia y dos de los cuatro puestos de cada votación.",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "la Mesa: la presidencia, cuatro vicepresidencias y cuatro",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "cuatro vicepresidencias y cuatro secretarías. PP y Vox",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "El artículo 37 del Reglamento del Congreso",
+      "motivo": "artículo del Reglamento"
+    },
+    {
+      "texto": "Reglamento del Congreso fija tres votaciones. En la de",
+      "motivo": "número de votaciones o de puestos (Reglamento)"
+    },
+    {
+      "texto": "gana quien saque más. Las cuatro vicepresidencias se",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "solo nombre y entran los cuatro más votados. Las cuatro",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "los cuatro más votados. Las cuatro secretarías, igual.",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "a un solo candidato para cuatro puestos, hay una cifra",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "pueden quedar fuera, porque cinco candidatos con 71 votos",
+      "motivo": "número de puestos de la Mesa (Reglamento) o de candidatos en el ejemplo"
+    },
+    {
+      "texto": "aseguran con 141 votos y tres, con 211.",
+      "motivo": "número de votaciones o de puestos (Reglamento)"
+    },
+    {
+      "texto": "dos candidatos con 67. Los cuatro superarían los 52 de",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "dos secretarías, pero no tres, para lo que harían",
+      "motivo": "número de votaciones o de puestos (Reglamento)"
+    },
+    {
+      "texto": "y la mayoría de la Mesa, cinco de nueve, la decide",
+      "motivo": "número de puestos de la Mesa (Reglamento) o de candidatos en el ejemplo"
+    },
+    {
+      "texto": "mayoría de la Mesa, cinco de nueve, la decide la presidencia.",
+      "motivo": "número de puestos de la Mesa (Reglamento)"
+    },
+    {
+      "texto": "porque solo se presentaron cuatro candidatos para las",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "cuatro candidatos para las cuatro vicepresidencias, según",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "Presentó a Gil Lázaro en las tres votaciones y el PP no",
+      "motivo": "número de votaciones o de puestos (Reglamento)"
+    },
+    {
+      "texto": "votación, y PSOE y Sumar sacaron cinco de los nueve puestos:",
+      "motivo": "número de puestos de la Mesa (Reglamento) o de candidatos en el ejemplo"
+    },
+    {
+      "texto": "Sumar sacaron cinco de los nueve puestos: la presidencia,",
+      "motivo": "número de puestos de la Mesa (Reglamento)"
+    },
+    {
+      "texto": "PP se quedó con los otros cuatro, según Maldita.es.",
+      "motivo": "número de puestos fijado por el Reglamento"
+    },
+    {
+      "texto": "que garantizan uno, dos y tres de los cuatro puestos",
+      "motivo": "número de votaciones o de puestos (Reglamento)"
+    },
+    {
+      "texto": "garantizan uno, dos y tres de los cuatro puestos si votan los",
+      "motivo": "número de puestos fijado por el Reglamento"
+    }
+  ],
+  "permitir_espana": []
+}
