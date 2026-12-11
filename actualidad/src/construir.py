@@ -6550,6 +6550,7 @@ def es_mapa_ccaa(q):
 
 
 FRANJAS = (('mapa', 'El mapa electoral de…', 'Comunidad a comunidad, municipio a municipio'),   # Nacho, 12-11-2026: fuera del de Actualidad
+           ('municipales', 'Municipales y autonómicas del 23-M', 'Las elecciones del 23 de mayo de 2027'),   # Nacho, 11-12-2026: «Tenemos que preveer un carrusel de municipales»
            ('internacional', 'Internacional', 'Elecciones en el resto del mundo'),   # Nacho, 1-11-2026: sección propia, justo debajo de Actualidad
            ('historia', 'Historia electoral · desde 1977', 'Todas las elecciones generales desde 1977'),
            ('comunidades', 'Las comunidades en las urnas', 'Un reportaje por comunidad, con su mapa municipal'))
@@ -6598,10 +6599,31 @@ def franja_anomalias(todas, pre=''):
             's.querySelector(".da-prev").onclick=m(-1);s.querySelector(".da-next").onclick=m(1)})(document.currentScript.parentNode)</script></section>')
 
 
+# Carrusel de las municipales y autonómicas del 23-5-2027 (Nacho, 11-12-2026): las piezas cuyo slug acaba en -23m, de la más
+# nueva a la más antigua, y al final las páginas de encuestas de las dos elecciones. Con pocas piezas, sigue teniendo contenido.
+MUNICIPALES_ENCUESTAS = [('encuestas/municipales-2027/', 'Encuestas de las municipales de 2027', 'Las 29 capitales con encuestas, cada una con su fuente'),
+                         ('encuestas/autonomicas-2027/', 'Encuestas de las autonómicas de 2027', 'Las comunidades que votan el 23 de mayo')]
+
+
+def franja_municipales(todas, pre=''):
+    serie = sorted([q for q in todas[::-1] if q['slug'].endswith('-23m')], key=lambda q: q['fecha'], reverse=True)
+    li = ''.join(f'<li><a href="{pre}actualidad/{q["slug"]}/">{imagen_carrusel(q, pre)}'
+                 f'<span class="atlas-k">{html.escape(ANTETITULOS.get(q["slug"]) or q["lugar"])}</span><b>{html.escape(q["titulo"])}</b></a></li>' for q in serie)
+    li += ''.join(f'<li class="todas"><a href="{pre}{u}"><b>{html.escape(t)} →</b><span>{html.escape(s)}</span></a></li>' for u, t, s in MUNICIPALES_ENCUESTAS)
+    return ('<section class="wide del-atlas del-actualidad" aria-labelledby="h-del-municipales"><div class="da-cab"><h2 id="h-del-municipales">'
+            f'<a href="{pre}encuestas/municipales-2027/">Municipales y autonómicas del 23-M</a></h2>'
+            '<span class="da-nav"><button type="button" class="da-prev" aria-label="Piezas anteriores">←</button><button type="button" class="da-next" aria-label="Más piezas">→</button></span></div>'
+            '<ul class="carrusel">' + li + '</ul>'
+            '<script>(s=>{const u=s.querySelector(".carrusel"),m=d=>()=>u.scrollBy({left:d*u.querySelector("li").offsetWidth*1.05,behavior:"smooth"});'
+            's.querySelector(".da-prev").onclick=m(-1);s.querySelector(".da-next").onclick=m(1)})(document.currentScript.parentNode)</script></section>')
+
+
 def franja_serie(todas, clave, cabecera, sub, pre=''):
     """Carrusel de una serie en la portada, debajo del de Actualidad: la serie entera, en su orden."""
     if clave == 'mapa':   # el hueco de «El mapa electoral de…» lo ocupan ahora las anomalías del 29N
         return franja_anomalias(todas, pre)
+    if clave == 'municipales':
+        return franja_municipales(todas, pre)
     todas_url = f'{pre}internacional/' if clave == 'internacional' else f'{pre}actualidad/#{"29n" if clave == "mapa" else clave}'   # Internacional tiene página propia (Nacho, 2-11-2026)
     serie = [q for q in todas if (es_mapa_ccaa(q) if clave == 'mapa' else q['serie'] == clave)]
     if clave == 'mapa':   # la última publicada delante
