@@ -1249,35 +1249,30 @@
     if (Date.now() >= Date.parse('2026-11-29T19:00:00Z')) { const v = document.querySelector('section.votar-29n'); if (v) v.hidden = true; }
     const ocultaDia = () => deDia.forEach(x => { if (x) x.hidden = true; });
     if (Date.now() >= CIERRE) ocultaDia(); else setTimeout(ocultaDia, Math.min(CIERRE - Date.now(), 2147483647));
-    [document.querySelector('section.ep'), sec('h-del-internacional'), sec('h-del-videos'),
+    [document.querySelector('section.ep'), sec('h-del-videos'),   // Internacional, de vuelta en la portada (Nacho, 11-12-2026)
      sec('h-del-historia'), sec('h-del-comunidades'), sec('h-del-atlas'), sec('h-del-guias')]   // la noche del 29N, solo los carruseles del día; las guías, fuera (Nacho, 29-11 21:30)
       .forEach(x => { if (x) x.hidden = true; });
     document.querySelectorAll('nav.site a[href$="encuestas/"]').forEach(a => { a.hidden = true; });   // y el enlace del menú
     // bajo el titular, solo el enlace a los resultados del 29N (el de la guía previa habla de 2023)
     document.querySelectorAll('p.al29n a[href$="elecciones-29n-2026/"]').forEach(a => {
       if (a.nextElementSibling && a.nextElementSibling.tagName === 'BR') a.nextElementSibling.remove(); a.remove(); });
-    // «Posibles pactos» justo debajo del mapa: con el escrutinio, los escaños provisionales de Interior; antes, solo el aviso
-    const pac = document.createElement('section');
-    pac.className = 'wide'; pac.id = 'pactos-29n';
-    pac.innerHTML = '<h2 style="font:700 15px var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px">Posibles pactos</h2><div id="pactos-cuerpo">'
-      + '<p>Cuando empiece el escrutinio, aquí verás qué pactos suman los 176 escaños de la mayoría absoluta con los escaños del recuento de Interior.</p></div>';
+    // «Posibles pactos», fuera de la portada (Nacho, 11-12-2026: «Posibles pactos hay que quitarlo de portada»)
     const res = document.createElement('section');   // gráfico de votos y hemiciclo, con el escrutinio
     res.className = 'wide'; res.id = 'resultados-29n'; res.hidden = true;
     res.innerHTML = '<h2 style="font:700 15px var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px">Resultados del 29N</h2><div id="resultados-cuerpo"></div>';
     // el semicírculo y la tabla de escaños, fuera de la portada (Nacho, 2-12: «Quitemos de portada el semicirculo y el reparto»):
     // la sección no se inserta, y resultados() no hace nada sin ella
-    mapa.after(pac);
     // y ninguna pieza ni tarjeta de encuestas en la portada ese día (veda hasta las 21:00 y, después, ya no tocan)
     document.querySelectorAll('section.del-atlas a, section.del-atlas li, section.del-atlas article').forEach(a => {
       if (/encuesta|sondeo|40dB|\bCIS\b|simulador de pactos/i.test(a.textContent)) (a.closest('li') || a).hidden = true;
     });
-    let tras = pac;
+    let tras = mapa;
     // las listas, fuera: en su sitio, quién sale elegido en cada provincia (con el escrutinio)
     // (la sección de listas se oculta a las 21:00, arriba)
     const ele = document.createElement('section');
     ele.className = 'wide'; ele.id = 'electos-29n'; ele.hidden = true;
     ele.innerHTML = '<h2 style="font:700 15px var(--sans);letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px">Quién sale elegido</h2><div id="electos-cuerpo"></div>';
-    pac.after(ele); tras = ele;
+    mapa.after(ele); tras = ele;
     // el carrusel de Actualidad, justo debajo del mapa y el recuadro del escrutinio (titular y escaños), antes de los resultados
     // (Nacho, 30-11 7:19: «Primero caja con busca tu municipio. Luego mapa. Luego titular y luego semicírculo. Luego el carrusel actualidad»)
     const act = sec('h-del-actualidad'); if (act) mapa.after(act);
