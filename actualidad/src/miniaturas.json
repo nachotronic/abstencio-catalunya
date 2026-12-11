@@ -1444,6 +1444,10 @@
   "figura": 0
  },
  {
+  "slug": "caceres-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "cadiz-municipales-23m",
   "figura": 0
  },
@@ -1456,7 +1460,15 @@
   "figura": 0
  },
  {
+  "slug": "chiclana-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "cordoba-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "cornella-municipales-23m",
   "figura": 0
  },
  {
@@ -1465,6 +1477,10 @@
  },
  {
   "slug": "dos-hermanas-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "el-ejido-municipales-23m",
   "figura": 0
  },
  {
@@ -1492,6 +1508,10 @@
   "figura": 0
  },
  {
+  "slug": "guadalajara-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "hospitalet-municipales-23m",
   "figura": 0
  },
@@ -1513,6 +1533,10 @@
  },
  {
   "slug": "las-palmas-de-gran-canaria-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "las-rozas-municipales-23m",
   "figura": 0
  },
  {
@@ -1553,6 +1577,10 @@
  },
  {
   "slug": "mataro-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "mijas-municipales-23m",
   "figura": 0
  },
  {
@@ -1604,7 +1632,15 @@
   "figura": 0
  },
  {
+  "slug": "san-fernando-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "san-sebastian-de-los-reyes-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "sant-cugat-municipales-23m",
   "figura": 0
  },
  {
@@ -1641,6 +1677,10 @@
  },
  {
   "slug": "torrejon-de-ardoz-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "torrent-municipales-23m",
   "figura": 0
  },
  {

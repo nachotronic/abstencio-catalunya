@@ -1,0 +1,281 @@
+{
+  "pieza": "las-rozas-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 50 secciones de Las Rozas,",
+      "cifra": "50",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones de Las Rozas, con el 60,5 %",
+      "cifra": "60,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "Uz sacó en mayo de 2023 el 60,5 % y 18 de 25 concejales.",
+      "cifra": "60,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 60,5 % y 18 de 25 concejales. Vox",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 60,5 % y 18 de 25 concejales. Vox fue",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales. Vox fue segundo, con el 13,0 %. En el 29N, el PP",
+      "cifra": "13,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "En el 29N, el PP sacó el 54,2 %.",
+      "cifra": "54,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de José de la Uz: 31.969 votos, el 60,5 % de",
+      "cifra": "31.969",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "de la Uz: 31.969 votos, el 60,5 % de los válidos, y",
+      "cifra": "60,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "60,5 % de los válidos, y 18 de los 25 concejales.",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 18 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno Vox (13,0 %, 3), el PSOE (12,6",
+      "cifra": "13,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "en el pleno Vox (13,0 %, 3), el PSOE (12,6 %, 3)",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Vox (13,0 %, 3), el PSOE (12,6 %, 3) y Más Madrid (6,4",
+      "cifra": "12,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "(13,0 %, 3), el PSOE (12,6 %, 3) y Más Madrid (6,4 %,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(12,6 %, 3) y Más Madrid (6,4 %, 1). La mayoría absoluta",
+      "cifra": "6,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_MM-VQ LAS ROZAS_pct\"])"
+    },
+    {
+      "texto": "%, 3) y Más Madrid (6,4 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_MM-VQ LAS ROZAS_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Con 18 de los 25 concejales,",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Con 18 de los 25 concejales, el PP tiene",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 1995: el 60,7 %.",
+      "cifra": "60,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 50 secciones censales.",
+      "cifra": "50",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Las Rozas, con el 54,2 %, por delante de Vox",
+      "cifra": "54,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "54,2 %, por delante de Vox (18,5 %), el PSOE (14,3 %)",
+      "cifra": "18,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (18,5 %), el PSOE (14,3 %) y Frente Amplio (7,6",
+      "cifra": "14,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(14,3 %) y Frente Amplio (7,6 %). El PP ganó en las",
+      "cifra": "7,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(7,6 %). El PP ganó en las 55 secciones. Generales",
+      "cifra": "55",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Las Rozas en 13; el PSOE, en 3 (1977,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Rozas en 13; el PSOE, en 3 (1977, 1979 y 1982),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "y 1982), y Ciudadanos, en 1 (abr. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"gen_cuenta\"][\"CS\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 74,1 % del censo, 6,2 puntos",
+      "cifra": "74,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 74,1 % del censo, 6,2 puntos menos que en",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 66,4 % del censo; en el de",
+      "cifra": "66,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 76,5 %. Son datos de barrios,",
+      "cifra": "76,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Las Rozas tenía 45.280 habitantes en 1996 y",
+      "cifra": "45.280",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "45.280 habitantes en 1996 y 99.448 en el padrón oficial",
+      "cifra": "99.448",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 119,6 % más. Es la 71.ª ciudad",
+      "cifra": "119,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 41.254 euros, está por encima",
+      "cifra": "41.254",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 17,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,3 % de sus vecinos nació",
+      "cifra": "17,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 64,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 64,5 % de los mayores de",
+      "cifra": "64,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 99.448 habitantes en el padrón",
+      "cifra": "99.448",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Las Rozas elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Las Rozas, de 45.280 a 99.448 habitantesPoblación",
+      "cifra": "45.280",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Las Rozas, de 45.280 a 99.448 habitantesPoblación",
+      "cifra": "99.448",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "64,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

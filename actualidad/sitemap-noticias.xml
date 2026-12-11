@@ -217,6 +217,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/caceres-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PP ganó en 46 de las 74 secciones de Cáceres y recuperó la alcaldía</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/cadiz-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -241,11 +249,27 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/chiclana-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Román ganó en 45 de las 56 secciones de Chiclana; en el 29N, el PP ganó en 43</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/cordoba-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Bellido ganó en 210 de las 255 secciones de Córdoba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/cornella-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PSC ganó en las 66 secciones de Cornellà, en las municipales y en el 29N</news:title>
     </news:news>
   </url>
   <url>
@@ -262,6 +286,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PSOE ganó en 81 de las 87 secciones de Dos Hermanas; en el 29N, el PP ganó en 48</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/el-ejido-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PP ganó El Ejido con el 47,2 % y Vox fue segundo; en el 29N, Vox ganó en 7 secciones</news:title>
     </news:news>
   </url>
   <url>
@@ -313,6 +345,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/guadalajara-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PSOE ganó en 43 de las 59 secciones de Guadalajara y gobierna el PP con Vox</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/hospitalet-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -358,6 +398,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PSOE ganó en 209 de las 277 secciones de Las Palmas de Gran Canaria</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/las-rozas-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PP ganó en las 50 secciones de Las Rozas, con el 60,5 %</news:title>
     </news:news>
   </url>
   <url>
@@ -438,6 +486,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Bote ganó en 61 de las 75 secciones de Mataró</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/mijas-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PSOE ganó Mijas por 512 votos y gobierna el PP tras una moción</news:title>
     </news:news>
   </url>
   <url>
@@ -537,11 +593,27 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/san-fernando-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Cavada ganó en 66 de las 70 secciones de San Fernando; en el 29N, el PP ganó en 46</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/san-sebastian-de-los-reyes-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PP ganó en 51 de las 54 secciones de Sanse y casi duplicó al PSOE</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/sant-cugat-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Junts ganó en 46 de las 52 secciones de Sant Cugat; en el 29N, el PP ganó en 29</news:title>
     </news:news>
   </url>
   <url>
@@ -614,6 +686,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PP ganó en las 81 secciones de Torrejón de Ardoz</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/torrent-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PSOE ganó Torrent por 1.719 votos y gobierna el PP</news:title>
     </news:news>
   </url>
   <url>

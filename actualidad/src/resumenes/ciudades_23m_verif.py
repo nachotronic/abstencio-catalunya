@@ -529,6 +529,37 @@ MANUAL['lorca-municipales-23m'] = {
     'el PSOE, en 24; Vox, en 1, y en 1 hubo empate.': {'1': ('c', "{V}['sec_gana_m23']['VOX']")},
     'en 8, y la UCD, en 1 (1977)': {'8': ('c', "{V}['gen_cuenta']['PP']")}}
 
+# Tanda 8
+MANUAL['caceres-municipales-23m'] = {'Cuatro años antes había ganado': ('c', "2023 - 2019")}
+MANUAL['mijas-municipales-23m'] = {'Cuatro alcaldes desde 2011': ('e', 'https://es.wikipedia.org/wiki/Mijas')}
+MANUAL['cornella-municipales-23m'] = {'Tres alcaldes desde 1979': ('e', "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Cornellà_de_Llobregat")}
+MANUAL['el-ejido-municipales-23m'] = {'15 de los 24 votos emitidos': ('e', 'https://www.andaluciainformacion.es/articulo/almeria/andalucia-almeria-julia-ibanez-toma-posesion-como-alcaldesa-ejido-seremos-cercanos-humildes-ambiciosos/202607311611053446429.html')}
+MANUAL['torrent-municipales-23m'] = {'a tres concejales de la mayoría': ('c', "{V}['m23_may'] - {V}['m23_g1_esc']")}
+
+MANUAL['sant-cugat-municipales-23m'] = {
+    'el PP (10,6 %, 3), la': {'3': ('c', "{V}['m23_PP_esc']")},
+    'la CUP (8,7 %, 2), Vox': {'2': ('c', "{V}['m23_CUP - AMUNT_esc']")},
+    'Vox (6,2 %, 2) y Sant': {'2': ('c', "{V}['m23_VOX_esc']")},
+    'Sant Cugat en Comú (5,9 %, 2). La': {'2': ('c', "{V}['m23_SCECP - C_esc']")},
+    'el PSC, en 3; el PP, en 1; la CUP,': {'1': ('c', "{V}['sec_gana_m23']['PP']")},
+    '3; el PP, en 1; la CUP, en 1, y Sant Cugat en Comú,': {'1': ('c', "{V}['sec_gana_m23']['CUP']")},
+    'y Sant Cugat en Comú, en 1. Toca': {'1': ('c', "{V}['sec_gana_m23']['COMUNS']")},
+    'ERC, en 2; Frente Amplio, en 2, y en 1 hubo empate.': {'2': ('c', "{V}['sec_gana_g26']['SUMAR']")},
+    'El PP ganó en 29 de las 52 secciones; el PSC': {'52': ('c', "{V}['secciones_g26']")}}
+MANUAL['caceres-municipales-23m'].update({'y Unidas Podemos (6,7 %, 2). La': {'2': ('c', "{V}['m23_PODEMOS-IU-AV -UNIDAS_esc']")}})
+MANUAL['mijas-municipales-23m'].update({
+    'Por Mi Pueblo, 13 de 25': {'13': ('c', "{V}['m23_PP_esc'] + {V}['m23_VOX_esc'] + {V}['m23_POR MI PUEBLO_esc']")},
+    'en 11; el PSOE, en 1, y en 1 hubo empate. Generales': {'1': ('c', "{V}['sec_gana_g26']['EMPATE']")}})
+MANUAL['guadalajara-municipales-23m'] = {'con sus 13 concejales': {'13': ('c', "{V}['m23_PP_esc'] + {V}['m23_VOX_esc']")}}
+MANUAL['cornella-municipales-23m'].update({
+    'el PP (9,6 %, 3) y Vox': {'3': ('c', "{V}['m23_PP_esc']")},
+    'El PSC ganó en las 66 secciones. Generales': {'66': ('c', "{V}['sec_gana_g26']['PSOE']")}})
+MANUAL['el-ejido-municipales-23m'].update({
+    'en 1; Almería Avanza, en 1, y el PSOE': {'1': ('c', "{V}['sec_gana_m23']['ALMERÍA AVANZA']")},
+    'Almería Avanza, en 1, y el PSOE, en 1. Toca': {'1': ('c', "{V}['sec_gana_m23']['PSOE']")},
+    'el PSOE, en 2 (1986 y 1989)': {'2': ('c', "{V}['gen_cuenta']['PSOE']")}})
+MANUAL['chiclana-municipales-23m'] = {'alcalde con 13 votos': {'13': ('c', "{V}['m23_PSOE-A_esc'] + {V}['m23_IU ANDALUCIA_esc']")}}
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)
