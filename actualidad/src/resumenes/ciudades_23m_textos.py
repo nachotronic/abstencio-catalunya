@@ -371,7 +371,7 @@ NOM26 = {'PP': 'el PP', 'PSOE': 'el PSOE', 'VOX': 'Vox', 'SUMAR': 'Frente Amplio
 
 
 ARTICULO = {'PRC': 'el', 'PP': 'el', 'PSOE': 'el', 'PSC': 'el', 'PNV': 'el', 'BNG': 'el', 'CDS': 'el', 'PSIB-PSOE': 'el', 'PSE-EE': 'el', 'PSE': 'el', 'UCD': 'la',
-            'CUP': 'la', 'PAR': 'el', 'CHA': 'la', 'PA': 'el', 'PSN': 'el'}
+            'CUP': 'la', 'PAR': 'el', 'CHA': 'la', 'PA': 'el', 'PSN': 'el', 'PCE': 'el', 'PSUC': 'el'}
 
 
 def art(nm, may=False):
