@@ -1,0 +1,371 @@
+{
+  "pieza": "cartagena-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 123 de las 182 secciones",
+      "cifra": "123",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 123 de las 182 secciones de Cartagena",
+      "cifra": "182",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones de Cartagena y MC, en 46",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"MC CARTAGENA\"])"
+    },
+    {
+      "texto": "Arroyo sacó en mayo de 2023 el 34,3 % y 10 de 27 concejales,",
+      "cifra": "34,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 34,3 % y 10 de 27 concejales, y",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 34,3 % y 10 de 27 concejales, y gobierna",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "2019, quedó segundo con el 25,7 %. En 2026 no salió",
+      "cifra": "25,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "del PP de Noelia Arroyo: 31.972 votos, el 34,3 % de",
+      "cifra": "31.972",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Arroyo: 31.972 votos, el 34,3 % de los válidos, y",
+      "cifra": "34,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "34,3 % de los válidos, y 10 de los 27 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "en el pleno MC Cartagena (25,7 %, 8), el PSOE (13,2",
+      "cifra": "25,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_MC CARTAGENA_pct\"])"
+    },
+    {
+      "texto": "pleno MC Cartagena (25,7 %, 8), el PSOE (13,2 %, 4),",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_MC CARTAGENA_esc\"])"
+    },
+    {
+      "texto": "Cartagena (25,7 %, 8), el PSOE (13,2 %, 4), Vox (12,6 %,",
+      "cifra": "13,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "(25,7 %, 8), el PSOE (13,2 %, 4), Vox (12,6 %, 4) y",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (13,2 %, 4), Vox (12,6 %, 4) y Sí Cartagena",
+      "cifra": "12,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,2 %, 4), Vox (12,6 %, 4) y Sí Cartagena (5,4",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "(12,6 %, 4) y Sí Cartagena (5,4 %, 1). La mayoría absoluta",
+      "cifra": "5,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_SI CARTAGENA_pct\"])"
+    },
+    {
+      "texto": "4) y Sí Cartagena (5,4 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_SI CARTAGENA_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "coalición con Vox: el PP tiene 10 concejales y Vox tenía",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "10 concejales y Vox tenía 4, 14 de 27. En mayo de",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "concejales y Vox tenía 4, 14 de 27. En mayo de 2026,",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "concejales y Vox tenía 4, 14 de 27. En mayo de 2026, MC,",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "es el del PP en 2011: el 58,2 %.",
+      "cifra": "58,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 123 de las 182 secciones",
+      "cifra": "123",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votada en 123 de las 182 secciones censales;",
+      "cifra": "182",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "censales; MC Cartagena, en 46; el PSOE, en 8; Sí Cartagena,",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"MC CARTAGENA\"])"
+    },
+    {
+      "texto": "Cartagena, en 46; el PSOE, en 8; Sí Cartagena, en 3,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 8; Sí Cartagena, en 3, y en 2 hubo empate.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"SI CARTAGENA\"])"
+    },
+    {
+      "texto": "Sí Cartagena, en 3, y en 2 hubo empate. El PSOE",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "empate. El PSOE ganó en las 5 secciones de Santa Lucía.",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][2])"
+    },
+    {
+      "texto": "votado en Cartagena, con el 39,5 %, por delante del PSOE",
+      "cifra": "39,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (25,7 %), Vox (25,5 %) y Frente",
+      "cifra": "25,7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables']['g26_PSOE_pct']"
+    },
+    {
+      "texto": "delante del PSOE (25,7 %), Vox (25,5 %) y Frente Amplio (3,6",
+      "cifra": "25,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(25,5 %) y Frente Amplio (3,6 %). El PP ganó en 147",
+      "cifra": "3,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (3,6 %). El PP ganó en 147 de las 179 secciones;",
+      "cifra": "147",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 147 de las 179 secciones; el PSOE,",
+      "cifra": "179",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "179 secciones; el PSOE, en 23; Vox, en 6; SALF, en",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "secciones; el PSOE, en 23; Vox, en 6; SALF, en 1, y en 2",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "en 23; Vox, en 6; SALF, en 1, y en 2 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"SALF\"])"
+    },
+    {
+      "texto": "Vox, en 6; SALF, en 1, y en 2 hubo empate. Generales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Cartagena en 10; el PSOE, en 5; la UCD,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Cartagena en 10; el PSOE, en 5; la UCD, en 1 (1977),",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 5; la UCD, en 1 (1977), y Vox, en 1",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "UCD, en 1 (1977), y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables']['gen_cuenta']['VOX']"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables']['part_m_menos']"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 59,8 % del censo, 7,3 puntos",
+      "cifra": "59,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 59,8 % del censo, 7,3 puntos menos que en",
+      "cifra": "7,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 51,6 % del censo; en el de",
+      "cifra": "51,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 69,8 %. La sección que menos",
+      "cifra": "69,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Cartagena Casco, se quedó en el 35,7 %. Son datos de barrios,",
+      "cifra": "35,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "Cartagena tenía 170.483 habitantes en 1996 y",
+      "cifra": "170.483",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "170.483 habitantes en 1996 y 221.398 en el padrón oficial",
+      "cifra": "221.398",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 29,9 % más. Es la 25.ª ciudad",
+      "cifra": "29,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.880 euros, está por debajo",
+      "cifra": "20.880",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 15,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 15,8 % de sus vecinos nació",
+      "cifra": "15,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 28,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 28,9 % de los mayores de",
+      "cifra": "28,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 221.398 habitantes en el padrón",
+      "cifra": "221.398",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Cartagena elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Cartagena, de 170.483 a 221.398 habitantesPoblación",
+      "cifra": "170.483",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Cartagena, de 170.483 a 221.398 habitantesPoblación",
+      "cifra": "221.398",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cartagena-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "28,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

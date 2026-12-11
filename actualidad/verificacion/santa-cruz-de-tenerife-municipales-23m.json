@@ -1,0 +1,336 @@
+{
+  "pieza": "santa-cruz-de-tenerife-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Santa Cruz de Tenerife por 1.110 votos y gobierna Bermúdez",
+      "cifra": "1.110",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "mayo de 2023, el PSOE sacó 10 concejales y Coalición",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "concejales y Coalición Canaria, 9. Bermúdez es alcalde",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Bermúdez es alcalde con los 5 del PP. En las generales",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "del 29N, el PSOE ganó en 98 de las 166 secciones",
+      "cifra": "98",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "el PSOE ganó en 98 de las 166 secciones y el PP, en",
+      "cifra": "166",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "166 secciones y el PP, en 68.",
+      "cifra": "68",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "PSOE de Patricia Hernández: 27.142 votos, el 30,2 % de",
+      "cifra": "27.142",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Hernández: 27.142 votos, el 30,2 % de los válidos, y",
+      "cifra": "30,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "30,2 % de los válidos, y 10 de los 27 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "pleno Coalición Canaria (28,9 %, 9), el PP (16,1 %,",
+      "cifra": "28,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_CCA_pct\"])"
+    },
+    {
+      "texto": "Coalición Canaria (28,9 %, 9), el PP (16,1 %, 5)",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_CCA_esc\"])"
+    },
+    {
+      "texto": "Canaria (28,9 %, 9), el PP (16,1 %, 5) y Vox (8,8 %,",
+      "cifra": "16,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(28,9 %, 9), el PP (16,1 %, 5) y Vox (8,8 %, 3). La",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "el PP (16,1 %, 5) y Vox (8,8 %, 3). La mayoría absoluta",
+      "cifra": "8,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(16,1 %, 5) y Vox (8,8 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Bermúdez (CC) a la alcaldía, con 14 de los 27 concejales,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "la alcaldía, con 14 de los 27 concejales, 9 de CC",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "14 de los 27 concejales, 9 de CC y 5 del PP.",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables']['m23_g2_esc']"
+    },
+    {
+      "texto": "27 concejales, 9 de CC y 5 del PP.",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "es el de ATI en 1987: el 65,6 %.",
+      "cifra": "65,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"hist\"][\"1987\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 98 de las 165 secciones",
+      "cifra": "98",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 98 de las 165 secciones censales;",
+      "cifra": "165",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "censales; Coalición Canaria, en 54; el PP, en 12, y en",
+      "cifra": "54",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CC\"])"
+    },
+    {
+      "texto": "Canaria, en 54; el PP, en 12, y en 1 hubo empate.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "en 54; el PP, en 12, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "votado en Santa Cruz, con el 31,4 %, por delante del PP",
+      "cifra": "31,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "31,4 %, por delante del PP (30,9 %), Vox (18,1 %) y Coalición",
+      "cifra": "30,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (30,9 %), Vox (18,1 %) y Coalición Canaria",
+      "cifra": "18,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(18,1 %) y Coalición Canaria (8,6 %). El PSOE ganó en",
+      "cifra": "8,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"g26_CC_pct\"])"
+    },
+    {
+      "texto": "(8,6 %). El PSOE ganó en 98 de las 166 secciones;",
+      "cifra": "98",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "El PSOE ganó en 98 de las 166 secciones; el PP, en",
+      "cifra": "166",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "166 secciones; el PP, en 68. Generales y municipales",
+      "cifra": "68",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Santa Cruz en 8; el PP, en 6; la UCD,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Santa Cruz en 8; el PP, en 6; la UCD, en 2 (1977",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "8; el PP, en 6; la UCD, en 2 (1977 y 1979), y Podemos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 54,1 % del censo, 9,5 puntos",
+      "cifra": "54,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 54,1 % del censo, 9,5 puntos menos que en",
+      "cifra": "9,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 46,2 % del censo; en el de",
+      "cifra": "46,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 60,3 %. La sección que menos",
+      "cifra": "60,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Suroeste, se quedó en el 32,0 %. Son datos de barrios,",
+      "cifra": "32,0",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables']['part_sec_min']"
+    },
+    {
+      "texto": "Santa Cruz tenía 203.787 habitantes en 1996 y",
+      "cifra": "203.787",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "203.787 habitantes en 1996 y 212.301 en el padrón oficial",
+      "cifra": "212.301",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 4,2 % más. Es la 28.ª ciudad",
+      "cifra": "4,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.966 euros, está por encima",
+      "cifra": "23.966",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 18,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 18,7 % de sus vecinos nació",
+      "cifra": "18,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 37,3 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 37,3 % de los mayores de",
+      "cifra": "37,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 212.301 habitantes en el padrón",
+      "cifra": "212.301",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Santa Cruz elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Santa Cruz de Tenerife, de 203.787 a 212.301 habitantesPoblación",
+      "cifra": "203.787",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de Tenerife, de 203.787 a 212.301 habitantesPoblación",
+      "cifra": "212.301",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Tres veces sin la lista más",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Santa_Cruz_de_Tenerife"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "37,3 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

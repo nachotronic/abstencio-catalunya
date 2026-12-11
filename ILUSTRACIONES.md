@@ -20,7 +20,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (245)
+## Pendientes (254)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
@@ -37,20 +37,29 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 | 2026-12-11 | [`mayorias-absolutas-ayuntamientos-23m`](https://mapaelectoral.es/actualidad/mayorias-absolutas-ayuntamientos-23m/) | Tres de cada cuatro ayuntamientos tienen una lista con mayoría absoluta | primer gráfico de la pieza |
 | 2026-12-11 | [`a-coruna-municipales-23m`](https://mapaelectoral.es/actualidad/a-coruna-municipales-23m/) | El PP ganó A Coruña por 5.985 votos y gobierna Inés Rey | primer gráfico de la pieza |
 | 2026-12-11 | [`alicante-municipales-23m`](https://mapaelectoral.es/actualidad/alicante-municipales-23m/) | Barcala ganó en 205 de las 246 secciones de Alicante y gobierna en minoría | primer gráfico de la pieza |
+| 2026-12-11 | [`almeria-municipales-23m`](https://mapaelectoral.es/actualidad/almeria-municipales-23m/) | Vázquez ganó en 122 de las 132 secciones de Almería | primer gráfico de la pieza |
 | 2026-12-11 | [`badalona-municipales-23m`](https://mapaelectoral.es/actualidad/badalona-municipales-23m/) | Albiol ganó en 145 de las 149 secciones de Badalona; el PP del 29N, en 8 | primer gráfico de la pieza |
 | 2026-12-11 | [`barcelona-municipales-23m`](https://mapaelectoral.es/actualidad/barcelona-municipales-23m/) | Trias ganó Barcelona por 17.556 votos y gobierna Collboni | primer gráfico de la pieza |
 | 2026-12-11 | [`bilbao-municipales-23m`](https://mapaelectoral.es/actualidad/bilbao-municipales-23m/) | El PNV ganó en 244 de las 273 secciones de Bilbao; en el 29N, en 28 | primer gráfico de la pieza |
+| 2026-12-11 | [`cartagena-municipales-23m`](https://mapaelectoral.es/actualidad/cartagena-municipales-23m/) | El PP ganó en 123 de las 182 secciones de Cartagena y MC, en 46 | primer gráfico de la pieza |
 | 2026-12-11 | [`cordoba-municipales-23m`](https://mapaelectoral.es/actualidad/cordoba-municipales-23m/) | Bellido ganó en 210 de las 255 secciones de Córdoba | primer gráfico de la pieza |
 | 2026-12-11 | [`elche-municipales-23m`](https://mapaelectoral.es/actualidad/elche-municipales-23m/) | El PSOE ganó Elche por 1.479 votos y gobierna el PP con Vox | primer gráfico de la pieza |
 | 2026-12-11 | [`gijon-municipales-23m`](https://mapaelectoral.es/actualidad/gijon-municipales-23m/) | El PSOE ganó Gijón por 406 votos y gobierna Carmen Moriyón | primer gráfico de la pieza |
 | 2026-12-11 | [`granada-municipales-23m`](https://mapaelectoral.es/actualidad/granada-municipales-23m/) | Carazo ganó en 108 de las 179 secciones de Granada | primer gráfico de la pieza |
 | 2026-12-11 | [`hospitalet-municipales-23m`](https://mapaelectoral.es/actualidad/hospitalet-municipales-23m/) | El PSC ganó en 194 de las 195 secciones de L'Hospitalet y en las 197 del 29N | primer gráfico de la pieza |
+| 2026-12-11 | [`jerez-municipales-23m`](https://mapaelectoral.es/actualidad/jerez-municipales-23m/) | García-Pelayo ganó en 107 de las 166 secciones de Jerez | primer gráfico de la pieza |
 | 2026-12-11 | [`las-palmas-de-gran-canaria-municipales-23m`](https://mapaelectoral.es/actualidad/las-palmas-de-gran-canaria-municipales-23m/) | El PSOE ganó en 209 de las 277 secciones de Las Palmas de Gran Canaria | primer gráfico de la pieza |
 | 2026-12-11 | [`madrid-municipales-23m`](https://mapaelectoral.es/actualidad/madrid-municipales-23m/) | Almeida ganó en 2.137 de las 2.450 secciones de Madrid | primer gráfico de la pieza |
 | 2026-12-11 | [`malaga-municipales-23m`](https://mapaelectoral.es/actualidad/malaga-municipales-23m/) | De la Torre ganó en 353 de las 435 secciones de Málaga | primer gráfico de la pieza |
+| 2026-12-11 | [`mostoles-municipales-23m`](https://mapaelectoral.es/actualidad/mostoles-municipales-23m/) | El PP ganó en 132 de las 139 secciones de Móstoles | primer gráfico de la pieza |
 | 2026-12-11 | [`murcia-municipales-23m`](https://mapaelectoral.es/actualidad/murcia-municipales-23m/) | El PP ganó en 360 de las 387 secciones de Murcia | primer gráfico de la pieza |
+| 2026-12-11 | [`oviedo-municipales-23m`](https://mapaelectoral.es/actualidad/oviedo-municipales-23m/) | Canteli ganó en 156 de las 174 secciones de Oviedo | primer gráfico de la pieza |
 | 2026-12-11 | [`palma-municipales-23m`](https://mapaelectoral.es/actualidad/palma-municipales-23m/) | El PP gobierna Palma con 11 de 29 concejales y Vox fue tercero con el 20,5 % | primer gráfico de la pieza |
+| 2026-12-11 | [`pamplona-municipales-23m`](https://mapaelectoral.es/actualidad/pamplona-municipales-23m/) | UPN ganó Pamplona por 2.939 votos y gobierna Asiron | primer gráfico de la pieza |
+| 2026-12-11 | [`sabadell-municipales-23m`](https://mapaelectoral.es/actualidad/sabadell-municipales-23m/) | Farrés ganó en 152 de las 158 secciones de Sabadell | primer gráfico de la pieza |
+| 2026-12-11 | [`santa-cruz-de-tenerife-municipales-23m`](https://mapaelectoral.es/actualidad/santa-cruz-de-tenerife-municipales-23m/) | El PSOE ganó Santa Cruz de Tenerife por 1.110 votos y gobierna Bermúdez | primer gráfico de la pieza |
 | 2026-12-11 | [`sevilla-municipales-23m`](https://mapaelectoral.es/actualidad/sevilla-municipales-23m/) | El PSOE ganó en más secciones de Sevilla que el PP, pero el PP sacó 22.574 votos más | primer gráfico de la pieza |
+| 2026-12-11 | [`terrassa-municipales-23m`](https://mapaelectoral.es/actualidad/terrassa-municipales-23m/) | Ballart ganó en 113 de las 141 secciones de Terrassa; el PSC del 29N, en 114 | primer gráfico de la pieza |
 | 2026-12-11 | [`valencia-municipales-23m`](https://mapaelectoral.es/actualidad/valencia-municipales-23m/) | Catalá gobierna València con 13 concejales de 33: el PP ganó en 464 de 591 secciones | primer gráfico de la pieza |
 | 2026-12-11 | [`valladolid-municipales-23m`](https://mapaelectoral.es/actualidad/valladolid-municipales-23m/) | El PSOE ganó Valladolid por 759 votos y gobierna el PP | primer gráfico de la pieza |
 | 2026-12-11 | [`vigo-municipales-23m`](https://mapaelectoral.es/actualidad/vigo-municipales-23m/) | Caballero ganó en 239 de las 241 secciones de Vigo | primer gráfico de la pieza |

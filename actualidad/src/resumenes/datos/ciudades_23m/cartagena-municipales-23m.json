@@ -1,0 +1,479 @@
+{
+ "slug": "cartagena-municipales-23m",
+ "cod": "30016",
+ "nombre": "Cartagena",
+ "titulo": "El PP ganó en 123 de las 182 secciones de Cartagena y MC, en 46",
+ "entradilla": "Noelia Arroyo sacó en mayo de 2023 el 34,3 % y 10 de 27 concejales, y gobierna con Vox. MC, la lista más votada en 2019, quedó segundo con el 25,7 %. En 2026 no salió adelante una moción de censura.",
+ "tuit": "Cartagena, mayo de 2023: el PP gana en 123 de las 182 secciones y MC, en 46.\n\nEn 2015 y en 2019 no gobernó la lista más votada. El mapa:",
+ "lugar": "Cartagena",
+ "antetitulo": "Cartagena, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Cartagena",
+   "Wikipedia, anexo de alcaldes de Cartagena"
+  ],
+  [
+   "https://www.elespanol.com/espana/20260519/purga-abascal-deja-pp-sin-alcaldia-cartagena-mocion-censura-apoyan-exediles-vox/1003744250622_0.html",
+   "El Español, la moción de censura de Cartagena (19-5-2026)"
+  ],
+  [
+   "https://www.eldebate.com/espana/20260527/dos-exconcejales-vox-dan-marcha-atras-frustran-mocion-censura-cartagena_422378.html",
+   "El Debate, dos exconcejales de Vox frustran la moción de censura (27-5-2026)"
+  ]
+ ],
+ "variables": {
+  "pob26": 221398,
+  "pob22": 216961,
+  "pob96": 170483,
+  "crec96": 29.86514784465313,
+  "crec22": 4437,
+  "puesto": 25,
+  "m23_part": 59.840247654354016,
+  "m23_censo": 156993,
+  "m23_votantes": 93945,
+  "m23_esc": 27,
+  "m23_may": 14,
+  "m23_g1_pct": 34.32276626123176,
+  "m23_g1_votos": 31972,
+  "m23_g1_esc": 10,
+  "m23_g2_pct": 25.70772187094073,
+  "m23_g2_votos": 23947,
+  "m23_g2_esc": 8,
+  "m23_dif_votos": 8025,
+  "m23_n_listas": 14,
+  "m23_PP_pct": 34.32276626123176,
+  "m23_PP_votos": 31972,
+  "m23_PP_esc": 10,
+  "m23_MC CARTAGENA_pct": 25.70772187094073,
+  "m23_MC CARTAGENA_votos": 23947,
+  "m23_MC CARTAGENA_esc": 8,
+  "m23_PSOE_pct": 13.197925948191646,
+  "m23_PSOE_votos": 12294,
+  "m23_PSOE_esc": 4,
+  "m23_VOX_pct": 12.617148500821248,
+  "m23_VOX_votos": 11753,
+  "m23_VOX_esc": 4,
+  "m23_SI CARTAGENA_pct": 5.44706981138152,
+  "m23_SI CARTAGENA_votos": 5074,
+  "m23_SI CARTAGENA_esc": 1,
+  "m23_PODEMOS+IZQUIERDA UNIDA-VERDES+AV_pct": 3.977413017573617,
+  "m23_PODEMOS+IZQUIERDA UNIDA-VERDES+AV_votos": 3705,
+  "m23_PODEMOS+IZQUIERDA UNIDA-VERDES+AV_esc": 0,
+  "m23_MR-VE_pct": 1.2957456173310002,
+  "m23_MR-VE_votos": 1207,
+  "m23_MR-VE_esc": 0,
+  "m23_CS_pct": 1.133643224442035,
+  "m23_CS_votos": 1056,
+  "m23_CS_esc": 0,
+  "m23_PCT_pct": 0.44014557009586586,
+  "m23_PCT_votos": 410,
+  "m23_PCT_esc": 0,
+  "m23_PCAN_pct": 0.3220577342164872,
+  "m23_PCAN_votos": 300,
+  "m23_PCAN_esc": 0,
+  "m23_ESCAÑOS EN BLANCO_pct": 0.3123960021899926,
+  "m23_ESCAÑOS EN BLANCO_votos": 291,
+  "m23_ESCAÑOS EN BLANCO_esc": 0,
+  "m23_INXCART_pct": 0.25227855846958164,
+  "m23_INXCART_votos": 235,
+  "m23_INXCART_esc": 0,
+  "m23_POR MI REGIÓN_pct": 0.11808783587937864,
+  "m23_POR MI REGIÓN_votos": 110,
+  "m23_POR MI REGIÓN_esc": 0,
+  "m23_CONTIGO_pct": 0.11379373275649214,
+  "m23_CONTIGO_votos": 106,
+  "m23_CONTIGO_esc": 0,
+  "dif_1_4": 21.705617760410515,
+  "rank_dif_1_4": 5,
+  "rank_g1_pct": 22,
+  "n_esc27": 27,
+  "may27": 14,
+  "gana_mun": {
+   "1979": "PSOE",
+   "1983": "PSOE",
+   "1987": "PCAN",
+   "1991": "PSOE",
+   "1995": "PP",
+   "1999": "PP",
+   "2003": "PP",
+   "2007": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2019": "MC CARTAGENA",
+   "2023": "PP"
+  },
+  "mun_cuenta": {
+   "PP": 7,
+   "MC CARTAGENA": 1,
+   "PSOE": 3,
+   "PCAN": 1
+  },
+  "g26_part": 78.238090740216,
+  "g26_g1": "PP",
+  "g26_g1_pct": 39.46463833833102,
+  "g26_g2": "PSOE",
+  "g26_g2_pct": 25.696222075948544,
+  "g26_g1_votos": 48564,
+  "g26_g2_votos": 31621,
+  "g26_PP_pct": 39.46463833833102,
+  "g26_PP_votos": 48564,
+  "g26_PSOE_pct": 25.696222075948544,
+  "g26_PSOE_votos": 31621,
+  "g26_VOX_pct": 25.520693662286583,
+  "g26_VOX_votos": 31405,
+  "g26_FA_pct": 3.6194609002332254,
+  "g26_FA_votos": 4454,
+  "g26_SALF_pct": 2.6873725184264203,
+  "g26_SALF_votos": 3307,
+  "g26_ESCAÑOS EN BLANCO_pct": 0.5160210309043777,
+  "g26_ESCAÑOS EN BLANCO_votos": 635,
+  "g23_part": 67.174122328477,
+  "gen_gana": {
+   "1977": "UCD",
+   "1979": "PSOE",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PSOE",
+   "1993": "PP",
+   "1996": "PP",
+   "2000": "PP",
+   "2004": "PP",
+   "2008": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2016": "PP",
+   "abr. 2019": "PSOE",
+   "nov. 2019": "VOX",
+   "2023": "PP",
+   "29N": "PP"
+  },
+  "gen_n_pp": 10,
+  "gen_n_psoe": 5,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "UCD": 1,
+   "VOX": 1,
+   "PSOE": 5,
+   "PP": 10
+  },
+  "part_m_menos": 11,
+  "part_n": 12,
+  "dif_part_23": 7.333874674122981,
+  "dif_part_23_26": 18.39784308586198,
+  "secciones": 182,
+  "secciones_mapa": 182,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "PP": 123,
+   "MC CARTAGENA": 46,
+   "PSOE": 8,
+   "SI CARTAGENA": 3,
+   "EMPATE": 2
+  },
+  "barrios_m23": {
+   "PP": [
+    [
+     "Cartagena Casco",
+     42,
+     53
+    ],
+    [
+     "Canteras",
+     9,
+     9
+    ],
+    [
+     "El Algar",
+     7,
+     7
+    ],
+    [
+     "Rincón de San Ginés",
+     7,
+     7
+    ],
+    [
+     "La Aljorra",
+     3,
+     3
+    ],
+    [
+     "La Magdalena",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Santa Lucía",
+     5,
+     5
+    ]
+   ],
+   "SI CARTAGENA": [
+    [
+     "Pozo Estrecho",
+     3,
+     4
+    ]
+   ]
+  },
+  "empates_m23": 2,
+  "secciones_g26": 179,
+  "sec_gana_g26": {
+   "PP": 147,
+   "PSOE": 23,
+   "VOX": 6,
+   "EMPATE": 2,
+   "SALF": 1
+  },
+  "barrios_g26": {
+   "PP": [
+    [
+     "Cartagena Casco",
+     43,
+     50
+    ],
+    [
+     "San Antonio Abad",
+     28,
+     34
+    ],
+    [
+     "El Plan",
+     28,
+     33
+    ],
+    [
+     "Canteras",
+     9,
+     9
+    ],
+    [
+     "El Algar",
+     6,
+     7
+    ],
+    [
+     "Rincón de San Ginés",
+     6,
+     7
+    ],
+    [
+     "La Palma",
+     4,
+     4
+    ],
+    [
+     "La Aljorra",
+     3,
+     3
+    ],
+    [
+     "San Félix",
+     3,
+     3
+    ]
+   ],
+   "PSOE": [
+    [
+     "Santa Lucía",
+     4,
+     5
+    ]
+   ]
+  },
+  "sec_sin_g26": 4,
+  "renta_anyo": 2024,
+  "part_q1": 51.639755290341995,
+  "part_q5": 69.75476839237058,
+  "renta_q1_max": 17029.0,
+  "renta_q5_min": 25240.0,
+  "renta_min": 9851.0,
+  "renta_max": 34295.0,
+  "renta_min_sec": "Santa Lucía · secc. 05-006",
+  "renta_max_sec": "Cartagena Casco · secc. 03-028",
+  "part_sec_min": 35.706340378198,
+  "part_sec_max": 75.139146567718,
+  "part_sec_min_nom": "Cartagena Casco · secc. 04-005",
+  "part_sec_max_nom": "El Plan · secc. 10-028",
+  "ciudad_renta_uc": 20880.156797771044,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 42.23085731804082,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.15795404139936625,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.28870738141124414,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.18799179470533076,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 58.66923818707811,
+    "n_esc": 0,
+    "l1_pct": 29.86498223450454,
+    "l1_esc": 0,
+    "l1_votos": 18912,
+    "l2_pct": 27.316225819186734,
+    "l2_esc": 0,
+    "l2_votos": 17298,
+    "l3_pct": 23.29727595736281,
+    "l3_esc": 0,
+    "l3_votos": 14753
+   },
+   "1983": {
+    "part": 58.89023827035903,
+    "n_esc": 0,
+    "l1_pct": 48.2950419704319,
+    "l1_esc": 0,
+    "l1_votos": 33255,
+    "l2_pct": 25.62955647855006,
+    "l2_esc": 0,
+    "l2_votos": 17648,
+    "l3_pct": 17.944174968776323,
+    "l3_esc": 0,
+    "l3_votos": 12356
+   },
+   "1987": {
+    "part": 64.9971924002045,
+    "n_esc": 0,
+    "l1_pct": 34.51605717954429,
+    "l1_esc": 0,
+    "l1_votos": 26343,
+    "l2_pct": 33.935614051178575,
+    "l2_esc": 0,
+    "l2_votos": 25900,
+    "l3_pct": 17.520734791210806,
+    "l3_esc": 0,
+    "l3_votos": 13372
+   },
+   "1991": {
+    "part": 52.66290774817289,
+    "n_esc": 0,
+    "l1_pct": 44.01418252677538,
+    "l1_esc": 0,
+    "l1_votos": 30041,
+    "l2_pct": 26.516050576531434,
+    "l2_esc": 0,
+    "l2_votos": 18098,
+    "l3_pct": 12.003867961847831,
+    "l3_esc": 0,
+    "l3_votos": 8193
+   },
+   "1995": {
+    "part": 65.94670685928791,
+    "n_esc": 0,
+    "l1_pct": 48.58026030368764,
+    "l1_esc": 0,
+    "l1_votos": 44791,
+    "l2_pct": 30.136659436008678,
+    "l2_esc": 0,
+    "l2_votos": 27786,
+    "l3_pct": 10.64642082429501,
+    "l3_esc": 0,
+    "l3_votos": 9816
+   },
+   "1999": {
+    "part": 54.76167830647572,
+    "n_esc": 27,
+    "l1_pct": 50.608758631885216,
+    "l1_esc": 17,
+    "l1_votos": 40528,
+    "l2_pct": 28.823316392152947,
+    "l2_esc": 9,
+    "l2_votos": 23082,
+    "l3_pct": 5.64303642561906,
+    "l3_esc": 1,
+    "l3_votos": 4519
+   },
+   "2003": {
+    "part": 59.10212604403949,
+    "n_esc": 27,
+    "l1_pct": 55.695646138897885,
+    "l1_esc": 16,
+    "l1_votos": 48150,
+    "l2_pct": 29.880164715680376,
+    "l2_esc": 9,
+    "l2_votos": 25832,
+    "l3_pct": 5.212140841160413,
+    "l3_esc": 1,
+    "l3_votos": 4506
+   },
+   "2007": {
+    "part": 55.81983369059549,
+    "n_esc": 27,
+    "l1_pct": 55.2769944075331,
+    "l1_esc": 16,
+    "l1_votos": 46258,
+    "l2_pct": 30.803976865350606,
+    "l2_esc": 9,
+    "l2_votos": 25778,
+    "l3_pct": 7.537880598441757,
+    "l3_esc": 2,
+    "l3_votos": 6308
+   },
+   "2011": {
+    "part": 56.272446475696626,
+    "n_esc": 27,
+    "l1_pct": 58.17712238607015,
+    "l1_esc": 19,
+    "l1_votos": 48881,
+    "l2_pct": 17.486104664310112,
+    "l2_esc": 5,
+    "l2_votos": 14692,
+    "l3_pct": 5.988978945739755,
+    "l3_esc": 2,
+    "l3_votos": 5032
+   },
+   "2015": {
+    "part": 57.373680891044685,
+    "n_esc": 27,
+    "l1_pct": 30.737186126262976,
+    "l1_esc": 10,
+    "l1_votos": 26710,
+    "l2_pct": 17.834702754954083,
+    "l2_esc": 6,
+    "l2_votos": 15498,
+    "l3_pct": 16.91638472692122,
+    "l3_esc": 5,
+    "l3_votos": 14700
+   },
+   "2019": {
+    "part": 56.74302066607966,
+    "n_esc": 27,
+    "l1_pct": 27.44472984129896,
+    "l1_esc": 8,
+    "l1_votos": 23934,
+    "l2_pct": 25.470140354095953,
+    "l2_esc": 7,
+    "l2_votos": 22212,
+    "l3_pct": 21.674617007613982,
+    "l3_esc": 6,
+    "l3_votos": 18902
+   },
+   "2023": {
+    "part": 59.840247654354016,
+    "n_esc": 27,
+    "l1_pct": 34.32276626123176,
+    "l1_esc": 10,
+    "l1_votos": 31972,
+    "l2_pct": 25.70772187094073,
+    "l2_esc": 8,
+    "l2_votos": 23947,
+    "l3_pct": 13.197925948191646,
+    "l3_esc": 4,
+    "l3_votos": 12294
+   }
+  },
+  "max_g1_pct": 58.17712238607015,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 15.795404139936625,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 28.870738141124413,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 18.799179470533076,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": -1.8378387892609211,
+  "crec96_abs": 50915
+ }
+}

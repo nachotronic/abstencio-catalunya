@@ -360,6 +360,61 @@ MANUAL['a-coruna-municipales-23m'].update({
     'votos de 27: los 11': {'15': ('c', "{V}['m23_PSDEG-PSOE_esc'] + {V}['m23_B.N.G._esc']"), '27': ('c', "{V}['m23_esc']"), '11': ('c', "{V}['m23_PSDEG-PSOE_esc']")},
 })
 
+
+# ===== TANDA 3
+MANUAL.update({
+    'terrassa-municipales-23m': {
+        'Cuarenta años del PSC': ('e', 'https://xifres.terrassa.cat/A2020/dades/A20_19-07.pdf'),
+        '15 votos de 27': {'15': ('c', "{V}['m23_g1_esc'] + {V}['m23_ERC - AM_esc'] + {V}['m23_CM_esc']"), '27': ('c', "{V}['m23_esc']")},
+    },
+    'sabadell-municipales-23m': {
+        'Ocho años antes': ('c', "2023 - 2015"),
+    },
+    'mostoles-municipales-23m': {
+        'Tres veces sin la lista': ('e', 'https://es.wikipedia.org/wiki/Ayuntamiento_de_M%C3%B3stoles'),
+    },
+    'santa-cruz-de-tenerife-municipales-23m': {
+        'Tres veces sin la lista': ('e', WIKI + 'Santa_Cruz_de_Tenerife'),
+    },
+    'pamplona-municipales-23m': {
+        'con cinco concejales': ('e', 'https://es.wikipedia.org/wiki/Juli%C3%A1n_Balduz'),
+        '15 votos a favor y 11': ('e', 'https://www.pamplona.es/en/node/63977'),
+    },
+})
+
+# Tanda 3: correcciones de variable
+MANUAL['terrassa-municipales-23m'] = {
+    '6,6 %, 2). La mayoría': {'2': ('c', "{V}['m23_PP_esc']")},
+    'Junts (7,2 %, 2) y el PP': {'2': ('c', "{V}['m23_CM_esc']")},
+    'los 2 de Junts per Terrassa': {'2': ('c', "{V}['m23_CM_esc']")},
+    'Candela (PSC) tuvo 7': {'7': ('c', "{V}['m23_PSC-CP_esc']")},
+    'Marta Giménez (PP), 2': {'2': ('c', "{V}['m23_PP_esc']")},
+    'en 2 hubo empate. Generales': {'2': ('c', "{V}['sec_gana_g26']['EMPATE']")},
+    'Vox, en 2, y en 2 hubo': {'2': ('c', "{V}['sec_gana_g26']['VOX']")},
+    'y en 1 hubo empate. El PSC': {'1': ('c', "{V}['sec_gana_m23']['EMPATE']")},
+    **MANUAL['terrassa-municipales-23m'],
+}
+MANUAL['sabadell-municipales-23m'].update({
+    'Crida per Sabadell (10,3 %, 3)': {'3': ('c', "{V}['m23_CPS - AMUNT_esc']")},
+    'Crida per Sabadell, en 3': {'3': ('c', "{V}['sec_gana_m23']['CPS - AMUNT']")},
+})
+MANUAL['cartagena-municipales-23m'] = {
+    'Vox tenía 4, 14 de 27': {'4': ('c', "{V}['m23_VOX_esc']"), '14': ('c', "{V}['m23_g1_esc'] + {V}['m23_VOX_esc']"), '27': ('c', "{V}['m23_esc']")},
+    'del PSOE (25,7 %), Vox': {'25,7': ('c', "{V}['g26_PSOE_pct']")},
+    'Vox, en 1 (nov. 2019)': {'1': ('c', "{V}['gen_cuenta']['VOX']")},
+    'en 11 de las 12 elecciones': {'11': ('c', "{V}['part_m_menos']"), '12': ('c', "{V}['n_mun']")},
+}
+MANUAL['jerez-municipales-23m'] = {'gobernó la ciudad 24 años': {'24': ('c', "2003 - 1979")}}
+MANUAL['santa-cruz-de-tenerife-municipales-23m'].update({
+    'del 29N, el PSOE ganó en 98': {'98': ('c', "{V}['sec_gana_g26']['PSOE']"), '166': ('c', "{V}['secciones_g26']")},
+    'El PSOE ganó en 98 de las 166': {'98': ('c', "{V}['sec_gana_g26']['PSOE']"), '166': ('c', "{V}['secciones_g26']")},
+    '14 de los 27 concejales, 9 de CC': {'14': ('c', "{V}['m23_g2_esc'] + {V}['m23_PP_esc']"), '27': ('c', "{V}['m23_esc']"), '9': ('c', "{V}['m23_g2_esc']")},
+    'se quedó en el 32,0 %': {'32,0': ('c', "{V}['part_sec_min']")},
+})
+MANUAL['pamplona-municipales-23m'].update({
+    'en 11 de las 12 elecciones': {'11': ('c', "{V}['part_m_menos']"), '12': ('c', "{V}['n_mun']")},
+})
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)
