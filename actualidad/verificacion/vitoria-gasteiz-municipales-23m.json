@@ -1,0 +1,338 @@
+{
+  "pieza": "vitoria-gasteiz-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "EH Bildu ganó Vitoria por 936 votos y gobierna el",
+      "cifra": "936",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "Cuatro listas quedaron en mayo",
+      "cifra": "Cuatro",
+      "calculo": "len([k for k in [k for k in json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'] if k.startswith('m23_') and k.endswith('_pct') and not k.startswith(('m23_g1_', 'm23_g2_'))] if json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][k] > 19])"
+    },
+    {
+      "texto": "en mayo de 2023 entre el 19,7 % y el 22,8 %. Maider",
+      "cifra": "19,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_EAJ-PNV_pct\"])"
+    },
+    {
+      "texto": "2023 entre el 19,7 % y el 22,8 %. Maider Etxebarria,",
+      "cifra": "22,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada con el 22,8 % (24.845 votos); el",
+      "cifra": "22,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "más votada con el 22,8 % (24.845 votos); el PSE-EE, segundo,",
+      "cifra": "24.845",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "el PSE-EE, segundo, con el 21,9 %; el PP, con el 20,1",
+      "cifra": "21,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "el 21,9 %; el PP, con el 20,1 %, y el PNV, que tenía",
+      "cifra": "20,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "tenía la alcaldía, con el 19,7 %. Cuatro partidos en",
+      "cifra": "19,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_EAJ-PNV_pct\"])"
+    },
+    {
+      "texto": "alcaldía, con el 19,7 %. Cuatro partidos en 3,1 puntos.",
+      "cifra": "Cuatro",
+      "calculo": "len([k for k in [k for k in json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'] if k.startswith('m23_') and k.endswith('_pct') and not k.startswith(('m23_g1_', 'm23_g2_'))] if json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][k] > 19])"
+    },
+    {
+      "texto": "19,7 %. Cuatro partidos en 3,1 puntos. EH Bildu sacó",
+      "cifra": "3,1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['dif_1_4']"
+    },
+    {
+      "texto": "3,1 puntos. EH Bildu sacó 7 concejales y los otros",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "7 concejales y los otros tres, 6 cada uno. Elkarrekin",
+      "cifra": "tres",
+      "calculo": "len([k for k in [k for k in json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'] if k.startswith('m23_') and k.endswith('_esc') and not k.startswith(('m23_g1_', 'm23_g2_'))] if json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][k] == 6])"
+    },
+    {
+      "texto": "concejales y los otros tres, 6 cada uno. Elkarrekin",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "Con 27 concejales, la mayoría",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "la mayoría absoluta es de 14, y la izquierda abertzale",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "y Elkarrekin no llegaban: 9. El 17 de junio de 2023,",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['m23_EH BILDU_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['m23_PODEMOS, EZKER ANITZA / IU, BERDEAK EQUO, ALIANZA_esc']"
+    },
+    {
+      "texto": "las municipales de 1987 (32,3 %). Después llegaron",
+      "cifra": "32,3",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['hist']['1987']['l1_pct']"
+    },
+    {
+      "texto": "Maroto volvió a ganar, con el 29,8 % y nueve concejales,",
+      "cifra": "29,8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['hist']['2015']['l1_pct']"
+    },
+    {
+      "texto": "a ganar, con el 29,8 % y nueve concejales, pero Gorka",
+      "cifra": "nueve",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['hist']['2015']['l1_esc']"
+    },
+    {
+      "texto": "sido la lista más votada cinco partidos distintos:",
+      "cifra": "cinco",
+      "calculo": "len(set(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['gana_mun'].values()))"
+    },
+    {
+      "texto": "ganadora nunca ha pasado del 35,4 %.",
+      "cifra": "35,4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['max_g1_pct']"
+    },
+    {
+      "texto": "Bildu fue la más votada en 66 de las 166 secciones",
+      "cifra": "66",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "la más votada en 66 de las 166 secciones y el PSE-EE,",
+      "cifra": "166",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones y el PSE-EE, en 59. El PP ganó en 31, sobre",
+      "cifra": "59",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSE-EE, en 59. El PP ganó en 31, sobre todo en el Ensanche,",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['sec_gana_m23']['PP']"
+    },
+    {
+      "texto": "Mendizorrotza, y el PNV solo en 9, aunque en el conjunto",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['sec_gana_m23']['PNV']"
+    },
+    {
+      "texto": "conjunto de la ciudad quedó a 0,4 puntos del PP: su voto",
+      "cifra": "0,4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['m23_PP_pct'] - json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['m23_EAJ-PNV_pct']"
+    },
+    {
+      "texto": "socialista: el PSOE sacó el 30,8 %, EH Bildu el 24,2",
+      "cifra": "30,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "sacó el 30,8 %, EH Bildu el 24,2 %, el PP el 22,2 % y",
+      "cifra": "24,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+    },
+    {
+      "texto": "Bildu el 24,2 %, el PP el 22,2 % y el PNV el 11,4 %,",
+      "cifra": "22,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "PP el 22,2 % y el PNV el 11,4 %, 8,3 puntos menos",
+      "cifra": "11,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"g26_PNV_pct\"])"
+    },
+    {
+      "texto": "22,2 % y el PNV el 11,4 %, 8,3 puntos menos que en",
+      "cifra": "8,3",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['m23_EAJ-PNV_pct'] - json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['g26_PNV_pct']"
+    },
+    {
+      "texto": "PSOE fue el más votado en 114 de las 166 secciones.",
+      "cifra": "114",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votado en 114 de las 166 secciones. Generales",
+      "cifra": "166",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "el más votado en Vitoria 11 veces de 17; el PP,",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['gen_n_psoe']"
+    },
+    {
+      "texto": "votado en Vitoria 11 veces de 17; el PP, 3; Podemos,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "Vitoria 11 veces de 17; el PP, 3; Podemos, en 2015 y",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['gen_n_pp']"
+    },
+    {
+      "texto": "municipales de 2023 movilizaron al 57,8 % del censo de Vitoria,",
+      "cifra": "57,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "serie desde 1991. Fueron 8,8 puntos menos que en",
+      "cifra": "8,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "la brecha se repite en las 12 municipales desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "unidad de consumo votó el 51,6 %; en el de más renta,",
+      "cifra": "51,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "%; en el de más renta, el 63,4 %. La sección más abstencionista",
+      "cifra": "63,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "de Arriaga-Lakua, con el 44,1 %.",
+      "cifra": "44,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "Vitoria-Gasteiz ha ganado 48.620 habitantes desde 1996,",
+      "cifra": "48.620",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"crec96_abs\"])"
+    },
+    {
+      "texto": "habitantes desde 1996, un 22,7 %, y tiene 262.854 según",
+      "cifra": "22,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "1996, un 22,7 %, y tiene 262.854 según el padrón oficial",
+      "cifra": "262.854",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "media por unidad de consumo (26.917 euros) supera a la de",
+      "cifra": "26.917",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "supera a la de España y el 42,3 % de sus mayores de",
+      "cifra": "42,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "Vitoria seguirá eligiendo 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Etxebarria repetirá",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "Cinco partidos han ganado",
+      "cifra": "Cinco",
+      "calculo": "len(set(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['gana_mun'].values()))"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Vitoria-Gasteiz, de 214.234 a 262.854 habitantesPoblación",
+      "cifra": "214.234",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Vitoria-Gasteiz, de 214.234 a 262.854 habitantesPoblación",
+      "cifra": "262.854",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "PP. Es la segunda vez en tres elecciones que la lista",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Vitoria"
+    },
+    {
+      "texto": "elegida alcaldesa con los seis votos de su grupo, los",
+      "fuente": "https://www.ondavasca.com/maider-etxebarria-pse-proclamada-alcaldesa-de-vitoria-con-el-apoyo-de-pnv-y-pp/"
+    },
+    {
+      "texto": "seis votos de su grupo, los seis del PNV y los seis del",
+      "fuente": "https://www.ondavasca.com/maider-etxebarria-pse-proclamada-alcaldesa-de-vitoria-con-el-apoyo-de-pnv-y-pp/"
+    },
+    {
+      "texto": "grupo, los seis del PNV y los seis del PP, frente a Rocío",
+      "fuente": "https://www.ondavasca.com/maider-etxebarria-pse-proclamada-alcaldesa-de-vitoria-con-el-apoyo-de-pnv-y-pp/"
+    },
+    {
+      "texto": "Ángel Cuerda fue alcalde veinte años, de 1979 a 1999,",
+      "fuente": "https://es.wikipedia.org/wiki/Jos%C3%A9_%C3%81ngel_Cuerda"
+    },
+    {
+      "texto": "Maroto (PP, 2011-2015), los tres al frente de la lista",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Vitoria"
+    },
+    {
+      "texto": "tercero, fue elegido alcalde con 14 votos: los suyos, los",
+      "fuente": "https://orain.eus/es/politica/elecciones/municipales-forales/2015/06/13/urtaran-alcalde-vitoria--el-candidato-jeltzale-gobernara-gasteiz/"
+    },
+    {
+      "texto": "Seis alcaldes y dos pactos",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Vitoria"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "En ninguna de las 30 ciudades más pobladas",
+      "motivo": "las 30 ciudades de la serie"
+    },
+    {
+      "texto": "España quedaron tan cerca las cuatro primeras listas en mayo",
+      "motivo": "definición de la comparación: distancia entre la primera y la cuarta lista"
+    },
+    {
+      "texto": "42,3 % de sus mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

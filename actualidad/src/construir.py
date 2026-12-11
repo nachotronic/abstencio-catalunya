@@ -8,7 +8,7 @@ del estándar de verificación y el pie, y escribe además el índice y el sitem
 Uso, desde la raíz del repositorio: python3 actualidad/src/construir.py && node actualidad/src/miniaturas.mjs
 También rellena la franja «Actualidad» de la portada (index.html y la plantilla de generales-2026).
 """
-import datetime, html, json, os, re, sys
+import datetime, html, json, os, pathlib, re, sys
 from zoneinfo import ZoneInfo
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -6546,6 +6546,20 @@ PIEZAS += [dict(
     fuentes=[INTERIOR, ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
     enlaces=[], lugar='España')]
 ANTETITULOS['mayorias-absolutas-ayuntamientos-23m'] = 'Mayorías absolutas'
+# Las 30 ciudades más grandes ante el 23-M (Nacho, 11-12-2026: «Haz 30 piezas mas. De los municipios mas grandes con historia electoral,
+# alcaldes dataos socioeconomicos y mapas interactivos»). Título, entradilla y fuentes, de actualidad/src/resumenes/ciudades_23m.py.
+for _f in sorted((pathlib.Path(__file__).parent / 'resumenes/datos/ciudades_23m').glob('*.json')):
+    _j = json.loads(_f.read_text(encoding='utf-8'))
+    PIEZAS += [dict(
+        slug=_j['slug'], fecha='2026-12-11', titulo=_j['titulo'], serie='29n', figura=0, descripcion=_j['entradilla'],
+        compara=f'Las municipales en {_j["lugar"]} desde 1979 y las generales desde 1977, hasta el 29N; el voto de cada sección censal en las municipales de 2023 y en el 29N, y la renta, la edad y el origen de sus vecinos.',
+        limites='La lista más votada no siempre gobierna: los alcaldes y los pactos salen de las fuentes citadas. Generales y municipales no son comparables uno a uno. Los concejales de 1999 a 2023 son el reparto calculado con los votos de Interior (coincide con el oficial de 2023); antes de 1999 no hay padrón con el que fijar su número. Los datos por sección describen barrios, no personas, y no explican por qué se vota como se vota. Las secciones son las de 2023; el cambio desde la elección anterior solo se da en las que conservan el código y no cambiaron su censo más de un 15 %. Sin voto exterior. 29N: escrutinio provisional.',
+        calculo="Porcentajes sobre votos válidos (candidaturas y blancos), con todas las candidaturas, también las listas locales; empates en gris. Concejales: escala del art. 179 de la Ley Electoral con el padrón del 1 de enero anterior y D'Hondt con la barrera del 5 %. Participación: votantes / censo. Renta: grupos de secciones con el mismo número de secciones. Script: actualidad/src/resumenes/ciudades_23m.py (datos de ciudades_23m_datos.py, textos de ciudades_23m_textos.py).",
+        fuentes=[INTERIOR, INE, ('https://www.ine.es/dynt3/inebase/es/index.htm?padre=517', 'INE, padrón municipal: cifras oficiales de población'),
+                 ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')]
+                + [tuple(x) for x in _j['fuentes']],
+        enlaces=[], lugar=_j['lugar'])]
+    ANTETITULOS[_j['slug']] = _j['antetitulo']
 PORTADA_DELANTE = {'mesa-congreso-pp-vox-cuentas-23d': '2026-12-11', 'sucesion-psoe-calendario-23m': '2026-12-10', 'capitales-pp-vox-ranking-29n': '2026-12-04', 'bipartidismo-pp-psoe-provincias-29n': '2026-12-04', 'vox-sube-ciudades-grandes-29n': '2026-12-04', 'psoe-capitales-ranking-29n': '2026-12-04', 'vox-empleo-secciones-29n': '2026-12-03', 'rarezas-elecciones-generales-29n': '2026-12-03', 'izquierda-psoe-serie-historica-29n': '2026-12-03', 'desgaste-gobernar-pp-psoe-29n': '2026-12-03', 'vox-vuelve-2019-comunidades-29n': '2026-12-03', 'ceuta-melilla-participacion-mesa-a-mesa-29n': '2026-12-02', 'vox-gobierna-ayuntamientos-29n': '2026-12-02', 'abstencion-psoe-investidura-feijoo-29n': '2026-12-02', 'sanchez-116-diputados-psoe-29n': '2026-12-02', 'voto-exterior-escanos-viernes-29n': '2026-12-02', 'derecha-techo-12-millones-pp-vox-29n': '2026-12-02', 'izquierda-europa-consejo-europeo-29n': '2026-12-01', 'vox-renta-estudios-29n': '2026-12-01', 'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
    # slug: último día en que va la primera del carrusel, delante de las externas
 

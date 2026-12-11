@@ -104,4 +104,28 @@
       <news:title>Tres de cada cuatro ayuntamientos tienen una lista con mayoría absoluta</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/badalona-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Albiol ganó en 143 de las 147 secciones de Badalona; el PP del 29N, en 7</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/valladolid-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>El PSOE ganó Valladolid por 759 votos y gobierna el PP</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/vitoria-gasteiz-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>EH Bildu ganó Vitoria por 936 votos y gobierna el PSE</news:title>
+    </news:news>
+  </url>
 </urlset>

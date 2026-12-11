@@ -138,8 +138,8 @@
           const pieF = nc === 1 ? `Sin comparación con el ${an}: la sección cambió de límites o su censo varió más de un 15 %.`
             : nc === 2 ? `Sin comparación con el ${an}: el acta de esta sección en una de las dos elecciones parece tener un error de anotación.`
             : paso > 3 ? `Diferencia con el ${an}, en puntos de % y en votos. En blanco, las candidaturas que no se presentaron así en el ${an}.` : `Dif.: puntos de diferencia con el ${an}`;
-          // "dato": {etq:['industria',…], v:[[n,…] por sección (enteros, %) o null], pre:'Ocupados en'} añade una línea a la ficha (opcional)
-          const dt = M.dato && M.dato.v[i], lin = dt ? `<span class="g" style="display:block">${M.dato.pre || ''} ${M.dato.etq.map((e, k) => `${e}: ${nf(0).format(dt[k])} %`).join(' · ')}</span>` : '';
+          // "dato": {etq:['industria',…], v:[[n,…] por sección (enteros, %) o null], pre:'Ocupados en'[, suf:' €', dec:0]} añade una línea a la ficha (opcional; suf, por defecto ' %')
+          const dt = M.dato && M.dato.v[i], lin = dt ? `<span class="g" style="display:block">${M.dato.pre || ''} ${M.dato.etq.map((e, k) => `${e ? e + ': ' : ''}${nf(M.dato.dec || 0).format(dt[k])}${M.dato.suf ?? ' %'}`).join(' · ')}</span>` : '';
           ficha.innerHTML = `<b>${n}</b><span class="g">${nf(0).format(ce)} electores · participación ${nf(1).format(vo / ce * 100)} %</span>` + lin +
             `<table><tr class="g"><td></td><td>Votos</td><td>%</td>${cabDif}</tr>${filas.join('')}</table><span class="g m-pie">${pieF}</span>`;
         }
