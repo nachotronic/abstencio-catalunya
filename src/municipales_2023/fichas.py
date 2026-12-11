@@ -8,7 +8,7 @@ H1, URL ni descripción. Este script añade dos bloques al cuerpo de cada ficha:
 2. «Quién vive en X y quién gobierna», al final (antes de «Más datos»): datos demográficos del INE y la corporación
    que salió de las urnas en 2023.
 
-De momento solo en las fichas del piloto (PILOTO). Se puede ejecutar varias veces: sustituye sus propios bloques
+En todas las fichas de municipio (piloto de nueve en el PR #905; Nacho, 11-12: «extiende»). Se puede ejecutar varias veces: sustituye sus propios bloques
 (entre los comentarios <!--m23:a--> y <!--m23:b-->) y no toca nada más.
 
 Uso:  python3 src/municipales_2023/fichas.py
@@ -50,7 +50,10 @@ def titulo(t):
     if not t.isupper():
         return t
     ps = t.lower().split(' ')
-    may = lambda w: '-'.join(x[:1].upper() + x[1:] for x in w.split('-'))  # noqa: E731
+    def may(w):
+        if w.startswith('(') and w.endswith(')') and len(w) <= 12:   # siglas entre paréntesis: (ERC-AM), (PSOE)
+            return w.upper()
+        return '-'.join(x[:1].upper() + x[1:] for x in w.split('-'))
     return ' '.join(w if (i and w in MINUS) else may(w) for i, w in enumerate(ps))
 
 
@@ -82,12 +85,18 @@ def bloque_a(cod, nombre):
                  f'{4 if n == 5 else 2} nombres, no una lista, así que los concejales no se reparten en proporción a los votos de cada partido.</p>'
                  '</section><!--m23:b-->')
         return ''.join(h)
-    ls = r['l']
+    ls = sorted(r['l'], key=lambda l: (-l[3], -l[4], l[0]))
     top = ls[0]
     if not r.get('emp'):
         s, _ = nombre_lista(top[0], top[1])
-        h.append(f'<p><span class="tipo t-dato">Dato</span>La lista más votada fue {escape(s)}, con {pct(top[3] / valido)} del voto válido y {top[4]} '
-                 f'concejal{"es" if top[4] != 1 else ""}: {"mayoría absoluta" if top[4] >= may else f"le faltaron {may - top[4]} para la mayoría absoluta"}.</p>')
+        empatan = [l for l in ls if l[3] == top[3]]
+        if len(empatan) > 1:   # empate a votos: decide el reparto (art. 163 LOREG, sorteo si persiste)
+            h.append('<p><span class="tipo t-dato">Dato</span>Empataron a votos, con ' + pct(top[3] / valido) + ' del voto válido cada una, '
+                     + ' y '.join(escape(nombre_lista(l[0], l[1])[0]) + f' ({l[4]} concejal{"es" if l[4] != 1 else ""})' for l in empatan) + '.</p>')
+        else:
+            falta = may - top[4]
+            h.append(f'<p><span class="tipo t-dato">Dato</span>La lista más votada fue {escape(s)}, con {pct(top[3] / valido)} del voto válido y {top[4]} '
+                     f'concejal{"es" if top[4] != 1 else ""}: ' + ('mayoría absoluta' if falta <= 0 else f'le falt{"ó" if falta == 1 else "aron"} {falta} para la mayoría absoluta') + '.</p>')
         h.append('<div class="esc" role="img" aria-label="Concejales por lista en 2023">'
                  + ''.join(f'<i style="background:{COLOR.get(l[2], "#8a8486")}" title="{escape(l[0])}"></i>' for l in ls for _ in range(l[4])) + '</div>')
     mx = top[3]
@@ -151,7 +160,7 @@ def bloque_c(cod, nombre):
         filas.append(fila('est', 'Adultos con estudios superiores (2021)', pct(f('estudios_sup_2021'))))
     if f('paro_2021') is not None:
         filas.append(fila('paro', 'Paro (2021)', pct(f('paro_2021'))))
-    h = [f'<!--m23:c--><section class="m23" id="vecinos-y-gobierno" aria-labelledby="m23-v"><h2 id="m23-v">Quién vive en {escape(nombre)} y quién gobierna</h2>']
+    h = [f'<!--m23:c--><section class="m23" id="vecinos-y-gobierno" aria-labelledby="m23-v">{"" if r else CSS}<h2 id="m23-v">Quién vive en {escape(nombre)} y quién gobierna</h2>']
     if filas:
         h.append(ICONOS + f'<table class="cifras"><caption>{escape(nombre)} en cifras</caption><tbody>' + ''.join(filas) + '</tbody></table>'
                  '<p class="leyenda">Fuentes: INE, padrón municipal (habitantes); Atlas de Distribución de Renta de los Hogares, 2023 (edad, '
@@ -176,8 +185,8 @@ def main():
         m = VERMAPA.search(s)
         if m:
             rutas[m.group(1)] = f
-    for cod in PILOTO:
-        f = rutas[cod]
+    n, sin = 0, []
+    for cod, f in sorted(rutas.items()):
         s = QUITA.sub('', f.read_text(encoding='utf-8'))
         nombre = re.search(r'<h1 data-miga="([^"]+)"', s).group(1)
         import html as _h
@@ -185,9 +194,15 @@ def main():
         m = VERMAPA.search(s)
         s = s[:m.start()] + bloque_a(cod, nombre) + s[m.start():]
         i = s.find('<h2>Más datos</h2>')
+        if i < 0:
+            i = s.find('<h2>Método y fuentes</h2>')
+        if i < 0:
+            sin.append(cod)
+            continue
         s = s[:i] + bloque_c(cod, nombre) + s[i:]
         f.write_text(s, encoding='utf-8')
-        print(cod, f.relative_to(RAIZ), f.stat().st_size)
+        n += 1
+    print(n, 'fichas;', len(rutas) - n, 'sin tocar:', ' '.join(sin), '; sin datos de municipales:', ' '.join(c for c in rutas if c not in M))
 
 
 if __name__ == '__main__':
