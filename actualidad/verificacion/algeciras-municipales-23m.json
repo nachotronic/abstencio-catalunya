@@ -1,0 +1,291 @@
+{
+  "pieza": "algeciras-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 84 de las 87 secciones",
+      "cifra": "84",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 84 de las 87 secciones de Algeciras;",
+      "cifra": "87",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Algeciras; en el 29N, Vox ganó en 29",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables']['sec_gana_g26']['VOX']"
+    },
+    {
+      "texto": "Landaluce sacó en mayo de 2023 el 53,1 % y 16 de 27 concejales.",
+      "cifra": "53,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 53,1 % y 16 de 27 concejales. En",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 53,1 % y 16 de 27 concejales. En el 29N",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "votado, pero Vox fue primero en 29 secciones.",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "de José Ignacio Landaluce: 22.930 votos, el 53,1 % de",
+      "cifra": "22.930",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Landaluce: 22.930 votos, el 53,1 % de los válidos, y",
+      "cifra": "53,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "53,1 % de los válidos, y 16 de los 27 concejales.",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 16 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (22,2 %, 7) y Vox (13,3 %,",
+      "cifra": "22,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (22,2 %, 7) y Vox (13,3 %, 4).",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (22,2 %, 7) y Vox (13,3 %, 4). La mayoría absoluta",
+      "cifra": "13,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(22,2 %, 7) y Vox (13,3 %, 4). La mayoría absoluta",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "es el del PP en 2023: el 53,1 %.",
+      "cifra": "53,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 84 de las 87 secciones",
+      "cifra": "84",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 84 de las 87 secciones censales;",
+      "cifra": "87",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Algeciras, con el 30,3 %, por delante de Vox",
+      "cifra": "30,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "30,3 %, por delante de Vox (28,5 %), el PSOE (21,9 %)",
+      "cifra": "28,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (28,5 %), el PSOE (21,9 %) y Adelante Andalucía",
+      "cifra": "21,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (12,2 %). El PP ganó en 41",
+      "cifra": "12,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (12,2 %). El PP ganó en 41 de las 86 secciones;",
+      "cifra": "41",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 41 de las 86 secciones; Vox, en 29,",
+      "cifra": "86",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 86 secciones; Vox, en 29, y el PSOE, en 16. Generales",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "Vox, en 29, y el PSOE, en 16. Generales y municipales",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Algeciras en 9; el PP, en 6; la UCD,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Algeciras en 9; el PP, en 6; la UCD, en 1 (1977),",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "9; el PP, en 6; la UCD, en 1 (1977), y Vox, en 1",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "UCD, en 1 (1977), y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 48,0 % del censo, 13,3 puntos",
+      "cifra": "48,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 48,0 % del censo, 13,3 puntos menos que en",
+      "cifra": "13,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 38,2 % del censo; en el de",
+      "cifra": "38,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 54,0 %. Son datos de barrios,",
+      "cifra": "54,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Algeciras tenía 101.907 habitantes en 1996 y",
+      "cifra": "101.907",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "101.907 habitantes en 1996 y 128.241 en el padrón oficial",
+      "cifra": "128.241",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 25,8 % más. Es la 53.ª ciudad",
+      "cifra": "25,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 19.555 euros, está por debajo",
+      "cifra": "19.555",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 14,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 14,6 % de sus vecinos nació",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 26,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 26,1 % de los mayores de",
+      "cifra": "26,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 128.241 habitantes en el padrón",
+      "cifra": "128.241",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Algeciras elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Algeciras, de 101.907 a 128.241 habitantesPoblación",
+      "cifra": "101.907",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Algeciras, de 101.907 a 128.241 habitantesPoblación",
+      "cifra": "128.241",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "26,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

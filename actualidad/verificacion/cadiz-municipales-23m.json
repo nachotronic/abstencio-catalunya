@@ -1,0 +1,321 @@
+{
+  "pieza": "cadiz-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Bruno García ganó en 88 de las 107 secciones",
+      "cifra": "88",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "García ganó en 88 de las 107 secciones de Cádiz;",
+      "cifra": "107",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PSOE ganó en 57",
+      "cifra": "57",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 40,1 % y 14 de 27 concejales,",
+      "cifra": "40,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 40,1 % y 14 de 27 concejales, y",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 40,1 % y 14 de 27 concejales, y recuperó",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "recuperó la alcaldía tras los ocho años de Kichi. En el",
+      "cifra": "ocho",
+      "calculo": "2023 - 2015"
+    },
+    {
+      "texto": "la del PP de Bruno García: 23.198 votos, el 40,1 % de",
+      "cifra": "23.198",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "García: 23.198 votos, el 40,1 % de los válidos, y",
+      "cifra": "40,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "40,1 % de los válidos, y 14 de los 27 concejales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 14 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (20,0 %, 7) y Adelante Izquierda",
+      "cifra": "20,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (20,0 %, 7) y Adelante Izquierda",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "Adelante Izquierda Gaditana (19,6 %, 6). La mayoría absoluta",
+      "cifra": "19,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_AI_pct\"])"
+    },
+    {
+      "texto": "Izquierda Gaditana (19,6 %, 6). La mayoría absoluta",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_AI_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Con 14 de los 27 concejales,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Con 14 de los 27 concejales, el PP tiene",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "elegido alcalde. El PSOE sacó 7 y Adelante Izquierda",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Adelante Izquierda Gaditana, 6.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_AI_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 1999: el 62,0 %.",
+      "cifra": "62,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"hist\"][\"1999\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 88 de las 107 secciones",
+      "cifra": "88",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 88 de las 107 secciones censales;",
+      "cifra": "107",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 12; Adelante Izquierda",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Adelante Izquierda Gaditana, en 6, y en 1 hubo empate.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"AI\"])"
+    },
+    {
+      "texto": "Izquierda Gaditana, en 6, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "más votado en Cádiz, con el 31,4 %, por delante del PSOE",
+      "cifra": "31,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (29,2 %), Adelante Andalucía",
+      "cifra": "29,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(29,2 %), Adelante Andalucía (22,8 %) y Vox (11,0 %). El",
+      "cifra": "22,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (22,8 %) y Vox (11,0 %). El PSOE ganó en",
+      "cifra": "11,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(11,0 %). El PSOE ganó en 57 de las 104 secciones;",
+      "cifra": "57",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 57 de las 104 secciones; el PP, en",
+      "cifra": "104",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "104 secciones; el PP, en 45, y Adelante Andalucía,",
+      "cifra": "45",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "y Adelante Andalucía, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"AA\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Cádiz en 8; el PP, en 6; la UCD,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Cádiz en 8; el PP, en 6; la UCD, en 2 (1977",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "8; el PP, en 6; la UCD, en 2 (1977 y 1979), y Podemos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 61,6 % del censo, 9,8 puntos",
+      "cifra": "61,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 61,6 % del censo, 9,8 puntos menos que en",
+      "cifra": "9,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 53,0 % del censo; en el de",
+      "cifra": "53,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 68,8 %. Son datos de barrios,",
+      "cifra": "68,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Cádiz tenía 145.595 habitantes en 1996 y",
+      "cifra": "145.595",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "145.595 habitantes en 1996 y 109.398 en el padrón oficial",
+      "cifra": "109.398",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 24,9 % menos. Es la 60.ª",
+      "cifra": "24,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.485 euros, está por debajo",
+      "cifra": "23.485",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 4,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 4,7 % de sus vecinos nació",
+      "cifra": "4,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 39,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 39,4 % de los mayores de",
+      "cifra": "39,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 109.398 habitantes en el padrón",
+      "cifra": "109.398",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Cádiz elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Cádiz, de 145.595 a 109.398 habitantesPoblación",
+      "cifra": "145.595",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Cádiz, de 145.595 a 109.398 habitantesPoblación",
+      "cifra": "109.398",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "39,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

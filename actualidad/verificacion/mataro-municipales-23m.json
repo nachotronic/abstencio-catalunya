@@ -1,0 +1,350 @@
+{
+  "pieza": "mataro-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Bote ganó en 61 de las 75 secciones",
+      "cifra": "61",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Bote ganó en 61 de las 75 secciones de Mataró",
+      "cifra": "75",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PSC sacó en mayo de 2023 el 33,2 % y 11 de 27 concejales;",
+      "cifra": "33,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 33,2 % y 11 de 27 concejales; ERC,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 33,2 % y 11 de 27 concejales; ERC, segunda,",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; ERC, segunda, el 14,8 %. El PSC ha gobernado",
+      "cifra": "14,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "la del PSC de David Bote: 15.031 votos, el 33,2 % de",
+      "cifra": "15.031",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "David Bote: 15.031 votos, el 33,2 % de los válidos, y",
+      "cifra": "33,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "33,2 % de los válidos, y 11 de los 27 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (14,8 %, 4), Vox (12,5 %,",
+      "cifra": "14,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (14,8 %, 4), Vox (12,5 %, 4), Junts",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "pleno ERC (14,8 %, 4), Vox (12,5 %, 4), Junts (9,2 %,",
+      "cifra": "12,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(14,8 %, 4), Vox (12,5 %, 4), Junts (9,2 %, 3),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "4), Vox (12,5 %, 4), Junts (9,2 %, 3), el PP (8,6 %,",
+      "cifra": "9,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(12,5 %, 4), Junts (9,2 %, 3), el PP (8,6 %, 2),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "Junts (9,2 %, 3), el PP (8,6 %, 2), En Comú Podem",
+      "cifra": "8,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(9,2 %, 3), el PP (8,6 %, 2), En Comú Podem (7,4",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "(8,6 %, 2), En Comú Podem (7,4 %, 2) y la CUP (5,4",
+      "cifra": "7,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_ECPM-C_pct\"])"
+    },
+    {
+      "texto": "2), En Comú Podem (7,4 %, 2) y la CUP (5,4 %, 1).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "Podem (7,4 %, 2) y la CUP (5,4 %, 1). La mayoría absoluta",
+      "cifra": "5,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_CUP-AMUNT_pct\"])"
+    },
+    {
+      "texto": "(7,4 %, 2) y la CUP (5,4 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_CUP-AMUNT_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales de 2023, con 11 de los 27 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "municipales de 2023, con 11 de los 27 concejales.",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 51,8 %.",
+      "cifra": "51,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 61 de las 75 secciones",
+      "cifra": "61",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 61 de las 75 secciones censales;",
+      "cifra": "75",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; ERC, en 10, y Junts, en 4. Toca",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "censales; ERC, en 10, y Junts, en 4. Toca una sección para",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "votado en Mataró, con el 28,7 %, por delante de ERC",
+      "cifra": "28,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "28,7 %, por delante de ERC (18,3 %), el PP (17,6 %) y",
+      "cifra": "18,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (18,3 %), el PP (17,6 %) y Vox (13,2 %). El",
+      "cifra": "17,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (17,6 %) y Vox (13,2 %). El PSC ganó en 57",
+      "cifra": "13,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,2 %). El PSC ganó en 57 de las 75 secciones;",
+      "cifra": "57",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 57 de las 75 secciones; ERC, en 15;",
+      "cifra": "75",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 75 secciones; ERC, en 15; el PP, en 2, y Vox,",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "secciones; ERC, en 15; el PP, en 2, y Vox, en 1. Generales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "15; el PP, en 2, y Vox, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Mataró en 14; En Comú Podem, en 2",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 14; En Comú Podem, en 2 (2015 y 2016), y CiU,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "(2015 y 2016), y CiU, en 1 (2011).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 51,4 % del censo, 14,6 puntos",
+      "cifra": "51,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 51,4 % del censo, 14,6 puntos menos que en",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 45,5 % del censo; en el de",
+      "cifra": "45,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 55,6 %. Son datos de barrios,",
+      "cifra": "55,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Mataró tenía 102.018 habitantes en 1996 y",
+      "cifra": "102.018",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "102.018 habitantes en 1996 y 132.768 en el padrón oficial",
+      "cifra": "132.768",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 30,1 % más. Es la 52.ª ciudad",
+      "cifra": "30,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.853 euros, está por debajo",
+      "cifra": "22.853",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 22,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 22,0 % de sus vecinos nació",
+      "cifra": "22,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 29,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 29,5 % de los mayores de",
+      "cifra": "29,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 132.768 habitantes en el padrón",
+      "cifra": "132.768",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Mataró elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Mataró, de 102.018 a 132.768 habitantesPoblación",
+      "cifra": "102.018",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Mataró, de 102.018 a 132.768 habitantesPoblación",
+      "cifra": "132.768",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mataro-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Cinco alcaldes, cuatro del",
+      "fuente": "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Mataró"
+    },
+    {
+      "texto": "Cinco alcaldes, cuatro del PSC",
+      "fuente": "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Mataró"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "29,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

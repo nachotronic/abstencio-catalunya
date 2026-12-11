@@ -473,6 +473,18 @@ MANUAL['lleida-municipales-23m'].update({'ERC (15,2 %, 5)': {'5': ('c', "{V}['m2
 MANUAL['tarragona-municipales-23m'] = {'Junts (8,7 %, 3)': {'3': ('c', "{V}['m23_CM_esc']")}}
 MANUAL['huelva-municipales-23m'].update({'votado en Huelva, con el 35,0': {'35,0': ('c', "{V}['g26_g1_pct']")}})
 
+
+# ===== TANDA 6
+MANUAL['mataro-municipales-23m'] = {'Cinco alcaldes, cuatro': ('e', "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Mataró")}
+MANUAL['leon-municipales-23m'] = {'Diez': ('i', 'apellido de José Antonio Diez, no una cifra')}
+MANUAL['reus-municipales-23m'] = {'tras doce años de CiU': ('c', "2023 - 2011")}
+MANUAL['jaen-municipales-23m'] = {'con 14 votos a favor y 13 en contra': ('e', 'https://www.eldebate.com/espana/andalucia/20250102/mocion-censura-psoe-sale-adelante-jaen-respalda-gobierno-central-diputacion_257723.html'),
+                                  'Cuatro veces sin la lista': ('e', 'https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Jaén')}
+MANUAL['cadiz-municipales-23m'] = {'tras los ocho años de Kichi': ('c', "2023 - 2015")}
+
+MANUAL['algeciras-municipales-23m'] = {'el 29N, Vox ganó en 29': {'29': ('c', "{V}['sec_gana_g26']['VOX']")}}
+MANUAL['santa-coloma-de-gramenet-municipales-23m'] = {'El PSC ganó en las 88 secciones. Generales': {'88': ('c', "{V}['sec_gana_g26']['PSOE']")}}
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)
