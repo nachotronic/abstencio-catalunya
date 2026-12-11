@@ -31,7 +31,7 @@ CSS = ('<style>.m23 table{width:100%;border-collapse:collapse;font:15px var(--sa
        '.m23 td.n,.m23 th.n{text-align:right;white-space:nowrap}.m23 .pt{display:inline-block;width:.7em;height:.7em;border-radius:50%;margin-right:.35em}'
        '.m23 .nom{display:block;font-size:12px;color:var(--muted,#666)}.m23 .bar{display:block;height:8px;border-radius:2px;min-width:1px;margin-top:.25em}'
        '.m23 .esc{display:flex;flex-wrap:wrap;gap:3px;margin:.6em 0 .3em}.m23 .esc i{width:14px;height:14px;border-radius:3px;display:block}'
-       '.m23 .bajo td{color:var(--muted,#666)}</style>')
+       '.m23 .bajo td{color:var(--muted,#666)}.m23 .ico{width:1.15em;height:1.15em;fill:currentColor;vertical-align:-.2em;margin-right:.5em;opacity:.75}</style>')
 
 
 def pct(x, d=1):
@@ -84,7 +84,7 @@ def bloque_a(cod, nombre):
         return ''.join(h)
     ls = r['l']
     top = ls[0]
-    if not r['emp']:
+    if not r.get('emp'):
         s, _ = nombre_lista(top[0], top[1])
         h.append(f'<p><span class="tipo t-dato">Dato</span>La lista más votada fue {escape(s)}, con {pct(top[3] / valido)} del voto válido y {top[4]} '
                  f'concejal{"es" if top[4] != 1 else ""}: {"mayoría absoluta" if top[4] >= may else f"le faltaron {may - top[4]} para la mayoría absoluta"}.</p>')
@@ -102,7 +102,7 @@ def bloque_a(cod, nombre):
                      + (f'<span class="nom">{escape(titulo(extra))}</span>' if extra else '')
                      + f'<span class="bar" style="width:{max(1, round(v / mx * 100))}%;background:{col}"></span>'
                      + f'</td><td class="n">{num(v)}</td><td class="n">{pct(v / valido)}</td>'
-                     f'<td class="n">{"—" if r["emp"] else c}</td></tr>')
+                     f'<td class="n">{"—" if r.get("emp") else c}</td></tr>')
     if len(resto) > 1:
         vr = sum(l[3] for l in resto)
         filas.append(f'<tr class=bajo><td>Otras {len(resto)} candidaturas<span class="nom">{escape(", ".join(l[0] for l in resto))}</span></td>'
@@ -112,15 +112,19 @@ def bloque_a(cod, nombre):
              '<th scope="col" class="n">Concejales</th></tr></thead><tbody>'
              + ''.join(filas) + '</tbody></table>')
     nota = ('Porcentajes sobre el voto válido (candidaturas y en blanco). Las listas con menos del 5 % del voto válido no entran en el reparto. '
-            'Concejales calculados con los artículos 179 y 180 de la Ley Electoral (LOREG) a partir de los votos oficiales del Ministerio del Interior.')
-    if r['emp']:
+            'Fuente: Ministerio del Interior, resultados oficiales por municipio (votos y concejales electos).')
+    if r.get('emp'):
         nota += ' En este municipio hubo empate en el último concejal y el reparto se comprueba a mano antes de publicarlo.'
     h.append(f'<p class="leyenda">{nota}</p></section><!--m23:b-->')
     return ''.join(h)
 
 
-def fila(nombre, valor):
-    return f'<tr><th scope="row">{nombre}</th><td class="n">{valor}</td></tr>'
+ICONOS = '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-pob" viewBox="0 0 24 24"><path d="M8 7a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm8 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM2 16c0-3.3 2.7-6 6-6s6 2.7 6 6zm12.5 0c0-1.8-.6-3.4-1.6-4.7A5 5 0 0 1 22 16z"/></symbol><symbol id="i-edad" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2a8 8 0 1 1 0 16 8 8 0 0 1 0-16zm-1 3v6l5 3 1-1.6-4-2.4V7z"/></symbol><symbol id="i-nino" viewBox="0 0 24 24"><path d="M12 6a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM8 8h8l-1 7h-2v7h-2v-7H9z"/></symbol><symbol id="i-mayor" viewBox="0 0 24 24"><path d="M10 6a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM7 8h6l1 6h-2l-.5 8h-2.5l-.5-8H7zm9.5 2H18v12h-1.5z"/></symbol><symbol id="i-ext" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 9h-3a15 15 0 0 0-1.3-5.6A8 8 0 0 1 18.9 11zM12 4c.9 1.2 1.8 3.6 2 7h-4c.2-3.4 1.1-5.8 2-7zM9.4 5.4A15 15 0 0 0 8.1 11h-3a8 8 0 0 1 4.3-5.6zM5.1 13h3a15 15 0 0 0 1.3 5.6A8 8 0 0 1 5.1 13zM12 20c-.9-1.2-1.8-3.6-2-7h4c-.2 3.4-1.1 5.8-2 7zm2.6-1.4a15 15 0 0 0 1.3-5.6h3a8 8 0 0 1-4.3 5.6z"/></symbol><symbol id="i-fuera" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></symbol><symbol id="i-renta" viewBox="0 0 24 24"><path d="M15 4a8 8 0 0 0-7.4 5H4v2h3.1a8 8 0 0 0 0 2H4v2h3.6A8 8 0 0 0 15 20a8 8 0 0 0 5-1.8l-1.3-1.5A6 6 0 0 1 9.8 15H15v-2H9.1a6 6 0 0 1 0-2H15V9H9.8a6 6 0 0 1 8.9-1.7L20 5.8A8 8 0 0 0 15 4z"/></symbol><symbol id="i-est" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2V17l7 4 7-4v-3.8L12 17z"/></symbol><symbol id="i-paro" viewBox="0 0 24 24"><path d="M10 2h4a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4V4a2 2 0 0 1 2-2zm4 4V4h-4v2z"/></symbol></svg>'
+
+
+def fila(icono, nombre, valor):
+    return (f'<tr><th scope="row"><svg class="ico" aria-hidden="true"><use href="#i-{icono}"/></svg>{nombre}</th>'
+            f'<td class="n">{valor}</td></tr>')
 
 
 def bloque_c(cod, nombre):
@@ -130,27 +134,29 @@ def bloque_c(cod, nombre):
     f = lambda k: float(d[k]) if d.get(k) not in (None, '') else None  # noqa: E731
     filas = []
     if f('poblacion'):
-        filas.append(fila('Habitantes (padrón del INE, 1-1-2023)', num(f('poblacion'))))
+        filas.append(fila('pob', 'Habitantes (padrón del INE, 1-1-2023)', num(f('poblacion'))))
     if f('edad_media'):
-        filas.append(fila('Edad media', f'{f("edad_media"):.1f} años'.replace('.', ',')))
+        filas.append(fila('edad', 'Edad media', f'{f("edad_media"):.1f} años'.replace('.', ',')))
     if f('menores18') is not None:
-        filas.append(fila('Menores de 18 años', pct(f('menores18'))))
+        filas.append(fila('nino', 'Menores de 18 años', pct(f('menores18'))))
     if f('mayores65') is not None:
-        filas.append(fila('Mayores de 65 años', pct(f('mayores65'))))
+        filas.append(fila('mayor', 'Mayores de 65 años', pct(f('mayores65'))))
     if f('extranjeros') is not None:
-        filas.append(fila('Población extranjera', pct(f('extranjeros'))))
+        filas.append(fila('ext', 'Población extranjera', pct(f('extranjeros'))))
+    if f('nacidos_fuera_2021') is not None:
+        filas.append(fila('fuera', 'Nacidos fuera de España (2021)', pct(f('nacidos_fuera_2021'))))
     if f('renta_uc'):
-        filas.append(fila('Renta neta por unidad de consumo', num(f('renta_uc')) + ' €'))
+        filas.append(fila('renta', 'Renta neta por unidad de consumo', num(f('renta_uc')) + ' €'))
     if f('estudios_sup_2021') is not None:
-        filas.append(fila('Adultos con estudios superiores (2021)', pct(f('estudios_sup_2021'))))
+        filas.append(fila('est', 'Adultos con estudios superiores (2021)', pct(f('estudios_sup_2021'))))
     if f('paro_2021') is not None:
-        filas.append(fila('Paro (2021)', pct(f('paro_2021'))))
+        filas.append(fila('paro', 'Paro (2021)', pct(f('paro_2021'))))
     h = [f'<!--m23:c--><section class="m23" id="vecinos-y-gobierno" aria-labelledby="m23-v"><h2 id="m23-v">Quién vive en {escape(nombre)} y quién gobierna</h2>']
     if filas:
-        h.append(f'<table><caption>{escape(nombre)} en cifras</caption><tbody>' + ''.join(filas) + '</tbody></table>'
+        h.append(ICONOS + f'<table class="cifras"><caption>{escape(nombre)} en cifras</caption><tbody>' + ''.join(filas) + '</tbody></table>'
                  '<p class="leyenda">Fuentes: INE, padrón municipal (habitantes); Atlas de Distribución de Renta de los Hogares, 2023 (edad, '
-                 'menores, mayores, población extranjera y renta); Censo de Población 2021 (estudios y paro).</p>')
-    if r and not r['ab'] and not r['emp']:
+                 'menores, mayores, población extranjera y renta); Censo de Población 2021 (nacidos fuera de España, estudios y paro).</p>')
+    if r and not r['ab'] and not r.get('emp'):
         cs = [l for l in r['l'] if l[4]]
         h.append(f'<h3>El ayuntamiento que salió de las urnas en 2023</h3><p><span class="tipo t-dato">Dato</span>{r["n"]} concejales: '
                  + '; '.join(f'{escape(l[0])}, {l[4]}' for l in cs) + '.</p>')
