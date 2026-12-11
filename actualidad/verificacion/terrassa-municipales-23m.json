@@ -1,0 +1,395 @@
+{
+  "pieza": "terrassa-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Ballart ganó en 113 de las 141 secciones",
+      "cifra": "113",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"TXT\"])"
+    },
+    {
+      "texto": "Ballart ganó en 113 de las 141 secciones de Terrassa;",
+      "cifra": "141",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Terrassa; el PSC del 29N, en 114",
+      "cifra": "114",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Terrassa sacó en mayo de 2023 el 33,5 % y 11 de 27 concejales.",
+      "cifra": "33,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 33,5 % y 11 de 27 concejales. En",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 33,5 % y 11 de 27 concejales. En las generales",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "votado en la ciudad, con el 29,0 %. Ballart gobierna",
+      "cifra": "29,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Terrassa, de Jordi Ballart: 26.732 votos, el 33,5 % de",
+      "cifra": "26.732",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Ballart: 26.732 votos, el 33,5 % de los válidos, y",
+      "cifra": "33,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "33,5 % de los válidos, y 11 de los 27 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSC (20,9 %, 7), Vox (10,5 %,",
+      "cifra": "20,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSC (20,9 %, 7), Vox (10,5 %, 3), ERC",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "el PSC (20,9 %, 7), Vox (10,5 %, 3), ERC (7,6 %, 2),",
+      "cifra": "10,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(20,9 %, 7), Vox (10,5 %, 3), ERC (7,6 %, 2), Junts",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "7), Vox (10,5 %, 3), ERC (7,6 %, 2), Junts (7,2 %,",
+      "cifra": "7,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "(10,5 %, 3), ERC (7,6 %, 2), Junts (7,2 %, 2) y",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "3), ERC (7,6 %, 2), Junts (7,2 %, 2) y el PP (6,6 %,",
+      "cifra": "7,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(7,6 %, 2), Junts (7,2 %, 2) y el PP (6,6 %, 2).",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['m23_CM_esc']"
+    },
+    {
+      "texto": "Junts (7,2 %, 2) y el PP (6,6 %, 2). La mayoría absoluta",
+      "cifra": "6,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(7,2 %, 2) y el PP (6,6 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "el 17 de junio de 2023 con 15 votos de 27: los 11",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['m23_ERC - AM_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['m23_CM_esc']"
+    },
+    {
+      "texto": "junio de 2023 con 15 votos de 27: los 11 de Tot per Terrassa,",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "2023 con 15 votos de 27: los 11 de Tot per Terrassa,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de Tot per Terrassa, los 2 de ERC y los 2 de Junts",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "Terrassa, los 2 de ERC y los 2 de Junts per Terrassa.",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['m23_CM_esc']"
+    },
+    {
+      "texto": "Terrassa. Eva Candela (PSC) tuvo 7; Alicia Tomás (Vox),",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['m23_PSC-CP_esc']"
+    },
+    {
+      "texto": "tuvo 7; Alicia Tomás (Vox), 3, y Marta Giménez (PP),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "3, y Marta Giménez (PP), 2.",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 60,9 %.",
+      "cifra": "60,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 113 de las 141 secciones",
+      "cifra": "113",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"TXT\"])"
+    },
+    {
+      "texto": "más votada en 113 de las 141 secciones censales;",
+      "cifra": "141",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSC, en 24; Junts, en 2; Vox, en",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSC, en 24; Junts, en 2; Vox, en 1, y en 1 hubo",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "24; Junts, en 2; Vox, en 1, y en 1 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"VOX\"])"
+    },
+    {
+      "texto": "Junts, en 2; Vox, en 1, y en 1 hubo empate. El PSC",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['sec_gana_m23']['EMPATE']"
+    },
+    {
+      "texto": "hubo empate. El PSC ganó en 6 de las 8 secciones de",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][1])"
+    },
+    {
+      "texto": "empate. El PSC ganó en 6 de las 8 secciones de Ca n'Anglada.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][2])"
+    },
+    {
+      "texto": "votado en Terrassa, con el 29,0 %, por delante de ERC",
+      "cifra": "29,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "29,0 %, por delante de ERC (19,4 %), el PP (15,7 %) y",
+      "cifra": "19,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (19,4 %), el PP (15,7 %) y Vox (13,6 %). El",
+      "cifra": "15,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (15,7 %) y Vox (13,6 %). El PSC ganó en 114",
+      "cifra": "13,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,6 %). El PSC ganó en 114 de las 141 secciones;",
+      "cifra": "114",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 114 de las 141 secciones; ERC, en 17;",
+      "cifra": "141",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 141 secciones; ERC, en 17; Junts, en 6; Vox, en",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "secciones; ERC, en 17; Junts, en 6; Vox, en 2, y en 2 hubo",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "17; Junts, en 6; Vox, en 2, y en 2 hubo empate.",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['sec_gana_g26']['VOX']"
+    },
+    {
+      "texto": "Junts, en 6; Vox, en 2, y en 2 hubo empate. Generales",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['sec_gana_g26']['EMPATE']"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Terrassa en 14; el PSUC y En Comú Podem,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSUC y En Comú Podem, en 3 (1977, 2015 y 2016).",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 50,7 % del censo, 14,6 puntos",
+      "cifra": "50,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 50,7 % del censo, 14,6 puntos menos que en",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 42,9 % del censo; en el de",
+      "cifra": "42,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 57,2 %. Son datos de barrios,",
+      "cifra": "57,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Terrassa tenía 163.862 habitantes en 1996 y",
+      "cifra": "163.862",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "163.862 habitantes en 1996 y 235.996 en el padrón oficial",
+      "cifra": "235.996",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 44,0 % más. Es la 21.ª ciudad",
+      "cifra": "44,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.682 euros, está por encima",
+      "cifra": "23.682",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 21,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 21,3 % de sus vecinos nació",
+      "cifra": "21,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 32,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 32,8 % de los mayores de",
+      "cifra": "32,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 235.996 habitantes en el padrón",
+      "cifra": "235.996",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Terrassa elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Terrassa, de 163.862 a 235.996 habitantesPoblación",
+      "cifra": "163.862",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Terrassa, de 163.862 a 235.996 habitantesPoblación",
+      "cifra": "235.996",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/terrassa-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Cuarenta años del PSC y la vuelta",
+      "fuente": "https://xifres.terrassa.cat/A2020/dades/A20_19-07.pdf"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "la aplicación del artículo 155 en Cataluña. Volvió",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "32,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

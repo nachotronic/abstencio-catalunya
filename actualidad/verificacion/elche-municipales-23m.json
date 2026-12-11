@@ -1,0 +1,311 @@
+{
+  "pieza": "elche-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó Elche por 1.479 votos y gobierna el",
+      "cifra": "1.479",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "fueron los más votados en 101 de las 173 secciones",
+      "cifra": "101",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votados en 101 de las 173 secciones y sacaron",
+      "cifra": "173",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 173 secciones y sacaron 12 concejales, y el PP,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "sacaron 12 concejales, y el PP, 11. Pablo Ruz es alcalde",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Pablo Ruz es alcalde con los 3 de Vox.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "PSOE de Carlos González: 43.760 votos, el 38,7 % de",
+      "cifra": "43.760",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "González: 43.760 votos, el 38,7 % de los válidos, y",
+      "cifra": "38,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "38,7 % de los válidos, y 12 de los 27 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (37,4 %, 11), Vox (11,4 %,",
+      "cifra": "37,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (37,4 %, 11), Vox (11,4 %, 3) y",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "el PP (37,4 %, 11), Vox (11,4 %, 3) y Compromís (5,5",
+      "cifra": "11,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(37,4 %, 11), Vox (11,4 %, 3) y Compromís (5,5 %,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(11,4 %, 3) y Compromís (5,5 %, 1). La mayoría absoluta",
+      "cifra": "5,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "%, 3) y Compromís (5,5 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "de junio de 2023 con los 11 concejales del PP y",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "11 concejales del PP y los 3 de Vox, que pactaron",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "PSOE, lista más votada, tiene 12.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 57,7 %.",
+      "cifra": "57,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 101 de las 173 secciones",
+      "cifra": "101",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votada en 101 de las 173 secciones censales;",
+      "cifra": "173",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 69, y El Altet Decide,",
+      "cifra": "69",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "69, y El Altet Decide, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EAD\"])"
+    },
+    {
+      "texto": "más votado en Elche, con el 38,3 %, por delante del PSOE",
+      "cifra": "38,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (26,3 %), Vox (21,5 %) y Frente",
+      "cifra": "26,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (26,3 %), Vox (21,5 %) y Frente Amplio (8,5",
+      "cifra": "21,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(21,5 %) y Frente Amplio (8,5 %). El PP ganó en 120",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (8,5 %). El PP ganó en 120 de las 172 secciones;",
+      "cifra": "120",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 120 de las 172 secciones; el PSOE,",
+      "cifra": "172",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "172 secciones; el PSOE, en 51, y en 1 hubo empate.",
+      "cifra": "51",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "secciones; el PSOE, en 51, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Elche en 9; el PSOE, en 8.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en Elche en 9; el PSOE, en 8.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 65,6 % del censo, 8,3 puntos",
+      "cifra": "65,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 65,6 % del censo, 8,3 puntos menos que en",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 54,7 % del censo; en el de",
+      "cifra": "54,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 72,8 %. Son datos de barrios,",
+      "cifra": "72,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Elche tenía 191.660 habitantes en 1996 y",
+      "cifra": "191.660",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "191.660 habitantes en 1996 y 251.822 en el padrón oficial",
+      "cifra": "251.822",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 31,4 % más. Es la 19.ª ciudad",
+      "cifra": "31,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.867 euros, está por debajo",
+      "cifra": "18.867",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 18,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 18,6 % de sus vecinos nació",
+      "cifra": "18,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 24,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 24,9 % de los mayores de",
+      "cifra": "24,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 251.822 habitantes en el padrón",
+      "cifra": "251.822",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Elche elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Elche, de 191.660 a 251.822 habitantesPoblación",
+      "cifra": "191.660",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Elche, de 191.660 a 251.822 habitantesPoblación",
+      "cifra": "251.822",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elche-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Tres veces sin la lista más",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Elche"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "24,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

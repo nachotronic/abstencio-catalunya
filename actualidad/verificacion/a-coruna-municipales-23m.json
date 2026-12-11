@@ -1,0 +1,356 @@
+{
+  "pieza": "a-coruna-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó A Coruña por 5.985 votos y gobierna Inés",
+      "cifra": "5.985",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "mayo de 2023 el PP sacó el 36,5 % y 12 de 27 concejales;",
+      "cifra": "36,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "2023 el PP sacó el 36,5 % y 12 de 27 concejales; el",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "PP sacó el 36,5 % y 12 de 27 concejales; el PSOE,",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 27 concejales; el PSOE, 11, y el BNG, 4. Rey es",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE, 11, y el BNG, 4. Rey es alcaldesa con",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "El PP fue el más votado en 107 de las 186 secciones.",
+      "cifra": "107",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado en 107 de las 186 secciones.",
+      "cifra": "186",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "del PP de Miguel Lorenzo: 42.201 votos, el 36,5 % de",
+      "cifra": "42.201",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Lorenzo: 42.201 votos, el 36,5 % de los válidos, y",
+      "cifra": "36,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "36,5 % de los válidos, y 12 de los 27 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (31,4 %, 11) y el BNG (13,7",
+      "cifra": "31,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (31,4 %, 11) y el BNG (13,7 %, 4).",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_esc\"])"
+    },
+    {
+      "texto": "PSOE (31,4 %, 11) y el BNG (13,7 %, 4). La mayoría absoluta",
+      "cifra": "13,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_B.N.G._pct\"])"
+    },
+    {
+      "texto": "%, 11) y el BNG (13,7 %, 4). La mayoría absoluta",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "el 17 de junio de 2023 con 15 votos de 27: los 11",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables']['m23_PSDEG-PSOE_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables']['m23_B.N.G._esc']"
+    },
+    {
+      "texto": "junio de 2023 con 15 votos de 27: los 11 de su grupo",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "2023 con 15 votos de 27: los 11 de su grupo y los 4",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables']['m23_PSDEG-PSOE_esc']"
+    },
+    {
+      "texto": "los 11 de su grupo y los 4 del BNG. Miguel Lorenzo,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "lista más votada, tuvo los 12 del PP.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1991: el 59,3 %.",
+      "cifra": "59,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 107 de las 186 secciones",
+      "cifra": "107",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votada en 107 de las 186 secciones censales;",
+      "cifra": "186",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 76; el BNG, en 1, y en",
+      "cifra": "76",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 76; el BNG, en 1, y en 2 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BNG\"])"
+    },
+    {
+      "texto": "en 76; el BNG, en 1, y en 2 hubo empate. El PP ganó",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "empate. El PP ganó en las 5 secciones de Ensanche",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][0][2])"
+    },
+    {
+      "texto": "secciones de Ensanche y en las 5 de Juan Flórez. El PSOE",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"barrios_m23\"][\"PP\"][1][2])"
+    },
+    {
+      "texto": "Juan Flórez. El PSOE ganó en 8 de las 10 secciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][1])"
+    },
+    {
+      "texto": "El PSOE ganó en 8 de las 10 secciones de Os Mallos",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][2])"
+    },
+    {
+      "texto": "secciones de Os Mallos y en 6 de las 8 de Sagrada",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][1][1])"
+    },
+    {
+      "texto": "de Os Mallos y en 6 de las 8 de Sagrada Familia.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][1][2])"
+    },
+    {
+      "texto": "votado en A Coruña, con el 39,4 %, por delante del PSOE",
+      "cifra": "39,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (29,0 %), el BNG (19,8 %)",
+      "cifra": "29,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSOE (29,0 %), el BNG (19,8 %) y Vox (7,3 %). El",
+      "cifra": "19,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (19,8 %) y Vox (7,3 %). El PP ganó en 135",
+      "cifra": "7,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (7,3 %). El PP ganó en 135 de las 188 secciones;",
+      "cifra": "135",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 135 de las 188 secciones; el PSOE,",
+      "cifra": "188",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "188 secciones; el PSOE, en 53. Generales y municipales",
+      "cifra": "53",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en A Coruña en 8; el PSOE, en 7, y la",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Coruña en 8; el PSOE, en 7, y la UCD, en 2 (1977",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 7, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 58,8 % del censo, 14,5 puntos",
+      "cifra": "58,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 58,8 % del censo, 14,5 puntos menos que en",
+      "cifra": "14,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 52,5 % del censo; en el de",
+      "cifra": "52,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 64,3 %. Son datos de barrios,",
+      "cifra": "64,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "A Coruña tenía 243.785 habitantes en 1996 y",
+      "cifra": "243.785",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "243.785 habitantes en 1996 y 254.031 en el padrón oficial",
+      "cifra": "254.031",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 4,2 % más. Es la 18.ª ciudad",
+      "cifra": "4,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 26.219 euros, está por encima",
+      "cifra": "26.219",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 17,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,8 % de sus vecinos nació",
+      "cifra": "17,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 43,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 43,7 % de los mayores de",
+      "cifra": "43,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 254.031 habitantes en el padrón",
+      "cifra": "254.031",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, A Coruña elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "A Coruña, de 243.785 a 254.031 habitantesPoblación",
+      "cifra": "243.785",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "A Coruña, de 243.785 a 254.031 habitantesPoblación",
+      "cifra": "254.031",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/a-coruna-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Tres veces sin la lista más",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_La_Coruña"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "43,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

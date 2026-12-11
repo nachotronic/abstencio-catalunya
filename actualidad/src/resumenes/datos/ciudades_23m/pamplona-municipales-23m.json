@@ -1,0 +1,476 @@
+{
+ "slug": "pamplona-municipales-23m",
+ "cod": "31201",
+ "nombre": "Pamplona",
+ "titulo": "UPN ganó Pamplona por 2.939 votos y gobierna Asiron",
+ "entradilla": "En mayo de 2023, UPN sacó 9 concejales y EH Bildu, 8, pero EH Bildu fue la más votada en 75 secciones y UPN, en 72. Asiron es alcalde desde diciembre de 2023 por una moción de censura.",
+ "tuit": "Pamplona, mayo de 2023: UPN gana por 2.939 votos, pero EH Bildu gana en más secciones: 75 contra 72.\n\nGobierna Asiron desde la moción de censura. El mapa:",
+ "lugar": "Pamplona",
+ "antetitulo": "Pamplona, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Pamplona",
+   "Wikipedia, anexo de alcaldes de Pamplona"
+  ],
+  [
+   "https://es.wikipedia.org/wiki/Juli%C3%A1n_Balduz",
+   "Wikipedia, Julián Balduz"
+  ],
+  [
+   "https://www.pamplona.es/en/node/63977",
+   "Ayuntamiento de Pamplona, Joseba Asiron (EH Bildu), nuevo alcalde de Pamplona (28-12-2023)"
+  ]
+ ],
+ "variables": {
+  "pob26": 211402,
+  "pob22": 203418,
+  "pob96": 166279,
+  "crec96": 27.13692047702958,
+  "crec22": 7984,
+  "puesto": 29,
+  "m23_part": 66.31359509553064,
+  "m23_censo": 153982,
+  "m23_votantes": 102111,
+  "m23_esc": 27,
+  "m23_may": 14,
+  "m23_g1_pct": 30.30371847785304,
+  "m23_g1_votos": 30691,
+  "m23_g1_esc": 9,
+  "m23_g2_pct": 27.40180493295681,
+  "m23_g2_votos": 27752,
+  "m23_g2_esc": 8,
+  "m23_dif_votos": 2939,
+  "m23_n_listas": 11,
+  "m23_UNION DEL PUEBLO NAVARRO_pct": 30.30371847785304,
+  "m23_UNION DEL PUEBLO NAVARRO_votos": 30691,
+  "m23_UNION DEL PUEBLO NAVARRO_esc": 9,
+  "m23_EH BILDU_pct": 27.40180493295681,
+  "m23_EH BILDU_votos": 27752,
+  "m23_EH BILDU_esc": 8,
+  "m23_PSN-PSOE_pct": 15.649993088331128,
+  "m23_PSN-PSOE_votos": 15850,
+  "m23_PSN-PSOE_esc": 5,
+  "m23_PP_pct": 8.418412685874523,
+  "m23_PP_votos": 8526,
+  "m23_PP_esc": 2,
+  "m23_GBAI_pct": 7.557416220699461,
+  "m23_GBAI_votos": 7654,
+  "m23_GBAI_esc": 2,
+  "m23_CONTIGO-ZUREKIN_pct": 5.162029265980766,
+  "m23_CONTIGO-ZUREKIN_votos": 5228,
+  "m23_CONTIGO-ZUREKIN_esc": 1,
+  "m23_VOX_pct": 2.9009261636288235,
+  "m23_VOX_votos": 2938,
+  "m23_VOX_esc": 0,
+  "m23_PUM+J_pct": 0.7010406998558424,
+  "m23_PUM+J_votos": 710,
+  "m23_PUM+J_esc": 0,
+  "m23_CS_pct": 0.4255613262505184,
+  "m23_CS_votos": 431,
+  "m23_CS_esc": 0,
+  "m23_EB-AZ_pct": 0.27844151740753176,
+  "m23_EB-AZ_votos": 282,
+  "m23_EB-AZ_esc": 0,
+  "m23_FE DE LAS JONS_pct": 0.04838168210272715,
+  "m23_FE DE LAS JONS_votos": 49,
+  "m23_FE DE LAS JONS_esc": 0,
+  "dif_1_4": 21.885305791978517,
+  "rank_dif_1_4": 6,
+  "rank_g1_pct": 26,
+  "n_esc27": 27,
+  "may27": 14,
+  "gana_mun": {
+   "1979": "UCD",
+   "1983": "PSOE",
+   "1987": "UPN",
+   "1991": "UPN",
+   "1995": "UPN",
+   "1999": "UPN",
+   "2003": "UPN",
+   "2007": "UPN",
+   "2011": "UPN",
+   "2015": "UPN",
+   "2019": "NA+",
+   "2023": "UPN"
+  },
+  "mun_cuenta": {
+   "UPN": 9,
+   "UCD": 1,
+   "NA+": 1,
+   "PSOE": 1
+  },
+  "g26_part": 79.8338583083755,
+  "g26_g1": "PP",
+  "g26_g1_pct": 33.079048387491135,
+  "g26_g2": "PSOE",
+  "g26_g2_pct": 29.6380514601009,
+  "g26_g1_votos": 40587,
+  "g26_g2_votos": 36365,
+  "g26_PP_pct": 33.079048387491135,
+  "g26_PP_votos": 40587,
+  "g26_PSOE_pct": 29.6380514601009,
+  "g26_PSOE_votos": 36365,
+  "g26_BILDU_pct": 21.86850534242891,
+  "g26_BILDU_votos": 26832,
+  "g26_VOX_pct": 6.818422618319926,
+  "g26_VOX_votos": 8366,
+  "g26_FA_pct": 3.5616192734948693,
+  "g26_FA_votos": 4370,
+  "g26_GBAI_pct": 1.3537413302688737,
+  "g26_GBAI_votos": 1661,
+  "g23_part": 70.20518563635054,
+  "gen_gana": {
+   "1977": "UCD",
+   "1979": "UCD",
+   "1982": "PSOE",
+   "1986": "PP",
+   "1989": "PP",
+   "1993": "PP",
+   "1996": "PP",
+   "2000": "PP",
+   "2004": "PP",
+   "2008": "PP",
+   "2011": "PP",
+   "2015": "PP",
+   "2016": "PP",
+   "abr. 2019": "PP",
+   "nov. 2019": "PP",
+   "2023": "PSOE",
+   "29N": "PP"
+  },
+  "gen_n_pp": 13,
+  "gen_n_psoe": 2,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "UCD": 2,
+   "PSOE": 2,
+   "PP": 13
+  },
+  "part_m_menos": 11,
+  "part_n": 12,
+  "dif_part_23": 3.891590540819891,
+  "dif_part_23_26": 13.520263212844853,
+  "secciones": 151,
+  "secciones_mapa": 151,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "BILDU": 75,
+   "UPN": 72,
+   "PSOE": 3,
+   "EMPATE": 1
+  },
+  "barrios_m23": {
+   "BILDU": [
+    [
+     "Rochapea",
+     16,
+     16
+    ],
+    [
+     "Txantrea",
+     15,
+     15
+    ],
+    [
+     "Casco Antiguo",
+     12,
+     12
+    ],
+    [
+     "Buztintxuri-Euntzetxiki",
+     4,
+     4
+    ]
+   ],
+   "UPN": [
+    [
+     "Iturrama",
+     18,
+     18
+    ],
+    [
+     "Zabalguneak",
+     11,
+     11
+    ],
+    [
+     "Ermitagaña-Mendebaldea",
+     9,
+     10
+    ],
+    [
+     "Segundo Ensanche",
+     8,
+     8
+    ],
+    [
+     "Lezkairu",
+     5,
+     5
+    ]
+   ]
+  },
+  "empates_m23": 1,
+  "secciones_g26": 151,
+  "sec_gana_g26": {
+   "PSOE": 65,
+   "PP": 63,
+   "BILDU": 23
+  },
+  "barrios_g26": {
+   "BILDU": [
+    [
+     "Casco Antiguo",
+     11,
+     12
+    ]
+   ],
+   "PP": [
+    [
+     "Iturrama",
+     18,
+     18
+    ],
+    [
+     "Zabalguneak",
+     10,
+     10
+    ],
+    [
+     "Segundo Ensanche",
+     8,
+     8
+    ],
+    [
+     "Lezkairu",
+     5,
+     5
+    ]
+   ],
+   "PSOE": [
+    [
+     "Rochapea",
+     12,
+     16
+    ],
+    [
+     "Milagrosa-Arrosadia",
+     10,
+     13
+    ],
+    [
+     "Mendillorri",
+     9,
+     10
+    ],
+    [
+     "Sanduzelai",
+     7,
+     7
+    ],
+    [
+     "Buztintxuri-Euntzetxiki",
+     4,
+     4
+    ],
+    [
+     "Etxabakoitz",
+     3,
+     3
+    ]
+   ]
+  },
+  "sec_sin_g26": 1,
+  "renta_anyo": 2024,
+  "part_q1": 56.89279302385227,
+  "part_q5": 74.61674222237602,
+  "renta_q1_max": 22384.0,
+  "renta_q5_min": 33631.0,
+  "renta_min": 15190.0,
+  "renta_max": 45432.0,
+  "renta_min_sec": "Etxabakoitz · secc. 04-012",
+  "renta_max_sec": "Segundo Ensanche · secc. 02-002",
+  "part_sec_min": 44.15422885572139,
+  "part_sec_max": 82.19800181653042,
+  "part_sec_min_nom": "Etxabakoitz · secc. 04-012",
+  "part_sec_max_nom": "Iturrama · secc. 04-024",
+  "ciudad_renta_uc": 27226.013690493437,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 44.86360791585779,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.22609484590347598,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.44733483236949423,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.22991576603984973,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 66.30620280878766,
+    "n_esc": 0,
+    "l1_pct": 23.931058185567537,
+    "l1_esc": 0,
+    "l1_votos": 18800,
+    "l2_pct": 22.894894283277537,
+    "l2_esc": 0,
+    "l2_votos": 17986,
+    "l3_pct": 17.160350819129572,
+    "l3_esc": 0,
+    "l3_votos": 13481
+   },
+   "1983": {
+    "part": 66.29313825987016,
+    "n_esc": 0,
+    "l1_pct": 35.731605889863765,
+    "l1_esc": 0,
+    "l1_votos": 30503,
+    "l2_pct": 22.328300162826384,
+    "l2_esc": 0,
+    "l2_votos": 19061,
+    "l3_pct": 14.218609064392563,
+    "l3_esc": 0,
+    "l3_votos": 12138
+   },
+   "1987": {
+    "part": 69.16073287060955,
+    "n_esc": 0,
+    "l1_pct": 23.255940761420767,
+    "l1_esc": 0,
+    "l1_votos": 21325,
+    "l2_pct": 21.059576649181544,
+    "l2_esc": 0,
+    "l2_votos": 19311,
+    "l3_pct": 17.550192481760583,
+    "l3_esc": 0,
+    "l3_votos": 16093
+   },
+   "1991": {
+    "part": 58.42829484165399,
+    "n_esc": 0,
+    "l1_pct": 39.04528472503153,
+    "l1_esc": 0,
+    "l1_votos": 32816,
+    "l2_pct": 26.819836756062156,
+    "l2_esc": 0,
+    "l2_votos": 22541,
+    "l3_pct": 12.88937010684625,
+    "l3_esc": 0,
+    "l3_votos": 10833
+   },
+   "1995": {
+    "part": 62.57627296381499,
+    "n_esc": 0,
+    "l1_pct": 30.45479925411658,
+    "l1_esc": 0,
+    "l1_votos": 28908,
+    "l2_pct": 20.315841594589184,
+    "l2_esc": 0,
+    "l2_votos": 19284,
+    "l3_pct": 15.774170099345772,
+    "l3_esc": 0,
+    "l3_votos": 14973
+   },
+   "1999": {
+    "part": 60.75366717248356,
+    "n_esc": 27,
+    "l1_pct": 40.55137057961917,
+    "l1_esc": 12,
+    "l1_votos": 38759,
+    "l2_pct": 19.085582757899143,
+    "l2_esc": 6,
+    "l2_votos": 18242,
+    "l3_pct": 14.842017158401339,
+    "l3_esc": 4,
+    "l3_votos": 14186
+   },
+   "2003": {
+    "part": 67.20671405593318,
+    "n_esc": 27,
+    "l1_pct": 42.29765814431724,
+    "l1_esc": 13,
+    "l1_votos": 41343,
+    "l2_pct": 16.731632955812692,
+    "l2_esc": 5,
+    "l2_votos": 16354,
+    "l3_pct": 10.619686320247997,
+    "l3_esc": 3,
+    "l3_votos": 10380
+   },
+   "2007": {
+    "part": 71.70008203445447,
+    "n_esc": 27,
+    "l1_pct": 42.85504263451926,
+    "l1_esc": 13,
+    "l1_votos": 46640,
+    "l2_pct": 26.261577477212583,
+    "l2_esc": 8,
+    "l2_votos": 28581,
+    "l3_pct": 15.23265216112908,
+    "l3_esc": 4,
+    "l3_votos": 16578
+   },
+   "2011": {
+    "part": 66.54965307297809,
+    "n_esc": 27,
+    "l1_pct": 35.796653876948355,
+    "l1_esc": 11,
+    "l1_votos": 34426,
+    "l2_pct": 22.579571804390095,
+    "l2_esc": 7,
+    "l2_votos": 21715,
+    "l3_pct": 11.717669567749114,
+    "l3_esc": 3,
+    "l3_votos": 11269
+   },
+   "2015": {
+    "part": 69.27748438139591,
+    "n_esc": 27,
+    "l1_pct": 31.032900965264155,
+    "l1_esc": 10,
+    "l1_votos": 31796,
+    "l2_pct": 16.595906655345065,
+    "l2_esc": 5,
+    "l2_votos": 17004,
+    "l3_pct": 15.727266516362644,
+    "l3_esc": 5,
+    "l3_votos": 16114
+   },
+   "2019": {
+    "part": 70.71803669412397,
+    "n_esc": 27,
+    "l1_pct": 40.575115515846825,
+    "l1_esc": 13,
+    "l1_votos": 43643,
+    "l2_pct": 24.814756277833045,
+    "l2_esc": 7,
+    "l2_votos": 26691,
+    "l3_pct": 16.192672065153726,
+    "l3_esc": 5,
+    "l3_votos": 17417
+   },
+   "2023": {
+    "part": 66.31359509553064,
+    "n_esc": 27,
+    "l1_pct": 30.30371847785304,
+    "l1_esc": 9,
+    "l1_votos": 30691,
+    "l2_pct": 27.40180493295681,
+    "l2_esc": 8,
+    "l2_votos": 27752,
+    "l3_pct": 15.649993088331128,
+    "l3_esc": 5,
+    "l3_votos": 15850
+   }
+  },
+  "max_g1_pct": 42.85504263451926,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 22.6094845903476,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 44.733483236949425,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 22.991576603984974,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": 0.7949118085560514,
+  "crec96_abs": 45123
+ }
+}

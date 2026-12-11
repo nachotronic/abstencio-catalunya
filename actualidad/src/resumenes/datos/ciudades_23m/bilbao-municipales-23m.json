@@ -1,0 +1,572 @@
+{
+ "slug": "bilbao-municipales-23m",
+ "cod": "48020",
+ "nombre": "Bilbao",
+ "titulo": "El PNV ganó en 244 de las 273 secciones de Bilbao; en el 29N, en 28",
+ "entradilla": "Juan Mari Aburto sacó en mayo de 2023 el 36,6 % y 12 de 29 concejales. En las generales del 29N, el PSE-EE fue el más votado en 162 secciones. El PNV ha ganado las 12 municipales desde 1979.",
+ "tuit": "Bilbao: el PNV gana en 244 de las 273 secciones en las municipales de 2023. En las generales del 29N, en 28.\n\nEl mapa de las dos elecciones, sección a sección:",
+ "lugar": "Bilbao",
+ "antetitulo": "Bilbao, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Bilbao",
+   "Wikipedia, anexo de alcaldes de Bilbao"
+  ],
+  [
+   "https://www.deia.eus/bilbao/2023/06/17/bilbao-constituye-nueva-corporacion-municipal-6940050.html",
+   "Deia, Bilbao constituye su nueva corporación municipal (17-6-2023)"
+  ],
+  [
+   "https://orain.eus/es/politica/2026/06/06/aburto-anuncia-no-se-presentara-la-reeleccion-en-2027/",
+   "Orain, Aburto anuncia que no se presentará a la reelección en 2027 (6-6-2026)"
+  ]
+ ],
+ "variables": {
+  "pob26": 354095,
+  "pob22": 344127,
+  "pob96": 358875,
+  "crec96": -1.3319400905607792,
+  "crec22": 9968,
+  "puesto": 11,
+  "m23_part": 56.01331080125366,
+  "m23_censo": 268654,
+  "m23_votantes": 150482,
+  "m23_esc": 29,
+  "m23_may": 15,
+  "m23_g1_pct": 36.57120587009985,
+  "m23_g1_votos": 54426,
+  "m23_g1_esc": 12,
+  "m23_g2_pct": 18.888336401876067,
+  "m23_g2_votos": 28110,
+  "m23_g2_esc": 6,
+  "m23_dif_votos": 26316,
+  "m23_n_listas": 13,
+  "m23_EAJ-PNV_pct": 36.57120587009985,
+  "m23_EAJ-PNV_votos": 54426,
+  "m23_EAJ-PNV_esc": 12,
+  "m23_EH BILDU_pct": 18.888336401876067,
+  "m23_EH BILDU_votos": 28110,
+  "m23_EH BILDU_esc": 6,
+  "m23_PSE-EE (PSOE)_pct": 16.361828224321673,
+  "m23_PSE-EE (PSOE)_votos": 24350,
+  "m23_PSE-EE (PSOE)_esc": 5,
+  "m23_PP_pct": 12.062060716829501,
+  "m23_PP_votos": 17951,
+  "m23_PP_esc": 4,
+  "m23_ELKARREKIN PODEMOS - EZKER ANITZA / IU - BERDEAK E_pct": 7.984706562201825,
+  "m23_ELKARREKIN PODEMOS - EZKER ANITZA / IU - BERDEAK E_votos": 11883,
+  "m23_ELKARREKIN PODEMOS - EZKER ANITZA / IU - BERDEAK E_esc": 2,
+  "m23_VOX_pct": 3.3926435607638656,
+  "m23_VOX_votos": 5049,
+  "m23_VOX_esc": 0,
+  "m23_PACMA_pct": 1.0751098627891038,
+  "m23_PACMA_votos": 1600,
+  "m23_PACMA_esc": 0,
+  "m23_EB-AZ_pct": 0.5892945935412774,
+  "m23_EB-AZ_votos": 877,
+  "m23_EB-AZ_esc": 0,
+  "m23_PUM+J_pct": 0.41190146618107537,
+  "m23_PUM+J_votos": 613,
+  "m23_PUM+J_esc": 0,
+  "m23_STOP_pct": 0.3084221418876241,
+  "m23_STOP_votos": 459,
+  "m23_STOP_esc": 0,
+  "m23_CS_pct": 0.22980473317117092,
+  "m23_CS_votos": 342,
+  "m23_CS_esc": 0,
+  "m23_PCTE_pct": 0.2116622542366048,
+  "m23_PCTE_votos": 315,
+  "m23_PCTE_esc": 0,
+  "m23_PH_pct": 0.10616709895042399,
+  "m23_PH_votos": 158,
+  "m23_PH_esc": 0,
+  "dif_1_4": 24.509145153270353,
+  "rank_dif_1_4": 9,
+  "rank_g1_pct": 20,
+  "n_esc27": 29,
+  "may27": 15,
+  "gana_mun": {
+   "1979": "PNV",
+   "1983": "PNV",
+   "1987": "PNV",
+   "1991": "PNV",
+   "1995": "PNV",
+   "1999": "PNV",
+   "2003": "PNV",
+   "2007": "PNV",
+   "2011": "PNV",
+   "2015": "PNV",
+   "2019": "PNV",
+   "2023": "PNV"
+  },
+  "mun_cuenta": {
+   "PNV": 12
+  },
+  "g26_part": 78.87748494704486,
+  "g26_g1": "PSOE",
+  "g26_g1_pct": 28.809428799452743,
+  "g26_g2": "BILDU",
+  "g26_g2_pct": 23.541595409113366,
+  "g26_g1_votos": 60645,
+  "g26_g2_votos": 49556,
+  "g26_PSOE_pct": 28.809428799452743,
+  "g26_PSOE_votos": 60645,
+  "g26_BILDU_pct": 23.541595409113366,
+  "g26_BILDU_votos": 49556,
+  "g26_PNV_pct": 19.884182723368678,
+  "g26_PNV_votos": 41857,
+  "g26_PP_pct": 18.492760232584654,
+  "g26_PP_votos": 38928,
+  "g26_VOX_pct": 3.9053889712309506,
+  "g26_VOX_votos": 8221,
+  "g26_FA_pct": 3.1149051799490746,
+  "g26_FA_votos": 6557,
+  "g23_part": 66.08569054694343,
+  "gen_gana": {
+   "1977": "PNV",
+   "1979": "PNV",
+   "1982": "PNV",
+   "1986": "PNV",
+   "1989": "PNV",
+   "1993": "PNV",
+   "1996": "PNV",
+   "2000": "PP",
+   "2004": "PNV",
+   "2008": "PSOE",
+   "2011": "PNV",
+   "2015": "SUMAR",
+   "2016": "PNV",
+   "abr. 2019": "PNV",
+   "nov. 2019": "PNV",
+   "2023": "PSOE",
+   "29N": "PSOE"
+  },
+  "gen_n_pp": 1,
+  "gen_n_psoe": 3,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "PNV": 12,
+   "SUMAR": 1,
+   "PP": 1,
+   "PSOE": 3
+  },
+  "part_m_menos": 12,
+  "part_n": 12,
+  "dif_part_23": 10.072379745689766,
+  "dif_part_23_26": 22.864174145791203,
+  "secciones": 273,
+  "secciones_mapa": 277,
+  "sec_sin_m23": 4,
+  "sec_gana_m23": {
+   "PNV": 244,
+   "BILDU": 22,
+   "PSOE": 6,
+   "EMPATE": 1
+  },
+  "barrios_m23": {
+   "PNV": [
+    [
+     "Santutxu",
+     24,
+     25
+    ],
+    [
+     "Indautxu",
+     23,
+     23
+    ],
+    [
+     "Abando",
+     20,
+     20
+    ],
+    [
+     "San Pedro de Deusto-La Ribera",
+     17,
+     17
+    ],
+    [
+     "San Ignazio-Elorrieta",
+     13,
+     13
+    ],
+    [
+     "Uribarri",
+     12,
+     12
+    ],
+    [
+     "Txurdinaga",
+     11,
+     11
+    ],
+    [
+     "Zurbaran-Arabella",
+     10,
+     10
+    ],
+    [
+     "Ibarrekolanda",
+     8,
+     8
+    ],
+    [
+     "Castaños",
+     5,
+     5
+    ],
+    [
+     "Miribilla",
+     4,
+     5
+    ],
+    [
+     "Matiko-Ciudad Jardín",
+     4,
+     4
+    ],
+    [
+     "Begoña",
+     4,
+     4
+    ],
+    [
+     "Bolueta",
+     4,
+     4
+    ],
+    [
+     "San Adrián",
+     4,
+     4
+    ],
+    [
+     "La Peña",
+     4,
+     4
+    ],
+    [
+     "Zabala",
+     3,
+     3
+    ]
+   ],
+   "BILDU": [
+    [
+     "Casco Viejo",
+     4,
+     5
+    ],
+    [
+     "San Francisco",
+     4,
+     5
+    ],
+    [
+     "Atxuri",
+     3,
+     4
+    ],
+    [
+     "Bilbao la Vieja",
+     3,
+     3
+    ]
+   ]
+  },
+  "empates_m23": 1,
+  "secciones_g26": 270,
+  "sec_gana_g26": {
+   "PSOE": 162,
+   "BILDU": 43,
+   "PP": 35,
+   "PNV": 28,
+   "EMPATE": 2
+  },
+  "barrios_g26": {
+   "PSOE": [
+    [
+     "Santutxu",
+     25,
+     25
+    ],
+    [
+     "San Ignazio-Elorrieta",
+     11,
+     12
+    ],
+    [
+     "Uribarri",
+     11,
+     12
+    ],
+    [
+     "Txurdinaga",
+     9,
+     11
+    ],
+    [
+     "Ibarrekolanda",
+     7,
+     8
+    ],
+    [
+     "Otxarkoaga",
+     6,
+     6
+    ],
+    [
+     "Bolueta",
+     4,
+     4
+    ],
+    [
+     "San Adrián",
+     4,
+     4
+    ],
+    [
+     "La Peña",
+     4,
+     4
+    ],
+    [
+     "Zabala",
+     3,
+     3
+    ]
+   ],
+   "BILDU": [
+    [
+     "Casco Viejo",
+     5,
+     5
+    ],
+    [
+     "Solokoetxe",
+     5,
+     5
+    ],
+    [
+     "Miribilla",
+     4,
+     5
+    ],
+    [
+     "Atxuri",
+     3,
+     4
+    ],
+    [
+     "Iturralde",
+     3,
+     3
+    ],
+    [
+     "Bilbao la Vieja",
+     3,
+     3
+    ]
+   ],
+   "PP": [
+    [
+     "Abando",
+     17,
+     20
+    ]
+   ]
+  },
+  "sec_sin_g26": 9,
+  "renta_anyo": 2024,
+  "part_q1": 46.236695120666035,
+  "part_q5": 62.85225369547805,
+  "renta_q1_max": 21213.0,
+  "renta_q5_min": 34693.0,
+  "renta_min": 14936.0,
+  "renta_max": 63712.0,
+  "renta_min_sec": "Otxarkoaga · secc. 03-009",
+  "renta_max_sec": "Indautxu · secc. 06-001",
+  "part_sec_min": 32.24446786090622,
+  "part_sec_max": 68.81091617933723,
+  "part_sec_min_nom": "Otxarkoaga · secc. 03-011",
+  "part_sec_max_nom": "San Pedro de Deusto-La Ribera · secc. 01-034",
+  "ciudad_renta_uc": 29029.424520505003,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 46.943488842657246,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.1752148522328935,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.4482993342642993,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.25243147425118984,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 59.47638992343668,
+    "n_esc": 0,
+    "l1_pct": 39.312382515136726,
+    "l1_esc": 0,
+    "l1_votos": 75707,
+    "l2_pct": 17.255345885822887,
+    "l2_esc": 0,
+    "l2_votos": 33230,
+    "l3_pct": 17.22107405830365,
+    "l3_esc": 0,
+    "l3_votos": 33164
+   },
+   "1983": {
+    "part": 62.86252670895234,
+    "n_esc": 0,
+    "l1_pct": 36.376478229101835,
+    "l1_esc": 0,
+    "l1_votos": 67211,
+    "l2_pct": 27.66108299732092,
+    "l2_esc": 0,
+    "l2_votos": 51108,
+    "l3_pct": 14.358238843936892,
+    "l3_esc": 0,
+    "l3_votos": 26529
+   },
+   "1987": {
+    "part": 64.1236477287208,
+    "n_esc": 0,
+    "l1_pct": 27.90239834480429,
+    "l1_esc": 0,
+    "l1_votos": 52865,
+    "l2_pct": 20.46826837816155,
+    "l2_esc": 0,
+    "l2_votos": 38780,
+    "l3_pct": 14.921568213486466,
+    "l3_esc": 0,
+    "l3_votos": 28271
+   },
+   "1991": {
+    "part": 53.59389974582274,
+    "n_esc": 0,
+    "l1_pct": 34.74175857289218,
+    "l1_esc": 0,
+    "l1_votos": 57647,
+    "l2_pct": 20.957632736696198,
+    "l2_esc": 0,
+    "l2_votos": 34775,
+    "l3_pct": 14.089073705779546,
+    "l3_esc": 0,
+    "l3_votos": 23378
+   },
+   "1995": {
+    "part": 60.99873436688058,
+    "n_esc": 0,
+    "l1_pct": 26.576069813899696,
+    "l1_esc": 0,
+    "l1_votos": 50553,
+    "l2_pct": 21.179686678582694,
+    "l2_esc": 0,
+    "l2_votos": 40288,
+    "l3_pct": 16.787929765534646,
+    "l3_esc": 0,
+    "l3_votos": 31934
+   },
+   "1999": {
+    "part": 60.70864961886332,
+    "n_esc": 29,
+    "l1_pct": 31.07387339764768,
+    "l1_esc": 9,
+    "l1_votos": 58784,
+    "l2_pct": 25.029205761860712,
+    "l2_esc": 8,
+    "l2_votos": 47349,
+    "l3_pct": 16.492136910268272,
+    "l3_esc": 5,
+    "l3_votos": 31199
+   },
+   "2003": {
+    "part": 68.01135310698645,
+    "n_esc": 29,
+    "l1_pct": 41.41237264272341,
+    "l1_esc": 13,
+    "l1_votos": 82064,
+    "l2_pct": 25.89888122404283,
+    "l2_esc": 8,
+    "l2_votos": 51322,
+    "l3_pct": 18.646770587849396,
+    "l3_esc": 5,
+    "l3_votos": 36951
+   },
+   "2007": {
+    "part": 56.91059358897142,
+    "n_esc": 29,
+    "l1_pct": 41.2314594745739,
+    "l1_esc": 13,
+    "l1_votos": 64881,
+    "l2_pct": 22.41894279286722,
+    "l2_esc": 7,
+    "l2_votos": 35278,
+    "l3_pct": 22.04336608243623,
+    "l3_esc": 7,
+    "l3_votos": 34687
+   },
+   "2011": {
+    "part": 60.93308047765346,
+    "n_esc": 29,
+    "l1_pct": 44.16030874276384,
+    "l1_esc": 15,
+    "l1_votos": 74377,
+    "l2_pct": 17.240908416208995,
+    "l2_esc": 6,
+    "l2_votos": 29038,
+    "l3_pct": 14.209291969719459,
+    "l3_esc": 4,
+    "l3_votos": 23932
+   },
+   "2015": {
+    "part": 59.183555172338835,
+    "n_esc": 29,
+    "l1_pct": 39.31874772164178,
+    "l1_esc": 13,
+    "l1_votos": 63637,
+    "l2_pct": 14.028508053803236,
+    "l2_esc": 4,
+    "l2_votos": 22705,
+    "l3_pct": 11.95188107433472,
+    "l3_esc": 4,
+    "l3_votos": 19344
+   },
+   "2019": {
+    "part": 61.6299318736566,
+    "n_esc": 29,
+    "l1_pct": 42.69350342097285,
+    "l1_esc": 14,
+    "l1_votos": 71822,
+    "l2_pct": 15.920749939070422,
+    "l2_esc": 5,
+    "l2_votos": 26783,
+    "l3_pct": 14.942904527810636,
+    "l3_esc": 4,
+    "l3_votos": 25138
+   },
+   "2023": {
+    "part": 56.01331080125366,
+    "n_esc": 29,
+    "l1_pct": 36.57120587009985,
+    "l1_esc": 12,
+    "l1_votos": 54426,
+    "l2_pct": 18.888336401876067,
+    "l2_esc": 6,
+    "l2_votos": 28110,
+    "l3_pct": 16.361828224321673,
+    "l3_esc": 5,
+    "l3_votos": 24350
+   }
+  },
+  "max_g1_pct": 44.16030874276384,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 17.52148522328935,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 44.82993342642993,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 25.243147425118984,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": 2.8747927353555056,
+  "crec96_abs": -4780
+ }
+}

@@ -243,6 +243,24 @@ def ciudad(cod):
         empate = len(ls) > 1 and ls[0]['votos'] == ls[1]['votos']
         HIST.append(dict(anio=y, censo=m['censo'], votantes=m['votantes'], part=100 * m['votantes'] / m['censo'], validos=val, listas=ls,
                          n_esc=n_esc, empate=empate))
+    # censo que no cuadra con las elecciones de al lado (Alicante 1983: 674.697, el triple): sin participación ese año
+    DUDOSOS = []   # censos que no cuadran con la mediana de su ventana de cinco elecciones: se quita el más raro y se vuelve a mirar
+    import math
+    while True:
+        ok = [i for i, h in enumerate(HIST) if h['part'] is not None]
+        peor = None
+        for pos, i in enumerate(ok):
+            vec = sorted(HIST[ok[q]]['censo'] for q in range(pos - 2, pos + 3) if 0 <= q < len(ok))   # mediana de la ventana de cinco, él incluido
+            if len(vec) >= 3:
+                med = vec[len(vec) // 2] if len(vec) % 2 else (vec[len(vec) // 2 - 1] + vec[len(vec) // 2]) / 2
+                r = abs(math.log(HIST[i]['censo'] / med))
+                if r > math.log(1.6) and not 35 <= HIST[i]['part'] <= 95 and (peor is None or r > peor[0]):   # censo raro y participación imposible (Móstoles crece de verdad)
+                    peor = (r, i)
+        if peor is None:
+            break
+        HIST[peor[1]]['part'] = None
+        DUDOSOS.append((HIST[peor[1]]['anio'], HIST[peor[1]]['censo']))
+    DUDOSOS.sort()
     H23 = HIST[-1]
     assert H23['anio'] == '2023'
     for k, v in TX.get('concejales_2023', {}).items():   # comprobación contra el resultado oficial (fuente en ciudades_23m_textos.py)
@@ -292,7 +310,7 @@ def ciudad(cod):
     PART = []
     for h in HIST:
         e = GEN_PAR[h['anio']]
-        if e in GEN:
+        if e in GEN and h['part'] is not None:
             pg = 100 * GEN[e]['votantes'] / GEN[e]['censo']
             PART.append((h['anio'], h['part'], GEN_ET[e], pg))
     C['part_m_menos'] = sum(1 for _, pm, _, pg in PART if pm < pg)
@@ -523,7 +541,7 @@ def ciudad(cod):
                     leyenda=ley_hist,
                     tabla=(['Año', 'Lista más votada', '%', 'Segunda', '%', 'Participación'],
                            [[h['anio'], nombre_lista(h['listas'][0]['siglas'], h['listas'][0]['nombre']), p1(h['listas'][0]['pct']),
-                             nombre_lista(h['listas'][1]['siglas'], h['listas'][1]['nombre']), p1(h['listas'][1]['pct']), p1(h['part']) + ' %'] for h in HIST]))
+                             nombre_lista(h['listas'][1]['siglas'], h['listas'][1]['nombre']), p1(h['listas'][1]['pct']), (p1(h['part']) + ' %' if h['part'] is not None else 's. d.')] for h in HIST]))
     # concejales de 2023 y resultado completo
     grupos = [(nombre_lista(l['siglas'], l['nombre']), l['esc'], colores.get(l['clave'], COLF['LOCAL'])) for l in H23['listas'] if l['esc']]
     g_esc = figura(f'Así quedó el pleno de {nombre} en 2023', f'Concejales de cada lista en las municipales del 28 de mayo de 2023 ({H23["n_esc"]} en total)',
@@ -551,7 +569,8 @@ def ciudad(cod):
                     'Participación en cada municipales frente a las generales más cercanas, en % del censo',
                     svg_lineas([('Municipales', '#2f6db5', [pm for _, pm, _, _ in PART]), ('Generales', '#c0563a', [pg for _, _, _, pg in PART])],
                                [a for a, *_ in PART], f'Participación en {nombre}', ymax=100, sufijo=' %'),
-                    'Fuente: Ministerio del Interior. Sin voto exterior. Generales: la más cercana a cada municipales (1979 con 1979, 1983 con 1982…). Cálculo propio.',
+                    'Fuente: Ministerio del Interior. Sin voto exterior. Generales: la más cercana a cada municipales (1979 con 1979, 1983 con 1982…). Cálculo propio.'
+                    + ''.join(f' En {a} Interior da para {nombre} un censo de {n(cs)} electores, que no cuadra con el de las elecciones de antes y de después: ese año queda fuera.' for a, cs in DUDOSOS),
                     leyenda=[('Municipales', '#2f6db5'), ('Generales', '#c0563a')],
                     tabla=(['Municipales', 'Participación', 'Generales', 'Participación'], [[a, p1(pm) + ' %', b, p1(pg) + ' %'] for a, pm, b, pg in PART]))
     # renta y participación
@@ -609,7 +628,7 @@ def ciudad(cod):
     if EXPLORA:
         print('=====', cod, nombre, SLUG)
         for h in HIST:
-            print('  ', h['anio'], f"part {h['part']:.1f}", ' | '.join(f"{l['clave']}:{l['siglas']}[{l['fam']}] {l['pct']:.1f}% {l['esc'] or ''}" for l in h['listas'][:6]))
+            print('  ', h['anio'], f"part {h['part'] or 0:.1f}", ' | '.join(f"{l['clave']}:{l['siglas']}[{l['fam']}] {l['pct']:.1f}% {l['esc'] or ''}" for l in h['listas'][:6]))
         print('  23 todas:', [(l['clave'], l['siglas'], l['nombre'][:40], l['votos'], l['esc']) for l in H23['listas'] if l['pct'] > 1])
         print('  GEN:', [(GEN_ET[e], gana, round(pg, 1)) for e, pp, ps, gana, pg, part in GH])
         print('  C:', {k: (round(v, 2) if isinstance(v, float) else v) for k, v in C.items() if not k.startswith('m23_') and k != 'hist'})

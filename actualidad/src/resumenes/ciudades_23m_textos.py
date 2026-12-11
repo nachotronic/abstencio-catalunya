@@ -365,13 +365,13 @@ TEXTOS['08015'] = dict(
 # PIEZA COMÚN (tandas 1-3): el texto sale de los datos; cada ciudad aporta su titular, la investidura y los alcaldes con fuentes
 # =====================================================================================================================
 GEN_NOMBRE = {'PP': 'el PP', 'PSOE': 'el PSOE', 'UCD': 'la UCD', 'SUMAR': 'Podemos y sus aliados', 'JUNTS': 'CiU', 'ERC': 'ERC', 'PNV': 'el PNV',
-              'BILDU': 'EH Bildu', 'CC': 'Coalición Canaria', 'BNG': 'el BNG', 'UPN': 'UPN', 'CS': 'Ciudadanos'}
+              'BILDU': 'EH Bildu', 'CC': 'Coalición Canaria', 'BNG': 'el BNG', 'UPN': 'UPN', 'CS': 'Ciudadanos', 'VOX': 'Vox'}
 NOM26 = {'PP': 'el PP', 'PSOE': 'el PSOE', 'VOX': 'Vox', 'SUMAR': 'Frente Amplio', 'FA': 'Frente Amplio', 'PODEMOS': 'Podemos', 'ERC': 'ERC',
          'JUNTS': 'Junts', 'PNV': 'el PNV', 'BILDU': 'EH Bildu', 'BNG': 'el BNG', 'AA': 'Adelante Andalucía', 'CC': 'Coalición Canaria', 'CUP': 'la CUP', 'SALF': 'SALF'}
 
 
 ARTICULO = {'PP': 'el', 'PSOE': 'el', 'PSC': 'el', 'PNV': 'el', 'BNG': 'el', 'CDS': 'el', 'PSIB-PSOE': 'el', 'PSE-EE': 'el', 'PSE': 'el', 'UCD': 'la',
-            'CUP': 'la', 'PAR': 'el', 'CHA': 'la', 'PA': 'el', 'UPN': 'el'}
+            'CUP': 'la', 'PAR': 'el', 'CHA': 'la', 'PA': 'el', 'PSN': 'el'}
 
 
 def art(nm, may=False):
@@ -386,7 +386,7 @@ def contrae(t):
 
 def lista_pc(xs):
     xs = list(xs)
-    return xs[0] if len(xs) == 1 else '; '.join(xs[:-1]) + ' y ' + xs[-1]
+    return xs[0] if len(xs) == 1 else '; '.join(xs[:-1]) + ', y ' + xs[-1]
 
 
 def lista_y(xs):
@@ -431,23 +431,29 @@ def generica(x, TX):
     t = 'Desde 1979, la lista más votada en las municipales de ' + corto + ' ha sido ' + lista_y(
         f'{TX.get("hist_nombres", {}).get(k) or art(nomk(k))} ({lista_y(por[k])})' for k in orden) + '. '
     top = max(x['H'], key=lambda h: h['listas'][0]['pct'])
-    t += f'El resultado más alto es el de {TX.get("hist_nombres", {}).get(top["listas"][0]["clave"]) or art(nom(top["listas"][0]))} en {top["anio"]}: el {p1(top["listas"][0]["pct"])} %.'
+    hn = TX.get("hist_nombres", {}).get(top["listas"][0]["clave"])
+    if hn and (' e ' in hn or ' y ' in hn):   # «el PCE e IU» vale para la lista de años, no para un año concreto
+        hn = None
+    hn = TX.get('record_nombre') or hn
+    t += f'El resultado más alto es el de {hn or art(nom(top["listas"][0]))} en {top["anio"]}: el {p1(top["listas"][0]["pct"])} %.'
+    if '1983' not in C['gana_mun']:
+        t += ' Faltan las municipales de 1983, que no están en los ficheros de Interior que usa esta pieza.'
     c += h2(TX['h2_hist'])
     c += par('dato', contrae(t))
     c += G['hist']
     # 4. el mapa por secciones
     c += h2(f'{corto}, sección a sección')
     ks = [k for k in sorted(s23, key=lambda k: -s23[k]) if k != 'EMPATE']
-    t = (f'En el mapa de 2023, {art(nomk(ks[0]))} fue la lista más votada en {n(s23[ks[0]])} de las {n(C["secciones"])} secciones censales'
-         + (f'; {lista_pc(f"{art(nomk(k))}, en {n(s23[k])}" for k in ks[1:])}' if ks[1:] else '')
+    t = (f'En el mapa de 2023, {art(nomk(ks[0]))} fue la lista más votada en ' + (f'las {n(C["secciones"])} secciones censales' if s23[ks[0]] == C["secciones"] else f'{n(s23[ks[0]])} de las {n(C["secciones"])} secciones censales')
+         + ((f'; {"; ".join(f"{art(nomk(k))}, en {n(s23[k])}" for k in ks[1:])}' if s23.get('EMPATE') else f'; {lista_pc(f"{art(nomk(k))}, en {n(s23[k])}" for k in ks[1:])}') if ks[1:] else '')
          + (f', y en {s23["EMPATE"]} hubo empate' if s23.get('EMPATE') else '') + '. ')
     frases = []
     for k in ks[:3]:
         if k == ks[0] and s23[k] >= 0.6 * C['secciones']:
             continue
-        bs = [(b, g, tot) for b, g, tot in C['barrios_m23'].get(k, []) if tot >= 5 and g >= 0.75 * tot][:2]
+        bs = [(TX.get('barrios_txt', {}).get(b, b), g, tot) for b, g, tot in C['barrios_m23'].get(k, []) if tot >= 5 and g >= 0.75 * tot][:2]
         if bs:
-            frases.append(f'{art(nomk(k))} ganó en ' + lista_y(f'{g} de las {tot} secciones de {b}' if i == 0 else f'en {g} de las {tot} de {b}'
+            frases.append(f'{art(nomk(k))} ganó en ' + lista_y((f'las {tot} secciones de {b}' if g == tot else f'{g} de las {tot} secciones de {b}') if i == 0 else (f'en las {tot} de {b}' if g == tot else f'en {g} de las {tot} de {b}')
                                                                 for i, (b, g, tot) in enumerate(bs)))
     for f0 in frases:
         t += f0[0].upper() + f0[1:] + '. '
@@ -461,8 +467,8 @@ def generica(x, TX):
     t = (f'En las generales del 29N, {nom26[o26[0][1]]} fue el más votado en {corto}, con el {p1(o26[0][0])} %, por delante de '
          + lista_y(f'{nom26[f]} ({p1(v)} %)' for v, f in o26[1:4]) + '. ')
     k26 = [k for k in sorted(s26, key=lambda k: -s26[k]) if k != 'EMPATE']
-    t += (f'{nom26[k26[0]][0].upper() + nom26[k26[0]][1:]} ganó en {n(s26[k26[0]])} de las {n(C["secciones_g26"])} secciones'
-          + (f'; {lista_pc(f"{nom26[k]}, en {n(s26[k])}" for k in k26[1:])}' if k26[1:] else '')
+    t += (f'{nom26[k26[0]][0].upper() + nom26[k26[0]][1:]} ganó en ' + (f'las {n(C["secciones_g26"])} secciones' if s26[k26[0]] == C["secciones_g26"] else f'{n(s26[k26[0]])} de las {n(C["secciones_g26"])} secciones')
+          + ((f'; {"; ".join(f"{nom26[k]}, en {n(s26[k])}" for k in k26[1:])}' if s26.get('EMPATE') else f'; {lista_pc(f"{nom26[k]}, en {n(s26[k])}" for k in k26[1:])}') if k26[1:] else '')
           + (f', y en {s26["EMPATE"]} hubo empate' if s26.get('EMPATE') else '') + '. ')
     t += 'Generales y municipales no se comparan uno a uno: el voto al alcalde va por su lado.'
     c += par('dato', contrae(t))
@@ -480,7 +486,7 @@ def generica(x, TX):
     d = C['dif_part_23']
     t = (f'En {corto}, la participación de las municipales quedó por debajo de la de las generales más cercanas '
          + (f'en las {C["part_n"]} elecciones' if C["part_m_menos"] == C["part_n"] else f'en {C["part_m_menos"]} de las {C["part_n"]} elecciones')
-         + f' desde 1979. En 2023 votó el {p1(C["m23_part"])} % del censo, {p1(abs(d))} puntos {"menos" if d > 0 else "más"} que en las generales de julio.')
+         + f' desde 1979{" con un censo que cuadra" if C["part_n"] < C["n_mun"] else ""}. En 2023 votó el {p1(C["m23_part"])} % del censo, {p1(abs(d))} puntos {"menos" if d > 0 else "más"} que en las generales de julio.')
     c += par('dato', t)
     c += G['part']
     t = (f'Dentro de la ciudad, la participación sube con la renta del barrio. En el quinto de secciones con menos renta por unidad de consumo votó en las municipales '
@@ -488,6 +494,7 @@ def generica(x, TX):
         (f'En el quinto de secciones con menos renta por unidad de consumo votó en las municipales de 2023 el {p1(C["part_q1"])} % del censo; en el de más renta, '
          f'el {p1(C["part_q5"])} %.')
     bmin = C['part_sec_min_nom'].split(' · ')[0]
+    bmin = TX.get('barrios_txt', {}).get(bmin, bmin)
     if not bmin.startswith('Sección'):
         t += f' La sección que menos votó, en {bmin}, se quedó en el {p1(C["part_sec_min"])} %.'
     t += ' Son datos de barrios, no de personas.'
@@ -563,7 +570,7 @@ ciudad_generica(
     entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 29 de los 57 concejales. Más Madrid y el PSOE ganaron sobre todo '
                           f'en Centro, Puente de Vallecas, Usera y Villaverde. En 2027 el pleno pasa a {x["C"]["n_esc27"]} concejales.'),
     tuit=lambda x: (f'Madrid, mayo de 2023: la lista de Almeida fue la más votada en {x["n"](x["C"]["sec_gana_m23"]["PP"])} de las '
-                    f'{x["n"](x["C"]["secciones"])} secciones.\n\nEl mapa, sección a sección, y 44 años de alcaldes:'),
+                    f'{x["n"](x["C"]["secciones"])} secciones.\n\nEl mapa, sección a sección, y los alcaldes desde 1979:'),
 )
 
 # -------------------------------------------------------------------------------------------------------- BARCELONA
@@ -622,7 +629,7 @@ ciudad_generica(
     entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} %, 4 concejales menos que la mayoría absoluta. Compromís, '
                           f'que tenía la alcaldía, se quedó en el {x["p1"](x["C"]["m23_ACORD PER GUANYAR_pct"])} %. En 2027 el pleno sigue en {x["C"]["n_esc27"]}.'),
     tuit=lambda x: (f'València, mayo de 2023: el PP gana en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} secciones, pero se queda en 13 de 33 concejales.\n\n'
-                    'El mapa, sección a sección, y 44 años de alcaldes:'),
+                    'El mapa, sección a sección, y los alcaldes desde 1979:'),
 )
 
 # ---------------------------------------------------------------------------------------------------------- ZARAGOZA
@@ -742,7 +749,7 @@ ciudad_generica(
     entradilla=lambda x: (f'José Ballesta sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 15 de 29 concejales. Vox fue tercero con el '
                           f'{x["p1"](x["C"]["m23_VOX_pct"])} %. Desde mayo de 2026, tras la muerte de Ballesta, gobierna Rebeca Pérez.'),
     tuit=lambda x: (f'Murcia, mayo de 2023: el PP gana en {x["C"]["sec_gana_m23"]["PP"]} de las {x["C"]["secciones"]} secciones.\n\n'
-                    'El mapa, sección a sección, y 44 años de alcaldes:'),
+                    'El mapa, sección a sección, y los alcaldes desde 1979:'),
 )
 
 # ------------------------------------------------------------------------------------------------------------- PALMA
@@ -810,4 +817,572 @@ ciudad_generica(
                           f'ganó en {x["C"]["sec_gana_g26"]["PSOE"]} de las {x["n"](x["C"]["secciones_g26"])} secciones.'),
     tuit=lambda x: (f'Las Palmas de Gran Canaria, mayo de 2023: el PSOE gana en {x["C"]["sec_gana_m23"]["PSOE"]} de las {x["C"]["secciones"]} secciones.\n\n'
                     'Y solo vota la mitad del censo. El mapa, sección a sección:'),
+)
+
+
+# ================================================================================================================ TANDA 2
+def _n(x, v):
+    return x['n'](v)
+
+
+def _sec(x, k, el='m23'):
+    return x['C'][f'sec_gana_{el}'][k]
+
+
+# ---------------------------------------------------------------------------------------------------------- ALICANTE
+ALC_23 = 'https://alicanteplaza.es/barcala-rechaza-pacto-vox-alcalde'
+ciudad_generica(
+    '03014', slug='alicante-municipales-23m', encuestas='alicante', lugar='Alicante',
+    alias={'ACORD PER GUANYAR': 'COMP', 'COMPROMÍS': 'COMP', 'COMPROMIS M': 'COMP', 'C.M.COMPRO': 'COMP', 'GA:AC': 'GUANYAR'},
+    nombres={'COMP': 'Compromís', 'GUANYAR': 'Guanyar Alacant', 'EUPV - PODEM: UNIDAS': 'EU-Podem', 'PODEM-EUPV': 'Podem-EUPV'},
+    cortos={'EUPV - PODEM: UNIDAS': 'EU-Podem'},
+    lista_g1='la del PP de Luis Barcala',
+    investidura=(f'Luis Barcala, alcalde desde 2018, {lk(ALC_23, "siguió en el cargo como cabeza de la lista más votada")}: el PP sumó 14 de los 29 '
+                 'concejales, a uno de la mayoría absoluta, y los 4 de Vox votaron a su propia candidatura.'),
+    h2_alcaldes='Del PSOE al PP, con un paréntesis en 2015',
+    alcaldes_txt=[
+        f'José Luis Lassaletta (PSOE) fue alcalde de 1979 a 1991 y Ángel Luna (PSOE), de 1991 a 1995. Luis Díaz Alperi (PP) gobernó de 1995 a 2008, y '
+        f'le sucedieron Sonia Castedo y, de forma interina, Andrés Llorens y Miguel Valor, también del PP. En 2015, con el PP como lista más votada, la '
+        f'alcaldía fue para Gabriel Echávarri (PSOE). En 2018 pasó a Luis Barcala (PP), que la conserva '
+        f'({lk(WIKI_ALC + "Alicante", "anexo de alcaldes de Alicante")}).'],
+    alcaldes=[('José Luis Lassaletta', 'PSOE', 'PSOE', '1979', '1991'), ('Ángel Luna', 'PSOE', 'PSOE', '1991', '1995'),
+              ('Luis Díaz Alperi', 'PP', 'PP', '1995', '2008'), ('Sonia Castedo', 'PP', 'PP', '2008', '2014'),
+              ('Andrés Llorens (interino)', 'PP', 'PP', '2014', '2015'), ('Miguel Valor', 'PP', 'PP', '2015', '2015'),
+              ('Gabriel Echávarri', 'PSOE', 'PSOE', '2015', '2018'), ('Eva Montesinos (interina)', 'PSOE', 'PSOE', '2018', '2018'),
+              ('Luis Barcala', 'PP', 'PP', '2018', 'en el cargo')],
+    fuente_alcaldes=_fa([(WIKI_ALC + 'Alicante', 'Wikipedia, alcaldes de Alicante'), (ALC_23, 'Alicante Plaza (6-6-2023)')]),
+    fuentes=[(WIKI_ALC + 'Alicante', 'Wikipedia, anexo de alcaldes de Alicante'), (ALC_23, 'Alicante Plaza, Barcala rechaza la oferta de pacto de Vox y será alcalde como candidato de la lista más votada (6-6-2023)')],
+    faq_alcalde='Luis Barcala (PP), alcalde desde 2018. En 2023 siguió como cabeza de la lista más votada, con los 14 concejales de su grupo.',
+    titulo=lambda x: f'Barcala ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Alicante y gobierna en minoría',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 14 de 29 concejales, a uno de la mayoría absoluta. '
+                          f'El PSOE solo fue el más votado en {_sec(x, "PSOE")} secciones. En 2027 el pleno sigue en {x["C"]["n_esc27"]}.'),
+    tuit=lambda x: (f'Alicante, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y se queda a un concejal de la mayoría absoluta.\n\n'
+                    'El mapa, sección a sección, y los alcaldes desde 1979:'),
+)
+
+# ------------------------------------------------------------------------------------------------------------ BILBAO
+BIO_23 = 'https://www.deia.eus/bilbao/2023/06/17/bilbao-constituye-nueva-corporacion-municipal-6940050.html'
+BIO_26 = 'https://orain.eus/es/politica/2026/06/06/aburto-anuncia-no-se-presentara-la-reeleccion-en-2027/'
+BIO_WIKI = WIKI_ALC + 'Bilbao'
+ciudad_generica(
+    '48020', slug='bilbao-municipales-23m', encuestas='bilbao', lugar='Bilbao',
+    nombres={'PSOE': 'PSE-EE', 'BILDU': 'EH Bildu', 'ELKARREKIN PODEMOS - EZKER ANITZA / IU - BERDEAK E': 'Elkarrekin Podemos'},
+    cortos={'ELKARREKIN PODEMOS - EZKER ANITZA / IU - BERDEAK E': 'Elkarrekin'},
+    nom26={'PSOE': 'el PSE-EE'},
+    lista_g1='la del PNV de Juan Mari Aburto',
+    investidura=(f'El 17 de junio de 2023, Aburto {lk(BIO_23, "fue reelegido alcalde con la suma de los 12 concejales del PNV y los 5 del PSE-EE")}, la '
+                 'mayoría absoluta de un pleno de 29. EH Bildu, segunda fuerza, votó en blanco.'),
+    h2_alcaldes='Ocho alcaldes, todos del PNV',
+    alcaldes_txt=[
+        f'Todos los alcaldes de Bilbao desde 1979 han sido del PNV: Jon Castañares, José Luis Robles, José María Gorordo, Jesús María Duñabeitia, '
+        f'Josu Ortuondo, Iñaki Azkuna, Ibon Areso y Juan Mari Aburto, alcalde desde 2015 ({lk(BIO_WIKI, "anexo de alcaldes de Bilbao")}). '
+        f'{lk(BIO_26, "Aburto anunció en junio de 2026 que no se presentará a la reelección")}.'],
+    alcaldes=[('Jon Castañares', 'PNV', 'PNV', '1979', '1983'), ('José Luis Robles', 'PNV', 'PNV', '1983', '1987'),
+              ('José María Gorordo', 'PNV', 'PNV', '1987', '1990'), ('Jesús María Duñabeitia', 'PNV', 'PNV', '1990', '1991'),
+              ('Josu Ortuondo', 'PNV', 'PNV', '1991', '1999'), ('Iñaki Azkuna', 'PNV', 'PNV', '1999', '2014'),
+              ('Ibon Areso', 'PNV', 'PNV', '2014', '2015'), ('Juan Mari Aburto', 'PNV', 'PNV', '2015', 'en el cargo')],
+    fuente_alcaldes=_fa([(BIO_WIKI, 'Wikipedia, alcaldes de Bilbao'), (BIO_23, 'Deia (17-6-2023)')]),
+    fuentes=[(BIO_WIKI, 'Wikipedia, anexo de alcaldes de Bilbao'), (BIO_23, 'Deia, Bilbao constituye su nueva corporación municipal (17-6-2023)'),
+             (BIO_26, 'Orain, Aburto anuncia que no se presentará a la reelección en 2027 (6-6-2026)')],
+    faq_alcalde='Juan Mari Aburto (PNV), alcalde desde 2015. En 2023 fue reelegido con los votos del PNV y el PSE-EE. Ha anunciado que no se presenta en 2027.',
+    titulo=lambda x: f'El PNV ganó en {_sec(x, "PNV")} de las {x["C"]["secciones"]} secciones de Bilbao; en el 29N, en {_sec(x, "PNV", "g26")}',
+    entradilla=lambda x: (f'Juan Mari Aburto sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 12 de 29 concejales. En las generales del 29N, '
+                          f'el PSE-EE fue el más votado en {_sec(x, "PSOE", "g26")} secciones. El PNV ha ganado las 12 municipales desde 1979.'),
+    tuit=lambda x: (f'Bilbao: el PNV gana en {_sec(x, "PNV")} de las {x["C"]["secciones"]} secciones en las municipales de 2023. En las generales del 29N, '
+                    f'en {_sec(x, "PNV", "g26")}.\n\nEl mapa de las dos elecciones, sección a sección:'),
+)
+
+# ----------------------------------------------------------------------------------------------------------- CÓRDOBA
+COR_23 = 'https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20230617/alcalde-plantea-cinco-grandes-pactos-oposicion-investido-mayoria-absoluta_122403.html'
+COR_WIKI = WIKI_ALC + 'Córdoba'
+ciudad_generica(
+    '14021', slug='cordoba-municipales-23m', encuestas='cordoba', lugar='Córdoba',
+    record_nombre='el PCE de Julio Anguita',   # 1983: lista PCE-PCA
+    barrios_txt={b: f'el distrito {b}' for b in ('Centro', 'Levante', 'Poniente Sur', 'Noroeste', 'Sur', 'Norte Sierra', 'Sureste')},
+    cortos={'ADELANTE ANDALUCÍA': 'Adelante And.'},
+    alias={'PCE': 'IU', 'PCE-PCA': 'IU', 'IU-CA': 'IU', 'IULV-CA': 'IU'},
+    nombres={'IU': 'IU', 'CON ANDALUCÍA': 'Con Andalucía'},
+    hist_nombres={'IU': 'el PCE e IU'},
+    lista_g1='la del PP de José María Bellido',
+    investidura=(f'El 17 de junio de 2023, Bellido {lk(COR_23, "fue investido por mayoría absoluta")}: su grupo tiene 15 de los 29 concejales. '
+                 'Es el primer alcalde del PP que gobierna dos mandatos seguidos en Córdoba.'),
+    h2_alcaldes='Anguita, Rosa Aguilar y tres veces sin la lista más votada',
+    alcaldes_txt=[
+        f'Julio Anguita (PCE) fue alcalde de 1979 a 1986 y le siguió Herminio Trigo (IU), hasta 1995. Rafael Merino (PP) gobernó de 1995 a 1999. '
+        f'En 1999 y en 2007, con el PP como lista más votada, la alcaldía fue para Rosa Aguilar (IU), que la dejó en 2009 a Andrés Ocaña. '
+        f'José Antonio Nieto (PP) fue alcalde de 2011 a 2015; Isabel Ambrosio (PSOE), de 2015 a 2019, aunque el PP había vuelto a ser el más votado, '
+        f'y José María Bellido (PP) lo es desde 2019 ({lk(COR_WIKI, "anexo de alcaldes de Córdoba")}).'],
+    alcaldes=[('Julio Anguita', 'PCE', 'IU', '1979', '1986'), ('Herminio Trigo', 'IU', 'IU', '1986', '1995'), ('Manuel Pérez', 'IU', 'IU', '1995', '1995'),
+              ('Rafael Merino', 'PP', 'PP', '1995', '1999'), ('Rosa Aguilar', 'IU', 'IU', '1999', '2009'), ('Andrés Ocaña', 'IU', 'IU', '2009', '2011'),
+              ('José Antonio Nieto', 'PP', 'PP', '2011', '2015'), ('Isabel Ambrosio', 'PSOE', 'PSOE', '2015', '2019'),
+              ('José María Bellido', 'PP', 'PP', '2019', 'en el cargo')],
+    fuente_alcaldes=_fa([(COR_WIKI, 'Wikipedia, alcaldes de Córdoba'), (COR_23, 'El Debate (17-6-2023)')]),
+    fuentes=[(COR_WIKI, 'Wikipedia, anexo de alcaldes de Córdoba'), (COR_23, 'El Debate, Bellido, investido por mayoría absoluta (17-6-2023)')],
+    faq_alcalde='José María Bellido (PP), alcalde desde 2019. En 2023 fue investido por mayoría absoluta, con los 15 concejales de su grupo.',
+    titulo=lambda x: f'Bellido ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Córdoba',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 15 de 29 concejales, y José María Bellido es el primer '
+                          f'alcalde del PP que repite. En 1999, 2007 y 2015, la lista más votada se quedó sin la alcaldía.'),
+    tuit=lambda x: (f'Córdoba, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y logra la mayoría absoluta.\n\n'
+                    'De Anguita a Bellido: el mapa, sección a sección, y los alcaldes desde 1979:'),
+)
+
+# ------------------------------------------------------------------------------------------------------ L'HOSPITALET
+HOS_WIKI = "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_l'Hospitalet_de_Llobregat"
+HOS_24 = 'https://es.ara.cat/politica/nuria-marin-dejara-alcaldia-hospitalet-llobregat_1_5037530.html'
+HOS_QUI = 'https://www.elindependiente.com/espana/cataluna/2024/06/15/david-quiros-investido-nuevo-alcalde-de-lhospitalet-de-llobregat/'
+ciudad_generica(
+    '08101', slug='hospitalet-municipales-23m', encuestas='hospitalet', lugar="L'Hospitalet de Llobregat", corto_nombre="L'Hospitalet",
+    alias={'LHECP - C': 'COMUNS'},
+    nombres={'PSOE': 'PSC', 'COMUNS': 'En Comú Podem', 'JUNTS': 'Junts'},
+    cortos={'COMUNS': 'En Comú Podem'},
+    hist_nombres={'PSOE': 'el PSC'}, gen_nombres={'PSOE': 'el PSC', 'SUMAR': 'En Comú Podem'}, nom26={'PSOE': 'el PSC'},
+    lista_g1='la del PSC de Núria Marín',
+    investidura=(f'Núria Marín siguió de alcaldesa con 13 de los 27 concejales, a uno de la mayoría absoluta. {lk(HOS_24, "En junio de 2024 dejó la alcaldía")}, '
+                 f'después de casi 16 años, y {lk(HOS_QUI, "David Quirós (PSC) fue investido con 11 votos")}, mayoría simple, porque cada grupo votó a su candidato.'),
+    h2_alcaldes='Cuatro alcaldes, todos del PSC',
+    alcaldes_txt=[
+        f"Los socialistas gobiernan L'Hospitalet desde 1979 con cuatro alcaldes: Juan Ignacio Pujana (1979-1994), Celestino Corbacho (1994-2008), "
+        f"Núria Marín (2008-2024) y David Quirós, desde 2024 ({lk(HOS_WIKI, 'lista de alcaldes de Viquipèdia')})."],
+    alcaldes=[('Juan Ignacio Pujana', 'PSC', 'PSOE', '1979', '1994'), ('Celestino Corbacho', 'PSC', 'PSOE', '1994', '2008'),
+              ('Núria Marín', 'PSC', 'PSOE', '2008', '2024'), ('David Quirós', 'PSC', 'PSOE', '2024', 'en el cargo')],
+    fuente_alcaldes=_fa([(HOS_WIKI, "Viquipèdia, alcaldes de l'Hospitalet"), (HOS_24, 'Ara (22-5-2024)'), (HOS_QUI, 'El Independiente (15-6-2024)')]),
+    fuentes=[(HOS_WIKI, "Viquipèdia, llista d'alcaldes de l'Hospitalet de Llobregat"), (HOS_24, "Ara, Núria Marín dejará la alcaldía de L'Hospitalet (22-5-2024)"),
+             (HOS_QUI, "El Independiente, David Quirós, investido nuevo alcalde de L'Hospitalet (15-6-2024)")],
+    faq_alcalde="David Quirós (PSC), alcalde desde junio de 2024. Sucedió a Núria Marín, que había ganado las municipales de 2023.",
+    titulo=lambda x: f"El PSC ganó en {_sec(x, 'PSOE')} de las {x['C']['secciones']} secciones de L'Hospitalet y en las {x['C']['secciones_g26']} del 29N",
+    entradilla=lambda x: (f'Núria Marín sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 13 de 27 concejales; desde 2024 gobierna David Quirós. '
+                          'Ninguna otra lista ha ganado unas municipales en la ciudad desde 1979.'),
+    tuit=lambda x: (f"L'Hospitalet: el PSC gana en {_sec(x, 'PSOE')} de las {x['C']['secciones']} secciones en las municipales de 2023 y en todas en el 29N.\n\n"
+                    'Ha ganado las 12 municipales desde 1979. El mapa:'),
+)
+
+# -------------------------------------------------------------------------------------------------------------- VIGO
+VGO_23 = 'https://www.vigoe.es/?p=476436'
+VGO_WIKI = WIKI_ALC + 'Vigo'
+VGO_PORRO = 'https://es.wikipedia.org/wiki/Corina_Porro'
+ciudad_generica(
+    '36057', slug='vigo-municipales-23m', encuestas='vigo', lugar='Vigo',
+    nombres={'PODEMOS-MAREA DE VIGO': 'Podemos-Marea'},
+    lista_g1='la del PSOE de Abel Caballero',
+    investidura=(f'{lk(VGO_23, "Abel Caballero fue proclamado alcalde por quinta vez consecutiva")} el 17 de junio de 2023, con los votos de los 19 '
+                 'concejales socialistas. El PP tiene 5, y el BNG, 3.'),
+    h2_alcaldes='Seis veces sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'Manuel Soto (PSOE) fue alcalde de 1979 a 1991, aunque en 1979 la lista más votada había sido la de la UCD, y Carlos Príncipe (PSOE), de 1991 a 1995. '
+        f'De 1991 a 2011 el PP fue la lista más votada en las seis municipales, pero solo gobernó con Manuel Pérez, de 1995 a 1999, y con Corina Porro, que '
+        f'{lk(VGO_PORRO, "llegó en diciembre de 2003")} después de que Ventura Pérez Mariño (PSOE) perdiera una cuestión de confianza por falta de apoyo del BNG. '
+        f'En 1999 fue alcalde Lois Pérez Castrillo (BNG), y desde 2007 lo es Abel Caballero (PSOE) ({lk(VGO_WIKI, "anexo de alcaldes de Vigo")}).'],
+    alcaldes=[('Manuel Soto', 'PSOE', 'PSOE', '1979', '1991'), ('Carlos Príncipe', 'PSOE', 'PSOE', '1991', '1995'), ('Manuel Pérez', 'PP', 'PP', '1995', '1999'),
+              ('Lois Pérez Castrillo', 'BNG', 'BNG', '1999', '2003'), ('Ventura Pérez Mariño', 'PSOE', 'PSOE', '2003', '2003'),
+              ('Corina Porro', 'PP', 'PP', '2003', '2007'), ('Abel Caballero', 'PSOE', 'PSOE', '2007', 'en el cargo')],
+    fuente_alcaldes=_fa([(VGO_WIKI, 'Wikipedia, alcaldes de Vigo'), (VGO_23, 'Vigoé (17-6-2023)')]),
+    fuentes=[(VGO_WIKI, 'Wikipedia, anexo de alcaldes de Vigo'), (VGO_PORRO, 'Wikipedia, Corina Porro'),
+             (VGO_23, 'Vigoé, Caballero, proclamado alcalde por quinta vez consecutiva (17-6-2023)')],
+    faq_alcalde='Abel Caballero (PSOE), alcalde desde 2007. En 2023 fue proclamado por quinta vez, con los 19 concejales de su grupo.',
+    titulo=lambda x: f'Caballero ganó en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones de Vigo',
+    entradilla=lambda x: (f'El PSOE sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 19 de los 27 concejales, su tercera mayoría absoluta '
+                          f'seguida. En las generales del 29N, el PP ganó en {_sec(x, "PP", "g26")} secciones de la ciudad.'),
+    tuit=lambda x: (f'Vigo, mayo de 2023: Abel Caballero gana en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones.\n\n'
+                    f'En las generales del 29N, el PP gana en {_sec(x, "PP", "g26")}. El mapa de las dos elecciones:'),
+)
+
+# ------------------------------------------------------------------------------------------------------------- GIJÓN
+GIJ_23 = 'https://migijon.com/?p=115595'
+GIJ_11 = 'https://www.publico.es/actualidad/moriyon-elegida-alcaldesa-gijon-votos.html'
+GIJ_WIKI = WIKI_ALC + 'Gijón'
+ciudad_generica(
+    '33024', slug='gijon-municipales-23m', encuestas='gijon', lugar='Gijón',
+    alias={'FAC': 'FORO', 'FORO ASTURIAS': 'FORO', 'FORO': 'FORO'},
+    nombres={'FORO': 'Foro Asturias', 'IU-MÁS PAÍS-IAS': 'IU-Más País', 'PODEMOS': 'Podemos'},
+    colores={'FORO': '#1f3f8a'},
+    lista_g1='la del PSOE de Ana González',
+    investidura=(f'La alcaldía no fue para el PSOE. {lk(GIJ_23, "Carmen Moriyón (Foro) fue elegida alcaldesa el 17 de junio de 2023")} con los votos de '
+                 'Foro, PP y Vox. El candidato socialista en la investidura, Manuel Flórez, tuvo los del PSOE y Podemos.'),
+    h2_alcaldes='Dos veces alcaldesa sin ganar: Carmen Moriyón',
+    alcaldes_txt=[
+        f'El PSOE gobernó Gijón de 1979 a 2011 con José Manuel Palacio, Vicente Álvarez Areces y Paz Fernández Felgueroso. En 2011, con los socialistas '
+        f'como lista más votada, {lk(GIJ_11, "Carmen Moriyón (Foro) fue elegida alcaldesa con los votos de Foro y del PP")}. Ganó en 2015, Ana González '
+        f'(PSOE) recuperó la alcaldía en 2019, y en 2023 Moriyón volvió a ella, otra vez sin ser la lista más votada ({lk(GIJ_WIKI, "anexo de alcaldes de Gijón")}).'],
+    alcaldes=[('José Manuel Palacio', 'PSOE', 'PSOE', '1979', '1987'), ('Vicente Álvarez Areces', 'PSOE', 'PSOE', '1987', '1999'),
+              ('Paz Fernández Felgueroso', 'PSOE', 'PSOE', '1999', '2011'), ('Carmen Moriyón', 'Foro Asturias', 'FORO', '2011', '2019'),
+              ('Ana González', 'PSOE', 'PSOE', '2019', '2023'), ('Carmen Moriyón', 'Foro Asturias', 'FORO', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(GIJ_WIKI, 'Wikipedia, alcaldes de Gijón'), (GIJ_11, 'Público (11-6-2011)'), (GIJ_23, 'miGijón (17-6-2023)')]),
+    fuentes=[(GIJ_WIKI, 'Wikipedia, anexo de alcaldes de Gijón'), (GIJ_11, 'Público, Moriyón, elegida alcaldesa de Gijón (11-6-2011)'),
+             (GIJ_23, 'miGijón, Carmen Moriyón, elegida alcaldesa al frente de un gobierno de Foro, PP y Vox (17-6-2023)')],
+    faq_alcalde='Carmen Moriyón (Foro Asturias), alcaldesa desde 2023 con los votos de Foro, PP y Vox. El PSOE fue la lista más votada.',
+    titulo=lambda x: f'El PSOE ganó Gijón por {_n(x, x["C"]["m23_dif_votos"])} votos y gobierna Carmen Moriyón',
+    entradilla=lambda x: (f'En mayo de 2023, socialistas y Foro quedaron a {_n(x, x["C"]["m23_dif_votos"])} votos: 9 concejales contra 8. Moriyón es '
+                          f'alcaldesa con los votos de Foro, PP y Vox. El PSOE fue el más votado en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones.'),
+    tuit=lambda x: (f'Gijón, mayo de 2023: el PSOE gana por {_n(x, x["C"]["m23_dif_votos"])} votos. Gobierna Carmen Moriyón (Foro), con PP y Vox.\n\n'
+                    'Es la segunda vez. El mapa, sección a sección:'),
+)
+
+# ----------------------------------------------------------------------------------------------------------- A CORUÑA
+COR_ACTA = 'https://www.coruna.gal/descarga/1453839360973/8-2023-06-17-PLE-Sesion-constitutiva.pdf'
+ACO_WIKI = WIKI_ALC + 'La_Coruña'
+ciudad_generica(
+    '15030', slug='a-coruna-municipales-23m', encuestas='a-coruna', lugar='A Coruña',
+    nombres={'MAREA': 'Marea Atlántica', 'PODEMOS - ESQUERDA UNIDA -ALIANZA VERDE': 'Podemos-EU', 'AV': 'Alternativa dos Veciños'},
+    cortos={'PODEMOS - ESQUERDA UNIDA -ALIANZA VERDE': 'Podemos-EU', 'AV': 'Alt. Veciños', 'MAREA': 'Marea'},
+    lista_g1='la del PP de Miguel Lorenzo',
+    investidura=(f'{lk(COR_ACTA, "Inés Rey (PSOE) fue elegida alcaldesa el 17 de junio de 2023 con 15 votos de 27")}: los 11 de su grupo y los 4 del BNG. '
+                 'Miguel Lorenzo, cabeza de la lista más votada, tuvo los 12 del PP.'),
+    h2_alcaldes='Tres veces sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'En 1979, con la UCD como lista más votada, fue alcalde Domingos Merino (Unidade Galega); en 1981 le sucedió Joaquín López Menéndez (UCD). '
+        f'Francisco Vázquez (PSOE) gobernó de 1983 a 2006 y Javier Losada (PSOE), hasta 2011. Después vinieron Carlos Negreira (PP), Xulio Ferreiro '
+        f'(Marea Atlántica) e Inés Rey (PSOE), alcaldesa en 2019 y en 2023 sin que el PSOE fuera la lista más votada '
+        f'({lk(ACO_WIKI, "anexo de alcaldes de A Coruña")}).'],
+    alcaldes=[('Domingos Merino', 'Unidade Galega', 'LOCAL', '1979', '1981'), ('Joaquín López Menéndez', 'UCD', 'UCD', '1981', '1983'),
+              ('Francisco Vázquez', 'PSOE', 'PSOE', '1983', '2006'), ('Javier Losada', 'PSOE', 'PSOE', '2006', '2011'),
+              ('Carlos Negreira', 'PP', 'PP', '2011', '2015'), ('Xulio Ferreiro', 'Marea Atlántica', 'IZQ', '2015', '2019'),
+              ('Inés Rey', 'PSOE', 'PSOE', '2019', 'en el cargo')],
+    fuente_alcaldes=_fa([(ACO_WIKI, 'Wikipedia, alcaldes de A Coruña'), (COR_ACTA, 'Concello da Coruña, acta del pleno del 17-6-2023')]),
+    fuentes=[(ACO_WIKI, 'Wikipedia, anexo de alcaldes de A Coruña'), (COR_ACTA, 'Concello da Coruña, acta de la sesión constitutiva (17-6-2023)')],
+    faq_alcalde='Inés Rey (PSOE), alcaldesa desde 2019. En 2023 fue reelegida con 15 votos de 27, los del PSOE y el BNG, aunque el PP fue la lista más votada.',
+    titulo=lambda x: f'El PP ganó A Coruña por {_n(x, x["C"]["m23_dif_votos"])} votos y gobierna Inés Rey',
+    entradilla=lambda x: (f'En mayo de 2023 el PP sacó el {x["p1"](x["C"]["m23_PP_pct"])} % y 12 de 27 concejales; el PSOE, 11, y el BNG, 4. Rey es alcaldesa '
+                          f'con los votos del BNG. El PP fue el más votado en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones.'),
+    tuit=lambda x: (f'A Coruña, mayo de 2023: el PP gana por {_n(x, x["C"]["m23_dif_votos"])} votos y 12 concejales. Gobierna Inés Rey (PSOE), con el BNG.\n\n'
+                    'El mapa, sección a sección:'),
+)
+
+# ------------------------------------------------------------------------------------------------------------- ELCHE
+ELX_23 = 'https://valenciaplaza.com/pablo-ruz-nuevo-alcalde-elche-acto-acompanado-pitos-quienes-hablan-valenciano'
+ELX_WIKI = WIKI_ALC + 'Elche'
+ciudad_generica(
+    '03065', slug='elche-municipales-23m', encuestas='elche', lugar='Elche',
+    alias={'ACORD PER GUANYAR': 'COMP', 'COMPROMÍS': 'COMP', 'COMPROMIS': 'COMP'},
+    nombres={'COMP': 'Compromís', 'EAD': 'El Altet Decide', 'PODEM - EUPV - AV: UNIDAS': 'Podem-EU', 'CONTIGO': 'Contigo'},
+    cortos={'EAD': 'Altet Decide', 'PODEM - EUPV - AV: UNIDAS': 'Podem-EU'},
+    lista_g1='la del PSOE de Carlos González',
+    investidura=(f'{lk(ELX_23, "Pablo Ruz (PP) fue investido alcalde el 17 de junio de 2023")} con los 11 concejales del PP y los 3 de Vox, que pactaron un '
+                 'gobierno de coalición. El PSOE, lista más votada, tiene 12.'),
+    h2_alcaldes='Tres veces sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'Los socialistas gobernaron Elche de 1979 a 2011 con Ramón Pastor, Manuel Rodríguez, Diego Maciá y Alejandro Soler; en 1995, con el PP como lista '
+        f'más votada, la alcaldía fue para Maciá. Mercedes Alonso (PP) gobernó de 2011 a 2015 y Carlos González (PSOE), de 2015 a 2023, tras unas elecciones '
+        f'en las que el PP había sido primero. Desde 2023 es alcalde Pablo Ruz (PP), sin que el PP fuera la lista más votada ({lk(ELX_WIKI, "anexo de alcaldes de Elche")}).'],
+    alcaldes=[('Ramón Pastor', 'PSOE', 'PSOE', '1979', '1987'), ('Manuel Rodríguez', 'PSOE', 'PSOE', '1987', '1995'), ('Diego Maciá', 'PSOE', 'PSOE', '1995', '2007'),
+              ('Alejandro Soler', 'PSOE', 'PSOE', '2007', '2011'), ('Mercedes Alonso', 'PP', 'PP', '2011', '2015'),
+              ('Carlos González', 'PSOE', 'PSOE', '2015', '2023'), ('Pablo Ruz', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(ELX_WIKI, 'Wikipedia, alcaldes de Elche'), (ELX_23, 'Valencia Plaza (17-6-2023)')]),
+    fuentes=[(ELX_WIKI, 'Wikipedia, anexo de alcaldes de Elche'), (ELX_23, 'Valencia Plaza, Pablo Ruz es el nuevo alcalde de Elche (17-6-2023)')],
+    faq_alcalde='Pablo Ruz (PP), alcalde desde junio de 2023, con los votos del PP y de Vox, que gobiernan en coalición. El PSOE fue la lista más votada.',
+    titulo=lambda x: f'El PSOE ganó Elche por {_n(x, x["C"]["m23_dif_votos"])} votos y gobierna el PP con Vox',
+    entradilla=lambda x: (f'En mayo de 2023, los socialistas fueron los más votados en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones y sacaron 12 '
+                          'concejales, y el PP, 11. Pablo Ruz es alcalde con los 3 de Vox.'),
+    tuit=lambda x: (f'Elche, mayo de 2023: el PSOE gana por {_n(x, x["C"]["m23_dif_votos"])} votos y en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones.\n\n'
+                    'Gobiernan PP y Vox. El mapa, sección a sección:'),
+)
+
+# ----------------------------------------------------------------------------------------------------------- GRANADA
+GRA_WIKI = WIKI_ALC + 'Granada'
+ciudad_generica(
+    '18087', slug='granada-municipales-23m', encuestas='granada', lugar='Granada',
+    cortos={'ADELANTE ANDALUCÍA': 'Adelante And.', 'JXG': 'JxG'},
+    nombres={'PARA LA GENTE': 'Granada Unida', 'PODEMOS-AV': 'Podemos-AV', 'JXG': 'Juntos por Granada'},
+    lista_g1='la del PP de Marifrán Carazo',
+    investidura=(f'Marifrán Carazo tomó posesión el 17 de junio de 2023 con la mayoría absoluta de su grupo, 15 de 27 concejales. Es la '
+                 f'{lk(GRA_WIKI, "primera alcaldesa de Granada")}.'),
+    h2_alcaldes='Cuatro veces sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'Antonio Camacho (PSOE) fue elegido en 1979, aunque la UCD había sido la lista más votada; dimitió a los seis meses y, después de Juan Tapia, alcalde durante un solo pleno, llegó Antonio Jara (PSOE), '
+        f'alcalde hasta 1991. En 1991 y en 1999, con el PP primero, gobernaron los socialistas Jesús Quero y José Enrique Moratalla; entre ambos, Gabriel Díaz '
+        f'Berbel (PP). José Torres Hurtado (PP) fue alcalde de 2003 a 2016, cuando dimitió por el caso Serrallo, y le sucedió Francisco Cuenca (PSOE). En 2019, '
+        f'con el PSOE como lista más votada, la alcaldía fue para Luis Salvador (Ciudadanos), con los votos de PP y Vox; dimitió en 2021 y volvió Cuenca '
+        f'({lk(GRA_WIKI, "anexo de alcaldes de Granada")}).'],
+    alcaldes=[('Antonio Camacho', 'PSOE', 'PSOE', '1979', '1979'), ('Juan Tapia (un día)', 'PSOE', 'PSOE', '1979', '1979'), ('Antonio Jara', 'PSOE', 'PSOE', '1979', '1991'),
+              ('Jesús Quero', 'PSOE', 'PSOE', '1991', '1995'), ('Gabriel Díaz Berbel', 'PP', 'PP', '1995', '1999'),
+              ('José Enrique Moratalla', 'PSOE', 'PSOE', '1999', '2003'), ('José Torres Hurtado', 'PP', 'PP', '2003', '2016'),
+              ('Francisco Cuenca', 'PSOE', 'PSOE', '2016', '2019'), ('Luis Salvador', 'Ciudadanos', 'CS', '2019', '2021'),
+              ('Francisco Cuenca', 'PSOE', 'PSOE', '2021', '2023'), ('Marifrán Carazo', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(GRA_WIKI, 'Wikipedia, alcaldes de Granada')]),
+    fuentes=[(GRA_WIKI, 'Wikipedia, anexo de alcaldes de Granada')],
+    faq_alcalde='Marifrán Carazo (PP), alcaldesa desde junio de 2023 con mayoría absoluta. Es la primera mujer que gobierna la ciudad.',
+    titulo=lambda x: f'Carazo ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Granada',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_PP_pct"])} % y 15 de 27 concejales, y Marifrán Carazo es la primera '
+                          'alcaldesa de la ciudad. En 2019 el PSOE fue el más votado y gobernó Ciudadanos.'),
+    tuit=lambda x: (f'Granada, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y logra la mayoría absoluta.\n\n'
+                    'Primera alcaldesa de la ciudad. El mapa, sección a sección, y los alcaldes desde 1979:'),
+)
+
+
+# ===== TANDA 3
+# ----------------------------------------------------------------------------------------------------------- TERRASSA
+TER_23 = 'https://monterrassa.cat/es/politica-es/jordi-ballart-investido-alcalde-terraza-344702/'
+TER_ALC = 'https://xifres.terrassa.cat/A2020/dades/A20_19-07.pdf'
+TER_BAL = 'https://en.wikipedia.org/wiki/Jordi_Ballart'
+ciudad_generica(
+    '08279', slug='terrassa-municipales-23m', encuestas='terrassa', lugar='Terrassa',
+    alias={'TxT': 'TXT'},
+    hist_nombres={'PSOE': 'el PSC'}, gen_nombres={'PSOE': 'el PSC', 'SUMAR': 'el PSUC y En Comú Podem'}, nom26={'PSOE': 'el PSC'},
+    nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'TXT': 'Tot per Terrassa', 'TECP - C': 'Terrassa en Comú', 'TeC - E': 'Terrassa en Comú', 'TeC - ECG': 'Terrassa en Comú'},
+    cortos={'TXT': 'TxT', 'TECP - C': 'En Comú'},
+    lista_g1='la de Tot per Terrassa, de Jordi Ballart',
+    investidura=(f'{lk(TER_23, "Jordi Ballart fue investido alcalde el 17 de junio de 2023 con 15 votos de 27")}: los 11 de Tot per Terrassa, los 2 de ERC '
+                 'y los 2 de Junts per Terrassa. Eva Candela (PSC) tuvo 7; Alicia Tomás (Vox), 3, y Marta Giménez (PP), 2.'),
+    h2_alcaldes='Cuarenta años del PSC y la vuelta de Ballart',
+    alcaldes_txt=[
+        f'Los socialistas gobernaron Terrassa de 1979 a 2019 con Manuel Royes, Pere Navarro, Jordi Ballart y Alfredo Vega ({lk(TER_ALC, "relación de alcaldes del Ayuntamiento")}). '
+        f'{lk(TER_BAL, "Ballart dejó la alcaldía y el PSC en noviembre de 2017")}, en desacuerdo con el apoyo de su partido a la aplicación del artículo 155 en Cataluña. '
+        'Volvió en 2019 al frente de Tot per Terrassa, que fue la lista más votada en 2019 y en 2023.'],
+    alcaldes=[('Manuel Royes', 'PSC', 'PSOE', '1979', '2002'), ('Pere Navarro', 'PSC', 'PSOE', '2002', '2012'), ('Jordi Ballart', 'PSC', 'PSOE', '2012', '2017'),
+              ('Alfredo Vega', 'PSC', 'PSOE', '2017', '2019'), ('Jordi Ballart', 'Tot per Terrassa', 'TXT', '2019', 'en el cargo')],
+    fuente_alcaldes=_fa([(TER_ALC, 'Ayuntamiento de Terrassa, Terrassa en xifres'), (TER_23, 'Mon Terrassa (17-6-2023)')]),
+    fuentes=[(TER_ALC, 'Ayuntamiento de Terrassa, alcaldes de Terrassa desde 1899'), (TER_BAL, 'Wikipedia, Jordi Ballart'),
+             (TER_23, 'Mon Terrassa, Jordi Ballart, investido alcalde de Terrassa (17-6-2023)')],
+    faq_alcalde='Jordi Ballart (Tot per Terrassa), alcalde desde 2019. En 2023 fue investido con los votos de Tot per Terrassa, ERC y Junts per Terrassa.',
+    titulo=lambda x: f'Ballart ganó en {_sec(x, "TXT")} de las {x["C"]["secciones"]} secciones de Terrassa; el PSC del 29N, en {_sec(x, "PSOE", "g26")}',
+    entradilla=lambda x: (f'Tot per Terrassa sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 11 de 27 concejales. En las generales del 29N, '
+                          f'el PSC fue el más votado en la ciudad, con el {x["p1"](x["C"]["g26_PSOE_pct"])} %. Ballart gobierna con ERC y Junts.'),
+    tuit=lambda x: (f'Terrassa, mayo de 2023: la lista de Jordi Ballart gana en {_sec(x, "TXT")} de las {x["C"]["secciones"]} secciones.\n'
+                    f'Terrassa, 29N: el PSC gana en {_sec(x, "PSOE", "g26")}.\n\nEl mapa de las dos elecciones, sección a sección:'),
+)
+
+# ----------------------------------------------------------------------------------------------------------- SABADELL
+SAB_WIKI = "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Sabadell"
+ciudad_generica(
+    '08187', slug='sabadell-municipales-23m', encuestas='sabadell', lugar='Sabadell',
+    alias={'PSUC': 'IU', 'IPC': 'IU', 'IC': 'IU', 'IC-EV': 'IU'},
+    hist_nombres={'IU': 'el PSUC e Iniciativa', 'PSOE': 'el PSC'}, gen_nombres={'PSOE': 'el PSC', 'SUMAR': 'el PSUC y En Comú Podem'}, nom26={'PSOE': 'el PSC'},
+    record_nombre='el PSUC de Antoni Farrés',
+    nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'CPS - AMUNT': 'Crida per Sabadell', 'CpSBD-AMUNT': 'Crida per Sabadell', 'SECP -C': 'Sabadell en Comú Podem'},
+    cortos={'CPS - AMUNT': 'Crida', 'SECP -C': 'En Comú', 'PDECAT - ARA PL': 'PDeCAT'},
+    lista_g1='la del PSC de Marta Farrés',
+    investidura=(f'Con 14 de los 27 concejales, el PSC tiene mayoría absoluta, y Marta Farrés {lk(SAB_WIKI, "siguió de alcaldesa el 17 de junio de 2023")} '
+                 'sin necesidad de los votos de otros grupos.'),
+    h2_alcaldes='De Antoni Farrés a Marta Farrés',
+    alcaldes_txt=[
+        f'Antoni Farrés (PSUC, luego Iniciativa) fue alcalde de 1979 a 1999. Le siguieron los socialistas Manuel Bustos, hasta 2013, y Joan Carles Sánchez. '
+        f'En 2015, con el PSC como lista más votada con el 15,4 %, la alcaldía fue para Julià Fernàndez (ERC), y en 2017 para Maties Serracant (Crida per Sabadell). '
+        f'Marta Farrés (PSC) es alcaldesa desde 2019 ({lk(SAB_WIKI, "lista de alcaldes de Viquipèdia")}).'],
+    alcaldes=[('Antoni Farrés', 'PSUC-IC', 'IU', '1979', '1999'), ('Manuel Bustos', 'PSC', 'PSOE', '1999', '2013'), ('Joan Carles Sánchez', 'PSC', 'PSOE', '2013', '2015'),
+              ('Julià Fernàndez', 'ERC', 'ERC', '2015', '2017'), ('Maties Serracant', 'Crida per Sabadell', 'CPS - AMUNT', '2017', '2019'),
+              ('Marta Farrés', 'PSC', 'PSOE', '2019', 'en el cargo')],
+    fuente_alcaldes=_fa([(SAB_WIKI, 'Viquipèdia, alcaldes de Sabadell')]),
+    fuentes=[(SAB_WIKI, "Viquipèdia, llista d'alcaldes de Sabadell")],
+    faq_alcalde='Marta Farrés (PSC), alcaldesa desde 2019. En 2023 el PSC sacó mayoría absoluta, 14 de 27 concejales.',
+    titulo=lambda x: f'Farrés ganó en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones de Sabadell',
+    entradilla=lambda x: (f'El PSC sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 14 de 27 concejales, la mayoría absoluta. Ocho años antes, '
+                          f'con el 15,4 %, fue la lista más votada y se quedó sin la alcaldía. En el 29N, ERC ganó en {_sec(x, "ERC", "g26")} secciones.'),
+    tuit=lambda x: (f'Sabadell, mayo de 2023: el PSC gana en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones y saca mayoría absoluta.\n\n'
+                    'En 2015 fue el más votado con el 15,4 % y no gobernó. El mapa, sección a sección:'),
+)
+
+# ------------------------------------------------------------------------------------------------------------- OVIEDO
+OVI_WIKI = 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Oviedo'
+ciudad_generica(
+    '33044', slug='oviedo-municipales-23m', encuestas='oviedo', lugar='Oviedo',
+    alias={'FAC': 'FORO', 'FORO ASTURIAS': 'FORO'},
+    nombres={'FORO': 'Foro Asturias', 'IU-MÁS PAÍS-IAS': 'IU-Más País', 'SOMOS OVIED': 'Somos Oviedo', 'SOMOS OVIEDO': 'Somos Oviedo', 'PODEMOS': 'Podemos'},
+    cortos={'IU-MÁS PAÍS-IAS': 'IU-Más País'},
+    colores={'FORO': '#1f3f8a'},
+    lista_g1='la del PP de Alfredo Canteli',
+    investidura=('Con 14 de los 27 concejales, el PP tiene mayoría absoluta, y Alfredo Canteli siguió de alcalde en junio de 2023 sin necesidad de los votos '
+                 'de otros grupos. En 2019 había gobernado con Ciudadanos.'),
+    h2_alcaldes='Gabino de Lorenzo, de 1991 a 2012',
+    alcaldes_txt=[
+        f'Luis Riera (UCD) fue el primer alcalde, de 1979 a 1983, y Antonio Masip (PSOE), el segundo, hasta 1991. Gabino de Lorenzo (PP) gobernó de 1991 a 2012 '
+        f'y le sucedió Agustín Iglesias Caunedo. En 2015, con el PP como lista más votada, la alcaldía fue para Wenceslao López (PSOE). Alfredo Canteli, '
+        f'independiente en la lista del PP, es alcalde desde 2019 ({lk(OVI_WIKI, "Wikipedia, Ayuntamiento de Oviedo")}).'],
+    alcaldes=[('Luis Riera', 'UCD', 'UCD', '1979', '1983'), ('Antonio Masip', 'PSOE', 'PSOE', '1983', '1991'), ('Gabino de Lorenzo', 'PP', 'PP', '1991', '2012'),
+              ('Agustín Iglesias Caunedo', 'PP', 'PP', '2012', '2015'), ('Wenceslao López', 'PSOE', 'PSOE', '2015', '2019'),
+              ('Alfredo Canteli', 'PP (independiente)', 'PP', '2019', 'en el cargo')],
+    fuente_alcaldes=_fa([(OVI_WIKI, 'Wikipedia, Ayuntamiento de Oviedo')]),
+    fuentes=[(OVI_WIKI, 'Wikipedia, Ayuntamiento de Oviedo (alcaldes desde 1979)')],
+    faq_alcalde='Alfredo Canteli, independiente en la lista del PP, alcalde desde 2019. En 2023 el PP sacó mayoría absoluta, 14 de 27 concejales.',
+    titulo=lambda x: f'Canteli ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Oviedo',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 14 de 27 concejales, la mayoría absoluta. Ha sido la lista más '
+                          f'votada en todas las municipales desde 1991; solo en 2015 se quedó sin la alcaldía.'),
+    tuit=lambda x: (f'Oviedo, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y saca mayoría absoluta.\n\n'
+                    'Es la lista más votada desde 1991. El mapa, sección a sección:'),
+)
+
+# ---------------------------------------------------------------------------------------------------------- CARTAGENA
+CAR_WIKI = WIKI_ALC + 'Cartagena'
+CAR_ES = 'https://www.elespanol.com/espana/20260519/purga-abascal-deja-pp-sin-alcaldia-cartagena-mocion-censura-apoyan-exediles-vox/1003744250622_0.html'
+CAR_DEB = 'https://www.eldebate.com/espana/20260527/dos-exconcejales-vox-dan-marcha-atras-frustran-mocion-censura-cartagena_422378.html'
+ciudad_generica(
+    '30016', slug='cartagena-municipales-23m', encuestas='cartagena', lugar='Cartagena',
+    hist_nombres={'PCAN': 'el Partido Cantonal'},
+    alias={'MC CARTAGEN': 'MC CARTAGENA', 'MC': 'MC CARTAGENA'},
+    nombres={'MC CARTAGENA': 'MC Cartagena', 'SI CARTAGENA': 'Sí Cartagena', 'PCAN': 'Partido Cantonal', 'PODEMOS+IZQUIERDA UNIDA-VERDES+AV': 'Podemos-IU'},
+    cortos={'MC CARTAGENA': 'MC', 'SI CARTAGENA': 'Sí Cartagena', 'PODEMOS+IZQUIERDA UNIDA-VERDES+AV': 'Podemos-IU'},
+    lista_g1='la del PP de Noelia Arroyo',
+    investidura=(f'Noelia Arroyo siguió de alcaldesa en junio de 2023 y {lk(CAR_ES, "gobierna en coalición con Vox")}: el PP tiene 10 concejales y Vox tenía 4, '
+                 f'14 de 27. En mayo de 2026, MC, el PSOE y Sí Cartagena registraron una moción de censura con el apoyo de dos concejales que habían dejado Vox, '
+                 f'{lk(CAR_DEB, "que se echaron atrás")}.'),
+    h2_alcaldes='En 2015 y en 2019, sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'Los socialistas gobernaron Cartagena de 1979 a 1987 y de 1991 a 1995; entre medias, Antonio Vallejo, del Partido Cantonal. Pilar Barreiro (PP) fue '
+        f'alcaldesa de 1995 a 2015. En 2015, con el PP como lista más votada, la alcaldía fue para José López (MC), y en 2017 la alcaldía pasó a Ana Belén Castejón (PSOE). '
+        f'En 2019 ganó MC y Castejón siguió de alcaldesa con el PP y Ciudadanos; el PSOE la expulsó, y en 2021 le relevó Noelia Arroyo (PP) ({lk(CAR_WIKI, "anexo de alcaldes de Cartagena")}).'],
+    alcaldes=[('Enrique Escudero', 'PSOE', 'PSOE', '1979', '1983'), ('Juan Martínez Simón', 'PSOE', 'PSOE', '1983', '1987'),
+              ('Antonio Vallejo', 'Partido Cantonal', 'LOCAL', '1987', '1991'), ('José Antonio Alonso', 'PSOE', 'PSOE', '1991', '1995'),
+              ('Pilar Barreiro', 'PP', 'PP', '1995', '2015'), ('José López', 'MC Cartagena', 'MC CARTAGENA', '2015', '2017'),
+              ('Ana Belén Castejón', 'PSOE', 'PSOE', '2017', '2019'), ('Ana Belén Castejón', 'no adscrita', 'LOCAL', '2019', '2021'),
+              ('Noelia Arroyo', 'PP', 'PP', '2021', 'en el cargo')],
+    fuente_alcaldes=_fa([(CAR_WIKI, 'Wikipedia, alcaldes de Cartagena')]),
+    fuentes=[(CAR_WIKI, 'Wikipedia, anexo de alcaldes de Cartagena'), (CAR_ES, 'El Español, la moción de censura de Cartagena (19-5-2026)'),
+             (CAR_DEB, 'El Debate, dos exconcejales de Vox frustran la moción de censura (27-5-2026)')],
+    faq_alcalde='Noelia Arroyo (PP), alcaldesa desde 2021. En 2023 el PP fue la lista más votada y gobierna con Vox. Una moción de censura de 2026 no salió adelante.',
+    titulo=lambda x: f'El PP ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Cartagena y MC, en {_sec(x, "MC CARTAGENA")}',
+    entradilla=lambda x: (f'Noelia Arroyo sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 10 de 27 concejales, y gobierna con Vox. MC, la lista '
+                          f'más votada en 2019, quedó segundo con el {x["p1"](x["C"]["m23_MC CARTAGENA_pct"])} %. En 2026 no salió adelante una moción de censura.'),
+    tuit=lambda x: (f'Cartagena, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y MC, en {_sec(x, "MC CARTAGENA")}.\n\n'
+                    'En 2015 y en 2019 no gobernó la lista más votada. El mapa:'),
+)
+
+# ----------------------------------------------------------------------------------------------------------- MÓSTOLES
+MOS_WIKI = 'https://es.wikipedia.org/wiki/Ayuntamiento_de_M%C3%B3stoles'
+MOS_23 = 'https://www.eldebate.com/espana/madrid/20230619/pp-vox-hacen-alcaldia-mostoles-e-investigaran-candidato-popular_122617.html'
+ciudad_generica(
+    '28092', slug='mostoles-municipales-23m', encuestas='mostoles', lugar='Móstoles',
+    nombres={'MM': 'Más Madrid', 'PODEMOS-IU-AV': 'Podemos-IU', 'MXF': 'Móstoles, ¡Por fin!', 'SOMOSMAS': 'Somos Más', 'GMOST': 'Ganar Móstoles'},
+    cortos={'MXF': 'Por fin', 'PODEMOS-IU-AV': 'Podemos-IU'},
+    lista_g1='la del PP de Manuel Bautista',
+    investidura=(f'Manuel Bautista fue elegido alcalde en junio de 2023 como cabeza de la lista más votada, con 12 de los 27 concejales, y '
+                 f'{lk(MOS_23, "cerró un acuerdo de gobierno con los 3 de Vox")}. Sustituyó a la socialista Noelia Posse.'),
+    h2_alcaldes='Tres veces sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'El PSOE gobernó Móstoles de 1979 a 2003 con Bartolomé González, José Baigorri, José Luis Gallego y José María Arteta, aunque en 1995 y en 1999 '
+        f'la lista más votada fue la del PP. Esteban Parro y Daniel Ortiz (PP) gobernaron de 2003 a 2015. En 2015, con el PP otra vez primero, la alcaldía fue '
+        f'para David Lucas (PSOE), al que sucedió Noelia Posse en 2018. Manuel Bautista (PP) es alcalde desde 2023 ({lk(MOS_WIKI, "Wikipedia, Ayuntamiento de Móstoles")}).'],
+    alcaldes=[('Bartolomé González', 'PSOE', 'PSOE', '1979', '1991'), ('José Baigorri', 'PSOE', 'PSOE', '1991', '1993'), ('José Luis Gallego', 'PSOE', 'PSOE', '1993', '1995'),
+              ('José María Arteta', 'PSOE', 'PSOE', '1995', '2003'), ('Esteban Parro', 'PP', 'PP', '2003', '2011'), ('Daniel Ortiz', 'PP', 'PP', '2011', '2015'),
+              ('David Lucas', 'PSOE', 'PSOE', '2015', '2018'), ('Noelia Posse', 'PSOE', 'PSOE', '2018', '2023'), ('Manuel Bautista', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(MOS_WIKI, 'Wikipedia, Ayuntamiento de Móstoles'), (MOS_23, 'El Debate (19-6-2023)')]),
+    fuentes=[(MOS_WIKI, 'Wikipedia, Ayuntamiento de Móstoles (alcaldes desde 1979)'), (MOS_23, 'El Debate, PP y Vox llegan a un acuerdo en Móstoles (19-6-2023)')],
+    faq_alcalde='Manuel Bautista (PP), alcalde desde 2023. El PP fue la lista más votada, con 12 de 27 concejales, y gobierna con el apoyo de Vox.',
+    titulo=lambda x: f'El PP ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Móstoles',
+    entradilla=lambda x: (f'Manuel Bautista sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 12 de 27 concejales, y gobierna con Vox. En 2019 el PSOE '
+                          f'había sido el más votado. En las generales del 29N, el PP ganó en {_sec(x, "PP", "g26")} secciones y el PSOE, en {_sec(x, "PSOE", "g26")}.'),
+    tuit=lambda x: (f'Móstoles, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones. En 2019 había ganado el PSOE.\n\n'
+                    'Tres veces desde 1979 no gobernó la lista más votada. El mapa:'),
+)
+
+# -------------------------------------------------------------------------------------------------------------- JEREZ
+JER_WIKI = 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Jerez_de_la_Frontera'
+JER_GP = 'https://en.wikipedia.org/wiki/Mar%C3%ADa_Jos%C3%A9_Garc%C3%ADa-Pelayo'
+ciudad_generica(
+    '11020', slug='jerez-municipales-23m', encuestas='jerez', lugar='Jerez de la Frontera', corto_nombre='Jerez',
+    alias={'PSA': 'PA', 'PSA-PA': 'PA', 'PAP': 'PA'},
+    hist_nombres={'PA': 'la lista andalucista de Pedro Pacheco'},
+    record_nombre='la lista de Pedro Pacheco',
+    nombres={'PARA LA GENTE': 'IU-Ganemos', 'UPGU': 'Unidos por Guadalcacín', 'UA': 'Unión Andalucista', 'G.J.': 'Ganemos Jerez'},
+    cortos={'UPGU': 'Guadalcacín', 'ADELANTE ANDALUCÍA': 'Adelante And.', 'PARA LA GENTE': 'IU-Ganemos'},
+    lista_g1='la del PP de María José García-Pelayo',
+    investidura=('Con 14 de los 27 concejales, el PP tiene mayoría absoluta, y María José García-Pelayo fue elegida alcaldesa en junio de 2023 sin necesidad '
+                 'de los votos de otros grupos. Es su tercera etapa en la alcaldía.'),
+    h2_alcaldes='Pacheco, García-Pelayo y dos veces sin la lista más votada',
+    alcaldes_txt=[
+        f'Pedro Pacheco, andalucista, fue alcalde de 1979 a 2003. En 2003, con el PSOE como lista más votada, la alcaldía fue para María José García-Pelayo (PP) '
+        f'con los votos de Pacheco, que en enero de 2005 {lk(JER_GP, "apoyó una moción de censura")} que dio la alcaldía a Pilar Sánchez (PSOE). García-Pelayo volvió '
+        f'en 2011. En 2015, con el PP como lista más votada, gobernó Mamen Sánchez (PSOE), que repitió en 2019 ({lk(JER_WIKI, "Wikipedia, Ayuntamiento de Jerez")}).'],
+    alcaldes=[('Pedro Pacheco', 'PA', 'PA', '1979', '2003'), ('María José García-Pelayo', 'PP', 'PP', '2003', '2005'), ('Pilar Sánchez', 'PSOE', 'PSOE', '2005', '2011'),
+              ('María José García-Pelayo', 'PP', 'PP', '2011', '2015'), ('Mamen Sánchez', 'PSOE', 'PSOE', '2015', '2023'),
+              ('María José García-Pelayo', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(JER_WIKI, 'Wikipedia, Ayuntamiento de Jerez de la Frontera'), (JER_GP, 'Wikipedia, María José García-Pelayo')]),
+    fuentes=[(JER_WIKI, 'Wikipedia, Ayuntamiento de Jerez de la Frontera (alcaldes desde 1979)'), (JER_GP, 'Wikipedia, María José García-Pelayo')],
+    faq_alcalde='María José García-Pelayo (PP), alcaldesa desde 2023 con mayoría absoluta. Ya lo fue de 2003 a 2005 y de 2011 a 2015.',
+    titulo=lambda x: f'García-Pelayo ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Jerez',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 14 de 27 concejales, la mayoría absoluta. El PSOE fue el más '
+                          f'votado en {_sec(x, "PSOE")} secciones. Pedro Pacheco gobernó la ciudad 24 años.'),
+    tuit=lambda x: (f'Jerez, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y saca mayoría absoluta.\n\n'
+                    'De Pacheco a García-Pelayo: el mapa, sección a sección, y los alcaldes desde 1979:'),
+)
+
+# ---------------------------------------------------------------------------------------------- SANTA CRUZ DE TENERIFE
+SCT_WIKI = WIKI_ALC + 'Santa_Cruz_de_Tenerife'
+SCT_23 = 'https://rtvc.es/cc-y-pp-firman-un-acuerdo-de-gobierno-en-santa-cruz'
+ciudad_generica(
+    '38038', slug='santa-cruz-de-tenerife-municipales-23m', encuestas='santa-cruz-de-tenerife', lugar='Santa Cruz de Tenerife', corto_nombre='Santa Cruz',
+    alias={'CCa-PNC': 'CC'},
+    hist_nombres={'CC': 'ATI y Coalición Canaria'},
+    record_nombre='ATI',
+    nombres={'CC': 'Coalición Canaria', 'USP': 'Unidas Sí Podemos', 'DVC': 'Drago Verdes Canarias', 'NC-FAC': 'Nueva Canarias', 'SSP': 'Sí se puede'},
+    cortos={'CC': 'CC', 'USP': 'Podemos', 'DVC': 'Drago'},
+    lista_g1='la del PSOE de Patricia Hernández',
+    investidura=(f'La alcaldía no fue para el PSOE: {lk(SCT_23, "Coalición Canaria y el PP firmaron un acuerdo")} que devolvió a José Manuel Bermúdez (CC) a la alcaldía, '
+                 'con 14 de los 27 concejales, 9 de CC y 5 del PP.'),
+    h2_alcaldes='Tres veces sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'Manuel Hermoso fue alcalde de 1979 a 1991, primero por la UCD y desde 1983 por ATI, que gobernó la ciudad, luego dentro de Coalición Canaria, con José Emilio '
+        f'García y Miguel Zerolo hasta 2011. En 2011, con el PP como lista más votada, la alcaldía fue para José Manuel Bermúdez (CC). En 2019, con CC primera, gobernó '
+        f'Patricia Hernández (PSOE), hasta que {lk(SCT_23, "una moción de censura")} devolvió a Bermúdez la alcaldía en 2020 ({lk(SCT_WIKI, "anexo de alcaldes de Santa Cruz")}).'],
+    alcaldes=[('Manuel Hermoso', 'UCD', 'UCD', '1979', '1983'), ('Manuel Hermoso', 'ATI', 'CC', '1983', '1991'), ('José Emilio García', 'ATI', 'CC', '1991', '1995'),
+              ('Miguel Zerolo', 'ATI-CC', 'CC', '1995', '2011'), ('José Manuel Bermúdez', 'CC', 'CC', '2011', '2019'),
+              ('Patricia Hernández', 'PSOE', 'PSOE', '2019', '2020'), ('José Manuel Bermúdez', 'CC', 'CC', '2020', 'en el cargo')],
+    fuente_alcaldes=_fa([(SCT_WIKI, 'Wikipedia, alcaldes de Santa Cruz de Tenerife'), (SCT_23, 'RTVC (3-6-2023)')]),
+    fuentes=[(SCT_WIKI, 'Wikipedia, anexo de alcaldes de Santa Cruz de Tenerife'), (SCT_23, 'RTVC, CC y PP firman un acuerdo de gobierno en Santa Cruz (3-6-2023)')],
+    faq_alcalde='José Manuel Bermúdez (CC), alcalde desde 2020, con un gobierno de CC y PP. En 2023 la lista más votada fue la del PSOE.',
+    titulo=lambda x: f'El PSOE ganó Santa Cruz de Tenerife por {_n(x, x["C"]["m23_dif_votos"])} votos y gobierna Bermúdez',
+    entradilla=lambda x: (f'En mayo de 2023, el PSOE sacó 10 concejales y Coalición Canaria, 9. Bermúdez es alcalde con los 5 del PP. En las generales del 29N, '
+                          f'el PSOE ganó en {_sec(x, "PSOE", "g26")} de las {x["C"]["secciones_g26"]} secciones y el PP, en {_sec(x, "PP", "g26")}.'),
+    tuit=lambda x: (f'Santa Cruz de Tenerife, mayo de 2023: el PSOE gana por {_n(x, x["C"]["m23_dif_votos"])} votos. Gobierna Bermúdez (CC), con el PP.\n\n'
+                    'Tres veces desde 2011 no gobernó la lista más votada. El mapa:'),
+)
+
+# ----------------------------------------------------------------------------------------------------------- PAMPLONA
+PAM_WIKI = WIKI_ALC + 'Pamplona'
+PAM_MOC = 'https://www.pamplona.es/en/node/63977'
+PAM_BAL = 'https://es.wikipedia.org/wiki/Juli%C3%A1n_Balduz'
+ciudad_generica(
+    '31201', slug='pamplona-municipales-23m', encuestas='pamplona', lugar='Pamplona',
+    hist_nombres={'PSOE': 'el PSOE'}, gen_nombres={'PP': 'UPN-PP'}, nom26={'PP': 'UPN-PP', 'PSOE': 'el PSN'},   # 29N: UPN y PP, una sola lista en Navarra
+    nombres={'PSOE': 'PSN', 'UPN': 'UPN', 'BILDU': 'EH Bildu', 'GBAI': 'Geroa Bai', 'GEROA BAI': 'Geroa Bai', 'CONTIGO-ZUREKIN': 'Contigo-Zurekin', 'NA+': 'Navarra Suma',
+             'ARANZADI IR': 'Aranzadi', 'I-E(n)': 'Izquierda-Ezkerra', 'I-E (n)': 'Izquierda-Ezkerra'},
+    cortos={'CONTIGO-ZUREKIN': 'Contigo', 'NA+': 'Navarra Suma'},
+    lista_g1='la de UPN de Cristina Ibarrola',
+    investidura=(f'Cristina Ibarrola (UPN) fue alcaldesa desde junio de 2023 como cabeza de la lista más votada. El 28 de diciembre, '
+                 f'{lk(PAM_MOC, "una moción de censura de EH Bildu, el PSN, Geroa Bai y Contigo-Zurekin")} hizo alcalde a Joseba Asiron (EH Bildu) con 15 votos '
+                 'a favor y 11 en contra, los de UPN y el PP.'),
+    h2_alcaldes='De Balduz a Asiron',
+    alcaldes_txt=[
+        f'Julián Balduz (PSOE) fue alcalde de 1979 a 1987; en 1979, {lk(PAM_BAL, "con cinco concejales y los votos de Herri Batasuna y el PNV")}, aunque la lista '
+        f'más votada había sido la de la UCD. UPN gobernó de 1987 a 2015 con José Javier Chourraut, Alfredo Jaime, Yolanda Barcina y Enrique Maya. En 2015, con UPN '
+        f'como lista más votada, fue alcalde Joseba Asiron (EH Bildu); Maya volvió en 2019 con Navarra Suma, y Asiron, en diciembre de 2023 ({lk(PAM_WIKI, "anexo de alcaldes de Pamplona")}).'],
+    alcaldes=[('Julián Balduz', 'PSOE', 'PSOE', '1979', '1987'), ('José Javier Chourraut', 'UPN', 'UPN', '1987', '1991'), ('Alfredo Jaime', 'UPN', 'UPN', '1991', '1995'),
+              ('José Javier Chourraut', 'UPN', 'UPN', '1995', '1999'), ('Yolanda Barcina', 'UPN', 'UPN', '1999', '2011'), ('Enrique Maya', 'UPN', 'UPN', '2011', '2015'),
+              ('Joseba Asiron', 'EH Bildu', 'BILDU', '2015', '2019'), ('Enrique Maya', 'Navarra Suma', 'UPN', '2019', '2023'),
+              ('Cristina Ibarrola', 'UPN', 'UPN', '2023', '2023'), ('Joseba Asiron', 'EH Bildu', 'BILDU', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(PAM_WIKI, 'Wikipedia, alcaldes de Pamplona'), (PAM_MOC, 'Ayuntamiento de Pamplona (28-12-2023)')]),
+    fuentes=[(PAM_WIKI, 'Wikipedia, anexo de alcaldes de Pamplona'), (PAM_BAL, 'Wikipedia, Julián Balduz'),
+             (PAM_MOC, 'Ayuntamiento de Pamplona, Joseba Asiron (EH Bildu), nuevo alcalde de Pamplona (28-12-2023)')],
+    faq_alcalde='Joseba Asiron (EH Bildu), alcalde desde el 28 de diciembre de 2023 por una moción de censura. La lista más votada en 2023 fue la de UPN.',
+    titulo=lambda x: f'UPN ganó Pamplona por {_n(x, x["C"]["m23_dif_votos"])} votos y gobierna Asiron',
+    entradilla=lambda x: (f'En mayo de 2023, UPN sacó 9 concejales y EH Bildu, 8, pero EH Bildu fue la más votada en {_sec(x, "BILDU")} secciones y UPN, en '
+                          f'{_sec(x, "UPN")}. Asiron es alcalde desde diciembre de 2023 por una moción de censura.'),
+    tuit=lambda x: (f'Pamplona, mayo de 2023: UPN gana por {_n(x, x["C"]["m23_dif_votos"])} votos, pero EH Bildu gana en más secciones: {_sec(x, "BILDU")} contra {_sec(x, "UPN")}.\n\n'
+                    'Gobierna Asiron desde la moción de censura. El mapa:'),
+)
+
+# ------------------------------------------------------------------------------------------------------------ ALMERÍA
+ALM_WIKI = WIKI_ALC + 'Almería'
+ALM_MC = 'https://es.wikipedia.org/wiki/Santiago_Mart%C3%ADnez_Cabrejas'
+ciudad_generica(
+    '04013', slug='almeria-municipales-23m', encuestas='almeria', lugar='Almería',
+    nombres={'CON ANDALUCÍA': 'Con Andalucía', 'ALMERÍA AVANZA': 'Almería Avanza', 'ALMERIA SUMA +': 'Almería Suma', 'PARA LA GEN': 'IU', 'PARA LA GENTE': 'IU'},
+    lista_g1='la del PP de María del Mar Vázquez',
+    investidura=('Con 15 de los 27 concejales, el PP tiene mayoría absoluta, y María del Mar Vázquez siguió de alcaldesa en junio de 2023 sin necesidad '
+                 'de los votos de otros grupos. Lo era desde 2022, cuando sustituyó a Ramón Fernández-Pacheco.'),
+    h2_alcaldes='Dos veces sin la lista más votada en la alcaldía',
+    alcaldes_txt=[
+        f'Santiago Martínez Cabrejas (PSOE) fue alcalde de 1979 a 1991, aunque en 1979 la lista más votada había sido la de la UCD, y Fernando Martínez (PSOE), '
+        f'hasta 1995. Juan Francisco Megino lo fue con el PP de 1995 a 1999. En 1999, con el PP otra vez primero, Martínez Cabrejas volvió a la alcaldía '
+        f'{lk(ALM_MC, "tras pactar con Izquierda Unida")}. Desde 2003 gobierna el PP: Luis Rogelio Rodríguez-Comendador, Ramón Fernández-Pacheco y María del Mar Vázquez '
+        f'({lk(ALM_WIKI, "anexo de alcaldes de Almería")}).'],
+    alcaldes=[('Santiago Martínez Cabrejas', 'PSOE', 'PSOE', '1979', '1991'), ('Fernando Martínez', 'PSOE', 'PSOE', '1991', '1995'),
+              ('Juan Francisco Megino', 'PP', 'PP', '1995', '1999'), ('Santiago Martínez Cabrejas', 'PSOE', 'PSOE', '1999', '2003'),
+              ('Luis Rogelio Rodríguez-Comendador', 'PP', 'PP', '2003', '2015'), ('Ramón Fernández-Pacheco', 'PP', 'PP', '2015', '2022'),
+              ('María del Mar Vázquez', 'PP', 'PP', '2022', 'en el cargo')],
+    fuente_alcaldes=_fa([(ALM_WIKI, 'Wikipedia, alcaldes de Almería'), (ALM_MC, 'Wikipedia, Santiago Martínez Cabrejas')]),
+    fuentes=[(ALM_WIKI, 'Wikipedia, anexo de alcaldes de Almería'), (ALM_MC, 'Wikipedia, Santiago Martínez Cabrejas')],
+    faq_alcalde='María del Mar Vázquez (PP), alcaldesa desde 2022. En 2023 el PP sacó mayoría absoluta, 15 de 27 concejales.',
+    titulo=lambda x: f'Vázquez ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Almería',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 15 de 27 concejales, la mayoría absoluta. Ha sido la lista más '
+                          f'votada en todas las municipales desde 1995. En el 29N, el PSOE ganó en {_sec(x, "PSOE", "g26")} secciones.'),
+    tuit=lambda x: (f'Almería, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y saca mayoría absoluta.\n\n'
+                    'Es la lista más votada desde 1995. El mapa, sección a sección:'),
 )

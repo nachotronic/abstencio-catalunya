@@ -1,0 +1,489 @@
+{
+ "slug": "gijon-municipales-23m",
+ "cod": "33024",
+ "nombre": "Gijón",
+ "titulo": "El PSOE ganó Gijón por 406 votos y gobierna Carmen Moriyón",
+ "entradilla": "En mayo de 2023, socialistas y Foro quedaron a 406 votos: 9 concejales contra 8. Moriyón es alcaldesa con los votos de Foro, PP y Vox. El PSOE fue el más votado en 116 de las 203 secciones.",
+ "tuit": "Gijón, mayo de 2023: el PSOE gana por 406 votos. Gobierna Carmen Moriyón (Foro), con PP y Vox.\n\nEs la segunda vez. El mapa, sección a sección:",
+ "lugar": "Gijón",
+ "antetitulo": "Gijón, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Gijón",
+   "Wikipedia, anexo de alcaldes de Gijón"
+  ],
+  [
+   "https://www.publico.es/actualidad/moriyon-elegida-alcaldesa-gijon-votos.html",
+   "Público, Moriyón, elegida alcaldesa de Gijón (11-6-2011)"
+  ],
+  [
+   "https://migijon.com/?p=115595",
+   "miGijón, Carmen Moriyón, elegida alcaldesa al frente de un gobierno de Foro, PP y Vox (17-6-2023)"
+  ]
+ ],
+ "variables": {
+  "pob26": 272039,
+  "pob22": 267706,
+  "pob96": 264381,
+  "crec96": 2.8965772880804597,
+  "crec22": 4333,
+  "puesto": 16,
+  "m23_part": 63.89260837221884,
+  "m23_censo": 221805,
+  "m23_votantes": 141717,
+  "m23_esc": 27,
+  "m23_may": 14,
+  "m23_g1_pct": 28.983367568184413,
+  "m23_g1_votos": 40637,
+  "m23_g1_esc": 9,
+  "m23_g2_pct": 28.6937977861463,
+  "m23_g2_votos": 40231,
+  "m23_g2_esc": 8,
+  "m23_dif_votos": 406,
+  "m23_n_listas": 12,
+  "m23_PSOE_pct": 28.983367568184413,
+  "m23_PSOE_votos": 40637,
+  "m23_PSOE_esc": 9,
+  "m23_FORO ASTURIAS_pct": 28.6937977861463,
+  "m23_FORO ASTURIAS_votos": 40231,
+  "m23_FORO ASTURIAS_esc": 8,
+  "m23_PP_pct": 16.66024763208947,
+  "m23_PP_votos": 23359,
+  "m23_PP_esc": 5,
+  "m23_VOX_pct": 8.012381604473354,
+  "m23_VOX_votos": 11234,
+  "m23_VOX_esc": 2,
+  "m23_IU-MÁS PAÍS-IAS_pct": 8.010955152345087,
+  "m23_IU-MÁS PAÍS-IAS_votos": 11232,
+  "m23_IU-MÁS PAÍS-IAS_esc": 2,
+  "m23_PODEMOS_pct": 5.145212826657537,
+  "m23_PODEMOS_votos": 7214,
+  "m23_PODEMOS_esc": 1,
+  "m23_CS_pct": 0.9514435695538058,
+  "m23_CS_votos": 1334,
+  "m23_CS_esc": 0,
+  "m23_VERDES-EQUO_pct": 0.698961542850622,
+  "m23_VERDES-EQUO_votos": 980,
+  "m23_VERDES-EQUO_esc": 0,
+  "m23_QHG_pct": 0.654741526874358,
+  "m23_QHG_votos": 918,
+  "m23_QHG_esc": 0,
+  "m23_PCTE_pct": 0.270312678306516,
+  "m23_PCTE_votos": 379,
+  "m23_PCTE_esc": 0,
+  "m23_ANDECHA ASTUR_pct": 0.2546217048955837,
+  "m23_ANDECHA ASTUR_votos": 357,
+  "m23_ANDECHA ASTUR_esc": 0,
+  "m23_SMP_pct": 0.2018429761497204,
+  "m23_SMP_votos": 283,
+  "m23_SMP_esc": 0,
+  "dif_1_4": 20.97098596371106,
+  "rank_dif_1_4": 3,
+  "rank_g1_pct": 28,
+  "n_esc27": 27,
+  "may27": 14,
+  "gana_mun": {
+   "1979": "PSOE",
+   "1987": "PSOE",
+   "1991": "PSOE",
+   "1995": "PSOE",
+   "1999": "PSOE",
+   "2003": "PSOE",
+   "2007": "PSOE",
+   "2011": "PSOE",
+   "2015": "FORO",
+   "2019": "PSOE",
+   "2023": "PSOE"
+  },
+  "mun_cuenta": {
+   "FORO": 1,
+   "PSOE": 10
+  },
+  "g26_part": 79.83917678787988,
+  "g26_g1": "PSOE",
+  "g26_g1_pct": 33.10518340623838,
+  "g26_g2": "PP",
+  "g26_g2_pct": 32.92678045572805,
+  "g26_g1_votos": 57896,
+  "g26_g2_votos": 57584,
+  "g26_PSOE_pct": 33.10518340623838,
+  "g26_PSOE_votos": 57896,
+  "g26_PP_pct": 32.92678045572805,
+  "g26_PP_votos": 57584,
+  "g26_VOX_pct": 17.460045172541957,
+  "g26_VOX_votos": 30535,
+  "g26_FA_pct": 11.815192841009807,
+  "g26_FA_votos": 20663,
+  "g26_SALF_pct": 1.0012293793064013,
+  "g26_SALF_votos": 1751,
+  "g26_PODEMOS_pct": 0.6335591960431141,
+  "g26_PODEMOS_votos": 1108,
+  "g23_part": 72.39393444704432,
+  "gen_gana": {
+   "1977": "PSOE",
+   "1979": "PSOE",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PSOE",
+   "1993": "PP",
+   "1996": "PP",
+   "2000": "PP",
+   "2004": "PSOE",
+   "2008": "PSOE",
+   "2011": "PSOE",
+   "2015": "SUMAR",
+   "2016": "PP",
+   "abr. 2019": "PSOE",
+   "nov. 2019": "PSOE",
+   "2023": "PSOE",
+   "29N": "PSOE"
+  },
+  "gen_n_pp": 4,
+  "gen_n_psoe": 12,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "SUMAR": 1,
+   "PP": 4,
+   "PSOE": 12
+  },
+  "part_m_menos": 11,
+  "part_n": 11,
+  "dif_part_23": 8.501326074825478,
+  "dif_part_23_26": 15.94656841566104,
+  "secciones": 203,
+  "secciones_mapa": 203,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "PSOE": 116,
+   "FORO": 85,
+   "EMPATE": 2
+  },
+  "barrios_m23": {
+   "FORO": [
+    [
+     "El Centro",
+     25,
+     27
+    ],
+    [
+     "L'Arena",
+     11,
+     13
+    ],
+    [
+     "Viesques",
+     5,
+     5
+    ],
+    [
+     "El Bibio-Parque",
+     4,
+     4
+    ],
+    [
+     "Somió",
+     4,
+     4
+    ]
+   ],
+   "PSOE": [
+    [
+     "El Llano",
+     26,
+     29
+    ],
+    [
+     "La Calzada",
+     15,
+     15
+    ],
+    [
+     "Pumarín",
+     13,
+     13
+    ],
+    [
+     "Ceares / Ciares",
+     10,
+     13
+    ],
+    [
+     "El Natahoyo",
+     9,
+     10
+    ],
+    [
+     "El Polígono",
+     7,
+     8
+    ],
+    [
+     "Contrueces",
+     3,
+     3
+    ],
+    [
+     "Perchera-La Braña",
+     3,
+     3
+    ]
+   ]
+  },
+  "empates_m23": 2,
+  "secciones_g26": 204,
+  "sec_gana_g26": {
+   "PSOE": 119,
+   "PP": 85
+  },
+  "barrios_g26": {
+   "PP": [
+    [
+     "El Centro",
+     25,
+     27
+    ],
+    [
+     "L'Arena",
+     13,
+     13
+    ],
+    [
+     "Viesques",
+     5,
+     5
+    ],
+    [
+     "El Bibio-Parque",
+     4,
+     4
+    ],
+    [
+     "Somió",
+     4,
+     4
+    ]
+   ],
+   "PSOE": [
+    [
+     "El Llano",
+     26,
+     29
+    ],
+    [
+     "La Calzada",
+     15,
+     15
+    ],
+    [
+     "Ceares / Ciares",
+     11,
+     13
+    ],
+    [
+     "Pumarín",
+     12,
+     12
+    ],
+    [
+     "El Natahoyo",
+     9,
+     10
+    ],
+    [
+     "El Polígono",
+     7,
+     7
+    ],
+    [
+     "Contrueces",
+     3,
+     3
+    ],
+    [
+     "Perchera-La Braña",
+     3,
+     3
+    ]
+   ]
+  },
+  "sec_sin_g26": 2,
+  "renta_anyo": 2024,
+  "part_q1": 56.63626209977662,
+  "part_q5": 70.31625047374405,
+  "renta_q1_max": 19509.0,
+  "renta_q5_min": 27354.0,
+  "renta_min": 16313.0,
+  "renta_max": 45511.0,
+  "renta_min_sec": "Contrueces · secc. 07-045",
+  "renta_max_sec": "Somió · secc. 09-003",
+  "part_sec_min": 48.25479930191972,
+  "part_sec_max": 76.74104124408385,
+  "part_sec_min_nom": "El Llano · secc. 06-014",
+  "part_sec_max_nom": "Viesques · secc. 03-021",
+  "ciudad_renta_uc": 24148.099534738994,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 48.88759019988442,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.13487598002821294,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.3717768730190211,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.28214283809213353,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 55.41573819198672,
+    "n_esc": 0,
+    "l1_pct": 41.347365079994844,
+    "l1_esc": 0,
+    "l1_votos": 41686,
+    "l2_pct": 28.74259812138585,
+    "l2_esc": 0,
+    "l2_votos": 28978,
+    "l3_pct": 15.145954631567463,
+    "l3_esc": 0,
+    "l3_votos": 15270
+   },
+   "1987": {
+    "part": 63.223364795995295,
+    "n_esc": 0,
+    "l1_pct": 37.683236956768226,
+    "l1_esc": 0,
+    "l1_votos": 46529,
+    "l2_pct": 23.290733271781914,
+    "l2_esc": 0,
+    "l2_votos": 28758,
+    "l3_pct": 20.553314867907414,
+    "l3_esc": 0,
+    "l3_votos": 25378
+   },
+   "1991": {
+    "part": 52.98599256366485,
+    "n_esc": 0,
+    "l1_pct": 37.913829381109224,
+    "l1_esc": 0,
+    "l1_votos": 42705,
+    "l2_pct": 26.382982501309517,
+    "l2_esc": 0,
+    "l2_votos": 29717,
+    "l3_pct": 11.636496000426147,
+    "l3_esc": 0,
+    "l3_votos": 13107
+   },
+   "1995": {
+    "part": 66.8820250348672,
+    "n_esc": 0,
+    "l1_pct": 40.215668238839854,
+    "l1_esc": 0,
+    "l1_votos": 61647,
+    "l2_pct": 38.49475833545348,
+    "l2_esc": 0,
+    "l2_votos": 59009,
+    "l3_pct": 12.944660808527571,
+    "l3_esc": 0,
+    "l3_votos": 19843
+   },
+   "1999": {
+    "part": 61.0307501119289,
+    "n_esc": 27,
+    "l1_pct": 50.502441611394644,
+    "l1_esc": 16,
+    "l1_votos": 73325,
+    "l2_pct": 30.185755315412113,
+    "l2_esc": 9,
+    "l2_votos": 43827,
+    "l3_pct": 9.292587006081645,
+    "l3_esc": 2,
+    "l3_votos": 13492
+   },
+   "2003": {
+    "part": 60.28434847111184,
+    "n_esc": 27,
+    "l1_pct": 45.29037751136379,
+    "l1_esc": 13,
+    "l1_votos": 65960,
+    "l2_pct": 35.983740507285184,
+    "l2_esc": 11,
+    "l2_votos": 52406,
+    "l3_pct": 9.859377360304316,
+    "l3_esc": 3,
+    "l3_votos": 14359
+   },
+   "2007": {
+    "part": 59.497373817392635,
+    "n_esc": 27,
+    "l1_pct": 44.45164753201308,
+    "l1_esc": 13,
+    "l1_votos": 63769,
+    "l2_pct": 40.47484612113735,
+    "l2_esc": 12,
+    "l2_votos": 58064,
+    "l3_pct": 8.81936747596841,
+    "l3_esc": 2,
+    "l3_votos": 12652
+   },
+   "2011": {
+    "part": 65.96779633168741,
+    "n_esc": 27,
+    "l1_pct": 31.563760348121416,
+    "l1_esc": 10,
+    "l1_votos": 47583,
+    "l2_pct": 28.31139885374655,
+    "l2_esc": 9,
+    "l2_votos": 42680,
+    "l3_pct": 18.741376565485034,
+    "l3_esc": 5,
+    "l3_votos": 28253
+   },
+   "2015": {
+    "part": 62.31309430341098,
+    "n_esc": 27,
+    "l1_pct": 25.556936812216588,
+    "l1_esc": 8,
+    "l1_votos": 36183,
+    "l2_pct": 24.795519077822824,
+    "l2_esc": 7,
+    "l2_votos": 35105,
+    "l3_pct": 21.0131517608668,
+    "l3_esc": 6,
+    "l3_votos": 29750
+   },
+   "2019": {
+    "part": 60.39638079417534,
+    "n_esc": 27,
+    "l1_pct": 34.20845327581002,
+    "l1_esc": 11,
+    "l1_votos": 46465,
+    "l2_pct": 13.39110204742728,
+    "l2_esc": 4,
+    "l2_votos": 18189,
+    "l3_pct": 12.370701396608972,
+    "l3_esc": 3,
+    "l3_votos": 16803
+   },
+   "2023": {
+    "part": 63.89260837221884,
+    "n_esc": 27,
+    "l1_pct": 28.983367568184413,
+    "l1_esc": 9,
+    "l1_votos": 40637,
+    "l2_pct": 28.6937977861463,
+    "l2_esc": 8,
+    "l2_votos": 40231,
+    "l3_pct": 16.66024763208947,
+    "l3_esc": 5,
+    "l3_votos": 23359
+   }
+  },
+  "max_g1_pct": 50.502441611394644,
+  "n_mun": 11,
+  "ciudad_nacidos_fuera_pct": 13.487598002821294,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 37.17768730190211,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 28.214283809213352,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": 4.818894092582681,
+  "crec96_abs": 7658
+ }
+}

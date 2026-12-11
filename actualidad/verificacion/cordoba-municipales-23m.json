@@ -1,0 +1,306 @@
+{
+  "pieza": "cordoba-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Bellido ganó en 210 de las 255 secciones",
+      "cifra": "210",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Bellido ganó en 210 de las 255 secciones de Córdoba",
+      "cifra": "255",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 46,3 % y 15 de 29 concejales,",
+      "cifra": "46,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 46,3 % y 15 de 29 concejales, y",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 46,3 % y 15 de 29 concejales, y José María",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "PP de José María Bellido: 69.681 votos, el 46,3 % de",
+      "cifra": "69.681",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Bellido: 69.681 votos, el 46,3 % de los válidos, y",
+      "cifra": "46,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "46,3 % de los válidos, y 15 de los 29 concejales.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 15 de los 29 concejales. Entraron",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (21,8 %, 7), Con Andalucía",
+      "cifra": "21,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (21,8 %, 7), Con Andalucía (13,0",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "(21,8 %, 7), Con Andalucía (13,0 %, 4) y Vox (11,9 %,",
+      "cifra": "13,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "7), Con Andalucía (13,0 %, 4) y Vox (11,9 %, 3).",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "Andalucía (13,0 %, 4) y Vox (11,9 %, 3). La mayoría absoluta",
+      "cifra": "11,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,0 %, 4) y Vox (11,9 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 15.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "absoluta: su grupo tiene 15 de los 29 concejales.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "su grupo tiene 15 de los 29 concejales. Es el primer",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Julio Anguita en 1983: el 58,0 %.",
+      "cifra": "58,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 210 de las 255 secciones",
+      "cifra": "210",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votada en 210 de las 255 secciones censales;",
+      "cifra": "255",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 42, y Con Andalucía, en",
+      "cifra": "42",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 42, y Con Andalucía, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CON ANDALUCÍA\"])"
+    },
+    {
+      "texto": "votado en Córdoba, con el 40,2 %, por delante del PSOE",
+      "cifra": "40,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (23,4 %), Vox (18,1 %) y Adelante",
+      "cifra": "23,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (23,4 %), Vox (18,1 %) y Adelante Andalucía",
+      "cifra": "18,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (11,5 %). El PP ganó en 202",
+      "cifra": "11,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (11,5 %). El PP ganó en 202 de las 258 secciones;",
+      "cifra": "202",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 202 de las 258 secciones; el PSOE,",
+      "cifra": "258",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "258 secciones; el PSOE, en 56. Generales y municipales",
+      "cifra": "56",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Córdoba en 9; el PSOE, en 7, y la",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Córdoba en 9; el PSOE, en 7, y la UCD, en 1 (1979).",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 7, y la UCD, en 1 (1979).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 58,0 % del censo, 13,1 puntos",
+      "cifra": "58,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 58,0 % del censo, 13,1 puntos menos que en",
+      "cifra": "13,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 44,6 % del censo; en el de",
+      "cifra": "44,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 70,2 %. La sección que menos",
+      "cifra": "70,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "distrito Sur, se quedó en el 22,3 %. Son datos de barrios,",
+      "cifra": "22,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "Córdoba tenía 306.248 habitantes en 1996 y",
+      "cifra": "306.248",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "306.248 habitantes en 1996 y 323.770 en el padrón oficial",
+      "cifra": "323.770",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 5,7 % más. Es la 12.ª ciudad",
+      "cifra": "5,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.255 euros, está por debajo",
+      "cifra": "22.255",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 6,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 6,3 % de sus vecinos nació",
+      "cifra": "6,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 38,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 38,1 % de los mayores de",
+      "cifra": "38,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 323.770 habitantes en el padrón",
+      "cifra": "323.770",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Córdoba elegirá 29 concejales en mayo de",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 15. Es la escala del artículo",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (29 en total)",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Córdoba, de 306.248 a 323.770 habitantesPoblación",
+      "cifra": "306.248",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Córdoba, de 306.248 a 323.770 habitantesPoblación",
+      "cifra": "323.770",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Anguita, Rosa Aguilar y tres veces sin la lista más",
+      "fuente": "https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Córdoba"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "38,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

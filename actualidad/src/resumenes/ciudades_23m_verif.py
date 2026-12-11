@@ -186,6 +186,32 @@ def planas(d, ruta=''):
 def preferidas(t, c, V):
     """Prefijos de variable que encajan con el contexto de la cifra, de más a menos probable."""
     pre = []
+    ce = re.escape(c)
+    # reglas finas primero: el contexto inmediato manda sobre las palabras sueltas de la ventana
+    if re.search(rf'(?<![\d.,]){ce} de (?:los )?\d+ concejales', t):
+        pre += ['["m23_g1_esc"]', r'\["m23_(?!g1_|g2_).*_esc"\]']
+    if re.search(rf'\d de (?:los )?{ce} concejales|pleno de {ce}\b|\({ce} en total\)', t):
+        pre += ['["m23_esc"]']
+    if re.search(rf'en \d{{4}}: el {ce} %', t):
+        pre += ['["hist"]']
+    if re.search(rf', en {ce} \((?:\d{{4}}|29N|abr|nov)', t) or re.search(rf'en [\w ]+ en {ce};', t) or (re.search(rf'en \d+; [\w\- ]+, en {ce}\b', t) and 'secciones' not in t and 'empate' not in t):
+        pre += ['["gen_cuenta"]']
+    if re.search(rf'\({ce} %', t):
+        pre += ([r'\["g26_(?!g1_|g2_).*_pct"\]'] if ('29N' in t or 'generales' in t.lower()) else []) + [r'\["m23_(?!g1_|g2_).*_pct"\]', r'\["g26_(?!g1_|g2_).*_pct"\]']
+    if re.search(rf'(?<![\d.,]){ce} de las \d+ elecciones', t):
+        pre += ['["part_m_menos"]']
+    if re.search(rf'de las {ce} elecciones|en las {ce} elecciones', t):
+        pre += ['["part_n"]', '["n_mun"]']
+    if re.search(rf"votado en [\w'’ ]+ en {ce}\b", t):
+        pre += ['["gen_cuenta"]']
+    if re.search(rf', en {ce}\. Generales', t):
+        pre += ['["sec_gana_g26"]']
+    if 'de los mayores' in t:
+        pre += ['["ciudad_est_superior_pct"]']
+    if 'vecinos nació' in t:
+        pre += ['["ciudad_nacidos_fuera_pct"]']
+    if 'hubo empate' in t and 'Generales' in t:
+        pre += ['["sec_gana_g26"]']
     if re.search(rf'%, {re.escape(c)}\)', t):
         pre += [r'\["m23_(?!g1_|g2_).*_esc"\]']
     if 'más votado en' in t:
@@ -212,12 +238,14 @@ def preferidas(t, c, V):
 
 def barrio_par(t, c, V):
     """«N de las M secciones de <barrio>»: la ruta exacta de N o M en barrios_*."""
+    cands = []
     for el in ('barrios_m23', 'barrios_g26'):
         for k, bs in V.get(el, {}).items():
             for i, (b, g, tot) in enumerate(bs):
-                if f'{g} de las {tot}' in t and str(c) in (str(g), str(tot)):
-                    return f'[{json.dumps(el)}][{json.dumps(k, ensure_ascii=False)}][{i}][{1 if str(c) == str(g) else 2}]'
-    return None
+                if (f'{g} de las {tot}' in t or (g == tot and re.search(rf'las {tot}(?: secciones)? de', t))) and str(c) in (str(g), str(tot)):
+                    m = re.search(rf'(?:{g} de )?las {tot}(?: secciones)? de {re.escape(b)}', t)
+                    cands.append((0 if m else 1, 0 if el == 'barrios_m23' else 1, f'[{json.dumps(el)}][{json.dumps(k, ensure_ascii=False)}][{i}][{1 if str(c) == str(g) and g != tot else 2}]'))
+    return min(cands)[2] if cands else None
 
 
 def valor(c):
@@ -291,6 +319,101 @@ def rellenar(slug):
     for c, t, d in pend:
         print(f'   {c!r:>10}  {t}  [{d}]')
 
+
+
+# ===== TANDA 2
+HOS_WIKI = "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_l'Hospitalet_de_Llobregat"
+MANUAL.update({
+    'bilbao-municipales-23m': {
+        'Ocho alcaldes, todos del': ('e', WIKI + 'Bilbao'),
+    },
+    'cordoba-municipales-23m': {
+        'tres veces sin la lista': ('e', WIKI + 'Córdoba'),
+    },
+    'hospitalet-municipales-23m': {
+        'con cuatro alcaldes': ('e', HOS_WIKI),
+        'Cuatro alcaldes, todos del': ('e', HOS_WIKI),
+    },
+    'vigo-municipales-23m': {
+        'en las seis municipales': ('e', WIKI + 'Vigo'),
+        'Seis veces sin la lista': ('e', WIKI + 'Vigo'),
+    },
+    'a-coruna-municipales-23m': {
+        'Tres veces sin la lista': ('e', WIKI + 'La_Coruña'),
+    },
+    'elche-municipales-23m': {
+        'Tres veces sin la lista': ('e', WIKI + 'Elche'),
+    },
+    'granada-municipales-23m': {
+        'a los seis meses': ('e', WIKI + 'Granada'),
+        'Cuatro veces sin la lista': ('e', WIKI + 'Granada'),
+    },
+})
+
+MANUAL['bilbao-municipales-23m'].update({'el PP, en 1 (2000)': {'1': ('c', "{V}['gen_cuenta']['PP']")}})
+MANUAL['hospitalet-municipales-23m'].update({
+    'después de casi 16 años': ('e', 'https://es.ara.cat/politica/nuria-marin-dejara-alcaldia-hospitalet-llobregat_1_5037530.html'),
+    'investido con 11 votos': ('e', 'https://www.elindependiente.com/espana/cataluna/2024/06/15/david-quiros-investido-nuevo-alcalde-de-lhospitalet-de-llobregat/'),
+})
+MANUAL['a-coruna-municipales-23m'].update({
+    'con 15 votos de 27': {'15': ('c', "{V}['m23_PSDEG-PSOE_esc'] + {V}['m23_B.N.G._esc']"), '27': ('c', "{V}['m23_esc']"), '11': ('c', "{V}['m23_PSDEG-PSOE_esc']")},
+    'votos de 27: los 11': {'15': ('c', "{V}['m23_PSDEG-PSOE_esc'] + {V}['m23_B.N.G._esc']"), '27': ('c', "{V}['m23_esc']"), '11': ('c', "{V}['m23_PSDEG-PSOE_esc']")},
+})
+
+
+# ===== TANDA 3
+MANUAL.update({
+    'terrassa-municipales-23m': {
+        'Cuarenta años del PSC': ('e', 'https://xifres.terrassa.cat/A2020/dades/A20_19-07.pdf'),
+        '15 votos de 27': {'15': ('c', "{V}['m23_g1_esc'] + {V}['m23_ERC - AM_esc'] + {V}['m23_CM_esc']"), '27': ('c', "{V}['m23_esc']")},
+    },
+    'sabadell-municipales-23m': {
+        'Ocho años antes': ('c', "2023 - 2015"),
+    },
+    'mostoles-municipales-23m': {
+        'Tres veces sin la lista': ('e', 'https://es.wikipedia.org/wiki/Ayuntamiento_de_M%C3%B3stoles'),
+    },
+    'santa-cruz-de-tenerife-municipales-23m': {
+        'Tres veces sin la lista': ('e', WIKI + 'Santa_Cruz_de_Tenerife'),
+    },
+    'pamplona-municipales-23m': {
+        'con cinco concejales': ('e', 'https://es.wikipedia.org/wiki/Juli%C3%A1n_Balduz'),
+        '15 votos a favor y 11': ('e', 'https://www.pamplona.es/en/node/63977'),
+    },
+})
+
+# Tanda 3: correcciones de variable
+MANUAL['terrassa-municipales-23m'] = {
+    '6,6 %, 2). La mayoría': {'2': ('c', "{V}['m23_PP_esc']")},
+    'Junts (7,2 %, 2) y el PP': {'2': ('c', "{V}['m23_CM_esc']")},
+    'los 2 de Junts per Terrassa': {'2': ('c', "{V}['m23_CM_esc']")},
+    'Candela (PSC) tuvo 7': {'7': ('c', "{V}['m23_PSC-CP_esc']")},
+    'Marta Giménez (PP), 2': {'2': ('c', "{V}['m23_PP_esc']")},
+    'en 2 hubo empate. Generales': {'2': ('c', "{V}['sec_gana_g26']['EMPATE']")},
+    'Vox, en 2, y en 2 hubo': {'2': ('c', "{V}['sec_gana_g26']['VOX']")},
+    'y en 1 hubo empate. El PSC': {'1': ('c', "{V}['sec_gana_m23']['EMPATE']")},
+    **MANUAL['terrassa-municipales-23m'],
+}
+MANUAL['sabadell-municipales-23m'].update({
+    'Crida per Sabadell (10,3 %, 3)': {'3': ('c', "{V}['m23_CPS - AMUNT_esc']")},
+    'Crida per Sabadell, en 3': {'3': ('c', "{V}['sec_gana_m23']['CPS - AMUNT']")},
+})
+MANUAL['cartagena-municipales-23m'] = {
+    'Vox tenía 4, 14 de 27': {'4': ('c', "{V}['m23_VOX_esc']"), '14': ('c', "{V}['m23_g1_esc'] + {V}['m23_VOX_esc']"), '27': ('c', "{V}['m23_esc']")},
+    'del PSOE (25,7 %), Vox': {'25,7': ('c', "{V}['g26_PSOE_pct']")},
+    'Vox, en 1 (nov. 2019)': {'1': ('c', "{V}['gen_cuenta']['VOX']")},
+    'en 11 de las 12 elecciones': {'11': ('c', "{V}['part_m_menos']"), '12': ('c', "{V}['n_mun']")},
+}
+MANUAL['jerez-municipales-23m'] = {'gobernó la ciudad 24 años': {'24': ('c', "2003 - 1979")}}
+MANUAL['santa-cruz-de-tenerife-municipales-23m'].update({
+    'del 29N, el PSOE ganó en 98': {'98': ('c', "{V}['sec_gana_g26']['PSOE']"), '166': ('c', "{V}['secciones_g26']")},
+    'El PSOE ganó en 98 de las 166': {'98': ('c', "{V}['sec_gana_g26']['PSOE']"), '166': ('c', "{V}['secciones_g26']")},
+    '14 de los 27 concejales, 9 de CC': {'14': ('c', "{V}['m23_g2_esc'] + {V}['m23_PP_esc']"), '27': ('c', "{V}['m23_esc']"), '9': ('c', "{V}['m23_g2_esc']")},
+    'se quedó en el 32,0 %': {'32,0': ('c', "{V}['part_sec_min']")},
+})
+MANUAL['pamplona-municipales-23m'].update({
+    'en 11 de las 12 elecciones': {'11': ('c', "{V}['part_m_menos']"), '12': ('c', "{V}['n_mun']")},
+})
 
 if __name__ == '__main__':
     for s in sys.argv[1:]:
