@@ -69,7 +69,7 @@ RES_2023 = {
 }
 # Concejales en 2027 cuando cambian: el pleno crece con la población (art. 179 de la LOREG). Lo indica Electográfica en
 # sus fichas; se comprobará con las cifras de población que fije la convocatoria.
-CRECE = {'barcelona': (43, 22), 'lugo': (27, 14), 'santiago-de-compostela': (27, 14), 'zaragoza': (33, 17)}
+CRECE = {'barcelona': (43, 22), 'lugo': (27, 14), 'madrid': (59, 30), 'santiago-de-compostela': (27, 14), 'sevilla': (33, 17), 'valladolid': (29, 15), 'zaragoza': (33, 17)}
 # Siglas que son la misma candidatura con otro nombre según la encuesta
 EQUIV = {
     'barcelona': {'CAT-JUNTS+': 'JUNTS', 'PSC': 'PSC-CP', 'BCOMÚ': 'BCOMÚ-C', 'ERC': 'ERC-AM', 'CUP': 'CUP-AMUNT'},
