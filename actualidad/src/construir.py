@@ -6548,6 +6548,32 @@ PIEZAS += [dict(
 ANTETITULOS['mayorias-absolutas-ayuntamientos-23m'] = 'Mayorías absolutas'
 # Las 30 ciudades más grandes ante el 23-M (Nacho, 11-12-2026: «Haz 30 piezas mas. De los municipios mas grandes con historia electoral,
 # alcaldes dataos socioeconomicos y mapas interactivos»). Título, entradilla y fuentes, de actualidad/src/resumenes/ciudades_23m.py.
+# Título y descripción para Google de la serie (Nacho, 11-12-2026: «Que nos sirvan como SEO»; «Aplícalo»). El titular de la
+# pieza (H1, Open Graph, portada) no cambia. Las búsquedas (autocompletado de Google, 11-12-2026, 20 ciudades): «elecciones
+# municipales <ciudad>» con 2027 (19 de 20) y 2023 (20 de 20), «resultados elecciones <ciudad>» (20 de 20). Con el nombre que se
+# busca: Castellón, San Sebastián, Vitoria, Valencia (el autocompletado de «castello» propone «castellon»).
+NOMBRE_SEO_23M = {'Castelló de la Plana': 'Castellón', 'Donostia': 'San Sebastián', 'Vitoria-Gasteiz': 'Vitoria', 'València': 'Valencia',
+                  "L'Hospitalet de Llobregat": "L'Hospitalet", 'Chiclana de la Frontera': 'Chiclana', 'Cornellà de Llobregat': 'Cornellà',
+                  'Sant Cugat del Vallès': 'Sant Cugat'}
+
+
+def ciudad_23m_seo(j):
+    n = NOMBRE_SEO_23M.get(j['nombre'], j['nombre'])
+    for t in (f'Elecciones municipales {n} 2027: resultados de 2023', f'Elecciones municipales {n}: resultados de 2023',
+              f'Elecciones municipales {n}: resultados 2023', f'Elecciones municipales {n} 2023'):
+        if len(t) <= MAX_TITULO:
+            break
+    gancho = j['titulo'].rstrip('.')
+    for d in (f'{gancho}. Resultados de 2023 sección a sección, sus alcaldes y lo que se juega el 23 de mayo de 2027.',
+              f'{gancho}. Resultados de 2023 sección a sección, alcaldes y lo que se juega el 23-M.',
+              f'{gancho}. Resultados sección a sección y lo que se juega el 23-M.'):
+        if len(d) <= MAX_DESC:
+            break
+    return dict(titulo_seo=t, descripcion_seo=d)
+
+
+# Piezas ya publicadas que aún llevan el título de Google anterior: salen de aquí en un PR aparte, con el visto bueno de Nacho.
+CIUDADES_23M_SEO_PENDIENTE = {'a-coruna-municipales-23m', 'albacete-municipales-23m', 'alcala-de-henares-municipales-23m', 'alcorcon-municipales-23m', 'alicante-municipales-23m', 'almeria-municipales-23m', 'badajoz-municipales-23m', 'badalona-municipales-23m', 'barcelona-municipales-23m', 'bilbao-municipales-23m', 'burgos-municipales-23m', 'cartagena-municipales-23m', 'castello-municipales-23m', 'cordoba-municipales-23m', 'donostia-municipales-23m', 'dos-hermanas-municipales-23m', 'elche-municipales-23m', 'fuenlabrada-municipales-23m', 'getafe-municipales-23m', 'gijon-municipales-23m', 'granada-municipales-23m', 'hospitalet-municipales-23m', 'huelva-municipales-23m', 'jerez-municipales-23m', 'la-laguna-municipales-23m', 'las-palmas-de-gran-canaria-municipales-23m', 'leganes-municipales-23m', 'lleida-municipales-23m', 'logrono-municipales-23m', 'madrid-municipales-23m', 'malaga-municipales-23m', 'marbella-municipales-23m', 'mostoles-municipales-23m', 'murcia-municipales-23m', 'oviedo-municipales-23m', 'palma-municipales-23m', 'pamplona-municipales-23m', 'sabadell-municipales-23m', 'salamanca-municipales-23m', 'santa-cruz-de-tenerife-municipales-23m', 'santander-municipales-23m', 'sevilla-municipales-23m', 'tarragona-municipales-23m', 'terrassa-municipales-23m', 'torrejon-de-ardoz-municipales-23m', 'valencia-municipales-23m', 'valladolid-municipales-23m', 'vigo-municipales-23m', 'vitoria-gasteiz-municipales-23m', 'zaragoza-municipales-23m'}
 for _f in sorted((pathlib.Path(__file__).parent / 'resumenes/datos/ciudades_23m').glob('*.json')):
     _j = json.loads(_f.read_text(encoding='utf-8'))
     PIEZAS += [dict(
@@ -6560,6 +6586,8 @@ for _f in sorted((pathlib.Path(__file__).parent / 'resumenes/datos/ciudades_23m'
                 + [tuple(x) for x in _j['fuentes']],
         enlaces=[], lugar=_j['lugar'])]
     ANTETITULOS[_j['slug']] = _j['antetitulo']
+    if _j['slug'] not in CIUDADES_23M_SEO_PENDIENTE:
+        PIEZAS[-1].update(ciudad_23m_seo(_j))
 PORTADA_DELANTE = {'mesa-congreso-pp-vox-cuentas-23d': '2026-12-11', 'sucesion-psoe-calendario-23m': '2026-12-10', 'capitales-pp-vox-ranking-29n': '2026-12-04', 'bipartidismo-pp-psoe-provincias-29n': '2026-12-04', 'vox-sube-ciudades-grandes-29n': '2026-12-04', 'psoe-capitales-ranking-29n': '2026-12-04', 'vox-empleo-secciones-29n': '2026-12-03', 'rarezas-elecciones-generales-29n': '2026-12-03', 'izquierda-psoe-serie-historica-29n': '2026-12-03', 'desgaste-gobernar-pp-psoe-29n': '2026-12-03', 'vox-vuelve-2019-comunidades-29n': '2026-12-03', 'ceuta-melilla-participacion-mesa-a-mesa-29n': '2026-12-02', 'vox-gobierna-ayuntamientos-29n': '2026-12-02', 'abstencion-psoe-investidura-feijoo-29n': '2026-12-02', 'sanchez-116-diputados-psoe-29n': '2026-12-02', 'voto-exterior-escanos-viernes-29n': '2026-12-02', 'derecha-techo-12-millones-pp-vox-29n': '2026-12-02', 'izquierda-europa-consejo-europeo-29n': '2026-12-01', 'vox-renta-estudios-29n': '2026-12-01', 'de-donde-salen-votos-vox-29n': '2026-12-01', 'adelante-andalucia-diputados-elecciones-generales-29n': '2026-12-01', 'izquierda-dividida-escanos-resultado-elecciones-generales-29n': '2026-12-01', 'renta-voto-secciones-29n': '2026-11-30', 'abstencion-barrios-29n': '2026-11-30', 'izquierda-psoe-secciones-29n': '2026-11-30', 'vuelcos-secciones-29n': '2026-11-30', 'vox-cambio-secciones-29n': '2026-11-30', 'estudios-ocupacion-voto-29n': '2026-11-30', 'edad-voto-secciones-29n': '2026-11-30', 'inmigracion-voto-secciones-29n': '2026-11-30', 'records-secciones-29n': '2026-11-30', 'acierto-encuestas-elecciones-generales-29n': '2026-11-30', 'participacion-final-elecciones-generales-29n': '2026-11-30', 'cambios-ganador-municipios-elecciones-generales-29n': '2026-11-30', 'vuelcos-municipios-elecciones-generales-29n': '2026-11-30', 'records-municipios-elecciones-generales-29n': '2026-11-30', 'escanos-votos-sin-escano-elecciones-generales-29n': '2026-11-30', 'pueblos-que-siempre-aciertan-resultado-29n': '2026-11-30', 'dana-pueblos-voto-elecciones-generales-29n': '2026-11-30', 'urda-adamuz-trenes-voto-elecciones-generales-29n': '2026-11-30', 'ccaa-gobierno-pp-vox-voto-elecciones-generales-29n': '2026-11-30', 'mayorias-congreso-senado-elecciones-generales-29n': '2026-11-30', 'ultimo-escano-provincia-elecciones-generales-29n': '2026-11-30', 'sondeos-pie-de-urna-elecciones-generales-29n': '2026-11-29', 'participacion-elecciones-generales-2026': '2026-11-29'}   # en este orden (Nacho: la pieza nueva del día, la primera; 29-11 18:39 los sondeos a pie de urna; 30-11 los diez reportajes del escrutinio, «Fusiona» 4:51; el acierto de las encuestas, «Fusiona» 5:07; 30-11 7:28 los nueve reportajes por sección censal, delante)
    # slug: último día en que va la primera del carrusel, delante de las externas
 
