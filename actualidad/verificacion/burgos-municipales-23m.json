@@ -1,0 +1,314 @@
+{
+  "pieza": "burgos-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó Burgos por 2.072 votos y gobierna Ayala",
+      "cifra": "2.072",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "Rosa sacó en mayo de 2023 el 35,0 % y ganó en 88 de las",
+      "cifra": "35,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "2023 el 35,0 % y ganó en 88 de las 147 secciones,",
+      "cifra": "88",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "35,0 % y ganó en 88 de las 147 secciones, pero la alcaldía",
+      "cifra": "147",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "En el 29N, el PP ganó en 87.",
+      "cifra": "87",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "PSOE de Daniel de la Rosa: 29.651 votos, el 35,0 % de",
+      "cifra": "29.651",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "la Rosa: 29.651 votos, el 35,0 % de los válidos, y",
+      "cifra": "35,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "35,0 % de los válidos, y 12 de los 27 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (32,6 %, 11) y Vox (12,7 %,",
+      "cifra": "32,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (32,6 %, 11) y Vox (12,7 %, 4).",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "el PP (32,6 %, 11) y Vox (12,7 %, 4). La mayoría absoluta",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(32,6 %, 11) y Vox (12,7 %, 4). La mayoría absoluta",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "la lista más votada, con 12 concejales, pero el",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "elegida alcaldesa con los 11 del PP y los 4 de Vox,",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "alcaldesa con los 11 del PP y los 4 de Vox, que entró en",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "José María Peña en 1983: el 59,3 %.",
+      "cifra": "59,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 88 de las 147 secciones",
+      "cifra": "88",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 88 de las 147 secciones censales;",
+      "cifra": "147",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 59. El PSOE ganó en 46",
+      "cifra": "59",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "PP, en 59. El PSOE ganó en 46 de las 49 secciones",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][1])"
+    },
+    {
+      "texto": "El PSOE ganó en 46 de las 49 secciones de Este. Toca",
+      "cifra": "49",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"barrios_m23\"][\"PSOE\"][0][2])"
+    },
+    {
+      "texto": "votado en Burgos, con el 41,5 %, por delante del PSOE",
+      "cifra": "41,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (34,5 %), Vox (16,5 %) y Frente",
+      "cifra": "34,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (34,5 %), Vox (16,5 %) y Frente Amplio (2,9",
+      "cifra": "16,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(16,5 %) y Frente Amplio (2,9 %). El PP ganó en 87",
+      "cifra": "2,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (2,9 %). El PP ganó en 87 de las 146 secciones;",
+      "cifra": "87",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 87 de las 146 secciones; el PSOE,",
+      "cifra": "146",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "146 secciones; el PSOE, en 59. Generales y municipales",
+      "cifra": "59",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Burgos en 13; la UCD, en 2 (1977",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Burgos en 13; la UCD, en 2 (1977 y 1979), y el",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "(1977 y 1979), y el PSOE, en 2 (abr. 2019 y nov. 2019).",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables']['gen_cuenta']['PSOE']"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 63,5 % del censo, 9,8 puntos",
+      "cifra": "63,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 63,5 % del censo, 9,8 puntos menos que en",
+      "cifra": "9,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 56,8 % del censo; en el de",
+      "cifra": "56,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 68,7 %. La sección que menos",
+      "cifra": "68,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "votó, en Este, se quedó en el 46,0 %. Son datos de barrios,",
+      "cifra": "46,0",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables']['part_sec_min']"
+    },
+    {
+      "texto": "Burgos tenía 163.156 habitantes en 1996 y",
+      "cifra": "163.156",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "163.156 habitantes en 1996 y 178.733 en el padrón oficial",
+      "cifra": "178.733",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 9,5 % más. Es la 37.ª ciudad",
+      "cifra": "9,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 25.121 euros, está por encima",
+      "cifra": "25.121",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 14,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 14,8 % de sus vecinos nació",
+      "cifra": "14,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 42,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 42,1 % de los mayores de",
+      "cifra": "42,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 178.733 habitantes en el padrón",
+      "cifra": "178.733",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Burgos elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Burgos, de 163.156 a 178.733 habitantesPoblación",
+      "cifra": "163.156",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Burgos, de 163.156 a 178.733 habitantesPoblación",
+      "cifra": "178.733",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burgos-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "cuestión de confianza por 16 votos a 11; gobierna",
+      "fuente": "https://www.eldiario.es/castilla-y-leon/provincias/burgos/alcaldesa-burgos-pierde-cuestion-confianza-comprobar-gobernar-minoria_1_11858465.html"
+    },
+    {
+      "texto": "confianza por 16 votos a 11; gobierna en minoría.",
+      "fuente": "https://www.eldiario.es/castilla-y-leon/provincias/burgos/alcaldesa-burgos-pierde-cuestion-confianza-comprobar-gobernar-minoria_1_11858465.html"
+    },
+    {
+      "texto": "alcalde de 1979 a 1992 con tres siglas: UCD, Coalición",
+      "fuente": "https://es.wikipedia.org/wiki/Ayuntamiento_de_Burgos"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "42,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,281 @@
+{
+  "pieza": "badajoz-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Gragera ganó en 72 de las 106 secciones",
+      "cifra": "72",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Gragera ganó en 72 de las 106 secciones de Badajoz",
+      "cifra": "106",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 44,4 % y 14 de 27 concejales,",
+      "cifra": "44,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 44,4 % y 14 de 27 concejales, la",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 44,4 % y 14 de 27 concejales, la mayoría",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "del PP de Ignacio Gragera: 32.942 votos, el 44,4 % de",
+      "cifra": "32.942",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Gragera: 32.942 votos, el 44,4 % de los válidos, y",
+      "cifra": "44,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "44,4 % de los válidos, y 14 de los 27 concejales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 14 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (31,6 %, 10) y Vox (10,2 %,",
+      "cifra": "31,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (31,6 %, 10) y Vox (10,2 %, 3).",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "PSOE (31,6 %, 10) y Vox (10,2 %, 3). La mayoría absoluta",
+      "cifra": "10,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(31,6 %, 10) y Vox (10,2 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Con 14 de los 27 concejales,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Con 14 de los 27 concejales, el PP tiene",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2011: el 56,8 %.",
+      "cifra": "56,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 72 de las 106 secciones",
+      "cifra": "72",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 72 de las 106 secciones censales;",
+      "cifra": "106",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 34. Toca una sección para",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Badajoz, con el 44,3 %, por delante del PSOE",
+      "cifra": "44,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (29,7 %), Vox (19,0 %) y Frente",
+      "cifra": "29,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (29,7 %), Vox (19,0 %) y Frente Amplio (2,3",
+      "cifra": "19,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(19,0 %) y Frente Amplio (2,3 %). El PP ganó en 79",
+      "cifra": "2,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (2,3 %). El PP ganó en 79 de las 107 secciones;",
+      "cifra": "79",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 79 de las 107 secciones; el PSOE,",
+      "cifra": "107",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "107 secciones; el PSOE, en 28. Generales y municipales",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Badajoz en 11; el PSOE, en 4, y la",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Badajoz en 11; el PSOE, en 4, y la UCD, en 2 (1977",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 4, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 63,0 % del censo, 7,2 puntos",
+      "cifra": "63,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 63,0 % del censo, 7,2 puntos menos que en",
+      "cifra": "7,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 47,3 % del censo; en el de",
+      "cifra": "47,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 73,9 %. Son datos de barrios,",
+      "cifra": "73,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Badajoz tenía 122.510 habitantes en 1996 y",
+      "cifra": "122.510",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "122.510 habitantes en 1996 y 151.087 en el padrón oficial",
+      "cifra": "151.087",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 23,3 % más. Es la 44.ª ciudad",
+      "cifra": "23,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.796 euros, está por debajo",
+      "cifra": "21.796",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 6,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 6,7 % de sus vecinos nació",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 34,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 34,8 % de los mayores de",
+      "cifra": "34,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 151.087 habitantes en el padrón",
+      "cifra": "151.087",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Badajoz elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Badajoz, de 122.510 a 151.087 habitantesPoblación",
+      "cifra": "122.510",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Badajoz, de 122.510 a 151.087 habitantesPoblación",
+      "cifra": "151.087",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "34,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

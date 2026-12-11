@@ -1,0 +1,281 @@
+{
+  "pieza": "torrejon-de-ardoz-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 81 secciones de Torrejón",
+      "cifra": "81",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 66,3 % y 21 de 27 concejales.",
+      "cifra": "66,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 66,3 % y 21 de 27 concejales. En",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 66,3 % y 21 de 27 concejales. En el 29N,",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PSOE ganó en 19 secciones.",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "del PP de Ignacio Vázquez: 42.302 votos, el 66,3 % de",
+      "cifra": "42.302",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Vázquez: 42.302 votos, el 66,3 % de los válidos, y",
+      "cifra": "66,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "66,3 % de los válidos, y 21 de los 27 concejales.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 21 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (16,6 %, 5) y Más Madrid (6,2",
+      "cifra": "16,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (16,6 %, 5) y Más Madrid (6,2 %,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "(16,6 %, 5) y Más Madrid (6,2 %, 1). La mayoría absoluta",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_MÁS MADRID_pct\"])"
+    },
+    {
+      "texto": "%, 5) y Más Madrid (6,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_MÁS MADRID_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Con 21 de los 27 concejales,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Con 21 de los 27 concejales, el PP tiene",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2011: el 68,5 %.",
+      "cifra": "68,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 81 secciones censales.",
+      "cifra": "81",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Torrejón, con el 37,1 %, por delante del PSOE",
+      "cifra": "37,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (27,2 %), Vox (17,8 %) y Frente",
+      "cifra": "27,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (27,2 %), Vox (17,8 %) y Frente Amplio (10,9",
+      "cifra": "17,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(17,8 %) y Frente Amplio (10,9 %). El PP ganó en 64",
+      "cifra": "10,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (10,9 %). El PP ganó en 64 de las 84 secciones;",
+      "cifra": "64",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 64 de las 84 secciones; el PSOE,",
+      "cifra": "84",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "84 secciones; el PSOE, en 19, y en 1 hubo empate.",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "secciones; el PSOE, en 19, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Torrejón en 9; el PP, en 8.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Torrejón en 9; el PP, en 8.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 61,4 % del censo, 11,0 puntos",
+      "cifra": "61,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 61,4 % del censo, 11,0 puntos menos que en",
+      "cifra": "11,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 48,1 % del censo; en el de",
+      "cifra": "48,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 72,0 %. Son datos de barrios,",
+      "cifra": "72,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Torrejón tenía 88.821 habitantes en 1996 y",
+      "cifra": "88.821",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "88.821 habitantes en 1996 y 146.359 en el padrón oficial",
+      "cifra": "146.359",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 64,8 % más. Es la 47.ª ciudad",
+      "cifra": "64,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.453 euros, está por debajo",
+      "cifra": "23.453",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 25,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 25,7 % de sus vecinos nació",
+      "cifra": "25,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 30,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 30,4 % de los mayores de",
+      "cifra": "30,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 146.359 habitantes en el padrón",
+      "cifra": "146.359",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Torrejón elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Torrejón de Ardoz, de 88.821 a 146.359 habitantesPoblación",
+      "cifra": "88.821",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Torrejón de Ardoz, de 88.821 a 146.359 habitantesPoblación",
+      "cifra": "146.359",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "alcalde en junio de 2023 y unos tres meses después dejó el",
+      "fuente": "https://elespanol.com/madrid/20240331/navarro-alcalde-torrejon-universidad-llegara-ciudad-grados-formacion-adultos/842415800_0.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "30,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

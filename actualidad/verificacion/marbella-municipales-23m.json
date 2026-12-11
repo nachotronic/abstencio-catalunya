@@ -1,0 +1,316 @@
+{
+  "pieza": "marbella-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Ángeles Muñoz ganó en 51 de las 79 secciones",
+      "cifra": "51",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Ángeles Muñoz ganó en 51 de las 79 secciones de Marbella;",
+      "cifra": "79",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Marbella; Opción Sampedreña, en 13",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"OSP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 40,9 % y 14 de 27 concejales,",
+      "cifra": "40,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 40,9 % y 14 de 27 concejales, la",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 40,9 % y 14 de 27 concejales, la mayoría",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 13 secciones.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"OSP\"])"
+    },
+    {
+      "texto": "del PP de Ángeles Muñoz: 19.646 votos, el 40,9 % de",
+      "cifra": "19.646",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Ángeles Muñoz: 19.646 votos, el 40,9 % de los válidos, y",
+      "cifra": "40,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "40,9 % de los válidos, y 14 de los 27 concejales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 14 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (25,9 %, 8), Opción Sampedreña",
+      "cifra": "25,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (25,9 %, 8), Opción Sampedreña",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "%, 8), Opción Sampedreña (9,6 %, 3) y Vox (8,4 %,",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_OSP_pct\"])"
+    },
+    {
+      "texto": "Opción Sampedreña (9,6 %, 3) y Vox (8,4 %, 2). La",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_OSP_esc\"])"
+    },
+    {
+      "texto": "Sampedreña (9,6 %, 3) y Vox (8,4 %, 2). La mayoría absoluta",
+      "cifra": "8,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(9,6 %, 3) y Vox (8,4 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Con 14 de los 27 concejales,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Con 14 de los 27 concejales, el PP tiene",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de Jesús Gil en 1991: el 65,7 %.",
+      "cifra": "65,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 51 de las 79 secciones",
+      "cifra": "51",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 51 de las 79 secciones censales;",
+      "cifra": "79",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 14; Opción Sampedreña,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "14; Opción Sampedreña, en 13, y en 1 hubo empate.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"OSP\"])"
+    },
+    {
+      "texto": "Opción Sampedreña, en 13, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "votado en Marbella, con el 37,0 %, por delante del PSOE",
+      "cifra": "37,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (24,0 %), Vox (22,8 %) y Adelante",
+      "cifra": "24,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (24,0 %), Vox (22,8 %) y Adelante Andalucía",
+      "cifra": "22,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (8,9 %). El PP ganó en 60",
+      "cifra": "8,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (8,9 %). El PP ganó en 60 de las 79 secciones;",
+      "cifra": "60",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 60 de las 79 secciones; el PSOE,",
+      "cifra": "79",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "79 secciones; el PSOE, en 19. Generales y municipales",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Marbella en 9; el PP, en 7, y la UCD,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Marbella en 9; el PP, en 7, y la UCD, en 1 (1979).",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "el PP, en 7, y la UCD, en 1 (1979).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 50,1 % del censo, 12,5 puntos",
+      "cifra": "50,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 50,1 % del censo, 12,5 puntos menos que en",
+      "cifra": "12,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 47,9 % del censo; en el de",
+      "cifra": "47,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 49,0 %. Son datos de barrios,",
+      "cifra": "49,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Marbella tenía 98.823 habitantes en 1996 y",
+      "cifra": "98.823",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "98.823 habitantes en 1996 y 161.718 en el padrón oficial",
+      "cifra": "161.718",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 63,6 % más. Es la 42.ª ciudad",
+      "cifra": "63,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.685 euros, está por debajo",
+      "cifra": "21.685",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 39,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 39,3 % de sus vecinos nació",
+      "cifra": "39,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 25,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 25,5 % de los mayores de",
+      "cifra": "25,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 161.718 habitantes en el padrón",
+      "cifra": "161.718",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Marbella elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Marbella, de 98.823 a 161.718 habitantesPoblación",
+      "cifra": "98.823",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Marbella, de 98.823 a 161.718 habitantesPoblación",
+      "cifra": "161.718",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "25,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

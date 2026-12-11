@@ -415,6 +415,64 @@ MANUAL['pamplona-municipales-23m'].update({
     'en 11 de las 12 elecciones': {'11': ('c', "{V}['part_m_menos']"), '12': ('c', "{V}['n_mun']")},
 })
 
+# ===== TANDA 4
+MANUAL.update({
+    'alcala-de-henares-municipales-23m': {'Tres veces sin la lista': ('e', 'https://es.wikipedia.org/wiki/Anexo:Alcaldes_de_Alcalá_de_Henares')},
+    'fuenlabrada-municipales-23m': {'Cuatro alcaldes': ('e', 'https://es.wikipedia.org/wiki/Fuenlabrada')},
+    'burgos-municipales-23m': {'con tres siglas': ('e', 'https://es.wikipedia.org/wiki/Ayuntamiento_de_Burgos')},
+})
+
+MANUAL['alcala-de-henares-municipales-23m'].update({'el PP (35,5 %, 11)': {'11': ('c', "{V}['m23_PP_esc']")}})
+MANUAL['leganes-municipales-23m'] = {
+    'alcaldesa 23 días': ('e', 'https://es.wikipedia.org/wiki/Legan%C3%A9s'),
+    '2015 y 23 días de 2007': ('e', 'https://es.wikipedia.org/wiki/Legan%C3%A9s'),
+    'Más Madrid (10,6 %, 3)': {'3': ('c', "{V}['m23_MM-VQ LEGANÉS_esc']")},
+    'Podemos-IU (6,6 %, 2). La': {'2': ('c', "{V}['m23_PODEMOS-IU-AV_esc']")},
+    'del PSOE (33,0 %)': {'33,0': ('c', "{V}['g26_PSOE_pct']")},
+}
+MANUAL['getafe-municipales-23m'] = {
+    'con 15 de los 27 votos': {'15': ('e', 'https://vivirediciones.es/?p=347859'), '27': ('c', "{V}['m23_esc']")},
+    '28 años de alcalde': ('c', "2011 - 1983"),
+    'el PP (33,6 %, 10)': {'10': ('c', "{V}['m23_PP_esc']")},
+    'Vox (7,9 %, 2). La': {'2': ('c', "{V}['m23_VOX_esc']")},
+}
+MANUAL['fuenlabrada-municipales-23m'].update({
+    'Frente Amplio (11,1 %)': {'11,1': ('c', "{V}['g26_FA_pct']")},
+    'ganó en 80 de las 119': {'119': ('c', "{V}['secciones_g26']")},
+})
+MANUAL['donostia-municipales-23m'] = {
+    '72 secciones y el PNV, en 2': {'2': ('c', "{V}['sec_gana_g26']['PNV']")},
+    'el PP, en 2 (1996 y 2000)': {'2': ('c', "{V}['gen_cuenta']['PP']")},
+    'EH Bildu, en 2 (2011 y 29N)': {'2': ('c', "{V}['gen_cuenta']['BILDU']")},
+}
+MANUAL['burgos-municipales-23m'].update({
+    'por 16 votos a 11': ('e', 'https://www.eldiario.es/castilla-y-leon/provincias/burgos/alcaldesa-burgos-pierde-cuestion-confianza-comprobar-gobernar-minoria_1_11858465.html'),
+    'se quedó en el 46,0 %': {'46,0': ('c', "{V}['part_sec_min']")},
+    'el PSOE, en 2 (abr. 2019': {'2': ('c', "{V}['gen_cuenta']['PSOE']")},
+    'con los 11 del PP': {'11': ('c', "{V}['m23_PP_esc']")},
+})
+MANUAL['alcorcon-municipales-23m'] = {
+    'Más Madrid (7,3 %, 2)': {'2': ('c', "{V}['m23_MM-VQ ALCORCÓN_esc']")},
+    'los 2 de Más Madrid': {'2': ('c', "{V}['m23_MM-VQ ALCORCÓN_esc']")},
+    'la izquierda sumó 14 de 27': {'14': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_G. ALCORCÓN_esc'] + {V}['m23_MM-VQ ALCORCÓN_esc']"), '27': ('c', "{V}['m23_esc']")},
+}
+MANUAL['santander-municipales-23m'] = {'el PRC (11,1 %, 3) y IU': {'3': ('c', "{V}['m23_P.R.C._esc']")}}
+
+
+# ===== TANDA 5
+MANUAL['la-laguna-municipales-23m'] = {'Cuatro veces sin la lista': ('e', 'https://es.wikipedia.org/wiki/San_Crist%C3%B3bal_de_La_Laguna')}
+MANUAL['lleida-municipales-23m'] = {'cuatro años después de que': ('c', "2023 - 2019")}
+MANUAL['torrejon-de-ardoz-municipales-23m'] = {'tres meses después dejó': ('e', 'https://elespanol.com/madrid/20240331/navarro-alcalde-torrejon-universidad-llegara-ciudad-grados-formacion-adultos/842415800_0.html')}
+MANUAL['huelva-municipales-23m'] = {'tras ocho años de gobierno': ('c', "2023 - 2015")}
+
+MANUAL['la-laguna-municipales-23m'].update({'Unidas Se Puede (7,3 %, 2)': {'2': ('c', "{V}['m23_USP_esc']")},
+    'Verdes Canarias (6,2 %, 2)': {'2': ('c', "{V}['m23_DVC_esc']")}})
+MANUAL['logrono-municipales-23m'] = {'Partido Riojano (5,1 %, 1)': {'5,1': ('c', "{V}['m23_PR+E_pct']"), '1': ('c', "{V}['m23_PR+E_esc']")}}
+MANUAL['lleida-municipales-23m'].update({'ERC (15,2 %, 5)': {'5': ('c', "{V}['m23_ERC - AM_esc']")},
+    'Junts (14,5 %, 5)': {'5': ('c', "{V}['m23_CM_esc']")}, 'el PP, en 13; ERC, en 4': {'4': ('c', "{V}['sec_gana_g26']['ERC']")}})
+MANUAL['tarragona-municipales-23m'] = {'Junts (8,7 %, 3)': {'3': ('c', "{V}['m23_CM_esc']")}}
+MANUAL['huelva-municipales-23m'].update({'votado en Huelva, con el 35,0': {'35,0': ('c', "{V}['g26_g1_pct']")}})
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)
