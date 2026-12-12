@@ -188,12 +188,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables']['gen_n']"
     },
     {
-      "texto": "más votado en Granollers en 13; CiU, en 2 (1977 y 2011),",
+      "texto": "más votado en Granollers en 13; el espacio de CiU y Junts, en 2 (1977 y 2011),",
       "cifra": "13",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "Granollers en 13; CiU, en 2 (1977 y 2011), y En",
+      "texto": "Granollers en 13; el espacio de CiU y Junts, en 2 (1977 y 2011), y En",
       "cifra": "2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
     },
