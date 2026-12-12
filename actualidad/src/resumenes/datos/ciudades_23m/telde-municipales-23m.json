@@ -21,6 +21,8 @@
    "elDiario.es, Juan Antonio Peña, nuevo alcalde (2023)"
   ]
  ],
+ "actualizado": "2026-12-12 14:00",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales.",
  "variables": {
   "pob26": 104900,
   "pob22": 102472,
@@ -151,21 +153,20 @@
    "2004": "PP",
    "2008": "PP",
    "2011": "PP",
-   "2015": "SUMAR",
+   "2015": "PP",
    "2016": "PP",
    "abr. 2019": "PSOE",
    "nov. 2019": "PSOE",
    "2023": "PSOE",
    "29N": "PP"
   },
-  "gen_n_pp": 10,
+  "gen_n_pp": 11,
   "gen_n_psoe": 4,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 4,
-   "PP": 10,
    "UCD": 2,
-   "SUMAR": 1
+   "PSOE": 4,
+   "PP": 11
   },
   "part_m_menos": 8,
   "part_n": 12,

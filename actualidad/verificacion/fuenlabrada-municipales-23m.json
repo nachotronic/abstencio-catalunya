@@ -148,19 +148,14 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"gen_n\"])"
     },
     {
-      "texto": "votado en Fuenlabrada en 13; el PP, en 2 (2011 y",
-      "cifra": "13",
+      "texto": "votado en Fuenlabrada en 14; el PP, en 2 (2011 y",
+      "cifra": "14",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "Fuenlabrada en 13; el PP, en 2 (2011 y 2016), y Podemos",
+      "texto": "Fuenlabrada en 14; el PP, en 2 (2011 y 2016).",
       "cifra": "2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
-    },
-    {
-      "texto": "Podemos y sus aliados, en 1 (2015).",
-      "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
     },
     {
       "texto": "generales más cercanas en las 12 elecciones desde 1979.",

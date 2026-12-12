@@ -23,6 +23,18 @@ import os
 import ciudades_23m_textos as T
 import resultados_29n as R
 from ciudades_23m_datos import CIUDADES, familia
+
+
+_SB = {}
+
+
+def _sumar_b():
+    """Votos de la segunda lista de la familia SUMAR cuando fueron dos (IU-UP en 2015, Compromís en 2019...), por municipio y elección."""
+    if not _SB:
+        ls = pd.read_csv(pathlib.Path(__file__).resolve().parents[3] / 'generales-2026/descargas/listas_separadas.csv', dtype={'tract_code': str})
+        for (m, e), v in ls.groupby([ls.tract_code.str[:5], 'eleccion']).sumar_b.sum().items():
+            _SB[(m, e)] = int(v)
+    return _SB
 from comun import BASE, RAIZ, SRC, esc, figura, n, pieza
 
 DATOS = pathlib.Path('/mnt/project-files/ciudades-23m/datos')
@@ -299,7 +311,13 @@ def ciudad(cod):
     for e in sorted(GEN):
         g = GEN[e]
         gana = max(g['votos'], key=lambda k: g['votos'][k] if k != 'OTROS' else -1)
-        GH.append((e, g['pct'].get('PP', 0), g['pct'].get('PSOE', 0), gana, g['pct'].get(gana, 0), 100 * g['votantes'] / g['censo']))
+        if g.get('gana') not in (None, 'EMPATE', 'nan', ''):
+            gana = g['gana']   # lista más votada (la familia SUMAR suma listas que fueron por separado: Podemos e IU en 2015, Compromís y UP en 2019)
+        pg = g['pct'].get(gana, 0)
+        if gana == 'SUMAR' and _sumar_b().get((cod, e), 0):   # el % de la lista ganadora, no el de la familia
+            b = _sumar_b()[(cod, e)]
+            pg = pg * max(b, g['votos']['SUMAR'] - b) / g['votos']['SUMAR']
+        GH.append((e, g['pct'].get('PP', 0), g['pct'].get('PSOE', 0), gana, pg, 100 * g['votantes'] / g['censo']))
     fam_g = {'PP': 'PP', 'PSOE': 'PSOE', 'VOX': 'VOX', 'FA': 'SUMAR', 'SUMAR': 'SUMAR', 'PNV': 'PNV', 'BILDU': 'BILDU', 'ERC': 'ERC', 'JUNTS': 'JUNTS'}
     GH.append(('2026_11', pct26.get('PP', 0), pct26.get('PSOE', 0), fam_g.get(top26[0], top26[0]), pct26[top26[0]], C['g26_part']))
     C['gen_gana'] = {GEN_ET[x[0]]: x[3] for x in GH}
@@ -562,7 +580,7 @@ def ciudad(cod):
             ley_g.append((GEN_NOM.get(gana, gana), col))
     g_gen = figura(f'Y en las generales: quién ganó en {nombre} desde 1977', 'Partido más votado en la ciudad en cada elección general y su porcentaje de votos válidos',
                    barras(filas_g, 100, f'Partido más votado en las generales en {nombre}', ml=64, W=480, alto=24),
-                   'Fuente: Ministerio del Interior, sin voto exterior; 29N, escrutinio provisional. Cálculo propio. Cada partido con su familia (AP y CD con el PP; IU, Podemos y Sumar juntos).',
+                   'Fuente: Ministerio del Interior, sin voto exterior; 29N, escrutinio provisional. Cálculo propio. Cada partido con su familia (AP y CD con el PP; IU, Podemos y Sumar, con el mismo color). Cuando una familia fue en dos listas, cuenta la más votada.',
                    leyenda=ley_g,
                    tabla=(['Elección', 'Más votado', '%', 'PP', 'PSOE', 'Participación'],
                           [[GEN_ET[e], GEN_NOM.get(gana, gana), p1(pg), p1(pp), p1(ps), p1(part) + ' %'] for e, pp, ps, gana, pg, part in GH]))

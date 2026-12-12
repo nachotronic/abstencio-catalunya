@@ -18,6 +18,8 @@
    "Europa Press, Monteserín revalida la alcaldía con Cambia Avilés (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-12 14:00",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales.",
  "variables": {
   "pob26": 76111,
   "pob22": 75877,
@@ -123,20 +125,19 @@
    "2004": "PP",
    "2008": "PSOE",
    "2011": "PP",
-   "2015": "SUMAR",
+   "2015": "PP",
    "2016": "PP",
    "abr. 2019": "PSOE",
    "nov. 2019": "PSOE",
    "2023": "PSOE",
    "29N": "PSOE"
   },
-  "gen_n_pp": 5,
+  "gen_n_pp": 6,
   "gen_n_psoe": 11,
   "gen_n": 17,
   "gen_cuenta": {
-   "PP": 5,
    "PSOE": 11,
-   "SUMAR": 1
+   "PP": 6
   },
   "part_m_menos": 11,
   "part_n": 11,

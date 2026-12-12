@@ -33,6 +33,8 @@
    "Gasteiz Hoy, qué ha votado Vitoria desde 1979"
   ]
  ],
+ "actualizado": "2026-12-12 14:00",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 27,5 %, no el 31,6 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
  "variables": {
   "pob26": 262854,
   "pob22": 253672,
@@ -360,6 +362,12 @@
   "ciudad_mayores65_pct": 23.084627671194614,
   "espana_mayores65_pct": 20.707317152551976,
   "edad_dif": 1.058482301817648,
-  "crec96_abs": 48620
+  "crec96_abs": 48620,
+  "gen_cuenta": {
+   "PSOE": 11,
+   "UCD": 1,
+   "PP": 3,
+   "SUMAR": 2
+  }
  }
 }

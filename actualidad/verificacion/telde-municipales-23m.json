@@ -203,24 +203,19 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables']['gen_n']"
     },
     {
-      "texto": "el más votado en Telde en 10; el PSOE, en 4; la UCD,",
-      "cifra": "10",
+      "texto": "el más votado en Telde en 11; el PSOE, en 4, y la",
+      "cifra": "11",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
     },
     {
-      "texto": "Telde en 10; el PSOE, en 4; la UCD, en 2 (1977",
+      "texto": "Telde en 11; el PSOE, en 4, y la UCD, en 2 (1977",
       "cifra": "4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "el PSOE, en 4; la UCD, en 2 (1977 y 1979), y Podemos",
+      "texto": "PSOE, en 4, y la UCD, en 2 (1977 y 1979).",
       "cifra": "2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
-    },
-    {
-      "texto": "Podemos y sus aliados, en 1 (2015).",
-      "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
     },
     {
       "texto": "generales más cercanas en 8 de las 12 elecciones",

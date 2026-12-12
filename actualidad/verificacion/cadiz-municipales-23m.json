@@ -178,24 +178,19 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables']['gen_n']"
     },
     {
-      "texto": "el más votado en Cádiz en 8; el PP, en 6; la UCD,",
+      "texto": "el más votado en Cádiz en 8; el PP, en 7, y la UCD,",
       "cifra": "8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "en Cádiz en 8; el PP, en 6; la UCD, en 2 (1977",
-      "cifra": "6",
+      "texto": "en Cádiz en 8; el PP, en 7, y la UCD, en 2 (1977",
+      "cifra": "7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
     },
     {
-      "texto": "8; el PP, en 6; la UCD, en 2 (1977 y 1979), y Podemos",
+      "texto": "el PP, en 7, y la UCD, en 2 (1977 y 1979).",
       "cifra": "2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
-    },
-    {
-      "texto": "Podemos y sus aliados, en 1 (2015).",
-      "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cadiz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
     },
     {
       "texto": "generales más cercanas en las 12 elecciones desde 1979.",

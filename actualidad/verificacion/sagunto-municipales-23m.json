@@ -173,18 +173,18 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sagunto-municipales-23m.json')['variables']['gen_n']"
     },
     {
-      "texto": "más votado en Sagunto en 10; el PP, en 4, y Podemos",
-      "cifra": "10",
+      "texto": "más votado en Sagunto en 11; el PP, en 4, y Podemos",
+      "cifra": "11",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sagunto-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "Sagunto en 10; el PP, en 4, y Podemos y sus aliados,",
+      "texto": "Sagunto en 11; el PP, en 4, y Podemos y sus aliados,",
       "cifra": "4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sagunto-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
     },
     {
-      "texto": "Podemos y sus aliados, en 3 (2015, 2016 y abr. 2019).",
-      "cifra": "3",
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016).",
+      "cifra": "2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sagunto-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
     },
     {

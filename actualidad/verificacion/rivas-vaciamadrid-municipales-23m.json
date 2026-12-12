@@ -148,17 +148,17 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables']['gen_n']"
     },
     {
-      "texto": "el más votado en Rivas en 10; Podemos y sus aliados,",
-      "cifra": "10",
+      "texto": "el más votado en Rivas en 11; IU (1989) y Podemos",
+      "cifra": "11",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "Podemos y sus aliados, en 4, y el PP, en 3 (2011,",
-      "cifra": "4",
-      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables']['gen_cuenta']['SUMAR']"
+      "texto": "aliados (2015 y 2016), en 3, y el PP, en 3 (2011,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
     },
     {
-      "texto": "aliados, en 4, y el PP, en 3 (2011, 2023 y 29N).",
+      "texto": "2016), en 3, y el PP, en 3 (2011, 2023 y 29N).",
       "cifra": "3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
     },
