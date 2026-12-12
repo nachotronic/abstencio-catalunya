@@ -335,7 +335,9 @@ TEXTOS['08015'] = dict(
     alias={'BComúP-ECG': 'BECP', 'BCOMÚP - C': 'BECP', 'GBEC-MCAT': 'GBEC'},
     colores={'GBEC': '#d35f8d'},   # Guanyem, distinto del morado de Badalona en Comú Podem
     cortos={'BECP': 'BComú Podem', 'GBEC': 'Guanyem'},
-    nombres={'PSOE': 'PSC', 'BECP': 'Badalona en Comú Podem', 'GBEC': 'Guanyem Badalona', 'JUNTS': 'Junts', 'PSUC': 'PSUC', 'VALENTS': 'Valents',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian.',
+    nombres={'PSOE': 'PSC', 'BECP': 'Badalona en Comú Podem', 'GBEC': 'Guanyem Badalona', 'PSUC': 'PSUC', 'VALENTS': 'Valents',
              'BADALONA EN': 'Guanyem Badalona en Comú', 'IPC': 'Iniciativa per Catalunya', 'IC': 'Iniciativa per Catalunya', 'IC-EV': 'Iniciativa per Catalunya'},
     concejales_2023={'PP': 18, 'PSC-CP': 4, 'ERC - AM': 2, 'BCOMÚP - C': 2, 'GBEC-MCAT': 1},
     alcaldes=[('Màrius Díaz', 'PSUC', 'IU', '1979', '1983'),
