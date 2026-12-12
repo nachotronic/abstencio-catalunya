@@ -118,7 +118,7 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tarragona-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
     },
     {
-      "texto": "es el de Junts en 1995: el 44,4 %.",
+      "texto": "es el de CiU en 1995: el 44,4 %.",
       "cifra": "44,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tarragona-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
     },

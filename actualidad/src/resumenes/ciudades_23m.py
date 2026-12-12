@@ -218,8 +218,10 @@ def ciudad(cod):
             return TX['colores'][k]
         return COLF.get(fam, COLF['LOCAL'])
 
-    def nombre_lista(s, nm=''):
+    def nombre_lista(s, nm='', anio=None):
         k = clave(s, nm)
+        if k == 'JUNTS' and anio and anio < '2019' and not nombres.get(s):   # antes de 2019, la lista era CiU
+            return 'CiU'
         return nombres.get(k) or nombres.get(s) or (NOMF[k] if k in NOMF else s)
 
     PAD = {int(k): v for k, v in D['padron'].items()}
@@ -529,8 +531,8 @@ def ciudad(cod):
     for h in HIST:
         l = h['listas'][0]
         col = COLF['EMPATE'] if h['empate'] else colores.get(l['clave']) or color_clave(l['clave'], l['fam'])
-        filas_hist.append((h['anio'], l['pct'], col, f"{nombre_lista(l['siglas'], l['nombre'])} · {p1(l['pct'])} %"))
-        et = nombre_lista(l['siglas'], l['nombre'])
+        filas_hist.append((h['anio'], l['pct'], col, f"{nombre_lista(l['siglas'], l['nombre'], h['anio'])} · {p1(l['pct'])} %"))
+        et = nombre_lista(l['siglas'], l['nombre'], h['anio'])
         if (et, col) not in ley_hist:
             ley_hist.append((et, col))
     from comun import barras
@@ -540,8 +542,8 @@ def ciudad(cod):
                     + (TX.get('nota_hist', '')),
                     leyenda=ley_hist,
                     tabla=(['Año', 'Lista más votada', '%', 'Segunda', '%', 'Participación'],
-                           [[h['anio'], nombre_lista(h['listas'][0]['siglas'], h['listas'][0]['nombre']), p1(h['listas'][0]['pct']),
-                             nombre_lista(h['listas'][1]['siglas'], h['listas'][1]['nombre']), p1(h['listas'][1]['pct']), (p1(h['part']) + ' %' if h['part'] is not None else 's. d.')] for h in HIST]))
+                           [[h['anio'], nombre_lista(h['listas'][0]['siglas'], h['listas'][0]['nombre'], h['anio']), p1(h['listas'][0]['pct']),
+                             nombre_lista(h['listas'][1]['siglas'], h['listas'][1]['nombre'], h['anio']), p1(h['listas'][1]['pct']), (p1(h['part']) + ' %' if h['part'] is not None else 's. d.')] for h in HIST]))
     # concejales de 2023 y resultado completo
     grupos = [(nombre_lista(l['siglas'], l['nombre']), l['esc'], colores.get(l['clave'], COLF['LOCAL'])) for l in H23['listas'] if l['esc']]
     g_esc = figura(f'Así quedó el pleno de {nombre} en 2023', f'Concejales de cada lista en las municipales del 28 de mayo de 2023 ({H23["n_esc"]} en total)',
@@ -652,7 +654,8 @@ def ciudad(cod):
     pieza(SLUG, P['corto'], P['titulo'], P['entradilla'], fecha_txt, cuerpo, P['preguntas'], enlaces, foot, scripts=scripts)
     CIF_DIR.mkdir(parents=True, exist_ok=True)
     (CIF_DIR / f'{SLUG}.json').write_text(json.dumps({'slug': SLUG, 'cod': cod, 'nombre': nombre, 'titulo': P['titulo'], 'entradilla': P['entradilla'], 'tuit': P['tuit'], 'lugar': TX['lugar'],
-                                                       'antetitulo': TX['antetitulo'], 'fecha': fecha_iso, 'fuentes': TX['fuentes'], 'variables': C},
+                                                       'antetitulo': TX['antetitulo'], 'fecha': fecha_iso, 'fuentes': TX['fuentes'],
+                                                       **{k: TX[k] for k in ('actualizado', 'correcciones') if TX.get(k)}, 'variables': C},
                                                       ensure_ascii=False, indent=1, default=float), encoding='utf-8')
     print(SLUG, '|', P['titulo'], '|', P['entradilla'])
     print('  ', {k: (round(v, 2) if isinstance(v, float) else v) for k, v in C.items() if not isinstance(v, dict)})

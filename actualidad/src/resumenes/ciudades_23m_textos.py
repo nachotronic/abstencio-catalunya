@@ -424,16 +424,26 @@ def generica(x, TX):
     c += G['alcaldes']
     # 3. historia de las municipales
     gm = C['gana_mun']
+    def _hnom(k):
+        if TX.get('hist_nombres', {}).get(k):
+            return TX['hist_nombres'][k]
+        if k == 'JUNTS' and min(por[k]) < '2019':   # antes de 2019, la lista era CiU
+            return 'CiU' if max(por[k]) < '2019' else 'CiU y Junts'
+        return art(nomk(k))
     por = {}
     for y, k in gm.items():
         por.setdefault(k, []).append(y)
     orden = sorted(por, key=lambda k: min(por[k]))
     t = 'Desde 1979, la lista más votada en las municipales de ' + corto + ' ha sido ' + lista_y(
-        f'{TX.get("hist_nombres", {}).get(k) or art(nomk(k))} ({lista_y(por[k])})' for k in orden) + '. '
+        f'{_hnom(k)} ({lista_y(por[k])})' for k in orden) + '. '
     top = max(x['H'], key=lambda h: h['listas'][0]['pct'])
     hn = TX.get("hist_nombres", {}).get(top["listas"][0]["clave"])
     if hn and (' e ' in hn or ' y ' in hn):   # «el PCE e IU» vale para la lista de años, no para un año concreto
         hn = None
+    if not hn and top['listas'][0]['clave'] == 'JUNTS' and top['anio'] < '2019':
+        hn = 'CiU'
+    elif hn and top['listas'][0]['clave'] == 'JUNTS':   # «CiU y Junts» no vale para un año concreto
+        hn = 'CiU' if top['anio'] < '2019' else None
     hn = TX.get('record_nombre') or hn
     t += f'El resultado más alto es el de {hn or art(nom(top["listas"][0]))} en {top["anio"]}: el {p1(top["listas"][0]["pct"])} %.'
     if '1983' not in C['gana_mun']:
@@ -576,7 +586,9 @@ ciudad_generica(
 # -------------------------------------------------------------------------------------------------------- BARCELONA
 BCN_23 = 'https://naciodigital.cat/politica/els-vots-dels-comuns-i-el-pp-fan-alcalde-collboni.html'
 ciudad_generica(
-    '08019', slug='barcelona-municipales-23m', encuestas='barcelona', lugar='Barcelona',
+    '08019', slug='barcelona-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian.', encuestas='barcelona', lugar='Barcelona',
     alias={'BARCELONA E': 'BEC', 'BARCELONA EN COMÚ - C': 'BEC', 'BCN Canvi-Cs': 'BCNCANVI', 'PSUC': 'PSUC'},
     nombres={'BEC': 'Barcelona en Comú', 'JUNTS': 'Junts', 'PSOE': 'PSC', 'BCNCANVI': 'Barcelona pel Canvi-Cs', 'PSUC': 'PSUC', 'VALENTS': 'Valents',
              'IC': 'IC', 'IPC': 'IPC'},
@@ -931,7 +943,9 @@ HOS_WIKI = "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_l'Hospitalet_de_L
 HOS_24 = 'https://es.ara.cat/politica/nuria-marin-dejara-alcaldia-hospitalet-llobregat_1_5037530.html'
 HOS_QUI = 'https://www.elindependiente.com/espana/cataluna/2024/06/15/david-quiros-investido-nuevo-alcalde-de-lhospitalet-de-llobregat/'
 ciudad_generica(
-    '08101', slug='hospitalet-municipales-23m', encuestas='hospitalet', lugar="L'Hospitalet de Llobregat", corto_nombre="L'Hospitalet",
+    '08101', slug='hospitalet-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian.', encuestas='hospitalet', lugar="L'Hospitalet de Llobregat", corto_nombre="L'Hospitalet",
     alias={'LHECP - C': 'COMUNS'},
     nombres={'PSOE': 'PSC', 'COMUNS': 'En Comú Podem', 'JUNTS': 'Junts'},
     cortos={'COMUNS': 'En Comú Podem'},
@@ -1114,7 +1128,9 @@ TER_23 = 'https://monterrassa.cat/es/politica-es/jordi-ballart-investido-alcalde
 TER_ALC = 'https://xifres.terrassa.cat/A2020/dades/A20_19-07.pdf'
 TER_BAL = 'https://en.wikipedia.org/wiki/Jordi_Ballart'
 ciudad_generica(
-    '08279', slug='terrassa-municipales-23m', encuestas='terrassa', lugar='Terrassa',
+    '08279', slug='terrassa-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian.', encuestas='terrassa', lugar='Terrassa',
     alias={'TxT': 'TXT'},
     hist_nombres={'PSOE': 'el PSC'}, gen_nombres={'PSOE': 'el PSC', 'SUMAR': 'el PSUC y En Comú Podem'}, nom26={'PSOE': 'el PSC'},
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'TXT': 'Tot per Terrassa', 'TECP - C': 'Terrassa en Comú', 'TeC - E': 'Terrassa en Comú', 'TeC - ECG': 'Terrassa en Comú'},
@@ -1143,7 +1159,9 @@ ciudad_generica(
 # ----------------------------------------------------------------------------------------------------------- SABADELL
 SAB_WIKI = "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Sabadell"
 ciudad_generica(
-    '08187', slug='sabadell-municipales-23m', encuestas='sabadell', lugar='Sabadell',
+    '08187', slug='sabadell-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian.', encuestas='sabadell', lugar='Sabadell',
     alias={'PSUC': 'IU', 'IPC': 'IU', 'IC': 'IU', 'IC-EV': 'IU'},
     hist_nombres={'IU': 'el PSUC e Iniciativa', 'PSOE': 'el PSC'}, gen_nombres={'PSOE': 'el PSC', 'SUMAR': 'el PSUC y En Comú Podem'}, nom26={'PSOE': 'el PSC'},
     record_nombre='el PSUC de Antoni Farrés',
@@ -1816,7 +1834,9 @@ ciudad_generica(
 LLE_WIKI = 'https://es.wikipedia.org/wiki/L%C3%A9rida'
 LLE_23 = 'https://naciodigital.cat/politica/dos-anys-del-28-m-com-estan-les-principals-ciutats-del-pais.html'
 ciudad_generica(
-    '25120', slug='lleida-municipales-23m', encuestas='lleida', lugar='Lleida',
+    '25120', slug='lleida-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian.', encuestas='lleida', lugar='Lleida',
     alias={'Comudelleid': 'COMÚDELLEIDA-C'},
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'COMÚDELLEIDA-C': 'Comú de Lleida', 'ARA PL': 'Activem Lleida', 'CUP': 'CUP', 'CRIDA-CUP': 'Crida-CUP', 'VALENTS': 'Valents',
              'PSUC': 'PSUC', 'IND-2 25120': 'Independientes'},
@@ -1903,7 +1923,9 @@ ciudad_generica(
 TGN_WIKI = 'https://ca.wikipedia.org/wiki/Llista_d%27alcaldes_de_Tarragona'
 TGN_23 = 'https://www.diaridetarragona.com/tarragona/ruben-vinuales-es-investido-nuevo-alcalde-de-tarragona-JG15646096'
 ciudad_generica(
-    '43148', slug='tarragona-municipales-23m', encuestas='tarragona', lugar='Tarragona',
+    '43148', slug='tarragona-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: las municipales que no ganó el PSC (1991-2003), y el resultado más alto, el 44,4 % de 1995, los ganó CiU; la versión anterior decía «CiU y Junts» y Junts, y el gráfico y la tabla también rotulaban esos años como Junts. Las cifras no cambian.', encuestas='tarragona', lugar='Tarragona',
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'TGNECP - C': 'En Comú Podem', 'CUP': 'CUP', 'ARA PL': 'Sí Tarragona', 'VALENTS': 'Valents', 'PSUC': 'PSUC',
              'ECP-TGN-ECG': 'En Comú Podem'},
     cortos={'TGNECP - C': 'Comuns'},
@@ -2018,7 +2040,9 @@ ciudad_generica(
 # ------------------------------------------------------------------------------------------------------------ MATARÓ
 MAT_WIKI = "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Mataró"
 ciudad_generica(
-    '08121', slug='mataro-municipales-23m', encuestas='mataro', lugar='Mataró', **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU'}},
+    '08121', slug='mataro-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian.', encuestas='mataro', lugar='Mataró', **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU'}},
     alias={'ECPM-C': 'ECP', 'ECPM-ECG': 'ECP', 'VOLEMataró': 'VOLEM'},
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'ECP': 'En Comú Podem', 'VOLEM': 'Volem Mataró', 'CM': 'Junts', 'CUP - AMUNT': 'la CUP'},
     lista_g1='la del PSC de David Bote',
@@ -2193,7 +2217,9 @@ ciudad_generica(
 REU_WIKI = "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Reus"
 REU_23 = 'https://www.diaridetarragona.com/reus/guaita-la-primera-alcaldesa-reus-inicia-un-nuevo-capitulo-BH15650717'
 ciudad_generica(
-    '43123', slug='reus-municipales-23m', encuestas='reus', lugar='Reus', **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU y Junts'}},
+    '43123', slug='reus-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian.', encuestas='reus', lugar='Reus', **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU y Junts'}},
     alias={'AReus': 'ARA', 'ARA PL': 'ARA', 'A': 'ARA'},
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'ARA': 'Ara Reus', 'CM': 'Junts', 'CUP-AMUNT': 'la CUP', 'CUP-PA': 'la CUP', 'C.U.P.- PA': 'la CUP', 'CORI': 'CORI'},
     lista_g1='la del PSC de Sandra Guaita',
@@ -2289,7 +2315,9 @@ GIR_WIKI = "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Girona"
 GIR_23 = 'https://www.3cat.cat/3catinfo/avanca-lacord-guanyem-junts-erc-per-governar-a-girona-desbancant-el-psc/noticia/3235636/'
 GIR_26 = 'https://naciodigital.cat/girona/politica-girona/salellas-acusa-junts-de-donar-ales-al-psc-i-alianca-amb-la-marxa-del-govern-de-girona.html'
 ciudad_generica(
-    '17079', slug='girona-municipales-23m', encuestas='girona', lugar='Girona',
+    '17079', slug='girona-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian.', encuestas='girona', lugar='Girona',
     **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU y Junts'}},
     alias={'GGI-AMUNT': 'GGI', 'GGI - AMUNT': 'GGI'},
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'GGI': 'Guanyem Girona', 'CM': 'Junts', 'CUP-Crida p': 'la CUP', 'CUP-PA': 'la CUP'},
@@ -2627,7 +2655,9 @@ ciudad_generica(
 STC_WIKI = "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Sant_Cugat_del_Vallès"
 STC_19 = 'https://naciodigital.cat/el-tripartit-liderat-per-erc-acaba-amb-tres-decades-de-jxcat-a-sant-cugat.html'
 ciudad_generica(
-    '08205', slug='sant-cugat-municipales-23m', encuestas='sant-cugat-del-valles', lugar='Sant Cugat del Vallès', corto_nombre='Sant Cugat',
+    '08205', slug='sant-cugat-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian.', encuestas='sant-cugat-del-valles', lugar='Sant Cugat del Vallès', corto_nombre='Sant Cugat',
     **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU y Junts'}},
     alias={'SCECP - C': 'COMUNS', 'ICV - EUIA': 'COMUNS', 'CUP - CAV -': 'CUP', 'CUP-AMUNT': 'CUP', 'CUP - AMUNT': 'CUP'},
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'CM': 'Junts', 'COMUNS': 'Sant Cugat en Comú', 'CUP': 'la CUP'},
@@ -3098,7 +3128,9 @@ ciudad_generica(
 # ------------------------------------------------------------------------------------------------- SANT BOI DE LLOBREGAT
 SBO_WIKI = 'https://es.wikipedia.org/wiki/Sant_Boi_de_Llobregat'
 ciudad_generica(
-    '08200', slug='sant-boi-municipales-23m', fecha='2026-12-12', encuestas='sant-boi', lugar='Sant Boi de Llobregat', corto_nombre='Sant Boi', **CAT,
+    '08200', slug='sant-boi-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian.', fecha='2026-12-12', encuestas='sant-boi', lugar='Sant Boi de Llobregat', corto_nombre='Sant Boi', **CAT,
     alias={'ERC - AM': 'ERC', 'SBeC-ECG': 'ECP', 'SBECP-C': 'ECP', 'PODEM-Esquerra Unitaria': 'PODEM', 'CM': 'JUNTS'},
     nombres={'PSOE': 'PSC', 'ERC': 'ERC', 'ECP': 'Sant Boi en Comú', 'PODEM': 'Podem', 'JUNTS': 'Junts'},
     lista_g1='la del PSC de Lluïsa Moret',
@@ -3334,7 +3366,9 @@ MAN_20 = 'https://www.3cat.cat/3catinfo/marc-aloy-derc-nou-alcalde-de-manresa-en
 MAN_23 = 'https://naciodigital.cat/manresa/politica/marc-aloy-investit-alcalde-de-manresa_1795853_102.html'
 MAN_23P = 'https://laciutat.cat/laciutat-de-catalunya-central/renovacio-25-regidors-governaran-ajuntament-manresa_383664_102.html'
 ciudad_generica(
-    '08113', slug='manresa-municipales-23m', fecha='2026-12-12', encuestas='manresa', lugar='Manresa', **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU y Junts'}},
+    '08113', slug='manresa-municipales-23m',
+    actualizado='2026-12-12 12:45',
+    correcciones='12-12-2026: las municipales de 1987 a 2015 que no ganaron el PSC ni ERC las ganó CiU; la versión anterior decía «CiU y Junts», y el gráfico rotulaba esos años como Junts. Las cifras no cambian.', fecha='2026-12-12', encuestas='manresa', lugar='Manresa', **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU y Junts'}},
     alias={'ERC-AM': 'ERC', 'CM': 'JUNTS', 'JxCat - JUNTS': 'JUNTS', 'FEM MANRESA - ALTERNATIVA MUNICIPALISTA (FEM - AMU': 'FEM', 'FEM-AMUNT': 'FEM',
            'ARA PL': 'IMPULSEM', 'MECP-C': 'ECP', 'MEC - ECG': 'ECP'},
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'FEM': 'Fem Manresa', 'IMPULSEM': 'Impulsem Manresa', 'FNC': 'Front Nacional de Catalunya',
