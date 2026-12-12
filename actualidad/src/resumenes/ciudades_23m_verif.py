@@ -563,6 +563,71 @@ MANUAL['el-ejido-municipales-23m'].update({
     'el PSOE, en 2 (1986 y 1989)': {'2': ('c', "{V}['gen_cuenta']['PSOE']")}})
 MANUAL['chiclana-municipales-23m'] = {'alcalde con 13 votos': {'13': ('c', "{V}['m23_PSOE-A_esc'] + {V}['m23_IU ANDALUCIA_esc']")}}
 
+# Tanda 9
+MANUAL['el-puerto-de-santa-maria-municipales-23m'] = {'con quince años de Hernán': ('e', 'https://es.wikipedia.org/wiki/El_Puerto_de_Santa_Mar%C3%ADa')}
+MANUAL['arona-municipales-23m'] = {'con tres alcaldes': ('e', 'https://es.wikipedia.org/wiki/Arona_(Santa_Cruz_de_Tenerife)')}
+MANUAL['valdemoro-municipales-23m'] = {'tuvo tres alcaldes': ('e', 'https://es.wikipedia.org/wiki/Valdemoro'), 'hubo tres alcaldes': ('e', 'https://es.wikipedia.org/wiki/Valdemoro'),
+                                       'Nueve alcaldes desde': ('e', 'https://es.wikipedia.org/wiki/Valdemoro')}
+MANUAL['toledo-municipales-23m'] = {'dieciséis años': ('e', 'https://es.wikipedia.org/wiki/Toledo')}
+MANUAL['sant-boi-municipales-23m'] = {'Cuatro alcaldes': ('e', 'https://es.wikipedia.org/wiki/Sant_Boi_de_Llobregat')}
+MANUAL['orihuela-municipales-23m'] = {'cuatro años de Los Verdes': ('e', 'https://es.wikipedia.org/wiki/Orihuela')}
+
+MANUAL['arona-municipales-23m'].update({'Coalición Canaria (16,4 %, 5)': {'5': ('c', "{V}['m23_CCA_esc']")},
+                                        'con 12 de los 25': ('e', 'https://tenerifeweekly.com/2025/01/30/pp-and-cc-put-vox-for-the-first-time-in-a-government-in-tenerife')})
+MANUAL['velez-malaga-municipales-23m'] = {'Torre del Mar: 15 de los 25': {'15': ('c', "{V}['m23_PP_esc'] + {V}['m23_GIPMTM_esc']"), '25': ('c', "{V}['m23_esc']")},
+                                          'Andalucía por Sí (20,4 %, 6)': {'6': ('c', "{V}['m23_UA_esc']")}}
+MANUAL['sant-boi-municipales-23m'].update({'el PP (8,0 %, 2)': {'2': ('c', "{V}['m23_PP_esc']")}, 'Vox (7,5 %, 2)': {'2': ('c', "{V}['m23_VOX_esc']")}, 'Comú (6,3 %, 2)': {'2': ('c', "{V}['m23_SBECP-C_esc']")}})
+MANUAL['valdemoro-municipales-23m'].update({'Vox, en 1 (nov': {'1': ('c', "{V}['gen_cuenta']['VOX']")}})
+
+
+# Tanda 10
+MANUAL['talavera-de-la-reina-municipales-23m'] = {'tres años del CDS': ('e', 'https://es.wikipedia.org/wiki/Talavera_de_la_Reina')}
+MANUAL['gandia-municipales-23m'] = {'cuatro años del PP': ('e', 'https://es.wikipedia.org/wiki/Gandia')}
+MANUAL['manresa-municipales-23m'] = {'Siete partidos entraron': ('i', 'listas con concejales en la tabla de resultados de la pieza: ERC, Junts, PSC, Fem, Impulsem, FNC y Vox')}
+MANUAL['benidorm-municipales-23m'] = {'seis años del PSOE': ('e', 'https://es.wikipedia.org/wiki/Benidorm')}
+MANUAL['molina-de-segura-municipales-23m'] = {'con cuatro alcaldes': ('e', 'https://es.wikipedia.org/wiki/Molina_de_Segura')}
+
+MANUAL['talavera-de-la-reina-municipales-23m'].update({'2023 con 13 votos: los 9': {'13': ('c', "{V}['m23_PP_esc'] + {V}['m23_VOX_esc']")}})
+MANUAL['gandia-municipales-23m'].update({'Més Gandia: 14 de los 25': {'14': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_ACORD PER GUANYAR_esc']")}})
+MANUAL['ceuta-municipales-23m'] = {'es el del PP en 2011: el 65,2': {'65,2': ('c', "{V}['hist']['2011']['l1_pct']")}}
+MANUAL['pontevedra-municipales-23m'] = {'2023 con 14 votos: los 9': {'14': ('c', "{V}['m23_BNG_esc'] + {V}['m23_PSDEG-PSOE_esc']")}}
+MANUAL['manresa-municipales-23m'].update({'2023 con 13 votos, la mayoría': {'13': ('c', "{V}['m23_ERC-AM_esc'] + {V}['m23_PSC-CP_esc'] + {V}['m23_ARA PL_esc']")}})
+MANUAL['estepona-municipales-23m'] = {'en el de más renta, el 49,7': {'49,7': ('c', "{V}['part_q5']")}}
+MANUAL['molina-de-segura-municipales-23m'].update({'2023 con 14 votos: los 9': {'14': ('c', "{V}['m23_PP_esc'] + {V}['m23_VOX_esc']")}})
+MANUAL['coslada-municipales-23m'] = {'2023 con 13 votos: los 7': {'13': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_MM-VQ COSLADA_esc'] + {V}['m23_PODEMOS-IU-AV_esc']")},
+                                     'los 2 de Podemos-IU': {'2': ('c', "{V}['m23_PODEMOS-IU-AV_esc']")},
+                                     'Podemos-IU (7,3 %, 2)': {'2': ('c', "{V}['m23_PODEMOS-IU-AV_esc']")},
+                                     'Podemos-IU: 13 concejales': {'13': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_MM-VQ COSLADA_esc'] + {V}['m23_PODEMOS-IU-AV_esc']")}}
+
+
+# Tanda 11
+MANUAL['santa-lucia-de-tirajana-municipales-23m'] = {
+    'Gran Canaria: 15 de los 25': {'15': ('c', "{V}['m23_NC-FAC_esc'] + {V}['m23_PSOE_esc'] + {V}['m23_UXGC_esc']")},
+    'con otros cinco concejales': ('e', 'https://rtvc.es/alcalde-santa-lucia-tirajana-abandona-nueva-canarias/'),
+    'competencias a tres concejales': ('e', 'https://rtvc.es/alcalde-santa-lucia-tirajana-revoca-tres-concejales-nc-29-enero-2026/'),
+    'Seis alcaldes desde': ('e', 'https://es.wikipedia.org/wiki/Santa_Luc%C3%ADa_de_Tirajana'),
+    'CDS, en 2 (1986': {'2': ('c', "{V}['gen_cuenta']['CDS']")}}
+MANUAL['palencia-municipales-23m'] = {'cuatro años de Ciudadanos': ('e', 'https://es.wikipedia.org/wiki/Palencia')}
+MANUAL['alcala-de-guadaira-municipales-23m'] = {
+    '2023 con 13 votos: los 11': {'13': ('c', "{V}['m23_PSOE-A_esc'] + {V}['m23_UA_esc']")},
+    'los 2 de Andalucía por Sí': {'2': ('c', "{V}['m23_UA_esc']")},
+    'ha ganado las doce municipales': {'doce': ('c', "{V}['mun_cuenta']['PSOE']")},
+    'Cinco alcaldes, todos': ('e', 'https://es.wikipedia.org/wiki/Alcal%C3%A1_de_Guada%C3%ADra')}
+MANUAL['ciudad-real-municipales-23m'] = {
+    'pacto con Vox: 15 de los 25': {'15': ('c', "{V}['m23_PP_esc'] + {V}['m23_VOX_esc']")},
+    'cesó a los cuatro concejales': {'cuatro': ('c', "{V}['m23_VOX_esc']")},
+    'salvo ocho años de PSOE': ('e', 'https://es.wikipedia.org/wiki/Ciudad_Real'),
+    'la UCD, en 2 (1977': {'2': ('c', "{V}['gen_cuenta']['UCD']")}}
+MANUAL['aviles-municipales-23m'] = {
+    'suman 13 de los 25': {'13': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_PODEMOS - IU - CXASTURIES_esc']")},
+    'salvo cuatro años del PP': ('e', 'https://es.wikipedia.org/wiki/Avil%C3%A9s')}
+MANUAL['getxo-municipales-23m'] = {
+    'en minoría: 12 de los 25': {'12': ('c', "{V}['m23_EAJ-PNV_esc'] + {V}['m23_PSE-EE (PSOE)_esc']")},
+    'ha ganado las doce municipales': {'doce': ('c', "{V}['mun_cuenta']['PNV']")},
+    'Ocho alcaldes, todos': ('e', 'https://es.wikipedia.org/wiki/Guecho')}
+MANUAL['sagunto-municipales-23m'] = {'cuatro años de Compromís': ('e', 'https://es.wikipedia.org/wiki/Sagunto')}
+MANUAL['majadahonda-municipales-23m'] = {'con tres alcaldes, y el CDS': ('e', 'https://es.wikipedia.org/wiki/Majadahonda')}
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)

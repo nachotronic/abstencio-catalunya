@@ -1,0 +1,364 @@
+{
+  "pieza": "santa-lucia-de-tirajana-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Nueva Canarias ganó en 38 de las 39 secciones",
+      "cifra": "38",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"NC-FAC\"])"
+    },
+    {
+      "texto": "Canarias ganó en 38 de las 39 secciones de Santa Lucía;",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PSOE ganó en 35",
+      "cifra": "35",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Canarias sacó en mayo de 2023 el 30,0 % y 9 de 25 concejales;",
+      "cifra": "30,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 30,0 % y 9 de 25 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 30,0 % y 9 de 25 concejales; el PSOE",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE y La Fortaleza, 5 cada uno. En el 29N,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 30,5 %.",
+      "cifra": "30,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Canarias de Francisco García: 8.207 votos, el 30,0 % de",
+      "cifra": "8.207",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Francisco García: 8.207 votos, el 30,0 % de los válidos, y",
+      "cifra": "30,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "30,0 % de los válidos, y 9 de los 25 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (17,6 %, 5), La Fortaleza",
+      "cifra": "17,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (17,6 %, 5), La Fortaleza (16,2",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "(17,6 %, 5), La Fortaleza (16,2 %, 5), Vox (11,3 %,",
+      "cifra": "16,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_LA FORTALEZA_pct\"])"
+    },
+    {
+      "texto": "5), La Fortaleza (16,2 %, 5), Vox (11,3 %, 3), el",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "Fortaleza (16,2 %, 5), Vox (11,3 %, 3), el PP (9,2 %,",
+      "cifra": "11,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(16,2 %, 5), Vox (11,3 %, 3), el PP (9,2 %, 2) y",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "5), Vox (11,3 %, 3), el PP (9,2 %, 2) y Unidos por Gran",
+      "cifra": "9,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_AV-SLT-PP_pct\"])"
+    },
+    {
+      "texto": "(11,3 %, 3), el PP (9,2 %, 2) y Unidos por Gran Canaria",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_AV-SLT-PP_esc\"])"
+    },
+    {
+      "texto": "Unidos por Gran Canaria (5,6 %, 1). La mayoría absoluta",
+      "cifra": "5,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_UXGC_pct\"])"
+    },
+    {
+      "texto": "por Gran Canaria (5,6 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_UXGC_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Unidos por Gran Canaria: 15 de los 25 concejales.",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables']['m23_NC-FAC_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables']['m23_PSOE_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables']['m23_UXGC_esc']"
+    },
+    {
+      "texto": "por Gran Canaria: 15 de los 25 concejales. En abril",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Asamblea Canaria en 1983: el 75,8 %.",
+      "cifra": "75,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 38 de las 39 secciones",
+      "cifra": "38",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"NC-FAC\"])"
+    },
+    {
+      "texto": "lista más votada en 38 de las 39 secciones censales;",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "censales; La Fortaleza, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"LA FORTALEZA\"])"
+    },
+    {
+      "texto": "votado en Santa Lucía, con el 30,5 %, por delante del PP",
+      "cifra": "30,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "30,5 %, por delante del PP (23,5 %), Vox (23,3 %) y Frente",
+      "cifra": "23,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (23,5 %), Vox (23,3 %) y Frente Amplio (8,3",
+      "cifra": "23,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(23,3 %) y Frente Amplio (8,3 %). El PSOE ganó en",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(8,3 %). El PSOE ganó en 35 de las 42 secciones;",
+      "cifra": "35",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 35 de las 42 secciones; el PP, en",
+      "cifra": "42",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 42 secciones; el PP, en 6, y Vox, en 1. Generales",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones; el PP, en 6, y Vox, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Santa Lucía en 5; el PSOE, en 4; Coalición",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Santa Lucía en 5; el PSOE, en 4; Coalición Canaria,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "4; Coalición Canaria, en 3 (1993, 1996 y 2000);",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"gen_cuenta\"][\"CC\"])"
+    },
+    {
+      "texto": "1996 y 2000); la UCD, en 2 (1977 y 1979); CDS,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"gen_cuenta\"][\"CDS\"])"
+    },
+    {
+      "texto": "2 (1977 y 1979); CDS, en 2 (1986 y 1989), y Podemos",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables']['gen_cuenta']['CDS']"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 49,9 % del censo, 10,1 puntos",
+      "cifra": "49,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 49,9 % del censo, 10,1 puntos menos que en",
+      "cifra": "10,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 52,3 % del censo; en el de",
+      "cifra": "52,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 62,6 %. Son datos de barrios,",
+      "cifra": "62,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Santa Lucía tenía 40.127 habitantes en 1996 y",
+      "cifra": "40.127",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "40.127 habitantes en 1996 y 79.777 en el padrón oficial",
+      "cifra": "79.777",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 98,8 % más. Es la 101.ª ciudad",
+      "cifra": "98,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 19.334 euros, está por debajo",
+      "cifra": "19.334",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 29,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 29,0 % de sus vecinos nació",
+      "cifra": "29,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 21,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 21,6 % de los mayores de",
+      "cifra": "21,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 79.777 habitantes en el padrón",
+      "cifra": "79.777",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Santa Lucía elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Santa Lucía de Tirajana, de 40.127 a 79.777 habitantesPoblación",
+      "cifra": "40.127",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de Tirajana, de 40.127 a 79.777 habitantesPoblación",
+      "cifra": "79.777",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-lucia-de-tirajana-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Nueva Canarias, con otros cinco concejales, y siguió",
+      "fuente": "https://rtvc.es/alcalde-santa-lucia-tirajana-abandona-nueva-canarias/"
+    },
+    {
+      "texto": "retiró las competencias a tres concejales de Nueva",
+      "fuente": "https://rtvc.es/alcalde-santa-lucia-tirajana-revoca-tres-concejales-nc-29-enero-2026/"
+    },
+    {
+      "texto": "Seis alcaldes desde 1979",
+      "fuente": "https://es.wikipedia.org/wiki/Santa_Luc%C3%ADa_de_Tirajana"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "21,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

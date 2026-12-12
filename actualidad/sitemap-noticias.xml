@@ -1,14 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://mapaelectoral.es/actualidad/sajonia-anhalt-afd-mapa-municipios/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>La AfD ganó en los 218 municipios de Sajonia-Anhalt</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mapaelectoral.es/actualidad/gambia-barrow-darboe-mapa-circunscripciones/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -121,6 +113,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/alcala-de-guadaira-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 45 de las 49 secciones de Alcalá de Guadaíra, que gobierna desde 1979</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/alcala-de-henares-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -169,6 +169,22 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/arona-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 29 de las 34 secciones de Arona y gobierna el PP</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/aviles-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 39 de las 65 secciones de Avilés y el PP, en 26</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/badajoz-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -198,6 +214,22 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Trias ganó Barcelona por 17.556 votos y gobierna Collboni</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/benalmadena-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 28 de las 37 secciones de Benalmádena y recuperó la alcaldía</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/benidorm-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en las 46 secciones de Benidorm, con el 57,0 %</news:title>
     </news:news>
   </url>
   <url>
@@ -249,11 +281,27 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/ceuta-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 40 de las 56 secciones de Ceuta, que preside Vivas desde 2001</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/chiclana-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Román ganó en 45 de las 56 secciones de Chiclana; en el 29N, el PP ganó en 43</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/ciudad-real-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 36 de las 55 secciones de Ciudad Real; en el 29N, en 53</news:title>
     </news:news>
   </url>
   <url>
@@ -270,6 +318,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PSC ganó en las 66 secciones de Cornellà, en las municipales y en el 29N</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/coslada-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 49 de las 50 secciones de Coslada, pero el alcalde es del PSOE</news:title>
     </news:news>
   </url>
   <url>
@@ -297,11 +353,35 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/el-puerto-de-santa-maria-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en las 65 secciones de El Puerto; en el 29N, el PSOE ganó en 17</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/elche-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PSOE ganó Elche por 1.479 votos y gobierna el PP con Vox</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/estepona-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en las 36 secciones de Estepona, con el 60,8 %</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/fuengirola-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en las 39 secciones de Fuengirola, con el 55,7 %</news:title>
     </news:news>
   </url>
   <url>
@@ -313,11 +393,27 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/gandia-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 33 de las 46 secciones de Gandia; en el 29N, el PP ganó en 32</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/getafe-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Sara Hernández ganó en 83 de las 122 secciones de Getafe; en el 29N, el PP ganó en 66</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/getxo-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PNV ganó en 43 de las 66 secciones de Getxo; en el 29N, el PP ganó en 26</news:title>
     </news:news>
   </url>
   <url>
@@ -465,11 +561,27 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/majadahonda-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en las 46 secciones de Majadahonda, que gobierna desde 1989</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/malaga-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>De la Torre ganó en 353 de las 435 secciones de Málaga</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/manresa-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>ERC ganó en 32 de las 52 secciones de Manresa; en el 29N, el PSC ganó en 46</news:title>
     </news:news>
   </url>
   <url>
@@ -489,11 +601,27 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/melilla-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 34 de las 44 secciones de Melilla; en el 29N, el PSOE ganó en 24</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/mijas-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PSOE ganó Mijas por 512 votos y gobierna el PP tras una moción</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/molina-de-segura-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 41 de las 56 secciones de Molina de Segura y gobierna el PP con Vox</news:title>
     </news:news>
   </url>
   <url>
@@ -513,6 +641,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/orihuela-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 37 de las 42 secciones de Orihuela y gobierna con Vox</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/ourense-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -526,6 +662,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Canteli ganó en 156 de las 174 secciones de Oviedo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/palencia-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 37 de las 61 secciones de Palencia; en el 29N, el PP ganó en 34</news:title>
     </news:news>
   </url>
   <url>
@@ -553,6 +697,30 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/paterna-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 37 de las 47 secciones de Paterna; en el 29N, el PP ganó en 27</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/pontevedra-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 45 de las 62 secciones de Pontevedra, pero Lores es alcalde desde 1999</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/pozuelo-de-alarcon-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 55 de las 56 secciones de Pozuelo, que gobierna desde 1983</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/reus-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -577,11 +745,27 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/rubi-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSC ganó en 37 de las 42 secciones de Rubí, que gobierna desde 2003</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/sabadell-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Farrés ganó en 152 de las 158 secciones de Sabadell</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/sagunto-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 40 de las 41 secciones de Sagunto, con el 43,5 %</news:title>
     </news:news>
   </url>
   <url>
@@ -609,6 +793,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/sant-boi-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSC ganó en las 50 secciones de Sant Boi, que gobierna desde 1979</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/sant-cugat-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -630,6 +822,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PSOE ganó Santa Cruz de Tenerife por 1.110 votos y gobierna Bermúdez</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/santa-lucia-de-tirajana-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>Nueva Canarias ganó en 38 de las 39 secciones de Santa Lucía; en el 29N, el PSOE ganó en 35</news:title>
     </news:news>
   </url>
   <url>
@@ -657,6 +857,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/talavera-de-la-reina-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 47 de las 62 secciones de Talavera y gobierna el PP con Vox</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/tarragona-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -678,6 +886,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Ballart ganó en 113 de las 141 secciones de Terrassa; el PSC del 29N, en 114</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/toledo-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 35 de las 61 secciones de Toledo y gobierna el PP con Vox</news:title>
     </news:news>
   </url>
   <url>
@@ -705,6 +921,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/valdemoro-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 39 de las 42 secciones de Valdemoro y recuperó la alcaldía</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/valencia-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -718,6 +942,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PSOE ganó Valladolid por 759 votos y gobierna el PP</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/velez-malaga-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 27 de las 50 secciones de Vélez-Málaga y el partido de Torre del Mar, en 14</news:title>
     </news:news>
   </url>
   <url>

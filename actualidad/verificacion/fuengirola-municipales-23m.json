@@ -1,0 +1,281 @@
+{
+  "pieza": "fuengirola-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 39 secciones de Fuengirola,",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones de Fuengirola, con el 55,7 %",
+      "cifra": "55,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "Mula sacó en mayo de 2023 15 de 25 concejales, la",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "sacó en mayo de 2023 15 de 25 concejales, la mayoría",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 40,6 %.",
+      "cifra": "40,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "fue la del PP de Ana Mula: 13.332 votos, el 55,7 % de",
+      "cifra": "13.332",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Ana Mula: 13.332 votos, el 55,7 % de los válidos, y",
+      "cifra": "55,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "55,7 % de los válidos, y 15 de los 25 concejales.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 15 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (20,5 %, 5), Vox (11,1 %,",
+      "cifra": "20,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (20,5 %, 5), Vox (11,1 %, 3) y",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "el PSOE (20,5 %, 5), Vox (11,1 %, 3) y IU-Con Andalucía",
+      "cifra": "11,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(20,5 %, 5), Vox (11,1 %, 3) y IU-Con Andalucía",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "%, 3) y IU-Con Andalucía (7,7 %, 2). La mayoría absoluta",
+      "cifra": "7,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "IU-Con Andalucía (7,7 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta de su partido: 15 de los 25 concejales",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de su partido: 15 de los 25 concejales (Wikipedia).",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2011: el 64,5 %.",
+      "cifra": "64,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 39 secciones censales.",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Fuengirola, con el 40,6 %, por delante de Vox",
+      "cifra": "40,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "40,6 %, por delante de Vox (22,1 %), el PSOE (21,8 %)",
+      "cifra": "22,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (22,1 %), el PSOE (21,8 %) y Adelante Andalucía",
+      "cifra": "21,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (8,8 %). El PP ganó en 39",
+      "cifra": "8,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (8,8 %). El PP ganó en 39 de las 40 secciones;",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 39 de las 40 secciones; el PSOE,",
+      "cifra": "40",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "40 secciones; el PSOE, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Fuengirola en 9; el PSOE, en 7, y la",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Fuengirola en 9; el PSOE, en 7, y la UCD, en 1 (1977).",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 7, y la UCD, en 1 (1977).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 50,1 % del censo, 16,9 puntos",
+      "cifra": "50,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 50,1 % del censo, 16,9 puntos menos que en",
+      "cifra": "16,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 50,8 % del censo; en el de",
+      "cifra": "50,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 50,8 %. Son datos de barrios,",
+      "cifra": "50,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "Fuengirola tenía 41.713 habitantes en 1996 y",
+      "cifra": "41.713",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "41.713 habitantes en 1996 y 86.227 en el padrón oficial",
+      "cifra": "86.227",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 106,7 % más. Es la 89.ª ciudad",
+      "cifra": "106,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 19.197 euros, está por debajo",
+      "cifra": "19.197",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 44,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 44,4 % de sus vecinos nació",
+      "cifra": "44,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 23,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 23,9 % de los mayores de",
+      "cifra": "23,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 86.227 habitantes en el padrón",
+      "cifra": "86.227",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Fuengirola elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Fuengirola, de 41.713 a 86.227 habitantesPoblación",
+      "cifra": "41.713",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Fuengirola, de 41.713 a 86.227 habitantesPoblación",
+      "cifra": "86.227",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "23,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
