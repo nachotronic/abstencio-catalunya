@@ -359,5 +359,7 @@
   "espana_mayores65_pct": 20.707317152551976,
   "edad_dif": -1.0086991092154562,
   "crec96_abs": 17637
- }
+ },
+ "actualizado": "2026-12-12 12:45",
+ "correcciones": "12-12-2026: las municipales de 1987 a 2015 que no ganaron el PSC ni ERC las ganó CiU; la versión anterior decía «CiU y Junts», y el gráfico rotulaba esos años como Junts. Las cifras no cambian."
 }
