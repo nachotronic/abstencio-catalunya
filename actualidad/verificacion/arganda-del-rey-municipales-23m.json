@@ -1,0 +1,291 @@
+{
+  "pieza": "arganda-del-rey-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "PP y PSOE empataron a 11 concejales en Arganda;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "en Arganda; el PP ganó en 14 de las 27 secciones",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Arganda; el PP ganó en 14 de las 27 secciones",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 39,9 %, 262 votos más que",
+      "cifra": "39,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "en mayo de 2023 el 39,9 %, 262 votos más que el PSOE,",
+      "cifra": "262",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "más que el PSOE, y los dos 11 concejales. En el 29N,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PP ganó en 25 secciones, con el 38,0",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "ganó en 25 secciones, con el 38,0 %.",
+      "cifra": "38,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PP de Alberto Escribano: 10.238 votos, el 39,9 % de",
+      "cifra": "10.238",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Escribano: 10.238 votos, el 39,9 % de los válidos, y",
+      "cifra": "39,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "39,9 % de los válidos, y 11 de los 25 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (38,9 %, 11) y Vox (10,1 %,",
+      "cifra": "38,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (38,9 %, 11) y Vox (10,1 %, 3).",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "PSOE (38,9 %, 11) y Vox (10,1 %, 3). La mayoría absoluta",
+      "cifra": "10,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(38,9 %, 11) y Vox (10,1 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "PP y PSOE empataron a 11 concejales; el PP sacó",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "11 concejales; el PP sacó 262 votos más. Alberto Escribano",
+      "cifra": "262",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "es el del PP en 2007: el 55,5 %.",
+      "cifra": "55,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 14 de las 27 secciones",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 14 de las 27 secciones censales;",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 13. Toca una sección para",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Arganda, con el 38,0 %, por delante del PSOE",
+      "cifra": "38,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (24,4 %), Vox (21,9 %) y Frente",
+      "cifra": "24,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (24,4 %), Vox (21,9 %) y Frente Amplio (9,6",
+      "cifra": "21,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(21,9 %) y Frente Amplio (9,6 %). El PP ganó en 25",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (9,6 %). El PP ganó en 25 de las 27 secciones;",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 25 de las 27 secciones; el PSOE,",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "27 secciones; el PSOE, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Arganda en 9; el PSOE, en 8.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Arganda en 9; el PSOE, en 8.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 60,7 % del censo, 12,7 puntos",
+      "cifra": "60,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 60,7 % del censo, 12,7 puntos menos que en",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 52,7 % del censo; en el de",
+      "cifra": "52,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 70,2 %. Son datos de barrios,",
+      "cifra": "70,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Arganda tenía 29.224 habitantes en 1996 y",
+      "cifra": "29.224",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "29.224 habitantes en 1996 y 61.221 en el padrón oficial",
+      "cifra": "61.221",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 109,5 % más. Es la 127.ª ciudad",
+      "cifra": "109,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.707 euros, está por debajo",
+      "cifra": "22.707",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 26,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 26,0 % de sus vecinos nació",
+      "cifra": "26,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 29,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 29,8 % de los mayores de",
+      "cifra": "29,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 61.221 habitantes en el padrón",
+      "cifra": "61.221",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Arganda elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Arganda del Rey, de 29.224 a 61.221 habitantesPoblación",
+      "cifra": "29.224",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Arganda del Rey, de 29.224 a 61.221 habitantesPoblación",
+      "cifra": "61.221",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "29,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

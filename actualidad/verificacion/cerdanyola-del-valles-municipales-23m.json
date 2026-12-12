@@ -1,0 +1,341 @@
+{
+  "pieza": "cerdanyola-del-valles-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSC ganó en 32 de las 34 secciones",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 32 de las 34 secciones de Cerdanyola",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Cordón sacó en mayo de 2023 el 46,6 % y 14 de 25 concejales;",
+      "cifra": "46,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 46,6 % y 14 de 25 concejales; ERC,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 46,6 % y 14 de 25 concejales; ERC, 4.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "14 de 25 concejales; ERC, 4. En el 29N, el PSC fue",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 31,0 %.",
+      "cifra": "31,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PSC de Carlos Cordón: 11.351 votos, el 46,6 % de",
+      "cifra": "11.351",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Cordón: 11.351 votos, el 46,6 % de los válidos, y",
+      "cifra": "46,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "46,6 % de los válidos, y 14 de los 25 concejales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 14 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (13,4 %, 4), el PP (7,7 %,",
+      "cifra": "13,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (13,4 %, 4), el PP (7,7 %, 2),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "pleno ERC (13,4 %, 4), el PP (7,7 %, 2), Guanyem Cerdanyola",
+      "cifra": "7,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(13,4 %, 4), el PP (7,7 %, 2), Guanyem Cerdanyola",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "%, 2), Guanyem Cerdanyola (6,4 %, 2), En Comú Podem",
+      "cifra": "6,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_GUANYEMC - AMUNT_pct\"])"
+    },
+    {
+      "texto": "Guanyem Cerdanyola (6,4 %, 2), En Comú Podem Cerdanyola",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "En Comú Podem Cerdanyola (6,2 %, 1), Junts (6,1 %,",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_ECPC - C_pct\"])"
+    },
+    {
+      "texto": "Podem Cerdanyola (6,2 %, 1), Junts (6,1 %, 1) y",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_ECPC - C_esc\"])"
+    },
+    {
+      "texto": "Cerdanyola (6,2 %, 1), Junts (6,1 %, 1) y Vox (5,8 %,",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(6,2 %, 1), Junts (6,1 %, 1) y Vox (5,8 %, 1). La",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_ECPC - C_esc\"])"
+    },
+    {
+      "texto": "1), Junts (6,1 %, 1) y Vox (5,8 %, 1). La mayoría absoluta",
+      "cifra": "5,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(6,1 %, 1) y Vox (5,8 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_ECPC - C_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "2023 la mayoría absoluta: 14 de los 25 concejales,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 14 de los 25 concejales, 5 más que",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "14 de los 25 concejales, 5 más que en 2019 (Wikipedia).",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables']['m23_g1_esc'] - json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables']['hist']['2019']['l1_esc']"
+    },
+    {
+      "texto": "El PSC ha ganado las doce municipales y ha tenido",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 62,3 %.",
+      "cifra": "62,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 32 de las 34 secciones",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 32 de las 34 secciones censales;",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "censales; Bellaterra Endavant, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BE!\"])"
+    },
+    {
+      "texto": "votado en Cerdanyola, con el 31,0 %, por delante de ERC",
+      "cifra": "31,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "31,0 %, por delante de ERC (19,9 %), el PP (17,6 %) y",
+      "cifra": "19,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (19,9 %), el PP (17,6 %) y Frente Amplio (10,8",
+      "cifra": "17,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "(17,6 %) y Frente Amplio (10,8 %). El PSC ganó en 31",
+      "cifra": "10,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(10,8 %). El PSC ganó en 31 de las 34 secciones;",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 31 de las 34 secciones; el PP, en",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 34 secciones; el PP, en 1, y en 2 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones; el PP, en 1, y en 2 hubo empate. Generales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Cerdanyola en 15; En Comú Podem, en 2",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 15; En Comú Podem, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 56,0 % del censo, 14,4 puntos",
+      "cifra": "56,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 56,0 % del censo, 14,4 puntos menos que en",
+      "cifra": "14,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 54,3 % del censo; en el de",
+      "cifra": "54,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 61,1 %. Son datos de barrios,",
+      "cifra": "61,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Cerdanyola tenía 50.503 habitantes en 1996 y",
+      "cifra": "50.503",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "50.503 habitantes en 1996 y 58.959 en el padrón oficial",
+      "cifra": "58.959",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 16,7 % más. Es la 135.ª ciudad",
+      "cifra": "16,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 28.507 euros, está por encima",
+      "cifra": "28.507",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 17,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,0 % de sus vecinos nació",
+      "cifra": "17,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 40,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 40,9 % de los mayores de",
+      "cifra": "40,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 58.959 habitantes en el padrón",
+      "cifra": "58.959",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Cerdanyola elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Cerdanyola del Vallès, de 50.503 a 58.959 habitantesPoblación",
+      "cifra": "50.503",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Cerdanyola del Vallès, de 50.503 a 58.959 habitantesPoblación",
+      "cifra": "58.959",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cerdanyola-del-valles-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "40,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

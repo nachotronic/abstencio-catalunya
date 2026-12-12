@@ -274,8 +274,9 @@ def ciudad(cod):
     for l in H23['listas']:
         C[f"m23_{l['siglas']}_pct"], C[f"m23_{l['siglas']}_votos"], C[f"m23_{l['siglas']}_esc"] = l['pct'], l['votos'], l['esc'] or 0
     C['dif_1_4'] = H23['listas'][0]['pct'] - H23['listas'][3]['pct']
-    C['rank_dif_1_4'] = sorted(RANK30, key=lambda c: RANK30[c][0]).index(cod) + 1        # 1: la más igualada de las 30
-    C['rank_g1_pct'] = sorted(RANK30, key=lambda c: -RANK30[c][1]).index(cod) + 1        # 1: la lista ganadora con más % de las 30
+    if cod in RANK30:   # solo las 30 más pobladas: los textos que dicen «de las 30 ciudades» comparan con estas
+        C['rank_dif_1_4'] = sorted(RANK30, key=lambda c: RANK30[c][0]).index(cod) + 1        # 1: la más igualada de las 30
+        C['rank_g1_pct'] = sorted(RANK30, key=lambda c: -RANK30[c][1]).index(cod) + 1        # 1: la lista ganadora con más % de las 30
     C['n_esc27'] = concejales(PAD[2026])
     C['may27'] = C['n_esc27'] // 2 + 1
     ganadores = [(h['anio'], h['listas'][0]) for h in HIST]
@@ -536,7 +537,7 @@ def ciudad(cod):
         if (et, col) not in ley_hist:
             ley_hist.append((et, col))
     from comun import barras
-    g_hist = figura(f'Quién ganó las municipales en {nombre} desde 1979', 'Lista más votada en cada elección y su porcentaje de votos válidos',
+    g_hist = figura(f'Quién ganó las municipales en {nombre} desde {HIST[0]["anio"]}', 'Lista más votada en cada elección y su porcentaje de votos válidos',
                     barras(filas_hist, 100, f'Lista más votada en las municipales de {nombre}', ml=44, W=480),
                     FUENTE_M + (' En 1979 Interior no da los votos en blanco: el porcentaje es sobre los votos a candidaturas.' if '1979' in MUN else '')
                     + (TX.get('nota_hist', '')),
@@ -560,7 +561,7 @@ def ciudad(cod):
         filas_g.append((GEN_ET[e], pg, col, f'{GEN_NOM.get(gana, gana)} · {p1(pg)} %'))
         if (GEN_NOM.get(gana, gana), col) not in ley_g:
             ley_g.append((GEN_NOM.get(gana, gana), col))
-    g_gen = figura(f'Y en las generales: quién ganó en {nombre} desde 1977', 'Partido más votado en la ciudad en cada elección general y su porcentaje de votos válidos',
+    g_gen = figura(f'Y en las generales: quién ganó en {nombre} desde {GEN_ET[GH[0][0]]}', 'Partido más votado en la ciudad en cada elección general y su porcentaje de votos válidos',
                    barras(filas_g, 100, f'Partido más votado en las generales en {nombre}', ml=64, W=480, alto=24),
                    'Fuente: Ministerio del Interior, sin voto exterior; 29N, escrutinio provisional. Cálculo propio. Cada partido con su familia (AP y CD con el PP; IU, Podemos y Sumar juntos).',
                    leyenda=ley_g,
@@ -608,7 +609,7 @@ def ciudad(cod):
                  f'<span class="s">{esc(s_alc)}</span></figcaption><div class="tbl"><table><thead><tr><th>{esc(c_alc)}</th><th>Partido</th><th>Desde</th><th>Hasta</th></tr></thead><tbody>'
                  + ''.join(f'<tr><td><i class="sw" style="background:{COLF.get(f, COLF["LOCAL"])};display:inline-block;width:.7em;height:.7em;margin-right:.35em"></i>{esc(a)}</td>'
                            f'<td>{esc(pt)}</td><td>{esc(d)}</td><td>{esc(h)}</td></tr>' for a, pt, f, d, h in ALC)
-                 + f'</tbody></table></div><div class="src">{TX["fuente_alcaldes"]}</div></figure>\n')
+                 + f'</tbody></table></div><div class="src">{TX["fuente_alcaldes"]}</div></figure>\n') if ALC else ''   # sin lista de alcaldes con fuente: sin tabla
 
     G = dict(hist=g_hist, esc=g_esc, gen=g_gen, part=g_part, renta=g_renta, pad=g_pad, perfil=perfil, alcaldes=tabla_alc,
              mapa_m23=mapa_m23, mapa_g26=mapa_g26, mapa_renta=mapa_renta)
@@ -664,7 +665,7 @@ def ciudad(cod):
 
 def _rank30():
     out = {}
-    for c, *_ in CIUDADES:
+    for c, *_ in CIUDADES[:30]:
         m = json.loads((DATOS / f'{c}.json').read_text())['municipales']['2023']
         val = sum(l[2] for l in m['listas']) + m['blancos']
         p = [100 * l[2] / val for l in m['listas']]
