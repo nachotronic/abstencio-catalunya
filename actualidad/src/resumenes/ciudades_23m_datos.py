@@ -33,7 +33,7 @@ X = '/mnt/project-files/generales/datos/extra/'
 OUT = pathlib.Path('/mnt/project-files/ciudades-23m/datos')   # fuera del repositorio: son datos de trabajo (11 MB)
 PADRON = sys.argv[1] if len(sys.argv) > 1 else '/mnt/project-files/ciudades-23m/padron_series.json'
 
-# Las 30 más pobladas según las cifras oficiales a 1-1-2026 (Real Decreto 1089/2026): código, nombre corto, slug
+# Las 80 más pobladas según las cifras oficiales a 1-1-2026 (Real Decreto 1089/2026): código, nombre corto, slug
 CIUDADES = [
     ('28079', 'Madrid', 'madrid'), ('08019', 'Barcelona', 'barcelona'), ('46250', 'València', 'valencia'),
     ('50297', 'Zaragoza', 'zaragoza'), ('41091', 'Sevilla', 'sevilla'), ('29067', 'Málaga', 'malaga'),
@@ -53,6 +53,18 @@ CIUDADES = [
     ('26089', 'Logroño', 'logrono'), ('06015', 'Badajoz', 'badajoz'), ('25120', 'Lleida', 'lleida'),
     ('37274', 'Salamanca', 'salamanca'), ('28148', 'Torrejón de Ardoz', 'torrejon-de-ardoz'), ('43148', 'Tarragona', 'tarragona'),
     ('41038', 'Dos Hermanas', 'dos-hermanas'), ('21041', 'Huelva', 'huelva'),
+    # de la 51 a la 80 (Nacho, 11-12: «Otras 30»)
+    ('28106', 'Parla', 'parla'), ('08121', 'Mataró', 'mataro'), ('11004', 'Algeciras', 'algeciras'),
+    ('24089', 'León', 'leon'), ('28006', 'Alcobendas', 'alcobendas'), ('08245', 'Santa Coloma de Gramenet', 'santa-coloma-de-gramenet'),
+    ('04079', 'Roquetas de Mar', 'roquetas-de-mar'), ('43123', 'Reus', 'reus'), ('23050', 'Jaén', 'jaen'),
+    ('11012', 'Cádiz', 'cadiz'), ('17079', 'Girona', 'girona'), ('32054', 'Ourense', 'ourense'),
+    ('28123', 'Rivas-Vaciamadrid', 'rivas-vaciamadrid'), ('35026', 'Telde', 'telde'), ('03133', 'Torrevieja', 'torrevieja'),
+    ('48013', 'Barakaldo', 'barakaldo'), ('15078', 'Santiago de Compostela', 'santiago-de-compostela'), ('27028', 'Lugo', 'lugo'),
+    ('28134', 'San Sebastián de los Reyes', 'san-sebastian-de-los-reyes'), ('30024', 'Lorca', 'lorca'),
+    ('28127', 'Las Rozas', 'las-rozas'), ('08205', 'Sant Cugat del Vallès', 'sant-cugat'), ('10037', 'Cáceres', 'caceres'),
+    ('29070', 'Mijas', 'mijas'), ('19130', 'Guadalajara', 'guadalajara'), ('08073', 'Cornellà de Llobregat', 'cornella'),
+    ('04902', 'El Ejido', 'el-ejido'), ('46244', 'Torrent', 'torrent'), ('11031', 'San Fernando', 'san-fernando'),
+    ('11015', 'Chiclana de la Frontera', 'chiclana'),
 ]
 CODS = [c for c, *_ in CIUDADES]
 
@@ -134,8 +146,8 @@ def mun_nuevas():
             t = T.loc[c]
             listas = [[str(s), str(nm), int(v), familia(s, nm)] for s, nm, v in zip(g.abbrev_candidacies, g.name_candidacies, g.ballots) if v > 0]
             # En 2015 los ficheros de Interior no cuadran del todo: la suma de las listas difiere del total de votos a candidaturas
-            # de las mesas en hasta 179 votos (Sevilla). Mandan los votos de cada lista.
-            assert abs(sum(f[2] for f in listas) - t.party_ballots) <= (200 if y == 2015 else 0), (c, y)
+            # de las mesas en hasta 179 votos (Sevilla); en 2011, en hasta 4 (Guadalajara y Santiago). Mandan los votos de cada lista.
+            assert abs(sum(f[2] for f in listas) - t.party_ballots) <= {2015: 200, 2011: 10}.get(y, 0), (c, y)
             out.setdefault(c, {})[str(y)] = dict(censo=int(t.census_INE), votantes=int(t.blank_ballots + t.invalid_ballots + sum(f[2] for f in listas)),
                                                 blancos=int(t.blank_ballots), nulos=int(t.invalid_ballots), listas=sorted(listas, key=lambda f: -f[2]))
         if y in (2019, 2023):   # por sección: censo, votantes, blancos y votos de cada lista

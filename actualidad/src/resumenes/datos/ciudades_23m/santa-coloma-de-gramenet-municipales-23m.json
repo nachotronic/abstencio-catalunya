@@ -1,0 +1,465 @@
+{
+ "slug": "santa-coloma-de-gramenet-municipales-23m",
+ "cod": "08245",
+ "nombre": "Santa Coloma de Gramenet",
+ "titulo": "El PSC ganó en las 88 secciones de Santa Coloma de Gramenet, en las municipales y en el 29N",
+ "entradilla": "El PSC sacó en mayo de 2023 el 51,2 % y 17 de 27 concejales, la mayoría absoluta. En el 29N fue también el más votado, con el 40,3 %, y ganó otra vez en todas las secciones.",
+ "tuit": "Santa Coloma de Gramenet: el PSC gana en las 88 secciones en mayo de 2023, y otra vez en todas en el 29N.\n\nEl mapa de las dos elecciones, sección a sección:",
+ "lugar": "Santa Coloma de Gramenet",
+ "antetitulo": "Santa Coloma, ante el 23-M",
+ "fuentes": [
+  [
+   "https://es.wikipedia.org/wiki/Santa_Coloma_de_Gramenet",
+   "Wikipedia, Santa Coloma de Gramenet (alcaldes desde 1979)"
+  ],
+  [
+   "https://naciodigital.cat/politica/gonzalez-obre-una-nova-etapa-substitueix-parlon-com-alcaldessa-santa-coloma-gramenet.html",
+   "Nació Digital, Mireia González releva a Parlon (2024)"
+  ]
+ ],
+ "variables": {
+  "pob26": 123662,
+  "pob22": 117981,
+  "pob96": 123175,
+  "crec96": 0.39537243758880347,
+  "crec22": 5681,
+  "puesto": 56,
+  "m23_part": 51.393196890452025,
+  "m23_censo": 77053,
+  "m23_votantes": 39600,
+  "m23_esc": 27,
+  "m23_may": 14,
+  "m23_g1_pct": 51.23826007279391,
+  "m23_g1_votos": 20131,
+  "m23_g1_esc": 17,
+  "m23_g2_pct": 14.955840057013413,
+  "m23_g2_votos": 5876,
+  "m23_g2_esc": 4,
+  "m23_dif_votos": 14255,
+  "m23_n_listas": 13,
+  "m23_PSC-CP_pct": 51.23826007279391,
+  "m23_PSC-CP_votos": 20131,
+  "m23_PSC-CP_esc": 17,
+  "m23_ERC - AM_pct": 14.955840057013413,
+  "m23_ERC - AM_votos": 5876,
+  "m23_ERC - AM_esc": 4,
+  "m23_CS_pct": 7.551732036956909,
+  "m23_CS_votos": 2967,
+  "m23_CS_esc": 2,
+  "m23_PP_pct": 6.788159535747919,
+  "m23_PP_votos": 2667,
+  "m23_PP_esc": 2,
+  "m23_VOX_pct": 6.5819949604214925,
+  "m23_VOX_votos": 2586,
+  "m23_VOX_esc": 2,
+  "m23_SCG-ECP-C_pct": 4.858866349359872,
+  "m23_SCG-ECP-C_votos": 1909,
+  "m23_SCG-ECP-C_esc": 0,
+  "m23_CUP-GG-AMUNT_pct": 2.6648680292193743,
+  "m23_CUP-GG-AMUNT_votos": 1047,
+  "m23_CUP-GG-AMUNT_esc": 0,
+  "m23_PACMA_pct": 1.5118735523937998,
+  "m23_PACMA_votos": 594,
+  "m23_PACMA_esc": 0,
+  "m23_CM_pct": 1.2929827687138893,
+  "m23_CM_votos": 508,
+  "m23_CM_esc": 0,
+  "m23_USSP-SCG_pct": 0.8093868512815292,
+  "m23_USSP-SCG_votos": 318,
+  "m23_USSP-SCG_esc": 0,
+  "m23_PCPC_pct": 0.34615286721474203,
+  "m23_PCPC_votos": 136,
+  "m23_PCPC_esc": 0,
+  "m23_VALENTS_pct": 0.2341622337040902,
+  "m23_VALENTS_votos": 92,
+  "m23_VALENTS_esc": 0,
+  "m23_ARA PL_pct": 0.15780498358319123,
+  "m23_ARA PL_votos": 62,
+  "m23_ARA PL_esc": 0,
+  "dif_1_4": 44.450100537046,
+  "rank_dif_1_4": 73,
+  "rank_g1_pct": 8,
+  "n_esc27": 27,
+  "may27": 14,
+  "gana_mun": {
+   "1979": "PSUC",
+   "1983": "PSUC",
+   "1987": "IPC",
+   "1991": "PSOE",
+   "1995": "PSOE",
+   "1999": "PSOE",
+   "2003": "PSOE",
+   "2007": "PSOE",
+   "2011": "PSOE",
+   "2015": "PSOE",
+   "2019": "PSOE",
+   "2023": "PSOE"
+  },
+  "mun_cuenta": {
+   "IPC": 1,
+   "PSUC": 2,
+   "PSOE": 9
+  },
+  "g26_part": 76.03240949135103,
+  "g26_g1": "PSOE",
+  "g26_g1_pct": 40.312884273807896,
+  "g26_g2": "PP",
+  "g26_g2_pct": 18.43831124470556,
+  "g26_g1_votos": 23604,
+  "g26_g2_votos": 10796,
+  "g26_PSOE_pct": 40.312884273807896,
+  "g26_PSOE_votos": 23604,
+  "g26_PP_pct": 18.43831124470556,
+  "g26_PP_votos": 10796,
+  "g26_ERC_pct": 15.051578084437764,
+  "g26_ERC_votos": 8813,
+  "g26_VOX_pct": 11.123445825932505,
+  "g26_VOX_votos": 6513,
+  "g26_FA_pct": 9.07398551714715,
+  "g26_FA_votos": 5313,
+  "g26_SALF_pct": 1.94869517693674,
+  "g26_SALF_votos": 1141,
+  "g23_part": 62.25320153360632,
+  "gen_gana": {
+   "1977": "PSOE",
+   "1979": "PSOE",
+   "1982": "PSOE",
+   "1986": "PSOE",
+   "1989": "PSOE",
+   "1993": "PSOE",
+   "1996": "PSOE",
+   "2000": "PSOE",
+   "2004": "PSOE",
+   "2008": "PSOE",
+   "2011": "PSOE",
+   "2015": "SUMAR",
+   "2016": "SUMAR",
+   "abr. 2019": "PSOE",
+   "nov. 2019": "PSOE",
+   "2023": "PSOE",
+   "29N": "PSOE"
+  },
+  "gen_n_pp": 0,
+  "gen_n_psoe": 15,
+  "gen_n": 17,
+  "gen_cuenta": {
+   "SUMAR": 2,
+   "PSOE": 15
+  },
+  "part_m_menos": 12,
+  "part_n": 12,
+  "dif_part_23": 10.860004643154298,
+  "dif_part_23_26": 24.639212600899008,
+  "secciones": 88,
+  "secciones_mapa": 88,
+  "sec_sin_m23": 0,
+  "sec_gana_m23": {
+   "PSOE": 88
+  },
+  "barrios_m23": {
+   "PSOE": [
+    [
+     "Centre",
+     13,
+     13
+    ],
+    [
+     "Riu Sud",
+     11,
+     11
+    ],
+    [
+     "Santa Rosa",
+     9,
+     9
+    ],
+    [
+     "Fondo",
+     9,
+     9
+    ],
+    [
+     "Singuerlin",
+     8,
+     8
+    ],
+    [
+     "Llatí",
+     7,
+     7
+    ],
+    [
+     "Raval",
+     7,
+     7
+    ],
+    [
+     "Can Mariner",
+     6,
+     6
+    ],
+    [
+     "Riu Nord",
+     6,
+     6
+    ],
+    [
+     "les Oliveres",
+     3,
+     3
+    ]
+   ]
+  },
+  "empates_m23": 0,
+  "secciones_g26": 88,
+  "sec_gana_g26": {
+   "PSOE": 88
+  },
+  "barrios_g26": {
+   "PSOE": [
+    [
+     "Centre",
+     13,
+     13
+    ],
+    [
+     "Riu Sud",
+     11,
+     11
+    ],
+    [
+     "Santa Rosa",
+     9,
+     9
+    ],
+    [
+     "Fondo",
+     9,
+     9
+    ],
+    [
+     "Singuerlin",
+     8,
+     8
+    ],
+    [
+     "Llatí",
+     7,
+     7
+    ],
+    [
+     "Raval",
+     7,
+     7
+    ],
+    [
+     "Can Mariner",
+     6,
+     6
+    ],
+    [
+     "Riu Nord",
+     6,
+     6
+    ],
+    [
+     "les Oliveres",
+     3,
+     3
+    ]
+   ]
+  },
+  "sec_sin_g26": 0,
+  "renta_anyo": 2024,
+  "part_q1": 43.448589626933575,
+  "part_q5": 58.49521862031635,
+  "renta_q1_max": 17214.0,
+  "renta_q5_min": 22604.0,
+  "renta_min": 14003.0,
+  "renta_max": 30311.0,
+  "renta_min_sec": "Fondo · secc. 06-011",
+  "renta_max_sec": "Centre · secc. 01-002",
+  "part_sec_min": 29.027113237639554,
+  "part_sec_max": 69.27939317319849,
+  "part_sec_min_nom": "Raval · secc. 05-018",
+  "part_sec_max_nom": "Centre · secc. 01-001",
+  "ciudad_renta_uc": 19064.286943880375,
+  "espana_renta_uc": 23525.663528343353,
+  "ciudad_edad_media": 42.64157744138822,
+  "espana_edad_media": 44.06869610730174,
+  "ciudad_nacidos_fuera": 0.31941553296889597,
+  "espana_nacidos_fuera": 0.19129101289566902,
+  "ciudad_est_superior": 0.21565465980796744,
+  "espana_est_superior": 0.3362222666407533,
+  "ciudad_mayores65": 0.1922448310873177,
+  "espana_mayores65": 0.20707317152551977,
+  "hist": {
+   "1979": {
+    "part": 61.50429661098774,
+    "n_esc": 0,
+    "l1_pct": 45.46587120547464,
+    "l1_esc": 0,
+    "l1_votos": 25911,
+    "l2_pct": 36.2309177048605,
+    "l2_esc": 0,
+    "l2_votos": 20648,
+    "l3_pct": 6.650289524477978,
+    "l3_esc": 0,
+    "l3_votos": 3790
+   },
+   "1983": {
+    "part": 64.38251817056528,
+    "n_esc": 0,
+    "l1_pct": 45.892695752197845,
+    "l1_esc": 0,
+    "l1_votos": 27928,
+    "l2_pct": 38.701832224139345,
+    "l2_esc": 0,
+    "l2_votos": 23552,
+    "l3_pct": 4.6766904937967295,
+    "l3_esc": 0,
+    "l3_votos": 2846
+   },
+   "1987": {
+    "part": 65.71043714351862,
+    "n_esc": 0,
+    "l1_pct": 44.450358041416685,
+    "l1_esc": 0,
+    "l1_votos": 27561,
+    "l2_pct": 40.21192181149603,
+    "l2_esc": 0,
+    "l2_votos": 24933,
+    "l3_pct": 7.412425004838398,
+    "l3_esc": 0,
+    "l3_votos": 4596
+   },
+   "1991": {
+    "part": 49.50465002447381,
+    "n_esc": 0,
+    "l1_pct": 43.431619440423546,
+    "l1_esc": 0,
+    "l1_votos": 21903,
+    "l2_pct": 40.423549007554875,
+    "l2_esc": 0,
+    "l2_votos": 20386,
+    "l3_pct": 7.656005234875375,
+    "l3_esc": 0,
+    "l3_votos": 3861
+   },
+   "1995": {
+    "part": 62.611378977820635,
+    "n_esc": 0,
+    "l1_pct": 42.887355470136924,
+    "l1_esc": 0,
+    "l1_votos": 27782,
+    "l2_pct": 41.27572207042406,
+    "l2_esc": 0,
+    "l2_votos": 26738,
+    "l3_pct": 7.113416384939564,
+    "l3_esc": 0,
+    "l3_votos": 4608
+   },
+   "1999": {
+    "part": 48.27275517579382,
+    "n_esc": 27,
+    "l1_pct": 58.33625110703767,
+    "l1_esc": 18,
+    "l1_votos": 28324,
+    "l2_pct": 15.669474594772723,
+    "l2_esc": 4,
+    "l2_votos": 7608,
+    "l3_pct": 9.978786068831997,
+    "l3_esc": 3,
+    "l3_votos": 4845
+   },
+   "2003": {
+    "part": 52.34251775788363,
+    "n_esc": 27,
+    "l1_pct": 53.80095023755939,
+    "l1_esc": 16,
+    "l1_votos": 25818,
+    "l2_pct": 18.035758939734933,
+    "l2_esc": 5,
+    "l2_votos": 8655,
+    "l3_pct": 13.97224306076519,
+    "l3_esc": 4,
+    "l3_votos": 6705
+   },
+   "2007": {
+    "part": 45.52064242307321,
+    "n_esc": 27,
+    "l1_pct": 53.82571732199787,
+    "l1_esc": 17,
+    "l1_votos": 20260,
+    "l2_pct": 12.329968119022316,
+    "l2_esc": 4,
+    "l2_votos": 4641,
+    "l3_pct": 12.154622741764081,
+    "l3_esc": 4,
+    "l3_votos": 4575
+   },
+   "2011": {
+    "part": 49.50686106346484,
+    "n_esc": 27,
+    "l1_pct": 39.174858735196224,
+    "l1_esc": 12,
+    "l1_votos": 15183,
+    "l2_pct": 17.18657274814872,
+    "l2_esc": 5,
+    "l2_votos": 6661,
+    "l3_pct": 11.938488531104058,
+    "l3_esc": 3,
+    "l3_votos": 4627
+   },
+   "2015": {
+    "part": 53.85256880038412,
+    "n_esc": 27,
+    "l1_pct": 40.676526785082444,
+    "l1_esc": 14,
+    "l1_votos": 17244,
+    "l2_pct": 18.52192578963508,
+    "l2_esc": 6,
+    "l2_votos": 7852,
+    "l3_pct": 11.499540018399264,
+    "l3_esc": 3,
+    "l3_votos": 4875
+   },
+   "2019": {
+    "part": 57.73326345123807,
+    "n_esc": 27,
+    "l1_pct": 50.94494841693348,
+    "l1_esc": 17,
+    "l1_votos": 22913,
+    "l2_pct": 14.116417644966203,
+    "l2_esc": 4,
+    "l2_votos": 6349,
+    "l3_pct": 10.830220562077553,
+    "l3_esc": 3,
+    "l3_votos": 4871
+   },
+   "2023": {
+    "part": 51.393196890452025,
+    "n_esc": 27,
+    "l1_pct": 51.23826007279391,
+    "l1_esc": 17,
+    "l1_votos": 20131,
+    "l2_pct": 14.955840057013413,
+    "l2_esc": 4,
+    "l2_votos": 5876,
+    "l3_pct": 7.551732036956909,
+    "l3_esc": 2,
+    "l3_votos": 2967
+   }
+  },
+  "max_g1_pct": 58.33625110703767,
+  "n_mun": 12,
+  "ciudad_nacidos_fuera_pct": 31.941553296889598,
+  "espana_nacidos_fuera_pct": 19.1291012895669,
+  "ciudad_est_superior_pct": 21.565465980796745,
+  "espana_est_superior_pct": 33.62222666407533,
+  "ciudad_mayores65_pct": 19.22448310873177,
+  "espana_mayores65_pct": 20.707317152551976,
+  "edad_dif": -1.4271186659135182,
+  "crec96_abs": 487
+ }
+}

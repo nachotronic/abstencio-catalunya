@@ -1,0 +1,325 @@
+{
+  "pieza": "el-ejido-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó El Ejido con el 47,2 % y Vox fue segundo;",
+      "cifra": "47,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "segundo; en el 29N, Vox ganó en 7 secciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 47,2 % y 14 de 25 concejales,",
+      "cifra": "47,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 47,2 % y 14 de 25 concejales, y",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 47,2 % y 14 de 25 concejales, y Vox, el",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "25 concejales, y Vox, el 22,2 %. En el 29N, el PP",
+      "cifra": "22,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "En el 29N, el PP ganó en 39 secciones; Vox, en 7,",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "en 39 secciones; Vox, en 7, y el PSOE, en 5.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "Vox, en 7, y el PSOE, en 5.",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PP de Francisco Góngora: 11.678 votos, el 47,2 % de",
+      "cifra": "11.678",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Góngora: 11.678 votos, el 47,2 % de los válidos, y",
+      "cifra": "47,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "47,2 % de los válidos, y 14 de los 25 concejales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 14 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno Vox (22,2 %, 6) y el PSOE (16,3",
+      "cifra": "22,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "en el pleno Vox (22,2 %, 6) y el PSOE (16,3 %,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Vox (22,2 %, 6) y el PSOE (16,3 %, 5). La mayoría absoluta",
+      "cifra": "16,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "%, 6) y el PSOE (16,3 %, 5). La mayoría absoluta",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Con 14 de los 25 concejales,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Con 14 de los 25 concejales, el PP tiene",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2003: el 66,9 %.",
+      "cifra": "66,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"hist\"][\"2003\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 47 de las 50 secciones",
+      "cifra": "47",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 47 de las 50 secciones censales;",
+      "cifra": "50",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; Vox, en 1; Almería Avanza, en",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"VOX\"])"
+    },
+    {
+      "texto": "en 1; Almería Avanza, en 1, y el PSOE, en 1. Toca",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables']['sec_gana_m23']['ALMERÍA AVANZA']"
+    },
+    {
+      "texto": "Avanza, en 1, y el PSOE, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"VOX\"])"
+    },
+    {
+      "texto": "votado en El Ejido, con el 39,0 %, por delante de Vox",
+      "cifra": "39,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "39,0 %, por delante de Vox (32,4 %), el PSOE (21,6 %)",
+      "cifra": "32,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (32,4 %), el PSOE (21,6 %) y Adelante Andalucía",
+      "cifra": "21,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (1,9 %). El PP ganó en 39",
+      "cifra": "1,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (1,9 %). El PP ganó en 39 de las 51 secciones;",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 39 de las 51 secciones; Vox, en 7,",
+      "cifra": "51",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 51 secciones; Vox, en 7, y el PSOE, en 5. Generales",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "Vox, en 7, y el PSOE, en 5. Generales y municipales",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 14 generales desde 1977,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"gen_n\"])"
+    },
+    {
+      "texto": "más votado en El Ejido en 10; el PSOE, en 2 (1986",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Ejido en 10; el PSOE, en 2 (1986 y 1989), y Vox,",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables']['gen_cuenta']['PSOE']"
+    },
+    {
+      "texto": "(1986 y 1989), y Vox, en 2 (abr. 2019 y nov. 2019).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 10 elecciones desde 1979",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "que cuadra. En 2023 votó el 50,9 % del censo, 15,2 puntos",
+      "cifra": "50,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 50,9 % del censo, 15,2 puntos menos que en",
+      "cifra": "15,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 47,0 % del censo; en el de",
+      "cifra": "47,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 52,7 %. Son datos de barrios,",
+      "cifra": "52,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "El Ejido tenía 47.610 habitantes en 1996 y",
+      "cifra": "47.610",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "47.610 habitantes en 1996 y 93.234 en el padrón oficial",
+      "cifra": "93.234",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 95,8 % más. Es la 77.ª ciudad",
+      "cifra": "95,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 16.929 euros, está por debajo",
+      "cifra": "16.929",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 30,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 30,7 % de sus vecinos nació",
+      "cifra": "30,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 16,2 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 16,2 % de los mayores de",
+      "cifra": "16,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 93.234 habitantes en el padrón",
+      "cifra": "93.234",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, El Ejido elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El Ejido, de 47.610 a 93.234 habitantesPoblación",
+      "cifra": "47.610",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "El Ejido, de 47.610 a 93.234 habitantesPoblación",
+      "cifra": "93.234",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "fue elegida alcaldesa con 15 de los 24 votos emitidos.",
+      "fuente": "https://www.andaluciainformacion.es/articulo/almeria/andalucia-almeria-julia-ibanez-toma-posesion-como-alcaldesa-ejido-seremos-cercanos-humildes-ambiciosos/202607311611053446429.html"
+    },
+    {
+      "texto": "elegida alcaldesa con 15 de los 24 votos emitidos.",
+      "fuente": "https://www.andaluciainformacion.es/articulo/almeria/andalucia-almeria-julia-ibanez-toma-posesion-como-alcaldesa-ejido-seremos-cercanos-humildes-ambiciosos/202607311611053446429.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "16,2 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

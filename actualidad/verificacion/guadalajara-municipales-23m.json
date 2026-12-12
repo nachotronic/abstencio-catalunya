@@ -1,0 +1,316 @@
+{
+  "pieza": "guadalajara-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 43 de las 59 secciones",
+      "cifra": "43",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 43 de las 59 secciones de Guadalajara",
+      "cifra": "59",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Rojo sacó en mayo de 2023 el 40,4 % y 11 de 25 concejales;",
+      "cifra": "40,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 40,4 % y 11 de 25 concejales; el",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 40,4 % y 11 de 25 concejales; el PP, el",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "25 concejales; el PP, el 31,5 % y 9, y Vox, 4. En",
+      "cifra": "31,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "concejales; el PP, el 31,5 % y 9, y Vox, 4. En el 29N,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "PP, el 31,5 % y 9, y Vox, 4. En el 29N, el PP ganó",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PP ganó en 45 secciones.",
+      "cifra": "45",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "del PSOE de Alberto Rojo: 16.877 votos, el 40,4 % de",
+      "cifra": "16.877",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Alberto Rojo: 16.877 votos, el 40,4 % de los válidos, y",
+      "cifra": "40,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "40,4 % de los válidos, y 11 de los 25 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (31,5 %, 9), Vox (15,8 %,",
+      "cifra": "31,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (31,5 %, 9), Vox (15,8 %, 4) y",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "pleno el PP (31,5 %, 9), Vox (15,8 %, 4) y A Guadalajara",
+      "cifra": "15,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(31,5 %, 9), Vox (15,8 %, 4) y A Guadalajara Hay",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Guadalajara Hay Que Quererla (5,2 %, 1). La mayoría absoluta",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_A GUADALAJARA HAY QUE QUERERLA_pct\"])"
+    },
+    {
+      "texto": "Hay Que Quererla (5,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_A GUADALAJARA HAY QUE QUERERLA_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "elegida alcaldesa con sus 13 concejales, 9 y 4, en",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "alcaldesa con sus 13 concejales, 9 y 4, en un gobierno",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "con sus 13 concejales, 9 y 4, en un gobierno con",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2011: el 54,2 %.",
+      "cifra": "54,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 43 de las 59 secciones",
+      "cifra": "43",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 43 de las 59 secciones censales;",
+      "cifra": "59",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 16. Toca una sección para",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Guadalajara, con el 40,0 %, por delante del PSOE",
+      "cifra": "40,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (32,5 %), Vox (19,6 %) y Frente",
+      "cifra": "32,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (32,5 %), Vox (19,6 %) y Frente Amplio (3,2",
+      "cifra": "19,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(19,6 %) y Frente Amplio (3,2 %). El PP ganó en 45",
+      "cifra": "3,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (3,2 %). El PP ganó en 45 de las 60 secciones;",
+      "cifra": "45",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 45 de las 60 secciones; el PSOE,",
+      "cifra": "60",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "60 secciones; el PSOE, en 15. Generales y municipales",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Guadalajara en 11; el PSOE, en 4, y la",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Guadalajara en 11; el PSOE, en 4, y la UCD, en 2 (1977",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 4, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 67,4 % del censo, 7,1 puntos",
+      "cifra": "67,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 67,4 % del censo, 7,1 puntos menos que en",
+      "cifra": "7,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 59,6 % del censo; en el de",
+      "cifra": "59,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 74,1 %. Son datos de barrios,",
+      "cifra": "74,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Guadalajara tenía 67.108 habitantes en 1996 y",
+      "cifra": "67.108",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "67.108 habitantes en 1996 y 93.723 en el padrón oficial",
+      "cifra": "93.723",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 39,7 % más. Es la 75.ª ciudad",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.928 euros, está por encima",
+      "cifra": "23.928",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 24,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 24,3 % de sus vecinos nació",
+      "cifra": "24,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 38,2 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 38,2 % de los mayores de",
+      "cifra": "38,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 93.723 habitantes en el padrón",
+      "cifra": "93.723",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Guadalajara elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Guadalajara, de 67.108 a 93.723 habitantesPoblación",
+      "cifra": "67.108",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Guadalajara, de 67.108 a 93.723 habitantesPoblación",
+      "cifra": "93.723",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/guadalajara-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "38,2 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

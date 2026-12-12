@@ -1,0 +1,296 @@
+{
+  "pieza": "rivas-vaciamadrid-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó Rivas por 877 votos y sigue gobernando",
+      "cifra": "877",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 31,6 % e IU-Más Madrid-Equo,",
+      "cifra": "31,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "e IU-Más Madrid-Equo, el 30,0 %: 9 concejales cada",
+      "cifra": "30,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "IU-Más Madrid-Equo, el 30,0 %: 9 concejales cada uno.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "votada en Rivas fue la del PP: 16.778 votos, el 31,6 % de",
+      "cifra": "16.778",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "del PP: 16.778 votos, el 31,6 % de los válidos, y",
+      "cifra": "31,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "31,6 % de los válidos, y 9 de los 25 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "pleno IU-Más Madrid-Equo (30,0 %, 9), el PSOE (17,3",
+      "cifra": "30,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_IU-MÁSMADRID-EQUO_pct\"])"
+    },
+    {
+      "texto": "IU-Más Madrid-Equo (30,0 %, 9), el PSOE (17,3 %, 5)",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables']['m23_IU-MÁSMADRID-EQUO_esc']"
+    },
+    {
+      "texto": "Madrid-Equo (30,0 %, 9), el PSOE (17,3 %, 5) y Vox (8,6 %,",
+      "cifra": "17,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "(30,0 %, 9), el PSOE (17,3 %, 5) y Vox (8,6 %, 2). La",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (17,3 %, 5) y Vox (8,6 %, 2). La mayoría absoluta",
+      "cifra": "8,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(17,3 %, 5) y Vox (8,6 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "IU-Más Madrid-Equo empataron a 9 concejales, y Aída Castillejo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "independiente en 1983: el 73,8 %.",
+      "cifra": "73,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 32 de las 55 secciones",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 32 de las 55 secciones censales;",
+      "cifra": "55",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "censales; IU-Más Madrid-Equo, en 23. Toca una sección para",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"IU\"])"
+    },
+    {
+      "texto": "más votado en Rivas, con el 32,9 %, por delante del PSOE",
+      "cifra": "32,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (25,7 %), Frente Amplio (19,2",
+      "cifra": "25,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(25,7 %), Frente Amplio (19,2 %) y Vox (14,7 %). El",
+      "cifra": "19,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Frente Amplio (19,2 %) y Vox (14,7 %). El PP ganó en 42",
+      "cifra": "14,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (14,7 %). El PP ganó en 42 de las 58 secciones;",
+      "cifra": "42",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 42 de las 58 secciones; el PSOE,",
+      "cifra": "58",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "58 secciones; el PSOE, en 12, y Frente Amplio, en",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 12, y Frente Amplio, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Rivas en 10; Podemos y sus aliados,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 4, y el PP, en 3 (2011,",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables']['gen_cuenta']['SUMAR']"
+    },
+    {
+      "texto": "aliados, en 4, y el PP, en 3 (2011, 2023 y 29N).",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 75,1 % del censo, 3,9 puntos",
+      "cifra": "75,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 75,1 % del censo, 3,9 puntos menos que en",
+      "cifra": "3,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 68,1 % del censo; en el de",
+      "cifra": "68,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 77,1 %. Son datos de barrios,",
+      "cifra": "77,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Rivas tenía 22.620 habitantes en 1996 y",
+      "cifra": "22.620",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "22.620 habitantes en 1996 y 104.919 en el padrón oficial",
+      "cifra": "104.919",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 363,8 % más. Es la 63.ª ciudad",
+      "cifra": "363,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 30.641 euros, está por encima",
+      "cifra": "30.641",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 15,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 15,3 % de sus vecinos nació",
+      "cifra": "15,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 49,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 49,5 % de los mayores de",
+      "cifra": "49,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 104.919 habitantes en el padrón",
+      "cifra": "104.919",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Rivas elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "concejales en mayo de 2027, 2 más que en 2023, y la",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables']['n_esc27'] - json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables']['m23_esc']"
+    },
+    {
+      "texto": "la mayoría absoluta pasa a 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Rivas-Vaciamadrid, de 22.620 a 104.919 habitantesPoblación",
+      "cifra": "22.620",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Rivas-Vaciamadrid, de 22.620 a 104.919 habitantesPoblación",
+      "cifra": "104.919",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "49,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

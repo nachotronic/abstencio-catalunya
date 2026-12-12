@@ -1,0 +1,351 @@
+{
+  "pieza": "reus-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Guaita ganó en 51 de las 66 secciones",
+      "cifra": "51",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Guaita ganó en 51 de las 66 secciones de Reus",
+      "cifra": "66",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PSC sacó en mayo de 2023 el 24,0 % y 8 de 27 concejales,",
+      "cifra": "24,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 24,0 % y 8 de 27 concejales, y",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 24,0 % y 8 de 27 concejales, y volvió",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "volvió a la alcaldía tras doce años de CiU y Junts.",
+      "cifra": "doce",
+      "calculo": "2023 - 2011"
+    },
+    {
+      "texto": "del PSC de Sandra Guaita: 8.648 votos, el 24,0 % de",
+      "cifra": "8.648",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Sandra Guaita: 8.648 votos, el 24,0 % de los válidos, y",
+      "cifra": "24,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "24,0 % de los válidos, y 8 de los 27 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (15,6 %, 5), Junts (14,8 %,",
+      "cifra": "15,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (15,6 %, 5), Junts (14,8 %, 5),",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "pleno ERC (15,6 %, 5), Junts (14,8 %, 5), Vox (10,5 %,",
+      "cifra": "14,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(15,6 %, 5), Junts (14,8 %, 5), Vox (10,5 %, 3), Ara",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "5), Junts (14,8 %, 5), Vox (10,5 %, 3), Ara Reus (8,3",
+      "cifra": "10,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(14,8 %, 5), Vox (10,5 %, 3), Ara Reus (8,3 %, 2),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Vox (10,5 %, 3), Ara Reus (8,3 %, 2), el PP (7,5 %,",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_ARA PL_pct\"])"
+    },
+    {
+      "texto": "(10,5 %, 3), Ara Reus (8,3 %, 2), el PP (7,5 %, 2) y",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_ARA PL_esc\"])"
+    },
+    {
+      "texto": "Ara Reus (8,3 %, 2), el PP (7,5 %, 2) y la CUP (5,9",
+      "cifra": "7,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(8,3 %, 2), el PP (7,5 %, 2) y la CUP (5,9 %, 2).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_ARA PL_esc\"])"
+    },
+    {
+      "texto": "el PP (7,5 %, 2) y la CUP (5,9 %, 2). La mayoría absoluta",
+      "cifra": "5,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_CUP-AMUNT_pct\"])"
+    },
+    {
+      "texto": "(7,5 %, 2) y la CUP (5,9 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_ARA PL_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "es el del PSC en 1991: el 44,3 %.",
+      "cifra": "44,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 51 de las 66 secciones",
+      "cifra": "51",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 51 de las 66 secciones censales;",
+      "cifra": "66",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; ERC, en 8; Junts, en 6, y en 1",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "censales; ERC, en 8; Junts, en 6, y en 1 hubo empate.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "ERC, en 8; Junts, en 6, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "más votado en Reus, con el 29,1 %, por delante de ERC",
+      "cifra": "29,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "29,1 %, por delante de ERC (19,8 %), el PP (16,9 %) y",
+      "cifra": "19,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (19,8 %), el PP (16,9 %) y Vox (15,7 %). El",
+      "cifra": "16,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (16,9 %) y Vox (15,7 %). El PSC ganó en 54",
+      "cifra": "15,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(15,7 %). El PSC ganó en 54 de las 68 secciones;",
+      "cifra": "54",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 54 de las 68 secciones; ERC, en 7;",
+      "cifra": "68",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 68 secciones; ERC, en 7; Junts, en 3; Vox, en",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "secciones; ERC, en 7; Junts, en 3; Vox, en 2; el PP, en",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "en 7; Junts, en 3; Vox, en 2; el PP, en 1, y en 1",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "en 3; Vox, en 2; el PP, en 1, y en 1 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "Vox, en 2; el PP, en 1, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Reus en 12; En Comú Podem, en 2",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 12; En Comú Podem, en 2 (2015 y 2016); ERC,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "2 (2015 y 2016); ERC, en 2 (abr. 2019 y nov. 2019),",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "2019 y nov. 2019), y CiU, en 1 (2011).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 49,6 % del censo, 15,0 puntos",
+      "cifra": "49,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 49,6 % del censo, 15,0 puntos menos que en",
+      "cifra": "15,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 42,4 % del censo; en el de",
+      "cifra": "42,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 57,4 %. Son datos de barrios,",
+      "cifra": "57,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Reus tenía 90.993 habitantes en 1996 y",
+      "cifra": "90.993",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "90.993 habitantes en 1996 y 113.051 en el padrón oficial",
+      "cifra": "113.051",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 24,2 % más. Es la 58.ª ciudad",
+      "cifra": "24,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.341 euros, está por debajo",
+      "cifra": "22.341",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 24,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 24,1 % de sus vecinos nació",
+      "cifra": "24,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 28,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 28,9 % de los mayores de",
+      "cifra": "28,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 113.051 habitantes en el padrón",
+      "cifra": "113.051",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Reus elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Reus, de 90.993 a 113.051 habitantesPoblación",
+      "cifra": "90.993",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Reus, de 90.993 a 113.051 habitantesPoblación",
+      "cifra": "113.051",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/reus-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "28,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

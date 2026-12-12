@@ -1,0 +1,306 @@
+{
+  "pieza": "barakaldo-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PNV ganó en 83 de las 86 secciones",
+      "cifra": "83",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PNV\"])"
+    },
+    {
+      "texto": "El PNV ganó en 83 de las 86 secciones de Barakaldo;",
+      "cifra": "86",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Campo sacó en mayo de 2023 el 36,0 % y 11 de 27 concejales,",
+      "cifra": "36,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 36,0 % y 11 de 27 concejales, y",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 36,0 % y 11 de 27 concejales, y gobierna",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 39,2 %.",
+      "cifra": "39,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PNV de Amaia del Campo: 15.541 votos, el 36,0 % de",
+      "cifra": "15.541",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "del Campo: 15.541 votos, el 36,0 % de los válidos, y",
+      "cifra": "36,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "36,0 % de los válidos, y 11 de los 27 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 27 concejales. Entraron",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSE-EE (24,5 %, 7), EH Bildu (15,9",
+      "cifra": "24,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_PSE-EE (PSOE)_pct\"])"
+    },
+    {
+      "texto": "pleno el PSE-EE (24,5 %, 7), EH Bildu (15,9 %,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_PSE-EE (PSOE)_esc\"])"
+    },
+    {
+      "texto": "PSE-EE (24,5 %, 7), EH Bildu (15,9 %, 5), Elkarrekin Podemos",
+      "cifra": "15,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_EH BILDU_pct\"])"
+    },
+    {
+      "texto": "%, 7), EH Bildu (15,9 %, 5), Elkarrekin Podemos",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_EH BILDU_esc\"])"
+    },
+    {
+      "texto": "%, 5), Elkarrekin Podemos (8,7 %, 2) y el PP (7,2 %,",
+      "cifra": "8,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_ELKARREKIN PODEMOS-EZKER ANITZA/IU-ALIANZA VERDE_pct\"])"
+    },
+    {
+      "texto": "Elkarrekin Podemos (8,7 %, 2) y el PP (7,2 %, 2).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_ELKARREKIN PODEMOS-EZKER ANITZA/IU-ALIANZA VERDE_esc\"])"
+    },
+    {
+      "texto": "Podemos (8,7 %, 2) y el PP (7,2 %, 2). La mayoría absoluta",
+      "cifra": "7,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(8,7 %, 2) y el PP (7,2 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 14.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "2023 con los votos de los 11 concejales del PNV y",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "concejales del PNV y los 7 del PSE-EE: 18 de 27.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "del PNV y los 7 del PSE-EE: 18 de 27.",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables']['m23_EAJ-PNV_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables']['m23_PSE-EE (PSOE)_esc']"
+    },
+    {
+      "texto": "y los 7 del PSE-EE: 18 de 27.",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "1983. El PSE-EE gobernó los 32 años siguientes, con",
+      "cifra": "32",
+      "calculo": "2015 - 1983"
+    },
+    {
+      "texto": "el del PSE-EE en 2007: el 41,1 %.",
+      "cifra": "41,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 83 de las 86 secciones",
+      "cifra": "83",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PNV\"])"
+    },
+    {
+      "texto": "lista más votada en 83 de las 86 secciones censales;",
+      "cifra": "86",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSE-EE, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Barakaldo, con el 39,2 %, por delante de EH",
+      "cifra": "39,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "por delante de EH Bildu (21,9 %), el PP (14,5 %) y",
+      "cifra": "21,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"g26_BILDU_pct\"])"
+    },
+    {
+      "texto": "EH Bildu (21,9 %), el PP (14,5 %) y el PNV (14,1 %).",
+      "cifra": "14,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "el PP (14,5 %) y el PNV (14,1 %). El PSE-EE ganó en",
+      "cifra": "14,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"g26_PNV_pct\"])"
+    },
+    {
+      "texto": "%). El PSE-EE ganó en las 85 secciones. Generales",
+      "cifra": "85",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Barakaldo en 15; Podemos y sus aliados,",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 55,9 % del censo, 9,4 puntos",
+      "cifra": "55,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 55,9 % del censo, 9,4 puntos menos que en",
+      "cifra": "9,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 51,4 % del censo; en el de",
+      "cifra": "51,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 60,5 %. Son datos de barrios,",
+      "cifra": "60,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Barakaldo tenía 100.474 habitantes en 1996 y",
+      "cifra": "100.474",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "100.474 habitantes en 1996 y 103.340 en el padrón oficial",
+      "cifra": "103.340",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 2,9 % más. Es la 66.ª ciudad",
+      "cifra": "2,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.820 euros, está por encima",
+      "cifra": "24.820",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 15,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 15,6 % de sus vecinos nació",
+      "cifra": "15,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 36,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 36,7 % de los mayores de",
+      "cifra": "36,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 103.340 habitantes en el padrón",
+      "cifra": "103.340",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Barakaldo elegirá 27 concejales en mayo de",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 14. Es la escala del artículo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Barakaldo, de 100.474 a 103.340 habitantesPoblación",
+      "cifra": "100.474",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Barakaldo, de 100.474 a 103.340 habitantesPoblación",
+      "cifra": "103.340",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barakaldo-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "36,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
