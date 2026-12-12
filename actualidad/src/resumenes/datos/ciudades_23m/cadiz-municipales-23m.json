@@ -17,6 +17,8 @@
    "elDiario.es, investidura de Bruno García (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-12 14:00",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales.",
  "variables": {
   "pob26": 109398,
   "pob22": 113066,
@@ -127,21 +129,20 @@
    "2004": "PSOE",
    "2008": "PSOE",
    "2011": "PP",
-   "2015": "SUMAR",
+   "2015": "PP",
    "2016": "PP",
    "abr. 2019": "PSOE",
    "nov. 2019": "PSOE",
    "2023": "PSOE",
    "29N": "PP"
   },
-  "gen_n_pp": 6,
+  "gen_n_pp": 7,
   "gen_n_psoe": 8,
   "gen_n": 17,
   "gen_cuenta": {
-   "SUMAR": 1,
-   "PP": 6,
    "PSOE": 8,
-   "UCD": 2
+   "UCD": 2,
+   "PP": 7
   },
   "part_m_menos": 12,
   "part_n": 12,

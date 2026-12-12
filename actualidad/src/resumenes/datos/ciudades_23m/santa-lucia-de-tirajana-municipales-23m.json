@@ -26,6 +26,8 @@
    "RTVC, el alcalde retira competencias a tres concejales de NC (29-1-2026)"
   ]
  ],
+ "actualizado": "2026-12-12 14:00",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 26,8 %, no el 29,4 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
  "variables": {
   "pob26": 79777,
   "pob22": 74560,
@@ -151,12 +153,12 @@
   "gen_n_psoe": 4,
   "gen_n": 17,
   "gen_cuenta": {
+   "CC": 3,
+   "PSOE": 4,
+   "UCD": 2,
    "PP": 5,
    "CDS": 2,
-   "UCD": 2,
-   "CC": 3,
-   "SUMAR": 1,
-   "PSOE": 4
+   "SUMAR": 1
   },
   "part_m_menos": 10,
   "part_n": 12,

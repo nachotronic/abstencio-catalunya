@@ -188,19 +188,14 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables']['gen_n']"
     },
     {
-      "texto": "más votado en Leganés en 13; el PP, en 3 (2011,",
+      "texto": "más votado en Leganés en 13; el PP, en 4.",
       "cifra": "13",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "Leganés en 13; el PP, en 3 (2011, 2016 y 29N),",
-      "cifra": "3",
+      "texto": "Leganés en 13; el PP, en 4.",
+      "cifra": "4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
-    },
-    {
-      "texto": "Podemos y sus aliados, en 1 (2015).",
-      "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leganes-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
     },
     {
       "texto": "generales más cercanas en las 12 elecciones desde 1979.",
