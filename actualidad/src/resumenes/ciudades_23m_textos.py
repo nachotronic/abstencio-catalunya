@@ -489,6 +489,8 @@ def generica(x, TX):
     for e, k in C['gen_gana'].items():
         gg.setdefault(k, []).append(e)
     og = sorted(gg, key=lambda k: -len(gg[k]))
+    if gen_nombre.get('JUNTS') == 'CiU' and any(y == '1977' or not y[:4].isdigit() or y >= '2015' for y in gg.get('JUNTS', [])):
+        gen_nombre = dict(gen_nombre, JUNTS='el espacio de CiU y Junts')   # 1977: Pacte Democràtic; 2015: DL; desde 2019: Junts
     t = (f'En las {C["gen_n"]} generales desde 1977, {gen_nombre.get(og[0], og[0])} fue el más votado en {corto} en {len(gg[og[0]])}; '
          + lista_pc(f'{gen_nombre.get(k, k)}, en {len(gg[k])} ({lista_y(gg[k])})' if len(gg[k]) <= 3 else f'{gen_nombre.get(k, k)}, en {len(gg[k])}' for k in og[1:]) + '.')
     c += par('dato', t)
@@ -2318,8 +2320,8 @@ GIR_23 = 'https://www.3cat.cat/3catinfo/avanca-lacord-guanyem-junts-erc-per-gove
 GIR_26 = 'https://naciodigital.cat/girona/politica-girona/salellas-acusa-junts-de-donar-ales-al-psc-i-alianca-amb-la-marxa-del-govern-de-girona.html'
 ciudad_generica(
     '17079', slug='girona-municipales-23m',
-    actualizado='2026-12-12 12:45',
-    correcciones='12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian.', encuestas='girona', lugar='Girona',
+    actualizado='2026-12-12 13:00',
+    correcciones='12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian. 12-12-2026, 13:00: en las generales, la victoria de 2015 (Democràcia i Llibertat) y la de noviembre de 2019 (Junts) no fueron de CiU; ahora se atribuyen al espacio de CiU y Junts. Las cifras no cambian.', encuestas='girona', lugar='Girona',
     **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU y Junts'}},
     alias={'GGI-AMUNT': 'GGI', 'GGI - AMUNT': 'GGI'},
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'GGI': 'Guanyem Girona', 'CM': 'Junts', 'CUP-Crida p': 'la CUP', 'CUP-PA': 'la CUP'},
@@ -2658,8 +2660,8 @@ STC_WIKI = "https://ca.wikipedia.org/wiki/Llista_d'alcaldes_de_Sant_Cugat_del_Va
 STC_19 = 'https://naciodigital.cat/el-tripartit-liderat-per-erc-acaba-amb-tres-decades-de-jxcat-a-sant-cugat.html'
 ciudad_generica(
     '08205', slug='sant-cugat-municipales-23m',
-    actualizado='2026-12-12 12:45',
-    correcciones='12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian.', encuestas='sant-cugat-del-valles', lugar='Sant Cugat del Vallès', corto_nombre='Sant Cugat',
+    actualizado='2026-12-12 13:00',
+    correcciones='12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian. 12-12-2026, 13:00: en las generales, la victoria de 2015 (Democràcia i Llibertat) no fue de CiU; ahora se atribuye al espacio de CiU y Junts. Las cifras no cambian.', encuestas='sant-cugat-del-valles', lugar='Sant Cugat del Vallès', corto_nombre='Sant Cugat',
     **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU y Junts'}},
     alias={'SCECP - C': 'COMUNS', 'ICV - EUIA': 'COMUNS', 'CUP - CAV -': 'CUP', 'CUP-AMUNT': 'CUP', 'CUP - AMUNT': 'CUP'},
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'CM': 'Junts', 'COMUNS': 'Sant Cugat en Comú', 'CUP': 'la CUP'},
@@ -3369,8 +3371,8 @@ MAN_23 = 'https://naciodigital.cat/manresa/politica/marc-aloy-investit-alcalde-d
 MAN_23P = 'https://laciutat.cat/laciutat-de-catalunya-central/renovacio-25-regidors-governaran-ajuntament-manresa_383664_102.html'
 ciudad_generica(
     '08113', slug='manresa-municipales-23m',
-    actualizado='2026-12-12 12:45',
-    correcciones='12-12-2026: las municipales de 1987 a 2015 que no ganaron el PSC ni ERC las ganó CiU; la versión anterior decía «CiU y Junts», y el gráfico rotulaba esos años como Junts. Las cifras no cambian.', fecha='2026-12-12', encuestas='manresa', lugar='Manresa', **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU y Junts'}},
+    actualizado='2026-12-12 13:00',
+    correcciones='12-12-2026: las municipales de 1987 a 2015 que no ganaron el PSC ni ERC las ganó CiU; la versión anterior decía «CiU y Junts», y el gráfico rotulaba esos años como Junts. Las cifras no cambian. 12-12-2026, 13:00: en las generales, la victoria de 2015 (Democràcia i Llibertat) y la de 1977 (Pacte Democràtic) no fueron de CiU; ahora se atribuyen al espacio de CiU y Junts. Las cifras no cambian.', fecha='2026-12-12', encuestas='manresa', lugar='Manresa', **{**CAT, 'hist_nombres': {'PSOE': 'el PSC', 'JUNTS': 'CiU y Junts'}},
     alias={'ERC-AM': 'ERC', 'CM': 'JUNTS', 'JxCat - JUNTS': 'JUNTS', 'FEM MANRESA - ALTERNATIVA MUNICIPALISTA (FEM - AMU': 'FEM', 'FEM-AMUNT': 'FEM',
            'ARA PL': 'IMPULSEM', 'MECP-C': 'ECP', 'MEC - ECG': 'ECP'},
     nombres={'PSOE': 'PSC', 'JUNTS': 'Junts', 'FEM': 'Fem Manresa', 'IMPULSEM': 'Impulsem Manresa', 'FNC': 'Front Nacional de Catalunya',

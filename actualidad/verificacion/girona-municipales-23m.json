@@ -198,17 +198,17 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables']['gen_n']"
     },
     {
-      "texto": "el más votado en Girona en 8; CiU, en 7, y ERC, en",
+      "texto": "el más votado en Girona en 8; el espacio de CiU y Junts, en 7, y ERC, en",
       "cifra": "8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "votado en Girona en 8; CiU, en 7, y ERC, en 2 (2016 y",
+      "texto": "votado en Girona en 8; el espacio de CiU y Junts, en 7, y ERC, en 2 (2016 y",
       "cifra": "7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
     },
     {
-      "texto": "en 8; CiU, en 7, y ERC, en 2 (2016 y abr. 2019).",
+      "texto": "en 8; el espacio de CiU y Junts, en 7, y ERC, en 2 (2016 y abr. 2019).",
       "cifra": "2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/girona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
     },
