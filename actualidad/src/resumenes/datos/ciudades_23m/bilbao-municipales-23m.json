@@ -21,6 +21,8 @@
    "Orain, Aburto anuncia que no se presentará a la reelección en 2027 (6-6-2026)"
   ]
  ],
+ "actualizado": "2026-12-12 14:00",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PNV, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales.",
  "variables": {
   "pob26": 354095,
   "pob22": 344127,
@@ -134,7 +136,7 @@
    "2004": "PNV",
    "2008": "PSOE",
    "2011": "PNV",
-   "2015": "SUMAR",
+   "2015": "PNV",
    "2016": "PNV",
    "abr. 2019": "PNV",
    "nov. 2019": "PNV",
@@ -145,10 +147,9 @@
   "gen_n_psoe": 3,
   "gen_n": 17,
   "gen_cuenta": {
-   "PNV": 12,
-   "SUMAR": 1,
+   "PSOE": 3,
    "PP": 1,
-   "PSOE": 3
+   "PNV": 13
   },
   "part_m_menos": 12,
   "part_n": 12,

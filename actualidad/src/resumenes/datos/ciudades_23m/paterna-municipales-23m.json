@@ -14,6 +14,8 @@
    "Wikipedia, Paterna (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-12 14:00",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Compromís-Podemos sacó el 28,4 %, no el 32,9 %, que sumaba también los votos de IU, que fue por separado. Compromís-Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
  "variables": {
   "pob26": 77165,
   "pob22": 71880,
@@ -122,8 +124,8 @@
   "gen_n": 17,
   "gen_cuenta": {
    "PP": 5,
-   "PSOE": 11,
-   "SUMAR": 1
+   "SUMAR": 1,
+   "PSOE": 11
   },
   "part_m_menos": 12,
   "part_n": 12,

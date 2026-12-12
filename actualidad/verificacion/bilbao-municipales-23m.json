@@ -228,24 +228,19 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables']['gen_n']"
     },
     {
-      "texto": "el más votado en Bilbao en 12; el PSOE, en 3 (2008,",
-      "cifra": "12",
+      "texto": "el más votado en Bilbao en 13; el PSOE, en 3 (2008,",
+      "cifra": "13",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PNV\"])"
     },
     {
-      "texto": "Bilbao en 12; el PSOE, en 3 (2008, 2023 y 29N);",
+      "texto": "Bilbao en 13; el PSOE, en 3 (2008, 2023 y 29N),",
       "cifra": "3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "(2008, 2023 y 29N); el PP, en 1 (2000), y Podemos y",
+      "texto": "2023 y 29N), y el PP, en 1 (2000).",
       "cifra": "1",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables']['gen_cuenta']['PP']"
-    },
-    {
-      "texto": "Podemos y sus aliados, en 1 (2015).",
-      "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
     },
     {
       "texto": "generales más cercanas en las 12 elecciones desde 1979.",

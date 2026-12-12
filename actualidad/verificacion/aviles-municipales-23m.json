@@ -163,19 +163,14 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/aviles-municipales-23m.json')['variables']['gen_n']"
     },
     {
-      "texto": "el más votado en Avilés en 11; el PP, en 5, y Podemos",
+      "texto": "el más votado en Avilés en 11; el PP, en 6.",
       "cifra": "11",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aviles-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "en Avilés en 11; el PP, en 5, y Podemos y sus aliados,",
-      "cifra": "5",
+      "texto": "en Avilés en 11; el PP, en 6.",
+      "cifra": "6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aviles-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
-    },
-    {
-      "texto": "Podemos y sus aliados, en 1 (2015).",
-      "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aviles-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
     },
     {
       "texto": "generales más cercanas en las 11 elecciones desde 1979.",

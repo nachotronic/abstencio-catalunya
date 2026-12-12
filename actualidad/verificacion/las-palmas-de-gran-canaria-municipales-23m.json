@@ -60,12 +60,12 @@
     {
       "texto": "los válidos, y 12 de los 29 concejales. Entraron",
       "cifra": "29",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"n_esc27\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_esc\"])"
     },
     {
       "texto": "también en el pleno el PP (27,2 %, 9), Vox (11,3 %,",
       "cifra": "27,2",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
     },
     {
       "texto": "en el pleno el PP (27,2 %, 9), Vox (11,3 %, 4), Nueva",
@@ -160,7 +160,7 @@
     {
       "texto": "%, por delante del PSOE (30,3 %), Vox (17,4 %) y Frente",
       "cifra": "30,3",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"g26_g2_pct\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
     },
     {
       "texto": "delante del PSOE (30,3 %), Vox (17,4 %) y Frente Amplio (8,3",
@@ -190,7 +190,7 @@
     {
       "texto": "secciones; el PP, en 107, y en 1 hubo empate. Generales",
       "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
     },
     {
       "texto": "En las 17 generales desde 1977,",
@@ -208,14 +208,14 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "el PSOE, en 6; la UCD, en 2 (1977 y 1979) y Podemos",
+      "texto": "el PSOE, en 6; la UCD, en 2 (1977 y 1979), y Podemos",
       "cifra": "2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
     },
     {
       "texto": "Podemos y sus aliados, en 1 (2015).",
       "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
     },
     {
       "texto": "generales más cercanas en las 12 elecciones desde 1979.",
@@ -270,7 +270,7 @@
     {
       "texto": "la de España (23.526); el 16,4 % de sus vecinos nació",
       "cifra": "16,4",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l3_pct\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
     },
     {
       "texto": "el conjunto de España, el 19,1 %), y el 33,8 % de los",

@@ -18,6 +18,8 @@
    "El Periòdic, Darío Moreno, investido alcalde (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-12 14:00",
+ "correcciones": "12-12-2026: en las generales de abril de 2019, la lista más votada fue el PSOE: la versión anterior sumaba los votos de Compromís y de Unidas Podemos, que fueron por separado. En las de 2015, la lista de Compromís-Podemos sacó el 31,8 %, no el 40,9 %, que sumaba también los votos de IU. Se corrigen el recuento, el gráfico y la tabla de las generales.",
  "variables": {
   "pob26": 75152,
   "pob22": 68066,
@@ -120,18 +122,18 @@
    "2011": "PP",
    "2015": "SUMAR",
    "2016": "SUMAR",
-   "abr. 2019": "SUMAR",
+   "abr. 2019": "PSOE",
    "nov. 2019": "PSOE",
    "2023": "PSOE",
    "29N": "PSOE"
   },
   "gen_n_pp": 4,
-  "gen_n_psoe": 10,
+  "gen_n_psoe": 11,
   "gen_n": 17,
   "gen_cuenta": {
-   "PP": 4,
-   "PSOE": 10,
-   "SUMAR": 3
+   "SUMAR": 2,
+   "PSOE": 11,
+   "PP": 4
   },
   "part_m_menos": 12,
   "part_n": 12,

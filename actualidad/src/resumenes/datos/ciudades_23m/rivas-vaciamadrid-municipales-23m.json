@@ -17,6 +17,8 @@
    "The Objective, los alcaldes de la Comunidad de Madrid (19-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-12 14:00",
+ "correcciones": "12-12-2026: en las generales de noviembre de 2019, la lista más votada fue el PSOE: la versión anterior sumaba los votos de Unidas Podemos y de Más País, que fueron por separado. En las de 2015, la lista de Podemos sacó el 31,3 %, no el 40,0 %, que sumaba también los votos de IU. Se corrigen el recuento, el gráfico y la tabla de las generales.",
  "variables": {
   "pob26": 104919,
   "pob22": 96690,
@@ -121,17 +123,17 @@
    "2015": "SUMAR",
    "2016": "SUMAR",
    "abr. 2019": "PSOE",
-   "nov. 2019": "SUMAR",
+   "nov. 2019": "PSOE",
    "2023": "PP",
    "29N": "PP"
   },
   "gen_n_pp": 3,
-  "gen_n_psoe": 10,
+  "gen_n_psoe": 11,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 10,
+   "SUMAR": 3,
    "PP": 3,
-   "SUMAR": 4
+   "PSOE": 11
   },
   "part_m_menos": 11,
   "part_n": 12,

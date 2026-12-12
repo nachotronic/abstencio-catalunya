@@ -17,6 +17,8 @@
    "Orain, Jon Insausti, investido alcalde de Donostia (29-10-2025)"
   ]
  ],
+ "actualizado": "2026-12-12 14:00",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 25,8 %, no el 28,9 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
  "variables": {
   "pob26": 190134,
   "pob22": 187849,
@@ -139,11 +141,11 @@
   "gen_n_psoe": 6,
   "gen_n": 17,
   "gen_cuenta": {
-   "SUMAR": 2,
-   "BILDU": 2,
    "PP": 2,
-   "PSOE": 6,
-   "PNV": 5
+   "PNV": 5,
+   "BILDU": 2,
+   "SUMAR": 2,
+   "PSOE": 6
   },
   "part_m_menos": 10,
   "part_n": 12,
