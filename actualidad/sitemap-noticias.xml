@@ -145,6 +145,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/alcoy-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó Alcoy por 67 votos y en 29 de sus 48 secciones</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/algeciras-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -166,6 +174,22 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Vázquez ganó en 122 de las 132 secciones de Almería</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/aranjuez-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 24 de las 33 secciones de Aranjuez y el PSOE, en 9</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/arganda-del-rey-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>PP y PSOE empataron a 11 concejales en Arganda; el PP ganó en 14 de las 27 secciones</news:title>
     </news:news>
   </url>
   <url>
@@ -337,6 +361,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/colmenar-viejo-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en las 26 secciones de Colmenar Viejo, que gobierna desde 1991</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/cordoba-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -414,6 +446,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-12</news:publication_date>
       <news:title>El PP ganó en las 36 secciones de Estepona, con el 60,8 %</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/ferrol-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 59 de las 60 secciones de Ferrol y recuperó la alcaldía</news:title>
     </news:news>
   </url>
   <url>
@@ -513,6 +553,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/irun-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSE-EE ganó en 34 de las 42 secciones de Irun, que ha ganado las doce municipales</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/jaen-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -534,6 +582,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PSOE ganó en 80 de las 113 secciones de La Laguna</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/la-linea-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>La Línea 100x100 ganó en las 49 secciones de La Línea, con el 75,2 %</news:title>
     </news:news>
   </url>
   <url>
@@ -657,6 +713,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/merida-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 43 de las 44 secciones de Mérida; en el 29N, el PP ganó en 26</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/mijas-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -753,6 +817,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/ponferrada-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 28 de las 46 secciones de Ponferrada, pero gobierna el PP</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/pontevedra-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -838,6 +910,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PP ganó en 51 de las 54 secciones de Sanse y casi duplicó al PSOE</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/san-vicente-del-raspeig-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 22 de las 34 secciones de San Vicente del Raspeig y el PSOE, en 12</news:title>
     </news:news>
   </url>
   <url>

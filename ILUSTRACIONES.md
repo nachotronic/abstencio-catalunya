@@ -20,11 +20,14 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (344)
+## Pendientes (354)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
 | 2026-12-12 | [`alcala-de-guadaira-municipales-23m`](https://mapaelectoral.es/actualidad/alcala-de-guadaira-municipales-23m/) | El PSOE ganó en 45 de las 49 secciones de Alcalá de Guadaíra, que gobierna desde 1979 | primer gráfico de la pieza |
+| 2026-12-12 | [`alcoy-municipales-23m`](https://mapaelectoral.es/actualidad/alcoy-municipales-23m/) | El PSOE ganó Alcoy por 67 votos y en 29 de sus 48 secciones | primer gráfico de la pieza |
+| 2026-12-12 | [`aranjuez-municipales-23m`](https://mapaelectoral.es/actualidad/aranjuez-municipales-23m/) | El PP ganó en 24 de las 33 secciones de Aranjuez y el PSOE, en 9 | primer gráfico de la pieza |
+| 2026-12-12 | [`arganda-del-rey-municipales-23m`](https://mapaelectoral.es/actualidad/arganda-del-rey-municipales-23m/) | PP y PSOE empataron a 11 concejales en Arganda; el PP ganó en 14 de las 27 secciones | primer gráfico de la pieza |
 | 2026-12-12 | [`arona-municipales-23m`](https://mapaelectoral.es/actualidad/arona-municipales-23m/) | El PSOE ganó en 29 de las 34 secciones de Arona y gobierna el PP | primer gráfico de la pieza |
 | 2026-12-12 | [`arrecife-municipales-23m`](https://mapaelectoral.es/actualidad/arrecife-municipales-23m/) | El PSOE ganó en 19 de las 32 secciones de Arrecife, pero gobierna el PP | primer gráfico de la pieza |
 | 2026-12-12 | [`aviles-municipales-23m`](https://mapaelectoral.es/actualidad/aviles-municipales-23m/) | El PSOE ganó en 39 de las 65 secciones de Avilés y el PP, en 26 | primer gráfico de la pieza |
@@ -35,25 +38,32 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 | 2026-12-12 | [`ceuta-municipales-23m`](https://mapaelectoral.es/actualidad/ceuta-municipales-23m/) | El PP ganó en 40 de las 56 secciones de Ceuta, que preside Vivas desde 2001 | primer gráfico de la pieza |
 | 2026-12-12 | [`ciudad-real-municipales-23m`](https://mapaelectoral.es/actualidad/ciudad-real-municipales-23m/) | El PP ganó en 36 de las 55 secciones de Ciudad Real; en el 29N, en 53 | primer gráfico de la pieza |
 | 2026-12-12 | [`collado-villalba-municipales-23m`](https://mapaelectoral.es/actualidad/collado-villalba-municipales-23m/) | El PP ganó en 25 de las 33 secciones de Collado Villalba y el PSOE, en 8 | primer gráfico de la pieza |
+| 2026-12-12 | [`colmenar-viejo-municipales-23m`](https://mapaelectoral.es/actualidad/colmenar-viejo-municipales-23m/) | El PP ganó en las 26 secciones de Colmenar Viejo, que gobierna desde 1991 | primer gráfico de la pieza |
 | 2026-12-12 | [`coslada-municipales-23m`](https://mapaelectoral.es/actualidad/coslada-municipales-23m/) | El PP ganó en 49 de las 50 secciones de Coslada, pero el alcalde es del PSOE | primer gráfico de la pieza |
 | 2026-12-12 | [`el-prat-municipales-23m`](https://mapaelectoral.es/actualidad/el-prat-municipales-23m/) | El Prat en Comú ganó en 34 de las 40 secciones de El Prat; en el 29N, el PSC ganó en 39 | primer gráfico de la pieza |
 | 2026-12-12 | [`el-puerto-de-santa-maria-municipales-23m`](https://mapaelectoral.es/actualidad/el-puerto-de-santa-maria-municipales-23m/) | El PP ganó en las 65 secciones de El Puerto; en el 29N, el PSOE ganó en 17 | primer gráfico de la pieza |
 | 2026-12-12 | [`estepona-municipales-23m`](https://mapaelectoral.es/actualidad/estepona-municipales-23m/) | El PP ganó en las 36 secciones de Estepona, con el 60,8 % | primer gráfico de la pieza |
+| 2026-12-12 | [`ferrol-municipales-23m`](https://mapaelectoral.es/actualidad/ferrol-municipales-23m/) | El PP ganó en 59 de las 60 secciones de Ferrol y recuperó la alcaldía | primer gráfico de la pieza |
 | 2026-12-12 | [`fuengirola-municipales-23m`](https://mapaelectoral.es/actualidad/fuengirola-municipales-23m/) | El PP ganó en las 39 secciones de Fuengirola, con el 55,7 % | primer gráfico de la pieza |
 | 2026-12-12 | [`gandia-municipales-23m`](https://mapaelectoral.es/actualidad/gandia-municipales-23m/) | El PSOE ganó en 33 de las 46 secciones de Gandia; en el 29N, el PP ganó en 32 | primer gráfico de la pieza |
 | 2026-12-12 | [`getxo-municipales-23m`](https://mapaelectoral.es/actualidad/getxo-municipales-23m/) | El PNV ganó en 43 de las 66 secciones de Getxo; en el 29N, el PP ganó en 26 | primer gráfico de la pieza |
 | 2026-12-12 | [`granollers-municipales-23m`](https://mapaelectoral.es/actualidad/granollers-municipales-23m/) | El PSC ganó en 33 de las 35 secciones de Granollers y mantuvo la mayoría absoluta | primer gráfico de la pieza |
+| 2026-12-12 | [`irun-municipales-23m`](https://mapaelectoral.es/actualidad/irun-municipales-23m/) | El PSE-EE ganó en 34 de las 42 secciones de Irun, que ha ganado las doce municipales | primer gráfico de la pieza |
+| 2026-12-12 | [`la-linea-municipales-23m`](https://mapaelectoral.es/actualidad/la-linea-municipales-23m/) | La Línea 100x100 ganó en las 49 secciones de La Línea, con el 75,2 % | primer gráfico de la pieza |
 | 2026-12-12 | [`majadahonda-municipales-23m`](https://mapaelectoral.es/actualidad/majadahonda-municipales-23m/) | El PP ganó en las 46 secciones de Majadahonda, que gobierna desde 1989 | primer gráfico de la pieza |
 | 2026-12-12 | [`manresa-municipales-23m`](https://mapaelectoral.es/actualidad/manresa-municipales-23m/) | ERC ganó en 32 de las 52 secciones de Manresa; en el 29N, el PSC ganó en 46 | primer gráfico de la pieza |
 | 2026-12-12 | [`melilla-municipales-23m`](https://mapaelectoral.es/actualidad/melilla-municipales-23m/) | El PP ganó en 34 de las 44 secciones de Melilla; en el 29N, el PSOE ganó en 24 | primer gráfico de la pieza |
+| 2026-12-12 | [`merida-municipales-23m`](https://mapaelectoral.es/actualidad/merida-municipales-23m/) | El PSOE ganó en 43 de las 44 secciones de Mérida; en el 29N, el PP ganó en 26 | primer gráfico de la pieza |
 | 2026-12-12 | [`molina-de-segura-municipales-23m`](https://mapaelectoral.es/actualidad/molina-de-segura-municipales-23m/) | El PSOE ganó en 41 de las 56 secciones de Molina de Segura y gobierna el PP con Vox | primer gráfico de la pieza |
 | 2026-12-12 | [`orihuela-municipales-23m`](https://mapaelectoral.es/actualidad/orihuela-municipales-23m/) | El PP ganó en 37 de las 42 secciones de Orihuela y gobierna con Vox | primer gráfico de la pieza |
 | 2026-12-12 | [`palencia-municipales-23m`](https://mapaelectoral.es/actualidad/palencia-municipales-23m/) | El PSOE ganó en 37 de las 61 secciones de Palencia; en el 29N, el PP ganó en 34 | primer gráfico de la pieza |
 | 2026-12-12 | [`paterna-municipales-23m`](https://mapaelectoral.es/actualidad/paterna-municipales-23m/) | El PSOE ganó en 37 de las 47 secciones de Paterna; en el 29N, el PP ganó en 27 | primer gráfico de la pieza |
+| 2026-12-12 | [`ponferrada-municipales-23m`](https://mapaelectoral.es/actualidad/ponferrada-municipales-23m/) | El PSOE ganó en 28 de las 46 secciones de Ponferrada, pero gobierna el PP | primer gráfico de la pieza |
 | 2026-12-12 | [`pontevedra-municipales-23m`](https://mapaelectoral.es/actualidad/pontevedra-municipales-23m/) | El PP ganó en 45 de las 62 secciones de Pontevedra, pero Lores es alcalde desde 1999 | primer gráfico de la pieza |
 | 2026-12-12 | [`pozuelo-de-alarcon-municipales-23m`](https://mapaelectoral.es/actualidad/pozuelo-de-alarcon-municipales-23m/) | El PP ganó en 55 de las 56 secciones de Pozuelo, que gobierna desde 1983 | primer gráfico de la pieza |
 | 2026-12-12 | [`rubi-municipales-23m`](https://mapaelectoral.es/actualidad/rubi-municipales-23m/) | El PSC ganó en 37 de las 42 secciones de Rubí, que gobierna desde 2003 | primer gráfico de la pieza |
 | 2026-12-12 | [`sagunto-municipales-23m`](https://mapaelectoral.es/actualidad/sagunto-municipales-23m/) | El PSOE ganó en 40 de las 41 secciones de Sagunto, con el 43,5 % | primer gráfico de la pieza |
+| 2026-12-12 | [`san-vicente-del-raspeig-municipales-23m`](https://mapaelectoral.es/actualidad/san-vicente-del-raspeig-municipales-23m/) | El PP ganó en 22 de las 34 secciones de San Vicente del Raspeig y el PSOE, en 12 | primer gráfico de la pieza |
 | 2026-12-12 | [`sanlucar-de-barrameda-municipales-23m`](https://mapaelectoral.es/actualidad/sanlucar-de-barrameda-municipales-23m/) | El PP ganó en 24 de las 46 secciones de Sanlúcar, pero la alcaldesa es de IU | primer gráfico de la pieza |
 | 2026-12-12 | [`sant-boi-municipales-23m`](https://mapaelectoral.es/actualidad/sant-boi-municipales-23m/) | El PSC ganó en las 50 secciones de Sant Boi, que gobierna desde 1979 | primer gráfico de la pieza |
 | 2026-12-12 | [`santa-lucia-de-tirajana-municipales-23m`](https://mapaelectoral.es/actualidad/santa-lucia-de-tirajana-municipales-23m/) | Nueva Canarias ganó en 38 de las 39 secciones de Santa Lucía; en el 29N, el PSOE ganó en 35 | primer gráfico de la pieza |

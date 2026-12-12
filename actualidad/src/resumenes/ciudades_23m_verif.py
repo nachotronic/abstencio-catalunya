@@ -665,6 +665,23 @@ MANUAL['granollers-municipales-23m'] = {
     'En Comú Podem, en 2 (2015': {'2': ('c', "{V}['gen_cuenta']['SUMAR']")},
     'el PP (6,4 %, 2)': {'2': ('c', "{V}['m23_PP - PARTIT POPULAR_esc']")}}
 
+
+# Tanda 13
+MANUAL['la-linea-municipales-23m'] = {'con cuatro alcaldes': ('e', 'https://es.wikipedia.org/wiki/La_L%C3%ADnea_de_la_Concepci%C3%B3n')}
+MANUAL['irun-municipales-23m'] = {'ha ganado las doce municipales': {'doce': ('c', "{V}['mun_cuenta']['PSOE']")}}
+MANUAL['ponferrada-municipales-23m'] = {
+    'alcalde con 14 votos': {'14': ('c', "{V}['m23_PP_esc'] + {V}['m23_C. BIERZO_esc'] + {V}['m23_VOX_esc']")},
+    'votos: los 10 del PP': {'10': ('c', "{V}['m23_PP_esc']")},
+    'los 2 de Vox': {'2': ('c', "{V}['m23_VOX_esc']")}}
+MANUAL['aranjuez-municipales-23m'] = {'suman 13 de los 25': {'13': ('c', "{V}['m23_PP_esc'] + {V}['m23_VOX_esc']")}}
+MANUAL['alcoy-municipales-23m'] = {
+    'suman 12 de los 25': {'12': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_ACORD PER GUANYAR_esc']")},
+    'el PP, en 2 (2000': {'2': ('c', "{V}['gen_cuenta']['PP']")},
+    'Cuatro alcaldes desde': ('e', 'https://es.wikipedia.org/wiki/Alcoy')}
+MANUAL['san-vicente-del-raspeig-municipales-23m'] = {
+    'de Vox, 14 de los 25': {'14': ('c', "{V}['m23_PP_esc'] + {V}['m23_VOX_esc']")},
+    'con cuatro alcaldes': ('e', 'https://es.wikipedia.org/wiki/San_Vicente_del_Raspeig')}
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)
