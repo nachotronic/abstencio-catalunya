@@ -516,7 +516,7 @@ def generica(x, TX):
     dif = C['n_esc27'] - C['m23_esc']
     t = (f'Con {n(C["pob26"])} habitantes en el padrón oficial de 2026, {corto} elegirá {C["n_esc27"]} concejales en mayo de 2027'
          + (f', {dif} más que en 2023, y la mayoría absoluta pasa a {C["may27"]}' if dif > 0 else f', como en 2023, con la mayoría absoluta en {C["may27"]}')
-         + '. Es la escala del artículo 179 de la Ley Electoral; el número exacto lo fijará el decreto de convocatoria. ')
+         + TX.get('escala_txt', '. Es la escala del artículo 179 de la Ley Electoral; el número exacto lo fijará el decreto de convocatoria. '))
     c += par('dato', t)
     if TX.get('candidatos'):
         c += par('contexto', TX['candidatos'])
@@ -2886,4 +2886,290 @@ ciudad_generica(
                           f'En el 29N, el PP fue el más votado en Chiclana, con el {x["p1"](x["C"]["g26_g1_pct"])} %.'),
     tuit=lambda x: (f'Chiclana, mayo de 2023: el PSOE de Román gana en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones.\n'
                     f'Chiclana, 29N: el PP gana en {_sec(x, "PP", "g26")}.\n\nEl mapa de las dos elecciones, sección a sección:'),
+)
+
+# ===== TANDA 9 (de la 81 a la 90; Nacho, 12-12-2026: «Haz otros 50», «Haz 500»)
+# ------------------------------------------------------------------------------------------------- POZUELO DE ALARCÓN
+POZ_WIKI = 'https://es.wikipedia.org/wiki/Pozuelo_de_Alarc%C3%B3n'
+ciudad_generica(
+    '28115', slug='pozuelo-de-alarcon-municipales-23m', fecha='2026-12-12', encuestas='pozuelo-de-alarcon', lugar='Pozuelo de Alarcón', corto_nombre='Pozuelo',
+    alias={'SPOZ': 'SOMOS', 'VporP': 'VPORP', 'C.D.L.': 'CDL'},
+    nombres={'SOMOS': 'Más Madrid-Somos Pozuelo-IU', 'VPORP': 'Vecinos por Pozuelo', 'PODEMOS-AV': 'Podemos'},
+    cortos={'SOMOS': 'Somos Pozuelo'},
+    lista_g1='la del PP de Paloma Tejero',
+    investidura=(f'Paloma Tejero (PP) {lk(TO_MAD23, "fue elegida alcaldesa en 2023")} con la mayoría absoluta de su partido: 17 de los 25 concejales.'),
+    h2_alcaldes='El PP gobierna desde 1983',
+    alcaldes_txt=[
+        f'Juan Carlos García de la Rasilla (UCD) fue el primer alcalde de la democracia. Desde 1983 ha gobernado siempre AP y después el PP: José Martín-Crespo, '
+        f'de 1983 a 2003; Jesús Sepúlveda, de 2003 a 2009; Gonzalo Aguado, Paloma Adrados y, de 2015 a 2023, Susana Pérez Quislant ({lk(POZ_WIKI, "Wikipedia, Pozuelo de Alarcón")}).'],
+    alcaldes=[('Juan Carlos García de la Rasilla', 'UCD', 'UCD', '1979', '1983'), ('José Martín-Crespo', 'AP y PP', 'PP', '1983', '2003'),
+              ('Jesús Sepúlveda', 'PP', 'PP', '2003', '2009'), ('Gonzalo Aguado', 'PP', 'PP', '2009', '2011'), ('Paloma Adrados', 'PP', 'PP', '2011', '2015'),
+              ('Susana Pérez Quislant', 'PP', 'PP', '2015', '2023'), ('Paloma Tejero', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(POZ_WIKI, 'Wikipedia, Pozuelo de Alarcón'), (TO_MAD23, 'The Objective (19-6-2023)')]),
+    fuentes=[(POZ_WIKI, 'Wikipedia, Pozuelo de Alarcón (alcaldes desde 1979)'), (TO_MAD23, 'The Objective, los alcaldes de la Comunidad de Madrid (19-6-2023)')],
+    faq_alcalde='Paloma Tejero (PP), alcaldesa desde 2023. En las municipales de 2023 el PP sacó 17 de los 25 concejales, la mayoría absoluta.',
+    titulo=lambda x: f'El PP ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Pozuelo, que gobierna desde 1983',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 17 de 25 concejales. En el 29N fue también el más votado, '
+                          f'con el {x["p1"](x["C"]["g26_g1_pct"])} %.'),
+    tuit=lambda x: (f'Pozuelo de Alarcón, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones.\n\n'
+                    'Gobierna desde 1983. El mapa, sección a sección:'),
+)
+
+# ------------------------------------------------------------------------------------------- EL PUERTO DE SANTA MARÍA
+EPU_WIKI = 'https://es.wikipedia.org/wiki/El_Puerto_de_Santa_Mar%C3%ADa'
+EPU_23 = 'https://diariobahiadecadiz.com/el-puerto/investidura-en-el-puerto-beardo-es-relegido-alcalde-llama-a-sumar-mayoria-sobresaliente'
+ciudad_generica(
+    '11027', slug='el-puerto-de-santa-maria-municipales-23m', fecha='2026-12-12', encuestas='el-puerto-de-santa-maria', lugar='El Puerto de Santa María', corto_nombre='El Puerto',
+    alias={'IP': 'IP', 'I.P.': 'IP', 'IU ANDALUCÍA': 'IU', 'ADELANTE': 'ADELANTE'},
+    nombres={'UP': 'Unión Portuense', 'IP': 'Independientes Portuenses', 'IU': 'IU', 'ADELANTE ANDALUCÍA': 'Adelante Andalucía', 'EP100X100': 'El Puerto 100x100',
+             'ADELANTE': 'Adelante El Puerto'},
+    lista_g1='la del PP de Germán Beardo',
+    investidura=(f'Germán Beardo (PP), alcalde desde 2019, {lk(EPU_23, "fue reelegido en 2023")} con la mayoría absoluta de su partido: 14 de los 25 concejales.'),
+    h2_alcaldes='Del PCE al PP, con quince años de Hernán Díaz',
+    alcaldes_txt=[
+        f'El PCE gobernó El Puerto de 1979 a 1986, con Antonio Álvarez y Rafael Gómez Ojeda, y el PSOE hasta 1991. Hernán Díaz, de Ciudadanos Portuenses, fue alcalde '
+        f'de 1991 a 2006. El PP llegó en 2007 con Enrique Moresco; David de la Encina (PSOE) gobernó de 2015 a 2019, y desde 2019 es alcalde Germán Beardo (PP), '
+        f'que entonces lo fue con los votos de Ciudadanos ({lk(EPU_WIKI, "Wikipedia, El Puerto de Santa María")}).'],
+    alcaldes=[('Antonio Álvarez Herrera', 'PCE', 'IU', '1979', '1981'), ('Rafael Gómez Ojeda', 'PCE', 'IU', '1981', '1986'),
+              ('Juan Manuel Torres Ramírez', 'PSOE', 'PSOE', '1986', '1991'), ('Hernán Díaz Cortés', 'Ciudadanos Portuenses', 'LOCAL', '1991', '2006'),
+              ('Fernando Gago', 'Ciudadanos Portuenses', 'LOCAL', '2006', '2007'), ('Enrique Moresco', 'PP', 'PP', '2007', '2014'),
+              ('Alfonso Candón', 'PP', 'PP', '2014', '2015'), ('David de la Encina', 'PSOE', 'PSOE', '2015', '2019'), ('Germán Beardo', 'PP', 'PP', '2019', 'en el cargo')],
+    fuente_alcaldes=_fa([(EPU_WIKI, 'Wikipedia, El Puerto de Santa María'), (EPU_23, 'Diario Bahía de Cádiz (2023)')]),
+    fuentes=[(EPU_WIKI, 'Wikipedia, El Puerto de Santa María (alcaldes desde 1979)'), (EPU_23, 'Diario Bahía de Cádiz, Beardo, reelegido alcalde (2023)')],
+    faq_alcalde='Germán Beardo (PP), alcalde desde 2019. En las municipales de 2023 el PP sacó 14 de los 25 concejales, la mayoría absoluta.',
+    titulo=lambda x: f'El PP ganó en las {x["C"]["secciones"]} secciones de El Puerto; en el 29N, el PSOE ganó en {_sec(x, "PSOE", "g26")}',
+    entradilla=lambda x: (f'El PP de Germán Beardo sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 14 de 25 concejales, la mayoría absoluta. En el 29N '
+                          f'fue también el más votado, pero el PSOE ganó en {_sec(x, "PSOE", "g26")} secciones.'),
+    tuit=lambda x: (f'El Puerto de Santa María, mayo de 2023: el PP gana en las {x["C"]["secciones"]} secciones.\nEl Puerto, 29N: el PSOE gana en {_sec(x, "PSOE", "g26")}.\n\n'
+                    'El mapa de las dos elecciones, sección a sección:'),
+)
+
+# -------------------------------------------------------------------------------------------------------------- ARONA
+ARO_WIKI = 'https://es.wikipedia.org/wiki/Arona_(Santa_Cruz_de_Tenerife)'
+ARO_23 = 'https://rtvc.es/cc-pp-y-mas-por-arona-pactan-en-arona/'
+ARO_25 = 'https://rtvc.es/la-alcaldesa-de-arona-destituye-a-los-concejales-de-mas-por-arona/'
+ARO_25V = 'https://tenerifeweekly.com/2025/01/30/pp-and-cc-put-vox-for-the-first-time-in-a-government-in-tenerife'
+ciudad_generica(
+    '38006', slug='arona-municipales-23m', fecha='2026-12-12', encuestas='arona', lugar='Arona',
+    alias={'CCA': 'CC', 'CCa': 'CC', '+PORARONA': 'MXA', 'CxARONA': 'CS'},
+    nombres={'MXA': 'Más por Arona', 'NC-FAC': 'NC-Frente Amplio Canarista', 'Sí se puede': 'Sí se puede', 'DVC': 'Drago Verdes Canarias', 'USP': 'Unidas Sí Podemos'},
+    lista_g1='la del PSOE de José Julián Mena',
+    investidura=(f'El PSOE fue la lista más votada, con 8 de los 25 concejales, pero {lk(ARO_23, "PP, CC y Más por Arona pactaron un gobierno")} con 14 y Fátima '
+                 f'Lemes (PP) es la primera alcaldesa de Arona. En enero de 2025 {lk(ARO_25, "Lemes cesó a los concejales de Más por Arona")} y '
+                 f'{lk(ARO_25V, "Vox entró en el gobierno")}, que quedó en minoría, con 12 de los 25.'),
+    h2_alcaldes='De la UCD al PSOE, CC y el PP',
+    alcaldes_txt=[
+        f'La UCD gobernó Arona de 1979 a 1983, con tres alcaldes. Manuel Barrios (PSOE) lo fue de 1983 a 1995; después, Mario Spreáfico (CDS) y, de 1997 a 2015, ATI y '
+        f'Coalición Canaria, con Antonio Miguel Delgado, José Alberto González Reverón y Francisco José Niño. José Julián Mena (PSOE) fue alcalde de 2015 a 2023 '
+        f'({lk(ARO_WIKI, "Wikipedia, Arona")}).'],
+    alcaldes=[('Luciano Reverón', 'UCD', 'UCD', '1979', '1980'), ('Inocencio Salazar', 'UCD', 'UCD', '1980', '1981'), ('Leocadio Toledo', 'UCD', 'UCD', '1981', '1983'),
+              ('Manuel Barrios', 'PSOE', 'PSOE', '1983', '1995'), ('Mario Spreáfico', 'CDS', 'CDS', '1995', '1997'),
+              ('Antonio Miguel Delgado', 'ATI y CC', 'CC', '1997', '2003'), ('José Alberto González Reverón', 'CC', 'CC', '2003', '2012'),
+              ('Francisco José Niño', 'CC', 'CC', '2012', '2015'), ('José Julián Mena', 'PSOE', 'PSOE', '2015', '2023'), ('Fátima Lemes', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(ARO_WIKI, 'Wikipedia, Arona'), (ARO_23, 'RTVC (2023)')]),
+    fuentes=[(ARO_WIKI, 'Wikipedia, Arona (alcaldes desde 1979)'), (ARO_23, 'RTVC, pacto de CC, PP y Más por Arona (2023)'),
+             (ARO_25, 'RTVC, la alcaldesa cesa a los concejales de Más por Arona (16-1-2025)'), (ARO_25V, 'Tenerife Weekly, Vox entra en el gobierno de Arona (30-1-2025)')],
+    faq_alcalde=('Fátima Lemes (PP), alcaldesa desde 2023 con un pacto de PP, CC y Más por Arona, aunque la lista más votada fue la del PSOE. Desde enero de 2025 '
+                 'gobierna con CC y Vox, en minoría.'),
+    titulo=lambda x: f'El PSOE ganó en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones de Arona y gobierna el PP',
+    entradilla=lambda x: (f'El PSOE sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 8 de 25 concejales; el PP, 5. Fátima Lemes es alcaldesa con un pacto, '
+                          f'y la participación fue del {x["p1"](x["C"]["m23_part"])} %.'),
+    tuit=lambda x: (f'Arona, mayo de 2023: el PSOE gana en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones, pero la alcaldesa es Fátima Lemes, del PP.\n\n'
+                    'El mapa, sección a sección:'),
+)
+
+# ------------------------------------------------------------------------------------------------------- VÉLEZ-MÁLAGA
+VEL_WIKI = 'https://es.wikipedia.org/wiki/V%C3%A9lez-M%C3%A1laga'
+VEL_26 = 'https://www.elespanol.com/malaga/velez-malaga/20261019/velez-malaga-inicia-proceso-elegir-nuevo-alcalde-dimision-jesus-lupianez/1003744425937_0.html'
+VEL_26B = 'https://www.elespanol.com/malaga/velez-malaga/20261030/nuevo-alcalde-velez-malaga-jesus-maria-claros-reestructura-gobierno-reparten-concejalias/1003744441641_0.html'
+ciudad_generica(
+    '29094', slug='velez-malaga-municipales-23m', fecha='2026-12-12', encuestas='velez-malaga', lugar='Vélez-Málaga',
+    alias={'G.I.P.M.T.M.': 'GIPMTM', 'AxSI': 'UA', 'UA': 'UA'},
+    nombres={'GIPMTM': 'GIPMTM (Torre del Mar)', 'UA': 'Andalucía por Sí', 'CON ANDALUCÍA': 'Con Andalucía', 'POR MI PUEBLO': 'Por Mi Pueblo'},
+    cortos={'GIPMTM': 'GIPMTM', 'UA': 'AxSí'},
+    lista_g1='la del PP de Jesús Lupiáñez',
+    investidura=(f'Jesús Lupiáñez (PP) fue elegido alcalde en 2023 con los votos del PP y del GIPMTM, el partido de Torre del Mar: 15 de los 25 concejales '
+                 f'({lk(VEL_WIKI, "Wikipedia")}). {lk(VEL_26, "Dimitió en octubre de 2026")}, y {lk(VEL_26B, "Jesús María Claros (PP) es el alcalde")}.'),
+    h2_alcaldes='PSOE y PP se han alternado desde 1979',
+    alcaldes_txt=[
+        f'El PSOE gobernó Vélez-Málaga casi sin interrupción hasta 2007, con Juan Gámez, José Manuel Salcedo y Antonio Souvirón. Desde entonces se han alternado el PP, '
+        f'con Francisco Delgado, y el PSOE, con Salomé Arroyo y, de 2015 a 2023, Antonio Moreno Ferrer, que gobernó con el GIPMTM ({lk(VEL_WIKI, "Wikipedia, Vélez-Málaga")}).'],
+    alcaldes=[('Juan Gámez', 'PSOE', 'PSOE', '1979', '1987'), ('José Manuel Salcedo', 'PSOE', 'PSOE', '1987', '1991'), ('Juan Gámez', 'Progreso de la Axarquía', 'LOCAL', '1991', '1992'),
+              ('José Manuel Salcedo', 'PSOE', 'PSOE', '1992', '1995'), ('Francisco Toboso', 'PP', 'PP', '1995', '1996'), ('Antonio Souvirón', 'PSOE', 'PSOE', '1996', '2007'),
+              ('Francisco Delgado', 'PP', 'PP', '2007', '2008'), ('Salomé Arroyo', 'PSOE', 'PSOE', '2008', '2011'), ('Francisco Delgado', 'PP', 'PP', '2011', '2015'),
+              ('Antonio Moreno Ferrer', 'PSOE', 'PSOE', '2015', '2023'), ('Jesús Lupiáñez', 'PP', 'PP', '2023', '2026'), ('Jesús María Claros', 'PP', 'PP', '2026', 'en el cargo')],
+    fuente_alcaldes=_fa([(VEL_WIKI, 'Wikipedia, Vélez-Málaga'), (VEL_26B, 'El Español (30-10-2026)')]),
+    fuentes=[(VEL_WIKI, 'Wikipedia, Vélez-Málaga (alcaldes desde 1979)'), (VEL_26, 'El Español, dimisión de Jesús Lupiáñez (19-10-2026)'),
+             (VEL_26B, 'El Español, Jesús María Claros, nuevo alcalde (30-10-2026)')],
+    faq_alcalde=('Jesús María Claros (PP), desde octubre de 2026, tras la dimisión de Jesús Lupiáñez, elegido en 2023 con los votos del PP y del GIPMTM. '
+                 'En 2023 el PP sacó 9 de los 25 concejales.'),
+    titulo=lambda x: f'El PP ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Vélez-Málaga y el partido de Torre del Mar, en {_sec(x, "GIPMTM")}',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 9 de 25 concejales; el GIPMTM y Andalucía por Sí, 6 cada uno. '
+                          f'En el 29N, el PP ganó en {_sec(x, "PP", "g26")} secciones.'),
+    tuit=lambda x: (f'Vélez-Málaga, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones; el partido de Torre del Mar, en {_sec(x, "GIPMTM")}.\n\n'
+                    'El mapa, sección a sección:'),
+)
+
+# ---------------------------------------------------------------------------------------------------------- VALDEMORO
+VAL_WIKI = 'https://es.wikipedia.org/wiki/Valdemoro'
+ciudad_generica(
+    '28161', slug='valdemoro-municipales-23m', fecha='2026-12-12', encuestas='valdemoro', lugar='Valdemoro',
+    alias={'MM-VQ VALDEMORO': 'MM', 'MMV': 'MM'},
+    nombres={'MM': 'Más Madrid', 'VEXVAL': 'Vecinos por Valdemoro', 'PODEMOS-AV': 'Podemos', 'PODEMOS': 'Podemos'},
+    lista_g1='la del PP de David Conde',
+    investidura=(f'David Conde (PP), cabeza de la lista más votada, {lk(TO_MAD23, "es alcalde desde 2023")}. El PP sacó 11 de los 25 concejales.'),
+    h2_alcaldes='Nueve alcaldes desde 1979',
+    alcaldes_txt=[
+        f'José Huete (PSOE) fue alcalde de 1983 a 1999. El PP gobernó de 1999 a 2015, con Francisco Granados, José Miguel Moreno, José Carlos Boza y David Conde. '
+        f'De 2015 a 2023 hubo tres alcaldes: Guillermo Gross (Ciudadanos), Serafín Faraldos (PSOE) y Sergio Parra (Ciudadanos) ({lk(VAL_WIKI, "Wikipedia, Valdemoro")}).'],
+    alcaldes=[('Antonio Pariente', 'UCD', 'UCD', '1979', '1983'), ('José Huete', 'PSOE', 'PSOE', '1983', '1999'), ('Francisco Granados', 'PP', 'PP', '1999', '2003'),
+              ('José Miguel Moreno', 'PP', 'PP', '2003', '2011'), ('José Carlos Boza', 'PP', 'PP', '2011', '2014'), ('David Conde', 'PP', 'PP', '2014', '2015'),
+              ('Guillermo Gross', 'Ciudadanos', 'CS', '2015', '2017'), ('Serafín Faraldos', 'PSOE', 'PSOE', '2017', '2019'),
+              ('Sergio Parra', 'Ciudadanos', 'CS', '2019', '2023'), ('David Conde', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(VAL_WIKI, 'Wikipedia, Valdemoro'), (TO_MAD23, 'The Objective (19-6-2023)')]),
+    fuentes=[(VAL_WIKI, 'Wikipedia, Valdemoro (alcaldes desde 1979)'), (TO_MAD23, 'The Objective, los alcaldes de la Comunidad de Madrid (19-6-2023)')],
+    faq_alcalde='David Conde (PP), alcalde desde 2023; ya lo había sido de 2014 a 2015. En las municipales de 2023 el PP sacó 11 de los 25 concejales.',
+    titulo=lambda x: f'El PP ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Valdemoro y recuperó la alcaldía',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 11 de 25 concejales. De 2015 a 2023 Valdemoro tuvo tres alcaldes, '
+                          f'de Ciudadanos y del PSOE.'),
+    tuit=lambda x: (f'Valdemoro, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y recupera la alcaldía.\n\n'
+                    'El mapa, sección a sección:'),
+)
+
+# ------------------------------------------------------------------------------------------------------------- TOLEDO
+TOL_WIKI = 'https://es.wikipedia.org/wiki/Toledo'
+TOL_23 = 'https://www.eldiario.es/castilla-la-mancha/politica/acuerdo-gobernar-toledo-coalicion-pp-otorgar-alcaldia-carlos-velazquez_1_10298005.html'
+ciudad_generica(
+    '45168', slug='toledo-municipales-23m', fecha='2026-12-12', encuestas='toledo', lugar='Toledo',
+    alias={'UNIDAS - IU - PODEMOS': 'IU', 'Podemos-IU': 'IU'},
+    nombres={'IU': 'IU-Podemos', 'PRIMERO TOLEDO': 'Primero Toledo', 'GANEMOS': 'Ganemos'},
+    lista_g1='la del PSOE de Milagros Tolón',
+    investidura=(f'El PSOE fue la lista más votada, con 11 de los 25 concejales, pero {lk(TOL_23, "PP y Vox pactaron un gobierno de coalición")} y Carlos Velázquez '
+                 f'(PP) es alcalde con los 9 concejales del PP y los 4 de Vox.'),
+    h2_alcaldes='PSOE y PP, con dieciséis años de Page y Tolón',
+    alcaldes_txt=[
+        f'Juan Ignacio de Mesa (UCD) fue el primer alcalde de la democracia. PSOE y PP se alternaron hasta 1999; José Manuel Molina (PP) gobernó de 1999 a 2007, y el PSOE '
+        f'dieciséis años: Emiliano García-Page, de 2007 a 2015, y Milagros Tolón, de 2015 a 2023 ({lk(TOL_WIKI, "Wikipedia, Toledo")}).'],
+    alcaldes=[('Juan Ignacio de Mesa', 'UCD', 'UCD', '1979', '1983'), ('Joaquín Sánchez Garrido', 'PSOE', 'PSOE', '1983', '1987'),
+              ('José Manuel Molina', 'PP', 'PP', '1987', '1991'), ('Joaquín Sánchez Garrido', 'PSOE', 'PSOE', '1991', '1995'), ('Agustín Conde', 'PP', 'PP', '1995', '1999'),
+              ('José Manuel Molina', 'PP', 'PP', '1999', '2007'), ('Emiliano García-Page', 'PSOE', 'PSOE', '2007', '2015'), ('Milagros Tolón', 'PSOE', 'PSOE', '2015', '2023'),
+              ('Carlos Velázquez', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(TOL_WIKI, 'Wikipedia, Toledo'), (TOL_23, 'elDiario.es (2023)')]),
+    fuentes=[(TOL_WIKI, 'Wikipedia, Toledo (alcaldes desde 1979)'), (TOL_23, 'elDiario.es, acuerdo de PP y Vox para gobernar Toledo (2023)')],
+    faq_alcalde='Carlos Velázquez (PP), alcalde desde 2023 con un pacto con Vox, aunque la lista más votada fue la del PSOE.',
+    titulo=lambda x: f'El PSOE ganó en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones de Toledo y gobierna el PP con Vox',
+    entradilla=lambda x: (f'El PSOE sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 11 de 25 concejales; el PP, 9, y Vox, 4. En el 29N, el PP ganó en '
+                          f'{_sec(x, "PP", "g26")} secciones.'),
+    tuit=lambda x: (f'Toledo, mayo de 2023: el PSOE gana en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones.\nToledo, 29N: el PP gana en {_sec(x, "PP", "g26")}.\n\n'
+                    'Gobiernan PP y Vox. El mapa de las dos elecciones, sección a sección:'),
+)
+
+# ------------------------------------------------------------------------------------------------------------ MELILLA
+MEL_WIKI = 'https://es.wikipedia.org/wiki/Presidente_de_la_Ciudad_Aut%C3%B3noma_de_Melilla'
+MEL_23 = 'https://www.boe.es/boe/dias/2023/07/08/pdfs/BOE-A-2023-15836.pdf'
+ciudad_generica(
+    '52001', slug='melilla-municipales-23m', fecha='2026-12-12', encuestas='melilla', lugar='Melilla',
+    escala_txt=(f'. Lo fija el {lk("https://www.boe.es/buscar/act.php?id=BOE-A-1995-6359", "Estatuto de Autonomía")} (artículo 7): la Asamblea tiene 25 miembros, '
+                f'que son también los concejales de la ciudad. '),
+    alias={'ADELANTE MELILLA': 'ADELANTE'},
+    nombres={'CPM': 'Coalición por Melilla', 'SML': 'Somos Melilla', 'ADELANTE': 'Adelante Melilla', 'GIL': 'GIL', 'PODEMOS': 'Podemos'},
+    cortos={'CPM': 'CpM'},
+    lista_g1='la del PP de Juan José Imbroda',
+    investidura=(f'Juan José Imbroda (PP) {lk(MEL_23, "fue elegido presidente por la Asamblea el 7 de julio de 2023")}, con la mayoría absoluta de su partido: 14 '
+                 f'de los 25 diputados, que son también los concejales de la ciudad. El presidente es, a la vez, el alcalde.'),
+    h2_alcaldes='Los presidentes desde el Estatuto de 1995',
+    alcaldes_txt=[
+        f'Desde el Estatuto de Autonomía de 1995, la Asamblea elige al presidente de la Ciudad. Juan José Imbroda lo ha sido desde 2000, primero con la UPM y desde 2003 '
+        f'con el PP, salvo de 2019 a 2023, cuando gobernó Eduardo de Castro, de Ciudadanos, con Coalición por Melilla y el PSOE ({lk(MEL_WIKI, "Wikipedia, presidentes de Melilla")}).'],
+    alcaldes=[('Ignacio Velázquez', 'PP', 'PP', '1995', '1998'), ('Enrique Palacios', 'independiente', 'LOCAL', '1998', '1999'),
+              ('Mustafa Aberchán', 'Coalición por Melilla', 'LOCAL', '1999', '2000'), ('Juan José Imbroda', 'UPM y PP', 'PP', '2000', '2019'),
+              ('Eduardo de Castro', 'Ciudadanos', 'CS', '2019', '2023'), ('Juan José Imbroda', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(MEL_WIKI, 'Wikipedia, presidentes de Melilla'), (MEL_23, 'BOE (8-7-2023)')]),
+    fuentes=[(MEL_WIKI, 'Wikipedia, presidentes de la Ciudad Autónoma de Melilla'), (MEL_23, 'BOE, Real Decreto 605/2023 de nombramiento del presidente (8-7-2023)')],
+    faq_alcalde='Juan José Imbroda (PP), presidente desde julio de 2023; ya lo fue de 2000 a 2019. En 2023 el PP sacó 14 de los 25 diputados, la mayoría absoluta.',
+    titulo=lambda x: f'El PP ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Melilla; en el 29N, el PSOE ganó en {_sec(x, "PSOE", "g26")}',
+    entradilla=lambda x: (f'El PP de Imbroda sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 14 de los 25 diputados de la Asamblea; Coalición por Melilla '
+                          f'ganó en {_sec(x, "CPM")} secciones. En el 29N, el PSOE fue el más votado.'),
+    tuit=lambda x: (f'Melilla, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones.\nMelilla, 29N: el PSOE gana en {_sec(x, "PSOE", "g26")}.\n\n'
+                    'El mapa de las dos elecciones, sección a sección:'),
+)
+
+# ------------------------------------------------------------------------------------------------- SANT BOI DE LLOBREGAT
+SBO_WIKI = 'https://es.wikipedia.org/wiki/Sant_Boi_de_Llobregat'
+ciudad_generica(
+    '08200', slug='sant-boi-municipales-23m', fecha='2026-12-12', encuestas='sant-boi', lugar='Sant Boi de Llobregat', corto_nombre='Sant Boi', **CAT,
+    alias={'ERC - AM': 'ERC', 'SBeC-ECG': 'ECP', 'SBECP-C': 'ECP', 'PODEM-Esquerra Unitaria': 'PODEM', 'CM': 'JUNTS'},
+    nombres={'PSOE': 'PSC', 'ERC': 'ERC', 'ECP': 'Sant Boi en Comú', 'PODEM': 'Podem', 'JUNTS': 'Junts'},
+    lista_g1='la del PSC de Lluïsa Moret',
+    investidura=(f'Lluïsa Moret (PSC), alcaldesa desde 2014, siguió en el cargo tras las municipales de 2023 con la mayoría absoluta de su partido: 16 de los 25 concejales '
+                 f'({lk(SBO_WIKI, "Wikipedia")}).'),
+    h2_alcaldes='Cuatro alcaldes, todos del PSC',
+    alcaldes_txt=[
+        f'El PSC ha gobernado Sant Boi desde 1979: Xavier Vila, de 1979 a 1997; Montserrat Gibert, de 1997 a 2007; Jaume Bosch, de 2007 a 2014, y desde entonces '
+        f'Lluïsa Moret, que preside también la Diputación de Barcelona ({lk(SBO_WIKI, "Wikipedia, Sant Boi de Llobregat")}).'],
+    alcaldes=[('Xavier Vila', 'PSC', 'PSOE', '1979', '1997'), ('Montserrat Gibert', 'PSC', 'PSOE', '1997', '2007'), ('Jaume Bosch', 'PSC', 'PSOE', '2007', '2014'),
+              ('Lluïsa Moret', 'PSC', 'PSOE', '2014', 'en el cargo')],
+    fuente_alcaldes=_fa([(SBO_WIKI, 'Wikipedia, Sant Boi de Llobregat')]),
+    fuentes=[(SBO_WIKI, 'Wikipedia, Sant Boi de Llobregat (alcaldes desde 1979)')],
+    faq_alcalde='Lluïsa Moret (PSC), alcaldesa desde 2014. En las municipales de 2023 el PSC sacó 16 de los 25 concejales, la mayoría absoluta.',
+    titulo=lambda x: f'El PSC ganó en las {x["C"]["secciones"]} secciones de Sant Boi, que gobierna desde 1979',
+    entradilla=lambda x: (f'El PSC de Lluïsa Moret sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 16 de 25 concejales, la mayoría absoluta. '
+                          f'En el 29N fue también el más votado, con el {x["p1"](x["C"]["g26_g1_pct"])} %.'),
+    tuit=lambda x: (f'Sant Boi de Llobregat, mayo de 2023: el PSC gana en las {x["C"]["secciones"]} secciones.\n\n'
+                    'Cuatro alcaldes desde 1979, todos del PSC. El mapa, sección a sección:'),
+)
+
+# --------------------------------------------------------------------------------------------------------- FUENGIROLA
+FUE_WIKI = 'https://es.wikipedia.org/wiki/Fuengirola'
+ciudad_generica(
+    '29054', slug='fuengirola-municipales-23m', fecha='2026-12-12', encuestas='fuengirola', lugar='Fuengirola',
+    alias={'IU ANDALUCIA': 'IU', 'CON ANDALUCÍA': 'IU'},
+    nombres={'IU': 'IU-Con Andalucía', 'PODEMOS': 'Podemos'},
+    lista_g1='la del PP de Ana Mula',
+    investidura=(f'Ana Mula (PP), alcaldesa desde 2014, siguió en el cargo tras las municipales de 2023 con la mayoría absoluta de su partido: 15 de los 25 concejales '
+                 f'({lk(FUE_WIKI, "Wikipedia")}).'),
+    h2_alcaldes='El PP gobierna desde 1995',
+    alcaldes_txt=[
+        f'El PSOE gobernó Fuengirola hasta 1991, con Luis Pagán y Sancho Adam. Esperanza Oña (PP) fue alcaldesa de 1991 a 1993 y, tras dos años de Pagán, de 1995 '
+        f'a 2014. Desde entonces lo es Ana Mula ({lk(FUE_WIKI, "Wikipedia, Fuengirola")}).'],
+    alcaldes=[('Luis Pagán', 'PSOE', 'PSOE', '1979', '1983'), ('Sancho Adam', 'PSOE', 'PSOE', '1983', '1991'), ('Esperanza Oña', 'PP', 'PP', '1991', '1993'),
+              ('Luis Pagán', 'PSOE', 'PSOE', '1993', '1995'), ('Esperanza Oña', 'PP', 'PP', '1995', '2014'), ('Ana Mula', 'PP', 'PP', '2014', 'en el cargo')],
+    fuente_alcaldes=_fa([(FUE_WIKI, 'Wikipedia, Fuengirola')]),
+    fuentes=[(FUE_WIKI, 'Wikipedia, Fuengirola (alcaldes desde 1979)')],
+    faq_alcalde='Ana Mula (PP), alcaldesa desde 2014. En las municipales de 2023 el PP sacó 15 de los 25 concejales, la mayoría absoluta.',
+    titulo=lambda x: f'El PP ganó en las {x["C"]["secciones"]} secciones de Fuengirola, con el {x["p1"](x["C"]["m23_g1_pct"])} %',
+    entradilla=lambda x: (f'El PP de Ana Mula sacó en mayo de 2023 15 de 25 concejales, la mayoría absoluta. En el 29N fue también el más votado, con el '
+                          f'{x["p1"](x["C"]["g26_g1_pct"])} %.'),
+    tuit=lambda x: (f'Fuengirola, mayo de 2023: el PP gana en las {x["C"]["secciones"]} secciones, con el {x["p1"](x["C"]["m23_g1_pct"])} %.\n\n'
+                    'El mapa, sección a sección:'),
+)
+
+# ----------------------------------------------------------------------------------------------------------- ORIHUELA
+ORI_WIKI = 'https://es.wikipedia.org/wiki/Orihuela'
+ORI_22 = 'https://alicanteplaza.es/prospera-la-mocion-de-censura-en-orihuela-carolina-gracia-es-la-nueva-alcaldesa'
+ORI_23 = 'https://alicanteplaza.es/alicanteplaza/vegara-investido-alcalde-de-orihuela-entre-las-criticas-de-la-oposicion-por-el-pacto-con-vox'
+ciudad_generica(
+    '03099', slug='orihuela-municipales-23m', fecha='2026-12-12', encuestas='orihuela', lugar='Orihuela',
+    alias={'COMPROMÍS M': 'COMP', 'ACUERDO PARA GANAR': 'CAMBIEMOS', 'UP': 'CAMBIEMOS'},
+    nombres={'CAMBIEMOS': 'Cambiemos Orihuela', 'PIOC': 'PIOC', 'COMP': 'Compromís'},
+    lista_g1='la del PP de José Vegara',
+    investidura=(f'José Vegara (PP) {lk(ORI_23, "fue elegido alcalde en 2023 con un pacto con Vox")}: 14 de los 25 concejales, 10 del PP y 4 de Vox.'),
+    h2_alcaldes='El PP, salvo cuatro años de Los Verdes y una moción del PSOE',
+    alcaldes_txt=[
+        f'El PP y antes AP han gobernado Orihuela casi siempre desde 1986: Luis Fernando Cartagena, José Manuel Medina, Mónica Lorente y Emilio Bascuñana. Monserrate '
+        f'Guillén, de Los Verdes, fue alcaldesa de 2011 a 2015, y Carolina Gracia (PSOE) {lk(ORI_22, "lo fue tras una moción de censura")} en abril de 2022, con '
+        f'Ciudadanos y Cambiemos ({lk(ORI_WIKI, "Wikipedia, Orihuela")}).'],
+    alcaldes=[('Francisco García Ortuño', 'UCD', 'UCD', '1979', '1982'), ('Antonio Lozano', 'PSOE', 'PSOE', '1982', '1983'), ('Vicente Escudero', 'PSOE', 'PSOE', '1983', '1986'),
+              ('Luis Fernando Cartagena', 'AP y PP', 'PP', '1986', '1995'), ('José Manuel Medina', 'PP', 'PP', '1995', '2007'), ('Mónica Lorente', 'PP', 'PP', '2007', '2011'),
+              ('Monserrate Guillén', 'Los Verdes', 'IZQ', '2011', '2015'), ('Emilio Bascuñana', 'PP', 'PP', '2015', '2022'), ('Carolina Gracia', 'PSOE', 'PSOE', '2022', '2023'),
+              ('José Vegara', 'PP', 'PP', '2023', 'en el cargo')],
+    fuente_alcaldes=_fa([(ORI_WIKI, 'Wikipedia, Orihuela'), (ORI_22, 'Alicante Plaza (2022)'), (ORI_23, 'Alicante Plaza (2023)')]),
+    fuentes=[(ORI_WIKI, 'Wikipedia, Orihuela (alcaldes desde 1979)'), (ORI_22, 'Alicante Plaza, la moción de censura de 2022'),
+             (ORI_23, 'Alicante Plaza, Vegara, investido alcalde con el pacto con Vox (2023)')],
+    faq_alcalde='José Vegara (PP), alcalde desde 2023 con un pacto con Vox. En las municipales de 2023 el PP sacó 10 de los 25 concejales.',
+    titulo=lambda x: f'El PP ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Orihuela y gobierna con Vox',
+    entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 10 de 25 concejales, y José Vegara es alcalde con los 4 de Vox. '
+                          f'En el 29N, el PP ganó en {_sec(x, "PP", "g26")} secciones.'),
+    tuit=lambda x: (f'Orihuela, mayo de 2023: el PP gana en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones y gobierna con Vox.\n\n'
+                    'El mapa, sección a sección:'),
 )

@@ -28,7 +28,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MESES_ABR = {'ene': 'enero', 'feb': 'febrero', 'mar': 'marzo', 'abr': 'abril', 'may': 'mayo', 'jun': 'junio',
              'jul': 'julio', 'ago': 'agosto', 'sep': 'septiembre', 'sept': 'septiembre', 'oct': 'octubre',
              'nov': 'noviembre', 'dic': 'diciembre'}
-TOTALES = r'^(total|totales|suma|en total|todos|todas|españa(?! vaciada)|comunitat|comunidad|conjunto|cataluña|catalunya|andalucía|euskadi|país vasco)\b'
+TOTALES = r'^(total|totales|suma|en total|todos|todas|españa(?! vaciada)|comunitat|comunidad|conjunto|cataluña|catalunya|andalucía(?! por sí)|euskadi|país vasco)\b'
 
 
 def _txt(s):

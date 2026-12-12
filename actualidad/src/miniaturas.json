@@ -1420,6 +1420,10 @@
   "figura": 0
  },
  {
+  "slug": "arona-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "badajoz-municipales-23m",
   "figura": 0
  },
@@ -1484,7 +1488,15 @@
   "figura": 0
  },
  {
+  "slug": "el-puerto-de-santa-maria-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "elche-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "fuengirola-municipales-23m",
   "figura": 0
  },
  {
@@ -1580,6 +1592,10 @@
   "figura": 0
  },
  {
+  "slug": "melilla-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "mijas-municipales-23m",
   "figura": 0
  },
@@ -1589,6 +1605,10 @@
  },
  {
   "slug": "murcia-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "orihuela-municipales-23m",
   "figura": 0
  },
  {
@@ -1609,6 +1629,10 @@
  },
  {
   "slug": "parla-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "pozuelo-de-alarcon-municipales-23m",
   "figura": 0
  },
  {
@@ -1637,6 +1661,10 @@
  },
  {
   "slug": "san-sebastian-de-los-reyes-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "sant-boi-municipales-23m",
   "figura": 0
  },
  {
@@ -1676,6 +1704,10 @@
   "figura": 0
  },
  {
+  "slug": "toledo-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "torrejon-de-ardoz-municipales-23m",
   "figura": 0
  },
@@ -1688,11 +1720,19 @@
   "figura": 0
  },
  {
+  "slug": "valdemoro-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "valencia-municipales-23m",
   "figura": 0
  },
  {
   "slug": "valladolid-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "velez-malaga-municipales-23m",
   "figura": 0
  },
  {

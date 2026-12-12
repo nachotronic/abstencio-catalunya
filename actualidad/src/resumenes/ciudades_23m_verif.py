@@ -563,6 +563,22 @@ MANUAL['el-ejido-municipales-23m'].update({
     'el PSOE, en 2 (1986 y 1989)': {'2': ('c', "{V}['gen_cuenta']['PSOE']")}})
 MANUAL['chiclana-municipales-23m'] = {'alcalde con 13 votos': {'13': ('c', "{V}['m23_PSOE-A_esc'] + {V}['m23_IU ANDALUCIA_esc']")}}
 
+# Tanda 9
+MANUAL['el-puerto-de-santa-maria-municipales-23m'] = {'con quince años de Hernán': ('e', 'https://es.wikipedia.org/wiki/El_Puerto_de_Santa_Mar%C3%ADa')}
+MANUAL['arona-municipales-23m'] = {'con tres alcaldes': ('e', 'https://es.wikipedia.org/wiki/Arona_(Santa_Cruz_de_Tenerife)')}
+MANUAL['valdemoro-municipales-23m'] = {'tuvo tres alcaldes': ('e', 'https://es.wikipedia.org/wiki/Valdemoro'), 'hubo tres alcaldes': ('e', 'https://es.wikipedia.org/wiki/Valdemoro'),
+                                       'Nueve alcaldes desde': ('e', 'https://es.wikipedia.org/wiki/Valdemoro')}
+MANUAL['toledo-municipales-23m'] = {'dieciséis años': ('e', 'https://es.wikipedia.org/wiki/Toledo')}
+MANUAL['sant-boi-municipales-23m'] = {'Cuatro alcaldes': ('e', 'https://es.wikipedia.org/wiki/Sant_Boi_de_Llobregat')}
+MANUAL['orihuela-municipales-23m'] = {'cuatro años de Los Verdes': ('e', 'https://es.wikipedia.org/wiki/Orihuela')}
+
+MANUAL['arona-municipales-23m'].update({'Coalición Canaria (16,4 %, 5)': {'5': ('c', "{V}['m23_CCA_esc']")},
+                                        'con 12 de los 25': ('e', 'https://tenerifeweekly.com/2025/01/30/pp-and-cc-put-vox-for-the-first-time-in-a-government-in-tenerife')})
+MANUAL['velez-malaga-municipales-23m'] = {'Torre del Mar: 15 de los 25': {'15': ('c', "{V}['m23_PP_esc'] + {V}['m23_GIPMTM_esc']"), '25': ('c', "{V}['m23_esc']")},
+                                          'Andalucía por Sí (20,4 %, 6)': {'6': ('c', "{V}['m23_UA_esc']")}}
+MANUAL['sant-boi-municipales-23m'].update({'el PP (8,0 %, 2)': {'2': ('c', "{V}['m23_PP_esc']")}, 'Vox (7,5 %, 2)': {'2': ('c', "{V}['m23_VOX_esc']")}, 'Comú (6,3 %, 2)': {'2': ('c', "{V}['m23_SBECP-C_esc']")}})
+MANUAL['valdemoro-municipales-23m'].update({'Vox, en 1 (nov': {'1': ('c', "{V}['gen_cuenta']['VOX']")}})
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)

@@ -645,10 +645,13 @@ def ciudad(cod):
             'Concejales: escala del art. 179 de la Ley Electoral con el padrón del 1 de enero anterior a cada elección (de 1999 en adelante) y ley D\'Hondt con la barrera del 5 %. '
             'Generales: Interior, sin voto exterior; 29N, escrutinio provisional. Secciones censales de 2023 (las del 29N que no existían en 2023 quedan sin color). '
             'Renta: INE, Atlas de Distribución de Renta de los Hogares. Padrón: INE. Script: actualidad/src/resumenes/ciudades_23m.py.')
-    pieza(SLUG, P['corto'], P['titulo'], P['entradilla'], FECHA, cuerpo, P['preguntas'], enlaces, foot, scripts=scripts)
+    fecha_iso = TX.get('fecha', '2026-12-11')   # las 80 primeras, del 11-12-2026; desde la 81, la fecha de su tanda
+    MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
+    fecha_txt = f'{int(fecha_iso[8:])} de {MESES[int(fecha_iso[5:7]) - 1]} de {fecha_iso[:4]}'
+    pieza(SLUG, P['corto'], P['titulo'], P['entradilla'], fecha_txt, cuerpo, P['preguntas'], enlaces, foot, scripts=scripts)
     CIF_DIR.mkdir(parents=True, exist_ok=True)
     (CIF_DIR / f'{SLUG}.json').write_text(json.dumps({'slug': SLUG, 'cod': cod, 'nombre': nombre, 'titulo': P['titulo'], 'entradilla': P['entradilla'], 'tuit': P['tuit'], 'lugar': TX['lugar'],
-                                                       'antetitulo': TX['antetitulo'], 'fuentes': TX['fuentes'], 'variables': C},
+                                                       'antetitulo': TX['antetitulo'], 'fecha': fecha_iso, 'fuentes': TX['fuentes'], 'variables': C},
                                                       ensure_ascii=False, indent=1, default=float), encoding='utf-8')
     print(SLUG, '|', P['titulo'], '|', P['entradilla'])
     print('  ', {k: (round(v, 2) if isinstance(v, float) else v) for k, v in C.items() if not isinstance(v, dict)})

@@ -33,7 +33,7 @@ X = '/mnt/project-files/generales/datos/extra/'
 OUT = pathlib.Path('/mnt/project-files/ciudades-23m/datos')   # fuera del repositorio: son datos de trabajo (11 MB)
 PADRON = sys.argv[1] if len(sys.argv) > 1 else '/mnt/project-files/ciudades-23m/padron_series.json'
 
-# Las 80 más pobladas según las cifras oficiales a 1-1-2026 (Real Decreto 1089/2026): código, nombre corto, slug
+# Las 130 más pobladas según las cifras oficiales a 1-1-2026 (Real Decreto 1089/2026): código, nombre corto, slug
 CIUDADES = [
     ('28079', 'Madrid', 'madrid'), ('08019', 'Barcelona', 'barcelona'), ('46250', 'València', 'valencia'),
     ('50297', 'Zaragoza', 'zaragoza'), ('41091', 'Sevilla', 'sevilla'), ('29067', 'Málaga', 'malaga'),
@@ -65,6 +65,23 @@ CIUDADES = [
     ('29070', 'Mijas', 'mijas'), ('19130', 'Guadalajara', 'guadalajara'), ('08073', 'Cornellà de Llobregat', 'cornella'),
     ('04902', 'El Ejido', 'el-ejido'), ('46244', 'Torrent', 'torrent'), ('11031', 'San Fernando', 'san-fernando'),
     ('11015', 'Chiclana de la Frontera', 'chiclana'),
+    # de la 81 a la 580 (Nacho, 12-12: «Haz otros 50» y, enseguida, «Haz 500»)
+    ('28115', 'Pozuelo de Alarcón', 'pozuelo-de-alarcon'), ('11027', 'El Puerto de Santa María', 'el-puerto-de-santa-maria'), ('38006', 'Arona', 'arona'),
+    ('29094', 'Vélez-Málaga', 'velez-malaga'), ('28161', 'Valdemoro', 'valdemoro'), ('45168', 'Toledo', 'toledo'), ('52001', 'Melilla', 'melilla'),
+    ('08200', 'Sant Boi de Llobregat', 'sant-boi'), ('29054', 'Fuengirola', 'fuengirola'), ('03099', 'Orihuela', 'orihuela'),
+    ('45165', 'Talavera de la Reina', 'talavera-de-la-reina'), ('46131', 'Gandia', 'gandia'), ('51001', 'Ceuta', 'ceuta'),
+    ('36038', 'Pontevedra', 'pontevedra'), ('08184', 'Rubí', 'rubi'), ('08113', 'Manresa', 'manresa'), ('03031', 'Benidorm', 'benidorm'),
+    ('29051', 'Estepona', 'estepona'), ('30027', 'Molina de Segura', 'molina-de-segura'), ('28049', 'Coslada', 'coslada'),
+    ('35022', 'Santa Lucía de Tirajana', 'santa-lucia-de-tirajana'), ('29025', 'Benalmádena', 'benalmadena'), ('34120', 'Palencia', 'palencia'),
+    ('41004', 'Alcalá de Guadaíra', 'alcala-de-guadaira'), ('46190', 'Paterna', 'paterna'), ('13034', 'Ciudad Real', 'ciudad-real'),
+    ('33004', 'Avilés', 'aviles'), ('48044', 'Getxo', 'getxo'), ('46220', 'Sagunto', 'sagunto'), ('28080', 'Majadahonda', 'majadahonda'),
+    ('08307', 'Vilanova i la Geltrú', 'vilanova-i-la-geltru'), ('29901', 'Torremolinos', 'torremolinos'), ('35004', 'Arrecife', 'arrecife'),
+    ('08056', 'Castelldefels', 'castelldefels'), ('11032', 'Sanlúcar de Barrameda', 'sanlucar-de-barrameda'), ('08301', 'Viladecans', 'viladecans'),
+    ('28047', 'Collado Villalba', 'collado-villalba'), ('28022', 'Boadilla del Monte', 'boadilla-del-monte'), ('08169', 'El Prat de Llobregat', 'el-prat'),
+    ('08096', 'Granollers', 'granollers'), ('15036', 'Ferrol', 'ferrol'), ('11022', 'La Línea de la Concepción', 'la-linea'),
+    ('20045', 'Irun', 'irun'), ('24115', 'Ponferrada', 'ponferrada'), ('28013', 'Aranjuez', 'aranjuez'), ('03009', 'Alcoy', 'alcoy'),
+    ('28014', 'Arganda del Rey', 'arganda-del-rey'), ('03122', 'San Vicente del Raspeig', 'san-vicente-del-raspeig'),
+    ('28045', 'Colmenar Viejo', 'colmenar-viejo'), ('06083', 'Mérida', 'merida'),
 ]
 CODS = [c for c, *_ in CIUDADES]
 
@@ -188,8 +205,9 @@ def padron():
         for nombre, serie in filas:
             for c in CODS:
                 if serie.get('2026') == M.at[c, 'pob26'] and serie.get('2022') == M.at[c, 'pob22']:
-                    assert c not in out, c
-                    out[c] = {int(k): int(v) for k, v in serie.items() if v is not None}
+                    d = {int(k): int(v) for k, v in serie.items() if v is not None}
+                    assert out.get(c, d) == d, c   # Ceuta y Melilla salen dos veces (la provincia y el municipio), con la misma serie
+                    out[c] = d
     assert len(out) == len(CODS), sorted(set(CODS) - set(out))
     return out
 

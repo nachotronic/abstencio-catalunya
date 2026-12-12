@@ -1,0 +1,291 @@
+{
+  "pieza": "sant-boi-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSC ganó en las 50 secciones de Sant Boi,",
+      "cifra": "50",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Moret sacó en mayo de 2023 el 48,4 % y 16 de 25 concejales,",
+      "cifra": "48,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 48,4 % y 16 de 25 concejales, la",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 48,4 % y 16 de 25 concejales, la mayoría",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 35,1 %.",
+      "cifra": "35,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PSC de Lluïsa Moret: 15.019 votos, el 48,4 % de",
+      "cifra": "15.019",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Lluïsa Moret: 15.019 votos, el 48,4 % de los válidos, y",
+      "cifra": "48,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "48,4 % de los válidos, y 16 de los 25 concejales.",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 16 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (11,8 %, 3), el PP (8,0 %,",
+      "cifra": "11,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (11,8 %, 3), el PP (8,0 %, 2),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "pleno ERC (11,8 %, 3), el PP (8,0 %, 2), Vox (7,5 %, 2)",
+      "cifra": "8,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(11,8 %, 3), el PP (8,0 %, 2), Vox (7,5 %, 2) y Sant",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "3), el PP (8,0 %, 2), Vox (7,5 %, 2) y Sant Boi en",
+      "cifra": "7,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "PP (8,0 %, 2), Vox (7,5 %, 2) y Sant Boi en Comú",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "%, 2) y Sant Boi en Comú (6,3 %, 2). La mayoría absoluta",
+      "cifra": "6,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_SBECP-C_pct\"])"
+    },
+    {
+      "texto": "Sant Boi en Comú (6,3 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables']['m23_SBECP-C_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta de su partido: 16 de los 25 concejales",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de su partido: 16 de los 25 concejales (Wikipedia).",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 64,5 %.",
+      "cifra": "64,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 50 secciones censales.",
+      "cifra": "50",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Sant Boi, con el 35,1 %, por delante de ERC",
+      "cifra": "35,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "35,1 %, por delante de ERC (18,7 %), el PP (16,2 %) y",
+      "cifra": "18,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (18,7 %), el PP (16,2 %) y Vox (12,1 %). El",
+      "cifra": "16,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (16,2 %) y Vox (12,1 %). El PSC ganó en 49",
+      "cifra": "12,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(12,1 %). El PSC ganó en 49 de las 50 secciones;",
+      "cifra": "49",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 49 de las 50 secciones; ERC, en 1.",
+      "cifra": "50",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "las 50 secciones; ERC, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Sant Boi en 15; En Comú Podem, en 2",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 15; En Comú Podem, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 50,4 % del censo, 16,2 puntos",
+      "cifra": "50,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 50,4 % del censo, 16,2 puntos menos que en",
+      "cifra": "16,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 45,3 % del censo; en el de",
+      "cifra": "45,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 53,1 %. Son datos de barrios,",
+      "cifra": "53,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Sant Boi tenía 78.005 habitantes en 1996 y",
+      "cifra": "78.005",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "78.005 habitantes en 1996 y 86.380 en el padrón oficial",
+      "cifra": "86.380",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 10,7 % más. Es la 88.ª ciudad",
+      "cifra": "10,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.004 euros, está por encima",
+      "cifra": "24.004",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 17,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,6 % de sus vecinos nació",
+      "cifra": "17,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 30,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 30,5 % de los mayores de",
+      "cifra": "30,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 86.380 habitantes en el padrón",
+      "cifra": "86.380",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Sant Boi elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sant Boi de Llobregat, de 78.005 a 86.380 habitantesPoblación",
+      "cifra": "78.005",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de Llobregat, de 78.005 a 86.380 habitantesPoblación",
+      "cifra": "86.380",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-boi-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Cuatro alcaldes, todos del",
+      "fuente": "https://es.wikipedia.org/wiki/Sant_Boi_de_Llobregat"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "30,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,341 @@
+{
+  "pieza": "orihuela-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 37 de las 42 secciones",
+      "cifra": "37",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 37 de las 42 secciones de Orihuela",
+      "cifra": "42",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 38,6 % y 10 de 25 concejales,",
+      "cifra": "38,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 38,6 % y 10 de 25 concejales, y",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 38,6 % y 10 de 25 concejales, y José Vegara",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Vegara es alcalde con los 4 de Vox. En el 29N, el",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PP ganó en 41 secciones.",
+      "cifra": "41",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "la del PP de José Vegara: 11.710 votos, el 38,6 % de",
+      "cifra": "11.710",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Vegara: 11.710 votos, el 38,6 % de los válidos, y",
+      "cifra": "38,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "38,6 % de los válidos, y 10 de los 25 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (21,9 %, 6), Vox (14,1 %,",
+      "cifra": "21,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (21,9 %, 6), Vox (14,1 %, 4), Ciudadanos",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (21,9 %, 6), Vox (14,1 %, 4), Ciudadanos (11,0",
+      "cifra": "14,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(21,9 %, 6), Vox (14,1 %, 4), Ciudadanos (11,0 %,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(14,1 %, 4), Ciudadanos (11,0 %, 3) y Cambiemos Orihuela",
+      "cifra": "11,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_CS_pct\"])"
+    },
+    {
+      "texto": "%, 4), Ciudadanos (11,0 %, 3) y Cambiemos Orihuela",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_CS_esc\"])"
+    },
+    {
+      "texto": "3) y Cambiemos Orihuela (7,9 %, 2). La mayoría absoluta",
+      "cifra": "7,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_ACUERDO PARA GANAR_pct\"])"
+    },
+    {
+      "texto": "Cambiemos Orihuela (7,9 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_ACUERDO PARA GANAR_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "2023 con un pacto con Vox: 14 de los 25 concejales,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "pacto con Vox: 14 de los 25 concejales, 10 del PP",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "14 de los 25 concejales, 10 del PP y 4 de Vox.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "25 concejales, 10 del PP y 4 de Vox.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 1995: el 63,3 %.",
+      "cifra": "63,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 37 de las 42 secciones",
+      "cifra": "37",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 37 de las 42 secciones censales;",
+      "cifra": "42",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; PIOC, en 2; Vox, en 1; Ciudadanos,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PIOC\"])"
+    },
+    {
+      "texto": "censales; PIOC, en 2; Vox, en 1; Ciudadanos, en 1, y",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "Vox, en 1; Ciudadanos, en 1, y en 1 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "1; Ciudadanos, en 1, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "votado en Orihuela, con el 42,7 %, por delante de Vox",
+      "cifra": "42,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "42,7 %, por delante de Vox (24,4 %), el PSOE (23,9 %)",
+      "cifra": "24,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (24,4 %), el PSOE (23,9 %) y Frente Amplio (5,1",
+      "cifra": "23,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(23,9 %) y Frente Amplio (5,1 %). El PP ganó en 41",
+      "cifra": "5,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (5,1 %). El PP ganó en 41 de las 43 secciones;",
+      "cifra": "41",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 41 de las 43 secciones; el PSOE,",
+      "cifra": "43",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "43 secciones; el PSOE, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Orihuela en 15; la UCD, en 2 (1977",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Orihuela en 15; la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 61,1 % del censo, 11,6 puntos",
+      "cifra": "61,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 61,1 % del censo, 11,6 puntos menos que en",
+      "cifra": "11,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 46,4 % del censo; en el de",
+      "cifra": "46,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 70,6 %. Son datos de barrios,",
+      "cifra": "70,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Orihuela tenía 50.724 habitantes en 1996 y",
+      "cifra": "50.724",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "50.724 habitantes en 1996 y 86.134 en el padrón oficial",
+      "cifra": "86.134",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 69,8 % más. Es la 90.ª ciudad",
+      "cifra": "69,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 17.970 euros, está por debajo",
+      "cifra": "17.970",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 39,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 39,0 % de sus vecinos nació",
+      "cifra": "39,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 19,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 19,0 % de los mayores de",
+      "cifra": "19,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 86.134 habitantes en el padrón",
+      "cifra": "86.134",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Orihuela elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Orihuela, de 50.724 a 86.134 habitantesPoblación",
+      "cifra": "50.724",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Orihuela, de 50.724 a 86.134 habitantesPoblación",
+      "cifra": "86.134",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "El PP, salvo cuatro años de Los Verdes y",
+      "fuente": "https://es.wikipedia.org/wiki/Orihuela"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "19,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

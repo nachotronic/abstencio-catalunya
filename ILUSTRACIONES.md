@@ -20,10 +20,20 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (304)
+## Pendientes (314)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
+| 2026-12-12 | [`arona-municipales-23m`](https://mapaelectoral.es/actualidad/arona-municipales-23m/) | El PSOE ganó en 29 de las 34 secciones de Arona y gobierna el PP | primer gráfico de la pieza |
+| 2026-12-12 | [`el-puerto-de-santa-maria-municipales-23m`](https://mapaelectoral.es/actualidad/el-puerto-de-santa-maria-municipales-23m/) | El PP ganó en las 65 secciones de El Puerto; en el 29N, el PSOE ganó en 17 | primer gráfico de la pieza |
+| 2026-12-12 | [`fuengirola-municipales-23m`](https://mapaelectoral.es/actualidad/fuengirola-municipales-23m/) | El PP ganó en las 39 secciones de Fuengirola, con el 55,7 % | primer gráfico de la pieza |
+| 2026-12-12 | [`melilla-municipales-23m`](https://mapaelectoral.es/actualidad/melilla-municipales-23m/) | El PP ganó en 34 de las 44 secciones de Melilla; en el 29N, el PSOE ganó en 24 | primer gráfico de la pieza |
+| 2026-12-12 | [`orihuela-municipales-23m`](https://mapaelectoral.es/actualidad/orihuela-municipales-23m/) | El PP ganó en 37 de las 42 secciones de Orihuela y gobierna con Vox | primer gráfico de la pieza |
+| 2026-12-12 | [`pozuelo-de-alarcon-municipales-23m`](https://mapaelectoral.es/actualidad/pozuelo-de-alarcon-municipales-23m/) | El PP ganó en 55 de las 56 secciones de Pozuelo, que gobierna desde 1983 | primer gráfico de la pieza |
+| 2026-12-12 | [`sant-boi-municipales-23m`](https://mapaelectoral.es/actualidad/sant-boi-municipales-23m/) | El PSC ganó en las 50 secciones de Sant Boi, que gobierna desde 1979 | primer gráfico de la pieza |
+| 2026-12-12 | [`toledo-municipales-23m`](https://mapaelectoral.es/actualidad/toledo-municipales-23m/) | El PSOE ganó en 35 de las 61 secciones de Toledo y gobierna el PP con Vox | primer gráfico de la pieza |
+| 2026-12-12 | [`valdemoro-municipales-23m`](https://mapaelectoral.es/actualidad/valdemoro-municipales-23m/) | El PP ganó en 39 de las 42 secciones de Valdemoro y recuperó la alcaldía | primer gráfico de la pieza |
+| 2026-12-12 | [`velez-malaga-municipales-23m`](https://mapaelectoral.es/actualidad/velez-malaga-municipales-23m/) | El PP ganó en 27 de las 50 secciones de Vélez-Málaga y el partido de Torre del Mar, en 14 | primer gráfico de la pieza |
 | 2026-12-11 | [`gambia-barrow-darboe-mapa-circunscripciones`](https://mapaelectoral.es/actualidad/gambia-barrow-darboe-mapa-circunscripciones/) | Barrow gana en Gambia con 147.745 votos menos que en 2021 y retrocede en 51 de las 53 circunscripciones | gráfico |
 | 2026-12-11 | [`mesa-congreso-pp-vox-cuentas-23d`](https://mapaelectoral.es/actualidad/mesa-congreso-pp-vox-cuentas-23d/) | Vox necesita 19 votos del PP para asegurarse un puesto en la Mesa del Congreso | primer gráfico de la pieza |
 | 2026-12-11 | [`participacion-municipales-pueblos-ciudades-23m`](https://mapaelectoral.es/actualidad/participacion-municipales-pueblos-ciudades-23m/) | En las ciudades se vota 8,4 puntos menos al alcalde que al Gobierno | primer gráfico de la pieza |
