@@ -42,7 +42,7 @@ Uso, desde la raíz:
     --sin-navegador  no abre las piezas en el navegador
 """
 import types
-import argparse, concurrent.futures, html, importlib.util, json, os, re, subprocess, sys, unicodedata
+import argparse, glob, pathlib, concurrent.futures, html, importlib.util, json, os, re, subprocess, sys, unicodedata
 import urllib.error, urllib.parse, urllib.request
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'previsiones', 'src'))
@@ -90,7 +90,34 @@ def cargar_construir(codigo=None, ref=None):
                 sys.modules.pop('textos', None)
             else:
                 sys.modules['textos'] = previo
-    return {p['slug']: p for p in ns.get('PIEZAS', [])}
+    piezas = {p['slug']: p for p in ns.get('PIEZAS', [])}
+    if ref:
+        base_ciudades_23m(piezas, ref)
+    return piezas
+
+
+def base_ciudades_23m(piezas, ref):
+    """construir.py lee los JSON de las ciudades del disco, que es la rama: en la base, los campos salen de los JSON de ref."""
+    d = 'actualidad/src/resumenes/datos/ciudades_23m'
+    en_disco = {pathlib.Path(f).stem for f in glob.glob(os.path.join(RAIZ, d, '*.json'))}
+    en_ref = {}
+    for n in (git('ls-tree', '--name-only', f'{ref}:{d}') or '').split():
+        try:
+            j = json.loads(git('show', f'{ref}:{d}/{n}') or '')
+        except ValueError:
+            continue
+        en_ref[j['slug']] = j
+    for slug in list(piezas):
+        if slug in en_disco and slug not in en_ref:   # pieza nueva de la rama: no existe en la base
+            del piezas[slug]
+        elif slug in en_ref:
+            j, p = en_ref[slug], piezas[slug]
+            p.update(titulo=j['titulo'], descripcion=j['entradilla'], fecha=j.get('fecha', p.get('fecha')))
+            for k in ('actualizado', 'correcciones'):
+                if j.get(k):
+                    p[k] = j[k]
+                else:
+                    p.pop(k, None)
 
 
 def git(*args):
