@@ -1,0 +1,326 @@
+{
+  "pieza": "gandia-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 33 de las 46 secciones",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 33 de las 46 secciones de Gandia;",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 32",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "Prieto sacó en mayo de 2023 el 41,5 % y 12 de 25 concejales;",
+      "cifra": "41,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 41,5 % y 12 de 25 concejales; el",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 41,5 % y 12 de 25 concejales; el PP, 10.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PP, 10. En el 29N, el PP fue",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 34,3 %.",
+      "cifra": "34,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PSOE de José Manuel Prieto: 14.364 votos, el 41,5 % de",
+      "cifra": "14.364",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Prieto: 14.364 votos, el 41,5 % de los válidos, y",
+      "cifra": "41,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "41,5 % de los válidos, y 12 de los 25 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (34,7 %, 10), Més Gandia (9,0",
+      "cifra": "34,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (34,7 %, 10), Més Gandia (9,0 %,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "(34,7 %, 10), Més Gandia (9,0 %, 2) y Vox (6,7 %,",
+      "cifra": "9,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "%, 10), Més Gandia (9,0 %, 2) y Vox (6,7 %, 1). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "Gandia (9,0 %, 2) y Vox (6,7 %, 1). La mayoría absoluta",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(9,0 %, 2) y Vox (6,7 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "con el apoyo de Més Gandia: 14 de los 25 concejales,",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables']['m23_PSOE_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables']['m23_ACORD PER GUANYAR_esc']"
+    },
+    {
+      "texto": "de Més Gandia: 14 de los 25 concejales, 12 del PSOE",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "14 de los 25 concejales, 12 del PSOE y 2 de Més",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "concejales, 12 del PSOE y 2 de Més Gandia.",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2011: el 44,6 %.",
+      "cifra": "44,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 33 de las 46 secciones",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 33 de las 46 secciones censales;",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 13. Toca una sección para",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Gandia, con el 34,3 %, por delante del PSOE",
+      "cifra": "34,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (28,1 %), Vox (19,5 %) y Frente",
+      "cifra": "28,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (28,1 %), Vox (19,5 %) y Frente Amplio (13,5",
+      "cifra": "19,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(19,5 %) y Frente Amplio (13,5 %). El PP ganó en 32",
+      "cifra": "13,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (13,5 %). El PP ganó en 32 de las 46 secciones;",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 32 de las 46 secciones; el PSOE,",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "46 secciones; el PSOE, en 13, y en 1 hubo empate.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones; el PSOE, en 13, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Gandia en 10; el PSOE, en 6, y la",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Gandia en 10; el PSOE, en 6, y la UCD, en 1 (1979).",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 6, y la UCD, en 1 (1979).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 65,6 % del censo, 6,9 puntos",
+      "cifra": "65,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 65,6 % del censo, 6,9 puntos menos que en",
+      "cifra": "6,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 60,3 % del censo; en el de",
+      "cifra": "60,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 71,4 %. Son datos de barrios,",
+      "cifra": "71,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Gandia tenía 56.555 habitantes en 1996 y",
+      "cifra": "56.555",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "56.555 habitantes en 1996 y 84.746 en el padrón oficial",
+      "cifra": "84.746",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 49,8 % más. Es la 92.ª ciudad",
+      "cifra": "49,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 19.154 euros, está por debajo",
+      "cifra": "19.154",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 32,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 32,5 % de sus vecinos nació",
+      "cifra": "32,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 27,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 27,9 % de los mayores de",
+      "cifra": "27,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 84.746 habitantes en el padrón",
+      "cifra": "84.746",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Gandia elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Gandia, de 56.555 a 84.746 habitantesPoblación",
+      "cifra": "56.555",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Gandia, de 56.555 a 84.746 habitantesPoblación",
+      "cifra": "84.746",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "El PSOE, salvo cuatro años del PP",
+      "fuente": "https://es.wikipedia.org/wiki/Gandia"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "27,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,281 @@
+{
+  "pieza": "estepona-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 36 secciones de Estepona,",
+      "cifra": "36",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones de Estepona, con el 60,8 %",
+      "cifra": "60,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "Urbano sacó en mayo de 2023 17 de 25 concejales, su",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "sacó en mayo de 2023 17 de 25 concejales, su cuarta",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 36,4 %.",
+      "cifra": "36,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "José María García Urbano: 14.706 votos, el 60,8 % de",
+      "cifra": "14.706",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Urbano: 14.706 votos, el 60,8 % de los válidos, y",
+      "cifra": "60,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "60,8 % de los válidos, y 17 de los 25 concejales.",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 17 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (19,6 %, 5) y Vox (13,4 %,",
+      "cifra": "19,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (19,6 %, 5) y Vox (13,4 %, 3).",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "el PSOE (19,6 %, 5) y Vox (13,4 %, 3). La mayoría absoluta",
+      "cifra": "13,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(19,6 %, 5) y Vox (13,4 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta de su partido: 17 de los 25 concejales.",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de su partido: 17 de los 25 concejales. Es su cuarto",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2019: el 69,0 %.",
+      "cifra": "69,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"hist\"][\"2019\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 36 secciones censales.",
+      "cifra": "36",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Estepona, con el 36,4 %, por delante de Vox",
+      "cifra": "36,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "36,4 %, por delante de Vox (26,0 %), el PSOE (21,0 %)",
+      "cifra": "26,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (26,0 %), el PSOE (21,0 %) y Adelante Andalucía",
+      "cifra": "21,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (9,2 %). El PP ganó en 34",
+      "cifra": "9,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (9,2 %). El PP ganó en 34 de las 38 secciones;",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 34 de las 38 secciones; Vox, en 3,",
+      "cifra": "38",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 38 secciones; Vox, en 3, y el PSOE, en 1. Generales",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "Vox, en 3, y el PSOE, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Estepona en 9; el PP, en 7, y Vox,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Estepona en 9; el PP, en 7, y Vox, en 1 (nov. 2019).",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "9; el PP, en 7, y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 12 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 49,4 % del censo, 15,3 puntos",
+      "cifra": "49,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 49,4 % del censo, 15,3 puntos menos que en",
+      "cifra": "15,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 49,7 % del censo; en el de",
+      "cifra": "49,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 49,7 %. Son datos de barrios,",
+      "cifra": "49,7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables']['part_q5']"
+    },
+    {
+      "texto": "Estepona tenía 37.557 habitantes en 1996 y",
+      "cifra": "37.557",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "37.557 habitantes en 1996 y 80.206 en el padrón oficial",
+      "cifra": "80.206",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 113,6 % más. Es la 98.ª ciudad",
+      "cifra": "113,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.556 euros, está por debajo",
+      "cifra": "20.556",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 33,9 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 33,9 % de sus vecinos nació",
+      "cifra": "33,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 26,2 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 26,2 % de los mayores de",
+      "cifra": "26,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 80.206 habitantes en el padrón",
+      "cifra": "80.206",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Estepona elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Estepona, de 37.557 a 80.206 habitantesPoblación",
+      "cifra": "37.557",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Estepona, de 37.557 a 80.206 habitantesPoblación",
+      "cifra": "80.206",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "26,2 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

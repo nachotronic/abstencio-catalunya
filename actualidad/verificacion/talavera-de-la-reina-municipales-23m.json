@@ -1,0 +1,316 @@
+{
+  "pieza": "talavera-de-la-reina-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 47 de las 62 secciones",
+      "cifra": "47",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 47 de las 62 secciones de Talavera",
+      "cifra": "62",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 44,4 % y 12 de 25 concejales;",
+      "cifra": "44,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 44,4 % y 12 de 25 concejales; el",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 44,4 % y 12 de 25 concejales; el PP, 9,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PP, 9, y Vox, 4. En el 29N,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PP, 9, y Vox, 4. En el 29N, el PP ganó",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PP ganó en 39 secciones.",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "PSOE de Tita García Élez: 17.508 votos, el 44,4 % de",
+      "cifra": "17.508",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "García Élez: 17.508 votos, el 44,4 % de los válidos, y",
+      "cifra": "44,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "44,4 % de los válidos, y 12 de los 25 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (32,1 %, 9) y Vox (14,6 %,",
+      "cifra": "32,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (32,1 %, 9) y Vox (14,6 %, 4).",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "el PP (32,1 %, 9) y Vox (14,6 %, 4). La mayoría absoluta",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(32,1 %, 9) y Vox (14,6 %, 4). La mayoría absoluta",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "la lista más votada, con 12 de los 25 concejales,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "más votada, con 12 de los 25 concejales, pero José",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "elegido alcalde en 2023 con 13 votos: los 9 del PP",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "en 2023 con 13 votos: los 9 del PP y los 4 de Vox,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "votos: los 9 del PP y los 4 de Vox, que entró en",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 59,0 %.",
+      "cifra": "59,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 47 de las 62 secciones",
+      "cifra": "47",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 47 de las 62 secciones censales;",
+      "cifra": "62",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 15. Toca una sección para",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Talavera, con el 38,5 %, por delante del PSOE",
+      "cifra": "38,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (30,8 %), Vox (24,2 %) y Frente",
+      "cifra": "30,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (30,8 %), Vox (24,2 %) y Frente Amplio (2,3",
+      "cifra": "24,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(24,2 %) y Frente Amplio (2,3 %). El PP ganó en 39",
+      "cifra": "2,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (2,3 %). El PP ganó en 39 de las 62 secciones;",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 39 de las 62 secciones; el PSOE,",
+      "cifra": "62",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "62 secciones; el PSOE, en 21, y Vox, en 2. Generales",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 21, y Vox, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Talavera en 9; el PSOE, en 8.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Talavera en 9; el PSOE, en 8.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 63,7 % del censo, 7,8 puntos",
+      "cifra": "63,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 63,7 % del censo, 7,8 puntos menos que en",
+      "cifra": "7,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 55,7 % del censo; en el de",
+      "cifra": "55,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 68,9 %. Son datos de barrios,",
+      "cifra": "68,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Talavera tenía 70.922 habitantes en 1996 y",
+      "cifra": "70.922",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "70.922 habitantes en 1996 y 84.757 en el padrón oficial",
+      "cifra": "84.757",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 19,5 % más. Es la 91.ª ciudad",
+      "cifra": "19,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.738 euros, está por debajo",
+      "cifra": "18.738",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 15,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 15,3 % de sus vecinos nació",
+      "cifra": "15,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 25,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 25,9 % de los mayores de",
+      "cifra": "25,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 84.757 habitantes en el padrón",
+      "cifra": "84.757",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Talavera elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Talavera de la Reina, de 70.922 a 84.757 habitantesPoblación",
+      "cifra": "70.922",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de la Reina, de 70.922 a 84.757 habitantesPoblación",
+      "cifra": "84.757",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/talavera-de-la-reina-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Del PSOE al PP, con tres años del CDS",
+      "fuente": "https://es.wikipedia.org/wiki/Talavera_de_la_Reina"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "25,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

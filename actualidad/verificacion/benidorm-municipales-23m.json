@@ -1,0 +1,286 @@
+{
+  "pieza": "benidorm-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 46 secciones de Benidorm,",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones de Benidorm, con el 57,0 %",
+      "cifra": "57,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "Pérez sacó en mayo de 2023 16 de 25 concejales, la",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "sacó en mayo de 2023 16 de 25 concejales, la mayoría",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 37,7 %, pero el PSOE ganó",
+      "cifra": "37,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "37,7 %, pero el PSOE ganó en 15 secciones.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "la del PP de Toni Pérez: 13.964 votos, el 57,0 % de",
+      "cifra": "13.964",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Toni Pérez: 13.964 votos, el 57,0 % de los válidos, y",
+      "cifra": "57,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "57,0 % de los válidos, y 16 de los 25 concejales.",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 16 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (27,3 %, 8) y Vox (6,3 %,",
+      "cifra": "27,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (27,3 %, 8) y Vox (6,3 %, 1). La",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (27,3 %, 8) y Vox (6,3 %, 1). La mayoría absoluta",
+      "cifra": "6,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(27,3 %, 8) y Vox (6,3 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta de su partido: 16 de los 25 concejales.",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de su partido: 16 de los 25 concejales.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2023: el 57,0 %.",
+      "cifra": "57,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 46 secciones censales.",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Benidorm, con el 37,7 %, por delante del PSOE",
+      "cifra": "37,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (31,3 %), Vox (20,3 %) y Frente",
+      "cifra": "31,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (31,3 %), Vox (20,3 %) y Frente Amplio (6,1",
+      "cifra": "20,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(20,3 %) y Frente Amplio (6,1 %). El PP ganó en 30",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (6,1 %). El PP ganó en 30 de las 45 secciones;",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 30 de las 45 secciones; el PSOE,",
+      "cifra": "45",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"secciones_mapa\"])"
+    },
+    {
+      "texto": "45 secciones; el PSOE, en 15. Generales y municipales",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Benidorm en 10; el PSOE, en 6, y la",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Benidorm en 10; el PSOE, en 6, y la UCD, en 1 (1977).",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 6, y la UCD, en 1 (1977).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 54,5 % del censo, 10,6 puntos",
+      "cifra": "54,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 54,5 % del censo, 10,6 puntos menos que en",
+      "cifra": "10,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 44,2 % del censo; en el de",
+      "cifra": "44,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 60,0 %. Son datos de barrios,",
+      "cifra": "60,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Benidorm tenía 50.040 habitantes en 1996 y",
+      "cifra": "50.040",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "50.040 habitantes en 1996 y 80.369 en el padrón oficial",
+      "cifra": "80.369",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 60,6 % más. Es la 97.ª ciudad",
+      "cifra": "60,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.583 euros, está por debajo",
+      "cifra": "18.583",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 40,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 40,7 % de sus vecinos nació",
+      "cifra": "40,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 20,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 20,6 % de los mayores de",
+      "cifra": "20,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 80.369 habitantes en el padrón",
+      "cifra": "80.369",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Benidorm elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Benidorm, de 50.040 a 80.369 habitantesPoblación",
+      "cifra": "50.040",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Benidorm, de 50.040 a 80.369 habitantesPoblación",
+      "cifra": "80.369",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "gobierna desde 1991, salvo seis años del PSOE",
+      "fuente": "https://es.wikipedia.org/wiki/Benidorm"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "20,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,330 @@
+{
+  "pieza": "ceuta-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 40 de las 56 secciones",
+      "cifra": "40",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 40 de las 56 secciones de Ceuta,",
+      "cifra": "56",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 34,4 % y 9 de los 25 diputados",
+      "cifra": "34,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 34,4 % y 9 de los 25 diputados",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "2023 el 34,4 % y 9 de los 25 diputados de la Asamblea;",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de la Asamblea; el PSOE, 6, y Vox, 5. En el 29N,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Asamblea; el PSOE, 6, y Vox, 5. En el 29N, el PP fue",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 44,7 %.",
+      "cifra": "44,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de Juan Jesús Vivas: 11.738 votos, el 34,4 % de",
+      "cifra": "11.738",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Jesús Vivas: 11.738 votos, el 34,4 % de los válidos, y",
+      "cifra": "34,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "34,4 % de los válidos, y 9 de los 25 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (21,0 %, 6), Vox (20,6 %,",
+      "cifra": "21,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (21,0 %, 6), Vox (20,6 %, 5), MDyC",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (21,0 %, 6), Vox (20,6 %, 5), MDyC (11,2 %,",
+      "cifra": "20,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(21,0 %, 6), Vox (20,6 %, 5), MDyC (11,2 %, 3) y",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "6), Vox (20,6 %, 5), MDyC (11,2 %, 3) y Ceuta Ya! (10,0",
+      "cifra": "11,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_MDYC_pct\"])"
+    },
+    {
+      "texto": "(20,6 %, 5), MDyC (11,2 %, 3) y Ceuta Ya! (10,0 %,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_MDYC_esc\"])"
+    },
+    {
+      "texto": "(11,2 %, 3) y Ceuta Ya! (10,0 %, 2). La mayoría absoluta",
+      "cifra": "10,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_CEUTA YA!_pct\"])"
+    },
+    {
+      "texto": "%, 3) y Ceuta Ya! (10,0 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_CEUTA YA!_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "de junio de 2023 con los 9 votos del PP; PSOE y",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2011: el 65,2 %.",
+      "cifra": "65,2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables']['hist']['2011']['l1_pct']"
+    },
+    {
+      "texto": "fue la lista más votada en 40 de las 56 secciones",
+      "cifra": "40",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 40 de las 56 secciones censales;",
+      "cifra": "56",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 14, y MDyC, en 2. Toca",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 14, y MDyC, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"MDYC\"])"
+    },
+    {
+      "texto": "más votado en Ceuta, con el 44,7 %, por delante del PSOE",
+      "cifra": "44,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (37,7 %) y Vox (15,1 %). El",
+      "cifra": "37,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSOE (37,7 %) y Vox (15,1 %). El PP ganó en 33",
+      "cifra": "15,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (15,1 %). El PP ganó en 33 de las 54 secciones;",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 33 de las 54 secciones; el PSOE,",
+      "cifra": "54",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "54 secciones; el PSOE, en 21. Generales y municipales",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Ceuta en 10; el PSOE, en 4; la UCD,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Ceuta en 10; el PSOE, en 4; la UCD, en 2 (1977",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 4; la UCD, en 2 (1977 y 1979), y Vox,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "(1977 y 1979), y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 12 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 57,2 % del censo, 1,5 puntos",
+      "cifra": "57,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 57,2 % del censo, 1,5 puntos más que en las",
+      "cifra": "1,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 55,9 % del censo; en el de",
+      "cifra": "55,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 60,0 %. Son datos de barrios,",
+      "cifra": "60,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Ceuta tenía 68.796 habitantes en 1996 y",
+      "cifra": "68.796",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "68.796 habitantes en 1996 y 84.207 en el padrón oficial",
+      "cifra": "84.207",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 22,4 % más. Es la 93.ª ciudad",
+      "cifra": "22,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.870 euros, está por encima",
+      "cifra": "23.870",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 13,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 13,5 % de sus vecinos nació",
+      "cifra": "13,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 26,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 26,1 % de los mayores de",
+      "cifra": "26,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 84.207 habitantes en el padrón",
+      "cifra": "84.207",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Ceuta elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Lo fija el Estatuto",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "(artículo 7): la Asamblea tiene 25 miembros, que son también",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Ceuta, de 68.796 a 84.207 habitantesPoblación",
+      "cifra": "68.796",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Ceuta, de 68.796 a 84.207 habitantesPoblación",
+      "cifra": "84.207",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "absoluta, el Estatuto (artículo 15) da la presidencia a",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "26,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Estatuto de Autonomía (artículo 7): la Asamblea tiene",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

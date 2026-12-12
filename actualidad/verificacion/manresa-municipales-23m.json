@@ -1,0 +1,355 @@
+{
+  "pieza": "manresa-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "ERC ganó en 32 de las 52 secciones",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "ERC ganó en 32 de las 52 secciones de Manresa;",
+      "cifra": "52",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PSC ganó en 46",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "ERC sacó en mayo de 2023 el 23,7 % y 7 de 25 concejales;",
+      "cifra": "23,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 23,7 % y 7 de 25 concejales; Junts,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 23,7 % y 7 de 25 concejales; Junts, 6,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; Junts, 6, y el PSC, 4. Siete",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; Junts, 6, y el PSC, 4. Siete partidos entraron",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "fue la de ERC de Marc Aloy: 5.928 votos, el 23,7 % de",
+      "cifra": "5.928",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Marc Aloy: 5.928 votos, el 23,7 % de los válidos, y",
+      "cifra": "23,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "23,7 % de los válidos, y 7 de los 25 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 7 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno Junts (20,0 %, 6), el PSC (14,3",
+      "cifra": "20,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "en el pleno Junts (20,0 %, 6), el PSC (14,3 %, 4),",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "Junts (20,0 %, 6), el PSC (14,3 %, 4), Fem Manresa (9,6",
+      "cifra": "14,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "(20,0 %, 6), el PSC (14,3 %, 4), Fem Manresa (9,6 %,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "(14,3 %, 4), Fem Manresa (9,6 %, 3), Impulsem Manresa",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_FEM MANRESA - ALTERNATIVA MUNICIPALISTA (FEM - AMU_pct\"])"
+    },
+    {
+      "texto": "%, 4), Fem Manresa (9,6 %, 3), Impulsem Manresa (8,7",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_FEM MANRESA - ALTERNATIVA MUNICIPALISTA (FEM - AMU_esc\"])"
+    },
+    {
+      "texto": "%, 3), Impulsem Manresa (8,7 %, 2), Front Nacional",
+      "cifra": "8,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_ARA PL_pct\"])"
+    },
+    {
+      "texto": "Impulsem Manresa (8,7 %, 2), Front Nacional de",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_ARA PL_esc\"])"
+    },
+    {
+      "texto": "Front Nacional de Catalunya (6,5 %, 2) y Vox (6,2 %,",
+      "cifra": "6,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_FNC_pct\"])"
+    },
+    {
+      "texto": "Nacional de Catalunya (6,5 %, 2) y Vox (6,2 %, 1). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_ARA PL_esc\"])"
+    },
+    {
+      "texto": "Catalunya (6,5 %, 2) y Vox (6,2 %, 1). La mayoría absoluta",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(6,5 %, 2) y Vox (6,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "fue reelegido en 2023 con 13 votos, la mayoría absoluta,",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables']['m23_ERC-AM_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables']['m23_PSC-CP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables']['m23_ARA PL_esc']"
+    },
+    {
+      "texto": "el PSC e Impulsem Manresa: 7, 4 y 2 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "PSC e Impulsem Manresa: 7, 4 y 2 concejales.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "Impulsem Manresa: 7, 4 y 2 concejales.",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_ARA PL_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 45,4 %.",
+      "cifra": "45,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 32 de las 52 secciones",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "lista más votada en 32 de las 52 secciones censales;",
+      "cifra": "52",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; Junts, en 13, y el PSC, en 7. Toca",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "Junts, en 13, y el PSC, en 7. Toca una sección para",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Manresa, con el 29,7 %, por delante de ERC",
+      "cifra": "29,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "29,7 %, por delante de ERC (19,1 %), Junts (15,8 %) y",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (19,1 %), Junts (15,8 %) y el PP (13,1 %).",
+      "cifra": "15,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"g26_JUNTS_pct\"])"
+    },
+    {
+      "texto": "%), Junts (15,8 %) y el PP (13,1 %). El PSC ganó en 46",
+      "cifra": "13,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "(13,1 %). El PSC ganó en 46 de las 52 secciones;",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 46 de las 52 secciones; Junts, en",
+      "cifra": "52",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 52 secciones; Junts, en 6. Generales y municipales",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Manresa en 8; el PSC, en 6, y ERC,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "Manresa en 8; el PSC, en 6, y ERC, en 3 (2016,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "8; el PSC, en 6, y ERC, en 3 (2016, abr. 2019 y nov.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 48,3 % del censo, 13,3 puntos",
+      "cifra": "48,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 48,3 % del censo, 13,3 puntos menos que en",
+      "cifra": "13,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 44,9 % del censo; en el de",
+      "cifra": "44,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 52,5 %. Son datos de barrios,",
+      "cifra": "52,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Manresa tenía 64.385 habitantes en 1996 y",
+      "cifra": "64.385",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "64.385 habitantes en 1996 y 82.022 en el padrón oficial",
+      "cifra": "82.022",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 27,4 % más. Es la 96.ª ciudad",
+      "cifra": "27,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.891 euros, está por debajo",
+      "cifra": "22.891",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 28,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 28,3 % de sus vecinos nació",
+      "cifra": "28,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 32,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 32,1 % de los mayores de",
+      "cifra": "32,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 82.022 habitantes en el padrón",
+      "cifra": "82.022",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Manresa elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Manresa, de 64.385 a 82.022 habitantesPoblación",
+      "cifra": "64.385",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Manresa, de 64.385 a 82.022 habitantesPoblación",
+      "cifra": "82.022",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manresa-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "concejales; Junts, 6, y el PSC, 4. Siete partidos entraron en",
+      "motivo": "listas con concejales en la tabla de resultados de la pieza: ERC, Junts, PSC, Fem, Impulsem, FNC y Vox"
+    },
+    {
+      "texto": "32,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

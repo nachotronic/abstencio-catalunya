@@ -1,0 +1,341 @@
+{
+  "pieza": "rubi-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSC ganó en 37 de las 42 secciones",
+      "cifra": "37",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 37 de las 42 secciones de Rubí, que",
+      "cifra": "42",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Martínez sacó en mayo de 2023 el 31,3 % y 9 de 25 concejales;",
+      "cifra": "31,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 31,3 % y 9 de 25 concejales; ERC,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 31,3 % y 9 de 25 concejales; ERC, 5,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "9 de 25 concejales; ERC, 5, y Vox, 3. En el 29N",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; ERC, 5, y Vox, 3. En el 29N fue también",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 31,6 %.",
+      "cifra": "31,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PSC de Ana María Martínez: 8.424 votos, el 31,3 % de",
+      "cifra": "8.424",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Martínez: 8.424 votos, el 31,3 % de los válidos, y",
+      "cifra": "31,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "31,3 % de los válidos, y 9 de los 25 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (17,0 %, 5), Vox (10,9 %,",
+      "cifra": "17,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (17,0 %, 5), Vox (10,9 %, 3), el",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "pleno ERC (17,0 %, 5), Vox (10,9 %, 3), el PP (8,7 %,",
+      "cifra": "10,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(17,0 %, 5), Vox (10,9 %, 3), el PP (8,7 %, 2),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "5), Vox (10,9 %, 3), el PP (8,7 %, 2), Veïns per Rubí",
+      "cifra": "8,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(10,9 %, 3), el PP (8,7 %, 2), Veïns per Rubí (8,0",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "(8,7 %, 2), Veïns per Rubí (8,0 %, 2), Alternativa d'Unitat",
+      "cifra": "8,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_VR_pct\"])"
+    },
+    {
+      "texto": "2), Veïns per Rubí (8,0 %, 2), Alternativa d'Unitat",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "Alternativa d'Unitat Popular (7,4 %, 2) y Rubí en Comú",
+      "cifra": "7,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_AUP - AMUNT_pct\"])"
+    },
+    {
+      "texto": "d'Unitat Popular (7,4 %, 2) y Rubí en Comú Podem",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "2) y Rubí en Comú Podem (7,3 %, 2). La mayoría absoluta",
+      "cifra": "7,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_ECPR - C_pct\"])"
+    },
+    {
+      "texto": "Rubí en Comú Podem (7,3 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta: el PSC sacó 9 de los 25 concejales",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "absoluta: el PSC sacó 9 de los 25 concejales y gobierna",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Miquel Llugany en 1983: el 63,8 %.",
+      "cifra": "63,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 37 de las 42 secciones",
+      "cifra": "37",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 37 de las 42 secciones censales;",
+      "cifra": "42",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; ERC, en 4, y Veïns per Rubí, en",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "en 4, y Veïns per Rubí, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"VR\"])"
+    },
+    {
+      "texto": "más votado en Rubí, con el 31,6 %, por delante de ERC",
+      "cifra": "31,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "31,6 %, por delante de ERC (19,8 %), el PP (16,9 %) y",
+      "cifra": "19,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (19,8 %), el PP (16,9 %) y Vox (13,7 %). El",
+      "cifra": "16,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (16,9 %) y Vox (13,7 %). El PSC ganó en 40",
+      "cifra": "13,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,7 %). El PSC ganó en 40 de las 42 secciones;",
+      "cifra": "40",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 40 de las 42 secciones; el PP, en",
+      "cifra": "42",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 42 secciones; el PP, en 1, y ERC, en 1. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones; el PP, en 1, y ERC, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Rubí en 15; En Comú Podem, en 2",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 15; En Comú Podem, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 47,7 % del censo, 16,6 puntos",
+      "cifra": "47,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 47,7 % del censo, 16,6 puntos menos que en",
+      "cifra": "16,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 44,4 % del censo; en el de",
+      "cifra": "44,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 50,3 %. Son datos de barrios,",
+      "cifra": "50,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Rubí tenía 54.085 habitantes en 1996 y",
+      "cifra": "54.085",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "54.085 habitantes en 1996 y 83.754 en el padrón oficial",
+      "cifra": "83.754",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 54,9 % más. Es la 95.ª ciudad",
+      "cifra": "54,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.494 euros, está por debajo",
+      "cifra": "23.494",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 23,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 23,5 % de sus vecinos nació",
+      "cifra": "23,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 31,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 31,5 % de los mayores de",
+      "cifra": "31,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 83.754 habitantes en el padrón",
+      "cifra": "83.754",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Rubí elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Rubí, de 54.085 a 83.754 habitantesPoblación",
+      "cifra": "54.085",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Rubí, de 54.085 a 83.754 habitantesPoblación",
+      "cifra": "83.754",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rubi-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "31,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

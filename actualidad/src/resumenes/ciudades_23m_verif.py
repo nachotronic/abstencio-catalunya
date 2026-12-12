@@ -579,6 +579,26 @@ MANUAL['velez-malaga-municipales-23m'] = {'Torre del Mar: 15 de los 25': {'15': 
 MANUAL['sant-boi-municipales-23m'].update({'el PP (8,0 %, 2)': {'2': ('c', "{V}['m23_PP_esc']")}, 'Vox (7,5 %, 2)': {'2': ('c', "{V}['m23_VOX_esc']")}, 'Comú (6,3 %, 2)': {'2': ('c', "{V}['m23_SBECP-C_esc']")}})
 MANUAL['valdemoro-municipales-23m'].update({'Vox, en 1 (nov': {'1': ('c', "{V}['gen_cuenta']['VOX']")}})
 
+
+# Tanda 10
+MANUAL['talavera-de-la-reina-municipales-23m'] = {'tres años del CDS': ('e', 'https://es.wikipedia.org/wiki/Talavera_de_la_Reina')}
+MANUAL['gandia-municipales-23m'] = {'cuatro años del PP': ('e', 'https://es.wikipedia.org/wiki/Gandia')}
+MANUAL['manresa-municipales-23m'] = {'Siete partidos entraron': ('i', 'listas con concejales en la tabla de resultados de la pieza: ERC, Junts, PSC, Fem, Impulsem, FNC y Vox')}
+MANUAL['benidorm-municipales-23m'] = {'seis años del PSOE': ('e', 'https://es.wikipedia.org/wiki/Benidorm')}
+MANUAL['molina-de-segura-municipales-23m'] = {'con cuatro alcaldes': ('e', 'https://es.wikipedia.org/wiki/Molina_de_Segura')}
+
+MANUAL['talavera-de-la-reina-municipales-23m'].update({'2023 con 13 votos: los 9': {'13': ('c', "{V}['m23_PP_esc'] + {V}['m23_VOX_esc']")}})
+MANUAL['gandia-municipales-23m'].update({'Més Gandia: 14 de los 25': {'14': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_ACORD PER GUANYAR_esc']")}})
+MANUAL['ceuta-municipales-23m'] = {'es el del PP en 2011: el 65,2': {'65,2': ('c', "{V}['hist']['2011']['l1_pct']")}}
+MANUAL['pontevedra-municipales-23m'] = {'2023 con 14 votos: los 9': {'14': ('c', "{V}['m23_BNG_esc'] + {V}['m23_PSDEG-PSOE_esc']")}}
+MANUAL['manresa-municipales-23m'].update({'2023 con 13 votos, la mayoría': {'13': ('c', "{V}['m23_ERC-AM_esc'] + {V}['m23_PSC-CP_esc'] + {V}['m23_ARA PL_esc']")}})
+MANUAL['estepona-municipales-23m'] = {'en el de más renta, el 49,7': {'49,7': ('c', "{V}['part_q5']")}}
+MANUAL['molina-de-segura-municipales-23m'].update({'2023 con 14 votos: los 9': {'14': ('c', "{V}['m23_PP_esc'] + {V}['m23_VOX_esc']")}})
+MANUAL['coslada-municipales-23m'] = {'2023 con 13 votos: los 7': {'13': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_MM-VQ COSLADA_esc'] + {V}['m23_PODEMOS-IU-AV_esc']")},
+                                     'los 2 de Podemos-IU': {'2': ('c', "{V}['m23_PODEMOS-IU-AV_esc']")},
+                                     'Podemos-IU (7,3 %, 2)': {'2': ('c', "{V}['m23_PODEMOS-IU-AV_esc']")},
+                                     'Podemos-IU: 13 concejales': {'13': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_MM-VQ COSLADA_esc'] + {V}['m23_PODEMOS-IU-AV_esc']")}}
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)

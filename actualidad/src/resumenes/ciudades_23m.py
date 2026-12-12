@@ -601,8 +601,9 @@ def ciudad(cod):
 
     # alcaldes
     ALC = TX['alcaldes']
-    tabla_alc = ('<figure><figcaption><span class="t">Los alcaldes de ' + esc(nombre) + ' desde 1979</span>'
-                 '<span class="s">Alcalde, partido y mandato</span></figcaption><div class="tbl"><table><thead><tr><th>Alcalde</th><th>Partido</th><th>Desde</th><th>Hasta</th></tr></thead><tbody>'
+    t_alc, s_alc, c_alc = TX.get('tabla_alcaldes', (f'Los alcaldes de {nombre} desde 1979', 'Alcalde, partido y mandato', 'Alcalde'))
+    tabla_alc = (f'<figure><figcaption><span class="t">{esc(t_alc)}</span>'
+                 f'<span class="s">{esc(s_alc)}</span></figcaption><div class="tbl"><table><thead><tr><th>{esc(c_alc)}</th><th>Partido</th><th>Desde</th><th>Hasta</th></tr></thead><tbody>'
                  + ''.join(f'<tr><td><i class="sw" style="background:{COLF.get(f, COLF["LOCAL"])};display:inline-block;width:.7em;height:.7em;margin-right:.35em"></i>{esc(a)}</td>'
                            f'<td>{esc(pt)}</td><td>{esc(d)}</td><td>{esc(h)}</td></tr>' for a, pt, f, d, h in ALC)
                  + f'</tbody></table></div><div class="src">{TX["fuente_alcaldes"]}</div></figure>\n')
