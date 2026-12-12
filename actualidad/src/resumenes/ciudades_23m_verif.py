@@ -682,6 +682,33 @@ MANUAL['san-vicente-del-raspeig-municipales-23m'] = {
     'de Vox, 14 de los 25': {'14': ('c', "{V}['m23_PP_esc'] + {V}['m23_VOX_esc']")},
     'con cuatro alcaldes': ('e', 'https://es.wikipedia.org/wiki/San_Vicente_del_Raspeig')}
 
+# Tanda 14
+MANUAL['motril-municipales-23m'] = {
+    'con 15 votos': {'15': ('c', "{V}['m23_PP_esc'] + {V}['m23_PMAS_esc']")},
+    'las cinco últimas': {'cinco': ('c', "{V}['mun_cuenta']['PP']")}}
+MANUAL['granadilla-de-abona-municipales-23m'] = {
+    'los 10 concejales de CC': {'10': ('c', "{V}['m23_CCA_esc']")},
+    'los 2 de Vox': {'2': ('c', "{V}['m23_VOX_esc']")},
+    'mociones de censura en nueve': ('e', 'https://es.wikipedia.org/wiki/Granadilla_de_Abona')}
+MANUAL['zamora-municipales-23m'] = {
+    'los 8 concejales de IU': {'*': ('e', 'https://es.wikipedia.org/wiki/Francisco_Guarido')},
+    'los 3 del PSOE y 2 no adscritos': {'*': ('e', 'https://es.wikipedia.org/wiki/Francisco_Guarido')},
+    'siete de las doce': {'siete': ('c', "{V}['mun_cuenta']['PP']"), 'doce': ('c', "{V}['n_mun']")}}
+MANUAL['cerdanyola-del-valles-municipales-23m'] = {
+    '5 más que en 2019': {'5': ('c', "{V}['m23_g1_esc'] - {V}['hist']['2019']['l1_esc']")},
+    'ganado las doce municipales': {'doce': ('c', "{V}['n_mun']")}}
+MANUAL['elda-municipales-23m'] = {
+    'con 14 votos': {'14': ('c', "{V}['m23_PSOE_esc'] + {V}['m23_ACUERDO PARA GANAR_esc']")},
+    'los 12 del PSOE': {'12': ('c', "{V}['m23_PSOE_esc']")},
+    'los 2 de Elda para Todas': {'2': ('c', "{V}['m23_ACUERDO PARA GANAR_esc']")},
+    'nueve de las doce': {'nueve': ('c', "{V}['mun_cuenta']['PSOE']"), 'doce': ('c', "{V}['n_mun']")}}
+MANUAL['linares-municipales-23m'] = {
+    'diez de las doce': {'diez': ('c', "{V}['mun_cuenta']['PSOE']"), 'doce': ('c', "{V}['n_mun']")}}
+MANUAL['tres-cantos-municipales-23m'] = {
+    'Tres Cantos': {'Tres': ('i', 'nombre de la ciudad')},
+    'con siete alcaldes': ('e', 'https://es.wikipedia.org/wiki/Tres_Cantos'),
+    'años noventa': {'noventa': ('i', 'década')}}
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)

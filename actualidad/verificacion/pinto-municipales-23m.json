@@ -1,0 +1,346 @@
+{
+  "pieza": "pinto-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 16 de las 31 secciones",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 16 de las 31 secciones de Pinto,",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "de Pinto, pero el PP sacó 213 votos más",
+      "cifra": "213",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 32,0 % y 9 de 25 concejales;",
+      "cifra": "32,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 32,0 % y 9 de 25 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 32,0 % y 9 de 25 concejales; el PSOE,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PSOE, 8. El PP ganó en 15 secciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "el PSOE, 8. El PP ganó en 15 secciones y el PSOE,",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "15 secciones y el PSOE, en 16. En el 29N, el PP ganó",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En el 29N, el PP ganó en 21.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "del PP de Salomón Aguado: 8.642 votos, el 32,0 % de",
+      "cifra": "8.642",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Salomón Aguado: 8.642 votos, el 32,0 % de los válidos, y",
+      "cifra": "32,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "32,0 % de los válidos, y 9 de los 25 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (31,2 %, 8), Más Madrid (9,6",
+      "cifra": "31,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (31,2 %, 8), Más Madrid (9,6 %,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "(31,2 %, 8), Más Madrid (9,6 %, 2), Pinto Avanza",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_MM-VQ PINTO_pct\"])"
+    },
+    {
+      "texto": "%, 8), Más Madrid (9,6 %, 2), Pinto Avanza (9,5",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_MM-VQ PINTO_esc\"])"
+    },
+    {
+      "texto": "(9,6 %, 2), Pinto Avanza (9,5 %, 2), Vox (8,3 %, 2)",
+      "cifra": "9,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_PAVNZ_pct\"])"
+    },
+    {
+      "texto": "2), Pinto Avanza (9,5 %, 2), Vox (8,3 %, 2) y Unidas",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_MM-VQ PINTO_esc\"])"
+    },
+    {
+      "texto": "Pinto Avanza (9,5 %, 2), Vox (8,3 %, 2) y Unidas Pinto",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "Avanza (9,5 %, 2), Vox (8,3 %, 2) y Unidas Pinto (7,0",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_MM-VQ PINTO_esc\"])"
+    },
+    {
+      "texto": "(8,3 %, 2) y Unidas Pinto (7,0 %, 2). La mayoría absoluta",
+      "cifra": "7,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_UP-PODEMOS-IU-AV_pct\"])"
+    },
+    {
+      "texto": "2) y Unidas Pinto (7,0 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_MM-VQ PINTO_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "PP fue el más votado, con 213 votos más que el PSOE,",
+      "cifra": "213",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "Avanza (Wikipedia). El PP sacó 9 de los 25 concejales;",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "(Wikipedia). El PP sacó 9 de los 25 concejales; el PSOE,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "los 25 concejales; el PSOE, 8.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "es el del PCE en 1983: el 61,4 %.",
+      "cifra": "61,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 16 de las 31 secciones",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 16 de las 31 secciones censales;",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 15. Toca una sección para",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado en Pinto, con el 34,4 %, por delante del PSOE",
+      "cifra": "34,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (27,4 %), Vox (17,8 %) y Frente",
+      "cifra": "27,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (27,4 %), Vox (17,8 %) y Frente Amplio (13,6",
+      "cifra": "17,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(17,8 %) y Frente Amplio (13,6 %). El PP ganó en 21",
+      "cifra": "13,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (13,6 %). El PP ganó en 21 de las 31 secciones;",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 21 de las 31 secciones; el PSOE,",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "31 secciones; el PSOE, en 10. Generales y municipales",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Pinto en 11; el PP, en 5, y Podemos",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Pinto en 11; el PP, en 5, y Podemos y sus aliados,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 69,6 % del censo, 4,7 puntos",
+      "cifra": "69,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 69,6 % del censo, 4,7 puntos menos que en",
+      "cifra": "4,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 62,4 % del censo; en el de",
+      "cifra": "62,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 75,8 %. Son datos de barrios,",
+      "cifra": "75,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Pinto tenía 25.038 habitantes en 1996 y",
+      "cifra": "25.038",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "25.038 habitantes en 1996 y 57.140 en el padrón oficial",
+      "cifra": "57.140",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 128,2 % más. Es la 136.ª ciudad",
+      "cifra": "128,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.666 euros, está por encima",
+      "cifra": "24.666",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 18,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 18,8 % de sus vecinos nació",
+      "cifra": "18,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 35,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 35,7 % de los mayores de",
+      "cifra": "35,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 57.140 habitantes en el padrón",
+      "cifra": "57.140",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Pinto elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Pinto, de 25.038 a 57.140 habitantesPoblación",
+      "cifra": "25.038",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Pinto, de 25.038 a 57.140 habitantesPoblación",
+      "cifra": "57.140",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pinto-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "35,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

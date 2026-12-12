@@ -1,0 +1,321 @@
+{
+  "pieza": "elda-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 32 de las 41 secciones",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 32 de las 41 secciones de Elda; en",
+      "cifra": "41",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones de Elda; en el 29N, en 22",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Alfaro sacó en mayo de 2023 el 44,5 % y 12 de 25 concejales;",
+      "cifra": "44,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 44,5 % y 12 de 25 concejales; el",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 44,5 % y 12 de 25 concejales; el PP, 9.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PP, 9. En el 29N, el PP fue",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 34,4 %, y ganó en 19 secciones.",
+      "cifra": "34,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "con el 34,4 %, y ganó en 19 secciones.",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "del PSOE de Rubén Alfaro: 11.297 votos, el 44,5 % de",
+      "cifra": "11.297",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Alfaro: 11.297 votos, el 44,5 % de los válidos, y",
+      "cifra": "44,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "44,5 % de los válidos, y 12 de los 25 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (31,4 %, 9), Vox (9,7 %, 2)",
+      "cifra": "31,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (31,4 %, 9), Vox (9,7 %, 2) y Elda",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "pleno el PP (31,4 %, 9), Vox (9,7 %, 2) y Elda para Todas",
+      "cifra": "9,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(31,4 %, 9), Vox (9,7 %, 2) y Elda para Todas (7,2",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "%, 2) y Elda para Todas (7,2 %, 2). La mayoría absoluta",
+      "cifra": "7,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_ACUERDO PARA GANAR_pct\"])"
+    },
+    {
+      "texto": "y Elda para Todas (7,2 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "fue reelegido en 2023 con 14 votos: los 12 del PSOE",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables']['m23_PSOE_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables']['m23_ACUERDO PARA GANAR_esc']"
+    },
+    {
+      "texto": "en 2023 con 14 votos: los 12 del PSOE y los 2 de",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables']['m23_PSOE_esc']"
+    },
+    {
+      "texto": "votos: los 12 del PSOE y los 2 de Elda para Todas.",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables']['m23_ACUERDO PARA GANAR_esc']"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 63,9 %.",
+      "cifra": "63,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 32 de las 41 secciones",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 32 de las 41 secciones censales;",
+      "cifra": "41",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 9. Toca una sección para",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado en Elda, con el 34,4 %, por delante del PSOE",
+      "cifra": "34,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (30,4 %), Vox (21,3 %) y Frente",
+      "cifra": "30,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (30,4 %), Vox (21,3 %) y Frente Amplio (8,1",
+      "cifra": "21,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(21,3 %) y Frente Amplio (8,1 %). El PSOE ganó en",
+      "cifra": "8,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(8,1 %). El PSOE ganó en 22 de las 41 secciones;",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 22 de las 41 secciones; el PP, en",
+      "cifra": "41",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 41 secciones; el PP, en 19. Generales y municipales",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Elda en 9; el PSOE, en 8.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en Elda en 9; el PSOE, en 8.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 62,2 % del censo, 9,2 puntos",
+      "cifra": "62,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 62,2 % del censo, 9,2 puntos menos que en",
+      "cifra": "9,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 53,1 % del censo; en el de",
+      "cifra": "53,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 69,8 %. Son datos de barrios,",
+      "cifra": "69,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Elda tenía 52.751 habitantes en 1996 y",
+      "cifra": "52.751",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "52.751 habitantes en 1996 y 56.905 en el padrón oficial",
+      "cifra": "56.905",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 7,9 % más. Es la 137.ª ciudad",
+      "cifra": "7,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 17.184 euros, está por debajo",
+      "cifra": "17.184",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 15,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 15,3 % de sus vecinos nació",
+      "cifra": "15,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 21,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 21,6 % de los mayores de",
+      "cifra": "21,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 56.905 habitantes en el padrón",
+      "cifra": "56.905",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Elda elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "El PSOE ha ganado nueve de las doce",
+      "cifra": "nueve",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables']['mun_cuenta']['PSOE']"
+    },
+    {
+      "texto": "PSOE ha ganado nueve de las doce",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Elda, de 52.751 a 56.905 habitantesPoblación",
+      "cifra": "52.751",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Elda, de 52.751 a 56.905 habitantesPoblación",
+      "cifra": "56.905",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/elda-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "21,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

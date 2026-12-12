@@ -1,0 +1,390 @@
+{
+  "pieza": "tres-cantos-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 27 secciones de Tres Cantos,",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones de Tres Cantos, con el 56,1 %",
+      "cifra": "56,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "Moreno sacó en mayo de 2023 16 de los 25 concejales;",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "en mayo de 2023 16 de los 25 concejales; el PSOE,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "los 25 concejales; el PSOE, 5, y Por Tres Cantos,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "PSOE, 5, y Por Tres Cantos, 3. En el 29N, el PP fue",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_POR 3C_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 44,5 %.",
+      "cifra": "44,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la del PP de Jesús Moreno: 16.508 votos, el 56,1 % de",
+      "cifra": "16.508",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Moreno: 16.508 votos, el 56,1 % de los válidos, y",
+      "cifra": "56,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "56,1 % de los válidos, y 16 de los 25 concejales.",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 16 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (18,7 %, 5), Por Tres Cantos",
+      "cifra": "18,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (18,7 %, 5), Por Tres Cantos (12,7",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "(18,7 %, 5), Por Tres Cantos (12,7 %, 3) y Vox (5,4 %,",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_POR 3C_pct\"])"
+    },
+    {
+      "texto": "Por Tres Cantos (12,7 %, 3) y Vox (5,4 %, 1). La",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_POR 3C_esc\"])"
+    },
+    {
+      "texto": "Cantos (12,7 %, 3) y Vox (5,4 %, 1). La mayoría absoluta",
+      "cifra": "5,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(12,7 %, 3) y Vox (5,4 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "de junio de 2023 con los 16 votos de su grupo, que",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2023: el 56,1 %.",
+      "cifra": "56,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 27 secciones censales.",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Tres Cantos, con el 44,5 %, por delante del PSOE",
+      "cifra": "44,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (20,4 %), Vox (14,1 %) y Frente",
+      "cifra": "20,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (20,4 %), Vox (14,1 %) y Frente Amplio (13,5",
+      "cifra": "14,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(14,1 %) y Frente Amplio (13,5 %). El PP ganó en 29",
+      "cifra": "13,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (13,5 %). El PP ganó en 29 de las 30 secciones;",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 29 de las 30 secciones; el PSOE,",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "30 secciones; el PSOE, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 12 generales desde 1993,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"gen_n\"])"
+    },
+    {
+      "texto": "votado en Tres Cantos en 11; Ciudadanos, en 1 (abr.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Cantos en 11; Ciudadanos, en 1 (abr. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"gen_cuenta\"][\"CS\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 8 elecciones desde 1991",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "que cuadra. En 2023 votó el 76,2 % del censo, 4,8 puntos",
+      "cifra": "76,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 76,2 % del censo, 4,8 puntos menos que en",
+      "cifra": "4,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 72,7 % del censo; en el de",
+      "cifra": "72,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 80,2 %. Son datos de barrios,",
+      "cifra": "80,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Tres Cantos tenía 27.715 habitantes en 1996 y",
+      "cifra": "27.715",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "27.715 habitantes en 1996 y 56.075 en el padrón oficial",
+      "cifra": "56.075",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 102,3 % más. Es la 139.ª ciudad",
+      "cifra": "102,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 38.129 euros, está por encima",
+      "cifra": "38.129",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 16,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 16,3 % de sus vecinos nació",
+      "cifra": "16,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 64,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 64,7 % de los mayores de",
+      "cifra": "64,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 56.075 habitantes en el padrón",
+      "cifra": "56.075",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Tres Cantos elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Tres Cantos, de 27.715 a 56.075 habitantesPoblación",
+      "cifra": "27.715",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Tres Cantos, de 27.715 a 56.075 habitantesPoblación",
+      "cifra": "56.075",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tres-cantos-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Un municipio de 1991 con siete alcaldes",
+      "fuente": "https://es.wikipedia.org/wiki/Tres_Cantos"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "ganó en las 27 secciones de Tres Cantos, con el 56,1",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "concejales; el PSOE, 5, y Por Tres Cantos, 3. En el 29N,",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "2023, la lista más votada en Tres Cantos fue la del PP",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "el PSOE (18,7 %, 5), Por Tres Cantos (12,7 %, 3) y",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "Tres Cantos se segregó de",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "de Colmenar Viejo en 1991. Tres Cantos Unido tuvo la",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "alcaldía buena parte de los años noventa y de 2000 a 2007; el",
+      "motivo": "década"
+    },
+    {
+      "texto": "PP, desde 2007 (Wikipedia, Tres Cantos).",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "votada en las municipales de Tres Cantos ha sido el PP",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "el PP fue el más votado en Tres Cantos, con el 44,5",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "el PP fue el más votado en Tres Cantos en 11; Ciudadanos,",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "En Tres Cantos, la participación",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "Tres Cantos tenía 27.715",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "64,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "el padrón oficial de 2026, Tres Cantos elegirá 25 concejales",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "elección están en la ficha de Tres Cantos.",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "Tres Cantos, sección a sección",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "Tres Cantos en cifras",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "Así quedó el pleno de Tres Cantos en 2023Concejales",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "Los alcaldes de Tres Cantos desde 1991Alcalde,",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "1991Alcalde, partido y mandato. Tres Cantos es municipio",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "Quién ganó las municipales en Tres Cantos desde 1991Lista",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "generales: quién ganó en Tres Cantos desde 1993Partido",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "En Tres Cantos se vota menos",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    },
+    {
+      "texto": "cinco grupos de secciones de Tres Cantos, de menos a más",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "Tres Cantos, de 27.715 a",
+      "motivo": "nombre de la ciudad"
+    },
+    {
+      "texto": "Tres Cantos frente a EspañaMedias",
+      "motivo": "nombre de la ciudad"
+    }
+  ],
+  "permitir_espana": []
+}

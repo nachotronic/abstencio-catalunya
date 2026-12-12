@@ -535,7 +535,7 @@ def ciudad(cod):
         if (et, col) not in ley_hist:
             ley_hist.append((et, col))
     from comun import barras
-    g_hist = figura(f'Quién ganó las municipales en {nombre} desde 1979', 'Lista más votada en cada elección y su porcentaje de votos válidos',
+    g_hist = figura(f'Quién ganó las municipales en {nombre} desde {HIST[0]["anio"]}', 'Lista más votada en cada elección y su porcentaje de votos válidos',
                     barras(filas_hist, 100, f'Lista más votada en las municipales de {nombre}', ml=44, W=480),
                     FUENTE_M + (' En 1979 Interior no da los votos en blanco: el porcentaje es sobre los votos a candidaturas.' if '1979' in MUN else '')
                     + (TX.get('nota_hist', '')),
@@ -559,7 +559,7 @@ def ciudad(cod):
         filas_g.append((GEN_ET[e], pg, col, f'{GEN_NOM.get(gana, gana)} · {p1(pg)} %'))
         if (GEN_NOM.get(gana, gana), col) not in ley_g:
             ley_g.append((GEN_NOM.get(gana, gana), col))
-    g_gen = figura(f'Y en las generales: quién ganó en {nombre} desde 1977', 'Partido más votado en la ciudad en cada elección general y su porcentaje de votos válidos',
+    g_gen = figura(f'Y en las generales: quién ganó en {nombre} desde {GEN_ET[GH[0][0]]}', 'Partido más votado en la ciudad en cada elección general y su porcentaje de votos válidos',
                    barras(filas_g, 100, f'Partido más votado en las generales en {nombre}', ml=64, W=480, alto=24),
                    'Fuente: Ministerio del Interior, sin voto exterior; 29N, escrutinio provisional. Cálculo propio. Cada partido con su familia (AP y CD con el PP; IU, Podemos y Sumar juntos).',
                    leyenda=ley_g,

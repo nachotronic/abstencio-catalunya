@@ -1,0 +1,321 @@
+{
+  "pieza": "linares-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 25 de las 39 secciones",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 25 de las 39 secciones de Linares,",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 40,1 % y 12 de 25 concejales;",
+      "cifra": "40,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 40,1 % y 12 de 25 concejales; el",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 40,1 % y 12 de 25 concejales; el PSOE,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PSOE, 10. En el 29N, el PSOE",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 35,2 %, y ganó en 19 secciones;",
+      "cifra": "35,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "con el 35,2 %, y ganó en 19 secciones; el PP, en",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 19 secciones; el PP, en 20.",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "en Linares fue la del PP: 10.238 votos, el 40,1 % de",
+      "cifra": "10.238",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "del PP: 10.238 votos, el 40,1 % de los válidos, y",
+      "cifra": "40,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "40,1 % de los válidos, y 12 de los 25 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (33,7 %, 10), Vox (7,9 %,",
+      "cifra": "33,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (33,7 %, 10), Vox (7,9 %, 2) y IU",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (33,7 %, 10), Vox (7,9 %, 2) y IU (5,7 %, 1).",
+      "cifra": "7,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(33,7 %, 10), Vox (7,9 %, 2) y IU (5,7 %, 1). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "10), Vox (7,9 %, 2) y IU (5,7 %, 1). La mayoría absoluta",
+      "cifra": "5,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_PARA LA GENTE_pct\"])"
+    },
+    {
+      "texto": "Vox (7,9 %, 2) y IU (5,7 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_PARA LA GENTE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "El PP ganó con 12 de los 25 concejales,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "El PP ganó con 12 de los 25 concejales, a uno de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El PSOE ganó diez de las doce municipales;",
+      "cifra": "diez",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables']['mun_cuenta']['PSOE']"
+    },
+    {
+      "texto": "El PSOE ganó diez de las doce municipales; el PP,",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 61,8 %.",
+      "cifra": "61,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 25 de las 39 secciones",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 25 de las 39 secciones censales;",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 13, y IPE, en 1. Toca una",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 13, y IPE, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"IPE\"])"
+    },
+    {
+      "texto": "votado en Linares, con el 35,2 %, por delante del PP",
+      "cifra": "35,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "35,2 %, por delante del PP (34,7 %), Vox (19,7 %) y Adelante",
+      "cifra": "34,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (34,7 %), Vox (19,7 %) y Adelante Andalucía",
+      "cifra": "19,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (4,6 %). El PP ganó en 20",
+      "cifra": "4,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (4,6 %). El PP ganó en 20 de las 39 secciones;",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 20 de las 39 secciones; el PSOE,",
+      "cifra": "39",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "39 secciones; el PSOE, en 19. Generales y municipales",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Linares en 15; el PP, en 2 (2011 y",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Linares en 15; el PP, en 2 (2011 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 57,5 % del censo, 11,1 puntos",
+      "cifra": "57,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 57,5 % del censo, 11,1 puntos menos que en",
+      "cifra": "11,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 47,1 % del censo; en el de",
+      "cifra": "47,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 61,5 %. Son datos de barrios,",
+      "cifra": "61,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Linares tenía 60.222 habitantes en 1996 y",
+      "cifra": "60.222",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "60.222 habitantes en 1996 y 56.447 en el padrón oficial",
+      "cifra": "56.447",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 6,3 % menos. Es la 138.ª",
+      "cifra": "6,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 19.200 euros, está por debajo",
+      "cifra": "19.200",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 6,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 6,4 % de sus vecinos nació",
+      "cifra": "6,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 29,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 29,4 % de los mayores de",
+      "cifra": "29,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 56.447 habitantes en el padrón",
+      "cifra": "56.447",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Linares elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Linares, de 60.222 a 56.447 habitantesPoblación",
+      "cifra": "60.222",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Linares, de 60.222 a 56.447 habitantesPoblación",
+      "cifra": "56.447",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "29,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

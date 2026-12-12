@@ -1,0 +1,321 @@
+{
+  "pieza": "granadilla-de-abona-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 20 de las 27 secciones",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 20 de las 27 secciones de Granadilla",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 37,9 % y 11 de 25 concejales;",
+      "cifra": "37,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 37,9 % y 11 de 25 concejales; CC,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 37,9 % y 11 de 25 concejales; CC, 10.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "11 de 25 concejales; CC, 10. En 2025 una moción",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PSOE ganó en 12 secciones y Vox, en",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 12 secciones y Vox, en 10.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "PSOE de Jennifer Miranda: 6.348 votos, el 37,9 % de",
+      "cifra": "6.348",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Miranda: 6.348 votos, el 37,9 % de los válidos, y",
+      "cifra": "37,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "37,9 % de los válidos, y 11 de los 25 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Entraron también en el pleno CC (35,2 %, 10), el PP (9,2 %,",
+      "cifra": "35,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_CCA_pct\"])"
+    },
+    {
+      "texto": "también en el pleno CC (35,2 %, 10), el PP (9,2 %, 2) y",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_CCA_esc\"])"
+    },
+    {
+      "texto": "pleno CC (35,2 %, 10), el PP (9,2 %, 2) y Vox (7,1 %,",
+      "cifra": "9,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(35,2 %, 10), el PP (9,2 %, 2) y Vox (7,1 %, 2). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "10), el PP (9,2 %, 2) y Vox (7,1 %, 2). La mayoría absoluta",
+      "cifra": "7,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(9,2 %, 2) y Vox (7,1 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "moción de censura con los 10 concejales de CC, los",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables']['m23_CCA_esc']"
+    },
+    {
+      "texto": "10 concejales de CC, los 2 de Vox y uno del PP,",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "es el de ATI en 1983: el 61,3 %.",
+      "cifra": "61,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 20 de las 27 secciones",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 20 de las 27 secciones censales;",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; CC, en 7. Toca una sección para",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CC\"])"
+    },
+    {
+      "texto": "votado en Granadilla, con el 28,5 %, por delante del PP",
+      "cifra": "28,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "28,5 %, por delante del PP (27,9 %), Vox (25,9 %) y Coalición",
+      "cifra": "27,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (27,9 %), Vox (25,9 %) y Coalición Canaria",
+      "cifra": "25,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(25,9 %) y Coalición Canaria (6,8 %). El PSOE ganó en",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"g26_CC_pct\"])"
+    },
+    {
+      "texto": "(6,8 %). El PSOE ganó en 12 de las 29 secciones;",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 12 de las 29 secciones; Vox, en 10,",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 29 secciones; Vox, en 10, y el PP, en 7. Generales",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "secciones; Vox, en 10, y el PP, en 7. Generales y municipales",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Granadilla en 9; el PP, en 6, y la UCD,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Granadilla en 9; el PP, en 6, y la UCD, en 2 (1977",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "el PP, en 6, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 7 de las 12 elecciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 7 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 46,3 % del censo, 8,1 puntos",
+      "cifra": "46,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 46,3 % del censo, 8,1 puntos menos que en",
+      "cifra": "8,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 40,0 % del censo; en el de",
+      "cifra": "40,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 52,6 %. Son datos de barrios,",
+      "cifra": "52,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Granadilla tenía 18.508 habitantes en 1996 y",
+      "cifra": "18.508",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "18.508 habitantes en 1996 y 60.286 en el padrón oficial",
+      "cifra": "60.286",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 225,7 % más. Es la 132.ª ciudad",
+      "cifra": "225,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.791 euros, está por debajo",
+      "cifra": "18.791",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 44,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 44,0 % de sus vecinos nació",
+      "cifra": "44,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 20,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 20,8 % de los mayores de",
+      "cifra": "20,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 60.286 habitantes en el padrón",
+      "cifra": "60.286",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Granadilla elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Granadilla de Abona, de 18.508 a 60.286 habitantesPoblación",
+      "cifra": "18.508",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Granadilla de Abona, de 18.508 a 60.286 habitantesPoblación",
+      "cifra": "60.286",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granadilla-de-abona-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Dos mociones de censura en nueve años",
+      "fuente": "https://es.wikipedia.org/wiki/Granadilla_de_Abona"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "20,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
