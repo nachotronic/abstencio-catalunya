@@ -2439,10 +2439,10 @@ ciudad_generica(
     fuentes=[(TEL_WIKI, 'Wikipedia, Telde (alcaldes)'), (TEL_H, 'elDiario.es, por qué Nueva Canarias perdió en Telde (2023)'),
              (TEL_23, 'elDiario.es, Juan Antonio Peña, nuevo alcalde (2023)')],
     faq_alcalde='Juan Antonio Peña (Ciuca), alcalde desde 2023, con un gobierno de Ciuca, Coalición Canaria, PP y Más por Telde.',
-    titulo=lambda x: f'Ciuca ganó en {_sec(x, "CS")} de las {x["C"]["secciones"]} secciones de Telde; en el 29N, PP y PSOE empataron a {_sec(x, "PP", "g26")}',
+    titulo=lambda x: f'Ciuca ganó en {_sec(x, "CIUCA")} de las {x["C"]["secciones"]} secciones de Telde; en el 29N, PP y PSOE empataron a {_sec(x, "PP", "g26")}',
     entradilla=lambda x: (f'Ciuca, el partido local de Juan Antonio Peña, sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 7 de 27 concejales, y fue la '
                           f'lista más votada por delante del PSOE y Nueva Canarias.'),
-    tuit=lambda x: (f'Telde, mayo de 2023: Ciuca, el partido local de Juan Antonio Peña, gana en {_sec(x, "CS")} de las {x["C"]["secciones"]} secciones.\n'
+    tuit=lambda x: (f'Telde, mayo de 2023: Ciuca, el partido local de Juan Antonio Peña, gana en {_sec(x, "CIUCA")} de las {x["C"]["secciones"]} secciones.\n'
                     f'Telde, 29N: PP y PSOE ganan en {_sec(x, "PP", "g26")} cada uno.\n\nEl mapa de las dos elecciones, sección a sección:'),
 )
 
@@ -2985,8 +2985,8 @@ ARO_25 = 'https://rtvc.es/la-alcaldesa-de-arona-destituye-a-los-concejales-de-ma
 ARO_25V = 'https://tenerifeweekly.com/2025/01/30/pp-and-cc-put-vox-for-the-first-time-in-a-government-in-tenerife'
 ciudad_generica(
     '38006', slug='arona-municipales-23m', fecha='2026-12-12', encuestas='arona', lugar='Arona',
-    alias={'CCA': 'CC', 'CCa': 'CC', '+PORARONA': 'MXA', 'CxARONA': 'CS'},
-    nombres={'MXA': 'Más por Arona', 'NC-FAC': 'NC-Frente Amplio Canarista', 'Sí se puede': 'Sí se puede', 'DVC': 'Drago Verdes Canarias', 'USP': 'Unidas Sí Podemos'},
+    alias={'CCA': 'CC', 'CCa': 'CC', '+PORARONA': 'MXA', 'CxARONA': 'CXA'},
+    nombres={'MXA': 'Más por Arona', 'CXA': 'Ciudadanos por Arona', 'NC-FAC': 'NC-Frente Amplio Canarista', 'Sí se puede': 'Sí se puede', 'DVC': 'Drago Verdes Canarias', 'USP': 'Unidas Sí Podemos'},
     lista_g1='la del PSOE de José Julián Mena',
     investidura=(f'El PSOE fue la lista más votada, con 8 de los 25 concejales, pero {lk(ARO_23, "PP, CC y Más por Arona pactaron un gobierno")} con 14 y Fátima '
                  f'Lemes (PP) es la primera alcaldesa de Arona. En enero de 2025 {lk(ARO_25, "Lemes cesó a los concejales de Más por Arona")} y '

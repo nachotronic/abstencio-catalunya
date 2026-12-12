@@ -101,8 +101,15 @@ def familia(a, nombre=''):
         return 'UCD'
     if a.startswith('CDS') or 'CENTRO DEMOCRÁTICO Y SOCIAL' in nm or 'CENTRO DEMOCRATICO Y SOCIAL' in nm:
         return 'CDS'
-    if a in ('CS', "C'S", 'CS-') or a.startswith('CS-') or nm.startswith('CIUDADANOS'):
+    # «Ciudadanos por Jávea», «Ciudadanos de Lorca»… son listas locales; C.S. en 1991 era «Ciutadellencs a la Sala»
+    cs_sig = a in ('CS', "C'S", 'CS-') or a.startswith('CS-')
+    cs_nm = (nm.lstrip('0123456789- ').startswith(('CIUDADANOS', 'CIUTADANS', 'CITADANS'))
+             and any(k in nm for k in ('PARTIDO DE LA CIUDADAN', 'PARTIT DE LA CIUTADAN', 'PARTIDO CIUDADANIA'))) or nm.startswith('CIUDADANOS-TÚ ARAGÓN') \
+        or (nm.startswith('CIUDADANOS') and ('BALEARES' in nm or 'BALEARS' in nm))
+    if (cs_sig and (not nm or any(k in nm for k in ('CIUDADAN', 'CIUTADAN', 'CITADAN')))) or cs_nm:
         return 'CS'
+    if nm.lstrip('0123456789- ').startswith(('CIUDADAN', 'CIUTADAN', 'CITADAN')):
+        return 'LOCAL'   # CIUCA, CiudaLor, C.U.PO.… no son CiU, ni la CUP, ni CC
     if a.startswith('UPYD') or 'UNIÓN PROGRESO Y DEMOCRACIA' in nm:
         return 'UPYD'
     if re.search(r'BILDU|^HB$|^EH$|^EHB|BATASUNA', a) or 'BILDU' in nm:

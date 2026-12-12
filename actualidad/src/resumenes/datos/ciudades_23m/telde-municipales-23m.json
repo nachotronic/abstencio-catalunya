@@ -21,8 +21,8 @@
    "elDiario.es, Juan Antonio Peña, nuevo alcalde (2023)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-12 15:36",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales. También el 12-12-2026: ciuca (Ciudadanos para el Cambio Canario) es un partido local que no tiene que ver con Ciudadanos, pero la versión anterior lo pintaba con el color de Ciudadanos en el mapa y en los gráficos, y en el mapa comparaba su voto con la suma de Ciuca y Ciudadanos en 2019. Se corrigen el color y el cambio desde 2019.",
  "variables": {
   "pob26": 104900,
   "pob22": 102472,
@@ -111,15 +111,15 @@
    "2011": "NC",
    "2015": "NC",
    "2019": "NC",
-   "2023": "CS"
+   "2023": "CIUCA"
   },
   "mun_cuenta": {
-   "AC": 2,
-   "CC": 3,
+   "ACN": 1,
    "UCD": 1,
-   "CS": 1,
+   "CIUCA": 1,
    "NC": 4,
-   "ACN": 1
+   "AC": 2,
+   "CC": 3
   },
   "g26_part": 73.57207718501702,
   "g26_g1": "PP",
@@ -176,7 +176,7 @@
   "secciones_mapa": 67,
   "sec_sin_m23": 0,
   "sec_gana_m23": {
-   "CS": 39,
+   "CIUCA": 39,
    "PSOE": 10,
    "NC": 9,
    "PP": 7,
