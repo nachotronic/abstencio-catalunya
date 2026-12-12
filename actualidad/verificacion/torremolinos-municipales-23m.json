@@ -103,7 +103,7 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torremolinos-municipales-23m.json')['variables'][\"m23_esc\"])"
     },
     {
-      "texto": "es el del PP en 2007: el 61,0 %. Faltan las municipales",
+      "texto": "es el del PP en 2007: el 61,0 %.",
       "cifra": "61,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torremolinos-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"l1_pct\"])"
     },
@@ -148,7 +148,7 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torremolinos-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
     },
     {
-      "texto": "En las 13 generales desde 1977,",
+      "texto": "En las 13 generales desde 1989,",
       "cifra": "13",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torremolinos-municipales-23m.json')['variables'][\"gen_n\"])"
     },
@@ -163,12 +163,12 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torremolinos-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "generales más cercanas en las 9 elecciones desde 1979.",
+      "texto": "generales más cercanas en las 9 elecciones desde 1991.",
       "cifra": "9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torremolinos-municipales-23m.json')['variables'][\"part_n\"])"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 53,0 % del censo, 13,8 puntos",
+      "texto": "desde 1991. En 2023 votó el 53,0 % del censo, 13,8 puntos",
       "cifra": "53,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torremolinos-municipales-23m.json')['variables'][\"m23_part\"])"
     },

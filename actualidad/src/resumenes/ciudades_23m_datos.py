@@ -540,7 +540,9 @@ CODS = [c for c, *_ in CIUDADES]
 def familia(a, nombre=''):
     """Familia de una candidatura municipal, de 1979 a 2023. Lo que no encaja es «local»: lleva sus propias siglas."""
     a, nm = str(a).upper().strip().replace('.', ''), str(nombre).upper()
-    if re.match(r'^(PP\b|PP-|AP\b|AP-|CD\b|CP\b|AP-PDP)', a) or 'PARTIDO POPULAR' in nm or 'ALIANZA POPULAR' in nm or 'COALICIÓN POPULAR' in nm:
+    # Las siglas solas engañan (CP = Contigo Pódese, Convergencia Poblera…; AP-EP-And = Partido Andalucista): si hay nombre, tiene que ser del PP
+    nm_pp = not nm or bool(re.search(r'\bPP\b', nm)) or any(k in nm for k in ('POPULAR', 'COALICIÓN DEMOCRÁTICA', 'COALICION DEMOCRATICA'))
+    if (re.match(r'^(PP\b|PP-|AP\b|AP-|CD\b|CP\b|AP-PDP)', a) and nm_pp) or 'PARTIDO POPULAR' in nm or 'ALIANZA POPULAR' in nm or 'COALICIÓN POPULAR' in nm:
         return 'PP'
     if a == 'UPN' or 'UNIÓN DEL PUEBLO NAVARRO' in nm or 'UNION DEL PUEBLO NAVARRO' in nm:
         return 'UPN'

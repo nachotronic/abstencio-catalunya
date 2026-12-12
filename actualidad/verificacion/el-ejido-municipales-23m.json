@@ -173,7 +173,7 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
     },
     {
-      "texto": "En las 14 generales desde 1977,",
+      "texto": "En las 14 generales desde 1986,",
       "cifra": "14",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"gen_n\"])"
     },
@@ -193,7 +193,7 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
     },
     {
-      "texto": "generales más cercanas en las 10 elecciones desde 1979",
+      "texto": "generales más cercanas en las 10 elecciones desde 1983",
       "cifra": "10",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/el-ejido-municipales-23m.json')['variables'][\"part_n\"])"
     },

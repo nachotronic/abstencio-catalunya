@@ -143,7 +143,7 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
     },
     {
-      "texto": "En las 16 generales desde 1977,",
+      "texto": "En las 16 generales desde 1979,",
       "cifra": "16",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"gen_n\"])"
     },
