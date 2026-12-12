@@ -1,0 +1,326 @@
+{
+  "pieza": "granollers-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSC ganó en 33 de las 35 secciones",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 33 de las 35 secciones de Granollers",
+      "cifra": "35",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Barnusell sacó en mayo de 2023 el 41,0 % y 13 de 25 concejales;",
+      "cifra": "41,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 41,0 % y 13 de 25 concejales; ERC,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 41,0 % y 13 de 25 concejales; ERC, 4,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "13 de 25 concejales; ERC, 4, y Junts, 3. En el 29N,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; ERC, 4, y Junts, 3. En el 29N, el PSC fue",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 31,9 %.",
+      "cifra": "31,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PSC de Alba Barnusell: 9.241 votos, el 41,0 % de",
+      "cifra": "9.241",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Barnusell: 9.241 votos, el 41,0 % de los válidos, y",
+      "cifra": "41,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "41,0 % de los válidos, y 13 de los 25 concejales.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 13 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (12,1 %, 4), Junts (11,7 %,",
+      "cifra": "12,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (12,1 %, 4), Junts (11,7 %, 3),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "pleno ERC (12,1 %, 4), Junts (11,7 %, 3), Primàries Granollers",
+      "cifra": "11,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(12,1 %, 4), Junts (11,7 %, 3), Primàries Granollers",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "3), Primàries Granollers (6,7 %, 2), el PP (6,4 %,",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_PRIG_pct\"])"
+    },
+    {
+      "texto": "Primàries Granollers (6,7 %, 2), el PP (6,4 %, 2) y",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables']['m23_PP - PARTIT POPULAR_esc']"
+    },
+    {
+      "texto": "Granollers (6,7 %, 2), el PP (6,4 %, 2) y Vox (5,7 %,",
+      "cifra": "6,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_PP - PARTIT POPULAR_pct\"])"
+    },
+    {
+      "texto": "(6,7 %, 2), el PP (6,4 %, 2) y Vox (5,7 %, 1). La",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables']['m23_PP - PARTIT POPULAR_esc']"
+    },
+    {
+      "texto": "2), el PP (6,4 %, 2) y Vox (5,7 %, 1). La mayoría absoluta",
+      "cifra": "5,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(6,4 %, 2) y Vox (5,7 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta en 2023: 13 de los 25 concejales,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "absoluta en 2023: 13 de los 25 concejales, uno menos",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 53,7 %.",
+      "cifra": "53,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 33 de las 35 secciones",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 33 de las 35 secciones censales;",
+      "cifra": "35",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; Junts, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "votado en Granollers, con el 31,9 %, por delante de ERC",
+      "cifra": "31,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "31,9 %, por delante de ERC (19,1 %), el PP (16,1 %) y",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (19,1 %), el PP (16,1 %) y Junts (10,2 %).",
+      "cifra": "16,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (16,1 %) y Junts (10,2 %). El PSC ganó en 33",
+      "cifra": "10,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"g26_JUNTS_pct\"])"
+    },
+    {
+      "texto": "(10,2 %). El PSC ganó en 33 de las 35 secciones;",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 33 de las 35 secciones; ERC, en 2.",
+      "cifra": "35",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 35 secciones; ERC, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Granollers en 13; CiU, en 2 (1977 y 2011),",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Granollers en 13; CiU, en 2 (1977 y 2011), y En",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "2011), y En Comú Podem, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables']['gen_cuenta']['SUMAR']"
+    },
+    {
+      "texto": "generales más cercanas en las 11 elecciones desde 1979",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "que cuadra. En 2023 votó el 50,7 % del censo, 15,3 puntos",
+      "cifra": "50,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 50,7 % del censo, 15,3 puntos menos que en",
+      "cifra": "15,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 44,1 % del censo; en el de",
+      "cifra": "44,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 55,6 %. Son datos de barrios,",
+      "cifra": "55,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Granollers tenía 50.951 habitantes en 1996 y",
+      "cifra": "50.951",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "50.951 habitantes en 1996 y 66.720 en el padrón oficial",
+      "cifra": "66.720",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 30,9 % más. Es la 120.ª ciudad",
+      "cifra": "30,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 25.260 euros, está por encima",
+      "cifra": "25.260",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 26,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 26,1 % de sus vecinos nació",
+      "cifra": "26,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 33,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 33,9 % de los mayores de",
+      "cifra": "33,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 66.720 habitantes en el padrón",
+      "cifra": "66.720",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Granollers elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Granollers, de 50.951 a 66.720 habitantesPoblación",
+      "cifra": "50.951",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Granollers, de 50.951 a 66.720 habitantesPoblación",
+      "cifra": "66.720",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/granollers-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "33,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

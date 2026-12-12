@@ -1,0 +1,330 @@
+{
+  "pieza": "arrecife-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 19 de las 32 secciones",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 19 de las 32 secciones de Arrecife,",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 28,1 % y 9 de 25 concejales;",
+      "cifra": "28,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 28,1 % y 9 de 25 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 28,1 % y 9 de 25 concejales; el PP y",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "el PP y Coalición Canaria, 7 cada uno, y sumaron",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PSOE ganó en 30 secciones.",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Arrecife fue la del PSOE: 5.080 votos, el 28,1 % de",
+      "cifra": "5.080",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "del PSOE: 5.080 votos, el 28,1 % de los válidos, y",
+      "cifra": "28,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "28,1 % de los válidos, y 9 de los 25 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (24,2 %, 7), Coalición Canaria",
+      "cifra": "24,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (24,2 %, 7), Coalición Canaria",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "%, 7), Coalición Canaria (23,0 %, 7) y Vox (7,6 %,",
+      "cifra": "23,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_CCA_pct\"])"
+    },
+    {
+      "texto": "Coalición Canaria (23,0 %, 7) y Vox (7,6 %, 2). La",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "Canaria (23,0 %, 7) y Vox (7,6 %, 2). La mayoría absoluta",
+      "cifra": "7,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(23,0 %, 7) y Vox (7,6 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "desde 2019, fue elegida con 14 votos (Wikipedia). El",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables']['m23_CCA_esc']"
+    },
+    {
+      "texto": "de Coalición Canaria, con 9 concejales, y Astrid",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "el de la UCD en 1979: el 61,4 %.",
+      "cifra": "61,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"hist\"][\"1979\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 19 de las 32 secciones",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 19 de las 32 secciones censales;",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 8, y Coalición Canaria,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "8, y Coalición Canaria, en 5. Toca una sección para",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CC\"])"
+    },
+    {
+      "texto": "votado en Arrecife, con el 36,1 %, por delante del PP",
+      "cifra": "36,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "36,1 %, por delante del PP (24,6 %), Vox (20,4 %) y Coalición",
+      "cifra": "24,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (24,6 %), Vox (20,4 %) y Coalición Canaria",
+      "cifra": "20,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(20,4 %) y Coalición Canaria (7,3 %). El PSOE ganó en",
+      "cifra": "7,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"g26_CC_pct\"])"
+    },
+    {
+      "texto": "(7,3 %). El PSOE ganó en 30 de las 34 secciones;",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 30 de las 34 secciones; el PP, en",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 34 secciones; el PP, en 3, y en 1 hubo empate.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones; el PP, en 3, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Arrecife en 12; la UCD, en 2 (1977",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Arrecife en 12; la UCD, en 2 (1977 y 1979); el PP,",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables']['gen_cuenta']['UCD']"
+    },
+    {
+      "texto": "(1977 y 1979); el PP, en 2 (2000 y 2011), y Podemos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 42,3 % del censo, 10,4 puntos",
+      "cifra": "42,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 42,3 % del censo, 10,4 puntos menos que en",
+      "cifra": "10,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 40,4 % del censo; en el de",
+      "cifra": "40,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 45,6 %. Son datos de barrios,",
+      "cifra": "45,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Arrecife tenía 38.091 habitantes en 1996 y",
+      "cifra": "38.091",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "38.091 habitantes en 1996 y 71.537 en el padrón oficial",
+      "cifra": "71.537",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 87,8 % más. Es la 113.ª ciudad",
+      "cifra": "87,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 19.581 euros, está por debajo",
+      "cifra": "19.581",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 37,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 37,4 % de sus vecinos nació",
+      "cifra": "37,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 23,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 23,5 % de los mayores de",
+      "cifra": "23,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 71.537 habitantes en el padrón",
+      "cifra": "71.537",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Arrecife elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Arrecife, de 38.091 a 71.537 habitantesPoblación",
+      "cifra": "38.091",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Arrecife, de 38.091 a 71.537 habitantesPoblación",
+      "cifra": "71.537",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Yonathan de León, número tres de la lista del PP.",
+      "fuente": "https://www.lavozdelanzarote.com/en/news/politics/yonathan-de-leon-the-new-mayor-of-arrecife-i-face-with-enthusiasm-the-great-challenge-of-being-mayor-of-the-city_219858_102.html"
+    },
+    {
+      "texto": "fue elegida alcaldesa con 13 votos. En 2023 ganó",
+      "fuente": "https://es.wikipedia.org/wiki/Arrecife_(Las_Palmas)"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "23,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

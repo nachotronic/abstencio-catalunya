@@ -1,0 +1,336 @@
+{
+  "pieza": "sanlucar-de-barrameda-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 24 de las 46 secciones",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 24 de las 46 secciones de Sanlúcar,",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 32,2 % y 9 de 25 concejales;",
+      "cifra": "32,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 32,2 % y 9 de 25 concejales; IU",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 32,2 % y 9 de 25 concejales; IU y el",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; IU y el PSOE, 7 cada uno, y pactaron",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 32,1 %.",
+      "cifra": "32,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "en Sanlúcar fue la del PP: 8.665 votos, el 32,2 % de",
+      "cifra": "8.665",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "la del PP: 8.665 votos, el 32,2 % de los válidos, y",
+      "cifra": "32,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "32,2 % de los válidos, y 9 de los 25 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Entraron también en el pleno IU (28,0 %, 7), el PSOE (25,6",
+      "cifra": "28,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_IU ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "también en el pleno IU (28,0 %, 7), el PSOE (25,6 %, 7)",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_IU ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "IU (28,0 %, 7), el PSOE (25,6 %, 7) y Vox (9,4 %,",
+      "cifra": "25,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "(28,0 %, 7), el PSOE (25,6 %, 7) y Vox (9,4 %, 2). La",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_IU ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "el PSOE (25,6 %, 7) y Vox (9,4 %, 2). La mayoría absoluta",
+      "cifra": "9,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(25,6 %, 7) y Vox (9,4 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "votado, pero IU y el PSOE, con 7 concejales cada uno,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "gobernando en minoría, con 7 de los 25 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_IU ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "en minoría, con 7 de los 25 concejales.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "gobernaba el PSOE, que ha ganado siete de las doce municipales.",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables']['mun_cuenta']['PSOE']"
+    },
+    {
+      "texto": "que ha ganado siete de las doce municipales. No hemos",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "alto es el de IU en 1983: el 55,1 %.",
+      "cifra": "55,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 24 de las 46 secciones",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 24 de las 46 secciones censales;",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; IU, en 16; el PSOE, en 5, y en",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"IU\"])"
+    },
+    {
+      "texto": "censales; IU, en 16; el PSOE, en 5, y en 1 hubo empate.",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 16; el PSOE, en 5, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "votado en Sanlúcar, con el 32,1 %, por delante del PSOE",
+      "cifra": "32,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (26,2 %), Vox (20,4 %) y Adelante",
+      "cifra": "26,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (26,2 %), Vox (20,4 %) y Adelante Andalucía",
+      "cifra": "20,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (13,3 %). El PP ganó en 26",
+      "cifra": "13,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (13,3 %). El PP ganó en 26 de las 46 secciones;",
+      "cifra": "26",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 26 de las 46 secciones; el PSOE,",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "46 secciones; el PSOE, en 17; Vox, en 2, y en 1 hubo",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "secciones; el PSOE, en 17; Vox, en 2, y en 1 hubo empate.",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "PSOE, en 17; Vox, en 2, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Sanlúcar en 12; el PP, en 3 (2000,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Sanlúcar en 12; el PP, en 3 (2000, 2023 y 29N),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 48,7 % del censo, 11,1 puntos",
+      "cifra": "48,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 48,7 % del censo, 11,1 puntos menos que en",
+      "cifra": "11,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 41,6 % del censo; en el de",
+      "cifra": "41,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 57,8 %. Son datos de barrios,",
+      "cifra": "57,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Sanlúcar tenía 61.088 habitantes en 1996 y",
+      "cifra": "61.088",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "61.088 habitantes en 1996 y 69.999 en el padrón oficial",
+      "cifra": "69.999",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 14,6 % más. Es la 115.ª ciudad",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 16.502 euros, está por debajo",
+      "cifra": "16.502",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 3,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 3,5 % de sus vecinos nació",
+      "cifra": "3,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 21,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 21,0 % de los mayores de",
+      "cifra": "21,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 69.999 habitantes en el padrón",
+      "cifra": "69.999",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Sanlúcar elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sanlúcar de Barrameda, de 61.088 a 69.999 habitantesPoblación",
+      "cifra": "61.088",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de Barrameda, de 61.088 a 69.999 habitantesPoblación",
+      "cifra": "69.999",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-de-barrameda-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "21,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

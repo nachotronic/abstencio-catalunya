@@ -272,8 +272,9 @@ def ciudad(cod):
     for l in H23['listas']:
         C[f"m23_{l['siglas']}_pct"], C[f"m23_{l['siglas']}_votos"], C[f"m23_{l['siglas']}_esc"] = l['pct'], l['votos'], l['esc'] or 0
     C['dif_1_4'] = H23['listas'][0]['pct'] - H23['listas'][3]['pct']
-    C['rank_dif_1_4'] = sorted(RANK30, key=lambda c: RANK30[c][0]).index(cod) + 1        # 1: la más igualada de las 30
-    C['rank_g1_pct'] = sorted(RANK30, key=lambda c: -RANK30[c][1]).index(cod) + 1        # 1: la lista ganadora con más % de las 30
+    if cod in RANK30:   # solo las 30 más pobladas: los textos que dicen «de las 30 ciudades» comparan con estas
+        C['rank_dif_1_4'] = sorted(RANK30, key=lambda c: RANK30[c][0]).index(cod) + 1        # 1: la más igualada de las 30
+        C['rank_g1_pct'] = sorted(RANK30, key=lambda c: -RANK30[c][1]).index(cod) + 1        # 1: la lista ganadora con más % de las 30
     C['n_esc27'] = concejales(PAD[2026])
     C['may27'] = C['n_esc27'] // 2 + 1
     ganadores = [(h['anio'], h['listas'][0]) for h in HIST]
@@ -606,7 +607,7 @@ def ciudad(cod):
                  f'<span class="s">{esc(s_alc)}</span></figcaption><div class="tbl"><table><thead><tr><th>{esc(c_alc)}</th><th>Partido</th><th>Desde</th><th>Hasta</th></tr></thead><tbody>'
                  + ''.join(f'<tr><td><i class="sw" style="background:{COLF.get(f, COLF["LOCAL"])};display:inline-block;width:.7em;height:.7em;margin-right:.35em"></i>{esc(a)}</td>'
                            f'<td>{esc(pt)}</td><td>{esc(d)}</td><td>{esc(h)}</td></tr>' for a, pt, f, d, h in ALC)
-                 + f'</tbody></table></div><div class="src">{TX["fuente_alcaldes"]}</div></figure>\n')
+                 + f'</tbody></table></div><div class="src">{TX["fuente_alcaldes"]}</div></figure>\n') if ALC else ''   # sin lista de alcaldes con fuente: sin tabla
 
     G = dict(hist=g_hist, esc=g_esc, gen=g_gen, part=g_part, renta=g_renta, pad=g_pad, perfil=perfil, alcaldes=tabla_alc,
              mapa_m23=mapa_m23, mapa_g26=mapa_g26, mapa_renta=mapa_renta)
@@ -661,7 +662,7 @@ def ciudad(cod):
 
 def _rank30():
     out = {}
-    for c, *_ in CIUDADES:
+    for c, *_ in CIUDADES[:30]:
         m = json.loads((DATOS / f'{c}.json').read_text())['municipales']['2023']
         val = sum(l[2] for l in m['listas']) + m['blancos']
         p = [100 * l[2] / val for l in m['listas']]

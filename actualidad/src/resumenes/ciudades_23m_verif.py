@@ -628,6 +628,43 @@ MANUAL['getxo-municipales-23m'] = {
 MANUAL['sagunto-municipales-23m'] = {'cuatro años de Compromís': ('e', 'https://es.wikipedia.org/wiki/Sagunto')}
 MANUAL['majadahonda-municipales-23m'] = {'con tres alcaldes, y el CDS': ('e', 'https://es.wikipedia.org/wiki/Majadahonda')}
 
+
+# Tanda 12
+MANUAL['vilanova-i-la-geltru-municipales-23m'] = {
+    'Transformem Vilanova (9,4 %, 3)': {'3': ('c', "{V}['m23_TRANSFORMEM-VNG_esc']")},
+    'la CUP (7,6 %, 2)': {'2': ('c', "{V}['m23_CUP-AMUNT_esc']")},
+    'Comú Podem (6,7 %, 2)': {'2': ('c', "{V}['m23_VECP - C_esc']")},
+    'el PP (6,6 %, 2)': {'2': ('c', "{V}['m23_PP_esc']")},
+    'a dos de la mayoría': {'dos': ('c', "{V}['m23_may'] - {V}['m23_g1_esc']")},
+    'ERC, en 2 (abr': {'2': ('c', "{V}['gen_cuenta']['ERC']")}}
+MANUAL['torremolinos-municipales-23m'] = {'Tres alcaldes desde 1991': ('e', 'https://es.wikipedia.org/wiki/Torremolinos')}
+MANUAL['arrecife-municipales-23m'] = {
+    'fue elegida con 14 votos': {'14': ('c', "{V}['m23_PP_esc'] + {V}['m23_CCA_esc']")},
+    'alcaldesa con 13 votos': ('e', 'https://es.wikipedia.org/wiki/Arrecife_(Las_Palmas)'),
+    'número tres de la lista': ('e', 'https://www.lavozdelanzarote.com/en/news/politics/yonathan-de-leon-the-new-mayor-of-arrecife-i-face-with-enthusiasm-the-great-challenge-of-being-mayor-of-the-city_219858_102.html'),
+    'la UCD, en 2 (1977': {'2': ('c', "{V}['gen_cuenta']['UCD']")}}
+MANUAL['sanlucar-de-barrameda-municipales-23m'] = {
+    'ha ganado siete de las doce': {'siete': ('c', "{V}['mun_cuenta']['PSOE']"), 'doce': ('c', "{V}['n_mun']")}}
+MANUAL['viladecans-municipales-23m'] = {
+    'en 2023 con 14 votos': {'14': ('c', "{V}['m23_PSC-CP_esc'] + {V}['m23_VECP-C_esc']")},
+    'Cinco alcaldes, cuatro': ('e', 'https://es.wikipedia.org/wiki/Viladecans')}
+MANUAL['collado-villalba-municipales-23m'] = {
+    'a tres de la mayoría': {'tres': ('c', "{V}['m23_may'] - {V}['m23_g1_esc']")},
+    'Amplio (12,7 %). El PP ganó en 25': {'25': ('c', "{V}['sec_gana_g26']['PP']")}}
+MANUAL['boadilla-del-monte-municipales-23m'] = {
+    'con ocho alcaldes': ('e', 'https://es.wikipedia.org/wiki/Boadilla_del_Monte'),
+    'el PSOE (11,8 %, 3)': {'3': ('c', "{V}['m23_PSOE_esc']")}}
+MANUAL['el-prat-municipales-23m'] = {
+    'concejales; el PSC, 6.': {'6': ('c', "{V}['m23_PSC-CP_esc']")},
+    'con 15 votos': {'15': ('c', "{V}['m23_EPCP-C_esc'] + {V}['m23_PSC-CP_esc']")},
+    'PSC: 9 y 6 concejales': {'9': ('c', "{V}['m23_EPCP-C_esc']"), '6': ('c', "{V}['m23_PSC-CP_esc']")},
+    'Decidimos (7,5 %, 2)': {'2': ('c', "{V}['m23_JPD_esc']")},
+    'Vox (7,4 %, 2)': {'2': ('c', "{V}['m23_VOX_esc']")},
+    'Tejedor, 37 años': ('e', 'https://es.wikipedia.org/wiki/El_Prat_de_Llobregat')}
+MANUAL['granollers-municipales-23m'] = {
+    'En Comú Podem, en 2 (2015': {'2': ('c', "{V}['gen_cuenta']['SUMAR']")},
+    'el PP (6,4 %, 2)': {'2': ('c', "{V}['m23_PP - PARTIT POPULAR_esc']")}}
+
 if __name__ == '__main__':
     for s in sys.argv[1:]:
         rellenar(s)
