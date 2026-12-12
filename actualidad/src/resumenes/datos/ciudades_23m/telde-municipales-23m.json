@@ -22,7 +22,7 @@
   ]
  ],
  "actualizado": "2026-12-12 15:36",
- "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales. También el 12-12-2026: ciuca (Ciudadanos para el Cambio Canario) es un partido local que no tiene que ver con Ciudadanos, pero la versión anterior lo pintaba con el color de Ciudadanos en el mapa y en los gráficos, y en el mapa comparaba su voto con la suma de Ciuca y Ciudadanos en 2019. Se corrigen el color y el cambio desde 2019.",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales. También el 12-12-2026: Ciuca (Ciudadanos para el Cambio Canario) es un partido local que no tiene que ver con Ciudadanos, pero la versión anterior lo pintaba con el color de Ciudadanos en el mapa y en los gráficos, y en el mapa comparaba su voto con la suma de Ciuca y Ciudadanos en 2019. Se corrigen el color y el cambio desde 2019.",
  "variables": {
   "pob26": 104900,
   "pob22": 102472,
