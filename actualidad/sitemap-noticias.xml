@@ -113,6 +113,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/alcala-de-guadaira-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 45 de las 49 secciones de Alcalá de Guadaíra, que gobierna desde 1979</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/alcala-de-henares-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -169,6 +177,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/aviles-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 39 de las 65 secciones de Avilés y el PP, en 26</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/badajoz-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -198,6 +214,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Trias ganó Barcelona por 17.556 votos y gobierna Collboni</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/benalmadena-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 28 de las 37 secciones de Benalmádena y recuperó la alcaldía</news:title>
     </news:news>
   </url>
   <url>
@@ -270,6 +294,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Román ganó en 45 de las 56 secciones de Chiclana; en el 29N, el PP ganó en 43</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/ciudad-real-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en 36 de las 55 secciones de Ciudad Real; en el 29N, en 53</news:title>
     </news:news>
   </url>
   <url>
@@ -374,6 +406,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Sara Hernández ganó en 83 de las 122 secciones de Getafe; en el 29N, el PP ganó en 66</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/getxo-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PNV ganó en 43 de las 66 secciones de Getxo; en el 29N, el PP ganó en 26</news:title>
     </news:news>
   </url>
   <url>
@@ -521,6 +561,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/majadahonda-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PP ganó en las 46 secciones de Majadahonda, que gobierna desde 1989</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/malaga-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -617,6 +665,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/palencia-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 37 de las 61 secciones de Palencia; en el 29N, el PP ganó en 34</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/palma-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -638,6 +694,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Jurado ganó en 60 de las 67 secciones de Parla</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/paterna-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 37 de las 47 secciones de Paterna; en el 29N, el PP ganó en 27</news:title>
     </news:news>
   </url>
   <url>
@@ -697,6 +761,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://mapaelectoral.es/actualidad/sagunto-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>El PSOE ganó en 40 de las 41 secciones de Sagunto, con el 43,5 %</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mapaelectoral.es/actualidad/salamanca-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -750,6 +822,14 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>El PSOE ganó Santa Cruz de Tenerife por 1.110 votos y gobierna Bermúdez</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/santa-lucia-de-tirajana-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>Nueva Canarias ganó en 38 de las 39 secciones de Santa Lucía; en el 29N, el PSOE ganó en 35</news:title>
     </news:news>
   </url>
   <url>

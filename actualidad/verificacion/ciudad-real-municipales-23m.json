@@ -1,0 +1,336 @@
+{
+  "pieza": "ciudad-real-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 36 de las 55 secciones",
+      "cifra": "36",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 36 de las 55 secciones de Ciudad",
+      "cifra": "55",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Ciudad Real; en el 29N, en 53",
+      "cifra": "53",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 39,7 % y 11 de 25 concejales;",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 39,7 % y 11 de 25 concejales; el",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 39,7 % y 11 de 25 concejales; el PSOE,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PSOE, 9, y Vox, 4. En el 29N",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE, 9, y Vox, 4. En el 29N subió al",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Vox, 4. En el 29N subió al 47,8 %.",
+      "cifra": "47,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PP de Francisco Cañizares: 15.555 votos, el 39,7 % de",
+      "cifra": "15.555",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Cañizares: 15.555 votos, el 39,7 % de los válidos, y",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "39,7 % de los válidos, y 11 de los 25 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (34,5 %, 9), Vox (14,4 %,",
+      "cifra": "34,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (34,5 %, 9), Vox (14,4 %, 4) y",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (34,5 %, 9), Vox (14,4 %, 4) y Ciudadanos (5,0",
+      "cifra": "14,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(34,5 %, 9), Vox (14,4 %, 4) y Ciudadanos (5,0 %,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(14,4 %, 4) y Ciudadanos (5,0 %, 1). La mayoría absoluta",
+      "cifra": "5,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_CS_pct\"])"
+    },
+    {
+      "texto": "%, 4) y Ciudadanos (5,0 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_CS_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "2023 con un pacto con Vox: 15 de los 25 concejales,",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "pacto con Vox: 15 de los 25 concejales, 11 del PP",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "15 de los 25 concejales, 11 del PP y 4 de Vox. En",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "25 concejales, 11 del PP y 4 de Vox. En febrero de",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "febrero de 2025 cesó a los cuatro concejales de Vox y",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "es el del PP en 1995: el 57,6 %.",
+      "cifra": "57,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 36 de las 55 secciones",
+      "cifra": "36",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 36 de las 55 secciones censales;",
+      "cifra": "55",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 18, y en 1 hubo empate.",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "censales; el PSOE, en 18, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "votado en Ciudad Real, con el 47,8 %, por delante del PSOE",
+      "cifra": "47,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (29,9 %), Vox (16,7 %) y Frente",
+      "cifra": "29,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (29,9 %), Vox (16,7 %) y Frente Amplio (2,8",
+      "cifra": "16,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(16,7 %) y Frente Amplio (2,8 %). El PP ganó en 53",
+      "cifra": "2,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (2,8 %). El PP ganó en 53 de las 55 secciones;",
+      "cifra": "53",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 53 de las 55 secciones; el PSOE,",
+      "cifra": "55",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "55 secciones; el PSOE, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Ciudad Real en 13; la UCD, en 2 (1977",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Ciudad Real en 13; la UCD, en 2 (1977 y 1979), y el",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables']['gen_cuenta']['UCD']"
+    },
+    {
+      "texto": "(1977 y 1979), y el PSOE, en 2 (1982 y abr. 2019).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 67,4 % del censo, 7,8 puntos",
+      "cifra": "67,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 67,4 % del censo, 7,8 puntos menos que en",
+      "cifra": "7,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 58,2 % del censo; en el de",
+      "cifra": "58,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 72,8 %. Son datos de barrios,",
+      "cifra": "72,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Ciudad Real tenía 59.392 habitantes en 1996 y",
+      "cifra": "59.392",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "59.392 habitantes en 1996 y 76.777 en el padrón oficial",
+      "cifra": "76.777",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 29,3 % más. Es la 106.ª ciudad",
+      "cifra": "29,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.431 euros, está por encima",
+      "cifra": "24.431",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 10,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 10,6 % de sus vecinos nació",
+      "cifra": "10,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 44,2 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 44,2 % de los mayores de",
+      "cifra": "44,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 76.777 habitantes en el padrón",
+      "cifra": "76.777",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Ciudad Real elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Ciudad Real, de 59.392 a 76.777 habitantesPoblación",
+      "cifra": "59.392",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Ciudad Real, de 59.392 a 76.777 habitantesPoblación",
+      "cifra": "76.777",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ciudad-real-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "gobierna desde 1995, salvo ocho años de PSOE y Ciudadanos",
+      "fuente": "https://es.wikipedia.org/wiki/Ciudad_Real"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "44,2 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

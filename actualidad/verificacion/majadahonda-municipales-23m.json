@@ -1,0 +1,291 @@
+{
+  "pieza": "majadahonda-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 46 secciones de Majadahonda,",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Moreno sacó en mayo de 2023 el 49,4 % y 15 de 25 concejales;",
+      "cifra": "49,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 49,4 % y 15 de 25 concejales; Vox",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 49,4 % y 15 de 25 concejales; Vox fue",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; Vox fue segundo, con 4. En el 29N, el PP subió",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PP subió al 55,9 %.",
+      "cifra": "55,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la del PP de Lola Moreno: 19.023 votos, el 49,4 % de",
+      "cifra": "19.023",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Moreno: 19.023 votos, el 49,4 % de los válidos, y",
+      "cifra": "49,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "49,4 % de los válidos, y 15 de los 25 concejales.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 15 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno Vox (15,6 %, 4), el PSOE (12,8",
+      "cifra": "15,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "en el pleno Vox (15,6 %, 4), el PSOE (12,8 %, 3),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Vox (15,6 %, 4), el PSOE (12,8 %, 3), Vecinos por Majadahonda",
+      "cifra": "12,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "(15,6 %, 4), el PSOE (12,8 %, 3), Vecinos por Majadahonda",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "Vecinos por Majadahonda (6,9 %, 2) y Más Madrid-IU",
+      "cifra": "6,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_VPMJ_pct\"])"
+    },
+    {
+      "texto": "Vecinos por Majadahonda (6,9 %, 2) y Más Madrid-IU (6,4",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_VPMJ_esc\"])"
+    },
+    {
+      "texto": "(6,9 %, 2) y Más Madrid-IU (6,4 %, 1). La mayoría absoluta",
+      "cifra": "6,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_MM - IU_pct\"])"
+    },
+    {
+      "texto": "2) y Más Madrid-IU (6,4 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_MM - IU_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta de su partido: 15 de los 25 concejales.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de su partido: 15 de los 25 concejales.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 1991: el 60,4 %.",
+      "cifra": "60,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 46 secciones censales.",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Majadahonda, con el 55,9 %, por delante de Vox",
+      "cifra": "55,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "55,9 %, por delante de Vox (17,2 %), el PSOE (14,9 %)",
+      "cifra": "17,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (17,2 %), el PSOE (14,9 %) y Frente Amplio (7,0",
+      "cifra": "14,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(14,9 %) y Frente Amplio (7,0 %). El PP ganó en las",
+      "cifra": "7,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(7,0 %). El PP ganó en las 47 secciones. Generales",
+      "cifra": "47",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Majadahonda en 14; la UCD, en 2 (1977",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Majadahonda en 14; la UCD, en 2 (1977 y 1979), y el",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "(1977 y 1979), y el PSOE, en 1 (1982).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 73,9 % del censo, 6,2 puntos",
+      "cifra": "73,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 73,9 % del censo, 6,2 puntos menos que en",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 61,6 % del censo; en el de",
+      "cifra": "61,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 78,7 %. Son datos de barrios,",
+      "cifra": "78,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Majadahonda tenía 40.042 habitantes en 1996 y",
+      "cifra": "40.042",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "40.042 habitantes en 1996 y 73.472 en el padrón oficial",
+      "cifra": "73.472",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 83,5 % más. Es la 110.ª ciudad",
+      "cifra": "83,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 40.895 euros, está por encima",
+      "cifra": "40.895",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 21,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 21,3 % de sus vecinos nació",
+      "cifra": "21,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 58,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 58,9 % de los mayores de",
+      "cifra": "58,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 73.472 habitantes en el padrón",
+      "cifra": "73.472",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Majadahonda elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Majadahonda, de 40.042 a 73.472 habitantesPoblación",
+      "cifra": "40.042",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Majadahonda, de 40.042 a 73.472 habitantesPoblación",
+      "cifra": "73.472",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/majadahonda-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Majadahonda de 1979 a 1987, con tres alcaldes, y el CDS de",
+      "fuente": "https://es.wikipedia.org/wiki/Majadahonda"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "58,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
