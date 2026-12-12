@@ -173,24 +173,19 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables']['gen_n']"
     },
     {
-      "texto": "más votado en Arrecife en 12; la UCD, en 2 (1977",
-      "cifra": "12",
+      "texto": "más votado en Arrecife en 13; la UCD, en 2 (1977",
+      "cifra": "13",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
     },
     {
-      "texto": "Arrecife en 12; la UCD, en 2 (1977 y 1979); el PP,",
+      "texto": "Arrecife en 13; la UCD, en 2 (1977 y 1979), y el",
       "cifra": "2",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables']['gen_cuenta']['UCD']"
     },
     {
-      "texto": "(1977 y 1979); el PP, en 2 (2000 y 2011), y Podemos",
+      "texto": "(1977 y 1979), y el PP, en 2 (2000 y 2011).",
       "cifra": "2",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
-    },
-    {
-      "texto": "Podemos y sus aliados, en 1 (2015).",
-      "cifra": "1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arrecife-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
     },
     {
       "texto": "generales más cercanas en 10 de las 12 elecciones",

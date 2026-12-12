@@ -122,8 +122,8 @@
   "gen_n_psoe": 15,
   "gen_n": 17,
   "gen_cuenta": {
-   "SUMAR": 2,
-   "PSOE": 15
+   "PSOE": 15,
+   "SUMAR": 2
   },
   "part_m_menos": 11,
   "part_n": 12,

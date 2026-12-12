@@ -83,11 +83,11 @@
    "2023": "PSOE"
   },
   "mun_cuenta": {
-   "PSOE": 6,
    "CC": 1,
    "UCD": 1,
+   "PP": 1,
    "PIL": 3,
-   "PP": 1
+   "PSOE": 6
   },
   "g26_part": 66.44769756161224,
   "g26_g1": "PSOE",
@@ -121,7 +121,7 @@
    "2004": "PSOE",
    "2008": "PSOE",
    "2011": "PP",
-   "2015": "SUMAR",
+   "2015": "PSOE",
    "2016": "PSOE",
    "abr. 2019": "PSOE",
    "nov. 2019": "PSOE",
@@ -129,13 +129,12 @@
    "29N": "PSOE"
   },
   "gen_n_pp": 2,
-  "gen_n_psoe": 12,
+  "gen_n_psoe": 13,
   "gen_n": 17,
   "gen_cuenta": {
-   "PP": 2,
-   "SUMAR": 1,
    "UCD": 2,
-   "PSOE": 12
+   "PP": 2,
+   "PSOE": 13
   },
   "part_m_menos": 10,
   "part_n": 12,

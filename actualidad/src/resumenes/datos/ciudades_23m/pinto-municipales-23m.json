@@ -109,20 +109,19 @@
    "2004": "PSOE",
    "2008": "PSOE",
    "2011": "PP",
-   "2015": "SUMAR",
+   "2015": "PP",
    "2016": "PP",
    "abr. 2019": "PSOE",
    "nov. 2019": "PSOE",
    "2023": "PP",
    "29N": "PP"
   },
-  "gen_n_pp": 5,
+  "gen_n_pp": 6,
   "gen_n_psoe": 11,
   "gen_n": 17,
   "gen_cuenta": {
    "PSOE": 11,
-   "PP": 5,
-   "SUMAR": 1
+   "PP": 6
   },
   "part_m_menos": 12,
   "part_n": 12,
