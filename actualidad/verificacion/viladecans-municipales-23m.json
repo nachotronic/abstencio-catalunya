@@ -1,0 +1,320 @@
+{
+  "pieza": "viladecans-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSC ganó en 44 de las 47 secciones",
+      "cifra": "44",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 44 de las 47 secciones de Viladecans,",
+      "cifra": "47",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PSC sacó en mayo de 2023 el 38,2 % y 12 de 25 concejales;",
+      "cifra": "38,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 38,2 % y 12 de 25 concejales; ERC,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 38,2 % y 12 de 25 concejales; ERC, 5.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "12 de 25 concejales; ERC, 5. En el 29N, el PSC fue",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 33,8 %.",
+      "cifra": "33,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la del PSC de Carles Ruiz: 9.689 votos, el 38,2 % de",
+      "cifra": "9.689",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Carles Ruiz: 9.689 votos, el 38,2 % de los válidos, y",
+      "cifra": "38,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "38,2 % de los válidos, y 12 de los 25 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (19,0 %, 5), el PP (10,7 %,",
+      "cifra": "19,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (19,0 %, 5), el PP (10,7 %, 3),",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "pleno ERC (19,0 %, 5), el PP (10,7 %, 3), Vox (9,9 %, 3)",
+      "cifra": "10,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(19,0 %, 5), el PP (10,7 %, 3), Vox (9,9 %, 3) y Viladecans",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "5), el PP (10,7 %, 3), Vox (9,9 %, 3) y Viladecans en",
+      "cifra": "9,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,7 %, 3), Vox (9,9 %, 3) y Viladecans en Comú",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "Viladecans en Comú Podem (8,5 %, 2). La mayoría absoluta",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_VECP-C_pct\"])"
+    },
+    {
+      "texto": "Viladecans en Comú Podem (8,5 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_VECP-C_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "fue reelegido en 2023 con 14 votos: los 12 del PSC",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables']['m23_PSC-CP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables']['m23_VECP-C_esc']"
+    },
+    {
+      "texto": "en 2023 con 14 votos: los 12 del PSC y los 2 de En",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "votos: los 12 del PSC y los 2 de En Comú Podem, con",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_VECP-C_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 1991: el 56,6 %.",
+      "cifra": "56,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 44 de las 47 secciones",
+      "cifra": "44",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 44 de las 47 secciones censales;",
+      "cifra": "47",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; ERC, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "votado en Viladecans, con el 33,8 %, por delante del PP",
+      "cifra": "33,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "33,8 %, por delante del PP (19,2 %), ERC (17,3 %) y Vox",
+      "cifra": "19,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (19,2 %), ERC (17,3 %) y Vox (13,4 %). El",
+      "cifra": "17,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "(19,2 %), ERC (17,3 %) y Vox (13,4 %). El PSC ganó en 48",
+      "cifra": "13,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,4 %). El PSC ganó en 48 de las 49 secciones;",
+      "cifra": "48",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 48 de las 49 secciones; el PP, en",
+      "cifra": "49",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 49 secciones; el PP, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Viladecans en 15; En Comú Podem, en 2",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 15; En Comú Podem, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 51,4 % del censo, 16,2 puntos",
+      "cifra": "51,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 51,4 % del censo, 16,2 puntos menos que en",
+      "cifra": "16,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 46,3 % del censo; en el de",
+      "cifra": "46,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 54,5 %. Son datos de barrios,",
+      "cifra": "54,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Viladecans tenía 53.235 habitantes en 1996 y",
+      "cifra": "53.235",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "53.235 habitantes en 1996 y 68.880 en el padrón oficial",
+      "cifra": "68.880",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 29,4 % más. Es la 116.ª ciudad",
+      "cifra": "29,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 25.126 euros, está por encima",
+      "cifra": "25.126",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 15,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 15,0 % de sus vecinos nació",
+      "cifra": "15,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 32,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 32,4 % de los mayores de",
+      "cifra": "32,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 68.880 habitantes en el padrón",
+      "cifra": "68.880",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Viladecans elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Viladecans, de 53.235 a 68.880 habitantesPoblación",
+      "cifra": "53.235",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Viladecans, de 53.235 a 68.880 habitantesPoblación",
+      "cifra": "68.880",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Cinco alcaldes, cuatro del",
+      "fuente": "https://es.wikipedia.org/wiki/Viladecans"
+    },
+    {
+      "texto": "Cinco alcaldes, cuatro del PSC",
+      "fuente": "https://es.wikipedia.org/wiki/Viladecans"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "32,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

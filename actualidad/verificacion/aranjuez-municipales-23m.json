@@ -1,0 +1,326 @@
+{
+  "pieza": "aranjuez-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 24 de las 33 secciones",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 24 de las 33 secciones de Aranjuez",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "de Aranjuez y el PSOE, en 9",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 33,8 % y 9 de 25 concejales;",
+      "cifra": "33,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 33,8 % y 9 de 25 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 33,8 % y 9 de 25 concejales; el PSOE,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PSOE, 7, y Vox, 4. En el 29N,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE, 7, y Vox, 4. En el 29N, el PP subió",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PP subió al 36,5 %.",
+      "cifra": "36,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "José Martínez de la Fuente: 9.238 votos, el 33,8 % de",
+      "cifra": "9.238",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "la Fuente: 9.238 votos, el 33,8 % de los válidos, y",
+      "cifra": "33,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "33,8 % de los válidos, y 9 de los 25 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (26,9 %, 7), Vox (13,9 %,",
+      "cifra": "26,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (26,9 %, 7), Vox (13,9 %, 4), In-Par-IU-Podemos",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (26,9 %, 7), Vox (13,9 %, 4), In-Par-IU-Podemos",
+      "cifra": "13,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(26,9 %, 7), Vox (13,9 %, 4), In-Par-IU-Podemos",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "%, 4), In-Par-IU-Podemos (9,2 %, 2), ACIPA (7,6 %,",
+      "cifra": "9,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_IN-PAR-IU-PODEMOS-AV_pct\"])"
+    },
+    {
+      "texto": "In-Par-IU-Podemos (9,2 %, 2), ACIPA (7,6 %, 2) y",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_IN-PAR-IU-PODEMOS-AV_esc\"])"
+    },
+    {
+      "texto": "In-Par-IU-Podemos (9,2 %, 2), ACIPA (7,6 %, 2) y Más Madrid (6,0",
+      "cifra": "7,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_ACIPA_pct\"])"
+    },
+    {
+      "texto": "(9,2 %, 2), ACIPA (7,6 %, 2) y Más Madrid (6,0 %,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_IN-PAR-IU-PODEMOS-AV_esc\"])"
+    },
+    {
+      "texto": "(7,6 %, 2) y Más Madrid (6,0 %, 1). La mayoría absoluta",
+      "cifra": "6,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_MM-VQ ARANJUEZ_pct\"])"
+    },
+    {
+      "texto": "%, 2) y Más Madrid (6,0 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_MM-VQ ARANJUEZ_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "de Vox (Wikipedia): suman 13 de los 25 concejales.",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "(Wikipedia): suman 13 de los 25 concejales. Dimitió",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 52,2 %.",
+      "cifra": "52,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 24 de las 33 secciones",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 24 de las 33 secciones censales;",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 9. Toca una sección para",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Aranjuez, con el 36,5 %, por delante del PSOE",
+      "cifra": "36,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (26,8 %), Vox (20,6 %) y Frente",
+      "cifra": "26,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (26,8 %), Vox (20,6 %) y Frente Amplio (9,9",
+      "cifra": "20,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(20,6 %) y Frente Amplio (9,9 %). El PP ganó en 27",
+      "cifra": "9,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (9,9 %). El PP ganó en 27 de las 36 secciones;",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 27 de las 36 secciones; el PSOE,",
+      "cifra": "36",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "36 secciones; el PSOE, en 9. Generales y municipales",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Aranjuez en 9; el PSOE, en 8.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Aranjuez en 9; el PSOE, en 8.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 64,7 % del censo, 6,6 puntos",
+      "cifra": "64,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 64,7 % del censo, 6,6 puntos menos que en",
+      "cifra": "6,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 57,9 % del censo; en el de",
+      "cifra": "57,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 71,4 %. Son datos de barrios,",
+      "cifra": "71,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Aranjuez tenía 38.900 habitantes en 1996 y",
+      "cifra": "38.900",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "38.900 habitantes en 1996 y 63.522 en el padrón oficial",
+      "cifra": "63.522",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 63,3 % más. Es la 125.ª ciudad",
+      "cifra": "63,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.912 euros, está por debajo",
+      "cifra": "22.912",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 22,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 22,6 % de sus vecinos nació",
+      "cifra": "22,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 36,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 36,8 % de los mayores de",
+      "cifra": "36,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 63.522 habitantes en el padrón",
+      "cifra": "63.522",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Aranjuez elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Aranjuez, de 38.900 a 63.522 habitantesPoblación",
+      "cifra": "38.900",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Aranjuez, de 38.900 a 63.522 habitantesPoblación",
+      "cifra": "63.522",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "36,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

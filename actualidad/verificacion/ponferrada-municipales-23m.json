@@ -1,0 +1,321 @@
+{
+  "pieza": "ponferrada-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 28 de las 46 secciones",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 28 de las 46 secciones de Ponferrada,",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 33,7 % y 11 de 25 concejales;",
+      "cifra": "33,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 33,7 % y 11 de 25 concejales; el",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 33,7 % y 11 de 25 concejales; el PP, 10.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PP, 10. El PP llegó a la alcaldía",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PSOE ganó en 34 secciones.",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "del PSOE de Olegario Ramón: 10.106 votos, el 33,7 % de",
+      "cifra": "10.106",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Olegario Ramón: 10.106 votos, el 33,7 % de los válidos, y",
+      "cifra": "33,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "33,7 % de los válidos, y 11 de los 25 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (30,8 %, 10), Coalición por",
+      "cifra": "30,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (30,8 %, 10), Coalición por el Bierzo",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "Coalición por el Bierzo (8,6 %, 2) y Vox (7,4 %,",
+      "cifra": "8,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_C. BIERZO_pct\"])"
+    },
+    {
+      "texto": "Coalición por el Bierzo (8,6 %, 2) y Vox (7,4 %, 2). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_C. BIERZO_esc\"])"
+    },
+    {
+      "texto": "Bierzo (8,6 %, 2) y Vox (7,4 %, 2). La mayoría absoluta",
+      "cifra": "7,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(8,6 %, 2) y Vox (7,4 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_C. BIERZO_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "(PP) fue elegido alcalde con 14 votos: los 10 del PP,",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables']['m23_C. BIERZO_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "alcalde con 14 votos: los 10 del PP, los 2 de Coalición",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "votos: los 10 del PP, los 2 de Coalición por el",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_C. BIERZO_esc\"])"
+    },
+    {
+      "texto": "Coalición por el Bierzo y los 2 de Vox. Olegario Ramón",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "alcalde desde 2019, sumó los 11 de su grupo. En julio",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 67,4 %.",
+      "cifra": "67,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 28 de las 46 secciones",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 28 de las 46 secciones censales;",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 17, y Coalición por el",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Coalición por el Bierzo, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CB\"])"
+    },
+    {
+      "texto": "votado en Ponferrada, con el 44,4 %, por delante del PP",
+      "cifra": "44,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "44,4 %, por delante del PP (36,3 %), Vox (12,7 %) y Frente",
+      "cifra": "36,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (36,3 %), Vox (12,7 %) y Frente Amplio (2,3",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(12,7 %) y Frente Amplio (2,3 %). El PSOE ganó en",
+      "cifra": "2,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(2,3 %). El PSOE ganó en 34 de las 46 secciones;",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 34 de las 46 secciones; el PP, en",
+      "cifra": "46",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 46 secciones; el PP, en 12. Generales y municipales",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Ponferrada en 10; el PP, en 5, y la UCD,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Ponferrada en 10; el PP, en 5, y la UCD, en 2 (1977",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "el PP, en 5, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 58,6 % del censo, 11,6 puntos",
+      "cifra": "58,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 58,6 % del censo, 11,6 puntos menos que en",
+      "cifra": "11,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 54,0 % del censo; en el de",
+      "cifra": "54,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 61,2 %. Son datos de barrios,",
+      "cifra": "61,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Ponferrada tenía 61.575 habitantes en 1996 y",
+      "cifra": "61.575",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "61.575 habitantes en 1996 y 63.527 en el padrón oficial",
+      "cifra": "63.527",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 3,2 % más. Es la 124.ª ciudad",
+      "cifra": "3,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.702 euros, está por debajo",
+      "cifra": "21.702",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 12,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 12,5 % de sus vecinos nació",
+      "cifra": "12,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 31,3 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 31,3 % de los mayores de",
+      "cifra": "31,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 63.527 habitantes en el padrón",
+      "cifra": "63.527",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Ponferrada elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Ponferrada, de 61.575 a 63.527 habitantesPoblación",
+      "cifra": "61.575",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Ponferrada, de 61.575 a 63.527 habitantesPoblación",
+      "cifra": "63.527",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "31,3 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

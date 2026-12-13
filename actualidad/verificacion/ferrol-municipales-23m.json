@@ -1,0 +1,306 @@
+{
+  "pieza": "ferrol-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 59 de las 60 secciones",
+      "cifra": "59",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 59 de las 60 secciones de Ferrol",
+      "cifra": "60",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Varela sacó en mayo de 2023 el 45,3 % y 13 de 25 concejales;",
+      "cifra": "45,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 45,3 % y 13 de 25 concejales; el",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 45,3 % y 13 de 25 concejales; el PSdeG-PSOE,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSdeG-PSOE, 7. En el 29N, el PP fue",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 37,2 %, y ganó en 37 secciones.",
+      "cifra": "37,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "con el 37,2 %, y ganó en 37 secciones.",
+      "cifra": "37",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "de José Manuel Rey Varela: 13.676 votos, el 45,3 % de",
+      "cifra": "13.676",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Varela: 13.676 votos, el 45,3 % de los válidos, y",
+      "cifra": "45,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "45,3 % de los válidos, y 13 de los 25 concejales.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 13 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno PSdeG-PSOE (27,4 %, 7), el BNG (10,7",
+      "cifra": "27,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_pct\"])"
+    },
+    {
+      "texto": "pleno PSdeG-PSOE (27,4 %, 7), el BNG (10,7 %, 3)",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_esc\"])"
+    },
+    {
+      "texto": "PSdeG-PSOE (27,4 %, 7), el BNG (10,7 %, 3) y Ferrol en Común",
+      "cifra": "10,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_B.N.G._pct\"])"
+    },
+    {
+      "texto": "(27,4 %, 7), el BNG (10,7 %, 3) y Ferrol en Común (9,6",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "%, 3) y Ferrol en Común (9,6 %, 2). La mayoría absoluta",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_FEC_pct\"])"
+    },
+    {
+      "texto": "y Ferrol en Común (9,6 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_FEC_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta de su partido: 13 de los 25 concejales",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de su partido: 13 de los 25 concejales (Wikipedia).",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2023: el 45,3 %.",
+      "cifra": "45,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 59 de las 60 secciones",
+      "cifra": "59",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 59 de las 60 secciones censales;",
+      "cifra": "60",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "censales; PSdeG-PSOE, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Ferrol, con el 37,2 %, por delante del PSdeG-PSOE",
+      "cifra": "37,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "por delante del PSdeG-PSOE (33,0 %), el BNG (16,0 %)",
+      "cifra": "33,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "PSdeG-PSOE (33,0 %), el BNG (16,0 %) y Vox (8,5 %). El",
+      "cifra": "16,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (16,0 %) y Vox (8,5 %). El PP ganó en 37",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (8,5 %). El PP ganó en 37 de las 60 secciones;",
+      "cifra": "37",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 37 de las 60 secciones; el PSdeG-PSOE,",
+      "cifra": "60",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones; el PSdeG-PSOE, en 23. Generales y municipales",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Ferrol en 11; el PSdeG-PSOE, en 4,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en 11; el PSdeG-PSOE, en 4, y la UCD, en 2 (1977",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSdeG-PSOE, en 4, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 56,5 % del censo, 12,6 puntos",
+      "cifra": "56,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 56,5 % del censo, 12,6 puntos menos que en",
+      "cifra": "12,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 48,6 % del censo; en el de",
+      "cifra": "48,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 62,3 %. Son datos de barrios,",
+      "cifra": "62,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Ferrol tenía 83.048 habitantes en 1996 y",
+      "cifra": "83.048",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "83.048 habitantes en 1996 y 65.380 en el padrón oficial",
+      "cifra": "65.380",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 21,3 % menos. Es la 121.ª",
+      "cifra": "21,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.024 euros, está por debajo",
+      "cifra": "22.024",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 11,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 11,0 % de sus vecinos nació",
+      "cifra": "11,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 34,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 34,5 % de los mayores de",
+      "cifra": "34,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 65.380 habitantes en el padrón",
+      "cifra": "65.380",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Ferrol elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Ferrol, de 83.048 a 65.380 habitantesPoblación",
+      "cifra": "83.048",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Ferrol, de 83.048 a 65.380 habitantesPoblación",
+      "cifra": "65.380",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ferrol-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "34,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

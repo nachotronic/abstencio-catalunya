@@ -1,0 +1,344 @@
+{
+  "pieza": "zamora-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "IU ganó en 40 de las 49 secciones",
+      "cifra": "40",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"IU\"])"
+    },
+    {
+      "texto": "IU ganó en 40 de las 49 secciones de Zamora;",
+      "cifra": "49",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 37",
+      "cifra": "37",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "IU sacó en mayo de 2023 el 37,5 % y 10 de 25 concejales;",
+      "cifra": "37,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 37,5 % y 10 de 25 concejales; el",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 37,5 % y 10 de 25 concejales; el PP, 8,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PP, 8, y el PSOE, 3. En el",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PP, 8, y el PSOE, 3. En el 29N, el PP fue",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 43,4 %.",
+      "cifra": "43,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "IU de Francisco Guarido: 11.027 votos, el 37,5 % de",
+      "cifra": "11.027",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Guarido: 11.027 votos, el 37,5 % de los válidos, y",
+      "cifra": "37,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "37,5 % de los válidos, y 10 de los 25 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (28,6 %, 8), el PSOE (13,2",
+      "cifra": "28,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (28,6 %, 8), el PSOE (13,2 %, 3),",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "PP (28,6 %, 8), el PSOE (13,2 %, 3), Zamora Sí (10,0",
+      "cifra": "13,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "(28,6 %, 8), el PSOE (13,2 %, 3), Zamora Sí (10,0 %,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "PSOE (13,2 %, 3), Zamora Sí (10,0 %, 2) y Vox (7,9 %,",
+      "cifra": "10,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_ZSI_pct\"])"
+    },
+    {
+      "texto": "%, 3), Zamora Sí (10,0 %, 2) y Vox (7,9 %, 2). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_ZSI_esc\"])"
+    },
+    {
+      "texto": "Zamora Sí (10,0 %, 2) y Vox (7,9 %, 2). La mayoría absoluta",
+      "cifra": "7,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,0 %, 2) y Vox (7,9 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_ZSI_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta; en 2023, 10 de los 25 concejales,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "absoluta; en 2023, 10 de los 25 concejales, y Guarido",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El PP ganó siete de las doce municipales,",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables']['mun_cuenta']['PP']"
+    },
+    {
+      "texto": "El PP ganó siete de las doce municipales, de 1987",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "es el del PP en 1995: el 52,5 %.",
+      "cifra": "52,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 40 de las 49 secciones",
+      "cifra": "40",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"IU\"])"
+    },
+    {
+      "texto": "lista más votada en 40 de las 49 secciones censales;",
+      "cifra": "49",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 9. Toca una sección para",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Zamora, con el 43,4 %, por delante del PSOE",
+      "cifra": "43,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (34,0 %), Vox (15,9 %) y Frente",
+      "cifra": "34,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (34,0 %), Vox (15,9 %) y Frente Amplio (2,3",
+      "cifra": "15,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(15,9 %) y Frente Amplio (2,3 %). El PP ganó en 37",
+      "cifra": "2,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (2,3 %). El PP ganó en 37 de las 47 secciones;",
+      "cifra": "37",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 37 de las 47 secciones; el PSOE,",
+      "cifra": "47",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "47 secciones; el PSOE, en 10. Generales y municipales",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Zamora en 11; el PSOE, en 4, y la",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Zamora en 11; el PSOE, en 4, y la UCD, en 2 (1977",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 4, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 59,8 % del censo, 9,8 puntos",
+      "cifra": "59,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 59,8 % del censo, 9,8 puntos menos que en",
+      "cifra": "9,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 55,4 % del censo; en el de",
+      "cifra": "55,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 64,2 %. Son datos de barrios,",
+      "cifra": "64,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Zamora tenía 63.783 habitantes en 1996 y",
+      "cifra": "63.783",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "63.783 habitantes en 1996 y 60.256 en el padrón oficial",
+      "cifra": "60.256",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 5,5 % menos. Es la 133.ª",
+      "cifra": "5,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.446 euros, está por debajo",
+      "cifra": "22.446",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 9,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 9,3 % de sus vecinos nació",
+      "cifra": "9,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 35,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 35,5 % de los mayores de",
+      "cifra": "35,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 60.256 habitantes en el padrón",
+      "cifra": "60.256",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Zamora elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Zamora, de 63.783 a 60.256 habitantesPoblación",
+      "cifra": "63.783",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Zamora, de 63.783 a 60.256 habitantesPoblación",
+      "cifra": "60.256",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "2015, cuando lo eligieron los 8 concejales de IU, los",
+      "fuente": "https://es.wikipedia.org/wiki/Francisco_Guarido"
+    },
+    {
+      "texto": "los 8 concejales de IU, los 3 del PSOE y 2 no adscritos",
+      "fuente": "https://es.wikipedia.org/wiki/Francisco_Guarido"
+    },
+    {
+      "texto": "concejales de IU, los 3 del PSOE y 2 no adscritos (Wikipedia).",
+      "fuente": "https://es.wikipedia.org/wiki/Francisco_Guarido"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "35,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

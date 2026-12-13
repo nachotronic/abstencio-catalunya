@@ -1,0 +1,281 @@
+{
+  "pieza": "boadilla-del-monte-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 32 secciones de Boadilla",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Boadilla del Monte, con el 64,8 %",
+      "cifra": "64,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "Úbeda sacó en mayo de 2023 18 de 25 concejales; Vox",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "sacó en mayo de 2023 18 de 25 concejales; Vox y el",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; Vox y el PSOE, 3 cada uno. En el 29N,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 57,2 %.",
+      "cifra": "57,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la del PP de Javier Úbeda: 22.154 votos, el 64,8 % de",
+      "cifra": "22.154",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Javier Úbeda: 22.154 votos, el 64,8 % de los válidos, y",
+      "cifra": "64,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "64,8 % de los válidos, y 18 de los 25 concejales.",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 18 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno Vox (12,4 %, 3), el PSOE (11,8",
+      "cifra": "12,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "en el pleno Vox (12,4 %, 3), el PSOE (11,8 %, 3)",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables']['m23_PSOE_esc']"
+    },
+    {
+      "texto": "Vox (12,4 %, 3), el PSOE (11,8 %, 3) y Más Madrid (5,7",
+      "cifra": "11,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "(12,4 %, 3), el PSOE (11,8 %, 3) y Más Madrid (5,7 %,",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables']['m23_PSOE_esc']"
+    },
+    {
+      "texto": "(11,8 %, 3) y Más Madrid (5,7 %, 1). La mayoría absoluta",
+      "cifra": "5,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_MM-VQ BOADILLA DEL MONTE_pct\"])"
+    },
+    {
+      "texto": "%, 3) y Más Madrid (5,7 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_MM-VQ BOADILLA DEL MONTE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta de su partido: 18 de los 25 concejales.",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de su partido: 18 de los 25 concejales.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2023: el 64,8 %.",
+      "cifra": "64,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 32 secciones censales.",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Boadilla, con el 57,2 %, por delante de Vox",
+      "cifra": "57,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "57,2 %, por delante de Vox (20,1 %), el PSOE (11,5 %)",
+      "cifra": "20,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (20,1 %), el PSOE (11,5 %) y Frente Amplio (6,3",
+      "cifra": "11,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(11,5 %) y Frente Amplio (6,3 %). El PP ganó en las",
+      "cifra": "6,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(6,3 %). El PP ganó en las 35 secciones. Generales",
+      "cifra": "35",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Boadilla en 14; la UCD, en 2 (1977",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Boadilla en 14; la UCD, en 2 (1977 y 1979), y Ciudadanos,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "y 1979), y Ciudadanos, en 1 (abr. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"gen_cuenta\"][\"CS\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 76,2 % del censo, 6,3 puntos",
+      "cifra": "76,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 76,2 % del censo, 6,3 puntos menos que en",
+      "cifra": "6,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 71,2 % del censo; en el de",
+      "cifra": "71,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 77,5 %. Son datos de barrios,",
+      "cifra": "77,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Boadilla tenía 17.814 habitantes en 1996 y",
+      "cifra": "17.814",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "17.814 habitantes en 1996 y 67.615 en el padrón oficial",
+      "cifra": "67.615",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 279,6 % más. Es la 118.ª ciudad",
+      "cifra": "279,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 45.533 euros, está por encima",
+      "cifra": "45.533",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 15,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 15,7 % de sus vecinos nació",
+      "cifra": "15,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 62,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 62,7 % de los mayores de",
+      "cifra": "62,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 67.615 habitantes en el padrón",
+      "cifra": "67.615",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Boadilla elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Boadilla del Monte, de 17.814 a 67.615 habitantesPoblación",
+      "cifra": "17.814",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Boadilla del Monte, de 17.814 a 67.615 habitantesPoblación",
+      "cifra": "67.615",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/boadilla-del-monte-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "gobierna AP y después el PP, con ocho alcaldes: los mandatos",
+      "fuente": "https://es.wikipedia.org/wiki/Boadilla_del_Monte"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "62,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

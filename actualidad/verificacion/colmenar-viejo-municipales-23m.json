@@ -1,0 +1,291 @@
+{
+  "pieza": "colmenar-viejo-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 26 secciones de Colmenar",
+      "cifra": "26",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 39,3 % y 12 de 25 concejales;",
+      "cifra": "39,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 39,3 % y 12 de 25 concejales; el",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 39,3 % y 12 de 25 concejales; el PSOE,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PSOE, 5. En el 29N, el PP fue",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 40,8 %.",
+      "cifra": "40,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de Carlos Blázquez: 10.341 votos, el 39,3 % de",
+      "cifra": "10.341",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Blázquez: 10.341 votos, el 39,3 % de los válidos, y",
+      "cifra": "39,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "39,3 % de los válidos, y 12 de los 25 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (18,8 %, 5), Vox (12,4 %,",
+      "cifra": "18,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (18,8 %, 5), Vox (12,4 %, 3), Ganemos",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (18,8 %, 5), Vox (12,4 %, 3), Ganemos Colmenar",
+      "cifra": "12,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(18,8 %, 5), Vox (12,4 %, 3), Ganemos Colmenar (12,0",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "%, 3), Ganemos Colmenar (12,0 %, 3) y Más Madrid (7,8",
+      "cifra": "12,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_GANEMOS COLMENAR - IU - PODEMOS - AV_pct\"])"
+    },
+    {
+      "texto": "Ganemos Colmenar (12,0 %, 3) y Más Madrid (7,8 %,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(12,0 %, 3) y Más Madrid (7,8 %, 2). La mayoría absoluta",
+      "cifra": "7,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_MM-VQ COLMENAR VIEJO_pct\"])"
+    },
+    {
+      "texto": "%, 3) y Más Madrid (7,8 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_MM-VQ COLMENAR VIEJO_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "2023 (Wikipedia). El PP sacó 12 de los 25 concejales,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "(Wikipedia). El PP sacó 12 de los 25 concejales, a uno de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 50,0 %.",
+      "cifra": "50,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 26 secciones censales.",
+      "cifra": "26",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Colmenar, con el 40,8 %, por delante del PSOE",
+      "cifra": "40,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (22,8 %), Vox (17,7 %) y Frente",
+      "cifra": "22,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (22,8 %), Vox (17,7 %) y Frente Amplio (12,3",
+      "cifra": "17,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(17,7 %) y Frente Amplio (12,3 %). El PP ganó en 30",
+      "cifra": "12,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (12,3 %). El PP ganó en 30 de las 31 secciones;",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 30 de las 31 secciones; el PSOE,",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "31 secciones; el PSOE, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Colmenar en 11; el PSOE, en 6.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Colmenar en 11; el PSOE, en 6.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 68,7 % del censo, 6,0 puntos",
+      "cifra": "68,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 68,7 % del censo, 6,0 puntos menos que en",
+      "cifra": "6,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 59,9 % del censo; en el de",
+      "cifra": "59,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 72,3 %. Son datos de barrios,",
+      "cifra": "72,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Colmenar tenía 28.328 habitantes en 1996 y",
+      "cifra": "28.328",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "28.328 habitantes en 1996 y 60.744 en el padrón oficial",
+      "cifra": "60.744",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 114,4 % más. Es la 129.ª ciudad",
+      "cifra": "114,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 29.391 euros, está por encima",
+      "cifra": "29.391",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 22,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 22,0 % de sus vecinos nació",
+      "cifra": "22,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 44,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 44,4 % de los mayores de",
+      "cifra": "44,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 60.744 habitantes en el padrón",
+      "cifra": "60.744",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Colmenar elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Colmenar Viejo, de 28.328 a 60.744 habitantesPoblación",
+      "cifra": "28.328",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Colmenar Viejo, de 28.328 a 60.744 habitantesPoblación",
+      "cifra": "60.744",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "44,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
