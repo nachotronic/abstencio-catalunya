@@ -1,0 +1,366 @@
+{
+  "pieza": "alzira-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Compromís ganó en 17 de las 33 secciones",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"COMPROMIS\"])"
+    },
+    {
+      "texto": "Compromís ganó en 17 de las 33 secciones de Alzira,",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "de Alzira, pero el PP sacó 161 votos más",
+      "cifra": "161",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 26,6 % y Compromís, el 25,9",
+      "cifra": "26,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "el 26,6 % y Compromís, el 25,9 %: 6 concejales cada",
+      "cifra": "25,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_g2_pct\"])"
+    },
+    {
+      "texto": "% y Compromís, el 25,9 %: 6 concejales cada uno.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "En el 29N, el PP ganó en 15 secciones y Vox, en",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "en 15 secciones y Vox, en 12.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "PP de José Luis Palacios: 5.817 votos, el 26,6 % de",
+      "cifra": "5.817",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Palacios: 5.817 votos, el 26,6 % de los válidos, y",
+      "cifra": "26,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "26,6 % de los válidos, y 6 de los 21 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno Compromís (25,9 %, 6), el PSPV-PSOE",
+      "cifra": "25,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "pleno Compromís (25,9 %, 6), el PSPV-PSOE (16,3",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "(25,9 %, 6), el PSPV-PSOE (16,3 %, 4), Vox (11,5 %,",
+      "cifra": "16,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "6), el PSPV-PSOE (16,3 %, 4), Vox (11,5 %, 2), UCIN",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "PSPV-PSOE (16,3 %, 4), Vox (11,5 %, 2), UCIN (9,4 %,",
+      "cifra": "11,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(16,3 %, 4), Vox (11,5 %, 2), UCIN (9,4 %, 2) y",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "4), Vox (11,5 %, 2), UCIN (9,4 %, 2) y Ciudadanos (6,2",
+      "cifra": "9,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_UCIN_pct\"])"
+    },
+    {
+      "texto": "(11,5 %, 2), UCIN (9,4 %, 2) y Ciudadanos (6,2 %,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(9,4 %, 2) y Ciudadanos (6,2 %, 1). La mayoría absoluta",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_CS_pct\"])"
+    },
+    {
+      "texto": "%, 2) y Ciudadanos (6,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_CS_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "PP fue el más votado por 161 votos, pero Alfons Domínguez",
+      "cifra": "161",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "Compromís, el PSPV-PSOE y UCIN: 6, 4 y 2 concejales, 12",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Compromís, el PSPV-PSOE y UCIN: 6, 4 y 2 concejales, 12 de",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "PSPV-PSOE y UCIN: 6, 4 y 2 concejales, 12 de los",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "UCIN: 6, 4 y 2 concejales, 12 de los 21.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables']['m23_ACORD PER GUANYAR_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables']['m23_PSOE_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables']['m23_UCIN_esc']"
+    },
+    {
+      "texto": "y 2 concejales, 12 de los 21.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "del PSPV-PSOE en 1983: el 67,9 %.",
+      "cifra": "67,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 17 de las 33 secciones",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"COMPROMIS\"])"
+    },
+    {
+      "texto": "lista más votada en 17 de las 33 secciones censales;",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 13; Ciudadanos, en 1; el",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "PP, en 13; Ciudadanos, en 1; el PSPV-PSOE, en 1,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "Ciudadanos, en 1; el PSPV-PSOE, en 1, y en 1 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "el PSPV-PSOE, en 1, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "votado en Alzira, con el 30,4 %, por delante de Vox",
+      "cifra": "30,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "30,4 %, por delante de Vox (26,3 %), el PSPV-PSOE (22,7",
+      "cifra": "26,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (26,3 %), el PSPV-PSOE (22,7 %) y Frente Amplio (15,3",
+      "cifra": "22,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(22,7 %) y Frente Amplio (15,3 %). El PP ganó en 15",
+      "cifra": "15,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (15,3 %). El PP ganó en 15 de las 33 secciones;",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 15 de las 33 secciones; Vox, en 12,",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 33 secciones; Vox, en 12, y el PSPV-PSOE, en",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "en 12, y el PSPV-PSOE, en 6. Generales y municipales",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Alzira en 10; el PSPV-PSOE, en 7.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Alzira en 10; el PSPV-PSOE, en 7.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 65,3 % del censo, 5,6 puntos",
+      "cifra": "65,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 65,3 % del censo, 5,6 puntos menos que en",
+      "cifra": "5,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 59,6 % del censo; en el de",
+      "cifra": "59,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 67,7 %. Son datos de barrios,",
+      "cifra": "67,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Alzira tenía 40.556 habitantes en 1996 y",
+      "cifra": "40.556",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "40.556 habitantes en 1996 y 49.484 en el padrón oficial",
+      "cifra": "49.484",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 22,0 % más. Es la 156.ª ciudad",
+      "cifra": "22,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.740 euros, está por debajo",
+      "cifra": "20.740",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 19,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 19,8 % de sus vecinos nació",
+      "cifra": "19,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 26,3 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 26,3 % de los mayores de",
+      "cifra": "26,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 49.484 habitantes en el padrón",
+      "cifra": "49.484",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Alzira elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Alzira, de 40.556 a 49.484 habitantesPoblación",
+      "cifra": "40.556",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Alzira, de 40.556 a 49.484 habitantesPoblación",
+      "cifra": "49.484",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "26,3 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

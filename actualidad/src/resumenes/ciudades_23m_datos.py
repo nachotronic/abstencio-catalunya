@@ -541,12 +541,14 @@ def familia(a, nombre=''):
     """Familia de una candidatura municipal, de 1979 a 2023. Lo que no encaja es «local»: lleva sus propias siglas."""
     a, nm = str(a).upper().strip().replace('.', ''), str(nombre).upper()
     # Las siglas solas engañan (CP = Contigo Pódese, Convergencia Poblera…; AP-EP-And = Partido Andalucista): si hay nombre, tiene que ser del PP
-    nm_pp = not nm or bool(re.search(r'\bPP\b', nm)) or any(k in nm for k in ('POPULAR', 'COALICIÓN DEMOCRÁTICA', 'COALICION DEMOCRATICA'))
+    nm_pp = not nm or bool(re.search(r'\bPP\b', nm)) or bool(re.search(r'(PARTIDO|PARTIT|ALIANZA|COALICIÓN|COALICION|GRUPO|PARTIDU) POPULAR', nm)) \
+        or any(k in nm for k in ('COALICIÓN DEMOCRÁTICA', 'COALICION DEMOCRATICA'))
     if (re.match(r'^(PP\b|PP-|AP\b|AP-|CD\b|CP\b|AP-PDP)', a) and nm_pp) or 'PARTIDO POPULAR' in nm or 'ALIANZA POPULAR' in nm or 'COALICIÓN POPULAR' in nm:
         return 'PP'
     if a == 'UPN' or 'UNIÓN DEL PUEBLO NAVARRO' in nm or 'UNION DEL PUEBLO NAVARRO' in nm:
         return 'UPN'
-    if 'PSOE' in a or re.match(r'^PSC|^PSE|^PSDEG|^PSIB|^PSN', a) or 'PARTIT DELS SOCIALISTES' in nm or 'PARTIDO SOCIALISTA OBRERO' in nm:
+    if 'PSOE' in a or re.match(r'^PSC|^PSE|^PSDEG|^PSIB|^PSN', a) or 'PARTIT DELS SOCIALISTES' in nm or 'PARTIDO SOCIALISTA OBRERO' in nm \
+            or 'CANDIDATURA DE PROGR' in nm:  # «X - Candidatura de Progrés»: Interior las acumula con el PSC-CP (código 000923)
         return 'PSOE'
     if a == 'VOX' or a.startswith('VOX '):
         return 'VOX'
@@ -569,11 +571,19 @@ def familia(a, nombre=''):
         return 'BILDU'
     if 'PNV' in a or a.startswith('EAJ'):
         return 'PNV'
-    if a.startswith('ERC') or a.startswith('ESQUERRA') or 'ESQUERRA REPUBLICANA' in nm:
-        return 'ERC'
+    if (a.startswith('ERC') or a.startswith('ESQUERRA') or 'ESQUERRA REPUBLICANA' in nm) and not a.startswith('EUPV'):
+        return 'ERC'   # «EUPV-ERPV» (Riba-roja 2019) la encabeza Esquerra Unida
+    if a.startswith('JUNTS') and nm.startswith('JUNTS') and 'ESQUER' in nm.upper().replace('ESQUERRA UNIDA', ''):
+        return 'ERC'   # «Junts x Sant Vicenç = Vicentins pel Canvi + Esquerra» (2011-2019), la lista de ERC, no Junts
+    if nm.startswith('JUNTS') and 'ESQUERRA -' in nm and 'ACORD MUNICIPAL' in nm:
+        return 'ERC'   # «Junts per Alboraia: Esquerra-SI-Iniciativa-Acord Municipal» (2011): Acord Municipal es la marca de ERC
+    if 'PACTE LOCAL' in nm:
+        return 'LOCAL'   # Ara Pacte Local (2023), la plataforma del espacio del PDeCAT, no Junts: «Junts per Esparreguera - Ara Pacte Local», Cubelles
     if a == 'EA' or a.startswith('EA-') or 'EUSKO ALKARTASUNA' in nm:
         return 'EA'
-    if a.startswith('CIU') or a.startswith('JUNTS') or a.startswith('JXCAT') or a.startswith('TRIAS') or nm.startswith('JUNTS') or 'CONVERGÈNCIA I UNIÓ' in nm:
+    if a.startswith('CIU') or a.startswith('JUNTS') or a.startswith('JXCAT') or a.startswith('TRIAS') or nm.startswith('JUNTS') or 'CONVERGÈNCIA I UNIÓ' in nm \
+            or re.search(r'(^|[-–] ?)JUNTS( PER CATALUNYA)?( ?[-–]|$)', nm) \
+            or (a == 'CM' and re.search(r'COMPROM[IÍ]S MUNICIPAL', nm)):   # Compromís Municipal = la marca municipal de Junts (Vila-seca, Molins, Cunit…)
         return 'JUNTS'
     if a.startswith('CUP'):
         return 'CUP'
