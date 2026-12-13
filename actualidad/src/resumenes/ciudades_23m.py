@@ -285,7 +285,8 @@ def ciudad(cod):
              m23_dif_votos=g1['votos'] - g2['votos'], m23_n_listas=len(H23['listas']))
     for l in H23['listas']:
         C[f"m23_{l['siglas']}_pct"], C[f"m23_{l['siglas']}_votos"], C[f"m23_{l['siglas']}_esc"] = l['pct'], l['votos'], l['esc'] or 0
-    C['dif_1_4'] = H23['listas'][0]['pct'] - H23['listas'][3]['pct']
+    if len(H23['listas']) >= 4:   # Hellín 2023: solo tres listas
+        C['dif_1_4'] = H23['listas'][0]['pct'] - H23['listas'][3]['pct']
     if cod in RANK30:   # solo las 30 más pobladas: los textos que dicen «de las 30 ciudades» comparan con estas
         C['rank_dif_1_4'] = sorted(RANK30, key=lambda c: RANK30[c][0]).index(cod) + 1        # 1: la más igualada de las 30
         C['rank_g1_pct'] = sorted(RANK30, key=lambda c: -RANK30[c][1]).index(cod) + 1        # 1: la lista ganadora con más % de las 30
@@ -309,8 +310,11 @@ def ciudad(cod):
     m23_ = R.M23.loc[cod]
     C['g23_part'] = 100 * m23_.votantes / m23_.censo
     GH = []
+    C['gen_faltan'] = [GEN_ET[e] for e in sorted(GEN) if not GEN[e]['votos']]   # Adeje: Interior no trae 1986-1993
     for e in sorted(GEN):
         g = GEN[e]
+        if not g['votos']:
+            continue
         gana = max(g['votos'], key=lambda k: g['votos'][k] if k != 'OTROS' else -1)
         if g.get('gana') not in (None, 'EMPATE', 'nan', ''):
             gana = g['gana']   # lista más votada (la familia SUMAR suma listas que fueron por separado: Podemos e IU en 2015, Compromís y UP en 2019)
@@ -469,19 +473,22 @@ def ciudad(cod):
     # renta por sección (Atlas de Distribución de Renta de los Hogares) y participación en las municipales
     COV = D['covariables']
     ren = pd.Series({t: (COV.get(t) or {}).get('renta_uc') for t in COD}, dtype=float)
-    q = pd.qcut(ren.rank(method='first'), 5, labels=False)
     C['renta_anyo'] = int(pd.Series([(COV.get(t) or {}).get('renta_anyo') for t in COD]).dropna().mode()[0])
     QP = []
-    for k in range(5):
-        ts = [t for t in COD if q.get(t) == k and t in S23]
-        ce = sum(S23[t][0] for t in ts)
-        vo = sum(S23[t][1] for t in ts)
-        QP.append((k, len(ts), 100 * vo / ce, ren[[t for t in ts]].min(), ren[[t for t in ts]].max()))
-    C['part_q1'], C['part_q5'] = QP[0][2], QP[4][2]
-    C['renta_q1_max'], C['renta_q5_min'] = QP[0][4], QP[4][3]
-    C['renta_min'], C['renta_max'] = ren.min(), ren.max()
-    t_min, t_max = ren.idxmin(), ren.idxmax()
-    C['renta_min_sec'], C['renta_max_sec'] = nombre_sec(t_min), nombre_sec(t_max)
+    if ren.notna().sum() >= 5:
+        q = pd.qcut(ren.rank(method='first'), 5, labels=False)
+        for k in range(5):
+            ts = [t for t in COD if q.get(t) == k and t in S23]
+            ce = sum(S23[t][0] for t in ts)
+            vo = sum(S23[t][1] for t in ts)
+            QP.append((k, len(ts), 100 * vo / ce, ren[[t for t in ts]].min(), ren[[t for t in ts]].max()))
+        C['part_q1'], C['part_q5'] = QP[0][2], QP[4][2]
+        C['renta_q1_max'], C['renta_q5_min'] = QP[0][4], QP[4][3]
+        C['renta_min'], C['renta_max'] = ren.min(), ren.max()
+        t_min, t_max = ren.idxmin(), ren.idxmax()
+        C['renta_min_sec'], C['renta_max_sec'] = nombre_sec(t_min), nombre_sec(t_max)
+    else:   # el INE no publica la renta de sus secciones (Agüimes, Catarroja)
+        C['sin_renta'] = True
     # participación por sección, de la más alta a la más baja (municipales de 2023)
     part_sec = pd.Series({t: 100 * S23[t][1] / S23[t][0] for t in COD if t in S23 and S23[t][0] >= 300})
     C['part_sec_min'], C['part_sec_max'] = part_sec.min(), part_sec.max()
@@ -534,14 +541,16 @@ def ciudad(cod):
                          'Toca o pasa el ratón por una sección: votos y porcentaje de cada candidatura y cambio desde julio de 2023. En gris, empates.', 'pop-g26.json')
     PAL_R = ['#f1e6c8', '#d9c48f', '#b59a5a', '#86703a', '#574721']
     PAL_RO = ['#3b3426', '#5a4b2c', '#806a38', '#a88c4c', '#d2b470']
-    etq = [f'{n(QP[k][3] / 1000, 1)}-{n(QP[k][4] / 1000, 1)} mil €' for k in range(5)]
-    mapa_renta = mapa_json('mapa-renta', None, None, None, None, f'Renta neta media por unidad de consumo en cada sección ({C["renta_anyo"]})',
-                           'Cinco grupos con el mismo número de secciones, de menos a más renta. Toca una sección: su renta y el resultado de las municipales de 2023.',
-                           'pop-m23.json', dato={'pre': 'Renta por unidad de consumo:', 'etq': [''], 'v': [[round(ren[t])] if ren.get(t) == ren.get(t) else None for t in COD], 'suf': ' €'},
-                           paleta=PAL_R, valores=[int(q[t]) if q.get(t) == q.get(t) else -1 for t in COD], leyenda=[[e, c] for e, c in zip(etq, PAL_R)])
-    o = json.loads((out / 'mapa-renta.json').read_text())
-    o['paleta_oscuro'] = PAL_RO
-    (out / 'mapa-renta.json').write_text(json.dumps(o, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    mapa_renta = ''
+    if QP:
+      etq = [f'{n(QP[k][3] / 1000, 1)}-{n(QP[k][4] / 1000, 1)} mil €' for k in range(5)]
+      mapa_renta = mapa_json('mapa-renta', None, None, None, None, f'Renta neta media por unidad de consumo en cada sección ({C["renta_anyo"]})',
+                             'Cinco grupos con el mismo número de secciones, de menos a más renta. Toca una sección: su renta y el resultado de las municipales de 2023.',
+                             'pop-m23.json', dato={'pre': 'Renta por unidad de consumo:', 'etq': [''], 'v': [[round(ren[t])] if ren.get(t) == ren.get(t) else None for t in COD], 'suf': ' €'},
+                             paleta=PAL_R, valores=[int(q[t]) if q.get(t) == q.get(t) else -1 for t in COD], leyenda=[[e, c] for e, c in zip(etq, PAL_R)])
+      o = json.loads((out / 'mapa-renta.json').read_text())
+      o['paleta_oscuro'] = PAL_RO
+      (out / 'mapa-renta.json').write_text(json.dumps(o, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
     # ---------------- gráficos
     FUENTE_M = 'Fuente: Ministerio del Interior (resultados de las municipales; de 2011 a 2023, por mesa) e INE (padrón). Cálculo propio.'
@@ -562,7 +571,7 @@ def ciudad(cod):
                     leyenda=ley_hist,
                     tabla=(['Año', 'Lista más votada', '%', 'Segunda', '%', 'Participación'],
                            [[h['anio'], nombre_lista(h['listas'][0]['siglas'], h['listas'][0]['nombre'], h['anio']), p1(h['listas'][0]['pct']),
-                             nombre_lista(h['listas'][1]['siglas'], h['listas'][1]['nombre'], h['anio']), p1(h['listas'][1]['pct']), (p1(h['part']) + ' %' if h['part'] is not None else 's. d.')] for h in HIST]))
+                             *((nombre_lista(h['listas'][1]['siglas'], h['listas'][1]['nombre'], h['anio']), p1(h['listas'][1]['pct'])) if len(h['listas']) > 1 else ('(lista única)', '')), (p1(h['part']) + ' %' if h['part'] is not None else 's. d.')] for h in HIST]))
     # concejales de 2023 y resultado completo
     grupos = [(nombre_lista(l['siglas'], l['nombre']), l['esc'], colores.get(l['clave'], COLF['LOCAL'])) for l in H23['listas'] if l['esc']]
     g_esc = figura(f'Así quedó el pleno de {nombre} en 2023', f'Concejales de cada lista en las municipales del 28 de mayo de 2023 ({H23["n_esc"]} en total)',
@@ -595,7 +604,7 @@ def ciudad(cod):
                     leyenda=[('Municipales', '#2f6db5'), ('Generales', '#c0563a')],
                     tabla=(['Municipales', 'Participación', 'Generales', 'Participación'], [[a, p1(pm) + ' %', b, p1(pg) + ' %'] for a, pm, b, pg in PART]))
     # renta y participación
-    g_renta = figura('En los barrios de menos renta se vota menos' if C['part_q1'] < C['part_q5'] else 'Renta y participación',
+    g_renta = '' if not QP else figura('En los barrios de menos renta se vota menos' if C['part_q1'] < C['part_q5'] else 'Renta y participación',
                      f'Participación en las municipales de 2023 en cinco grupos de secciones de {nombre}, de menos a más renta por unidad de consumo',
                      barras([(f'{["Menos renta", "Segundo", "Tercero", "Cuarto", "Más renta"][k]}', pp_, 'var(--fg)', f'{p1(pp_)} %') for k, _, pp_, _, _ in QP], 100,
                             'Participación por renta', ml=96, W=480),
@@ -612,11 +621,11 @@ def ciudad(cod):
     perfil = figura(f'{nombre} frente a España', 'Medias de las secciones censales, ponderadas por su población',
                     '<div class="tbl"><table><thead><tr><th></th><th class="n">' + esc(nombre) + '</th><th class="n">España</th></tr></thead><tbody>'
                     + ''.join(f'<tr><td>{et}</td><td class="n">{fm(C["ciudad_" + v])}</td><td class="n">{fm(C["espana_" + v])}</td></tr>'
-                              for et, v, fm in (('Renta neta por unidad de consumo', 'renta_uc', lambda x: n(x) + ' €'),
+                              for et, v, fm in ((('Renta neta por unidad de consumo', 'renta_uc', lambda x: n(x) + ' €'),) if QP else ()) + (
                                                 ('Edad media', 'edad_media', lambda x: p1(x) + ' años'),
                                                 ('Mayores de 65 años', 'mayores65', lambda x: p1(100 * x) + ' %'),
                                                 ('Nacidos fuera de España', 'nacidos_fuera', lambda x: p1(100 * x) + ' %'),
-                                                ('Mayores de 15 con estudios superiores', 'est_superior', lambda x: p1(100 * x) + ' %')))
+                                                ('Mayores de 15 con estudios superiores', 'est_superior', lambda x: p1(100 * x) + ' %'),))
                     + '</tbody></table></div>',
                     'Fuente: INE, Atlas de Distribución de Renta de los Hogares (renta, edad) y Censo anual (lugar de nacimiento, estudios), último año con dato por sección. Cálculo propio.')
 

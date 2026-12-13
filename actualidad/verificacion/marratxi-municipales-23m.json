@@ -1,0 +1,331 @@
+{
+  "pieza": "marratxi-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 18 de las 23 secciones",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 18 de las 23 secciones de Marratxí",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "con Vox; en el 29N ganó en 23",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 34,0 % y 8 de 21 concejales;",
+      "cifra": "34,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 34,0 % y 8 de 21 concejales; el",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 34,0 % y 8 de 21 concejales; el PSIB-PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSIB-PSOE, 7, y Vox, 4. En el 29N,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSIB-PSOE, 7, y Vox, 4. En el 29N, el PP fue",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 37,8 %.",
+      "cifra": "37,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de Jaume Llompart: 6.480 votos, el 34,0 % de",
+      "cifra": "6.480",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Llompart: 6.480 votos, el 34,0 % de los válidos, y",
+      "cifra": "34,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "34,0 % de los válidos, y 8 de los 21 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "en el pleno el PSIB-PSOE (27,2 %, 7), Vox (18,0 %,",
+      "cifra": "27,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_PSIB-PSOE_pct\"])"
+    },
+    {
+      "texto": "pleno el PSIB-PSOE (27,2 %, 7), Vox (18,0 %, 4) y",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_PSIB-PSOE_esc\"])"
+    },
+    {
+      "texto": "PSIB-PSOE (27,2 %, 7), Vox (18,0 %, 4) y Més (10,2 %,",
+      "cifra": "18,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(27,2 %, 7), Vox (18,0 %, 4) y Més (10,2 %, 2).",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "7), Vox (18,0 %, 4) y Més (10,2 %, 2). La mayoría absoluta",
+      "cifra": "10,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_MÉS_pct\"])"
+    },
+    {
+      "texto": "(18,0 %, 4) y Més (10,2 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_MÉS_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "batle desde 2023. El PP sacó 8 de los 21 concejales",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "2023. El PP sacó 8 de los 21 concejales y pactó el",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "gobierno con Vox, que tiene 4: juntos suman 12. Antes",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "que tiene 4: juntos suman 12. Antes gobernaba el",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "Unió Mallorquina en 1983: el 52,8 %.",
+      "cifra": "52,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 18 de las 23 secciones",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 18 de las 23 secciones censales;",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "censales; el PSIB-PSOE, en 5. Toca una sección para",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Marratxí, con el 37,8 %, por delante de Vox",
+      "cifra": "37,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "37,8 %, por delante de Vox (24,5 %), el PSIB-PSOE (22,0",
+      "cifra": "24,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (24,5 %), el PSIB-PSOE (22,0 %) y Frente Amplio (10,6",
+      "cifra": "22,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(22,0 %) y Frente Amplio (10,6 %). El PP ganó en 23",
+      "cifra": "10,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (10,6 %). El PP ganó en 23 de las 24 secciones;",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 23 de las 24 secciones; Vox, en 1.",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 24 secciones; Vox, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Marratxí en 11; el PSIB-PSOE, en 4,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Marratxí en 11; el PSIB-PSOE, en 4, y la UCD, en 2 (1977",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSIB-PSOE, en 4, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 63,7 % del censo, 7,1 puntos",
+      "cifra": "63,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 63,7 % del censo, 7,1 puntos menos que en",
+      "cifra": "7,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 58,6 % del censo; en el de",
+      "cifra": "58,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 65,0 %. Son datos de barrios,",
+      "cifra": "65,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Marratxí tenía 16.180 habitantes en 1996 y",
+      "cifra": "16.180",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "16.180 habitantes en 1996 y 40.788 en el padrón oficial",
+      "cifra": "40.788",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 152,1 % más. Es la 185.ª ciudad",
+      "cifra": "152,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 30.124 euros, está por encima",
+      "cifra": "30.124",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 11,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 11,2 % de sus vecinos nació",
+      "cifra": "11,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 33,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 33,7 % de los mayores de",
+      "cifra": "33,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 40.788 habitantes en el padrón",
+      "cifra": "40.788",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Marratxí elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Marratxí, de 16.180 a 40.788 habitantesPoblación",
+      "cifra": "16.180",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Marratxí, de 16.180 a 40.788 habitantesPoblación",
+      "cifra": "40.788",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marratxi-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Nueve batles desde 1979",
+      "fuente": "https://es.wikipedia.org/wiki/Marratx%C3%AD"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "33,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

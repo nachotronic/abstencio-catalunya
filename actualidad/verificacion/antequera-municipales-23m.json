@@ -1,0 +1,296 @@
+{
+  "pieza": "antequera-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 27 de las 30 secciones",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 27 de las 30 secciones de Antequera,",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones de Antequera, con el 60,0 %",
+      "cifra": "60,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "Barón sacó en mayo de 2023 el 60,0 % y 14 de 21 concejales;",
+      "cifra": "60,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 60,0 % y 14 de 21 concejales; el",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 60,0 % y 14 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 6. En el 29N, el PP fue",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 37,6 %.",
+      "cifra": "37,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la del PP de Manolo Barón: 11.544 votos, el 60,0 % de",
+      "cifra": "11.544",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Manolo Barón: 11.544 votos, el 60,0 % de los válidos, y",
+      "cifra": "60,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "60,0 % de los válidos, y 14 de los 21 concejales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 14 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (28,2 %, 6) y Con Andalucía",
+      "cifra": "28,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (28,2 %, 6) y Con Andalucía (6,5",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "(28,2 %, 6) y Con Andalucía (6,5 %, 1). La mayoría absoluta",
+      "cifra": "6,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "6) y Con Andalucía (6,5 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta: 14 de los 21 concejales",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 14 de los 21 concejales (Wikipedia).",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2023: el 60,0 %.",
+      "cifra": "60,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"part\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 27 de las 30 secciones",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 27 de las 30 secciones censales;",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Antequera, con el 37,6 %, por delante del PSOE",
+      "cifra": "37,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (25,9 %), Vox (21,0 %) y Adelante",
+      "cifra": "25,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (25,9 %), Vox (21,0 %) y Adelante Andalucía",
+      "cifra": "21,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (8,7 %). El PP ganó en 20",
+      "cifra": "8,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (8,7 %). El PP ganó en 20 de las 30 secciones;",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 20 de las 30 secciones; el PSOE,",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "30 secciones; el PSOE, en 8, y Vox, en 2. Generales",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 8, y Vox, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Antequera en 13; el PP, en 4.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Antequera en 13; el PP, en 4.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 60,1 % del censo, 10,0 puntos",
+      "cifra": "60,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 60,1 % del censo, 10,0 puntos menos que en",
+      "cifra": "10,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 55,6 % del censo; en el de",
+      "cifra": "55,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 65,1 %. Son datos de barrios,",
+      "cifra": "65,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Antequera tenía 40.181 habitantes en 1996 y",
+      "cifra": "40.181",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "40.181 habitantes en 1996 y 42.104 en el padrón oficial",
+      "cifra": "42.104",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 4,8 % más. Es la 180.ª ciudad",
+      "cifra": "4,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.038 euros, está por debajo",
+      "cifra": "20.038",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 8,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 8,8 % de sus vecinos nació",
+      "cifra": "8,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 26,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 26,1 % de los mayores de",
+      "cifra": "26,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 42.104 habitantes en el padrón",
+      "cifra": "42.104",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Antequera elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Antequera, de 40.181 a 42.104 habitantesPoblación",
+      "cifra": "40.181",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Antequera, de 40.181 a 42.104 habitantesPoblación",
+      "cifra": "42.104",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "26,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

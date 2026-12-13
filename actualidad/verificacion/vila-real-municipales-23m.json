@@ -1,0 +1,311 @@
+{
+  "pieza": "vila-real-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSPV-PSOE ganó en 25 de las 33 secciones",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSPV-PSOE ganó en 25 de las 33 secciones de Vila-real;",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 17",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"gen_n\"])"
+    },
+    {
+      "texto": "Benlloch sacó en mayo de 2023 el 39,2 % y 11 de 25 concejales;",
+      "cifra": "39,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 39,2 % y 11 de 25 concejales; el",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 39,2 % y 11 de 25 concejales; el PP, 8.",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 25 concejales; el PP, 8. En el 29N, el PP fue",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 32,2 %.",
+      "cifra": "32,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PSPV-PSOE de José Benlloch: 9.366 votos, el 39,2 % de",
+      "cifra": "9.366",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Benlloch: 9.366 votos, el 39,2 % de los válidos, y",
+      "cifra": "39,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "39,2 % de los válidos, y 11 de los 25 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (29,7 %, 8), Compromís (11,6",
+      "cifra": "29,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (29,7 %, 8), Compromís (11,6 %,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "PP (29,7 %, 8), Compromís (11,6 %, 3) y Vox (11,1 %,",
+      "cifra": "11,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "%, 8), Compromís (11,6 %, 3) y Vox (11,1 %, 3).",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "Compromís (11,6 %, 3) y Vox (11,1 %, 3). La mayoría absoluta",
+      "cifra": "11,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(11,6 %, 3) y Vox (11,1 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "2011, siguió en el cargo con 11 de los 25 concejales,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "en el cargo con 11 de los 25 concejales, a dos de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "con Compromís, que tiene 3.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "del PSPV-PSOE en 1983: el 49,6 %.",
+      "cifra": "49,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 25 de las 33 secciones",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 25 de las 33 secciones censales;",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 8. Toca una sección para",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Vila-real, con el 32,2 %, por delante del PSPV-PSOE",
+      "cifra": "32,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "por delante del PSPV-PSOE (28,8 %), Vox (21,5 %) y Frente",
+      "cifra": "28,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "PSPV-PSOE (28,8 %), Vox (21,5 %) y Frente Amplio (12,3",
+      "cifra": "21,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(21,5 %) y Frente Amplio (12,3 %). El PP ganó en 17",
+      "cifra": "12,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (12,3 %). El PP ganó en 17 de las 33 secciones;",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 17 de las 33 secciones; el PSPV-PSOE,",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones; el PSPV-PSOE, en 16. Generales y municipales",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Vila-real en 8; el PP, en 8, y la UCD,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Vila-real en 8; el PP, en 8, y la UCD, en 1 (1979).",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PP, en 8, y la UCD, en 1 (1979).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 64,3 % del censo, 8,7 puntos",
+      "cifra": "64,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 64,3 % del censo, 8,7 puntos menos que en",
+      "cifra": "8,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 58,9 % del censo; en el de",
+      "cifra": "58,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 70,2 %. Son datos de barrios,",
+      "cifra": "70,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Vila-real tenía 39.550 habitantes en 1996 y",
+      "cifra": "39.550",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "39.550 habitantes en 1996 y 54.215 en el padrón oficial",
+      "cifra": "54.215",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 37,1 % más. Es la 144.ª ciudad",
+      "cifra": "37,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.803 euros, está por debajo",
+      "cifra": "21.803",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 18,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 18,8 % de sus vecinos nació",
+      "cifra": "18,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 27,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 27,0 % de los mayores de",
+      "cifra": "27,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 54.215 habitantes en el padrón",
+      "cifra": "54.215",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Vila-real elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Vila-real, de 39.550 a 54.215 habitantesPoblación",
+      "cifra": "39.550",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Vila-real, de 39.550 a 54.215 habitantesPoblación",
+      "cifra": "54.215",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vila-real-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "27,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,331 @@
+{
+  "pieza": "basauri-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PNV ganó en 33 de las 37 secciones",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PNV\"])"
+    },
+    {
+      "texto": "El PNV ganó en 33 de las 37 secciones de Basauri;",
+      "cifra": "37",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PSE-EE, en 31",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PNV sacó en mayo de 2023 el 39,3 % y 9 de 21 concejales;",
+      "cifra": "39,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 39,3 % y 9 de 21 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 39,3 % y 9 de 21 concejales; el PSE-EE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "21 concejales; el PSE-EE, 5, y EH Bildu, 4. En el",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "el PSE-EE, 5, y EH Bildu, 4. En el 29N, el PSE-EE",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_EH BILDU_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 36,1 %.",
+      "cifra": "36,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PNV de Asier Iragorri: 7.013 votos, el 39,3 % de",
+      "cifra": "7.013",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Iragorri: 7.013 votos, el 39,3 % de los válidos, y",
+      "cifra": "39,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "39,3 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSE-EE (22,6 %, 5), EH Bildu (19,6",
+      "cifra": "22,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_PSE-EE (PSOE)_pct\"])"
+    },
+    {
+      "texto": "pleno el PSE-EE (22,6 %, 5), EH Bildu (19,6 %,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_PSE-EE (PSOE)_esc\"])"
+    },
+    {
+      "texto": "PSE-EE (22,6 %, 5), EH Bildu (19,6 %, 4), Elkarrekin Podemos",
+      "cifra": "19,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_EH BILDU_pct\"])"
+    },
+    {
+      "texto": "%, 5), EH Bildu (19,6 %, 4), Elkarrekin Podemos",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_EH BILDU_esc\"])"
+    },
+    {
+      "texto": "%, 4), Elkarrekin Podemos (8,1 %, 2) y el PP (7,5 %,",
+      "cifra": "8,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_ELKARREKIN PODEMOS - EZKER ANITZA IU - BERDEAK EQU_pct\"])"
+    },
+    {
+      "texto": "Elkarrekin Podemos (8,1 %, 2) y el PP (7,5 %, 1).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_ELKARREKIN PODEMOS - EZKER ANITZA IU - BERDEAK EQU_esc\"])"
+    },
+    {
+      "texto": "Podemos (8,1 %, 2) y el PP (7,5 %, 1). La mayoría absoluta",
+      "cifra": "7,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(8,1 %, 2) y el PP (7,5 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "en el cargo. El PNV sacó 9 de los 21 concejales",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "cargo. El PNV sacó 9 de los 21 concejales y gobierna",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "con el PSE-EE, que tiene 5: presentaron juntos",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "es el del PNV en 2003: el 43,8 %.",
+      "cifra": "43,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"hist\"][\"2003\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 33 de las 37 secciones",
+      "cifra": "33",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PNV\"])"
+    },
+    {
+      "texto": "lista más votada en 33 de las 37 secciones censales;",
+      "cifra": "37",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSE-EE, en 3, y EH Bildu, en 1. Toca",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSE-EE, en 3, y EH Bildu, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "votado en Basauri, con el 36,1 %, por delante de EH",
+      "cifra": "36,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "por delante de EH Bildu (24,8 %), el PNV (17,7 %)",
+      "cifra": "24,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"g26_BILDU_pct\"])"
+    },
+    {
+      "texto": "EH Bildu (24,8 %), el PNV (17,7 %) y el PP (12,4 %).",
+      "cifra": "17,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"g26_PNV_pct\"])"
+    },
+    {
+      "texto": "el PNV (17,7 %) y el PP (12,4 %). El PSE-EE ganó en",
+      "cifra": "12,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "(12,4 %). El PSE-EE ganó en 31 de las 35 secciones;",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSE-EE ganó en 31 de las 35 secciones; EH Bildu,",
+      "cifra": "35",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "35 secciones; EH Bildu, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"BILDU\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Basauri en 13; Podemos y sus aliados,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016), y el",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PNV\"])"
+    },
+    {
+      "texto": "(2015 y 2016), y el PNV, en 2 (abr. 2019 y nov. 2019).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PNV\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 55,6 % del censo, 8,1 puntos",
+      "cifra": "55,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 55,6 % del censo, 8,1 puntos menos que en",
+      "cifra": "8,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 52,3 % del censo; en el de",
+      "cifra": "52,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 59,8 %. Son datos de barrios,",
+      "cifra": "59,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Basauri tenía 48.490 habitantes en 1996 y",
+      "cifra": "48.490",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "48.490 habitantes en 1996 y 40.103 en el padrón oficial",
+      "cifra": "40.103",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 17,3 % menos. Es la 189.ª",
+      "cifra": "17,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.566 euros, está por encima",
+      "cifra": "24.566",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 12,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 12,7 % de sus vecinos nació",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 31,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 31,7 % de los mayores de",
+      "cifra": "31,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 40.103 habitantes en el padrón",
+      "cifra": "40.103",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Basauri elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Basauri, de 48.490 a 40.103 habitantesPoblación",
+      "cifra": "48.490",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Basauri, de 48.490 a 40.103 habitantesPoblación",
+      "cifra": "40.103",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/basauri-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "31,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

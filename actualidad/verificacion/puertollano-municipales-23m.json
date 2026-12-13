@@ -1,0 +1,306 @@
+{
+  "pieza": "puertollano-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "primera vez en Puertollano: 25 de las 36 secciones;",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "en Puertollano: 25 de las 36 secciones; en el 29N,",
+      "cifra": "36",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PSOE ganó en 19",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 41,0 % y 10 de 21 concejales;",
+      "cifra": "41,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 41,0 % y 10 de 21 concejales; el",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 41,0 % y 10 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 8. En el 29N, el PSOE",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 38,1 %.",
+      "cifra": "38,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PP de Miguel Ángel Ruiz: 9.151 votos, el 41,0 % de",
+      "cifra": "9.151",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Ángel Ruiz: 9.151 votos, el 41,0 % de los válidos, y",
+      "cifra": "41,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "41,0 % de los válidos, y 10 de los 21 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (34,0 %, 8), Vox (10,1 %,",
+      "cifra": "34,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (34,0 %, 8), Vox (10,1 %, 2) y",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (34,0 %, 8), Vox (10,1 %, 2) y IU (6,6 %, 1).",
+      "cifra": "10,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(34,0 %, 8), Vox (10,1 %, 2) y IU (6,6 %, 1). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "8), Vox (10,1 %, 2) y IU (6,6 %, 1). La mayoría absoluta",
+      "cifra": "6,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_I.U._pct\"])"
+    },
+    {
+      "texto": "(10,1 %, 2) y IU (6,6 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_I.U._esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "alcalde desde 2023. El PP sacó 10 de los 21 concejales,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "2023. El PP sacó 10 de los 21 concejales, a uno de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 65,5 %.",
+      "cifra": "65,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 25 de las 36 secciones",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 25 de las 36 secciones censales;",
+      "cifra": "36",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 11. Toca una sección para",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Puertollano, con el 38,1 %, por delante del PP",
+      "cifra": "38,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "38,1 %, por delante del PP (37,4 %), Vox (18,8 %) y Frente",
+      "cifra": "37,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (37,4 %), Vox (18,8 %) y Frente Amplio (2,6",
+      "cifra": "18,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(18,8 %) y Frente Amplio (2,6 %). El PSOE ganó en",
+      "cifra": "2,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(2,6 %). El PSOE ganó en 19 de las 36 secciones;",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 19 de las 36 secciones; el PP, en",
+      "cifra": "36",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 36 secciones; el PP, en 17. Generales y municipales",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Puertollano en 15; el PP, en 2 (2000 y",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Puertollano en 15; el PP, en 2 (2000 y 2011).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 61,9 % del censo, 7,0 puntos",
+      "cifra": "61,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 61,9 % del censo, 7,0 puntos menos que en",
+      "cifra": "7,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 50,7 % del censo; en el de",
+      "cifra": "50,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 69,2 %. Son datos de barrios,",
+      "cifra": "69,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Puertollano tenía 50.772 habitantes en 1996 y",
+      "cifra": "50.772",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "50.772 habitantes en 1996 y 46.043 en el padrón oficial",
+      "cifra": "46.043",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 9,3 % menos. Es la 165.ª",
+      "cifra": "9,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.140 euros, está por debajo",
+      "cifra": "20.140",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 8,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 8,1 % de sus vecinos nació",
+      "cifra": "8,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 30,2 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 30,2 % de los mayores de",
+      "cifra": "30,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 46.043 habitantes en el padrón",
+      "cifra": "46.043",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Puertollano elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Puertollano, de 50.772 a 46.043 habitantesPoblación",
+      "cifra": "50.772",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Puertollano, de 50.772 a 46.043 habitantesPoblación",
+      "cifra": "46.043",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Puertollano de 1979 a 2023, con ocho alcaldes. Miguel Ángel",
+      "fuente": "https://es.wikipedia.org/wiki/Puertollano"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "30,2 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

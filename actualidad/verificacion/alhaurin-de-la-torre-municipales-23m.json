@@ -1,0 +1,296 @@
+{
+  "pieza": "alhaurin-de-la-torre-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "de Villanova ganó en las 22 secciones de Alhaurín",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "de la Torre; en el 29N, en 21",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 56,4 % y 13 de 21 concejales;",
+      "cifra": "56,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 56,4 % y 13 de 21 concejales; el",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 56,4 % y 13 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 6. En el 29N, el PP fue",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 37,4 %.",
+      "cifra": "37,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PP de Joaquín Villanova: 10.118 votos, el 56,4 % de",
+      "cifra": "10.118",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Villanova: 10.118 votos, el 56,4 % de los válidos, y",
+      "cifra": "56,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "56,4 % de los válidos, y 13 de los 21 concejales.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 13 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (25,7 %, 6), Vox (7,5 %, 1)",
+      "cifra": "25,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (25,7 %, 6), Vox (7,5 %, 1) y Con",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "el PSOE (25,7 %, 6), Vox (7,5 %, 1) y Con Andalucía",
+      "cifra": "7,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(25,7 %, 6), Vox (7,5 %, 1) y Con Andalucía (6,8",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(7,5 %, 1) y Con Andalucía (6,8 %, 1). La mayoría absoluta",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "1) y Con Andalucía (6,8 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta: 13 de los 21 concejales",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 13 de los 21 concejales (Wikipedia).",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2007: el 61,5 %.",
+      "cifra": "61,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 22 secciones censales.",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Alhaurín, con el 37,4 %, por delante de Vox",
+      "cifra": "37,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "37,4 %, por delante de Vox (24,8 %), el PSOE (18,1 %)",
+      "cifra": "24,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (24,8 %), el PSOE (18,1 %) y Adelante Andalucía",
+      "cifra": "18,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (11,9 %). El PP ganó en 21",
+      "cifra": "11,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (11,9 %). El PP ganó en 21 de las 23 secciones;",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 21 de las 23 secciones; Vox, en 2.",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 23 secciones; Vox, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Alhaurín en 9; el PP, en 7, y Vox,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Alhaurín en 9; el PP, en 7, y Vox, en 1 (nov. 2019).",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "9; el PP, en 7, y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 55,8 % del censo, 15,2 puntos",
+      "cifra": "55,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 55,8 % del censo, 15,2 puntos menos que en",
+      "cifra": "15,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 55,5 % del censo; en el de",
+      "cifra": "55,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 59,2 %. Son datos de barrios,",
+      "cifra": "59,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Alhaurín tenía 16.914 habitantes en 1996 y",
+      "cifra": "16.914",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "16.914 habitantes en 1996 y 45.570 en el padrón oficial",
+      "cifra": "45.570",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 169,4 % más. Es la 166.ª ciudad",
+      "cifra": "169,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.529 euros, está por encima",
+      "cifra": "23.529",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 14,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 14,2 % de sus vecinos nació",
+      "cifra": "14,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 33,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 33,9 % de los mayores de",
+      "cifra": "33,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 45.570 habitantes en el padrón",
+      "cifra": "45.570",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Alhaurín elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Alhaurín de la Torre, de 16.914 a 45.570 habitantesPoblación",
+      "cifra": "16.914",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de la Torre, de 16.914 a 45.570 habitantesPoblación",
+      "cifra": "45.570",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-de-la-torre-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "33,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

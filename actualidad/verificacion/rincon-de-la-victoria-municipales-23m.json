@@ -1,0 +1,305 @@
+{
+  "pieza": "rincon-de-la-victoria-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 28 secciones de Rincón",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Rincón de la Victoria, con el 45,7 %",
+      "cifra": "45,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "Salado sacó en mayo de 2023 13 de los 25 concejales;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "en mayo de 2023 13 de los 25 concejales; el PSOE,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "los 25 concejales; el PSOE, 5. En el 29N, el PP fue",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 40,7 %, y ganó en las 29",
+      "cifra": "40,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "el 40,7 %, y ganó en las 29 secciones.",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "del PP de Francisco Salado: 10.102 votos, el 45,7 % de",
+      "cifra": "10.102",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Salado: 10.102 votos, el 45,7 % de los válidos, y",
+      "cifra": "45,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "45,7 % de los válidos, y 13 de los 25 concejales.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 13 de los 25 concejales. Entraron",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (20,2 %, 5), Con Andalucía",
+      "cifra": "20,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (20,2 %, 5), Con Andalucía (10,6",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "(20,2 %, 5), Con Andalucía (10,6 %, 3), Vox (9,4 %, 2)",
+      "cifra": "10,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "5), Con Andalucía (10,6 %, 3), Vox (9,4 %, 2) y Por",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "Andalucía (10,6 %, 3), Vox (9,4 %, 2) y Por Mi Pueblo",
+      "cifra": "9,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,6 %, 3), Vox (9,4 %, 2) y Por Mi Pueblo (7,8",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(9,4 %, 2) y Por Mi Pueblo (7,8 %, 2). La mayoría absoluta",
+      "cifra": "7,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_POR MI PUEBLO_pct\"])"
+    },
+    {
+      "texto": "2) y Por Mi Pueblo (7,8 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 13.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta: 13 de los 25 concejales",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 13 de los 25 concejales (Wikipedia).",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 50,4 %.",
+      "cifra": "50,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 28 secciones censales.",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Rincón, con el 40,7 %, por delante del PSOE",
+      "cifra": "40,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (19,6 %), Vox (19,0 %) y Adelante",
+      "cifra": "19,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (19,6 %), Vox (19,0 %) y Adelante Andalucía",
+      "cifra": "19,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (13,0 %). El PP ganó en las",
+      "cifra": "13,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "(13,0 %). El PP ganó en las 29 secciones. Generales",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 16 generales desde 1977,",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"gen_n\"])"
+    },
+    {
+      "texto": "el más votado en Rincón en 8; el PSOE, en 7, y la",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Rincón en 8; el PSOE, en 7, y la UCD, en 1 (1979).",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 7, y la UCD, en 1 (1979).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 11 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 11 elecciones desde 1979",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "que cuadra. En 2023 votó el 57,8 % del censo, 14,5 puntos",
+      "cifra": "57,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 57,8 % del censo, 14,5 puntos menos que en",
+      "cifra": "14,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 57,3 % del censo; en el de",
+      "cifra": "57,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 60,4 %. Son datos de barrios,",
+      "cifra": "60,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Rincón tenía 19.247 habitantes en 1996 y",
+      "cifra": "19.247",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "19.247 habitantes en 1996 y 52.410 en el padrón oficial",
+      "cifra": "52.410",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 172,3 % más. Es la 150.ª ciudad",
+      "cifra": "172,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.236 euros, está por encima",
+      "cifra": "24.236",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 13,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 13,4 % de sus vecinos nació",
+      "cifra": "13,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 43,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 43,1 % de los mayores de",
+      "cifra": "43,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 52.410 habitantes en el padrón",
+      "cifra": "52.410",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Rincón elegirá 25 concejales en mayo de",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 13. Es la escala del artículo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Rincón de la Victoria, de 19.247 a 52.410 habitantesPoblación",
+      "cifra": "19.247",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "la Victoria, de 19.247 a 52.410 habitantesPoblación",
+      "cifra": "52.410",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rincon-de-la-victoria-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "alcaldía ha cambiado de manos siete veces. Francisco Salado",
+      "fuente": "https://es.wikipedia.org/wiki/Rinc%C3%B3n_de_la_Victoria"
+    },
+    {
+      "texto": "Salado, tres veces alcalde",
+      "fuente": "https://es.wikipedia.org/wiki/Rinc%C3%B3n_de_la_Victoria"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "43,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

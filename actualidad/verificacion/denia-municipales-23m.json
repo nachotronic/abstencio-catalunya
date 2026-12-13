@@ -1,0 +1,348 @@
+{
+  "pieza": "denia-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSPV-PSOE ganó en 20 de las 25 secciones",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSPV-PSOE ganó en 20 de las 25 secciones de Dénia;",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 14",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "PSPV-PSOE sacó en mayo de 2023 el 38,4 % y 9 de 21 concejales;",
+      "cifra": "38,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 38,4 % y 9 de 21 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 38,4 % y 9 de 21 concejales; el PP, 7,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PP, 7, y Compromís, 3. Desde",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PP, 7, y Compromís, 3. Desde 2026 el alcalde",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 34,3 %.",
+      "cifra": "34,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PSPV-PSOE de Vicent Grimalt: 6.832 votos, el 38,4 % de",
+      "cifra": "6.832",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Grimalt: 6.832 votos, el 38,4 % de los válidos, y",
+      "cifra": "38,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "38,4 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (27,6 %, 7), Compromís (13,6",
+      "cifra": "27,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (27,6 %, 7), Compromís (13,6 %,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "PP (27,6 %, 7), Compromís (13,6 %, 3), Vox (7,1 %, 1)",
+      "cifra": "13,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "%, 7), Compromís (13,6 %, 3), Vox (7,1 %, 1) y Gent",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "Compromís (13,6 %, 3), Vox (7,1 %, 1) y Gent de Dénia",
+      "cifra": "7,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,6 %, 3), Vox (7,1 %, 1) y Gent de Dénia (6,7",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(7,1 %, 1) y Gent de Dénia (6,7 %, 1). La mayoría absoluta",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_GD_pct\"])"
+    },
+    {
+      "texto": "1) y Gent de Dénia (6,7 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "con un pacto con Compromís: 9 y 3 concejales, 12 de",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "pacto con Compromís: 9 y 3 concejales, 12 de los",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "Compromís: 9 y 3 concejales, 12 de los 21, con tres",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables']['m23_PSOE_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables']['m23_ACORD PER GUANYAR_esc']"
+    },
+    {
+      "texto": "y 3 concejales, 12 de los 21, con tres años de alcaldía",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "del PSPV-PSOE en 2019: el 48,3 %.",
+      "cifra": "48,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"hist\"][\"2019\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 20 de las 25 secciones",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 20 de las 25 secciones censales;",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 5. Toca una sección para",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado en Dénia, con el 34,3 %, por delante del PSPV-PSOE",
+      "cifra": "34,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "por delante del PSPV-PSOE (30,8 %), Vox (15,6 %) y Frente",
+      "cifra": "30,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "PSPV-PSOE (30,8 %), Vox (15,6 %) y Frente Amplio (13,8",
+      "cifra": "15,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(15,6 %) y Frente Amplio (13,8 %). El PP ganó en 14",
+      "cifra": "13,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (13,8 %). El PP ganó en 14 de las 25 secciones;",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 14 de las 25 secciones; el PSPV-PSOE,",
+      "cifra": "25",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones; el PSPV-PSOE, en 11. Generales y municipales",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Dénia en 12; el PP, en 4, y Podemos",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Dénia en 12; el PP, en 4, y Podemos y sus aliados,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 58,4 % del censo, 11,6 puntos",
+      "cifra": "58,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 58,4 % del censo, 11,6 puntos menos que en",
+      "cifra": "11,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 58,7 % del censo; en el de",
+      "cifra": "58,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 60,3 %. Son datos de barrios,",
+      "cifra": "60,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Dénia tenía 27.469 habitantes en 1996 y",
+      "cifra": "27.469",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "27.469 habitantes en 1996 y 48.261 en el padrón oficial",
+      "cifra": "48.261",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 75,7 % más. Es la 159.ª ciudad",
+      "cifra": "75,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.360 euros, está por debajo",
+      "cifra": "20.360",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 36,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 36,5 % de sus vecinos nació",
+      "cifra": "36,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 31,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 31,5 % de los mayores de",
+      "cifra": "31,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 48.261 habitantes en el padrón",
+      "cifra": "48.261",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Dénia elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Dénia, de 27.469 a 48.261 habitantesPoblación",
+      "cifra": "27.469",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Dénia, de 27.469 a 48.261 habitantesPoblación",
+      "cifra": "48.261",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/denia-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "concejales, 12 de los 21, con tres años de alcaldía para",
+      "fuente": "https://alicanteplaza.es/el-pspv-de-grimalt-tendra-la-alcaldia-de-denia-tres-anos-y-compromis-el-ultimo-de-legislatura"
+    },
+    {
+      "texto": "(Compromís) fue elegido alcalde con 12 votos.",
+      "fuente": "https://alicanteplaza.es/alicanteplaza/marina-alta/rafa-carrio-compromis-tiende-la-mano-a-la-oposicion-en-su-investidura-como-nuevo-alcalde-de-denia"
+    },
+    {
+      "texto": "Diez alcaldes y cinco partidos",
+      "fuente": "https://es.wikipedia.org/wiki/Denia"
+    },
+    {
+      "texto": "Diez alcaldes y cinco partidos",
+      "fuente": "https://es.wikipedia.org/wiki/Denia"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "31,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

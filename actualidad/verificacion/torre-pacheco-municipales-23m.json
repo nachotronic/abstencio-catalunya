@@ -1,0 +1,321 @@
+{
+  "pieza": "torre-pacheco-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 13 de las 21 secciones",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 13 de las 21 secciones de Torre-Pacheco",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 34,7 % y 8 de 21 concejales;",
+      "cifra": "34,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 34,7 % y 8 de 21 concejales; el",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 34,7 % y 8 de 21 concejales; el PITP,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PITP, 6, y Vox, 4. En el 29N,",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables']['m23_PITP_esc']"
+    },
+    {
+      "texto": "concejales; el PITP, 6, y Vox, 4. En el 29N, el PP fue",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "también el más votado, con el 39,7 %.",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de Pedro Ángel Roca: 4.814 votos, el 34,7 % de",
+      "cifra": "4.814",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Ángel Roca: 4.814 votos, el 34,7 % de los válidos, y",
+      "cifra": "34,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "34,7 % de los válidos, y 8 de los 21 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PITP (30,1 %, 6), Vox (18,8 %,",
+      "cifra": "30,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_PITP_pct\"])"
+    },
+    {
+      "texto": "el pleno el PITP (30,1 %, 6), Vox (18,8 %, 4) y",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_PITP_esc\"])"
+    },
+    {
+      "texto": "el PITP (30,1 %, 6), Vox (18,8 %, 4) y el PSOE (15,6",
+      "cifra": "18,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(30,1 %, 6), Vox (18,8 %, 4) y el PSOE (15,6 %,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Vox (18,8 %, 4) y el PSOE (15,6 %, 3). La mayoría absoluta",
+      "cifra": "15,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "%, 4) y el PSOE (15,6 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "alcalde desde 2023. El PP sacó 8 de los 21 concejales",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "2023. El PP sacó 8 de los 21 concejales y le quitó",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2011: el 57,5 %.",
+      "cifra": "57,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 13 de las 21 secciones",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 13 de las 21 secciones censales;",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PITP, en 8. Toca una sección para",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PITP\"])"
+    },
+    {
+      "texto": "en Torre-Pacheco, con el 39,7 %, por delante de Vox",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "39,7 %, por delante de Vox (29,3 %), el PSOE (24,1 %)",
+      "cifra": "29,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (29,3 %), el PSOE (24,1 %) y Frente Amplio (2,5",
+      "cifra": "24,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(24,1 %) y Frente Amplio (2,5 %). El PP ganó en 20",
+      "cifra": "2,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (2,5 %). El PP ganó en 20 de las 24 secciones;",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 20 de las 24 secciones; el PSOE,",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "24 secciones; el PSOE, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Torre-Pacheco en 10; el PSOE, en 3 (1982,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Torre-Pacheco en 10; el PSOE, en 3 (1982, 1986 y 1989);",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "1986 y 1989); la UCD, en 2 (1977 y 1979), y Vox,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "(1977 y 1979), y Vox, en 2 (abr. 2019 y nov. 2019).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 64,3 % del censo, 5,4 puntos",
+      "cifra": "64,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 64,3 % del censo, 5,4 puntos menos que en",
+      "cifra": "5,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 62,7 % del censo; en el de",
+      "cifra": "62,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 61,2 %. Son datos de barrios,",
+      "cifra": "61,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Torre-Pacheco tenía 20.345 habitantes en 1996 y",
+      "cifra": "20.345",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "20.345 habitantes en 1996 y 42.521 en el padrón oficial",
+      "cifra": "42.521",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 109,0 % más. Es la 176.ª ciudad",
+      "cifra": "109,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 17.825 euros, está por debajo",
+      "cifra": "17.825",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 34,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 34,1 % de sus vecinos nació",
+      "cifra": "34,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 21,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 21,6 % de los mayores de",
+      "cifra": "21,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 42.521 habitantes en el padrón",
+      "cifra": "42.521",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Torre-Pacheco elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Torre-Pacheco, de 20.345 a 42.521 habitantesPoblación",
+      "cifra": "20.345",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Torre-Pacheco, de 20.345 a 42.521 habitantesPoblación",
+      "cifra": "42.521",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torre-pacheco-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "alcalde de 1979 a 1999 con cuatro siglas: UCD, independiente,",
+      "fuente": "https://es.wikipedia.org/wiki/Torre-Pacheco"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "21,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

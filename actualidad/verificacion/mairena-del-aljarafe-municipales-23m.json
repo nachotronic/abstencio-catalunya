@@ -1,0 +1,321 @@
+{
+  "pieza": "mairena-del-aljarafe-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 17 de las 30 secciones",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 17 de las 30 secciones de Mairena",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 24",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "Conde sacó en mayo de 2023 el 35,6 % y 8 de 21 concejales;",
+      "cifra": "35,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 35,6 % y 8 de 21 concejales; el",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 35,6 % y 8 de 21 concejales; el PP, 7.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PP, 7. En el 29N, el PP fue",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 34,8 %.",
+      "cifra": "34,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PSOE de Antonio Conde: 7.600 votos, el 35,6 % de",
+      "cifra": "7.600",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Antonio Conde: 7.600 votos, el 35,6 % de los válidos, y",
+      "cifra": "35,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "35,6 % de los válidos, y 8 de los 21 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (33,7 %, 7), Con Andalucía",
+      "cifra": "33,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (33,7 %, 7), Con Andalucía (13,4",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "(33,7 %, 7), Con Andalucía (13,4 %, 3), Vox (10,0 %,",
+      "cifra": "13,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "7), Con Andalucía (13,4 %, 3), Vox (10,0 %, 2) y",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "Andalucía (13,4 %, 3), Vox (10,0 %, 2) y Mairena Decide",
+      "cifra": "10,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,4 %, 3), Vox (10,0 %, 2) y Mairena Decide (5,6",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(10,0 %, 2) y Mairena Decide (5,6 %, 1). La mayoría absoluta",
+      "cifra": "5,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_MRDC_pct\"])"
+    },
+    {
+      "texto": "y Mairena Decide (5,6 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_MRDC_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "en el cargo: el PSOE sacó 8 de los 21 concejales,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "cargo: el PSOE sacó 8 de los 21 concejales, uno más",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1999: el 48,5 %.",
+      "cifra": "48,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"hist\"][\"1999\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 17 de las 30 secciones",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 17 de las 30 secciones censales;",
+      "cifra": "30",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 12, y en 1 hubo empate.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "censales; el PP, en 12, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "votado en Mairena, con el 34,8 %, por delante del PSOE",
+      "cifra": "34,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (24,9 %), Adelante Andalucía",
+      "cifra": "24,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(24,9 %), Adelante Andalucía (17,2 %) y Vox (15,3 %). El",
+      "cifra": "17,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (17,2 %) y Vox (15,3 %). El PP ganó en 24",
+      "cifra": "15,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (15,3 %). El PP ganó en 24 de las 32 secciones;",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 24 de las 32 secciones; el PSOE,",
+      "cifra": "32",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "32 secciones; el PSOE, en 8. Generales y municipales",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Mairena en 12; el PP, en 4, y el PCE,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Mairena en 12; el PP, en 4, y el PCE, en 1 (1979).",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "el PP, en 4, y el PCE, en 1 (1979).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 58,9 % del censo, 15,5 puntos",
+      "cifra": "58,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 58,9 % del censo, 15,5 puntos menos que en",
+      "cifra": "15,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 51,6 % del censo; en el de",
+      "cifra": "51,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 61,9 %. Son datos de barrios,",
+      "cifra": "61,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Mairena tenía 30.659 habitantes en 1996 y",
+      "cifra": "30.659",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "30.659 habitantes en 1996 y 48.051 en el padrón oficial",
+      "cifra": "48.051",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 56,7 % más. Es la 160.ª ciudad",
+      "cifra": "56,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.980 euros, está por encima",
+      "cifra": "24.980",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 7,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 7,8 % de sus vecinos nació",
+      "cifra": "7,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 45,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 45,5 % de los mayores de",
+      "cifra": "45,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 48.051 habitantes en el padrón",
+      "cifra": "48.051",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Mairena elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Mairena del Aljarafe, de 30.659 a 48.051 habitantesPoblación",
+      "cifra": "30.659",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "del Aljarafe, de 30.659 a 48.051 habitantesPoblación",
+      "cifra": "48.051",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "45,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
