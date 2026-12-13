@@ -1,0 +1,306 @@
+{
+  "pieza": "sant-joan-despi-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSC ganó en las 23 secciones de Sant Joan",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSC sacó en mayo de 2023 el 49,3 % y 13 de 21 concejales;",
+      "cifra": "49,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 49,3 % y 13 de 21 concejales; Sant",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 49,3 % y 13 de 21 concejales; Sant Joan",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sant Joan Despí en Comú, 3, y ERC, 2. En el 29N,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Despí en Comú, 3, y ERC, 2. En el 29N, el PSC fue",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 32,8 %.",
+      "cifra": "32,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Joan Despí fue la del PSC: 7.392 votos, el 49,3 % de",
+      "cifra": "7.392",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "del PSC: 7.392 votos, el 49,3 % de los válidos, y",
+      "cifra": "49,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "49,3 % de los válidos, y 13 de los 21 concejales.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 13 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sant Joan Despí en Comú (12,5 %, 3), ERC (10,8 %,",
+      "cifra": "12,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_SJDECP - C_pct\"])"
+    },
+    {
+      "texto": "Joan Despí en Comú (12,5 %, 3), ERC (10,8 %, 2), el",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_SJDECP - C_esc\"])"
+    },
+    {
+      "texto": "en Comú (12,5 %, 3), ERC (10,8 %, 2), el PP (6,4 %,",
+      "cifra": "10,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "(12,5 %, 3), ERC (10,8 %, 2), el PP (6,4 %, 1),",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "3), ERC (10,8 %, 2), el PP (6,4 %, 1), Vox (6,1 %, 1)",
+      "cifra": "6,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(10,8 %, 2), el PP (6,4 %, 1), Vox (6,1 %, 1) y Junts",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "2), el PP (6,4 %, 1), Vox (6,1 %, 1) y Junts (5,8 %,",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "PP (6,4 %, 1), Vox (6,1 %, 1) y Junts (5,8 %, 1).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "1), Vox (6,1 %, 1) y Junts (5,8 %, 1). La mayoría absoluta",
+      "cifra": "5,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(6,1 %, 1) y Junts (5,8 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "sacó la mayoría absoluta: 13 de los 21 concejales.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 13 de los 21 concejales.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 1991: el 61,2 %.",
+      "cifra": "61,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 23 secciones censales.",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Sant Joan Despí, con el 32,8 %, por delante del PP",
+      "cifra": "32,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "32,8 %, por delante del PP (19,2 %), ERC (17,8 %) y Vox",
+      "cifra": "19,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (19,2 %), ERC (17,8 %) y Vox (10,2 %). El",
+      "cifra": "17,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "(19,2 %), ERC (17,8 %) y Vox (10,2 %). El PSC ganó en 22",
+      "cifra": "10,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,2 %). El PSC ganó en 22 de las 24 secciones;",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 22 de las 24 secciones; el PP, en",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 24 secciones; el PP, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Sant Joan Despí en 13; En Comú Podem, en 4.",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 13; En Comú Podem, en 4.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 57,6 % del censo, 14,8 puntos",
+      "cifra": "57,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 57,6 % del censo, 14,8 puntos menos que en",
+      "cifra": "14,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 53,5 % del censo; en el de",
+      "cifra": "53,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 57,7 %. Son datos de barrios,",
+      "cifra": "57,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Sant Joan Despí tenía 26.805 habitantes en 1996 y",
+      "cifra": "26.805",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "26.805 habitantes en 1996 y 36.334 en el padrón oficial",
+      "cifra": "36.334",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 35,5 % más. Es la 220.ª ciudad",
+      "cifra": "35,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 28.923 euros, está por encima",
+      "cifra": "28.923",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 18,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 18,1 % de sus vecinos nació",
+      "cifra": "18,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 42,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 42,5 % de los mayores de",
+      "cifra": "42,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 36.334 habitantes en el padrón",
+      "cifra": "36.334",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Sant Joan Despí elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sant Joan Despí, de 26.805 a 36.334 habitantesPoblación",
+      "cifra": "26.805",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Sant Joan Despí, de 26.805 a 36.334 habitantesPoblación",
+      "cifra": "36.334",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "42,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

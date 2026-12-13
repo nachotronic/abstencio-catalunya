@@ -1,0 +1,321 @@
+{
+  "pieza": "miranda-de-ebro-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 18 de las 29 secciones",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 18 de las 29 secciones de Miranda",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 37,0 % y 9 de 21 concejales;",
+      "cifra": "37,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 37,0 % y 9 de 21 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 37,0 % y 9 de 21 concejales; el PP, 7,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PP, 7, e IU-Podemos, 4. En",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PP, 7, e IU-Podemos, 4. En el 29N, el PSOE",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "también el más votado, con el 45,2 %.",
+      "cifra": "45,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PSOE de Aitana Hernando: 5.067 votos, el 37,0 % de",
+      "cifra": "5.067",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Hernando: 5.067 votos, el 37,0 % de los válidos, y",
+      "cifra": "37,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "37,0 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (31,2 %, 7), IU-Podemos (16,4",
+      "cifra": "31,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (31,2 %, 7), IU-Podemos (16,4 %,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "(31,2 %, 7), IU-Podemos (16,4 %, 4) y Vox (6,9 %,",
+      "cifra": "16,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_IU-PODEMOS_pct\"])"
+    },
+    {
+      "texto": "%, 7), IU-Podemos (16,4 %, 4) y Vox (6,9 %, 1). La",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_IU-PODEMOS_esc\"])"
+    },
+    {
+      "texto": "IU-Podemos (16,4 %, 4) y Vox (6,9 %, 1). La mayoría absoluta",
+      "cifra": "6,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(16,4 %, 4) y Vox (6,9 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "desde 2015, fue reelegida con 13 votos: los 9 del PSOE",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables']['m23_PSOE_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables']['m23_IU-PODEMOS_esc']"
+    },
+    {
+      "texto": "reelegida con 13 votos: los 9 del PSOE y los 4 de",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables']['m23_PSOE_esc']"
+    },
+    {
+      "texto": "votos: los 9 del PSOE y los 4 de IU-Podemos, que entró",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables']['m23_IU-PODEMOS_esc']"
+    },
+    {
+      "texto": "El PP votó a su candidato, 7, y Vox, al suyo, 1.",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "candidato, 7, y Vox, al suyo, 1.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1991: el 51,5 %.",
+      "cifra": "51,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 18 de las 29 secciones",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 18 de las 29 secciones censales;",
+      "cifra": "29",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 10, y IU-Podemos, en 1.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "PP, en 10, y IU-Podemos, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"IU\"])"
+    },
+    {
+      "texto": "votado en Miranda, con el 45,2 %, por delante del PP",
+      "cifra": "45,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "45,2 %, por delante del PP (30,3 %), Vox (14,6 %) y Frente",
+      "cifra": "30,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (30,3 %), Vox (14,6 %) y Frente Amplio (4,6",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(14,6 %) y Frente Amplio (4,6 %). El PSOE ganó en",
+      "cifra": "4,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(4,6 %). El PSOE ganó en 26 de las 27 secciones;",
+      "cifra": "26",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 26 de las 27 secciones; el PP, en",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 27 secciones; el PP, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Miranda en 14; el PP, en 3 (2000,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Miranda en 14; el PP, en 3 (2000, 2011 y 2016).",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 51,3 % del censo, 15,9 puntos",
+      "cifra": "51,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 51,3 % del censo, 15,9 puntos menos que en",
+      "cifra": "15,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 44,0 % del censo; en el de",
+      "cifra": "44,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 53,1 %. Son datos de barrios,",
+      "cifra": "53,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Miranda tenía 35.502 habitantes en 1996 y",
+      "cifra": "35.502",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "35.502 habitantes en 1996 y 36.953 en el padrón oficial",
+      "cifra": "36.953",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 4,1 % más. Es la 216.ª ciudad",
+      "cifra": "4,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.672 euros, está por debajo",
+      "cifra": "22.672",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 17,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,6 % de sus vecinos nació",
+      "cifra": "17,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 30,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 30,7 % de los mayores de",
+      "cifra": "30,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 36.953 habitantes en el padrón",
+      "cifra": "36.953",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Miranda elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Miranda de Ebro, de 35.502 a 36.953 habitantesPoblación",
+      "cifra": "35.502",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Miranda de Ebro, de 35.502 a 36.953 habitantesPoblación",
+      "cifra": "36.953",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miranda-de-ebro-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "30,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
