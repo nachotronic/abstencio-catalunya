@@ -6546,12 +6546,12 @@ ciudad_generica(
                  f'y {lk(CAM_25, "Oliver Klein (NMC) fue elegido alcalde")} con 11 votos: los de NMC, el PSC y el PP.'),
     h2_alcaldes='Una alcaldía que cambia de manos',
     alcaldes_txt=[
-        f'Cambrils ha tenido alcaldes independientes, de CiU, del PSC y de ERC. Desde 2023 gobernó un pacto del PSC, ERC, Junts y los comunes, y en junio de 2025 '
-        f'la alcaldía pasó a Oliver Klein, de Nou Moviment Ciutadà ({lk(CAM_WIKI, "Wikipedia, Cambrils")}). No hemos encontrado una lista de alcaldes completa con fuente.'],
+        f'Cambrils ha tenido alcaldes independientes, de CiU, del PSC y de ERC. Desde 2023 gobernó un pacto del PSC, ERC, Junts y los comunes, y en marzo de 2025 '
+        f'la alcaldía pasó a Oliver Klein, de Nou Moviment Ciutadà ({lk(CAM_25, "Diari de Tarragona")}). No hemos encontrado una lista de alcaldes completa con fuente.'],
     alcaldes=[],
     fuente_alcaldes='',
-    fuentes=[(CAM_WIKI, 'Wikipedia, Cambrils'), (CAM_25, 'Diari de Tarragona, Oliver Klein, nuevo alcalde de Cambrils (junio de 2025)')],
-    faq_alcalde='Oliver Klein (Nou Moviment Ciutadà), alcalde desde junio de 2025, con los votos de NMC, el PSC y el PP.',
+    fuentes=[(CAM_WIKI, 'Wikipedia, Cambrils'), (CAM_25, 'Diari de Tarragona, Oliver Klein, nuevo alcalde de Cambrils (5 de marzo de 2025)')],
+    faq_alcalde='Oliver Klein (Nou Moviment Ciutadà), alcalde desde marzo de 2025, con los votos de NMC, el PSC y el PP.',
     titulo=lambda x: f'Nou Moviment Ciutadà ganó en {_sec(x, "NMC")} de las {x["C"]["secciones"]} secciones de Cambrils y gobierna desde 2025',
     entradilla=lambda x: (f'Nou Moviment Ciutadà sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 6 de 21 concejales; ERC, 4, y el PSC y Junts, 3 cada '
                           f'uno. En el 29N, el PSC fue el más votado, con el {x["p1"](x["C"]["g26_g1_pct"])} %.'),
