@@ -6425,6 +6425,39 @@ PIEZAS += [dict(
     foto=dict(src='img/actualidad/fotos/gambia-barrow-darboe-mapa-circunscripciones.jpg', ancho=1280, alto=720, grafico=True,
               pie='El candidato más votado en cada zona de Gambia en las presidenciales de 2026.', fuente='la Comisión Electoral Independiente de Gambia y contornos de OCHA'))]
 ANTETITULOS['gambia-barrow-darboe-mapa-circunscripciones'] = 'Gambia, circunscripción a circunscripción'
+# Camerún: legislativas y municipales del 7-2-2027 y el mapa de la presidencial de 2025 (Nacho, 14-12-2026 9:49: «Camerún perdón»; ilustración PR #936)
+PIEZAS += [dict(
+    slug='camerun-legislativas-biya-tchiroma-mapa', fecha='2026-12-14',
+    titulo='El partido de Tchiroma, que ganó a Biya en 4 de las 10 regiones de Camerún, boicotea las legislativas del 7 de febrero', serie='internacional',
+    descripcion='Camerún elige el 7 de febrero a los 180 diputados y a los concejales de sus 360 municipios. Issa Tchiroma, segundo en la presidencial de 2025 con el 35,19 %, pide desde su exilio que la oposición no se presente. Biya sacó el 90,86 % en el Sur y el 20,99 % en el Litoral.',
+    compara='La presidencial de Camerún del 12 de octubre de 2025 en sus diez regiones, con los porcentajes proclamados por el Consejo Constitucional, y la Asamblea Nacional elegida en 2020, ante las legislativas y municipales del 7 de febrero de 2027.',
+    limites='El Consejo Constitucional solo publicó los porcentajes de los dos primeros candidatos en cada región: no hay votos por región ni resultados por departamento, así que el mapa no puede bajar al nivel de las circunscripciones de las legislativas. Los porcentajes regionales se toman de la proclamación tal como la recogen The Mentor y Gazelle Media, que coinciden. Son resultados oficiales que la oposición no reconoce.',
+    calculo='Porcentajes de Biya y Tchiroma sobre votos válidos en cada región, tal como los proclamó el Consejo Constitucional; «resto de candidatos» es 100 menos la suma de los dos. Escaños de 2020 tras la repetición del 22 de marzo de 2020.',
+    fuentes=[('http://www.cameroon-tribune.cm/article.html/83383/fr.html/67-parties-for-parliament-76-for-councils-elecam-sets-stage-for-february', 'Cameroon Tribune, listas aceptadas por ELECAM para el 7 de febrero de 2027 (8-12-2026)'),
+             ('https://thementornews.com/bits-and-pieces-on-the-october-12-2025-presidential-election-in-cameroon-tuesday-october-28-2025-part-2/', 'The Mentor, resultados regionales proclamados por el Consejo Constitucional (28-10-2025)'),
+             ('https://gazellemedias.cm/presidentielle-2025-au-cameroun-la-carte-electorale-redessinee-par-les-urnes/', 'Gazelle Media, «Présidentielle 2025 au Cameroun : la carte électorale redessinée par les urnes» (27-10-2025)'),
+             ('https://en.wikipedia.org/wiki/2025_Cameroonian_presidential_election', 'Wikipedia, 2025 Cameroonian presidential election'),
+             ('https://data.humdata.org/dataset/cod-ab-cmr', 'OCHA, límites administrativos de Camerún (regiones), en Humanitarian Data Exchange'),
+             ('https://www.africaradio.com/actualite-117369-cameroun-l-opposant-issa-tchiroma-appelle-au-boycott-des-elections-de-fevrier-2027', 'Africa Radio, con AFP, Tchiroma pide el boicot de las elecciones de febrero de 2027 (13-11-2026)'),
+             ('https://www.koaci.com/article/2026/11/13/cameroun/politique/cameroun-depuis-banjul-issa-tchiroma-bakary-appelle-lopposition-a-boycotter-les-legislatives-et-municipales-du-7-fevrier-2027_202592.html', 'Koaci, comunicado de Tchiroma desde Banjul (13-11-2026)'),
+             ('https://www.africanews.com/2026/01/16/cameroon-opposition-leader-denies-talks-with-government/', 'Africanews, el FSNC anuncia el boicot (16-1-2026)'),
+             ('https://africa24tv.com/cameroun-le-mandat-des-deputes-proroge-au-20-decembre-2026/', 'Africa24, prórroga del mandato de los diputados'),
+             ('https://cameroun24.net/article/71228-Presidentielle_2025__Resultats_contestes_et_method.html', 'Cameroun24, «Présidentielle 2025: résultats contestés et méthode inédite»'),
+             ('https://en.wikipedia.org/wiki/Issa_Tchiroma_Bakary', 'Wikipedia, Issa Tchiroma Bakary'),
+             ('https://www.rfi.fr/fr/afrique/20250805-pr%C3%A9sidentielle-au-cameroun-maurice-kamto-ne-pourra-pas-%C3%AAtre-candidat', 'RFI, Maurice Kamto no podrá ser candidato (5-8-2025)'),
+             ('https://www.camer.be/index.php/analyse/point-de-vue/cameroun-contentieux-electoral-la-course-contre-la-montre-des-candidats-recales', 'Camer.be, listas del MRC aceptadas y rechazadas (9-12-2026)'),
+             ('https://237actu.com/elections-2027-cabral-tend-la-main-aux-militants-du-fsnc-malgre-lappel-au-boycott-de-tchiroma/', '237actu, Cabral Libii y los militantes del FSNC'),
+             ('https://www.cameroon-tribune.cm/article.html/31792/fr.html/details_2', 'Cameroon Tribune, composición definitiva de la Asamblea Nacional (14-4-2020)'),
+             ('https://en.wikipedia.org/wiki/2020_Cameroonian_parliamentary_election', 'Wikipedia, 2020 Cameroonian parliamentary election'),
+             ('https://conseilconstitutionnel.cm/wp-content/uploads/2026/12/Code_Electoral-1.pdf', 'Código Electoral de Camerún (ley 2012/001), en la web del Consejo Constitucional'),
+             ('https://www.focusmediaafrique.com/legislatives-et-municipales-2027-elecam-fait-le-menage-293-listes-jetees-34-902-candidats-en-lice/', 'Focus Média Afrique, listas rechazadas y plazos de recurso'),
+             ('https://www.237online.com/report-legislatives-municipales-2027/', '237online, «Législatives 2027 : un nouveau report du scrutin à l’étude ?»'),
+             ('https://fr.allafrica.com/stories/202604150166.html', 'AllAfrica, Biya promulga la reforma que crea la vicepresidencia (15-4-2026)'),
+             ('https://camer.be/analyse/point-de-vue/franck-biya-le-dauphin-que-le-cameroun-na-jamais-elu', 'Camer.be, «Franck Biya, le dauphin que le Cameroun n’a jamais élu» (5-11-2026)')],
+    enlaces=[], lugar='Camerún',
+    foto=dict(src='img/actualidad/fotos/camerun-legislativas-biya-tchiroma-mapa.jpg', ancho=1280, alto=720, ia=True,
+              pie='Paul Biya e Issa Tchiroma, a ambos lados de una urna, sobre trozos de papel con los colores de Camerún: un collage.'))]
+ANTETITULOS['camerun-legislativas-biya-tchiroma-mapa'] = 'Camerún, región a región'
 # La sucesión del PSOE y el calendario del 23-M (Nacho, 9-12-2026 23:49: «Tenemos que hacer algún tema chulo sobre la sucesión del PSOE
 # y cómo afecta a la fecha y plazos de elecciones mayo»; 10-12 8:30, enfoque A: los días que quedan hasta la convocatoria)
 PIEZAS += [dict(
@@ -6647,7 +6680,7 @@ PORTADA_EXTERNAS = [
 
 # Nacho, 4-11-2026 21.58: «No podemos perder el 3d y todas las cosas chulas que hemos hecho de usa. Mantengámoslas en internacional»
 # Las de EE. UU. van delante en el carrusel Internacional de la portada y en /internacional/, con un bloque propio.
-INTER_DESTACADAS = ['gambia-barrow-darboe-mapa-circunscripciones', 'sajonia-anhalt-afd-mapa-municipios', 'cabo-verde-presidenciales-neves-rosa-mapa', 'paraguay-pena-destituido-mapa-departamentos', 'nueva-zelanda-resultados-mapa', 'eeuu-elecciones-medio-mandato-mapa', 'eeuu-resultados-medio-mandato-2026']
+INTER_DESTACADAS = ['camerun-legislativas-biya-tchiroma-mapa', 'gambia-barrow-darboe-mapa-circunscripciones', 'sajonia-anhalt-afd-mapa-municipios', 'cabo-verde-presidenciales-neves-rosa-mapa', 'paraguay-pena-destituido-mapa-departamentos', 'nueva-zelanda-resultados-mapa', 'eeuu-elecciones-medio-mandato-mapa', 'eeuu-resultados-medio-mandato-2026']
 INTER_FUERA_CARRUSEL = {'nueva-zelanda-elecciones-mapa-circunscripciones', 'eeuu-noche-electoral-guia-horarios'}   # coordinador, 7-11-2026: con los resultados publicados, la previa sale del carrusel Internacional de la portada (sigue en /internacional/)
 INTER_EN_ACTUALIDAD = {'eeuu-resultados-medio-mandato-2026'}   # editor, 4-11-2026 8.20: la de la Cámara sale, para no repetir cifras distintas seguidas   # Nacho, 4-11-2026 6.18: la guía fuera del carrusel de Actualidad   # internacionales que sí van en el carrusel de Actualidad mientras estén fijas (Nacho, 3-11-2026)
 
