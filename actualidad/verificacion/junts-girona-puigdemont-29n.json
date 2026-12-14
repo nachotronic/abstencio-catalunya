@@ -15,9 +15,14 @@
    "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
   },
   {
-   "texto": "Junts va guanyar en 48 de les 62 seccions de la ciutat;",
+   "texto": "Parlament, Junts va guanyar en 47 de les 62 seccions de",
+   "cifra": "47",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] if all(r['JUNTS']>r[x] for x in PK if x!='JUNTS')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Junts va guanyar en 47 de les 62 seccions de la ciutat,",
    "cifra": "62",
-   "calculo": "(lambda S,PK,IND,NO:len([r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
   },
   {
    "texto": "les generals del 29N, en 20. Però la distància ja",
@@ -668,12 +673,6 @@
    "texto": "segona, i Junts va tornar al 19,2%.",
    "cifra": "19,2",
    "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
-  },
-  {
-   "texto": "Parlament, Junts va guanyar en 48 de les 62 seccions de",
-   "cifra": "48",
-   "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-   "_donde": "entradilla"
   }
  ],
  "externas": [
