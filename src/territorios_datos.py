@@ -177,7 +177,8 @@ def nombre_ganador(r, y, prov=None):
 
 
 def serie(df):
-    return {y: resultado(df, y) for y in GENERALES}
+    """Todas las generales desde 1977; el 29N de 2026 (Y29N) se añade al final de este módulo."""
+    return {y: resultado(df, y) for y in GENERALES + ([Y29N] if 'Y29N' in globals() else [])}
 
 
 def por_renta(sec, partes=5, minimo=8):
@@ -197,3 +198,62 @@ def por_renta(sec, partes=5, minimo=8):
 
 
 ESPANA = resultado(MUN, ULTIMA)
+
+# ------------------------------------------------------------------ 29N de 2026
+# Elecciones del 29 de noviembre de 2026, municipio a municipio: el escrutinio provisional de Interior guardado al terminar
+# (actualidad/src/resumenes/datos/worker_29n_final.json), sin voto exterior (CERA), como las demás. Mismas familias
+# (generales-2026/src/partidos.py). Podemos se presentó aparte del Frente Amplio: la familia «Sumar / Podemos / IU»
+# suma las dos listas y el más votado se calcula lista a lista (vSUMAR_B = Podemos), como en 2015 y noviembre de 2019.
+# No hay aún resultados por sección en las descargas: lo que va por sección (renta, barrios) sigue siendo de 2023 (ULTIMA).
+Y29N = '2026_11'
+GENERALES29 = GENERALES + [Y29N]
+FECHA[Y29N] = '29 de noviembre de 2026'
+LISTA_SUMAR[Y29N] = ('Frente Amplio', {_CAT: 'Comuns-Front Amplí', _VAL: 'Compromís', ('35', '38'): 'NC-BC, Podemos, IU, Sumar', ('07',): 'Aramés-EU-MS'})
+SEGUNDA_SUMAR[Y29N] = ('Podemos', {})
+
+
+def _carga_29n():
+    import json
+    sys.path.insert(0, str(ROOT / 'actualidad' / 'src' / 'resumenes'))
+    from resultados_29n import familia   # la de las piezas del 29N: Compromís con el Frente Amplio, Adelante Andalucía aparte...
+    w = json.load(open(ROOT / 'actualidad' / 'src' / 'resumenes' / 'datos' / 'worker_29n_final.json', encoding='utf-8'))
+    fam = [{'FA': 'SUMAR', 'PODEMOS': 'SUMAR'}.get(familia(x), familia(x)) for x in w['siglas']]
+    fam = [f if f in FAM else 'OTROS' for f in fam]
+    podemos = [x.upper() == 'PODEMOS' for x in w['siglas']]
+    filas = []
+    for c, a in w['mun'].items():
+        if not a[1]:   # sin mesas escrutadas
+            continue
+        r = {'mun_code': c, 'censo': a[0], 'votantes': a[2], 'blancos': a[3]}
+        for f, pod, n in zip(fam, podemos, a[5:]):
+            if n:
+                r['v' + f] = r.get('v' + f, 0) + n
+                if pod:
+                    r['vSUMAR_B'] = r.get('vSUMAR_B', 0) + n
+        filas.append(r)
+    d = pd.DataFrame(filas).set_index('mun_code').fillna(0)
+    vs = [k for k in d.columns if k.startswith('v') and k not in ('vSUMAR_B', 'votantes')]
+    val = d[vs].sum(axis=1) + d.blancos
+    out = pd.DataFrame(index=d.index)
+    for k in vs:
+        out[f'{Y29N}_{k}'] = d[k]
+        out[f'{Y29N}_{k[1:]}'] = (d[k] / val).where(val > 0)
+    out[f'{Y29N}_vSUMAR_B'] = d.get('vSUMAR_B', 0)
+    out[f'{Y29N}_censo'], out[f'{Y29N}_votantes'] = d.censo, d.votantes
+    out[f'{Y29N}_part'] = (d.votantes / d.censo).where(d.censo > 0)
+    return out
+
+
+_m29 = _carga_29n()
+MUN = MUN.drop(columns=[c for c in MUN.columns if c.startswith(Y29N)], errors='ignore').merge(_m29, left_on='mun_code', right_index=True, how='left')
+
+
+def _gana(row_df):
+    r = resultado(row_df, Y29N)
+    e = empate(r)
+    return 'EMPATE' if e else ganador(r)
+
+
+MUN[f'{Y29N}_gana'] = [(_gana(MUN.iloc[[i]]) if pd.notna(MUN[f'{Y29N}_censo'].iat[i]) else None) for i in range(len(MUN))]
+ESPANA29 = resultado(MUN, Y29N)
+
