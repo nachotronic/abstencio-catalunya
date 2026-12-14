@@ -1,0 +1,444 @@
+{
+ "pieza": "polaritzacio-girona",
+ "_datos_disponibles": {
+  "D": "dict"
+ },
+ "cifras": [
+  {
+   "texto": "Girona és la sisena de 41 ciutats catalanes on",
+   "cifra": "41",
+   "calculo": "len(D['ciu'])"
+  },
+  {
+   "texto": "ERC i Alhora van sumar el 58,2% dels vots a candidatures.",
+   "cifra": "58,2",
+   "calculo": "max(r[2] for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "la Pólvora en van sumar l'1,2%, i el PSC hi va treure",
+   "cifra": "1,2",
+   "calculo": "min(r[2] for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "i el PSC hi va treure el 64,0%. Són els dos extrems",
+   "cifra": "64,0",
+   "calculo": "[r for r in D['mapa']['s'] if r[1]=='01-005'][0][5][0][1]"
+  },
+  {
+   "texto": "Són els dos extrems de les 57 seccions urbanes de",
+   "cifra": "57",
+   "calculo": "len(D['mapa']['s'])"
+  },
+  {
+   "texto": "tres partits van sumar el 41,0%. La CUP i Aliança Catalana",
+   "cifra": "41,0",
+   "calculo": "100*sum(sum(r[5][i][0] for i in (1, 2, 3)) for r in D['mapa']['s'])/sum(r[10] for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "Segons l'índex de Duncan, el 22% dels votants d'un dels",
+   "cifra": "22",
+   "calculo": "[r for r in D['ciu'] if r[0]=='Girona'][0][3]*100"
+  },
+  {
+   "texto": "el 6è valor més alt dels 41 municipis, darrere de",
+   "cifra": "41",
+   "calculo": "len(D['ciu'])"
+  },
+  {
+   "texto": "municipis, darrere de Sabadell (30%), Mataró (28%), Badalona",
+   "cifra": "30",
+   "calculo": "[r[3] for r in D['ciu'] if r[0]=='Sabadell'][0]*100"
+  },
+  {
+   "texto": "de Sabadell (30%), Mataró (28%), Badalona (27%), Terrassa",
+   "cifra": "28",
+   "calculo": "[r[3] for r in D['ciu'] if r[0]=='Mataró'][0]*100"
+  },
+  {
+   "texto": "(30%), Mataró (28%), Badalona (27%), Terrassa (23%) i",
+   "cifra": "27",
+   "calculo": "[r[3] for r in D['ciu'] if r[0]=='Badalona'][0]*100"
+  },
+  {
+   "texto": "Badalona (27%), Terrassa (23%) i Tarragona (22%),",
+   "cifra": "23",
+   "calculo": "[r[3] for r in D['ciu'] if r[0]=='Terrassa'][0]*100"
+  },
+  {
+   "texto": "Terrassa (23%) i Tarragona (22%), i per sobre de Barcelona",
+   "cifra": "22",
+   "calculo": "[r[3] for r in D['ciu'] if r[0]=='Tarragona'][0]*100"
+  },
+  {
+   "texto": "i per sobre de Barcelona (14%). La diferència entre",
+   "cifra": "14",
+   "calculo": "[r[3] for r in D['ciu'] if r[0]=='Barcelona'][0]*100"
+  },
+  {
+   "texto": "independentista s'allunya de la mitjana 12,4 punts de mitjana.",
+   "cifra": "12,4",
+   "calculo": "[r for r in D['ciu'] if r[0]=='Girona'][0][4]"
+  },
+  {
+   "texto": "de Moran de Girona és de 0,48, el 21è de 41. A Tarragona,",
+   "cifra": "0,48",
+   "calculo": "[r for r in D['ciu'] if r[0]=='Girona'][0][2]"
+  },
+  {
+   "texto": "Girona és de 0,48, el 21è de 41. A Tarragona, Badalona",
+   "cifra": "41",
+   "calculo": "len(D['ciu'])"
+  },
+  {
+   "texto": "Badalona i Sabadell passa de 0,83: allà les seccions semblants",
+   "cifra": "0,83",
+   "calculo": "min([r[2] for r in D['ciu'] if r[0]=='Tarragona'][0],[r[2] for r in D['ciu'] if r[0]=='Badalona'][0],[r[2] for r in D['ciu'] if r[0]=='Sabadell'][0])"
+  },
+  {
+   "texto": "troba dos grups clars. Un de 13 seccions independentistes",
+   "cifra": "13",
+   "calculo": "sum(r[6]=='indep' for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "una a Montjuïc. Un altre de 7 seccions no independentistes,",
+   "cifra": "7",
+   "calculo": "sum(r[6]=='no_indep' for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "independentista va treure el 52,3%: 51 punts de diferència.",
+   "cifra": "52,3",
+   "calculo": "[r for r in D['mapa']['s'] if r[1]=='02-016'][0][2]"
+  },
+  {
+   "texto": "independentista va treure el 52,3%: 51 punts de diferència.",
+   "cifra": "51",
+   "calculo": "[r for r in D['mapa']['s'] if r[1]=='02-016'][0][2]-[r for r in D['mapa']['s'] if r[1]=='01-005'][0][2]"
+  },
+  {
+   "texto": "per unitat de consum és de 10.478 euros a la Font de la",
+   "cifra": "10.478",
+   "calculo": "[r for r in D['mapa']['s'] if r[1]=='01-005'][0][8]"
+  },
+  {
+   "texto": "la Font de la Pólvora i de 43.197 a la secció de Montilivi.",
+   "cifra": "43.197",
+   "calculo": "[r for r in D['mapa']['s'] if r[1]=='02-016'][0][8]"
+  },
+  {
+   "texto": "censals de l'INE expliquen el 25% de la diferència entre",
+   "cifra": "25",
+   "calculo": "[r for r in D['ciu'] if r[0]=='Girona'][0][7]*100"
+  },
+  {
+   "texto": "seccions, menys que a Tarragona (80%) o Sabadell (71%).",
+   "cifra": "80",
+   "calculo": "[r[7] for r in D['ciu'] if r[0]=='Tarragona'][0]*100"
+  },
+  {
+   "texto": "Tarragona (80%) o Sabadell (71%). El districte 3 en",
+   "cifra": "71",
+   "calculo": "[r[7] for r in D['ciu'] if r[0]=='Sabadell'][0]*100"
+  },
+  {
+   "texto": "Gibert del Pla per sota del 16% de vot independentista",
+   "cifra": "16",
+   "condicion": "sum(r[2]<16 for r in D['mapa']['s'] if r[1][:2]=='03')>=2"
+  },
+  {
+   "texto": "del Mercadal per sobre del 55%.",
+   "cifra": "55",
+   "condicion": "sum(r[2]>55 for r in D['mapa']['s'] if r[1][:2]=='03')>=2"
+  },
+  {
+   "texto": "mitjana de la secció és de 0,86, i amb la part de veïns",
+   "cifra": "0,86",
+   "calculo": "(lambda P,R: P(R([r[2] for r in D['mapa']['s']]),R([r[8] for r in D['mapa']['s']])))((lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b))),(lambda x:[(sorted(x).index(v)+len(x)-1-sorted(x)[::-1].index(v))/2 for v in x]))"
+  },
+  {
+   "texto": "seu vot amb la renda és de 0,93, i amb els estudis,",
+   "cifra": "0,93",
+   "calculo": "(lambda P,R: P(R([r[5][1][1] for r in D['mapa']['s']]),R([r[8] for r in D['mapa']['s']])))((lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b))),(lambda x:[(sorted(x).index(v)+len(x)-1-sorted(x)[::-1].index(v))/2 for v in x]))"
+  },
+  {
+   "texto": "estudis, de 0,92; Junts va del 0,2% a la Font de la Pólvora",
+   "cifra": "0,2",
+   "calculo": "min(r[5][1][1] for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "la Font de la Pólvora al 36,2% a Montjuïc, i és l'únic",
+   "cifra": "36,2",
+   "calculo": "max(r[5][1][1] for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "hi té una relació feble (0,25 amb la renda): treu",
+   "cifra": "0,25",
+   "calculo": "(lambda P,R: P(R([r[5][2][1] for r in D['mapa']['s']]),R([r[8] for r in D['mapa']['s']])))((lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b))),(lambda x:[(sorted(x).index(v)+len(x)-1-sorted(x)[::-1].index(v))/2 for v in x]))"
+  },
+  {
+   "texto": "amb la renda): treu entre l'1% i el 28% i el seu índex",
+   "cifra": "1",
+   "calculo": "min(r[5][2][1] for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "renda): treu entre l'1% i el 28% i el seu índex de Moran,",
+   "cifra": "28",
+   "calculo": "max(r[5][2][1] for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "del bloc. Alhora, amb el 2,4%, segueix més els estudis",
+   "cifra": "2,4",
+   "calculo": "100*sum(sum(r[5][i][0] for i in (3,)) for r in D['mapa']['s'])/sum(r[10] for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "vot dels dos partits és de −0,87. Si en lloc de l'eix",
+   "cifra": "0,87",
+   "calculo": "-(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r[5][1][1] for r in D['mapa']['s']],[r[5][0][1] for r in D['mapa']['s']])"
+  },
+  {
+   "texto": "(10,0), i molt lluny dels 51 punts entre la Font",
+   "cifra": "51",
+   "calculo": "[r for r in D['mapa']['s'] if r[1]=='02-016'][0][2]-[r for r in D['mapa']['s'] if r[1]=='01-005'][0][2]"
+  },
+  {
+   "texto": "treure el 39,0% en aquestes 57 seccions, i l'índex",
+   "cifra": "57",
+   "calculo": "len(D['mapa']['s'])"
+  },
+  {
+   "texto": "partitVot a cada partit a les 57 seccions urbanes de",
+   "cifra": "57",
+   "calculo": "len(D['mapa']['s'])"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "vot independentista va del 4% al 75% segons la secció",
+   "cifra": "4",
+   "fuente": "https://analisi.transparenciacatalunya.cat/d/ntc4-rnwr"
+  },
+  {
+   "texto": "independentista va del 4% al 75% segons la secció",
+   "cifra": "75",
+   "fuente": "https://analisi.transparenciacatalunya.cat/d/ntc4-rnwr"
+  },
+  {
+   "texto": "independentista anava del 4,4% al 75,4% segons la",
+   "cifra": "4,4",
+   "fuente": "https://analisi.transparenciacatalunya.cat/d/ntc4-rnwr"
+  },
+  {
+   "texto": "independentista anava del 4,4% al 75,4% segons la secció.",
+   "cifra": "75,4",
+   "fuente": "https://analisi.transparenciacatalunya.cat/d/ntc4-rnwr"
+  },
+  {
+   "texto": "seccionat de l'INE, comparteix 625 metres de límit amb",
+   "cifra": "625",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "amb estudis superiors, de 0,92. A Girona totes dues",
+   "cifra": "0,92",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "tan juntes (correlació de 0,94 entre seccions) que",
+   "cifra": "0,94",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "0,93, i amb els estudis, de 0,92; Junts va del 0,2% a",
+   "cifra": "0,92",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "i el seu índex de Moran, 0,33, és el més baix del",
+   "cifra": "0,33",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "l'índex de Moran baixa a 0,41.",
+   "cifra": "0,41",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "Salt, enganxada a Girona, té 13 seccions urbanes i un",
+   "cifra": "13",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "un vot independentista del 26,1%, que va del 13,7% al",
+   "cifra": "26,1",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "independentista del 26,1%, que va del 13,7% al 48,2% segons la",
+   "cifra": "13,7",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "26,1%, que va del 13,7% al 48,2% segons la secció. El",
+   "cifra": "48,2",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "índex de Moran és negatiu (−0,10) i no és significatiu:",
+   "cifra": "0,10",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "això l'hem repetit amb les 70 seccions urbanes de",
+   "cifra": "70",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "Moran puja una mica, fins a 0,53, i el municipi on és",
+   "cifra": "0,53",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "és cada secció explica el 18% de la diferència de",
+   "cifra": "18",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "per unitat de consum és de 17.652 euros i el 38% dels",
+   "cifra": "17.652",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "consum és de 17.652 euros i el 38% dels veïns no tenen",
+   "cifra": "38",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "espanyola; a les de Girona, 26.567 euros i el 20%.",
+   "cifra": "26.567",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "Girona, 26.567 euros i el 20%.",
+   "cifra": "20",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "independentista hi canvia 7,4 punts de mediana: més",
+   "cifra": "7,4",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "seccions veïnes de Girona (5,2), però menys que entre",
+   "cifra": "5,2",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "menys que entre dues de Salt (10,0), i molt lluny dels",
+   "cifra": "10,0",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "parelles es diferencien menys de 5 punts, i en una el percentatge",
+   "cifra": "5",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "percentatge és idèntic, el 32,1%. El salt més gran és",
+   "cifra": "32,1",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "32,1%. El salt més gran és de 12,5 punts.",
+   "cifra": "12,5",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "independentista va treure el 39,0% en aquestes 57 seccions,",
+   "cifra": "39,0",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "i l'índex de Moran era de 0,49 i el de Duncan, del",
+   "cifra": "0,49",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "0,49 i el de Duncan, del 21%. Al Parlament del 2024,",
+   "cifra": "21",
+   "fuente": "https://infoelectoral.interior.gob.es/"
+  },
+  {
+   "texto": "Aliança Catalana, va treure el 58,7%, amb un índex de Moran",
+   "cifra": "58,7",
+   "fuente": "https://analisi.transparenciacatalunya.cat/d/ntc4-rnwr"
+  },
+  {
+   "texto": "amb un índex de Moran de 0,50 i un de Duncan del 23%.",
+   "cifra": "0,50",
+   "fuente": "https://analisi.transparenciacatalunya.cat/d/ntc4-rnwr"
+  },
+  {
+   "texto": "de 0,50 i un de Duncan del 23%. Són dades de seccions,",
+   "cifra": "23",
+   "fuente": "https://analisi.transparenciacatalunya.cat/d/ntc4-rnwr"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "El 29 de novembre, a la secció",
+   "motivo": "data"
+  },
+  {
+   "texto": "d'aquestes seccions, els tres partits van sumar el",
+   "motivo": "Junts, ERC i Alhora"
+  },
+  {
+   "texto": "Ministeri de l'Interior, tres índexs: el de Duncan,",
+   "motivo": "nombre d'índexs del mètode"
+  },
+  {
+   "texto": "mateixos que hem aplicat a les 52 capitals de província.",
+   "motivo": "nombre de capitals de província"
+  },
+  {
+   "texto": "les que la toquen: prop d'1, la ciutat forma grans",
+   "motivo": "escala de l'índex"
+  },
+  {
+   "texto": "d'un mateix color; prop de 0, saber com vota una",
+   "motivo": "escala de l'índex"
+  },
+  {
+   "texto": "Junts, ERC i Alhora, les tres candidatures independentistes",
+   "motivo": "Junts, ERC i Alhora"
+  },
+  {
+   "texto": "seccions rurals (menys de 1.000 habitants per quilòmetre",
+   "motivo": "definició de secció rural"
+  },
+  {
+   "texto": "Sabadell (71%). El districte 3 en conté els dos extrems:",
+   "motivo": "número del districte censal"
+  },
+  {
+   "texto": "que comparteixen almenys 50 metres de límit. El",
+   "motivo": "llindar del mètode"
+  },
+  {
+   "texto": "geogràfiques al voltant de 1000 electors), podríem veure",
+   "motivo": "cita literal de Macià Serra"
+  },
+  {
+   "texto": "votat a les generals del 29 de novembre. Com més",
+   "motivo": "data"
+  },
+  {
+   "texto": "censal urbana, generals del 29 de novembre. Color:",
+   "motivo": "data"
+  },
+  {
+   "texto": "urbanes de Girona, generals del 29 de novembre. «Per secció»,",
+   "motivo": "data"
+  }
+ ],
+ "permitir_espana": []
+}
