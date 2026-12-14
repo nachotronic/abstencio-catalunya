@@ -42,11 +42,21 @@ assert (concejales(100), concejales(101), concejales(250), concejales(251), conc
         concejales(1636193), concejales(3280782)) == (3, 5, 5, 7, 25, 27, 41, 57)
 
 
-def familia(a, nombre):
-    a, nm = str(a).upper().strip(), str(nombre).upper()
+CATALUNYA = {'08', '17', '25', '43'}
+IZQ = re.compile(r'PODEM|^I\.?U\.?\b|IZQUIERDA UNIDA|ESQUERRA UNIDA|COMPROM[IÍ]S\b|ACORD PER GUANYAR|ACUERDO PARA GANAR|M[ÁA]S MADRID|COMUNS|EN COM[UÚ]N?\b|'
+                 r'CON ANDALUC|ADELANTE|EUPV|SUMAR|UNIDAS|M[ÉE]S PER|M[ÉE]S-|^M[ÉE]S\b')
+
+
+def familia(ine, a, nm):
+    """Familia de una lista por sus siglas y su nombre oficial, con la provincia (ine). Corregida el 14-12-2026: antes «Compromís
+    Municipal» (Junts) y TriasxBCN iban como izquierda, los Comuns como otros y las marcas «X - Candidatura de Progrés» del PSC como otros.
+    Es la de rarezas_23m_datos.py, más las marcas del PSC, los Comuns con siglas CM… y los «Compromís per X» locales de Cataluña."""
+    a, nm, cat = str(a).upper().strip(), str(nm).upper(), ine[:2] in CATALUNYA
     if re.match(r'^(PP\b|PP-|P\.P\.)', a) or 'PARTIDO POPULAR' in nm:
         return 'PP'
-    if 'PSOE' in a or re.match(r'^PSC\b|^PSC[ -]', a) or re.search(r'-PSC-CP|PSC-CP', a) or 'PARTIT DELS SOCIALISTES' in nm:
+    if cat and re.search(r'CANDIDATURA DE PROGR[ÉÈE]S', nm):   # marca municipal del PSC (Interior la acumula al PSC)
+        return 'PSOE'
+    if 'PSOE' in a or re.match(r'^PSC\b|^PSC[ -]', a) or 'PSC-CP' in a or 'PARTIT DELS SOCIALISTES' in nm:
         return 'PSOE'
     if a == 'VOX':
         return 'VOX'
@@ -56,15 +66,17 @@ def familia(a, nombre):
         return 'PNV'
     if a.startswith('ERC') or 'ESQUERRA REPUBLICANA' in nm:
         return 'ERC'
-    if 'JUNTS' in nm and 'COMPROM' in nm or a.startswith('JUNTS') or a.startswith('JXCAT'):
+    if cat and 'EN COMÚ' not in nm and ('JUNTS' in nm or 'COMPROM' in nm and 'MUNICIPAL' in nm or re.search(r'(^|[ -])CM$', a) or a.startswith(('JUNTS', 'JXCAT', 'CM'))):
         return 'JUNTS'
-    if a in ('BNG', 'B.N.G.'):
+    if a in ('BNG', 'B.N.G.') or 'BLOQUE NACIONALISTA GALEGO' in nm:
         return 'BNG'
     if a in ('CCA', 'CC') or 'COALICIÓN CANARIA' in nm:
         return 'CC'
-    if a == 'CS' or a.startswith('CS-') or nm.startswith('CIUDADANOS'):
+    if a == 'CS' or a.startswith('CS-') or nm.startswith(('CIUDADANOS', 'CIUTADANS')):
         return 'CS'
-    if re.search(r'PODEMOS|^I\.?U\.?\b|IZQUIERDA UNIDA|COMPROM[IÍ]S|M[ÁA]S MADRID|COMUNS|CON ANDALUC|ADELANTE|EUPV|SUMAR|UNIDAS', a + ' ' + nm):
+    if cat and re.search(r'COMPROM[IÍ]S\b', nm) and not re.search(r'PODEM|COMÚ|ACORD PER GUANYAR', nm):
+        return 'OTRO'   # en Cataluña, «Compromís per X» son listas locales, no la coalición valenciana
+    if IZQ.search(a) or IZQ.search(nm):
         return 'IZQ'
     return 'OTRO'
 
@@ -77,7 +89,7 @@ cp['mun'] = cp.cod_INE_prov + cp.cod_INE_mun
 MS = ps.groupby('mun')[['census_INE', 'blank_ballots', 'invalid_ballots', 'party_ballots']].sum()
 MS['votantes'] = MS.blank_ballots + MS.invalid_ballots + MS.party_ballots
 V = cp.groupby(['mun', 'id_candidacies']).ballots.sum().reset_index().merge(cn, on='id_candidacies')
-V['fam'] = [familia(a, b) for a, b in zip(V.abbrev_candidacies, V.name_candidacies)]
+V['fam'] = [familia(m, a, b) for m, a, b in zip(V.mun, V.abbrev_candidacies, V.name_candidacies)]
 V = V.sort_values(['mun', 'ballots'], ascending=[True, False])
 
 P = pd.read_csv(PADRON, dtype={'cod': str}).set_index('cod')[['2022', '2026']]

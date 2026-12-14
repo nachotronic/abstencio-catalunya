@@ -20,22 +20,22 @@
    "SIN_NAV": 38,
    "UNA_250": 115,
    "PCT_MUN": 4.218423318165048,
-   "UNA_OTRO": 153,
+   "UNA_OTRO": 148,
    "UNA_PP": 49,
-   "UNA_JUNTS": 26,
-   "UNA_PSOE": 23,
+   "UNA_JUNTS": 35,
+   "UNA_PSOE": 26,
    "UNA_BILDU": 22,
    "UNA_ERC": 16,
-   "UNA_IZQ": 9,
+   "UNA_IZQ": 2,
    "UNA_PNV": 1
   },
   "psoe_pp": {
-   "N_A_PP": 717,
+   "N_A_PP": 718,
    "N_A_PS": 307,
-   "N_PS_M": 1668,
-   "N_PS_KEEP": 922,
+   "N_PS_M": 1696,
+   "N_PS_KEEP": 942,
    "N_C3": 5088,
-   "N_LOC": 708
+   "N_LOC": 663
   },
   "listas_abiertas": {
    "P1": 267,
@@ -107,16 +107,19 @@
    "PCT_MA": 74.03262518968134,
    "PCT20A": 35.4916067146283,
    "N_EMP_R": 28,
+   "EMP_OF": 27,
+   "EMP_OF_VOTOS": 18,
+   "EMP_OF_SORTEO": 9,
    "CAP_ABS": 15,
    "FA_PP": 1473,
-   "FA_PSOE": 1263,
-   "FA_OTRO": 574,
-   "FA_IZQ": 152,
-   "FA_JUNTS": 141,
+   "FA_PSOE": 1279,
+   "FA_OTRO": 544,
+   "FA_JUNTS": 209,
    "FA_BILDU": 112,
+   "FA_IZQ": 97,
    "FA_ERC": 76,
    "FA_PNV": 52,
-   "FA_CS": 32,
+   "FA_CS": 33,
    "FA_BNG": 18,
    "FA_CC": 8,
    "FA_VOX": 2
@@ -132,7 +135,7 @@
    "En 299 solo se presentó una lista, y en 44 no se presentó nadie: allí se votó en noviembre. Son pueblos pequeños: juntos suman menos del 0,3 % de la población."
   ],
   "municipios-psoe-municipales-pp-29n-23m": [
-   "El PP ganó el 29N en 717 municipios donde el PSOE fue el más votado en las municipales",
+   "El PP ganó el 29N en 718 municipios donde el PSOE fue el más votado en las municipales",
    "Al revés solo pasó en 307. Entre ellos están Las Palmas de Gran Canaria, Valladolid, Elche y Alcalá de Henares. El voto al alcalde va por su lado, pero el mapa da la medida de lo que el PSOE se juega en mayo."
   ],
   "listas-abiertas-pueblos-23m": [

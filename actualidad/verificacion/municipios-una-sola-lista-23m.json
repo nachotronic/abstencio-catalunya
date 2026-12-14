@@ -45,27 +45,27 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['SIN_NAV'])"
     },
     {
-      "texto": "mitad de esas listas únicas, 153, eran agrupaciones de",
-      "cifra": "153",
+      "texto": "mitad de esas listas únicas, 148, eran agrupaciones de",
+      "cifra": "148",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_OTRO'])"
     },
     {
-      "texto": "fue el que más presentó: 49. Le siguen Junts (26),",
+      "texto": "fue el que más presentó: 49. Le siguen Junts (35),",
       "cifra": "49",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_PP'])"
     },
     {
-      "texto": "presentó: 49. Le siguen Junts (26), el PSOE (23) y EH",
-      "cifra": "26",
+      "texto": "presentó: 49. Le siguen Junts (35), el PSOE (26) y EH",
+      "cifra": "35",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_JUNTS'])"
     },
     {
-      "texto": "siguen Junts (26), el PSOE (23) y EH Bildu (22).",
-      "cifra": "23",
+      "texto": "siguen Junts (35), el PSOE (26) y EH Bildu (22).",
+      "cifra": "26",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_PSOE'])"
     },
     {
-      "texto": "el PSOE (23) y EH Bildu (22).",
+      "texto": "el PSOE (26) y EH Bildu (22).",
       "cifra": "22",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_BILDU'])"
     },
@@ -87,7 +87,7 @@
     {
       "texto": "seis meses. Las listas del 23-M se presentan del 14",
       "cifra": "23",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_PSOE'])"
+      "calculo": "23  # día de las elecciones (23-M), no una cifra de los datos"
     },
     {
       "texto": "quién era la única lista en 299 municipiosMunicipios",
