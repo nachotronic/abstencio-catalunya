@@ -706,8 +706,9 @@ def pagina_territorio(nombre, en, provs, ruta, nivel, pasos, hijos=(), extra=(),
     cods = CENSO.index[CENSO.index.str[:2].isin(provs)]   # del INE, con los municipios nuevos que aún no tienen resultados
     b_censo, q_censo = bloque_censo(nombre, cods, ambito,
                                     [(p, f'<a href="{"../" * nivel}{ruta_provincia(p)}">{escape(PROV_NOMBRE[p])}</a>') for p in provs] if len(provs) > 1 else (), en)
-    desc = (f'Consulta cómo votó cada municipio {en} en las generales desde 1977. En 2023 ganó {art_partido(g, ccaa)} con el {pct(r["pct"][g])}'
-            + (f'; el 29N votan {num(censo_29n(cods)[2])} electores.' if q_censo else '.'))
+    g29 = T.ganador(r29)   # 14-12-2026 (Nacho, tarjeta: «Sí, todas las propuestas»): descripción con el 29N
+    desc = (f'Consulta cómo votó cada municipio {en} en las generales desde 1977. El 29N ganó {art_partido(g29, ccaa)} con el {pct(r29["pct"][g29])}'
+            + (f' ({pct(r["pct"][g29])} en 2023)' if r['pct'].get(g29) else '') + f' y votó el {pct(r29["part"])}.')
     if len(desc) <= 125:
         desc += ' Con el voto por renta de los barrios.'
     about = lugar(nombre, contenido or ESPANA)
@@ -2440,7 +2441,7 @@ def tema_calle():
 
 def indice(resumen):
     titulo = 'Elecciones en España por comunidad autónoma, provincia y sección censal'
-    desc = 'Resultados de las elecciones generales de 1977 a 2023 en cada comunidad autónoma y provincia, con el voto por renta de los barrios y enlaces al mapa por sección censal.'
+    desc = 'Resultados de las elecciones generales de 1977 al 29N de 2026 en cada comunidad autónoma y provincia, con el voto por renta de los barrios y enlaces al mapa por sección censal.'
     partes = [{'@type': 'WebPage', 'name': f'Elecciones en {i["nombre"]}', 'url': BASE + f'elecciones/{s}/'} for s, i in resumen.items()]
     h = [cabeza(titulo, desc, 'elecciones/', ld_pagina(titulo, desc, 'elecciones/', ESPANA, partes), 1, 'Elecciones')]
     h.append(migas_html([('../', 'Inicio')]))
@@ -2724,9 +2725,9 @@ def diputados_por_provincia():
 
 def tema_29n(resumen):
     ruta = 'elecciones/elecciones-29n-2026/'
-    titulo = 'Elecciones 29N 2026: mapa, escaños por provincia y por partido, fecha y resultados de 2023'
-    desc = ('Las elecciones generales se celebran el domingo 29 de noviembre de 2026. Fechas de la campaña, los 350 diputados provincia a provincia '
-            '(Madrid gana uno y Cádiz lo pierde), cuántos escaños tiene cada partido, cuántos votos cuesta un escaño y mapas del resultado de 2023.')
+    titulo = 'Elecciones 29N 2026: mapa, quién ganó, escaños por provincia y por partido y cambio frente a 2023'   # Nacho, 14-12 (tarjeta)
+    desc = ('El PP ganó las elecciones generales del 29 de noviembre de 2026 con 134 diputados, por delante del PSOE (116) y Vox (52). '
+            'Los 350 escaños provincia a provincia y partido a partido, cuántos votos costó cada uno y mapas del 29N frente a 2023.')
     R = r29()
     W = R.W
     Y = T.Y29N
@@ -3341,8 +3342,8 @@ def tema_resultados(resumen):
 def tema_municipios(resumen):
     ruta = 'elecciones/resultados-elecciones-por-municipio/'
     titulo = 'Resultados de las elecciones generales por municipio: cómo votó cada pueblo y ciudad de España desde 1977'
-    desc = (f'Resultados de las 16 elecciones generales desde 1977 en los {num(len(T.MUN))} municipios de España: mapas de quién ganó en cada uno, '
-            f'los que cambiaron de color en 2023, los que siempre votan igual y páginas propias para los {num(len(CIUDADES))} de más de 1.000 habitantes.')
+    desc = (f'Resultados de las 17 elecciones generales desde 1977 en los {num(len(T.MUN))} municipios de España: mapas de quién ganó en cada uno, '
+            f'los que cambiaron de color el 29N, los que siempre votan igual y páginas propias para los {num(len(CIUDADES))} de más de 1.000 habitantes.')
     gana = T.MUN[f'{T.Y29N}_gana'].dropna()
     cuenta = gana.value_counts()
     h = [cabeza(titulo, desc, ruta, ld_pagina(titulo, desc, ruta, ESPANA), 2, 'Resultados por municipio', imagen_og(ruta))]
@@ -3590,7 +3591,7 @@ def municipios_indice():
     ruta = 'municipio/'
     titulo = 'Elecciones por municipio: resultados de cada pueblo y ciudad de España desde 1977'
     desc = (f'Una página por cada uno de los {num(len(CIUDADES))} municipios de más de 1.000 habitantes y por cada capital: '
-            'resultados por sección censal, voto por renta y las 16 elecciones generales desde 1977, provincia a provincia.')
+            'resultados por sección censal, voto por renta y las 17 elecciones generales desde 1977, provincia a provincia.')
     provs = sorted({c[:2] for c in CIUDADES}, key=lambda p: PROV_SLUG[p])
     partes = [{'@type': 'CollectionPage', 'name': f'Municipios de {PROV_NOMBRE[p]}', 'url': BASE + f'municipio/{PROV_SLUG[p]}/'} for p in provs]
     h = [cabeza(titulo, desc, ruta, ld_pagina(titulo, desc, ruta, ESPANA, partes), 1, 'Municipios')]
