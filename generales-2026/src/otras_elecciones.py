@@ -15,8 +15,9 @@ TTAAAAMM_MESA.zip (TT = 02 Congreso, 04 municipales, 07 europeas; MESA = por mes
   250 habitantes votan en las municipales con listas abiertas y solo vienen por municipio (11 y 12);
   se asignan a la sección 01-001 del municipio, que en casi todos es la única.
 - Con el fichero por municipio (05 y 06, y 11 y 12) queda solo por municipio.
-- El censo de las municipales y europeas suma el de españoles (INE) y el de residentes de la UE con
-  derecho a voto (CERE), porque los votantes incluyen a ambos.
+- El censo de las municipales y europeas es el «censo del INE» de Interior, que ya incluye a los residentes de la UE
+  inscritos (CERE): el campo CERE es un desglose y no se suma (hasta el 14-12-2026 se sumaba y contaba dos veces).
+  Comprobado: Rojales M2023, censo 5.583 = 4.434 de las generales de julio + 1.157 del CERE.
 - El CERA (código de municipio 999) se deja fuera, como en las generales.
 
 Salida en datos/extra/: raw_*_{cod}.parquet (por mesa) o {cod}_municipios.csv (por municipio),
@@ -78,11 +79,11 @@ def importa(path):
         v = _campos(lee('10'), [(12, 13), (14, 16), (17, 18), (19, 22), (23, 23), (24, 29), (30, 36)],
                     ['cod_INE_prov', 'cod_INE_mun', 'cod_mun_district', 'cod_sec', 'cod_poll_station', 'id_candidacies', 'ballots'])
         _num(ms, ['census_INE', 'census_CERE', 'blank_ballots', 'invalid_ballots', 'party_ballots'])
-        ms['census_INE'] += ms.pop('census_CERE')
+        ms.pop('census_CERE')      # ya va dentro de census_INE
         _num(v, ['ballots'])
         if len(peq):
             b = dict(cod_mun_district='01', cod_sec='0001', cod_poll_station='U')
-            ms = pd.concat([ms, pd.DataFrame(dict(cod_INE_prov=peq.prov, cod_INE_mun=peq.mun, **b, census_INE=peq.censo + peq.cere,
+            ms = pd.concat([ms, pd.DataFrame(dict(cod_INE_prov=peq.prov, cod_INE_mun=peq.mun, **b, census_INE=peq.censo,
                                                   blank_ballots=peq.blancos, invalid_ballots=peq.nulos, party_ballots=peq.candidaturas))])
             v = pd.concat([v, pd.DataFrame(dict(cod_INE_prov=pv.prov, cod_INE_mun=pv.mun, **b, id_candidacies=pv.id_candidacies, ballots=pv.votos))])
         for d in (ms, v):
@@ -102,7 +103,7 @@ def importa(path):
         v = _campos(lee('06'), [(10, 11), (12, 14), (15, 16), (17, 22), (23, 30)], ['prov', 'mun', 'dist', 'id_candidacies', 'votos'])
         v = _num(v[v.dist == '99'].drop(columns='dist'), ['votos'])
         t, v = pd.concat([t, peq]), pd.concat([v, pv])
-        t['censo'] += t.pop('cere')
+        t.pop('cere')              # ya va dentro del censo del INE
         t['votantes'] = t.blancos + t.nulos + t.candidaturas
         t['mun_code'] = t.prov + t.mun
         v['mun_code'] = v.prov + v.mun
