@@ -115,7 +115,7 @@ R['secciones_subieron'] = float((g[g.comparable].dt > 0).mean())
 # ---- quintiles por variable (mismas variables que la pieza)
 def q(c, n=5):
     return [dict(lo=float(x[c].min()), hi=float(x[c].max()), t29=x.vot29.sum() / x.cens29.sum(), t23=x.voters.sum() / x.electorate.sum(),
-                 vota29=x.vot29.sum() / x.ad29.sum(), n=len(x)) for _, x in gk.groupby(pd.qcut(gk[c], n, labels=False))]
+                 vota29=x.vot29.sum() / x.ad29.sum(), sin29=x.sin29.sum() / x.ad29.sum(), n=len(x)) for _, x in gk.groupby(pd.qcut(gk[c], n, labels=False))]
 
 
 gk = g[g.comparable]  # análisis por sección: solo secciones comparables
@@ -138,7 +138,7 @@ def ols(ycol, wcol, cols=None, boot=500):
     r2 = 1 - ((yy - pred) ** 2 * w).sum() / (((yy - np.average(yy, weights=w)) ** 2) * w).sum()
     names = list(Zc.columns[1:])
     order = np.argsort(-np.abs(b[1:]))
-    return dict(r2=float(r2), n=len(dm), coef=[dict(var=names[i], b=float(b[i + 1] * 100), se=float(se[i + 1] * 100)) for i in order])
+    return dict(r2=float(r2), n=len(dm), coef=[dict(var=names[i], b=float(b[i + 1] * 100), se=float(se[i + 1] * 100), sd=float(dm[names[i]].std())) for i in order])
 
 
 R['reg29'] = ols('t29', 'cens29')
@@ -197,7 +197,7 @@ R['hist_comarca'] = {k: [float((x.t2019_11 * x.electorate).sum() / x.dropna(subs
 # ---- secciones con menos participación el 29N
 g['rank29'] = g.t29.rank(); g['rank23'] = g.turnout.rank()
 R['low29'] = g[g.cens29 > 300].sort_values('t29').head(10)[['tract_code', 'mun_name', 't29', 'turnout', 'cens29', 'vot29', 'net_income_equiv',
-                                                            'pct_foreign', 'pct_higher_ed_completed', 'unemployment_rate']].to_dict('records')
+                                                            'pct_foreign', 'pct_higher_ed_completed', 'unemployment_rate', 'ad29', 'sin29']].to_dict('records')
 R['high_dt'] = g[g.cens29 > 300].sort_values('dt', ascending=False).head(10)[['tract_code', 'mun_name', 't29', 'turnout', 'dt', 'net_income_equiv']].to_dict('records')
 R['low_dt'] = g[g.cens29 > 300].sort_values('dt').head(5)[['tract_code', 'mun_name', 't29', 'turnout', 'dt']].to_dict('records')
 R['rank_fig'] = dict(t29=int(g.set_index('tract_code').rank29['1706601005']), t23=int(g.set_index('tract_code').rank23['1706601005']))
@@ -214,12 +214,22 @@ for c in ['Barcelona', 'Girona', 'Lleida', 'Tarragona', 'Reus', 'Sabadell', 'Ter
     R['ciudades_quint'][c] = dict(q1_29=float(t.t29.iloc[0]), q5_29=float(t.t29.iloc[-1]), q1_23=float(t.t23.iloc[0]), q5_23=float(t.t23.iloc[-1]), n=len(x))
 
 # ---- por sección, para el mapa (participación 29N, cambio y adultos)
-R['secciones'] = {r.tract_code: [int(r.cens29), int(r.vot29), round(float(r.t29), 4), round(float(r.dt), 4), 1] for r in g[g.comparable].itertuples()}
+R['secciones'] = {r.tract_code: [int(r.cens29), int(r.vot29), round(float(r.t29), 4), round(float(r.dt), 4), 1, round(float(r.ad29), 1)] for r in g[g.comparable].itertuples()}
+adg = {}
+for t, v in grupo.items():
+    if t[:2] == '17':
+        k = (v['cens29'], v['vot29']); adg[k] = adg.get(k, 0) + float(g.set_index('tract_code').ad29[t])
 for t, v in grupo.items():
     if t[:2] == '17':
         t23 = float(g.set_index('tract_code').turnout[t]); t29 = v['vot29'] / v['cens29']
-        R['secciones'][t] = [int(v['cens29']), int(v['vot29']), round(t29, 4), None, 0]
+        R['secciones'][t] = [int(v['cens29']), int(v['vot29']), round(t29, 4), None, 0, round(adg[(v['cens29'], v['vot29'])], 1)]
 R['grupos'] = {t: v for t, v in grupo.items() if t[:2] == '17'}
+qi5 = pd.qcut(g.net_income_equiv, 5, labels=False); qi10 = pd.qcut(g.net_income_equiv, 10, labels=False)
+R['evo_q29'] = [round(float(x.vot29.sum() / x.cens29.sum()), 4) for _, x in g[g.comparable].groupby(qi5[g.comparable])]
+R['deciles29'] = [dict(lo=float(x.net_income_equiv.min()), hi=float(x.net_income_equiv.max()), t29=round(float(x.vot29.sum() / x.cens29.sum()), 3), n=len(x))
+                  for _, x in g[g.comparable].groupby(qi10[g.comparable])]
+# la sección de Figueres que menos vota: puesto en cada elección (1 = la que menos) contando el 29N
+R['rank_fig']['secciones29'] = int(g.t29.notna().sum())
 
 json.dump(R, open(OUT, 'w'), ensure_ascii=False, indent=1, default=float)
 
