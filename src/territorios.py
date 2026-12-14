@@ -37,6 +37,7 @@ BASE = esquema.BASE
 OUT = ROOT / 'elecciones'
 PUBLICADO = '2026-10-13'
 ACTUALIZADO = '2026-11-09'   # cámbiala a mano cuando cambien los datos o el texto
+ACT_29N = '2026-12-14'   # comunidades, provincias y fichas escritas con el 29N como resultado principal (Nacho, 14-12)
 ACT_MUN = '2026-11-30'   # fichas de municipio y de barrio: 30-11, fuera dónde votar, mesas, voto por correo y encuesta (Nacho)
 LASTMOD = {}   # fecha propia en el sitemap de las páginas que cambian más a menudo que ACTUALIZADO
 BARRIOS_PUBLICADO = '2026-10-22'   # fichas de barrio
@@ -128,7 +129,8 @@ def fila_blancos(r, ref):
     return [] if nb is None else [['En blanco', pct(pb), num(nb), pct(blancos(ref)[1])]]
 
 
-def barras(r, ref=None):
+def barras(r, ref=None, nombres=None):
+    nombres = nombres or {}
     fams = [c for c in T.FAM if c != 'OTROS' and (r['pct'][c] or 0) >= 0.01]
     fams.sort(key=lambda c: -r['pct'][c])
     fams.append('OTROS')
@@ -142,7 +144,7 @@ def barras(r, ref=None):
         v = val(r, c) or 0
         y = i * alto
         ancho = (w - w0 - 70) * v / mx
-        filas.append(f'<text x="{w0 - 8}" y="{y + 19}" text-anchor="end" class="et">{"En blanco" if c == "BLANCO" else escape(T.NOMBRE[c])}</text>'
+        filas.append(f'<text x="{w0 - 8}" y="{y + 19}" text-anchor="end" class="et">{"En blanco" if c == "BLANCO" else escape(nombres.get(c, T.NOMBRE[c]))}</text>'
                      f'<rect x="{w0}" y="{y + 6}" width="{ancho:.1f}" height="18" rx="2" fill="{"#c8c8c8" if c == "BLANCO" else T.COLOR[c]}"/>'
                      f'<text x="{w0 + ancho + 6:.1f}" y="{y + 19}" class="va">{pct(v)}</text>')
         if ref is not None and val(ref, c) is not None:
@@ -150,14 +152,14 @@ def barras(r, ref=None):
             if xr <= w - 70:
                 filas.append(f'<line x1="{xr:.1f}" x2="{xr:.1f}" y1="{y + 3}" y2="{y + 27}" class="ref"/>')
     h = len(fams) * alto + 4
-    return (f'<svg class="graf" viewBox="0 0 {w} {h}" role="img" aria-label="Voto por partido en las generales de 2023">'
+    return (f'<svg class="graf" viewBox="0 0 {w} {h}" role="img" aria-label="Voto por partido">'
             f'<style>.et,.va{{font:13px var(--sans);fill:var(--fg)}}.va{{fill:var(--muted)}}.ref{{stroke:var(--fg);stroke-width:2;stroke-dasharray:3 2}}</style>'
             + ''.join(filas) + '</svg>')
 
 
 def lineas(serie):
-    """Voto de las familias que alguna vez pasan del 10 % en el territorio, en las 16 generales."""
-    ys = T.GENERALES
+    """Voto de las familias que alguna vez pasan del 10 % en el territorio, en todas las generales desde 1977 (y el 29N si lo hay)."""
+    ys = anios(serie)
     fams = [c for c in T.FAM if c != 'OTROS' and max((serie[y]['pct'][c] or 0) for y in ys) >= 0.10]
     w, h, x0, x1, y0, y1 = 640, 300, 36, 560, 14, 270
     mx = max(max((serie[y]['pct'][c] or 0) for y in ys) for c in fams)
@@ -196,9 +198,18 @@ def lineas(serie):
         finales[i][0] = max(finales[i][0], finales[i - 1][0] + 14)
     for yy, c in finales:
         g.append(f'<text x="{x1 + 6}" y="{yy + 4:.1f}" class="lb" fill="{T.COLOR[c]}">{escape(T.NOMBRE[c].split(" /")[0])}</text>')
-    return (f'<svg class="graf" viewBox="0 0 {w} {h}" role="img" aria-label="Voto por partido en las generales de 1977 a 2023">'
+    return (f'<svg class="graf" viewBox="0 0 {w} {h}" role="img" aria-label="Voto por partido en las generales de 1977 a ' + T.etiqueta(ys[-1])[-4:] + '">'
             '<style>.ej{font:12px var(--sans);fill:var(--muted)}.rej{stroke:var(--rule)}.lb{font:600 12px var(--sans)}</style>'
             + ''.join(g) + '</svg>')
+
+
+def anios(serie):
+    """Las elecciones de la serie: de 1977 al 29N de 2026 si el territorio tiene resultado del 29N; si no, hasta 2023."""
+    return T.GENERALES29 if serie.get(T.Y29N) and serie[T.Y29N].get('validos') else T.GENERALES
+
+
+def ultima(serie):
+    return anios(serie)[-1]
 
 
 # ---------- bloques de texto y tablas ----------
@@ -213,38 +224,54 @@ REGIONAL = {'cataluna': {'PSOE': 'PSC', 'JUNTS': 'Junts'}}
 
 
 def entradilla(nombre, en, r, serie, ccaa=None):
+    """Resumen de arriba: la última elección del territorio (el 29N si tiene resultado) frente a la anterior, y desde 1977.
+    `r` se ignora si hay 29N: se usa el de la serie."""
+    ys = anios(serie)
+    y = ys[-1]
+    r = serie[y]
+    r0 = serie[T.ULTIMA] if y == T.Y29N else None
+    esp = T.ESPANA29 if y == T.Y29N else T.ESPANA
     g = T.ganador(r)
     resto = sorted((c for c in T.FAM if c not in (g, 'OTROS') and r['pct'][c]), key=lambda c: -r['pct'][c])
     seg = resto[0] if resto else None   # en algún pueblo solo puntúa una familia (más «otros»)
     veces = {}
-    for y in T.GENERALES:
-        gg = T.ganador(serie[y])
+    for yy in ys:
+        gg = T.ganador(serie[yy])
         if gg:   # municipios sin datos en alguna elección (creados después o huecos de 1982)
-            gg = 'EMPATE' if T.empate(serie[y]) else gg   # empate a votos: no cuenta para ninguno
+            gg = 'EMPATE' if T.empate(serie[yy]) else gg   # empate a votos: no cuenta para ninguno
             veces[gg] = veces.get(gg, 0) + 1
     top = max((c for c in veces if c != 'EMPATE'), key=veces.get)
     reg = REGIONAL.get(ccaa, {})
     art = lambda c: reg[c] if c in reg and ' ' in reg[c] else ('el ' if c in ('PP', 'PSOE', 'PNV', 'BNG', 'CDS', 'PSC') or reg.get(c) == 'PSC' else '') + reg.get(c, T.NOMBRE[c].split(' /')[0])
     nom_top = {'SUMAR': 'el espacio a la izquierda del PSOE', 'BILDU': 'la izquierda abertzale', 'JUNTS': 'CiU y después Junts'}.get(top, art(top))
-    comp = 'más que' if r['part'] > T.ESPANA['part'] + 0.005 else ('menos que' if r['part'] < T.ESPANA['part'] - 0.005 else 'casi lo mismo que')
+    comp = 'más que' if r['part'] > esp['part'] + 0.0005 else ('menos que' if r['part'] < esp['part'] - 0.0005 else 'lo mismo que')
+    cuando = 'En las elecciones generales del 29 de noviembre de 2026' if y == T.Y29N else 'En las elecciones generales del 23 de julio de 2023'
+    antes = lambda c: (f' ({pct(r0["pct"][c])} en 2023)' if r0 and r0['pct'].get(c) else '')
+    if r0 and r0['part']:
+        d = round(r['part'] * 1000) - round(r0['part'] * 1000)
+        part = (f'Votó el {pct(r["part"])} del censo, {puntos(d / 1000)} puntos {"más" if d > 0 else "menos"} que en 2023 y {comp} en el conjunto de España ({pct(esp["part"])}). ' if d
+                else f'Votó el {pct(r["part"])} del censo, lo mismo que en 2023 y {comp} en el conjunto de España ({pct(esp["part"])}). ')
+    else:
+        part = f'Votó el {pct(r["part"])} del censo, {comp} en el conjunto de España ({pct(esp["part"])}). '
+    pie = ('Sin el voto desde el extranjero, escrutinio provisional del Ministerio del Interior. ' if y == T.Y29N else '')
     e = T.empate(r)
     if e:
-        return (f'En las elecciones generales del 23 de julio de 2023, {art(e[0])} y {art(e[1])} empataron a votos como fuerza más votada {en}, '
-                f'con el {pct(T.pct_listas(r)[e[0]])} del voto válido cada uno. Votó el {pct(r["part"])} del censo, {comp} en el conjunto de España ({pct(T.ESPANA["part"])}). '
-                + desde_1977(veces, nom_top, art))
+        return (f'{cuando}, {art(e[0])} y {art(e[1])} empataron a votos como fuerza más votada {en}, '
+                f'con el {pct(T.pct_listas(r)[e[0]])} del voto válido cada uno. ' + part + desde_1977(veces, nom_top, art, ys) + (' ' + pie if pie else ''))
     if seg is None:
-        return (f'En las elecciones generales del 23 de julio de 2023, {art(g)} fue la fuerza más votada {en}, con el {pct(r["pct"][g])} del voto válido. '
-                f'Votó el {pct(r["part"])} del censo, {comp} en el conjunto de España ({pct(T.ESPANA["part"])}). ' + desde_1977(veces, nom_top, art))
-    return (f'En las elecciones generales del 23 de julio de 2023, {art(g)} fue la fuerza más votada {en}, con el {pct(r["pct"][g])} del voto válido, '
-            f'seguido {"del " + art(seg)[3:] if art(seg).startswith("el ") else "de " + art(seg)} ({pct(r["pct"][seg])}). Votó el {pct(r["part"])} del censo, {comp} en el conjunto de España ({pct(T.ESPANA["part"])}). '
-            + desde_1977(veces, nom_top, art))
+        return (f'{cuando}, {art(g)} fue la fuerza más votada {en}, con el {pct(r["pct"][g])} del voto válido{antes(g)}. '
+                + part + desde_1977(veces, nom_top, art, ys) + (' ' + pie if pie else ''))
+    return (f'{cuando}, {art(g)} fue la fuerza más votada {en}, con el {pct(r["pct"][g])} del voto válido{antes(g)}, '
+            f'seguido {"del " + art(seg)[3:] if art(seg).startswith("el ") else "de " + art(seg)} ({pct(r["pct"][seg])}{", " + pct(r0["pct"][seg]) + " en 2023" if r0 and r0["pct"].get(seg) else ""}). '
+            + part + desde_1977(veces, nom_top, art, ys) + (' ' + pie if pie else ''))
 
 
-def desde_1977(veces, nom_top, art):
+def desde_1977(veces, nom_top, art, ys=None):
+    ys = ys or T.GENERALES
     total = sum(veces.values())
     veces = {c: v for c, v in veces.items() if c != 'EMPATE'}
     n = max(veces.values())
-    de = f'de las {len(T.GENERALES)} elecciones generales' if total == len(T.GENERALES) else f'de las {total} elecciones generales con datos del municipio'
+    de = f'de las {len(ys)} elecciones generales' if total == len(ys) else f'de las {total} elecciones generales con datos del municipio'
     empate = [c for c, v in veces.items() if v == n]
     if len(empate) > 1:
         nombres = ' y '.join(art(c) for c in empate)
@@ -252,15 +279,57 @@ def desde_1977(veces, nom_top, art):
     return f'Desde 1977, {nom_top} ha sido el partido más votado en {n} {de}.'
 
 
-def bloque_resultado(nombre, r, grafico=True):
-    filas = [[escape(T.NOMBRE[c]), pct(r['pct'][c]), num(r['votos'][c]), pct(T.ESPANA['pct'][c])]
+def bloque_resultado(nombre, r, grafico=True, r0=None, ancla=False, h2=None, provs=()):
+    """Voto por partido de la última elección. Con `r0` (el 29N frente a 2023): columna de cambio en puntos y España del 29N."""
+    if r0 is None:
+        filas = [[escape(T.NOMBRE[c]), pct(r['pct'][c]), num(r['votos'][c]), pct(T.ESPANA['pct'][c])]
+                 for c in sorted(T.FAM, key=lambda c: -(r['pct'][c] or 0)) if (r['pct'][c] or 0) >= 0.005 or c == 'OTROS']
+        return ('<h2>Resultado de las generales de 2023</h2>'
+                + p_('Dato', f'Voto por partido sobre voto válido (candidaturas más blancos) en {escape(nombre)}. '
+                     + ('La línea discontinua marca el resultado del conjunto de España. ' if grafico else '')
+                     + f'Votaron {num(r["votantes"])} de {num(r["censo"])} electores residentes.')
+                + (f'<figure>{barras(r, T.ESPANA)}<figcaption>Elecciones generales del 23 de julio de 2023, sin voto desde el extranjero (CERA). Fuente: Ministerio del Interior.</figcaption></figure>' if grafico else '')
+                + tabla(f'Voto por partido en {escape(nombre)}, 23J 2023', ['Partido', 'Voto', 'Votos', 'España'], filas + fila_blancos(r, T.ESPANA)))
+    esp = T.ESPANA29
+
+    def cambio(c):
+        a, b = r['pct'].get(c), r0['pct'].get(c)
+        if not a or not b:
+            return '—'
+        d = round(a * 1000) - round(b * 1000)   # con los porcentajes ya redondeados, para que la resta cuadre a la vista
+        return ('+' if d > 0 else '−' if d < 0 else '') + puntos(d / 1000)
+    # 29N: la familia Sumar / Podemos / IU lleva el nombre de la lista de ese año (Frente Amplio, Comuns, Compromís...) y «y Podemos» si fue aparte
+    grupos = {T._por_prov(T.LISTA_SUMAR, T.Y29N, p) for p in provs} if provs else {T.LISTA_SUMAR[T.Y29N][0]}
+    n_sumar = (grupos.pop() if len(grupos) == 1 else T.LISTA_SUMAR[T.Y29N][0]) + (' y Podemos' if r.get('sumar_b') else '')
+    nombres = {'SUMAR': n_sumar}
+    if provs and all(p in T._CAT for p in provs):   # en Cataluña, PSC y Junts (como en el mapa elección a elección)
+        nombres.update({'PSOE': 'PSC', 'JUNTS': 'Junts'})
+    filas = [[escape(nombres.get(c, T.NOMBRE[c])), pct(r['pct'][c]), num(r['votos'][c]), cambio(c), pct(esp['pct'][c]) if esp['pct'].get(c) else '—']
              for c in sorted(T.FAM, key=lambda c: -(r['pct'][c] or 0)) if (r['pct'][c] or 0) >= 0.005 or c == 'OTROS']
-    return ('<h2>Resultado de las generales de 2023</h2>'
-            + p_('Dato', f'Voto por partido sobre voto válido (candidaturas más blancos) en {escape(nombre)}. '
+    fb = fila_blancos(r, esp)
+    if fb:
+        nb0, pb0 = blancos(r0)
+        fb[0].insert(3, cambio_pct(fb, pb0, r))
+    d = round(r['part'] * 1000) - round(r0['part'] * 1000) if r0.get('part') else None
+    nota_sumar = (f'«{n_sumar}» suma las dos listas, que el 29N se presentaron por separado.' if r.get('sumar_b')
+                  else f'{n_sumar} se compara con Sumar, que en 2023 incluía a Podemos.')
+    return (f'<h2{" id=\"resultados-29n\"" if ancla else ""}>{h2 or "Resultados de las elecciones generales 2026 en " + escape(nombre)}</h2>'
+            + p_('Dato', f'Voto por partido sobre voto válido (candidaturas más blancos) en {escape(nombre)} el 29 de noviembre de 2026, y cambio en puntos frente a las generales de 2023. '
                  + ('La línea discontinua marca el resultado del conjunto de España. ' if grafico else '')
-                 + f'Votaron {num(r["votantes"])} de {num(r["censo"])} electores residentes.')
-            + (f'<figure>{barras(r, T.ESPANA)}<figcaption>Elecciones generales del 23 de julio de 2023, sin voto desde el extranjero (CERA). Fuente: Ministerio del Interior.</figcaption></figure>' if grafico else '')
-            + tabla(f'Voto por partido en {escape(nombre)}, 23J 2023', ['Partido', 'Voto', 'Votos', 'España'], filas + fila_blancos(r, T.ESPANA)))
+                 + f'Votaron {num(r["votantes"])} de {num(r["censo"])} electores residentes, el {pct(r["part"])}'
+                 + (f' ({"+" if d > 0 else "−" if d < 0 else ""}{puntos(d / 1000)} puntos frente a 2023)' if d is not None else '') + '.')
+            + (f'<figure>{barras(r, esp, nombres)}<figcaption>Elecciones generales del 29 de noviembre de 2026: escrutinio provisional, sin voto desde el extranjero (CERA). Fuente: Ministerio del Interior.</figcaption></figure>' if grafico else '')
+            + tabla(f'Voto por partido en {escape(nombre)}, 29N 2026', ['Partido', 'Voto', 'Votos', 'Cambio frente a 2023 (puntos)', 'España'], filas + fb)
+            + (f'<p class="leyenda">{escape(nota_sumar)}' + (' El cambio de esa fila es frente a Sumar en 2023.' if r.get('sumar_b') else '') + '</p>' if (r['pct'].get('SUMAR') or 0) >= 0.005 else '')
+            + f'<p><a href="{RAIZ_REL}elecciones/resultados-elecciones-generales-2026/">Resultados de las elecciones generales 2026 en toda España</a></p>')
+
+
+def cambio_pct(fb, pb0, r):
+    pb = blancos(r)[1]
+    if pb is None or pb0 is None:
+        return '—'
+    d = round(pb * 1000) - round(pb0 * 1000)
+    return ('+' if d > 0 else '−' if d < 0 else '') + puntos(d / 1000)
 
 
 DIRECTO_CSS = ('.directo29n{border:1px solid var(--line,#ddd);border-left:4px solid var(--fg);padding:.6em 1em;margin:1.2em 0}'
@@ -291,24 +360,25 @@ def prov_lista(provs):
 
 
 def bloque_serie(nombre, serie, provs=(), grafico=True):
-    fams = [c for c in T.FAM if c != 'OTROS' and max((serie[y]['pct'][c] or 0) for y in T.GENERALES) >= 0.05]
+    ys = anios(serie)
+    fams = [c for c in T.FAM if c != 'OTROS' and max((serie[y]['pct'][c] or 0) for y in ys) >= 0.05]
     pl = prov_lista(list(provs))
     filas = []
-    for y in T.GENERALES:
+    for y in ys:
         r = serie[y]
         g = T.ganador(r)
         filas.append([T.etiqueta(y), pct(r['part']), escape(T.nombre_ganador(r, y, pl)) if g else '—'] + [pct(r['pct'][c]) if r['pct'][c] else '—' for c in fams])
-    falta = [T.etiqueta(y) for y in T.GENERALES if serie[y]['sin_dato']]
+    falta = [T.etiqueta(y) for y in ys if serie[y]['sin_dato']]
     nota = (f' En {", ".join(falta)} faltan en los ficheros de Interior los resultados de algún municipio de {escape(nombre)}; se calcula con los que hay.' if falta else '')
-    return ('<h2>De 1977 a 2023: las 16 elecciones generales</h2>'
+    return (f'<h2>De 1977 a {T.etiqueta(ys[-1])}: las {len(ys)} elecciones generales</h2>'
             + p_('Dato', f'Voto de los partidos que han pasado alguna vez del 10 % en {escape(nombre)}. Las familias agrupan a cada partido con sus antecesores y coaliciones: '
-                 'el PP incluye a AP (hasta 1986) y a UPN cuando fue en coalición con él (en 2023, UPN y el PP fueron por separado y cuentan aparte); las listas provinciales que ganaron algún municipio en noviembre de 2019 o en 2023 (¡Teruel Existe!, PRC, CUP, Soria ¡Ya!, Por Ávila…) cuentan aparte en esas dos elecciones; «Sumar / Podemos / IU», al PCE y el PSUC, IU y Unidas Podemos; «Junts / CiU», a CiU. '
-                 'Cuando una familia reúne listas que se presentaron por separado (Podemos e IU en 2015, Unidas Podemos y Más País en noviembre de 2019, Compromís y EUPV o Unides Podem en la Comunitat Valenciana en 2011 y abril de 2019), su porcentaje es la suma de las dos; '
+                 'el PP incluye a AP (hasta 1986) y a UPN cuando fue en coalición con él (en 2023, UPN y el PP fueron por separado y cuentan aparte; en 2026 volvieron a ir juntos); las listas provinciales que ganaron algún municipio en noviembre de 2019 o en 2023 (¡Teruel Existe!, PRC, CUP, Soria ¡Ya!, Por Ávila…) cuentan aparte en esas dos elecciones; «Sumar / Podemos / IU», al PCE y el PSUC, IU y Unidas Podemos; «Junts / CiU», a CiU. '
+                 'Cuando una familia reúne listas que se presentaron por separado (Podemos e IU en 2015, Unidas Podemos y Más País en noviembre de 2019, Compromís y EUPV o Unides Podem en la Comunitat Valenciana en 2011 y abril de 2019, el Frente Amplio y Podemos en 2026), su porcentaje es la suma de las dos; '
                  'el más votado, en cambio, se calcula con cada lista por separado y lleva el nombre de la candidatura de ese año. '
                  f'Detalle en la <a href="{RAIZ_REL}generales-2026/metodologia.html">metodología del mapa</a>.{nota}')
-            + (f'<figure>{lineas(serie)}<figcaption>Porcentaje de voto válido en las elecciones al Congreso. Sin voto desde el extranjero (CERA).</figcaption></figure>' if grafico else '')
+            + (f'<figure>{lineas(serie)}<figcaption>Porcentaje de voto válido en las elecciones al Congreso. Sin voto desde el extranjero (CERA)' + ('; el 29N de 2026, escrutinio provisional' if ys[-1] == T.Y29N else '') + '.</figcaption></figure>' if grafico else '')
             + tabla(f'Participación, partido más votado y voto por partido en {escape(nombre)}', ['Elección', 'Participación', 'Más votado'] + [escape(T.NOMBRE[c]) for c in fams], filas, num_desde=1)
-            + (f'<p class="leyenda">{escape(T.nota_separadas(serie, T.GENERALES, pl))}</p>' if 'SUMAR' in fams and T.nota_separadas(serie, T.GENERALES, pl) else ''))
+            + (f'<p class="leyenda">{escape(T.nota_separadas(serie, ys, pl))}</p>' if 'SUMAR' in fams and T.nota_separadas(serie, ys, pl) else ''))
 
 
 def bloque_renta(nombre, en, sec, ciudad=False):
@@ -338,7 +408,7 @@ def bloque_renta(nombre, en, sec, ciudad=False):
 
 
 def bloque_municipios(nombre, df, nivel, n=15):
-    y = T.ULTIMA
+    y = T.Y29N if df[f'{T.Y29N}_part'].notna().any() else T.ULTIMA
     raiz = '../' * nivel
     d = df[df.poblacion.notna()].sort_values('poblacion', ascending=False).head(n)
     filas = []
@@ -350,9 +420,9 @@ def bloque_municipios(nombre, df, nivel, n=15):
         filas.append([nom, num(m.poblacion), pct(m[f"{y}_part"]),
                       mas_votado_celda(r)])
     out = ('<h2>Municipios</h2>'
-           + p_('Dato', f'Los {len(d)} municipios con más habitantes de {escape(nombre)} en las generales de 2023. Los municipios de más de 1.000 habitantes y las capitales tienen página propia; '
+           + p_('Dato', f'Los {len(d)} municipios con más habitantes de {escape(nombre)} en las generales {"del 29N de 2026" if y == T.Y29N else "de 2023"}. Los municipios de más de 1.000 habitantes y las capitales tienen página propia; '
                 f'«mapa» abre el municipio en el <a href="{raiz}">mapa de resultados por sección censal</a>, donde se ve barrio a barrio y en cualquier elección desde 1977.')
-           + tabla(f'Municipios más poblados de {escape(nombre)}, generales de 2023', ['Municipio', 'Habitantes', 'Participación', 'Más votado'], filas))
+           + tabla(f'Municipios más poblados de {escape(nombre)}, generales {"del 29N de 2026" if y == T.Y29N else "de 2023"}', ['Municipio', 'Habitantes', 'Participación', 'Más votado'], filas))
     grandes = df[df[f'{y}_censo'] >= 1000].dropna(subset=[f'{y}_part'])
     if len(grandes) >= 10:
         alto, bajo = grandes.nlargest(3, f'{y}_part'), grandes.nsmallest(3, f'{y}_part')
@@ -375,7 +445,7 @@ def bloque_relacionadas(provs, nivel, extra=()):
 
 def bloque_metodo(act=None):
     return (f'<h2>Método y fuentes</h2><dl class="ficha">'
-            '<dt>Datos</dt><dd>Resultados oficiales por mesa y por municipio del Ministerio del Interior (Infoelectoral) para las elecciones al Congreso de 1977 a 2023, '
+            '<dt>Datos</dt><dd>Resultados oficiales por mesa y por municipio del Ministerio del Interior (Infoelectoral) para las elecciones al Congreso de 1977 a 2023 y escrutinio provisional del 29 de noviembre de 2026, '
             'sin el voto de los residentes en el extranjero (CERA), que no se asigna a ningún municipio. Renta neta por unidad de consumo de cada sección censal: '
             'Atlas de Distribución de Renta de los Hogares del INE (2023). Habitantes de cada municipio: padrón municipal del INE a 1 de enero de 2023.</dd>'
             '<dt>Cómo se calcula</dt><dd>Porcentajes sobre voto válido (candidaturas más votos en blanco), sumando votos, no promediando porcentajes. '
@@ -468,12 +538,23 @@ PUBLICADA = {'elecciones/elecciones-29n-2026/': '2026-10-15', 'elecciones/partic
              'elecciones/que-voto-tu-calle/': '2026-11-02', 'elecciones/tarjeta-censal-29n/': '2026-11-04'}
 
 
+GUIAS_29N = {'elecciones/', 'municipio/', 'elecciones/resultados-elecciones-por-municipio/', 'elecciones/participacion-electoral-por-barrio/', 'elecciones/censo-electoral-2026/', 'elecciones/votar-29n/', 'elecciones/tarjeta-censal-29n/', 'elecciones/mesa-electoral-29n/', 'elecciones/voto-por-correo-29n/'}
+
+
+def aviso_29n(raiz):
+    return ('<p class="nota-29n" style="border-left:4px solid #888;padding:.5em .8em;background:#f4f4f4">'
+            'Las elecciones generales del 29 de noviembre de 2026 ya se celebraron. Esta guía explica cómo fue la votación y sirve de referencia para las próximas. '
+            f'Los resultados, en <a href="{raiz}elecciones/resultados-elecciones-generales-2026/">el escrutinio del 29N</a>.</p>')
+
+
 def ld_pagina(titulo, desc, ruta, about=None, partes=None):
     o = {'@context': 'https://schema.org', '@type': 'WebPage', '@id': BASE + ruta + '#pagina', 'name': titulo, 'description': desc, 'url': BASE + ruta,
-         'inLanguage': 'es', 'datePublished': PUBLICADA.get(ruta, PUBLICADO), 'dateModified': ACTUALIZADO, 'author': esquema.AUTOR, 'publisher': {'@id': BASE + '#medio'},
+         'inLanguage': 'es', 'datePublished': PUBLICADA.get(ruta, PUBLICADO), 'dateModified': ACT_29N if ruta in GUIAS_29N else ACTUALIZADO, 'author': esquema.AUTOR, 'publisher': {'@id': BASE + '#medio'},
          'isPartOf': {'@id': BASE + '#website'}, 'license': LICENCIA, 'isAccessibleForFree': True,
          'isBasedOn': dict(esquema.DATASET_REF),
          'primaryImageOfPage': BASE + 'img/compartir/portada.jpg'}
+    if ruta in GUIAS_29N:
+        LASTMOD[ruta] = ACT_29N
     if about:
         o['about'] = about
     if partes:
@@ -528,8 +609,8 @@ def vecinos(cod, eps=0.004, n=16):
 
 
 def bloque_vecinos(nombre, cod, raiz):
-    """Tabla «Municipios de alrededor» de la ficha de un municipio: quién ganó en 2023 en cada vecino y su participación."""
-    y = T.ULTIMA
+    """Tabla «Municipios de alrededor» de la ficha de un municipio: quién ganó el 29N en cada vecino y su participación."""
+    y = T.Y29N
     filas = []
     for c in vecinos(cod):
         m = T.MUN[T.MUN.mun_code == c]
@@ -544,8 +625,8 @@ def bloque_vecinos(nombre, cod, raiz):
     if not filas:
         return ''
     return ('<h2 id="alrededor">Cómo votaron los municipios de alrededor</h2>'
-            + p_('Dato', f'Los municipios vecinos de {escape(nombre)}, con el partido más votado y la participación en las generales de 2023.')
-            + tabla(f'Municipios de alrededor de {escape(nombre)}, generales de 2023', ['Municipio', 'Más votado', 'Participación'], filas)
+            + p_('Dato', f'Los municipios vecinos de {escape(nombre)}, con el partido más votado y la participación en las generales del 29N de 2026.')
+            + tabla(f'Municipios de alrededor de {escape(nombre)}, generales del 29N de 2026', ['Municipio', 'Más votado', 'Participación'], filas)
             + '<p class="leyenda">Fuentes: Ministerio del Interior (resultados) y Wikidata (municipios que comparten límite), comprobado con el contorno del mapa.</p>')
 
 
@@ -565,8 +646,8 @@ def enlace_listas(provs, raiz, encuesta=True):
     orden = sorted(provs, key=lambda p: PROV_NOMBRE[p])
     return ('<p class="listas29">Candidatos del 29N, las listas al Congreso y al Senado de cada provincia: '
             + ' · '.join(f'<a href="{raiz}listas-electorales-29n/{PROV_SLUG[p]}/">listas por {escape(PROV_NOMBRE[p])}</a>' for p in orden) + '.</p>'
-            '<p class="listas29">Escaños de cada provincia según la media de encuestas: '
-            + ' · '.join(f'<a href="{raiz}encuestas/{PROV_SLUG[p]}/">encuesta de {escape(PROV_NOMBRE[p])}</a>' for p in orden) + '.</p>')
+            + ('' if not encuesta else '<p class="listas29">Escaños de cada provincia según la media de encuestas: '
+               + ' · '.join(f'<a href="{raiz}encuestas/{PROV_SLUG[p]}/">encuesta de {escape(PROV_NOMBRE[p])}</a>' for p in orden) + '.</p>'))
 
 
 def bloque_29n_territorio(nombre, en):
@@ -602,6 +683,7 @@ def bloque_mapa(nombre, provs, raiz, comunidad):
     attr = f'data-cm="{t[1:]}"' if t.startswith('c') else f'data-pr="{t}"'
     directo = (f'<div id="part-directo" {attr} hidden style="border:1px solid var(--rule,#ddd);border-left:4px solid #c0392b;border-radius:6px;padding:12px 14px;margin:1.2rem 0 1.6rem" aria-live="polite"></div>'
                f'<script src="{raiz}generales-2026/participacion-directo.js" defer></script>')
+    directo = ''   # 14-12-2026: tras el 29N el resultado y la participación ya van arriba, en el bloque del 29N
     return (directo + '<h2 id="mapa-territorio">Mapa por municipios y secciones</h2>'
             f'<p>El partido más votado en cada municipio de {escape(nombre)} y, al acercarte, en cada sección censal. '
             'Pulsa en un municipio para ver su resultado y cambia de elección en el desplegable.</p>'
@@ -615,8 +697,9 @@ def pagina_territorio(nombre, en, provs, ruta, nivel, pasos, hijos=(), extra=(),
     df = T.MUN[T.MUN.prov.isin(provs)]
     sec = T.SEC[T.SEC.prov.isin(provs)]
     serie = T.serie(df)
-    r = serie[T.ULTIMA]
+    r = serie[T.ULTIMA]   # 2023: solo para la descripción (no se cambia sin Nacho)
     g = T.ganador(r)
+    r29 = serie[T.Y29N]
     nombre_t = con_alias(nombre, ALIAS_PROV.get(provs[0]) if tipo_txt == 'Provincia' else ALIAS_CCAA.get(ccaa))
     titulo = f'Elecciones 29N 2026 en {nombre_t}: censo y cómo votó cada municipio'   # 16-11-2026: más corto, sin perder «2026» ni «censo»
     ambito = 'la ciudad' if provs[0] in ('51', '52') else ('la comunidad' if tipo_txt == 'Comunidad' else 'la provincia')
@@ -630,22 +713,21 @@ def pagina_territorio(nombre, en, provs, ruta, nivel, pasos, hijos=(), extra=(),
     about = lugar(nombre, contenido or ESPANA)
     faq_html, faq_ld = faq([q_censo]) if q_censo else ('', None)
     ld = ld_pagina(titulo, desc, ruta, about)
-    act = ld['dateModified'] = LASTMOD[ruta] = max(ACTUALIZADO, '2026-11-24')   # 24-11: «Resultados de las elecciones generales 2026 en …»
+    act = ld['dateModified'] = LASTMOD[ruta] = max(ACTUALIZADO, ACT_29N)   # el 29N como resultado principal
     h = [cabeza(titulo, desc, ruta, [ld, faq_ld] if faq_ld else ld, nivel, nombre)]
     raiz = RAIZ_REL
     h.append(migas_html(pasos))
-    h.append(f'<p class="kicker">{tipo_txt} · Elecciones generales 1977-2023</p><h1 data-miga="{escape(nombre)}">Elecciones en {escape(nombre)}</h1>')
-    h.append(f'<p class="subtitulo">Resultados por municipio y por sección censal, voto por renta de los barrios y las 16 generales desde 1977</p>')
+    h.append(f'<p class="kicker">{tipo_txt} · Elecciones generales 1977-2026</p><h1 data-miga="{escape(nombre)}">Elecciones en {escape(nombre)}</h1>')
+    h.append(f'<p class="subtitulo">Resultados del 29N de 2026 por municipio, las {len(T.GENERALES29)} generales desde 1977 y el voto por renta de los barrios</p>')
     h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{act}">{fecha(act)}</time></p>')
     h.append(f'<p class="resumen">{tipo("Dato")}{entradilla(nombre, en, r, serie, ccaa)}</p>')
     mayor = df.sort_values('poblacion', ascending=False).iloc[0]
     h.append(f'<p><a class="vermapa" href="{raiz}?m={mayor.mun_code}">Ver {escape(mayor.municipio)} y el resto de {escape(nombre)} en el mapa por sección censal</a></p>')
-    h.append(enlace_listas(provs, raiz))
+    h.append(enlace_listas(provs, raiz, encuesta=False))
+    h.append(bloque_resultado(nombre, r29, r0=r, ancla=True, provs=provs))
     if hijos:
-        h.append('<h2>Provincias</h2>' + tabla(f'Generales de 2023 {en}, por provincia', ['Provincia', 'Participación', 'Más votado', 'Segundo'],
+        h.append('<h2>Provincias</h2>' + tabla(f'Generales del 29N de 2026 {en}, por provincia', ['Provincia', 'Participación', 'Más votado', 'Segundo'],
                                                 [hijo for hijo in hijos]))
-    h.append(bloque_29n_territorio(nombre, en))
-    h.append(bloque_resultado(nombre, r))
     h.append(bloque_mapa(nombre, provs, raiz, tipo_txt == 'Comunidad'))
     h.append(b_censo)
     h.append(bloque_serie(nombre, serie, provs))
@@ -676,7 +758,7 @@ def pagina_territorio(nombre, en, provs, ruta, nivel, pasos, hijos=(), extra=(),
              f'<li><a href="{raiz}atlas/">Atlas de las anomalías electorales</a></li></ul>')
     h.append(bloque_metodo())
     h.append(PIE)
-    return ruta, ''.join(h), {'nombre': nombre, 'ganador': g, 'r': r}
+    return ruta, ''.join(h), {'nombre': nombre, 'ganador': g, 'r': r, 'r29': r29, 'ganador29': T.ganador(r29)}
 
 
 # ---------- mapa que cambia de elección con botones (provincias de MAPA_EVOLUCION) ----------
@@ -693,7 +775,13 @@ var fig=document.currentScript.parentNode,ps=fig.querySelectorAll('.evol-svg pat
 play=fig.querySelector('.evol-play'),tit=fig.querySelector('.evol-tit'),info=fig.querySelector('.evol-info'),ley=fig.querySelector('.evol-ley'),
 cur=D.y.length-1,sel=-1,t=null;
 function pc(x){return (x/10).toFixed(1).replace('.',',')+' %'}
-function txt(k){var v=D.d[cur][k];info.textContent=D.mun[k]+' · '+D.et[cur]+': '+(v?(D.nom[cur][v[0]]=='Empate'?'empate a votos entre los dos primeros, con el '+pc(v[1])+' cada uno':D.nom[cur][v[0]]+', '+pc(v[1])):'sin datos')}
+function es(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function nv(x){return String(x).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.')}
+function dp(x){return x==null?'':', '+(x>0?'+':x<0?'\u2212':'')+(Math.abs(x)/10).toFixed(1).replace('.',',')+' puntos'}
+function txt(k){var v=D.d[cur][k],h='<b>'+es(D.mun[k])+'</b> · '+es(D.et[cur])+': ';
+if(!v){info.innerHTML=h+'sin datos';return}
+h+=D.nom[cur][v[0]]=='Empate'?'empate a votos entre los dos primeros':'ganó '+es(D.nom[cur][v[0]]);
+info.innerHTML=h+'<br>'+v[2].map(function(t){return es(D.nom[cur][t[0]])+': <b>'+nv(t[1])+'</b> votos ('+pc(t[2])+dp(t[3])+')'}).join('<br>')}
 function pinta(i){cur=i;var n={},d=D.d[i],k;for(k=0;k<ps.length;k++){var v=d[k];ps[k].setAttribute('fill',v?D.col[v[0]]:'#e4e4e4');if(v)n[v[0]]=(n[v[0]]||0)+1}
 for(k=0;k<bs.length;k++)bs[k].setAttribute('aria-pressed',k==i?'true':'false');
 tit.textContent='Generales del '+D.f[i];
@@ -708,39 +796,71 @@ pinta(cur)})();"""
 
 
 def bloque_evolucion(nombre, provs):
-    """Mapa de municipios con un botón por elección general (1977-2023): cada municipio, del color del más votado."""
+    """Mapa de municipios con un botón por elección general (1977 al 29N de 2026): cada municipio, del color del más votado.
+    Al tocar un municipio: los tres primeros con votos y porcentaje (y, el 29N, el cambio en puntos frente a 2023)."""
     trazos, alto = MS.municipios_zona(provs)
     df = T.MUN.set_index('mun_code')
     trazos = [(c, d) for c, d in trazos if c in df.index]
     cods = [c for c, _ in trazos]
-    fams = sorted({g for y in T.GENERALES for g in df.loc[cods, f'{y}_gana'].dropna()}, key=lambda g: T.FAM.index(g) if g in T.FAM else len(T.FAM))
-    datos = []
-    for y in T.GENERALES:
-        # empate: el porcentaje de cada uno de los dos primeros
-        datos.append([[fams.index(v), round(float(df.at[c, f'{y}_{v}'] if v != 'EMPATE' else max(df.at[c, f'{y}_{k}'] for k in T.FAM if k != 'OTROS' and f'{y}_{k}' in df)) * 1000)] if isinstance(v, str) else None
-                      for c, v in df.loc[cods, f'{y}_gana'].items()])
+    ANIOS = T.GENERALES29
+    reg = REGIONAL.get(PROV_CCAA.get(provs[0]), {}) if len(provs) == 1 else {}
+    et = lambda y: '29N 2026' if y == T.Y29N else T.etiqueta(y)
+    # en Cataluña, el PSC con su nombre, y Junts desde 2019 (antes, CiU con el de la familia)
+    nomf = lambda c, y: reg[c] if c in reg and (c != 'JUNTS' or y >= '2019') else T.nombre_familia(c, y)
 
-    def frase(y):
-        n = df.loc[cods, f'{y}_gana'].value_counts().drop('EMPATE', errors='ignore')
-        return f'{escape(T.nombre_familia(n.index[0], y))} fue el más votado en {num(n.iloc[0])} de los {num(len(cods))} municipios'
-    primera, ultima = T.GENERALES[0], T.ULTIMA
-    js = {'y': T.GENERALES, 'et': [T.etiqueta(y) for y in T.GENERALES], 'f': [T.FECHA[y] for y in T.GENERALES], 'col': [T.COLOR[c] for c in fams],
-          'nom': [[T.nombre_familia(c, y) for c in fams] for y in T.GENERALES], 'mun': [df.at[c, 'municipio'] for c in cods], 'd': datos}
+    def filas(c, y):
+        """[(familia, votos, % sobre válido)] de los tres primeros."""
+        r = [(k, df.at[c, f'{y}_v{k}'], df.at[c, f'{y}_{k}']) for k in T.FAM
+             if k != 'OTROS' and f'{y}_v{k}' in df and pd.notna(df.at[c, f'{y}_v{k}']) and df.at[c, f'{y}_v{k}'] > 0]
+        return sorted(r, key=lambda x: -x[1])[:3]
+
+    gana = {y: df.loc[cods, f'{y}_gana'].dropna().to_dict() for y in ANIOS}
+    usadas = {g for y in ANIOS for g in gana[y].values()} | {k for y in ANIOS for c in gana[y] for k, _, _ in filas(c, y)}
+    fams = sorted(usadas, key=lambda g: T.FAM.index(g) if g in T.FAM else len(T.FAM))
+    datos = []
+    for y in ANIOS:
+        fila = []
+        for c in cods:
+            g = gana[y].get(c)
+            if not isinstance(g, str):
+                fila.append(None)
+                continue
+            fs = filas(c, y)
+            top = [[fams.index(k), int(n), round(float(x) * 1000)] for k, n, x in fs]
+            if y == T.Y29N:   # cambio frente a 2023, en décimas de punto (familia sin voto en 2023: sin cambio)
+                for t, (k, _, x) in zip(top, fs):
+                    a = df.at[c, f'{T.ULTIMA}_{k}'] if f'{T.ULTIMA}_{k}' in df else None
+                    t.append(round(float(x) * 1000) - round(float(a) * 1000) if a is not None and pd.notna(a) and a > 0 else None)
+            fila.append([fams.index(g), top[0][2] if top else 0, top])
+        datos.append(fila)
+
+    def frase(y, tres=False):
+        n = pd.Series(gana[y]).value_counts().drop('EMPATE', errors='ignore')
+        nm = lambda k: escape(nomf(k, y))
+        art = lambda k: ('el ' if nm(k) in ('PP', 'PSOE', 'PSC', 'PNV', 'BNG') else '') + nm(k)
+        out = f'{art(n.index[0])} fue el más votado en {num(n.iloc[0])} de los {num(len(cods))} municipios'
+        if tres and len(n) > 2:
+            out += f', {art(n.index[1])} en {num(n.iloc[1])} y {art(n.index[2])} en {num(n.iloc[2])}'
+        return out
+    primera = T.GENERALES[0]
+    js = {'y': ANIOS, 'et': [et(y) for y in ANIOS], 'f': [T.FECHA[y] for y in ANIOS], 'col': [T.COLOR[c] for c in fams],
+          'nom': [[nomf(c, y) for c in fams] for y in ANIOS], 'mun': [df.at[c, 'municipio'] for c in cods], 'd': datos}
     paths = ''.join(f'<path d="{d}"/>' for _, d in trazos)
-    botones = ''.join(f'<button type="button" data-i="{i}" aria-pressed="{"true" if y == ultima else "false"}">{T.etiqueta(y)}</button>'
-                      for i, y in enumerate(T.GENERALES))
+    botones = ''.join(f'<button type="button" data-i="{i}" aria-pressed="{"true" if y == T.Y29N else "false"}">{et(y)}</button>'
+                      for i, y in enumerate(ANIOS))
     return ('<h2 id="mapa-eleccion">El mapa, elección a elección</h2>'
-            + p_('Dato', f'Cada municipio de {escape(nombre)}, del color del partido más votado en cada elección general desde 1977. '
-                 f'En {T.etiqueta(primera)}, {frase(primera)}; en {T.etiqueta(ultima)}, {frase(ultima)}. '
-                 'Pulsa un año, o el botón de reproducir para verlo cambiar; toca un municipio para ver su resultado.')
+            + p_('Dato', f'Cada municipio de {escape(nombre)}, del color del partido más votado en cada elección general desde 1977 hasta la del 29 de noviembre de 2026. '
+                 f'El 29N, {frase(T.Y29N, True)}; en {T.etiqueta(T.ULTIMA)}, {frase(T.ULTIMA)}, y en {T.etiqueta(primera)}, {frase(primera)}. '
+                 'Pulsa un año, o el botón de reproducir para verlo cambiar; toca un municipio para ver los votos de los tres primeros.')
             + '<figure class="evol"><div class="evol-bot" role="group" aria-label="Elección">'
             + '<button type="button" class="evol-play" aria-label="Reproducir">&#9654;</button>' + botones + '</div>'
             + '<p class="evol-tit" aria-live="polite"></p>'
             + f'<svg viewBox="0 0 {MS.W} {alto}" class="graf mapa evol-svg" role="img" aria-label="Partido más votado en cada municipio de {escape(nombre)}, por elección general">'
             + f'<g stroke="var(--bg, #fff)" stroke-width="0.5" stroke-linejoin="round">{paths}</g></svg>'
             + '<p class="evol-info">Toca un municipio.</p><p class="leyenda-mapa evol-ley"></p>'
-            + '<figcaption>Partido más votado en cada municipio en las elecciones al Congreso de 1977 a 2023, con las familias de partidos del resto de la página. '
-              'En gris, municipios sin datos en los ficheros de Interior. Fuente: Ministerio del Interior.</figcaption>'
+            + '<figcaption>Partido más votado en cada municipio en las elecciones al Congreso de 1977 al 29 de noviembre de 2026, con las familias de partidos del resto de la página. '
+              'Porcentajes sobre el voto válido. El 29N, escrutinio provisional del Ministerio del Interior, sin el voto desde el extranjero, '
+              'y el cambio es en puntos frente a 2023. En gris, municipios sin datos en los ficheros de Interior. Fuente: Ministerio del Interior.</figcaption>'
             + f'<style>{EVOL_CSS}</style>'
             + '<script>(function(){var D=' + json.dumps(js, ensure_ascii=False, separators=(',', ':')) + ';' + EVOL_JS + '</script></figure>')
 
@@ -768,7 +888,7 @@ def territorios():
                     ex.append(('../../../abstencion.html', '¿Quién no vota en Cataluña? La abstención por sección censal, cruzada con renta, edad y origen', 'Reportaje'))
                 ruta, html, info = pagina_territorio(pn, f'en la provincia de {pn}', [p], ruta, 3, pasos, extra=ex, tipo_txt='Provincia', contenido=contenido, ccaa=slug)
                 paginas.append((ruta, html))
-                hijos.append(fila_resumen(f'<a href="{PROV_SLUG[p]}/">{escape(pn)}</a>', info['r']))
+                hijos.append(fila_resumen(f'<a href="{PROV_SLUG[p]}/">{escape(pn)}</a>', info['r29']))
         ruta = f'elecciones/{slug}/'
         ruta, html, info = pagina_territorio(nombre, en, provs, ruta, 2, [('../../', 'Inicio'), ('../', 'Elecciones')], hijos=hijos, extra=extra, ccaa=slug)
         paginas.append((ruta, html))
@@ -864,18 +984,22 @@ def pagina_ciudad(cod):
     qs_faq = preguntas_29n(nombre, cod) + ([q_censo] if q_censo else [])
     faq_html, faq_ld = faq(qs_faq) if qs_faq else ('', None)
     ld = ld_pagina(titulo, desc, ruta, about)
-    ld['dateModified'] = LASTMOD[ruta] = ACT_MUN
+    ld['dateModified'] = LASTMOD[ruta] = ACT_29N
     h = [cabeza(titulo, desc, ruta, [ld, faq_ld], nivel, nombre)]
     raiz = RAIZ_REL
     h.append(migas_html([(raiz, 'Inicio'), (raiz + 'municipio/', 'Municipios'), (raiz + f'municipio/{PROV_SLUG[p]}/', PROV_NOMBRE[p])]))
     h.append(f'<p class="kicker">{"Capital de provincia" if cod in CAPITALES else "Municipio"} · Elecciones generales del 29N de 2026</p>'
              f'<h1 data-miga="{escape(nombre)}">Resultados de las elecciones generales 2026 en {escape(nombre)}</h1>')
-    h.append(f'<p class="subtitulo">{"Censo para el 29N, r" if b_censo else "R"}esultados por {"barrio y " if b_sec else ""}sección censal, {"voto por renta, " if b_renta else ""}municipales frente a generales y las 16 generales desde 1977</p>')
-    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_MUN}">{fecha(ACT_MUN)}</time></p>')
+    h.append(f'<p class="subtitulo">Resultados del 29N, {"censo, " if b_censo else ""}resultados por {"barrio y " if b_sec else ""}sección censal, {"voto por renta, " if b_renta else ""}municipales frente a generales y las {len(anios(serie))} generales desde 1977</p>')
+    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_29N}">{fecha(ACT_29N)}</time></p>')
     h.append(f'<p class="resumen">{tipo("Dato")}{entradilla(nombre, f"en {nombre}", r, serie, ccaa)}</p>')
-    h.append(bloque_directo(nombre, cod, r))   # arriba: es lo que promete el título
-    h.append(bloque_resultado(nombre, r))       # y justo debajo, con qué se compara: 2023
-    comp = 'más' if r['part'] > rp['part'] + 0.005 else ('menos' if r['part'] < rp['part'] - 0.005 else 'casi lo mismo')
+    if ultima(serie) == T.Y29N:   # 14-12 (Nacho): el 29N como resultado, con el cambio frente a 2023 (antes, el recuadro del directo y debajo 2023)
+        r, rp = serie[T.Y29N], T.resultado(prov_df, T.Y29N)
+        h.append(bloque_resultado(nombre, r, r0=serie[T.ULTIMA], ancla=True, h2='Voto por partido el 29N y cambio frente a 2023', provs=(cod[:2],)))
+    else:
+        h.append(bloque_directo(nombre, cod, r))
+        h.append(bloque_resultado(nombre, r))
+    comp = 'más' if r['part'] > rp['part'] + 0.0005 else ('menos' if r['part'] < rp['part'] - 0.0005 else 'lo mismo')
     conjunto = CCAA[ccaa][1][3:] if uni else f'la provincia de {con_alias(nprov, ALIAS_PROV.get(p))}'
     h.append(p_('Dato', f'{escape(nombre)} votó {comp} que el conjunto de {escape(conjunto)} ({pct(rp["part"])}). '
                 f'Tiene {num(fila.poblacion)} habitantes (padrón municipal del INE, 2023) y {num(len(sec)) + " secciones censales" if len(sec) > 1 else "una sola sección censal"}.'))
@@ -912,7 +1036,7 @@ def pagina_ciudad(cod):
            f'<li><a href="{raiz}elecciones/mapa-electoral-seccion-censal/">Mapa electoral de España por sección censal</a></li>',
            f'<li><a href="{raiz}elecciones/que-voto-tu-calle/">Resultados calle a calle: qué votó tu sección censal desde 2004</a></li>']
     h.append('<h2>Más datos</h2><ul>' + ''.join(li) + '</ul>')
-    h.append(bloque_metodo(ACT_MUN))
+    h.append(bloque_metodo(ACT_29N))
     h.append(PIE)
     return ruta, ''.join(h)
 
@@ -1078,13 +1202,15 @@ def pagina_pueblo(cod):
     about = lugar(nombre, lugar(nprov, ESPANA))
     about['@type'] = 'City'
     ld = ld_pagina(titulo, desc, ruta, about)
-    ld['datePublished'] = ld['dateModified'] = LASTMOD[ruta] = PUEBLOS_PUBLICADO
+    ld['datePublished'] = PUEBLOS_PUBLICADO
+    ld['dateModified'] = LASTMOD[ruta] = ACT_29N   # 14-12: la serie llega al 29N
     cab = cabeza(titulo, desc, ruta, [ld], nivel, nombre)   # sin FAQ: repetiría la tabla del 29N en 5.000 páginas
     cab = re.sub(r'<style>.*?</style>', f'<link rel="stylesheet" href="{raiz}{CSS_FICHA}">', cab, count=1, flags=re.S)
     h = [cab, migas_html([(raiz, 'Inicio'), (raiz + 'municipio/', 'Municipios'), (raiz + f'municipio/{PROV_SLUG[p]}/', PROV_NOMBRE[p])])]
     h.append(f'<p class="kicker">Municipio · Elecciones generales del 29N de 2026</p>'
              f'<h1 data-miga="{escape(nombre)}">Resultados de las elecciones generales 2026 en {escape(nombre)}</h1>')
-    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Publicado el <time datetime="{PUEBLOS_PUBLICADO}">{fecha(PUEBLOS_PUBLICADO)}</time></p>')
+    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Publicado el <time datetime="{PUEBLOS_PUBLICADO}">{fecha(PUEBLOS_PUBLICADO)}</time>'
+             f' · Actualizado el <time datetime="{ACT_29N}">{fecha(ACT_29N)}</time></p>')
     if sin29:
         h.append(f'<p class="resumen">{tipo("Dato")}En el escrutinio provisional del 29N del Ministerio del Interior, la mesa de {escape(nombre)} '
                  f'figura sin escrutar: 0 de sus {num(m26.censo)} electores contados. {entradilla(nombre, f"en {nombre}", r, serie, ccaa)}</p>')
@@ -1093,7 +1219,8 @@ def pagina_pueblo(cod):
     h.append(f'<p class="aviso-pocos">{escape(nombre)} tiene {num(fila.poblacion)} habitantes (padrón del INE, 2023): con tan pocos votantes, '
              'unos pocos votos mueven varios puntos los porcentajes.</p>')
     h.append('' if sin29 else bloque_pueblo_29n(nombre, cod))
-    h.append(bloque_resultado(nombre, r, grafico=False))
+    if sin29:   # con el 29N, la tabla de arriba ya lleva 2023 al lado de cada candidatura (14-12)
+        h.append(bloque_resultado(nombre, r, grafico=False))
     h.append(f'<p><a class="vermapa" href="{raiz}?m={cod}">Ver {escape(nombre)} en el mapa</a></p>')
     h.append(bloque_serie(nombre, serie, [p], grafico=False))   # la tabla con las 16 generales; el gráfico de líneas pesa 4 KB por página
     h.append(bloque_vecinos_29n(nombre, cod, raiz))
@@ -1469,7 +1596,7 @@ def bloque_censo(nombre, cods, ambito='el municipio', provincias=(), en=None):
     en = en or f'en {nombre}'
     de = re.sub(r'^de el ', 'del ', 'de ' + en[3:])
     en_el = 'en él' if ambito.startswith('el ') else 'en ella'
-    txt = (f'Para las generales del 29 de noviembre de 2026, el censo electoral {escape(de)} es de {num(total)} electores: '
+    txt = (f'Para las generales del 29 de noviembre de 2026, el censo electoral {escape(de)} fue de {num(total)} electores: '
            f'{num(cer)} viven en {ambito} y {num(cera)} están inscritos {en_el} pero viven en el extranjero (CERA).')
     if t23:
         d = total - t23
@@ -1484,9 +1611,9 @@ def bloque_censo(nombre, cods, ambito='el municipio', provincias=(), en=None):
         tab = tabla(f'Censo electoral de las generales de 2026 {escape(en)}, por provincia', ['Provincia', 'Residentes en España', 'En el extranjero', 'Total', 'Cambio desde 2023'], filas)
     html_ = ('<h2 id="censo">Censo electoral para el 29N</h2>' + p_('Dato', txt) + tab
              + f'<p class="leyenda">Fuente: INE, Oficina del Censo Electoral, <a href="{CENSO_INE}">censo de consulta de las generales de 2026</a> y el de 2023, por municipio. '
-               'Es el censo que se expone para consultas y reclamaciones antes de la votación; el definitivo puede variar ligeramente. '
+               'Es el censo que se expuso para consultas y reclamaciones antes de la votación; el definitivo pudo variar ligeramente. '
                'Los electores que viven en el extranjero votan desde allí y su voto se suma al de la provincia, no al resultado de cada municipio.</p>')
-    q = (f'¿Cuántos electores hay {en} para las elecciones del 29N?',
+    q = (f'¿Cuántos electores había {en} en las elecciones del 29N?',
          f'{num(total)}, según el censo de consulta del INE: {num(cer)} residentes en {ambito} y {num(cera)} residentes en el extranjero.')
     return html_, q
 
@@ -1877,7 +2004,8 @@ def tema_votar():
     h.append(migas_html([('../../', 'Inicio'), ('../', 'Elecciones')]))
     h.append('<p class="kicker">Guía práctica · 29 de noviembre de 2026</p><h1 data-miga="Cómo votar el 29N">Dónde y cómo votar el 29N</h1>')
     h.append('<p class="subtitulo">Tu colegio y tu mesa, qué llevar, el voto por correo paso a paso y los permisos si trabajas o te toca mesa</p>')
-    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACTUALIZADO}">{fecha(ACTUALIZADO)}</time></p>')
+    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_29N}">{fecha(ACT_29N)}</time></p>')
+    h.append(aviso_29n(raiz))
     h.append(f'<p class="resumen">{tipo("Dato")}Las generales se votan el domingo 29 de noviembre de 2026, de 9.00 a 20.00, en el colegio que asigna la Oficina del Censo Electoral. '
              'Quien no pueda ir ese día puede pedir el voto por correo hasta el 19 de noviembre y enviarlo hasta el 25.</p>')
 
@@ -2045,7 +2173,8 @@ def tema_tarjeta():
     h.append(migas_html([('../../', 'Inicio'), ('../', 'Elecciones')]))
     h.append('<p class="kicker">Guía práctica · 29 de noviembre de 2026</p><h1 data-miga="Tarjeta censal 29N">La tarjeta censal del 29N y cómo votó tu sección</h1>')
     h.append('<p class="subtitulo">Cuándo llega, qué trae, qué hacer si no te llega y qué se votó en 2023 en la sección que aparece en ella</p>')
-    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACTUALIZADO}">{fecha(ACTUALIZADO)}</time></p>')
+    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_29N}">{fecha(ACT_29N)}</time></p>')
+    h.append(aviso_29n(raiz))
     h.append(f'<p class="resumen">{tipo("Dato")}La Oficina del Censo Electoral envía del 2 al 10 de noviembre la tarjeta censal de las generales del 29N: dice en qué colegio, sección y mesa vota cada elector. '
              'No hace falta para votar. Con la sección que trae, aquí puedes ver cómo votaron en 2023 tus vecinos de sección.</p>')
     h.append(f'<style>{TARJETA_CSS}</style>'
@@ -2123,7 +2252,8 @@ def tema_mesa():
     h.append(migas_html([('../../', 'Inicio'), ('../', 'Elecciones')]))
     h.append('<p class="kicker">Guía práctica · 29 de noviembre de 2026</p><h1 data-miga="Mesa electoral 29N">La mesa electoral del 29N, paso a paso</h1>')
     h.append('<p class="subtitulo">El sorteo, cómo te enteras, cuándo y cómo librarte, qué hay que hacer el domingo y cuánto se cobra</p>')
-    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACTUALIZADO}">{fecha(ACTUALIZADO)}</time></p>')
+    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_29N}">{fecha(ACT_29N)}</time></p>')
+    h.append(aviso_29n(raiz))
     h.append(f'<p class="resumen">{tipo("Dato")}Los ayuntamientos sortean del 31 de octubre al 4 de noviembre a los presidentes y vocales de las mesas del 29N, y notifican la designación en los tres días siguientes. '
              f'En las generales de 2023 hubo {num(total23)} mesas en España, sin contar las de residentes en el extranjero; para estas se prevén 61.033 (<a href="{CLM24_MESAS}">CLM24</a>).</p>')
     h.append('<h2 id="sorteo">El sorteo y la notificación</h2>'
@@ -2207,7 +2337,8 @@ def tema_correo():
     h.append(migas_html([('../../', 'Inicio'), ('../', 'Elecciones')]))
     h.append('<p class="kicker">Guía práctica · 29 de noviembre de 2026</p><h1 data-miga="Voto por correo 29N">Voto por correo para el 29N</h1>')
     h.append('<p class="subtitulo">Quién puede, dónde se pide, con qué documento y los plazos para residentes en España y en el extranjero</p>')
-    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACTUALIZADO}">{fecha(ACTUALIZADO)}</time></p>')
+    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_29N}">{fecha(ACT_29N)}</time></p>')
+    h.append(aviso_29n(raiz))
     h.append(f'<p class="resumen">{tipo("Dato")}Quien no pueda ir a votar el domingo 29 de noviembre puede pedir el voto por correo hasta el 19 de noviembre en cualquier oficina de Correos '
              'y enviarlo hasta el 25. La documentación llega del 9 al 22 de noviembre a la dirección que se indique.</p>')
     h.append('<h2 id="pedirlo">Cómo se pide</h2>'
@@ -2313,13 +2444,14 @@ def indice(resumen):
     partes = [{'@type': 'WebPage', 'name': f'Elecciones en {i["nombre"]}', 'url': BASE + f'elecciones/{s}/'} for s, i in resumen.items()]
     h = [cabeza(titulo, desc, 'elecciones/', ld_pagina(titulo, desc, 'elecciones/', ESPANA, partes), 1, 'Elecciones')]
     h.append(migas_html([('../', 'Inicio')]))
-    h.append(f'<p class="kicker">Elecciones generales 1977-2023</p><h1 data-miga="Elecciones por territorio">Elecciones en España por comunidad y provincia</h1>')
-    h.append(f'<p class="resumen">{tipo("Dato")}Una página por comunidad autónoma y por provincia con el resultado de las generales de 2023, la serie de las 16 elecciones '
-             f'al Congreso desde 1977, cómo vota cada grupo de barrios según su renta y los municipios principales. En el conjunto de España, en 2023 votó el '
-             f'{pct(T.ESPANA["part"])} del censo residente y el PP fue el más votado con el {pct(T.ESPANA["pct"]["PP"])}.</p>')
+    e29 = T.ESPANA29
+    h.append(f'<p class="kicker">Elecciones generales 1977-2026</p><h1 data-miga="Elecciones por territorio">Elecciones en España por comunidad y provincia</h1>')
+    h.append(f'<p class="resumen">{tipo("Dato")}Una página por comunidad autónoma y por provincia con el resultado de las generales del 29 de noviembre de 2026 y el cambio frente a 2023, la serie de las {len(T.GENERALES29)} elecciones '
+             f'al Congreso desde 1977, cómo vota cada grupo de barrios según su renta y los municipios principales. En el conjunto de España, el 29N votó el '
+             f'{pct(e29["part"])} del censo residente y el PP fue el más votado con el {pct(e29["pct"]["PP"])} (escrutinio provisional, sin el voto desde el extranjero).</p>')
     h.append(f'<p><a class="vermapa" href="../">Abrir el mapa electoral calle a calle, por sección censal</a></p>')
-    filas = [fila_resumen(f'<a href="{s}/">{escape(i["nombre"])}</a>', i['r']) for s, i in resumen.items()]
-    h.append('<h2>Comunidades autónomas</h2>' + tabla('Generales de 2023 por comunidad autónoma', ['Comunidad', 'Participación', 'Más votado', 'Segundo'], filas))
+    filas = [fila_resumen(f'<a href="{s}/">{escape(i["nombre"])}</a>', i['r29']) for s, i in resumen.items()]
+    h.append('<h2>Comunidades autónomas</h2>' + tabla('Generales del 29N de 2026 por comunidad autónoma', ['Comunidad', 'Participación', 'Más votado', 'Segundo'], filas))
     li = []
     for p in sorted(PROV_SLUG, key=lambda p: PROV_SLUG[p]):
         u = ruta_provincia(p)[len('elecciones/'):]
@@ -2334,9 +2466,9 @@ def indice(resumen):
              'Las piezas agrupadas por tema: <a href="../temas/">temas</a>.</p>')
     h.append('<h2>Por tema</h2><ul>'
              '<li><a href="elecciones-29n-2026/">Elecciones generales del 29N de 2026</a>: fecha, campaña y diputados por provincia</li>'
-             '<li><a href="resultados-elecciones-generales-2026/">Resultados de las elecciones generales de 2026</a>: los del 29N, en cuanto se conozcan, y el resultado de 2023</li>'
+             '<li><a href="resultados-elecciones-generales-2026/">Resultados de las elecciones generales de 2026</a>: los del 29N, provincia a provincia, frente a los de 2023</li>'
              '<li><a href="resultados-elecciones-por-municipio/">Resultados de las elecciones por municipio</a>: quién ganó en cada pueblo y ciudad desde 1977</li>'
-             '<li><a href="censo-electoral-2026/">Censo electoral de 2026</a>: cuántos electores votan el 29N en cada provincia y municipio</li>'
+             '<li><a href="censo-electoral-2026/">Censo electoral de 2026</a>: cuántos electores podían votar el 29N en cada provincia y municipio</li>'
              '<li><a href="participacion-electoral-por-barrio/">Participación electoral por barrio</a>: dónde se vota más y dónde menos</li>'
              '<li><a href="que-voto-tu-calle/">Qué votó tu calle</a>: busca tu dirección y mira el voto de tu sección censal</li>'
              '<li><a href="mapa-electoral-seccion-censal/">Mapa electoral de España por sección censal</a>: qué es una sección, qué datos tiene cada una y cómo consultarlas</li>'
@@ -2595,138 +2727,159 @@ def tema_29n(resumen):
     titulo = 'Elecciones 29N 2026: mapa, escaños por provincia y por partido, fecha y resultados de 2023'
     desc = ('Las elecciones generales se celebran el domingo 29 de noviembre de 2026. Fechas de la campaña, los 350 diputados provincia a provincia '
             '(Madrid gana uno y Cádiz lo pierde), cuántos escaños tiene cada partido, cuántos votos cuesta un escaño y mapas del resultado de 2023.')
-    pt = SIS['partidos']
-    esc = {x['partido']: x['escanos'] for x in pt}
-    vpe = {x['partido']: x['votos_por_escano'] for x in pt}
-    qs = [('¿Cuándo son las elecciones generales de 2026?',
-           f'El domingo 29 de noviembre de 2026. Las convoca el <a href="{BOE_29N}">Real Decreto 806/2026</a>, publicado en el BOE el 6 de octubre, que disuelve el Congreso y el Senado elegidos el 23 de julio de 2023.'),
-          ('¿Cuándo empieza la campaña electoral?',
-           'La campaña dura quince días: empieza a las cero horas del viernes 13 de noviembre y termina a las doce de la noche del viernes 27 de noviembre.'),
-          ('¿Cuántos diputados se eligen y qué cambia respecto a 2023?',
-           'Se eligen 350 diputados en 52 circunscripciones. Respecto a 2023, Madrid pasa de 37 a 38 y Cádiz de 9 a 8; el resto de provincias reparte los mismos escaños.'),
-          ('¿Cuántos diputados elige cada provincia en 2026?',
-           'De mayor a menor: ' + diputados_por_provincia()),
-          ('¿Cuántos diputados tiene cada partido?',
-           'En el Congreso elegido en 2023: ' + '; '.join(f'{x["partido"]}, {x["escanos"]}' for x in SIS['partidos'] if x['escanos']) + '. '
-           'Son los escaños de cada candidatura el día de las elecciones; algunos diputados cambiaron después de grupo parlamentario.'),
-          ('¿Cuántos escaños tiene Podemos en el Congreso?',
-           f'Podemos no se presentó con siglas propias en 2023: fue dentro de Sumar, que sacó {esc["Sumar"]} diputados. Cinco de ellos eran de Podemos y en diciembre de 2023 '
-           'dejaron el grupo de Sumar y pasaron al Grupo Mixto. El 29N Podemos y Sumar se presentan por separado, así que el reparto de 2023 no dice cuántos escaños sacará cada uno.'),
-          ('¿Cuántos escaños tienen Vox y Junts?',
-           f'Vox obtuvo {esc["Vox"]} diputados en 2023, la tercera fuerza, y Junts, {esc["Junts"]}. '
-           'Son los escaños que conservan hasta que se constituyan las nuevas Cortes el 23 de diciembre de 2026.'),
-          ('¿Cuántos votos hacen falta para un escaño?',
-           f'Depende de la provincia y del partido. En 2023 al PP cada diputado le costó {num(vpe["PP"])} votos de media, al PSOE {num(vpe["PSOE"])}, a Vox {num(vpe["Vox"])} y a Sumar {num(vpe["Sumar"])}; '
-           f'los partidos que concentran su voto en pocas provincias, como Junts ({num(vpe["Junts"])}) o el PNV ({num(vpe["PNV"])}), necesitan menos. No hay un mínimo fijo: la ley D\'Hondt reparte los escaños de cada provincia por separado, '
-           'y solo cuentan las candidaturas que superan el 3 % del voto válido en esa provincia.'),
+    R = r29()
+    W = R.W
+    Y = T.Y29N
+
+    def por_familia(c):
+        v, e = {}, {}
+        for sig, vv, ee in c:
+            f = R.familia(sig)
+            v[f] = v.get(f, 0) + vv
+            e[f] = e.get(f, 0) + ee
+        return v, e
+    to = W['ambitos']['TO']
+    v26, e26 = por_familia(to['c'])
+    val26 = sum(v26.values()) + to['bl']
+    nomf = lambda f: R.NOMBRE.get(f, f)
+    orden26 = sorted(v26, key=lambda f: (-e26[f], -v26[f]))
+    con_esc = [f for f in orden26 if e26[f]]
+    esc23 = {x['partido']: x['escanos'] for x in SIS['partidos']}
+    vot23 = {x['partido']: x['votos'] for x in SIS['partidos']}
+    pct23 = {x['partido']: x['pct'] for x in SIS['partidos']}
+    N23 = {'PP': 'PP', 'PSOE': 'PSOE', 'VOX': 'Vox', 'FA': 'Sumar', 'ERC': 'ERC', 'JUNTS': 'Junts', 'BILDU': 'EH Bildu', 'PNV': 'PNV', 'BNG': 'BNG', 'CC': 'CC'}
+    E26P = {p: por_familia(W['ambitos']['PR'][p]['c'])[1] for p in ESCANOS_2026}
+    assert sum(e26.values()) == 350 and all(sum(d.values()) == ESCANOS_2026[p] for p, d in E26P.items())
+    pp, ps, vx = e26['PP'], e26['PSOE'], e26['VOX']
+    pcf = lambda f: v26[f] / val26
+    e = T.ESPANA
+    e29 = T.ESPANA29
+    vpe26 = {f: v26[f] / e26[f] for f in con_esc}
+    qs = [('¿Cuándo fueron las elecciones generales de 2026?',
+           f'El domingo 29 de noviembre de 2026. Las convocó el <a href="{BOE_29N}">Real Decreto 806/2026</a>, publicado en el BOE el 6 de octubre, que disolvió el Congreso y el Senado elegidos el 23 de julio de 2023.'),
+          ('¿Quién ganó las elecciones del 29N?',
+           f'El PP, con el {pct(pcf("PP"))} del voto válido y {pp} diputados, según el escrutinio provisional del Ministerio del Interior. '
+           f'El PSOE quedó segundo, con el {pct(pcf("PSOE"))} y {ps}, y Vox tercero, con el {pct(pcf("VOX"))} y {vx}.'),
+          ('¿Cuántos diputados sacó cada partido?',
+           '; '.join(f'{nomf(f)}, {e26[f]}' for f in con_esc) + '. Son los escaños del escrutinio provisional, sin el voto desde el extranjero; '
+           'son definitivos cuando las juntas electorales proclaman a los electos.'),
+          ('¿Cuántos diputados elige cada provincia?',
+           'De mayor a menor: ' + diputados_por_provincia() + ' Respecto a 2023, Madrid pasó de 37 a 38 y Cádiz de 9 a 8.'),
+          ('¿Cuántos escaños sacó Podemos?',
+           f'Ninguno con sus siglas: la lista de Podemos sumó {num(v26.get("PODEMOS", 0))} votos en toda España. En la Comunitat Valenciana, Podem fue dentro de la coalición de Compromís, '
+           'que se cuenta aquí con el Frente Amplio.'),
           ('¿Cuántos escaños hacen falta para la mayoría absoluta?',
-           '176 de 350. En 2023 ningún partido se acercó: el PP sacó 137 y el PSOE 121, y la investidura de Pedro Sánchez salió adelante con 179 votos a favor en noviembre de 2023.'),
+           f'176 de 350. Ningún partido la alcanzó: el PP sacó {pp} y el PSOE {ps}. PP y Vox suman {pp + vx}, contando los dos diputados de la lista conjunta de UPN y PP en Navarra.'),
+          ('¿Cuántos votos hicieron falta para un escaño?',
+           f'Depende de la provincia y del partido. El 29N cada diputado le costó al PP {num(round(vpe26["PP"]))} votos de media, al PSOE {num(round(vpe26["PSOE"]))}, a Vox {num(round(vpe26["VOX"]))} '
+           f'y al Frente Amplio {num(round(vpe26["FA"]))}; los partidos que concentran su voto en pocas provincias, como Junts ({num(round(vpe26["JUNTS"]))}) o el PNV ({num(round(vpe26["PNV"]))}), necesitan menos. '
+           'La ley D\'Hondt reparte los escaños de cada provincia por separado, y solo cuentan las candidaturas que superan el 3 % del voto válido en esa provincia.'),
           ('¿Cuántos senadores elige cada provincia?',
            'Cuatro en cada provincia; tres en Gran Canaria, Mallorca y Tenerife; uno en Ibiza-Formentera, Menorca, Fuerteventura, La Gomera, El Hierro, Lanzarote y La Palma, y dos en Ceuta y en Melilla.'),
           ('¿Cuándo se constituyen las nuevas Cortes?',
            'El 23 de diciembre de 2026, a las diez de la mañana, según el decreto de convocatoria.'),
-          ('¿Dónde puedo ver cómo votó mi barrio?',
-           'En el mapa de Mapa Electoral: escribe tu calle y número en el buscador y pulsa en tu sección censal. La noche del 29N el mapa mostrará el recuento en directo.')]
+          ('¿Dónde puedo ver cómo votó mi barrio el 29N?',
+           'En el mapa de Mapa Electoral: escribe tu calle y número en el buscador y pulsa en tu sección censal.')]
     faq_html, faq_ld = faq(qs)
     ld = ld_pagina(titulo, desc, ruta, ESPANA)
-    act = ld['dateModified'] = max(ACTUALIZADO, '2026-10-28')   # respuestas a búsquedas de escaños
+    act = ld['dateModified'] = LASTMOD[ruta] = ACT_29N
     h = [cabeza(titulo, desc, ruta, [ld, faq_ld], 2, 'Elecciones 29N 2026', imagen_og(ruta))]
     raiz = RAIZ_REL
     h.append(migas_html([('../../', 'Inicio'), ('../', 'Elecciones')]))
     h.append('<p class="kicker">Elecciones generales · 29 de noviembre de 2026</p><h1 data-miga="Elecciones 29N 2026">Elecciones generales del 29N de 2026</h1>')
-    h.append('<p class="subtitulo">Cuándo se vota, cuántos diputados elige cada provincia y cómo votó cada territorio en 2023, el punto de partida</p>')
+    h.append('<p class="subtitulo">Quién ganó, cuántos diputados sacó cada partido en cada provincia y qué cambió frente a 2023</p>')
     h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{act}">{fecha(act)}</time></p>')
     h.append(foto_html(ruta, raiz))
-    e = T.ESPANA
-    h.append(f'<p class="resumen">{tipo("Dato")}Las elecciones al Congreso y al Senado se celebran el domingo 29 de noviembre de 2026, convocadas por el '
-             f'<a href="{BOE_29N}">Real Decreto 806/2026</a> (BOE del 6 de octubre). La campaña va del viernes 13 al viernes 27 de noviembre. '
-             f'Se eligen 350 diputados: Madrid gana uno, hasta 38, y Cádiz pierde uno, hasta 8. En 2023 votó el {pct(e["part"])} del censo residente y el PP fue el más votado, con el {pct(e["pct"]["PP"])}.</p>')
-    h.append(f'<p><a class="vermapa" href="{raiz}">Abrir el mapa electoral calle a calle</a> <a class="vermapa" href="{raiz}generales-2026/metodologia.html#descargas">Descargar los datos</a></p>')
-    h.append('<p>Son las decimosextas elecciones generales desde 1977 y las primeras desde las del 23 de julio de 2023, que dejaron un Congreso sin mayoría de dos bloques. '
-             'Esta página reúne lo que se sabe del calendario y del reparto de escaños, y el resultado de 2023 provincia a provincia, que es el punto de partida de cada partido. '
-             'Cada provincia, comunidad y municipio de más de 1.000 habitantes tiene su propia página con el voto barrio a barrio y la serie desde 1977.</p>')
+    dp = round(e29['part'] * 1000) - round(e['part'] * 1000)
+    h.append(f'<p class="resumen">{tipo("Dato")}El PP ganó las elecciones generales del domingo 29 de noviembre de 2026 con el {pct(pcf("PP"))} del voto válido y {pp} diputados, '
+             f'por delante del PSOE ({pct(pcf("PSOE"))} y {ps}) y de Vox ({pct(pcf("VOX"))} y {vx}). Ningún partido llegó a la mayoría absoluta, 176; PP y Vox suman {pp + vx}. '
+             f'Votó el {pct(e29["part"])} del censo residente, {puntos(abs(dp) / 1000)} puntos {"más" if dp > 0 else "menos"} que en 2023. '
+             'Escrutinio provisional del Ministerio del Interior, sin el voto desde el extranjero.</p>')
+    h.append(f'<p><a class="vermapa" href="{raiz}">Abrir el mapa electoral calle a calle</a> <a class="vermapa" href="../resultados-elecciones-generales-2026/">Resultados completos del 29N</a></p>')
+    h.append('<p>Fueron las decimoséptimas elecciones generales desde 1977 y las primeras desde las del 23 de julio de 2023. '
+             'Esta página reúne el calendario, el reparto de escaños provincia a provincia y partido a partido y lo que cambió frente a 2023. '
+             'Cada provincia, comunidad y municipio de más de 1.000 habitantes tiene su propia página con el resultado del 29N y la serie desde 1977.</p>')
     h.append('<h2>Calendario</h2><ul>'
-             '<li><b>6 de octubre</b>: el BOE publica la disolución de las Cortes y la convocatoria.</li>'
-             '<li><b>13 de noviembre</b>, a las 0.00: empieza la campaña electoral.</li>'
-             '<li><b>27 de noviembre</b>, a las 24.00: termina la campaña.</li>'
-             '<li><b>19 de noviembre</b>: último día para pedir el voto por correo (<a href="../votar-29n/">cómo votar el 29N</a>).</li>'
+             '<li><b>6 de octubre</b>: el BOE publicó la disolución de las Cortes y la convocatoria.</li>'
+             '<li><b>13 al 27 de noviembre</b>: campaña electoral.</li>'
+             '<li><b>19 de noviembre</b>: último día para pedir el voto por correo.</li>'
              '<li><b>29 de noviembre</b>: jornada electoral.</li>'
              '<li><b>23 de diciembre</b>, a las 10.00: sesiones constitutivas del Congreso y del Senado.</li></ul>'
-             + p_('Dato', f'Fuente: <a href="{BOE_29N}">Real Decreto 806/2026, de 5 de octubre</a>. El mapa de resultados tendrá en directo el recuento de la noche del 29N, sección a sección.'))
-    # mapa de provincias: más votado en 2023 y diputados en 2026
-    rp = {p: r_prov(p) for p in ESCANOS_2026}
+             + p_('Dato', f'Fuente: <a href="{BOE_29N}">Real Decreto 806/2026, de 5 de octubre</a>.'))
+    # partidos
+    filas = []
+    for f in con_esc:
+        n23 = N23.get(f)
+        filas.append([escape(nomf(f)), num(v26[f]), pct(pcf(f)), str(e26[f]), str(esc23.get(n23, 0)) if n23 else '—'])
+    h.append('<h2 id="partidos">Cuántos diputados sacó cada partido</h2>'
+             + p_('Dato', f'El PP pasó de {esc23["PP"]} diputados en 2023 a {pp} el 29N y el PSOE, de {esc23["PSOE"]} a {ps}; Vox subió de {esc23["Vox"]} a {vx}. '
+                  f'El Frente Amplio, con las listas de Comuns y Compromís, sacó {e26["FA"]}, frente a los {esc23["Sumar"]} de Sumar en 2023, que entonces incluía a Podemos. '
+                  'La mayoría absoluta está en 176.')
+             + tabla('Votos y escaños de cada partido en las generales del 29N de 2026 y escaños en 2023',
+                     ['Partido', 'Votos', '% del voto válido', 'Escaños 2026', 'Escaños 2023'], filas)
+             + f'<p class="leyenda">Escrutinio provisional del Ministerio del Interior, sin el voto desde el extranjero (CERA); los escaños son definitivos cuando las juntas electorales proclaman a los electos. '
+               f'El PP incluye la lista conjunta de UPN y PP en Navarra; en 2023 UPN fue por separado y sacó {esc23.get("UPN", 0)} diputado. Frente Amplio en 2026 frente a Sumar en 2023. '
+               f'Lista a lista y con los 350 diputados, en <a href="../resultados-elecciones-generales-2026/">los resultados del 29N</a>.</p>'
+             f'<p><a href="{raiz}encuestas/simulador-pactos/">¿Quién puede gobernar tras el 29N? Prueba los pactos en el simulador: qué partidos suman 176 →</a></p>')
+    # provincias
+    rp = {p: r_prov(p, Y) for p in ESCANOS_2026}
+    rp23 = {p: r_prov(p) for p in ESCANOS_2026}
     gp = {p: T.ganador(r) for p, r in rp.items()}
-    epd = {p: rp[p]['censo'] / ESCANOS_2026[p] for p in ESCANOS_2026}   # electores por diputado
+    gp23 = {p: T.ganador(r) for p, r in rp23.items()}
+    epd = {p: rp[p]['censo'] / ESCANOS_2026[p] for p in ESCANOS_2026}   # electores residentes por diputado
     filas = []
     for p in sorted(ESCANOS_2026, key=lambda p: (-ESCANOS_2026[p], PROV_NOMBRE[p])):
-        r, g = rp[p], gp[p]
         d = ESCANOS_2026[p] - ESCANOS_2023[p]
-        esc = SIS['provincias'][p]['esc']
-        filas.append([f'<a href="../../{ruta_provincia(p)}">{escape(PROV_NOMBRE[p])}</a>', str(ESCANOS_2026[p]), str(ESCANOS_2023[p]),
-                      (f'{d:+d}'.replace('-', '−') if d else '='), ' · '.join(f'{escape(k)} {v}' for k, v in sorted(esc.items(), key=lambda kv: -kv[1])),
-                      num(round(epd[p], -2)), pct(r['part'])])
-    h.append('<h2 id="escanos">Escaños por provincia en 2026: cuántos diputados elige cada una</h2>'
+        e23 = SIS['provincias'][p]['esc']
+        filas.append([f'<a href="../../{ruta_provincia(p)}">{escape(PROV_NOMBRE[p])}</a>', str(ESCANOS_2026[p]) + (f' ({d:+d})'.replace('-', '−') if d else ''),
+                      ' · '.join(f'{escape(nomf(k))} {v}' for k, v in sorted(E26P[p].items(), key=lambda kv: -kv[1]) if v),
+                      ' · '.join(f'{escape({"CC": "Coalición Canaria"}.get(k, k))} {v}' for k, v in sorted(e23.items(), key=lambda kv: -kv[1])),
+                      pct(rp[p]['part'])])
+    h.append('<h2 id="escanos">Escaños por provincia: cuántos diputados sacó cada partido en cada una</h2>'
              + p_('Dato', 'Las 52 circunscripciones eligen, de mayor a menor: ' + diputados_por_provincia())
-             + p_('Dato', 'En la tabla, diputados que elige cada circunscripción el 29N y en 2023, cómo se repartieron en 2023, electores residentes por diputado y participación del censo residente. '
-                  'Cada provincia enlaza a su página, con el voto por municipio y por barrio desde 1977.')
-             + tabla('Escaños por circunscripción en las generales de 2026 y de 2023', ['Provincia', '2026', '2023', 'Cambio', 'Reparto en 2023', 'Electores por diputado', 'Participación 2023'], filas)
-             + '<p>Con los votos de 2023, a cuántos votos estuvo cada escaño de cada provincia: el <a href="../voto-util-29n/">voto útil en cada provincia el 29N</a>.</p>')
-    h.append('<h2 id="partidos">Cuántos escaños tiene cada partido en el Congreso</h2>'
-             + '<ul>' + ''.join(f'<li><b>{escape(x["partido"])}</b>: {num(x["escanos"])} diputado{"s" if x["escanos"] > 1 else ""} ({x["pct_escanos"]:.1f} % de la cámara, con el {x["pct"]:.1f} % del voto)</li>'.replace('.', ',')
-                                for x in pt if x['escanos']) + '</ul>'
-             + p_('Dato', 'Es el Congreso elegido el 23 de julio de 2023, que sigue en funciones a través de la Diputación Permanente hasta el 23 de diciembre. '
-                  'La mayoría absoluta está en 176. Algunos diputados cambiaron de grupo durante la legislatura: los cinco de Podemos, elegidos en las listas de Sumar, '
-                  f'pasaron al <a href="https://www.elsaltodiario.com/podemos/podemos-oficializa-ruptura-sumar-pasa-al-grupo-mixto">Grupo Mixto en diciembre de 2023</a>. El 29N Podemos se presenta por su cuenta; '
-                  f'cuántos escaños podría sacar en Madrid, en <a href="{raiz}actualidad/frente-amplio-podemos-madrid-escanos-29n/">esta simulación con los votos de 2023</a>.')
-             + p_('Dato', 'En las generales de 2023 el PP obtuvo ' + num(pt[0]['escanos']) + ' diputados; '
-                  + '; '.join(f'{escape(x["partido"])}, {num(x["escanos"])}' for x in pt[1:] if x['escanos']) + '. '
-                  f'Con los mismos votos y el reparto de 2026, en el que Madrid gana un diputado y Cádiz lo pierde, el PP tendría {num(R26["PP"])} y el PSOE {num(R26["PSOE"])}; el resto, igual.')
-             + tabla('Votos y escaños de cada partido en las generales de 2023', ['Partido', 'Votos', '% del voto válido', 'Escaños', 'Con el reparto de 2026'],
-                     [[escape(x['partido']), num(x['votos']), f'{x["pct"]:.1f}'.replace('.', ',') + ' %', str(x['escanos']), str(R26.get(x['partido'], 0))] for x in pt if x['escanos']])
-             + f'<p class="leyenda">Fuente: Ministerio del Interior. Votos y escaños por candidatura. Cálculo del reparto con la regla D\'Hondt en <a href="{raiz}actualidad/precio-del-escano-29n/">el precio del escaño</a>.</p>'
-            f'<p><a href="{raiz}encuestas/simulador-pactos/">¿Quién puede gobernar tras el 29N? Prueba los pactos en el simulador: qué partidos suman 176 →</a></p>'
-            f'<p><a href="{raiz}listas-electorales-29n/">Listas electorales del 29N: busca a los candidatos al Congreso y al Senado de cada provincia →</a></p>'
-            f'<p><a href="{raiz}listas-electorales-29n/mi-diputado/">¿Quién es mi diputado? Búscalo por código postal o municipio, con los candidatos del 29N que tienen opciones →</a></p>')
+             + p_('Dato', 'En la tabla, diputados que elige cada circunscripción (entre paréntesis, el cambio frente a 2023), cómo se repartieron el 29N y en 2023, y participación del censo residente el 29N. '
+                  'Cada provincia enlaza a su página, con el voto por municipio y la serie desde 1977.')
+             + tabla('Escaños por circunscripción en las generales del 29N de 2026 y de 2023', ['Provincia', 'Diputados', 'Reparto 29N', 'Reparto 2023', 'Participación 29N'], filas)
+             + '<p class="leyenda">Escrutinio provisional, sin voto desde el extranjero. Fuente: Ministerio del Interior.</p>')
     cuenta = {}
     for g in gp.values():
         cuenta[g] = cuenta.get(g, 0) + 1
     orden = sorted(cuenta, key=lambda c: -cuenta[c])
-    h.append('<h2 id="mapa">Mapa de diputados por provincia y partido más votado en 2023</h2>'
-             + p_('Dato', 'En las generales de 2023 el PP fue la lista más votada en ' + num(cuenta.get('PP', 0)) + ' de las 52 circunscripciones; '
+    h.append('<h2 id="mapa">Mapa de diputados por provincia y partido más votado el 29N</h2>'
+             + p_('Dato', 'El 29N el PP fue la lista más votada en ' + num(cuenta.get('PP', 0)) + ' de las 52 circunscripciones; '
                   + '; '.join(f'{T.NOMBRE[c]}, en {num(cuenta[c])}' for c in orden if c != 'PP') + '. '
-                  'El número de cada provincia es el de diputados que elige el 29N.')
-             + figura(MS.mapa({p: T.COLOR[g] for p, g in gp.items()}, 'Partido más votado en cada provincia en las generales de 2023 y diputados que elige en 2026',
+                  'El número de cada provincia es el de diputados que elige.')
+             + figura(MS.mapa({p: T.COLOR[g] for p, g in gp.items()}, 'Partido más votado en cada provincia en las generales del 29N de 2026 y diputados que elige',
                               etiquetas=ESCANOS_2026),
-                      'Partido más votado en cada provincia en las generales del 23 de julio de 2023, sin voto desde el extranjero, y diputados que elige cada una el 29N. '
-                      'Canarias, en el recuadro. Fuente: Ministerio del Interior y Real Decreto 806/2026.', leyenda_partidos(gp.values())))
-    r19 = {p: T.ganador(r_prov(p, '2019_11')) for p in ESCANOS_2026}
-    cambian = [p for p in ESCANOS_2026 if r19[p] != gp[p]]
+                      'Partido más votado en cada provincia en las generales del 29 de noviembre de 2026 (escrutinio provisional, sin voto desde el extranjero) y diputados que elige cada una. '
+                      'Canarias, en el recuadro. Fuente: Ministerio del Interior.', leyenda_partidos(gp.values())))
+    cambian = [p for p in ESCANOS_2026 if gp23[p] != gp[p]]
     if cambian:
-        h.append(p_('Dato', f'Entre noviembre de 2019 y julio de 2023 cambió el partido más votado en {num(len(cambian))} provincias: '
-                    + ', '.join(f'<a href="../../{ruta_provincia(p)}">{escape(PROV_NOMBRE[p])}</a> ({T.NOMBRE[r19[p]]} → {T.NOMBRE[gp[p]]})' for p in sorted(cambian, key=lambda p: PROV_NOMBRE[p])) + '.'))
+        h.append(p_('Dato', f'Frente a 2023, cambió el partido más votado en {num(len(cambian))} provincias: '
+                    + ', '.join(f'<a href="../../{ruta_provincia(p)}">{escape(PROV_NOMBRE[p])}</a> ({T.NOMBRE[gp23[p]]} → {T.NOMBRE[gp[p]]})' for p in sorted(cambian, key=lambda p: PROV_NOMBRE[p])) + '.'))
+    else:
+        h.append(p_('Dato', 'En ninguna provincia cambió el partido más votado frente a 2023.'))
     mn, mx = min(epd, key=epd.get), max(epd, key=epd.get)
-    h.append('<h2 id="votos-escano">Cuántos votos son un escaño</h2>'
-             + p_('Dato', 'No hay una cifra fija: cada provincia reparte sus diputados por separado con la regla D\'Hondt. En 2023, de media, cada escaño costó '
-                  + '; '.join(f'{num(vpe[k])} votos al {k}' if k in ('PP', 'PSOE') else f'{num(vpe[k])} a {k}' for k in ('PP', 'PSOE', 'Vox', 'Sumar', 'ERC', 'Junts', 'EH Bildu', 'PNV')) + '. '
+    h.append('<h2 id="votos-escano">Cuántos votos fueron un escaño</h2>'
+             + p_('Dato', 'No hay una cifra fija: cada provincia reparte sus diputados por separado con la regla D\'Hondt. El 29N, de media, cada escaño costó '
+                  + '; '.join(f'{num(round(vpe26[k]))} votos al {nomf(k)}' if k in ('PP', 'PSOE') else f'{num(round(vpe26[k]))} a {nomf(k)}'
+                              for k in ('PP', 'PSOE', 'VOX', 'FA', 'ERC', 'JUNTS', 'BILDU', 'PNV') if k in vpe26) + '. '
                   'Los partidos grandes y los que concentran su voto en pocas provincias pagan menos por escaño; los que quedan terceros o cuartos en provincias pequeñas pierden muchos votos sin representación.')
-             + p_('Dato', f'Con el censo residente de 2023, en {escape(PROV_NOMBRE[mn])} hay un diputado por cada {num(round(epd[mn], -2))} electores, y en {escape(PROV_NOMBRE[mx])}, '
+             + p_('Dato', f'Con el censo residente del 29N, en {escape(PROV_NOMBRE[mn])} hubo un diputado por cada {num(round(epd[mn], -2))} electores, y en {escape(PROV_NOMBRE[mx])}, '
                   f'uno por cada {num(round(epd[mx], -2))}: {str(round(epd[mx] / epd[mn], 1)).replace(".", ",")} veces más. La ley electoral da a cada provincia un mínimo de dos diputados y reparte el resto por población, '
                   'así que las provincias pequeñas eligen más diputados por elector.')
-             + f'<p>Cuántos votos costó cada escaño en 2023, provincia a provincia y partido a partido, está en <a href="{raiz}actualidad/precio-del-escano-29n/">el precio del escaño</a>; '
-               f'dónde se decidió el último diputado por pocos votos, en <a href="{raiz}actualidad/ultimo-escano-29n/">qué provincias pueden decidir el 29N</a>, '
-               f'y cuántos votos se quedaron sin representación, en <a href="{raiz}actualidad/votos-sin-escano-29n/">votos sin escaño</a>.</p>')
-    h.append(bloque_resultado('España', e))
-    gm = T.MUN.set_index('mun_code')['2023_07_gana'].dropna()
-    img = svg_fichero('ganador-municipios-2023.svg', MS.mapa({c: T.COLOR[v] for c, v in gm.items() if v in T.COLOR},
-                                                            'Partido más votado en cada municipio en las generales de 2023', 'mun', xmlns=True))
+             + f'<p>Cuánto costó cada escaño en 2023, provincia a provincia, está en <a href="{raiz}actualidad/precio-del-escano-29n/">el precio del escaño</a>.</p>')
+    gm = T.MUN.set_index('mun_code')[f'{Y}_gana'].dropna()
+    img = svg_fichero('ganador-municipios-2026.svg', MS.mapa({c: T.COLOR[v] for c, v in gm.items() if v in T.COLOR},
+                                                            'Partido más votado en cada municipio en las generales del 29N de 2026', 'mun', xmlns=True))
     h.append('<h2>Municipio a municipio</h2>'
-             + p_('Dato', f'Por municipios, el mapa de 2023 es más variado que el de provincias: el PSOE fue el más votado en {num((gm == "PSOE").sum())} de los {num(len(gm))} municipios, '
-                  f'sobre todo en Andalucía, Extremadura, Asturias y Cataluña, y el PP en {num((gm == "PP").sum())}.')
-             + figura(f'<img class="mapa" src="{img}" alt="Mapa de España con el partido más votado en cada uno de sus {num(len(gm))} municipios en las generales de 2023" width="800" loading="lazy">',
-                      f'Partido más votado en cada municipio en las generales de 2023. Más detalle, en <a href="../resultados-elecciones-por-municipio/">resultados por municipio</a>. Fuente: Ministerio del Interior.',
+             + p_('Dato', f'Por municipios, el mapa del 29N es más variado que el de provincias: el PP fue el más votado en {num((gm == "PP").sum())} de los {num(len(gm))} municipios '
+                  f'y el PSOE en {num((gm == "PSOE").sum())}.')
+             + figura(f'<img class="mapa" src="{img}" alt="Mapa de España con el partido más votado en cada uno de sus {num(len(gm))} municipios en las generales del 29N de 2026" width="800" loading="lazy">',
+                      f'Partido más votado en cada municipio en las generales del 29N de 2026. Más detalle, en <a href="../resultados-elecciones-por-municipio/">resultados por municipio</a>. Fuente: Ministerio del Interior.',
                       leyenda_partidos(gm.unique())))
-    filas = [fila_resumen(f'<a href="../{s}/">{escape(i["nombre"])}</a>', i['r']) for s, i in resumen.items()]
-    h.append('<h2>Por comunidad autónoma</h2>' + tabla('Generales de 2023 por comunidad autónoma', ['Comunidad', 'Participación', 'Más votado', 'Segundo'], filas))
+    filas = [fila_resumen(f'<a href="../{s}/">{escape(i["nombre"])}</a>', i['r29']) for s, i in resumen.items()]
+    h.append('<h2>Por comunidad autónoma</h2>' + tabla('Generales del 29N de 2026 por comunidad autónoma', ['Comunidad', 'Participación', 'Más votado', 'Segundo'], filas))
     h.append(faq_html)
     h.append('<h2>Piezas sobre el 29N</h2>' + lista_piezas([s for s in slugs_actualidad() if es_29n(s)], 2))
     h.append('<h2>Más datos</h2><ul><li><a href="../resultados-elecciones-generales-2026/">Resultados de las elecciones generales de 2026: el 29N y 2023</a></li>'
@@ -2735,7 +2888,7 @@ def tema_29n(resumen):
              '<li><a href="../resultados-elecciones-por-municipio/">Resultados de las elecciones por municipio desde 1977</a></li>'
              '<li><a href="../mapa-electoral-seccion-censal/">Mapa electoral de España por sección censal</a></li>'
              '<li><a href="../voto-y-renta-por-barrios/">Voto y renta por barrios</a></li></ul>')
-    h.append(bloque_metodo())
+    h.append(bloque_metodo(ACT_29N))
     h.append(PIE)
     return ruta, ''.join(h)
 
@@ -2748,35 +2901,36 @@ def tema_participacion(resumen):
     sec = T.SEC[T.SEC.censo > 0].copy()
     sec['p'] = sec.votantes / sec.censo
     q10 = T.por_renta(T.SEC, 10)
-    serie_esp = {y: T.resultado(T.MUN, y)['part'] for y in T.GENERALES}
+    serie_esp = {y: T.resultado(T.MUN, y)['part'] for y in T.GENERALES29}
     h = [cabeza(titulo, desc, ruta, ld_pagina(titulo, desc, ruta, ESPANA), 2, 'Participación por barrio', imagen_og(ruta))]
     raiz = RAIZ_REL
     h.append(migas_html([('../../', 'Inicio'), ('../', 'Elecciones')]))
-    h.append('<p class="kicker">Tema · Generales 2023</p><h1 data-miga="Participación por barrio">Participación electoral por barrio</h1>')
+    h.append('<p class="kicker">Tema · Generales 1977-2026</p><h1 data-miga="Participación por barrio">Participación electoral por barrio</h1>')
     h.append('<p class="subtitulo">Cuánta gente vota en cada sección censal de España, de qué depende y cómo ha cambiado desde 1977</p>')
-    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACTUALIZADO}">{fecha(ACTUALIZADO)}</time></p>')
+    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_29N}">{fecha(ACT_29N)}</time></p>')
     h.append(foto_html(ruta, raiz))
     bajo, alto = (sec.p < 0.5).sum(), (sec.p >= 0.8).sum()
-    h.append(f'<p class="resumen">{tipo("Dato")}En las generales de 2023 votó el {pct(T.ESPANA["part"])} del censo residente en España. '
-             f'Pero en {num(bajo)} de las {num(len(sec))} secciones censales votó menos de la mitad del censo, y en {num(alto)} votó el 80 % o más. '
+    h.append(f'<p class="resumen">{tipo("Dato")}En las generales del 29 de noviembre de 2026 votó el {pct(T.ESPANA29["part"])} del censo residente en España, frente al {pct(T.ESPANA["part"])} de 2023. '
+             f'Por secciones censales, con los datos de 2023: en {num(bajo)} de las {num(len(sec))} secciones censales votó menos de la mitad del censo, y en {num(alto)} votó el 80 % o más. '
              f'En el 10 % del censo que vive en los barrios con menos renta votó el {pct(q10[0]["part"])}; en el 10 % con más renta, el {pct(q10[-1]["part"])}.</p>')
     h.append(f'<p><a class="vermapa" href="{raiz}">Ver la participación de tu barrio en el mapa</a></p>')
     h.append('<p>Busca tu calle en el mapa y pulsa en tu sección: la ficha da la participación de cada elección desde 2004 junto a la renta, la edad y la población extranjera del barrio. '
              'La participación se calcula sobre el censo de residentes en España; el voto desde el extranjero (CERA) no se asigna a ninguna sección, '
              'por eso las cifras de esta página son algo más altas que las oficiales, que lo incluyen.</p>')
-    rp = {p: r_prov(p) for p in PROV_NOMBRE}
+    rp = {p: r_prov(p, T.Y29N) for p in PROV_NOMBRE}
+    bajas = sorted(rp, key=lambda p: rp[p]['part'])[:5]
     h.append('<h2>El mapa de la participación</h2>'
-             + p_('Dato', 'Participación en las generales de 2023 por provincia. Se vota más en el interior de la península y en el norte, y menos en Canarias, Ceuta, Melilla y Cataluña.')
-             + figura(MS.mapa({p: color_part(r['part']) for p, r in rp.items()}, 'Participación por provincia en las generales de 2023',
+             + p_('Dato', 'Participación en las generales del 29N de 2026 por provincia. Donde menos se votó: ' + ', '.join(f'{escape(PROV_NOMBRE[p])} ({pct(rp[p]["part"])})' for p in bajas) + '.')
+             + figura(MS.mapa({p: color_part(r['part']) for p, r in rp.items()}, 'Participación por provincia en las generales del 29N de 2026',
                               etiquetas={p: f'{r["part"] * 100:.0f}' for p, r in rp.items()}),
-                      'Participación del censo residente por provincia, generales del 23 de julio de 2023. Fuente: Ministerio del Interior.',
+                      'Participación del censo residente por provincia, generales del 29 de noviembre de 2026 (escrutinio provisional). Fuente: Ministerio del Interior.',
                       [(c, t) for _, c, t in RAMPA_PART]))
     pm = T.MUN.set_index('mun_code')
-    pm = (pm['2023_07_votantes'] / pm['2023_07_censo']).dropna()
-    img = svg_fichero('participacion-municipios-2023.svg', MS.mapa({c: color_part(v) for c, v in pm.items()},
-                                                                   'Participación por municipio en las generales de 2023', 'mun', xmlns=True))
-    h.append(figura(f'<img class="mapa" src="{img}" alt="Mapa de España con la participación de cada municipio en las generales de 2023" width="800" loading="lazy">',
-                    'Participación del censo residente en cada municipio, generales de 2023. Fuente: Ministerio del Interior.', [(c, t) for _, c, t in RAMPA_PART]))
+    pm = (pm[f'{T.Y29N}_votantes'] / pm[f'{T.Y29N}_censo']).dropna()
+    img = svg_fichero('participacion-municipios-2026.svg', MS.mapa({c: color_part(v) for c, v in pm.items()},
+                                                                   'Participación por municipio en las generales del 29N de 2026', 'mun', xmlns=True))
+    h.append(figura(f'<img class="mapa" src="{img}" alt="Mapa de España con la participación de cada municipio en las generales del 29N de 2026" width="800" loading="lazy">',
+                    'Participación del censo residente en cada municipio, generales del 29N de 2026 (escrutinio provisional). Fuente: Ministerio del Interior.', [(c, t) for _, c, t in RAMPA_PART]))
     filas = [[f'{x["q"]}.º', f'{euros(x["desde"])} – {euros(x["hasta"])}', pct(x['part'])] for x in q10]
     h.append('<h2>La renta del barrio y la participación</h2>'
              + p_('Patrón', f'De los barrios más pobres a los más ricos, la participación sube en cada escalón: {pct(q10[0]["part"])}, {pct(q10[4]["part"])} en el grupo central y {pct(q10[-1]["part"])} arriba. '
@@ -2803,32 +2957,31 @@ def tema_participacion(resumen):
     srt = sorted(rp.items(), key=lambda x: -x[1]['part'])
     li = lambda xs: ', '.join(f'<a href="../../{ruta_provincia(p)}">{escape(PROV_NOMBRE[p])}</a> ({pct(r["part"])})' for p, r in xs)
     h.append('<h2>Provincias que más y menos votan</h2>'
-             + p_('Dato', f'Donde más se votó en 2023: {li(srt[:5])}. Donde menos: {li(srt[::-1][:5])}.'))
-    d19 = {p: rp[p]['part'] - r_prov(p, '2019_11')['part'] for p in PROV_NOMBRE}
+             + p_('Dato', f'Donde más se votó el 29N: {li(srt[:5])}. Donde menos: {li(srt[::-1][:5])}.'))
+    d19 = {p: rp[p]['part'] - r_prov(p)['part'] for p in PROV_NOMBRE}   # 29N frente a 2023
     sube = sorted(d19, key=lambda p: -d19[p])
     pp = lambda v: f'{v * 100:+.1f}'.replace('.', ',').replace('-', '−') + ' p.'
-    h.append(p_('Dato', 'Entre noviembre de 2019 y julio de 2023, la participación subió en ' + num(sum(1 for v in d19.values() if v > 0)) + ' de las 52 provincias. Donde más subió: '
+    h.append(p_('Dato', 'Entre julio de 2023 y el 29N de 2026, la participación subió en ' + num(sum(1 for v in d19.values() if v > 0)) + ' de las 52 provincias. Donde más subió: '
                 + ', '.join(f'{escape(PROV_NOMBRE[p])} ({pp(d19[p])})' for p in sube[:3]) + '; donde menos, '
                 + ', '.join(f'{escape(PROV_NOMBRE[p])} ({pp(d19[p])})' for p in sube[::-1][:3]) + '.'))
     pob = T.MUN.set_index('mun_code').poblacion
-    m = T.MUN[T.MUN.mun_code.isin([c for c in CIUDADES if pob[c] >= GRANDE]) & T.MUN['2023_07_part'].notna()]
-    m = m.assign(pp=m['2023_07_votantes'] / m['2023_07_censo']).sort_values('pp')
+    m = T.MUN[T.MUN.mun_code.isin([c for c in CIUDADES if pob[c] >= GRANDE]) & T.MUN[f'{T.Y29N}_part'].notna()]
+    m = m.assign(pp=m[f'{T.Y29N}_votantes'] / m[f'{T.Y29N}_censo']).sort_values('pp')
     lm = lambda d: ', '.join(f'<a href="../../{CIUDADES[c]}">{escape(n)}</a> ({pct(v)})' for c, n, v in zip(d.mun_code, d.municipio, d.pp))
     h.append('<h2>Ciudades que más y menos votan</h2>'
-             + p_('Dato', f'Entre los {num(len(m))} municipios de más de 50.000 habitantes, donde menos se votó en 2023 fue en {lm(m.head(5))}; '
+             + p_('Dato', f'Entre los {num(len(m))} municipios de más de 50.000 habitantes, donde menos se votó el 29N fue en {lm(m.head(5))}; '
                   f'donde más, en {lm(m.tail(5).iloc[::-1])}. Cada ciudad tiene su página con la participación de cada barrio.'))
-    filas = [[T.etiqueta(y), pct(serie_esp[y])] for y in T.GENERALES]
-    mx = max(T.GENERALES, key=lambda y: serie_esp[y]); mn = min(T.GENERALES, key=lambda y: serie_esp[y])
+    filas = [[T.etiqueta(y), pct(serie_esp[y])] for y in T.GENERALES29]
+    mx = max(T.GENERALES29, key=lambda y: serie_esp[y]); mn = min(T.GENERALES29, key=lambda y: serie_esp[y])
     h.append('<h2>La participación desde 1977</h2>'
-             + p_('Dato', f'Entre los residentes en España, la participación más alta de las 16 generales fue en {T.etiqueta(mx)} ({pct(serie_esp[mx])}) y la más baja en {T.etiqueta(mn)} ({pct(serie_esp[mn])}). '
+             + p_('Dato', f'Entre los residentes en España, la participación más alta de las 17 generales fue en {T.etiqueta(mx)} ({pct(serie_esp[mx])}) y la más baja en {T.etiqueta(mn)} ({pct(serie_esp[mn])}). '
                   'Contando también el voto desde el extranjero, que aquí no entra, el mínimo oficial es el de noviembre de 2019, con el 66,2 %: '
                   f'<a href="{raiz}actualidad/votar-en-noviembre/">el último noviembre electoral</a>.')
              + tabla('Participación del censo residente en España en las elecciones al Congreso', ['Elección', 'Participación'], filas))
     filas = []
     for s, i in resumen.items():
-        r19 = T.resultado(T.MUN[T.MUN.prov.isin(CCAA[s][2])], '2019_11')
-        filas.append([f'<a href="../{s}/">{escape(i["nombre"])}</a>', pct(i['r']['part']), pct(r19['part'])])
-    h.append('<h2>Por comunidad autónoma</h2>' + tabla('Participación del censo residente por comunidad autónoma', ['Comunidad', '2023', 'Noviembre 2019'], filas))
+        filas.append([f'<a href="../{s}/">{escape(i["nombre"])}</a>', pct(i['r29']['part']), pct(i['r']['part'])])
+    h.append('<h2>Por comunidad autónoma</h2>' + tabla('Participación del censo residente por comunidad autónoma', ['Comunidad', '29N 2026', '2023'], filas))
     h.append('<h2>Piezas sobre quién vota y quién no</h2>' + lista_piezas(TEMA_PARTICIPACION, 2)
              + f'<ul class="sigue"><li><a href="{raiz}abstencion.html"><span class="kicker">Reportaje</span><b>¿Quién no vota en Cataluña? La abstención en las 5.115 secciones censales catalanas</b></a></li></ul>')
     h.append('<h2>Más datos</h2><ul><li><a href="../elecciones-29n-2026/">Elecciones generales del 29N de 2026</a></li>'
@@ -2961,29 +3114,28 @@ def tema_censo(resumen):
     titulo = f'Censo electoral 2026: {str(round(total / 1e6, 1)).replace(".", ",")} millones de electores para el 29N, provincia a provincia'
     desc = (f'El censo de las elecciones generales del 29 de noviembre de 2026 tiene {num(total)} electores, {num(d)} más que en 2023: '
             f'{num(cer)} viven en España y {num(cera)} en el extranjero. Por provincia, comunidad y municipio, con datos del INE.')
-    qs = [('¿Cuántos electores hay en España para las elecciones del 29N?',
+    qs = [('¿Cuántos electores había en España en las elecciones del 29N?',
            f'{num(total)}, según el censo de consulta del INE: {num(cer)} residentes en España y {num(cera)} residentes en el extranjero.'),
-          ('¿Cuántos españoles que viven en el extranjero pueden votar?',
+          ('¿Cuántos españoles que viven en el extranjero podían votar el 29N?',
            f'{num(cera)}, inscritos en el Censo de Españoles Residentes Ausentes (CERA): {num(c.cera_2026.sum() - c.cera_2023.sum())} más que en 2023. '
-           'Votan desde su país de residencia y su voto se suma al de la provincia en la que están inscritos.'),
+           'Votaron desde su país de residencia y su voto se sumó al de la provincia en la que están inscritos.'),
           ('¿Dónde puedo comprobar si estoy en el censo?',
            f'En la <a href="{INE_SEDE}">sede electrónica del INE</a>, con Cl@ve, que muestra tus datos censales, tu colegio y tu mesa, o en el teléfono gratuito {TEL_CENSO}. '
            f'El plazo oficial de consulta y reclamaciones en los ayuntamientos y consulados fue del 12 al 19 de octubre (<a href="{INE_PLAZOS}">INE</a>).'),
-          ('¿Todavía puedo reclamar si no estoy en el censo?',
-           f'El plazo de reclamaciones del censo de las generales del 29N terminó el 19 de octubre; la Oficina del Censo las resolvió hasta el 22 y las expuso el 23. '
-           f'Contra esa resolución cabe recurso ante el juzgado de lo contencioso-administrativo en cinco días desde la notificación (<a href="{INE_PLAZOS}">INE</a>).'),
-          ('¿Cuándo llega la tarjeta censal?',
-           f'La Oficina del Censo Electoral la envía del 2 al 10 de noviembre, con el colegio y la mesa de cada elector; si cambian, lo comunica del 10 al 23 de noviembre (<a href="{INE_PLAZOS}">INE</a>). '
-           'No hace falta llevarla para votar.')]
+          ('¿Cuándo se pudo reclamar el censo del 29N?',
+           f'El plazo de reclamaciones del censo de las generales del 29N terminó el 19 de octubre; la Oficina del Censo las resolvió hasta el 22 y las expuso el 23 (<a href="{INE_PLAZOS}">INE</a>).'),
+          ('¿Cuándo llegó la tarjeta censal?',
+           f'La Oficina del Censo Electoral la envió del 2 al 10 de noviembre, con el colegio y la mesa de cada elector; los cambios los comunicó del 10 al 23 de noviembre (<a href="{INE_PLAZOS}">INE</a>). '
+           'No hacía falta llevarla para votar.')]
     faq_html, faq_ld = faq(qs)
     h = [cabeza(titulo, desc, ruta, [ld_pagina(titulo, desc, ruta, ESPANA), faq_ld], 2, 'Censo electoral 2026', imagen_og(ruta))]
     raiz = RAIZ_REL
     h.append(migas_html([('../../', 'Inicio'), ('../', 'Elecciones')]))
     h.append('<p class="kicker">Tema · Elecciones generales del 29N</p><h1 data-miga="Censo electoral 2026">Censo electoral de las generales de 2026</h1>')
-    h.append('<p class="subtitulo">Cuántos electores pueden votar el 29N en cada provincia, comunidad y municipio, y cuánto ha cambiado el censo desde 2023</p>')
-    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACTUALIZADO}">{fecha(ACTUALIZADO)}</time></p>')
+    h.append('<p class="subtitulo">Cuántos electores podían votar el 29N en cada provincia, comunidad y municipio, y cuánto ha cambiado el censo desde 2023</p>')
+    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_29N}">{fecha(ACT_29N)}</time></p>')
     h.append(foto_html(ruta, raiz))
-    h.append(f'<p class="resumen">{tipo("Dato")}Para las elecciones generales del 29 de noviembre de 2026 hay {num(total)} electores, {num(d)} más que en las de julio de 2023 '
+    h.append(f'<p class="resumen">{tipo("Dato")}En las elecciones generales del 29 de noviembre de 2026 había {num(total)} electores, {num(d)} más que en las de julio de 2023 '
              f'({variacion(total, t23)}). {num(cer)} viven en España y {num(cera)} en el extranjero, el {pct(cera / total)} del censo; '
              f'los del extranjero han crecido un {variacion(c.cera_2026.sum(), c.cera_2023.sum())[1:]}, y los residentes, un {variacion(cer, c.cer_2023.sum())[1:]}.</p>')
     h.append(f'<p><a class="vermapa" href="{raiz}">Abrir el mapa electoral calle a calle</a> <a class="vermapa" href="{CENSO_INE}">Datos del INE</a></p>')
@@ -3068,7 +3220,7 @@ def tema_resultados(resumen):
     qs = [('¿Cuándo se conocen los resultados de las elecciones del 29N?',
            'Se conocieron la noche del domingo 29 de noviembre de 2026. Los colegios cerraron a las 20.00, hora de cada lugar, y el Ministerio del Interior empezó a publicar el escrutinio provisional a las 21.00, hora peninsular. En esta página están los votos y los escaños de cada candidatura.'),
           ('¿Quién ha ganado las elecciones generales de 2026?',
-           'El PP fue el partido más votado el 29 de noviembre de 2026, con el 33,0 % del voto válido y 134 diputados, según el escrutinio provisional del Ministerio del Interior con el 99,99 % escrutado. El PSOE obtuvo 116 y Vox, 52. Ningún partido llega a la mayoría absoluta, 176 escaños.'),
+           'El PP fue el partido más votado el 29 de noviembre de 2026, con el 33,0 % del voto válido y 134 diputados, según el escrutinio provisional del Ministerio del Interior con el 99,99 % escrutado. El PSOE obtuvo 116 y Vox, 52. Ningún partido llegó a la mayoría absoluta, 176 escaños.'),
           ('¿Cómo van los votos el 29N?',
            'El escrutinio provisional del Ministerio del Interior llegó al 99,99 % la madrugada del 30 de noviembre. Esta página recoge los votos, el porcentaje y los escaños de cada candidatura en toda España, y el <a href="../../">mapa</a> los enseña provincia a provincia, municipio a municipio y barrio a barrio. Durante el día hubo dos avances de participación, a las 14.00 y a las 18.00, en <a href="../participacion-29n-hora-a-hora/">la participación hora a hora</a>.'),
           ('¿Cuántos escaños hacen falta para gobernar?',
@@ -3076,10 +3228,10 @@ def tema_resultados(resumen):
           ('¿Quién ganó las elecciones generales de 2023?',
            f'El PP fue el partido más votado el 23 de julio de 2023, con {num(pt[0]["escanos"])} diputados; el PSOE obtuvo {num(pt[1]["escanos"])}. '
            'Pedro Sánchez (PSOE) fue investido presidente en noviembre de 2023 con el apoyo de Sumar, ERC, Junts, EH Bildu, PNV, BNG y Coalición Canaria.'),
-          ('¿A qué hora se sabe quién ha ganado?',
-           'Depende de lo ajustado que sea. El Ministerio del Interior empieza a publicar el escrutinio a las 21.00, hora peninsular, y en las últimas generales el reparto de escaños '
-           'estaba claro antes de medianoche. Durante el día publica dos avances de participación, a las 14.00 y a las 18.00.'),
-          ('¿Cuántos electores pueden votar el 29N?',
+          ('¿A qué hora se supo quién había ganado el 29N?',
+           'El Ministerio del Interior empezó a publicar el escrutinio provisional a las 21.00, hora peninsular, y lo llevó al 99,99 % la madrugada del 30 de noviembre. '
+           'Durante el día publicó dos avances de participación, a las 14.00 y a las 18.00.'),
+          ('¿Cuántos electores podían votar el 29N?',
            f'{num(38728356)}, según el censo de consulta del INE: los residentes en España y los españoles que viven en el extranjero. '
            'Por provincia y municipio, en el <a href="../censo-electoral-2026/">censo electoral de 2026</a>.'),
           ('¿Cómo se reparten los escaños?',
@@ -3093,15 +3245,15 @@ def tema_resultados(resumen):
           ('¿Cuándo son definitivos los resultados?',
            'Los de la noche electoral son provisionales. El escrutinio general lo hacen las juntas electorales provinciales desde el tercer día después de la votación, '
            'y en él se suma el voto de los españoles que viven en el extranjero, que puede cambiar algún escaño ajustado. Después se proclaman los electos.'),
-          ('¿Hasta cuándo se pueden publicar encuestas?',
-           'La ley electoral prohíbe publicar o difundir sondeos electorales en los cinco días anteriores a la votación, del martes 24 al sábado 28 de noviembre. '
-           'Mapa Electoral recoge las encuestas publicadas hasta el lunes 23 y en esos cinco días no las actualiza. En esta página solo hay resultados oficiales.'),
+          ('¿Acertaron las encuestas del 29N?',
+           'La ley electoral prohibió publicar o difundir sondeos en los cinco días anteriores a la votación, del martes 24 al sábado 28 de noviembre. '
+           f'Qué encuestas se acercaron más al resultado, en <a href="{RAIZ_REL}actualidad/acierto-encuestas-elecciones-generales-29n/">el acierto de las encuestas del 29N</a>. En esta página solo hay resultados oficiales.'),
           ('¿Dónde veo los resultados de mi municipio o de mi barrio?',
            'En el mapa de Mapa Electoral: escribe tu calle y número en el buscador. Cada provincia y cada municipio de más de 1.000 habitantes tiene además su página, '
            'con los resultados desde 1977, enlazada en la tabla de esta página.')]
     faq_html, faq_ld = faq(qs)
     ld = ld_pagina(titulo, desc, ruta, ESPANA)
-    act = ld['dateModified'] = max(ACTUALIZADO, '2026-12-04')   # 4-12: entradilla, texto, preguntas y description en pasado tras el 29N
+    act = ld['dateModified'] = max(ACTUALIZADO, ACT_29N)   # 4-12: entradilla, texto, preguntas y description en pasado tras el 29N
     LASTMOD[ruta] = act
     h = [cabeza(titulo, desc, ruta, [ld, faq_ld], 2, 'Resultados 29N', imagen_og(ruta))]
     raiz = RAIZ_REL
@@ -3112,7 +3264,7 @@ def tema_resultados(resumen):
     h.append(foto_html(ruta, raiz))
     h.append(f'<p class="resumen">{tipo("Dato")}En las elecciones generales del domingo 29 de noviembre de 2026, el PP fue el más votado, con el 33,0 % del voto válido y 134 diputados, '
              'según el escrutinio provisional del Ministerio del Interior con el 99,99 % escrutado; el PSOE fue segundo, con el 28,9 % y 116, y Vox tercero, con el 16,1 % y 52. '
-             'Ningún partido llega a la mayoría absoluta, 176 escaños. '
+             'Ningún partido llegó a la mayoría absoluta, 176 escaños. '
              f'En las generales del 23 de julio de 2023, el PP había sacado el {pc(pt[0]["pct"])} y {num(pt[0]["escanos"])} diputados, '
              f'y el PSOE, el {pc(pt[1]["pct"])} y {num(pt[1]["escanos"])}.</p>')
     # El mapa, encima del escrutinio (Nacho, 29-11 16:46: el de participación de los avances tiene que verse primero)
@@ -3132,7 +3284,7 @@ def tema_resultados(resumen):
              '<h2 id="escrutinio-29n">Escrutinio del 29N en España</h2>'
              '<div class="d-aviso">' + p_('Dato', 'Escrutinio provisional del Ministerio del Interior de la noche del 29 de noviembre. El definitivo lo hacen las juntas electorales provinciales, '
                   'que suman el voto de los españoles que viven en el extranjero y pueden cambiar algún escaño ajustado.')
-             + f'<p>Más resultados: <a href="#provincias">resultados de 2023 por provincia</a> · <a href="../resultados-elecciones-por-municipio/">resultados por municipio</a> · '
+             + f'<p>Más resultados: <a href="#provincias">resultados por provincia</a> · <a href="../resultados-elecciones-por-municipio/">resultados por municipio</a> · '
                f'<a href="{raiz}municipio/">fichas de los municipios</a> · <a href="{raiz}{RUTA_HORAS}">participación hora a hora</a></p></div>'
              '<div class="d-cuerpo" aria-live="polite"></div>'
              f'<script src="{raiz}generales-2026/directo-resultados.js" defer></script></section>')
@@ -3146,28 +3298,35 @@ def tema_resultados(resumen):
             f'<p><a href="{raiz}listas-electorales-29n/">Listas electorales del 29N: los candidatos de cada partido en las 52 provincias →</a></p>'
             f'<p><a href="{raiz}listas-electorales-29n/mi-diputado/">¿Quién es mi diputado? Búscalo por código postal o municipio, con los candidatos del 29N que tienen opciones →</a></p>')
     h.append(bloque_resultado('España', e))
-    rp = {p: r_prov(p) for p in ESCANOS_2026}
+    rp = {p: r_prov(p, T.Y29N) for p in ESCANOS_2026}
     gp = {p: T.ganador(r) for p, r in rp.items()}
+    R29 = r29()
+    nomf = lambda f: R29.NOMBRE.get(f, f)
     filas = []
     for p in sorted(ESCANOS_2026, key=lambda p: PROV_NOMBRE[p]):
         r = rp[p]
+        e26 = {}
+        for sig, vv, ee in R29.W['ambitos']['PR'][p]['c']:
+            if ee:
+                e26[R29.familia(sig)] = e26.get(R29.familia(sig), 0) + ee
         orden = sorted((c for c in T.FAM if c != 'OTROS'), key=lambda c: -(r['pct'][c] or 0))
         esc = SIS['provincias'][p]['esc']
         filas.append([f'<a href="../../{ruta_provincia(p)}">{escape(PROV_NOMBRE[p])}</a>', str(ESCANOS_2026[p]),
                       f'{escape(T.NOMBRE[orden[0]])} {pct(r["pct"][orden[0]])}', f'{escape(T.NOMBRE[orden[1]])} {pct(r["pct"][orden[1]])}',
+                      ' · '.join(f'{escape(nomf(k))} {v}' for k, v in sorted(e26.items(), key=lambda kv: -kv[1])),
                       ' · '.join(f'{escape(k)} {v}' for k, v in sorted(esc.items(), key=lambda kv: -kv[1])), pct(r['part'])])
     h.append('<h2 id="provincias">Resultados por provincia</h2>'
-             + p_('Dato', 'Partido más votado, segundo y reparto de escaños de cada circunscripción en 2023, y diputados que elige el 29N. '
+             + p_('Dato', 'Partido más votado, segundo y reparto de escaños de cada circunscripción el 29N, con el reparto de 2023 al lado para comparar. '
                   'Cada provincia enlaza a su página, con el voto por municipio y por barrio desde 1977.')
-             + figura(MS.mapa({p: T.COLOR[g] for p, g in gp.items()}, 'Partido más votado en cada provincia en las generales de 2023 y diputados que elige en 2026',
+             + figura(MS.mapa({p: T.COLOR[g] for p, g in gp.items()}, 'Partido más votado en cada provincia en las generales del 29N de 2026 y diputados que elige',
                               etiquetas=ESCANOS_2026),
-                      'Partido más votado en cada provincia en las generales del 23 de julio de 2023, sin voto desde el extranjero, y diputados que elige cada una el 29N. '
+                      'Partido más votado en cada provincia en las generales del 29 de noviembre de 2026 (escrutinio provisional, sin voto desde el extranjero) y diputados que elige cada una. '
                       'Canarias, en el recuadro. Fuente: Ministerio del Interior.', leyenda_partidos(gp.values()))
-             + tabla('Resultados de las generales de 2023 por provincia', ['Provincia', 'Diputados 2026', 'Más votado 2023', 'Segundo', 'Reparto en 2023', 'Participación'], filas))
-    filas = [fila_resumen(f'<a href="../{s}/">{escape(i["nombre"])}</a>', i['r']) for s, i in resumen.items()]
-    h.append('<h2 id="comunidades">Resultados por comunidad autónoma</h2>' + tabla('Generales de 2023 por comunidad autónoma', ['Comunidad', 'Participación', 'Más votado', 'Segundo'], filas))
+             + tabla('Resultados de las generales del 29N de 2026 por provincia', ['Provincia', 'Diputados', 'Más votado 29N', 'Segundo', 'Reparto 29N', 'Reparto 2023', 'Participación 29N'], filas))
+    filas = [fila_resumen(f'<a href="../{s}/">{escape(i["nombre"])}</a>', i['r29']) for s, i in resumen.items()]
+    h.append('<h2 id="comunidades">Resultados por comunidad autónoma</h2>' + tabla('Generales del 29N de 2026 por comunidad autónoma', ['Comunidad', 'Participación', 'Más votado', 'Segundo'], filas))
     h.append(faq_html)
-    h.append('<h2>Más datos</h2><ul><li><a href="../elecciones-29n-2026/">Elecciones del 29N: fecha, campaña y escaños por provincia</a></li>'
+    h.append('<h2>Más datos</h2><ul><li><a href="../elecciones-29n-2026/">Elecciones del 29N: quién ganó y escaños por provincia</a></li>'
              '<li><a href="../resultados-elecciones-por-municipio/">Resultados de las elecciones por municipio desde 1977</a></li>'
              '<li><a href="../participacion-29n-hora-a-hora/">Participación del 29N hora a hora: los avances de las 14.00 y las 18.00</a></li>'
              '<li><a href="../censo-electoral-2026/">Censo electoral de 2026 por provincia y municipio</a></li>'
@@ -3184,46 +3343,46 @@ def tema_municipios(resumen):
     titulo = 'Resultados de las elecciones generales por municipio: cómo votó cada pueblo y ciudad de España desde 1977'
     desc = (f'Resultados de las 16 elecciones generales desde 1977 en los {num(len(T.MUN))} municipios de España: mapas de quién ganó en cada uno, '
             f'los que cambiaron de color en 2023, los que siempre votan igual y páginas propias para los {num(len(CIUDADES))} de más de 1.000 habitantes.')
-    gana = T.MUN['2023_07_gana'].dropna()
+    gana = T.MUN[f'{T.Y29N}_gana'].dropna()
     cuenta = gana.value_counts()
     h = [cabeza(titulo, desc, ruta, ld_pagina(titulo, desc, ruta, ESPANA), 2, 'Resultados por municipio', imagen_og(ruta))]
     raiz = RAIZ_REL
     h.append(migas_html([('../../', 'Inicio'), ('../', 'Elecciones')]))
-    h.append('<p class="kicker">Tema · Generales 1977-2023</p><h1 data-miga="Resultados por municipio">Resultados de las elecciones por municipio</h1>')
+    h.append('<p class="kicker">Tema · Generales 1977-2026</p><h1 data-miga="Resultados por municipio">Resultados de las elecciones por municipio</h1>')
     h.append('<p class="subtitulo">Quién ganó en cada pueblo y ciudad de España, cómo ha cambiado desde 1977 y dónde consultar el voto de cada barrio</p>')
-    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACTUALIZADO}">{fecha(ACTUALIZADO)}</time></p>')
+    h.append(f'<p class="firma">Por <a href="{raiz}sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_29N}">{fecha(ACT_29N)}</time></p>')
     h.append(foto_html(ruta, raiz))
     top = [c for c in cuenta.index if c not in ('PP', 'PSOE', 'EMPATE')][:3]
-    h.append(f'<p class="resumen">{tipo("Dato")}En las generales de 2023 el PP fue la lista más votada en {num(cuenta.get("PP", 0))} de los {num(len(gana))} municipios de España, '
+    h.append(f'<p class="resumen">{tipo("Dato")}En las generales del 29 de noviembre de 2026 el PP fue la lista más votada en {num(cuenta.get("PP", 0))} de los {num(len(gana))} municipios de España, '
              f'y el PSOE, en {num(cuenta.get("PSOE", 0))}. ' + ', '.join(f'{T.NOMBRE[c]}, en {num(cuenta[c])}' for c in top) + '. '
-             f'Los {num(len(CIUDADES))} municipios de más de 1.000 habitantes tienen página propia con las 16 generales desde 1977 y el voto de cada sección censal.</p>')
+             f'Los {num(len(CIUDADES))} municipios de más de 1.000 habitantes tienen página propia con las 17 generales desde 1977 y el voto de cada sección censal.</p>')
     h.append(f'<p><a class="vermapa" href="{raiz}">Buscar un municipio en el mapa</a></p>')
-    gm = T.MUN.set_index('mun_code')['2023_07_gana'].dropna()
-    img = svg_fichero('ganador-municipios-2023.svg', MS.mapa({c: T.COLOR[v] for c, v in gm.items() if v in T.COLOR},
-                                                            'Partido más votado en cada municipio en las generales de 2023', 'mun', xmlns=True))
-    h.append('<h2>El mapa de 2023, municipio a municipio</h2>'
-             + p_('Dato', 'Cada municipio, del color del partido más votado en las generales del 23 de julio de 2023. La mayoría de los municipios son pequeños: '
+    gm = T.MUN.set_index('mun_code')[f'{T.Y29N}_gana'].dropna()
+    img = svg_fichero('ganador-municipios-2026.svg', MS.mapa({c: T.COLOR[v] for c, v in gm.items() if v in T.COLOR},
+                                                            'Partido más votado en cada municipio en las generales del 29N de 2026', 'mun', xmlns=True))
+    h.append('<h2>El mapa del 29N, municipio a municipio</h2>'
+             + p_('Dato', 'Cada municipio, del color del partido más votado en las generales del 29 de noviembre de 2026. La mayoría de los municipios son pequeños: '
                   'el mapa pesa más el campo que las ciudades, donde vive la mayor parte del censo.')
-             + figura(f'<img class="mapa" src="{img}" alt="Mapa de España con el partido más votado en cada uno de sus {num(len(gm))} municipios en las generales de 2023" width="800" loading="lazy">',
-                      'Partido más votado en cada municipio, generales de 2023. Canarias, en el recuadro. Fuente: Ministerio del Interior.', leyenda_partidos(gm.unique())))
-    g19 = T.MUN.set_index('mun_code')['2019_11_gana']
+             + figura(f'<img class="mapa" src="{img}" alt="Mapa de España con el partido más votado en cada uno de sus {num(len(gm))} municipios en las generales del 29N de 2026" width="800" loading="lazy">',
+                      'Partido más votado en cada municipio, generales del 29N de 2026 (escrutinio provisional, sin el voto desde el extranjero). Canarias, en el recuadro. Fuente: Ministerio del Interior.', leyenda_partidos(gm.unique())))
+    g19 = T.MUN.set_index('mun_code')['2023_07_gana']
     cambio = gm[(g19.reindex(gm.index) != gm) & g19.reindex(gm.index).notna() & (gm != 'EMPATE') & (g19.reindex(gm.index) != 'EMPATE')]   # un empate no es un cambio de ganador
     trans = cambio.groupby([g19.reindex(cambio.index), cambio]).size().sort_values(ascending=False)
-    img2 = svg_fichero('cambio-ganador-2019-2023.svg', MS.mapa({c: T.COLOR[v] for c, v in cambio.items() if v in T.COLOR},
-                                                              'Municipios donde cambió el partido más votado entre noviembre de 2019 y 2023', 'mun', xmlns=True))
-    h.append('<h2>Los que cambiaron de color en 2023</h2>'
-             + p_('Dato', f'En {num(len(cambio))} municipios el partido más votado en 2023 no fue el de noviembre de 2019. Los cambios más frecuentes: '
+    img2 = svg_fichero('cambio-ganador-2023-2026.svg', MS.mapa({c: T.COLOR[v] for c, v in cambio.items() if v in T.COLOR},
+                                                              'Municipios donde cambió el partido más votado entre 2023 y el 29N de 2026', 'mun', xmlns=True))
+    h.append('<h2>Los que cambiaron de color el 29N</h2>'
+             + p_('Dato', f'En {num(len(cambio))} municipios el partido más votado el 29N no fue el de 2023. Los cambios más frecuentes: '
                   + '; '.join(f'de {T.NOMBRE[a]} a {T.NOMBRE[b]}, en {num(n)}' for (a, b), n in trans.head(4).items()) + '.')
-             + figura(f'<img class="mapa" src="{img2}" alt="Mapa de España con los municipios donde cambió el partido más votado entre 2019 y 2023" width="800" loading="lazy">',
-                      'Municipios donde cambió el partido más votado entre las generales de noviembre de 2019 y las de 2023, del color del ganador de 2023; en gris, los que no cambiaron o empataron a votos en una de las dos elecciones. Fuente: Ministerio del Interior.',
+             + figura(f'<img class="mapa" src="{img2}" alt="Mapa de España con los municipios donde cambió el partido más votado entre 2023 y 2026" width="800" loading="lazy">',
+                      'Municipios donde cambió el partido más votado entre las generales de 2023 y las del 29N de 2026, del color del ganador de 2026; en gris, los que no cambiaron o empataron a votos en una de las dos elecciones. Fuente: Ministerio del Interior.',
                       leyenda_partidos(cambio.unique()) + [('#e4e4e4', 'Sin cambio')]))
     # siempre el mismo ganador
-    cols = [f'{y}_gana' for y in T.GENERALES]
+    cols = [f'{y}_gana' for y in T.GENERALES29]
     G = T.MUN.set_index('mun_code')[cols]
     completos = G.dropna()
     fieles = completos[completos.nunique(axis=1) == 1].iloc[:, 0].value_counts()
     h.append('<h2>Los que siempre votan igual</h2>'
-             + p_('Dato', f'De los {num(len(completos))} municipios con resultado en las 16 generales, {num(int(fieles.sum()))} han votado siempre como primera fuerza a la misma familia política: '
+             + p_('Dato', f'De los {num(len(completos))} municipios con resultado en las 17 generales, {num(int(fieles.sum()))} han votado siempre como primera fuerza a la misma familia política: '
                   + ', '.join(f'{num(int(n))} a {T.NOMBRE[c]}' for c, n in fieles.items()) + '. '
                   f'Los municipios que nunca han dado la victoria al PSOE o a la derecha estatal están en <a href="{raiz}actualidad/nunca-gano-el-psoe/">dónde nunca ha ganado el PSOE</a> y '
                   f'<a href="{raiz}actualidad/nunca-gano-la-derecha/">dónde nunca ha ganado la derecha</a>.'))
@@ -3236,25 +3395,25 @@ def tema_municipios(resumen):
         enl = ', '.join(f'<a href="../../{CIUDADES[x]}">{escape(nom[x])}</a>' if x in CIUDADES else escape(nom[x]) for x in cs)
         li.append(f'<li><b>{escape(T.NOMBRE[c])}</b> ({num(int(cuenta[c]))} municipios): {enl}</li>')
     h.append('<h2>Los municipios más poblados que ganó cada partido</h2>'
-             + p_('Dato', 'Para cada partido, el número de municipios donde fue el más votado en 2023 y los tres más poblados de ellos.') + '<ul>' + ''.join(li) + '</ul>')
+             + p_('Dato', 'Para cada partido, el número de municipios donde fue el más votado el 29N y los tres más poblados de ellos.') + '<ul>' + ''.join(li) + '</ul>')
     h.append('<h2>Cómo encontrar tu municipio</h2><ol>'
              '<li>Escribe el nombre del municipio, o tu calle, en el buscador del mapa: verás el resultado de cada sección y, al pulsar, la ficha del municipio.</li>'
              '<li>O entra en su provincia en la tabla de abajo: cada página de provincia lista sus municipios de más de 1.000 habitantes, con enlace a la página de cada uno.</li>'
-             '<li>En la página de cada municipio están el resultado de 2023, la serie desde 1977, las municipales frente a las generales y, si tiene más de una sección, el voto barrio a barrio.</li></ol>')
+             '<li>En la página de cada municipio están el resultado del 29N y el cambio frente a 2023, la serie desde 1977, las municipales frente a las generales y, si tiene más de una sección, el voto barrio a barrio.</li></ol>')
     filas = []
     for p in sorted(PROV_NOMBRE, key=lambda p: slug(PROV_NOMBRE[p])):
-        g = T.MUN[T.MUN.prov == p]['2023_07_gana'].dropna().value_counts()
+        g = T.MUN[T.MUN.prov == p][f'{T.Y29N}_gana'].dropna().value_counts()
         filas.append([f'<a href="../../{ruta_provincia(p)}">{escape(PROV_NOMBRE[p])}</a>', num(int((T.MUN.prov == p).sum())),
                       num(sum(1 for c in CIUDADES if c[:2] == p)), num(int(g.get('PP', 0))), num(int(g.get('PSOE', 0))), num(int(g.sum() - g.get('PP', 0) - g.get('PSOE', 0)))])
     h.append('<h2>Municipios por provincia</h2>'
-             + p_('Dato', 'Número de municipios de cada provincia, cuántos tienen página propia (más de 1.000 habitantes o capital) y en cuántos fue la lista más votada cada partido en 2023.')
-             + tabla('Municipios por provincia y partido más votado en las generales de 2023', ['Provincia', 'Municipios', 'Con página', 'Ganó el PP', 'Ganó el PSOE', 'Ganó otro'], filas))
+             + p_('Dato', 'Número de municipios de cada provincia, cuántos tienen página propia (más de 1.000 habitantes o capital) y en cuántos fue la lista más votada cada partido el 29N de 2026.')
+             + tabla('Municipios por provincia y partido más votado en las generales del 29N de 2026', ['Provincia', 'Municipios', 'Con página', 'Ganó el PP', 'Ganó el PSOE', 'Ganó otro'], filas))
     h.append('<h2>Piezas municipio a municipio</h2>' + lista_piezas(TEMA_MUNICIPIOS, 2)
              + f'<ul class="sigue"><li><a href="{raiz}atlas/"><span class="kicker">Atlas</span><b>Atlas de las anomalías electorales: los municipios que votan distinto de lo esperado</b></a></li></ul>')
     h.append('<h2>Más datos</h2><ul><li><a href="../elecciones-29n-2026/">Elecciones generales del 29N de 2026</a></li>'
              '<li><a href="../participacion-electoral-por-barrio/">Participación electoral por barrio</a></li>'
              '<li><a href="../mapa-electoral-seccion-censal/">Mapa electoral de España por sección censal</a></li></ul>')
-    h.append(bloque_metodo())
+    h.append(bloque_metodo(ACT_29N))
     h.append(PIE)
     return ruta, ''.join(h)
 
@@ -3266,19 +3425,19 @@ def sitemap(rutas):
 
 
 def llms(resumen):
-    li = '\n'.join(f'- [Elecciones en {i["nombre"]}]({BASE}elecciones/{s}/): en 2023, {T.NOMBRE[i["ganador"]]} {pct(i["r"]["pct"][i["ganador"]])}; participación {pct(i["r"]["part"])}.'
+    li = '\n'.join(f'- [Elecciones en {i["nombre"]}]({BASE}elecciones/{s}/): el 29N de 2026, {T.NOMBRE[i["ganador29"]]} {pct(i["r29"]["pct"][i["ganador29"]])}; participación {pct(i["r29"]["part"])}.'
                    for s, i in resumen.items())
     bar = '\n'.join(f'- [Barrios de {_nom(c)}]({BASE}{CIUDADES[c]}#barrios): {num(sum(b["ficha"] for b in bs))} fichas de barrio con el voto de cada sección censal, renta, edad y población extranjera.'
                      for c, bs in BARRIOS.items() if any(b['ficha'] for b in bs))
     return f"""# Elecciones en España por comunidad, provincia y sección censal
 
-> Páginas de entrada de Mapa Electoral: una por comunidad autónoma y por provincia con el resultado de las generales de 2023, la serie de las 16 elecciones al Congreso desde 1977, el voto por renta de las secciones censales y los municipios principales. Más páginas temáticas: el 29N, resultados por municipio, participación por barrio, sección censal y renta. Autor: {esquema.FIRMA}. Datos: Ministerio del Interior e INE, licencia CC BY 4.0.
+> Páginas de entrada de Mapa Electoral: una por comunidad autónoma y por provincia con el resultado de las generales del 29N de 2026 y el cambio frente a 2023, la serie de las 17 elecciones al Congreso desde 1977, el voto por renta de las secciones censales y los municipios principales. Más páginas temáticas: el 29N, resultados por municipio, participación por barrio, sección censal y renta. Autor: {esquema.FIRMA}. Datos: Ministerio del Interior e INE, licencia CC BY 4.0.
 
 ## Temas
-- [Elecciones generales del 29N de 2026: fecha, campaña y diputados por provincia]({BASE}elecciones/elecciones-29n-2026/)
+- [Elecciones generales del 29N de 2026: quién ganó y diputados por provincia]({BASE}elecciones/elecciones-29n-2026/)
 - [Resultados de las elecciones generales de 2026 (29N) y de 2023 por provincia]({BASE}elecciones/resultados-elecciones-generales-2026/)
 - [Resultados de las elecciones generales por municipio desde 1977]({BASE}elecciones/resultados-elecciones-por-municipio/)
-- [Censo electoral de las generales de 2026 por provincia y municipio]({BASE}elecciones/censo-electoral-2026/): cómo consultarlo, plazos y electores de cada municipio.
+- [Censo electoral de las generales de 2026 por provincia y municipio]({BASE}elecciones/censo-electoral-2026/): electores de cada provincia y municipio el 29N.
 - [Dónde y cómo votar el 29N]({BASE}elecciones/votar-29n/): colegio, documentos y permisos.
 - [Mesa electoral del 29N]({BASE}elecciones/mesa-electoral-29n/): sorteo del 31 de octubre al 4 de noviembre, excusas, horario y dieta de 75 euros; cada ficha de municipio dice cuántas mesas tiene.
 - [Voto por correo para el 29N]({BASE}elecciones/voto-por-correo-29n/): pedirlo hasta el 19 de noviembre y enviarlo hasta el 25.
@@ -3299,7 +3458,7 @@ def franja_portada():
     """Bloque de la portada con enlaces a las páginas por territorio y por tema (anclas descriptivas)."""
     ccaa = ' · '.join(f'<a href="elecciones/{c}/">{escape(n)}</a>' for c, (n, _, _) in CCAA.items())
     return ('<section class="col explora" aria-labelledby="h-explora"><h2 id="h-explora">Elecciones por comunidad y provincia</h2>'
-            '<p>Resultados de las 16 generales desde 1977, voto por renta de los barrios y municipios principales de cada territorio: ' + ccaa + '. '
+            '<p>Resultados del 29N y de las 17 generales desde 1977, voto por renta de los barrios y municipios principales de cada territorio: ' + ccaa + '. '
             '<a href="elecciones/">Todas las provincias</a>.</p>'
             '<p>Por tema: <a href="elecciones/elecciones-29n-2026/">elecciones generales del 29N de 2026</a> · '
             '<a href="elecciones/resultados-elecciones-generales-2026/">resultados de las elecciones generales de 2026</a> · '
@@ -3315,10 +3474,10 @@ def franja_portada():
 
 
 # Guías temáticas de elecciones/, en tarjetas en la portada, debajo de Actualidad
-GUIAS = [('elecciones-29n-2026/', 'img/elecciones/congreso-urna-calendario-29n.jpg', '29N', 'Elecciones del 29N: fecha, campaña y escaños por provincia'),
+GUIAS = [('elecciones-29n-2026/', 'img/elecciones/congreso-urna-calendario-29n.jpg', '29N', 'Elecciones del 29N: quién ganó y escaños por provincia'),
          ('resultados-elecciones-por-municipio/', 'img/elecciones/libros-plazas-y-arquitectura-de-espana.jpg', 'Municipios', 'Cómo votó cada pueblo y ciudad de España desde 1977'),
          ('participacion-electoral-por-barrio/', 'img/elecciones/colegio-electoral-cola-y-bloques.jpg', 'Participación', 'Dónde se vota más y dónde menos, barrio a barrio'),
-         ('censo-electoral-2026/', 'img/elecciones/listas-censo-sobre-pasaporte.jpg', 'Censo', 'Cuántos electores votan el 29N en cada provincia y municipio'),
+         ('censo-electoral-2026/', 'img/elecciones/listas-censo-sobre-pasaporte.jpg', 'Censo', 'Cuántos electores podían votar el 29N en cada provincia y municipio'),
          ('voto-y-renta-por-barrios/', 'img/elecciones/urna-entre-bloques-y-chalets.jpg', 'Renta', 'Cómo vota cada barrio según su renta'),
          ('mapa-electoral-seccion-censal/', 'img/elecciones/plano-secciones-lupa.jpg', 'Sección censal', 'El mapa electoral calle a calle: qué es una sección censal'),
          ('que-voto-tu-calle/', 'img/elecciones/barrios-generica.jpg', 'Tu calle', 'Qué votó tu calle: busca tu dirección')]
@@ -3345,12 +3504,15 @@ def guias_portada():
 
 # Franja «Votar el 29N, estos días», justo debajo del mapa de la portada: lo que se busca cada semana antes del 29N
 # (tarjeta censal del 2 al 10 de noviembre, notificaciones de mesa, voto por correo hasta el 19). Se cambia aquí según el calendario.
-VOTAR_PORTADA = [('elecciones/tarjeta-censal-29n/', 'Tarjeta censal', '¿Te ha llegado la tarjeta censal? Mira cómo votó tu sección en 2023'),
+VOTAR_PORTADA_29N = [('elecciones/tarjeta-censal-29n/', 'Tarjeta censal', '¿Te ha llegado la tarjeta censal? Mira cómo votó tu sección en 2023'),
                  ('elecciones/mesa-electoral-29n/', 'Mesa electoral', '¿Te ha tocado mesa? Plazos, excusas que valen y cuánto se cobra'),
                  ('elecciones/voto-por-correo-29n/', 'Voto por correo', 'Voto por correo: se pide hasta el 19 de noviembre')]
+VOTAR_PORTADA = []
 
 
 def votar_portada():
+    if not VOTAR_PORTADA:   # tras el 29N la franja de plazos ya no se enseña (14-12-2026)
+        return ''
     li = ''.join(f'<li><a href="{r}"><span class="atlas-k">{k}</span><b>{t}</b></a></li>' for r, k, t in VOTAR_PORTADA)
     css = ('.votar-29n{margin:18px auto 6px}.votar-29n h2{font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px;color:var(--muted)}'
            '.votar-29n ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}'
@@ -3390,16 +3552,17 @@ def _nom(c):
     return T.MUN.loc[T.MUN.mun_code == c, 'municipio'].iloc[0]
 
 
-def fila_municipio(c, raiz):
+def fila_municipio(c, raiz, y=None):
+    y = y or T.Y29N   # 14-12-2026: el 29N como resultado principal
     m = T.MUN[T.MUN.mun_code == c].iloc[0]
-    g = m['2023_07_gana']
+    g = m[f'{y}_gana']
     if g == 'EMPATE':
         return [f'<a href="{raiz}{CIUDADES[c]}">{escape(m.municipio)}</a>', num(m.poblacion),
-                f'<span style="color:{T.COLOR[g]}">■</span> ' + mas_votado_celda(T.resultado(T.MUN[T.MUN.mun_code == c], T.ULTIMA)),
-                pct(m['2023_07_part']) if pd.notna(m['2023_07_part']) else '—']
-    gana = (f'<span style="color:{T.COLOR[g]}">■</span> {escape(T.NOMBRE[g])} ({pct(m[f"2023_07_{g}"])})'
-            if isinstance(g, str) and g in T.COLOR and pd.notna(m.get(f'2023_07_{g}')) else '—')
-    part = pct(m['2023_07_part']) if pd.notna(m['2023_07_part']) else '—'
+                f'<span style="color:{T.COLOR[g]}">■</span> ' + mas_votado_celda(T.resultado(T.MUN[T.MUN.mun_code == c], y)),
+                pct(m[f'{y}_part']) if pd.notna(m[f'{y}_part']) else '—']
+    gana = (f'<span style="color:{T.COLOR[g]}">■</span> {escape(T.NOMBRE[g])} ({pct(m[f"{y}_{g}"])})'
+            if isinstance(g, str) and g in T.COLOR and pd.notna(m.get(f'{y}_{g}')) else '—')
+    part = pct(m[f'{y}_part']) if pd.notna(m[f'{y}_part']) else '—'
     return [f'<a href="{raiz}{CIUDADES[c]}">{escape(m.municipio)}</a>', num(m.poblacion), gana, part]
 
 
@@ -3432,11 +3595,11 @@ def municipios_indice():
     partes = [{'@type': 'CollectionPage', 'name': f'Municipios de {PROV_NOMBRE[p]}', 'url': BASE + f'municipio/{PROV_SLUG[p]}/'} for p in provs]
     h = [cabeza(titulo, desc, ruta, ld_pagina(titulo, desc, ruta, ESPANA, partes), 1, 'Municipios')]
     h.append(migas_html([('../', 'Inicio')]))
-    h.append('<p class="kicker">Elecciones generales 1977-2023</p><h1 data-miga="Municipios">Elecciones por municipio</h1>')
-    h.append(f'<p class="firma">Por <a href="../sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACTUALIZADO}">{fecha(ACTUALIZADO)}</time></p>')
+    h.append('<p class="kicker">Elecciones generales 1977-2026</p><h1 data-miga="Municipios">Elecciones por municipio</h1>')
+    h.append(f'<p class="firma">Por <a href="../sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{ACT_29N}">{fecha(ACT_29N)}</time></p>')
     pob = T.MUN.set_index('mun_code').poblacion
     h.append(f'<p class="resumen">{tipo("Dato")}Los {num(len(CIUDADES))} municipios de España con más de 1.000 habitantes, y las capitales de provincia que no llegan, '
-             f'tienen página propia con el resultado de cada sección censal, el voto por renta de sus barrios y las 16 elecciones generales desde 1977. '
+             f'tienen página propia con el resultado de cada sección censal, el voto por renta de sus barrios, el resultado del 29N y las 17 elecciones generales desde 1977. '
              f'Reúnen a {num(pob[list(CIUDADES)].sum())} de los {num(pob.sum())} habitantes de los municipios con datos. '
              'Los demás se consultan en el <a href="../">mapa de la portada</a>.</p>')
     h.append(buscador_html())
@@ -3525,21 +3688,21 @@ def municipios_provincia(p):
     partes = [{'@type': 'WebPage', 'name': f'Resultados elecciones generales 2026 en {_nom(c)}', 'url': BASE + CIUDADES[c]} for c in cs]
     ps = sorted((c for c in PUEBLOS if c[:2] == p), key=lambda c: slug(_nom(c)))   # 1-12-2026: los de menos de 1.000 habitantes, con ficha ligera
     ld = ld_pagina(titulo, desc, ruta, lugar(nombre, ESPANA), partes)
-    act = ld['dateModified'] = LASTMOD[ruta] = PUEBLOS_PUBLICADO if ps else ACTUALIZADO
+    act = ld['dateModified'] = LASTMOD[ruta] = max(PUEBLOS_PUBLICADO if ps else ACTUALIZADO, ACT_29N)
     h = [cabeza(titulo, desc, ruta, ld, 2, nombre)]
     h.append(migas_html([('../../', 'Inicio'), ('../', 'Municipios')]))
     h.append(f'<p class="kicker">Municipios · Elecciones generales del 29N de 2026</p><h1 data-miga="{escape(nombre)}">Resultados de las elecciones generales 2026 por municipio {escape(en)}</h1>')
     h.append(f'<p class="firma">Por <a href="../../sobre-mi.html">{esquema.FIRMA}</a> · Actualizado el <time datetime="{act}">{fecha(act)}</time></p>')
     df = T.MUN[T.MUN.mun_code.isin(cs)]
-    gana = df['2023_07_gana'].value_counts()
+    gana = df[f'{T.Y29N}_gana'].value_counts()
     resto = len(T.MUN[T.MUN.prov == p]) - len(cs)
     h.append(f'<p class="resumen">{tipo("Dato")}{"Los " + num(len(cs)) + " municipios" if len(cs) > 1 else "El municipio"} {escape(en)} con página propia, '
-             f'del más poblado al menos. En las generales de 2023 el más votado fue '
+             f'del más poblado al menos. En las generales del 29N de 2026 el más votado fue '
              + ', '.join(f'{T.NOMBRE[g]} en {num(n)}' if g != 'EMPATE' else f'empataron a votos los dos primeros en {num(n)}' for g, n in gana.items() if g in T.NOMBRE) + '. '
              + (f'Los otros {num(len(ps))} municipios de la provincia, con menos de 1.000 habitantes, tienen <a href="#pequenos">una ficha más breve</a>, con el resultado del 29N.' if ps else
                 (f'Los otros {num(resto)} municipios de la provincia, con menos de 1.000 habitantes, se consultan en el <a href="../../?m={cs[0]}">mapa</a>.' if resto > 0 else ''))
              + '</p>')
-    h.append(tabla(f'Generales de 2023 en cada municipio {escape(en)}', ['Municipio', 'Habitantes', 'Más votado', 'Participación'],
+    h.append(tabla(f'Generales del 29N de 2026 en cada municipio {escape(en)}', ['Municipio', 'Habitantes', 'Más votado', 'Participación'],
                    [fila_municipio(c, '../../') for c in cs]))
     if ps:
         h.append(f'<h2 id="pequenos">Municipios de menos de 1.000 habitantes</h2><p>{num(len(ps))} municipios, por orden alfabético.</p><ul class="cols">'

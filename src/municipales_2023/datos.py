@@ -21,6 +21,19 @@ AQUI = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent.parent / 'generales-2026' / 'src'))
 from partidos import familia  # noqa: E402
 
+# Empates a votos que se sortearon y en los que el fichero de Interior no recoge el resultado del sorteo: el fichero trae el reparto
+# provisional que asigna el sistema informático (3Cat, Rasquera). Comprobado el 14-12-2026 en los diez sorteos de 2023: en los demás,
+# el fichero coincide con el ganador que da la prensa (o no hay fuente que diga otra cosa).
+SORTEOS = {
+    # Gestalgar: PP y PSOE, 207 votos; el fichero da 4 concejales al PP, pero los dados dieron el concejal y la alcaldía al PSOE (11 a 9).
+    '46133': {'conc': {'PP': 3, 'PSOE': 4}, 'gana': 'PSOE', 'como': 'con dos dados',
+              'fuente': ('Valencia Plaza', 'https://valenciaplaza.com/raul-pardos-pspv-revalida-alcaldia-gestalgar-tras-ganar-sorteo-dados')},
+    # San Mateo de Gállego: el fichero da PSOE 807 y PP 806, pero el escrutinio de la Junta Electoral dejó un empate a 807 y el sorteo,
+    # con fichas en una bolsa ante notario, dio el concejal y la alcaldía al PP.
+    '50235': {'votos': {'PP': 807}, 'conc': {'PP': 6, 'PSOE': 5}, 'gana': 'PP', 'como': 'con fichas en una bolsa ante notario',
+              'fuente': ('Europa Press', 'https://www.ultimahora.es/noticias/comunidades/2023/06/02/1949399/sorteo-adjudica-alcaldia-san-mateo-gallego-tras-empate-votos-psoe.html')},
+}
+
 
 def campos(lineas, pos):
     return [[l[a - 1:b].strip() for a, b in pos] for l in lineas if l.strip()]
@@ -44,6 +57,14 @@ def main(ruta):
         if m != '999':
             n = 3 if int(pob.get(p + m, 0)) <= 100 else 5
             res[p + m] = {'pob': int(pob.get(p + m, 0)), 'ab': 1, 'n': n, 'censo': int(censo), 'bl': int(bl), 'nu': int(nu), 'vc': int(vc), 'l': []}
+    for k, cor in SORTEOS.items():
+        r = res[k]
+        for l in r['l']:
+            if l[0] in cor.get('votos', {}):
+                r['vc'] += cor['votos'][l[0]] - l[3]
+                l[3] = cor['votos'][l[0]]
+            l[4] = cor['conc'].get(l[0], l[4])
+        r['sorteo'] = {'gana': cor['gana'], 'como': cor['como'], 'fuente': list(cor['fuente'])}
     for k, r in res.items():
         r['l'].sort(key=lambda l: (-l[3], l[0]))
         if not r['ab']:

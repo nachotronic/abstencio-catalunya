@@ -6474,7 +6474,8 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['participacion-municipales-pueblos-ciudades-23m'] = 'Municipales y generales'
 PIEZAS += [dict(
-    slug='municipios-una-sola-lista-23m', fecha='2026-12-11',
+    slug='municipios-una-sola-lista-23m', fecha='2026-12-11', actualizado='2026-12-14 14:15',
+    correcciones='14-12-2026: la clasificación de las listas por partido tenía fallos en Cataluña y en la Comunitat Valenciana: las listas de Junts con la marca «Compromís Municipal» y la de Trias en Barcelona contaban como izquierda, las de los Comuns como listas locales y las marcas municipales del PSC («Candidatura de Progrés») como listas locales. Corregido, entre las listas únicas hay 35 de Junts (no 26), 26 del PSOE (no 23), 2 de la izquierda (no 9) y 148 locales (no 153). El titular no cambia.',
     titulo='En 343 municipios no hubo entre quién elegir en las municipales de 2023', serie='29n', figura=0,
     descripcion='En 299 solo se presentó una lista, y en 44 no se presentó nadie: allí se votó en noviembre. Son pueblos pequeños: juntos suman menos del 0,3 % de la población.',
     compara='Los municipios donde en las municipales de 2023 solo se presentó una candidatura o ninguna.',
@@ -6484,8 +6485,9 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['municipios-una-sola-lista-23m'] = 'Municipios sin elección'
 PIEZAS += [dict(
-    slug='municipios-psoe-municipales-pp-29n-23m', fecha='2026-12-11',
-    titulo='El PP ganó el 29N en 717 municipios donde el PSOE fue el más votado en las municipales', serie='29n', figura=0,
+    slug='municipios-psoe-municipales-pp-29n-23m', fecha='2026-12-11', actualizado='2026-12-14 14:15',
+    correcciones='14-12-2026: la clasificación de las listas por partido tenía fallos en Cataluña y en la Comunitat Valenciana: las listas de Junts con la marca «Compromís Municipal» y la de Trias en Barcelona contaban como izquierda, las de los Comuns como listas locales y las marcas municipales del PSC («Candidatura de Progrés») como listas locales. Con las del PSC bien contadas, la lista del PSOE fue la más votada en 1.696 municipios, no 1.668; el PP ganó el 29N en 718 de ellos, no 717, y el PSOE repitió en 942, no 922. Los municipios con una lista local ganadora pasan de 708 a 663.',
+    titulo='El PP ganó el 29N en 718 municipios donde el PSOE fue el más votado en las municipales', serie='29n', figura=0,
     descripcion='Al revés solo pasó en 307. Entre ellos están Las Palmas de Gran Canaria, Valladolid, Elche y Alcalá de Henares. El voto al alcalde va por su lado, pero el mapa da la medida de lo que el PSOE se juega en mayo.',
     compara='La lista más votada en las municipales de mayo de 2023 frente al partido más votado en las generales del 29N, municipio a municipio.',
     limites='La lista más votada no siempre gobierna. Generales y municipales no son comparables uno a uno: el voto al alcalde va por su lado, y las listas locales no se presentan a las generales. 29N: escrutinio provisional sin voto exterior.',
@@ -6544,11 +6546,12 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['mas-concejales-madrid-ayuntamientos-23m'] = 'Concejales'
 PIEZAS += [dict(
-    slug='mayorias-absolutas-ayuntamientos-23m', fecha='2026-12-11',
+    slug='mayorias-absolutas-ayuntamientos-23m', fecha='2026-12-11', actualizado='2026-12-14 14:15',
+    correcciones='14-12-2026: la clasificación de las listas por partido tenía fallos en Cataluña y en la Comunitat Valenciana: las listas de Junts con la marca «Compromís Municipal» y la de Trias en Barcelona contaban como izquierda, las de los Comuns como listas locales y las marcas municipales del PSC («Candidatura de Progrés») como listas locales. Corregido, el PSOE suma 1.279 mayorías absolutas, no 1.263, y Junts pasa por delante de la izquierda en el gráfico. Además, la pieza decía que en 28 municipios el último concejal se sorteó. Según el fichero oficial de Interior, en 27 hubo empate de cocientes en el último concejal: en 18 lo resolvieron los votos de cada lista, como manda la ley, y solo en 9 hubo sorteo.',
     titulo='Tres de cada cuatro ayuntamientos tienen una lista con mayoría absoluta', serie='29n', figura=0,
     descripcion='Fue el resultado de las municipales de 2023 en el 74,0 % de los municipios de más de 250 habitantes. En los de más de 20.000, solo en el 35,5 %: en las ciudades, el alcalde suele depender de un pacto.',
     compara='Los ayuntamientos donde una lista sacó más de la mitad de los concejales en las municipales de 2023.',
-    limites='Reparto calculado por nosotros con los votos por mesa de Interior, no la proclamación oficial: en 28 municipios el último concejal fue a sorteo y puede no coincidir. No recoge mociones de censura ni cambios de grupo posteriores. Los municipios de 250 habitantes o menos (listas abiertas) no entran.',
+    limites='Reparto calculado por nosotros con los votos por mesa de Interior, no la proclamación oficial: en los 9 municipios donde el último concejal se sorteó entre dos listas con los mismos votos, puede no coincidir. No recoge mociones de censura ni cambios de grupo posteriores. Los municipios de 250 habitantes o menos (listas abiertas) no entran.',
     calculo="Concejales por municipio con la escala del art. 179 y el padrón a 1-1-2022; ley D'Hondt entre las listas con al menos el 5 % de los votos válidos (candidaturas y blancos), arts. 163 y 180. Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).",
     fuentes=[INTERIOR, ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
     enlaces=[], lugar='España')]
