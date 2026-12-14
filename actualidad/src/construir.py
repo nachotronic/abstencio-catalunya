@@ -583,7 +583,7 @@ PIEZAS = [
                   pie='Una mano deposita un sobre en una urna transparente, frente a un colegio electoral vacío.'),
     ),
     dict(
-        slug='alianca-catalana-ceo-mapa', fecha='2026-10-15', actualizado='2026-12-14 12:00',
+        slug='alianca-catalana-ceo-mapa', fecha='2026-10-15', actualizado='2026-12-14 12:17',
         titulo='El CEO da a Aliança Catalana hasta 25 escaños: en el Parlament de 2024 sacó el 3,8%, pero el 24,9% en el Ripollès y el 7,8% en los pueblos de menos de 1.000 electores', serie='29n',
         descripcion='Aliança no se presentó el 29N, pero el barómetro del CEO la sitúa como tercera fuerza en unas elecciones al Parlament. Su único resultado oficial dibuja un mapa con centro en el Ripollès, fuerte en el norte de Girona y el interior, y débil en el área de Barcelona.',
         compara='El voto a Aliança Catalana en las elecciones al Parlament de 2024 en los 947 municipios de Cataluña, por comarca, provincia y tamaño del municipio, junto al de Junts y Vox, y cómo votaron esos municipios en las generales del 29 de noviembre de 2026 frente a las de 2023.',
@@ -2307,7 +2307,7 @@ INTERIOR_CA = (INTERIOR[0], "Ministeri de l'Interior, resultats electorals per m
 INE_CA = (INE[0], "INE, Atles de Distribució de Renda de les Llars (renda i edat per secció), via ineAtlas.data")
 PIEZAS += [
     dict(
-        slug='girona-barri-a-barri-29n', fecha='2026-10-15', idioma='ca', actualizado='2026-12-14 12:00',
+        slug='girona-barri-a-barri-29n', fecha='2026-10-15', idioma='ca', actualizado='2026-12-14 12:17',
         correcciones="23-10-2026: s'hi afegeixen el vot de Vox a la Font de la Pólvora i a Vila-roja comptat sobre el cens i en vots, la relació entre renda i vot a Vox a les 62 seccions, la cita d'un estudi acadèmic sobre el perfil del votant de Vox i un apartat final sobre com pesen la ciutat, els barris i el vot de la CUP en el repartiment dels sis escons de la demarcació el 29N. 10-11-2026: Les seccions on els dos primers van empatar a vots es donaven al partit que anava abans a la llista; ara compten a part, en gris al mapa i al gràfic de seccions guanyades. El PSC va guanyar en 12 seccions el 2019, no en 13, i en 42 el 2023, no en 43 (també al titular); hi va haver un empat cada any. Van passar de Junts al PSC 16 seccions, no 17, i la renda mediana de les seccions del PSC és de 22.220 euros, no de 22.782, amb una participació mitjana del 59,8%, no del 59,9%. 11-12-2026: El recompte de seccions guanyades el 2019 no tenia en compte la CUP. Amb tots els partits, Junts va ser el més votat en 34 seccions, no en 36 (també al titular); ERC, en 11, no en 12, i la CUP, en 2, i n'hi va haver dues amb empat a vots, no una. Van passar de Junts al PSC 14 seccions, no 16, i d'ERC al PSC, 11, no 12. Al Barri Vell, el 2019 la CUP va quedar primera (23,1%) per davant de Junts (22,4%), i el 2023 va ser tercera (16,4%), davant de Sumar. Amb la CUP, les seccions on els dos primers van quedar a menys de dos punts el 2023 són nou, no vuit. La CUP s'ha afegit als mapes, als gràfics i a les taules.",
         titulo='Girona, barri a barri: el 29N el PSC va guanyar en 33 seccions, Junts en 20 i ERC en 8', serie='girona',
         descripcion='El 29N, a la Font de la Pólvora va votar el 49,8% dels electors; a Montjuïc, el 84,5%. Les 62 seccions de Girona a les generals del 2026, comparades amb el 2023 i el 2019.',
@@ -2332,7 +2332,7 @@ PIEZAS += [
                   pie="Girona, l'Onyar i la Catedral, amb el mapa de les seccions: un collage."),
     ),
     dict(
-        slug='girona-esco-285-vots-29n', fecha='2026-10-15', idioma='ca', actualizado='2026-12-14 12:00',
+        slug='girona-esco-285-vots-29n', fecha='2026-10-15', idioma='ca', actualizado='2026-12-14 12:17',
         titulo="El 2023 l'escó més ajustat d'Espanya era a Girona; el 29N el sisè va ser per a Vox, a 16.900 vots d'ERC", serie='girona',
         descripcion="El 29N, a ERC li van faltar 16.901 vots per prendre el sisè escó de Girona a Vox: gairebé tots els votants d'Olot. El 2023, al PP n'hi havien faltat 285.",
         compara="El repartiment dels sis escons de la província de Girona a les generals del 29 de novembre de 2026, comparat amb el de juliol del 2023 i novembre del 2019, amb la llei D'Hondt, i la posició de Girona entre les 52 circumscripcions segons els vots que li faltaven al primer partit sense escó.",
@@ -2351,7 +2351,7 @@ PIEZAS += [
                   pie="Una papereta amb el número 285 i el mapa de la província: un collage."),
     ),
     dict(
-        slug='junts-girona-puigdemont-29n', fecha='2026-10-15', idioma='ca', actualizado='2026-12-14 12:00',
+        slug='junts-girona-puigdemont-29n', fecha='2026-10-15', idioma='ca', actualizado='2026-12-14 12:17',
         correcciones="23-10-2026: s'hi afegeixen el recompte de vots per blocs sobre el cens (independentistes i no independentistes) i la participació secció a secció, la desmobilització independentista del 2023 i un apartat sobre el PSC. Es corregeixen xifres calculades abans amb una aproximació: Junts va treure el 19,2% a la ciutat el 2023, no el 19,1%; el 25,9% el 2019, no el 25,8%; el PSC, el 29,6% el 2023, no el 29,3%; a la província, Junts va treure el 19,8% el 2023 (no el 19,6%) i va guanyar en 181 seccions (no 180) i el PSC en 326 (no 327); al Parlament del 2024, el 35,3% i 426 de les 536 seccions sense comptar el vot exterior (abans 35,2% i 428 de 537). Els percentatges de les seccions del Mercadal, el Carme i Montjuïc del 2024 estaven calculats sobre vots vàlids i no sobre vots a candidatures, com la resta de la peça. Les conclusions no canvien. 14-12-2026: el PSC va ser el primer partit en 42 seccions de la ciutat el 2023, no en 43; n'hi va haver una amb empat.",
         titulo='A Girona, Junts gairebé duplica el vot del Congrés al Parlament: el 19,2% el 2023 i el 36,3% el 2024, amb Puigdemont de candidat', serie='girona',
         descripcion='Al Parlament, Junts va guanyar en 47 de les 62 seccions de la ciutat, i en una va empatar; a les generals del 29N, en 20. Però la distància ja hi era el 2021, sense Puigdemont a la papereta.',
@@ -2376,7 +2376,7 @@ PIEZAS += [
                   pie="Puigdemont davant de l'Onyar i el mapa de les seccions de Girona: un collage."),
     ),
     dict(
-        slug='alianca-catalana-ceo-mapa-ca', fecha='2026-10-15', idioma='ca', actualizado='2026-12-14 12:00',
+        slug='alianca-catalana-ceo-mapa-ca', fecha='2026-10-15', idioma='ca', actualizado='2026-12-14 12:17',
         titulo="El CEO dona a Aliança Catalana fins a 25 escons: al Parlament del 2024 va treure el 3,8%, però el 24,9% al Ripollès i el 7,8% als pobles de menys de 1.000 electors", serie='girona',
         descripcion="Aliança no es va presentar el 29N, però el baròmetre del CEO la situa com a tercera força en unes eleccions al Parlament. El seu únic resultat oficial dibuixa un mapa amb centre al Ripollès, fort al nord de Girona i a l'interior.",
         compara="El vot a Aliança Catalana a les eleccions al Parlament del 2024 als 947 municipis de Catalunya, per comarca, demarcació i mida del municipi, al costat del de Junts i Vox, i com van votar aquests municipis a les generals del 29 de novembre del 2026 respecte de les del 2023.",
@@ -2398,7 +2398,7 @@ PIEZAS += [
                   pie="Sílvia Orriols, un ajuntament, unes barres i un mapa de Catalunya: un collage."),
     ),
     dict(
-        slug='blocs-i-cases-girona', fecha='2026-10-21', idioma='ca', actualizado='2026-12-14 12:00',
+        slug='blocs-i-cases-girona', fecha='2026-10-21', idioma='ca', actualizado='2026-12-14 12:17',
         titulo="Als barris de blocs dels anys seixanta i setanta de Girona van votar 44 de cada 100 adults el 29N; a les zones de cases, 64", serie='girona',
         descripcion="La participació sobre el cens va ser del 65,3% als blocs i del 75,9% a les cases el 29 de novembre, segons els 511.090 habitatges del Cadastre situats secció a secció. Als blocs, el PSC va treure el 43,8%; a les cases, el 22,5%. Són els extrems: secció a secció, la relació és moderada, i la renda i la població estrangera hi diuen més que l'edifici.",
         compara="Els 205.879 edificis residencials del Cadastre a la província de Girona (any de construcció i nombre d'habitatges), agregats a les 536 seccions censals del 2023 i creuats amb la participació i el vot a les generals del 29 de novembre del 2026 (amb les del juliol del 2023 com a referència), la renda de l'INE i el cens del 2021.",
@@ -2419,7 +2419,7 @@ PIEZAS += [
                   pie="Blocs dels anys setanta, l'Onyar i la Catedral, cases amb jardí i una urna: un collage."),
     ),
     dict(
-        slug='salaris-pensions-ajudes-girona', fecha='2026-10-21', idioma='ca', actualizado='2026-12-14 12:00',
+        slug='salaris-pensions-ajudes-girona', fecha='2026-10-21', idioma='ca', actualizado='2026-12-14 12:17',
         correcciones="23-10-2026: s'hi afegeix un apartat que separa, als barris on més pesen les prestacions, l'abstenció de qui pot votar i la barrera del cens (adults sense nacionalitat espanyola), amb un gràfic i la comparació entre la costa, Girona i Salt i la resta de l'interior. Es reforça l'avís que són dades de barris i no de persones. Les xifres anteriors no canvien.",
         titulo="Als barris de Girona on més pesa l'atur en la renda es vota 10 punts menys; on més pesen les pensions, igual que a la resta", serie='girona',
         descripcion="Dades d'Hisenda via l'INE, secció a secció. A la Font de la Pólvora, el 32,7% de la renda són prestacions i el 29 de novembre hi va votar el 49,8%. On més pesa l'atur, el PSC va treure el 36,4% i Junts el 9,3%.",
@@ -2438,7 +2438,7 @@ PIEZAS += [
     ),
     dict(
         slug='polaritzacio-girona', fecha='2026-10-22', idioma='ca',
-        actualizado='2026-12-14 12:00',
+        actualizado='2026-12-14 12:17',
         correcciones="23-10-2026: s'afegeix el càlcul partit a partit dins del bloc independentista i el de Girona i Salt juntes. L'índex de Moran de Salt (0,20) s'havia calculat amb les 15 seccions, incloses les rurals; amb les 13 urbanes, com la resta de la peça, és de 0,03 i no és significatiu.",
         titulo="A Girona el vot independentista va de l'1% al 58% segons la secció", serie='girona',
         descripcion="Girona és la sisena de 41 ciutats catalanes on els barris voten més diferent (índex de Duncan), però només la 21a on aquestes diferències formen blocs (índex de Moran). La Font de la Pólvora, una illa.",
@@ -2455,7 +2455,7 @@ PIEZAS += [
         lugar='Girona',
     ),
     dict(
-        slug='girona-1936-participacio', fecha='2026-10-22', idioma='ca', actualizado='2026-12-14 12:00',
+        slug='girona-1936-participacio', fecha='2026-10-22', idioma='ca', actualizado='2026-12-14 12:17',
         titulo="El 1936 Salt votava més que avui: 76 % de participació, contra el 69 % del 29N", serie='girona',
         descripcion="A 45 dels 219 municipis de la demarcació de Girona es va votar més el febrer del 1936 que a les generals del 29N: el 77 % a Girona ciutat, contra el 76 %; el 73 % a Figueres, contra el 68 %. El 1933, la primera vegada que van votar les dones, la participació va ser deu punts més baixa.",
         compara="Els 219 municipis actuals de la demarcació de Girona a les eleccions generals del 19 de novembre del 1933, del 16 de febrer del 1936 i del 29 de novembre del 2026, amb el 23 de juliol del 2023 com a referència: participació i candidatura guanyadora.",
