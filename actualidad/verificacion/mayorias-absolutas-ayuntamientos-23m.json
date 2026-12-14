@@ -76,6 +76,11 @@
       "texto": "y en 9 se sorteó entre dos listas",
       "cifra": "9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['EMP_OF_SORTEO'])"
+    },
+    {
+      "texto": "En esos nueve, nuestro reparto",
+      "cifra": "nueve",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['EMP_OF_SORTEO'])"
     }
   ],
   "externas": [],

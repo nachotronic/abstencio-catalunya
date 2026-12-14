@@ -87,7 +87,7 @@
     {
       "texto": "seis meses. Las listas del 23-M se presentan del 14",
       "cifra": "23",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['una_lista']['UNA_PSOE'])"
+      "calculo": "23  # día de las elecciones (23-M), no una cifra de los datos"
     },
     {
       "texto": "quién era la única lista en 299 municipiosMunicipios",
