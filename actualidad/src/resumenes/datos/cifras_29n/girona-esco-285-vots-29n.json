@@ -1,0 +1,361 @@
+{
+"2023_07": {
+"vots": {
+"PSOE": 93448,
+"Junts": 63251,
+"ERC": 47531,
+"Sumar": 35344,
+"PP": 31341,
+"Vox": 22706,
+"CUP": 18229,
+"PACMA": 3531,
+"PDeCAT": 3388,
+"Frente Obrero": 570,
+"PCTE": 420,
+"Recortes Cero": 248
+},
+"cera_vots": {
+"CUP": 88,
+"ERC": 302,
+"Frente Obrero": 10,
+"Junts": 336,
+"PACMA": 44,
+"PCTE": 11,
+"PDeCAT": 47,
+"PP": 275,
+"PSOE": 739,
+"Recortes Cero": 3,
+"Sumar": 254,
+"Vox": 158
+},
+"cens": 546370,
+"cens_cera": 24016,
+"votants_cera": 2335,
+"valids": 322988,
+"blancs": 2981,
+"nuls": 4171,
+"participacio_resident": 62.18,
+"esc": {
+"PSOE": 2,
+"Junts": 2,
+"ERC": 1,
+"Sumar": 1
+},
+"ultim": "Junts",
+"ultim_quocient": 31625.5,
+"falta": {
+"PP": 285,
+"PSOE": 1429,
+"Vox": 8920,
+"CUP": 13397,
+"ERC": 15721,
+"Sumar": 27908
+},
+"meses": 863,
+"votants_mitjana_mesa": 376.4,
+"meses_mes_285_votants": 701,
+"municipis": 221,
+"municipis_cens_menys_285": 65,
+"municipis_votants_menys_285": 91,
+"municipis_amb_menys_votants_sumats": null,
+"seccions": 536,
+"seccions_pp_285": 0,
+"pp_municipis_top": [
+[
+"Girona",
+4497
+],
+[
+"Blanes",
+2299
+],
+[
+"Figueres",
+2150
+],
+[
+"Lloret de Mar",
+1775
+],
+[
+"Roses",
+1149
+],
+[
+"Sant Feliu de Guíxols",
+947
+],
+[
+"Olot",
+916
+],
+[
+"Palafrugell",
+902
+]
+],
+"pp_municipis_menys_285": 194,
+"municipis_petits_sumen_285": 5,
+"pobles_petits": [
+[
+"La Vajol",
+68,
+52
+],
+[
+"Susqueda",
+79,
+55
+],
+[
+"Meranges",
+91,
+64
+],
+[
+"Palau de Santa Eulàlia",
+100,
+76
+],
+[
+"Albanyà",
+109,
+67
+],
+[
+"Sales de Llierca",
+110,
+85
+]
+],
+"junts_municipis_top": [
+[
+"Girona",
+7967
+],
+[
+"Olot",
+3109
+],
+[
+"Banyoles",
+2383
+],
+[
+"Figueres",
+2155
+],
+[
+"Blanes",
+1583
+],
+[
+"Sant Feliu de Guíxols",
+1452
+]
+],
+"girona_ciutat": {
+"CUP": 3269,
+"ERC": 4959,
+"Junts": 7967,
+"PDeCAT": 532,
+"PP": 4497,
+"PSOE": 12252,
+"Sumar": 4791,
+"Vox": 2617
+},
+"municipis_pp_supera_junts": [
+[
+"Blanes",
+2299,
+1583
+],
+[
+"Castelló d'Empúries",
+414,
+403
+],
+[
+"La Jonquera",
+187,
+98
+],
+[
+"Lloret de Mar",
+1775,
+1123
+],
+[
+"Roses",
+1149,
+799
+],
+[
+"Sant Miquel de Fluvià",
+34,
+28
+],
+[
+"Sant Mori",
+19,
+13
+],
+[
+"Santa Llogaia d'Àlguema",
+33,
+17
+],
+[
+"Vilafant",
+404,
+379
+],
+[
+"Vilamalla",
+106,
+73
+]
+],
+"pp_seccio_max": {
+"seccio": "1707902015",
+"vots": 188,
+"seccions_amb_dades": 536
+}
+},
+"2019_11": {
+"vots": {
+"ERC": 91932,
+"Junts": 88060,
+"PSOE": 52723,
+"Unidas Podemos": 33710,
+"CUP": 31703,
+"Vox": 18489,
+"PP": 17449,
+"Cs": 13869,
+"PACMA": 3724,
+"Recortes Cero": 508,
+"PUM+J": 339,
+"PCPC": 327,
+"PCTE": 316,
+"IZQP": 246
+},
+"cera_vots": {
+"CUP": 220,
+"Cs": 105,
+"ERC": 542,
+"IZQP": 2,
+"Junts": 418,
+"PACMA": 23,
+"PCPC": 1,
+"PCTE": 2,
+"PP": 115,
+"PSOE": 336,
+"PUM+J": 4,
+"Recortes Cero": 11,
+"Unidas Podemos": 175,
+"Vox": 71
+},
+"cens": 524978,
+"cens_cera": 20347,
+"votants_cera": 2043,
+"valids": 355702,
+"blancs": 2307,
+"nuls": 2099,
+"participacio_resident": 70.5,
+"esc": {
+"ERC": 2,
+"Junts": 2,
+"PSOE": 1,
+"Unidas Podemos": 1
+},
+"ultim": "Unidas Podemos",
+"ultim_quocient": 33710.0,
+"falta": {
+"CUP": 2008,
+"ERC": 9199,
+"Junts": 13071,
+"PSOE": 14698,
+"Vox": 15222,
+"PP": 16262,
+"Cs": 19842
+},
+"meses": 834,
+"votants_mitjana_mesa": 426.6,
+"meses_mes_285_votants": 725,
+"municipis": 221,
+"municipis_cens_menys_285": 68,
+"municipis_votants_menys_285": 85,
+"municipis_amb_menys_votants_sumats": null,
+"seccions": 530,
+"seccions_pp_285": 0,
+"pp_municipis_top": [
+[
+"Girona",
+2679
+],
+[
+"Figueres",
+1346
+],
+[
+"Blanes",
+1253
+],
+[
+"Lloret de Mar",
+919
+],
+[
+"Roses",
+627
+],
+[
+"Palafrugell",
+569
+],
+[
+"Olot",
+547
+],
+[
+"Salt",
+493
+]
+],
+"pp_municipis_menys_285": 209,
+"municipis_petits_sumen_285": 5,
+"pobles_petits": [
+[
+"La Vajol",
+66,
+51
+],
+[
+"Palau de Santa Eulàlia",
+71,
+53
+],
+[
+"Susqueda",
+73,
+56
+],
+[
+"Meranges",
+78,
+55
+],
+[
+"Sales de Llierca",
+101,
+76
+],
+[
+"Albanyà",
+103,
+85
+]
+]
+},
+"_fonts": "esco_calc.py (Interior per mesa via pollspaindata, amb CERA) i cruces-29n/candidaturas_2023_07.csv.gz"
+}

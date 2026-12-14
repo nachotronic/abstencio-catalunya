@@ -1,525 +1,428 @@
 {
-  "pieza": "girona-esco-285-vots-29n",
-  "_datos_disponibles": {},
-  "cifras": [
-    {
-      "texto": "sisè va ser per a Vox, a 16.900 vots d'ERC",
-      "cifra": "16.900",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "titular"
-    },
-    {
-      "texto": "29N, a ERC li van faltar 16.901 vots per prendre el",
-      "cifra": "16.901",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "entradilla"
-    },
-    {
-      "texto": "al PP n'hi havien faltat 285.",
-      "cifra": "285",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "entradilla"
-    },
-    {
-      "texto": "Durant tres anys, Girona va tenir",
-      "cifra": "tres",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "més ajustat d'Espanya. El 23 de juliol del 2023,",
-      "cifra": "23",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "PP se'n va quedar fora per 285 vots, menys gent de",
-      "cifra": "285",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "diumenge d'eleccions. El 29 de novembre del 2026,",
-      "cifra": "29",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "província el va treure Vox, amb 49.119 vots, i el següent de",
-      "cifra": "49.119",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "quocient d'ERC, va quedar a 40.669. Perquè ERC li prengués",
-      "cifra": "40.669",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "l'escó, li haurien calgut 16.901 vots més, gairebé tants",
-      "cifra": "16.901",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "van anar a votar a Olot (17.480). L'escó que el 2023",
-      "cifra": "17.480",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "diputats per al PSC, amb 113.122 vots, i un per a ERC",
-      "cifra": "113.122",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "113.122 vots, i un per a ERC (81.338), Junts (70.905), el",
-      "cifra": "81.338",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "per a ERC (81.338), Junts (70.905), el PP (49.878) i Vox",
-      "cifra": "70.905",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "(81.338), Junts (70.905), el PP (49.878) i Vox (49.119). El",
-      "cifra": "49.878",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "(70.905), el PP (49.878) i Vox (49.119). El 2023 havien estat",
-      "cifra": "49.119",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "a Sumar. Junts va guanyar 7.654 vots i va perdre un",
-      "cifra": "7.654",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "de Sumar, es van quedar en 16.773 vots, menys de la meitat",
-      "cifra": "16.773",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "vots, menys de la meitat dels 35.344 del 2023, i sense representació.",
-      "cifra": "35.344",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "fórmula D'Hondt (article 163 de la LOREG): es divideixen",
-      "cifra": "163",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "contexto"
-    },
-    {
-      "texto": "els vots de cada partit per 1, per 2, per 3, i així",
-      "cifra": "1",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "contexto"
-    },
-    {
-      "texto": "de cada partit per 1, per 2, per 3, i així successivament,",
-      "cifra": "2",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "contexto"
-    },
-    {
-      "texto": "partit per 1, per 2, per 3, i així successivament,",
-      "cifra": "3",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "contexto"
-    },
-    {
-      "texto": "dues vegades: amb els seus 113.122 vots i amb la meitat,",
-      "cifra": "113.122",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "113.122 vots i amb la meitat, 56.561. Després, el PP, amb",
-      "cifra": "56.561",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "56.561. Després, el PP, amb 49.878, i Vox, amb 49.119,",
-      "cifra": "49.878",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "PP, amb 49.878, i Vox, amb 49.119, separats per 759 vots.",
-      "cifra": "49.119",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "amb 49.119, separats per 759 vots. Tots dos van quedar",
-      "cifra": "759",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "el segon quocient d'ERC (40.669). Darrere seu hi havia",
-      "cifra": "40.669",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "tercer quocient del PSC (37.707) i el segon de Junts",
-      "cifra": "37.707",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "(37.707) i el segon de Junts (35.452,5). Vox podia haver perdut",
-      "cifra": "35.452,5",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "podia haver perdut fins a 8.449 vots i hauria conservat",
-      "cifra": "8.449",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "Els 16.901 vots són el que li faltava",
-      "cifra": "16.901",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "de Vox, n'haurien bastat 5.634, perquè cada un sumava",
-      "cifra": "5.634",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "així, són vint vegades els 285 del 2023. El 2023 l'últim",
-      "cifra": "285",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "un punt d'equilibri entre tres partits, Junts, el PP",
-      "cifra": "tres",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "Front Ampli li van faltar 122 vots per prendre l'últim",
-      "cifra": "122",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "on al PP li'n van faltar 493 per prendre'l a Vox,",
-      "cifra": "493",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "i Conca, on en van faltar 661, també al PP davant",
-      "cifra": "661",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "PP davant de Vox. De les 52 circumscripcions, Girona",
-      "cifra": "52",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "a la província van emetre 2.283 vots vàlids, entre tots",
-      "cifra": "2.283",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "sisè escó amb un quocient de 31.625,5 vots; el PP, que es",
-      "cifra": "31.625,5",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "PP, que es va quedar amb 31.341, se'l va mirar des de",
-      "cifra": "31.341",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "tercer quocient del PSC era a 31.149. Tres partits en 476",
-      "cifra": "31.149",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "quocient del PSC era a 31.149. Tres partits en 476 vots.",
-      "cifra": "Tres",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "a 31.149. Tres partits en 476 vots. A la província",
-      "cifra": "476",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "vots. A la província hi havia 863 meses electorals, i",
-      "cifra": "863",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "863 meses electorals, i en 701 hi van votar més de",
-      "cifra": "701",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "en 701 hi van votar més de 285 persones. Cap de les",
-      "cifra": "285",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "285 persones. Cap de les 536 seccions censals no",
-      "cifra": "536",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "seccions censals no va donar 285 vots al PP: la que més,",
-      "cifra": "285",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "una de Montilivi, a Girona, 188. Si es juntaven tots",
-      "cifra": "188",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "Susqueda, Meranges i Albanyà, 238 persones, encara no",
-      "cifra": "238",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "d'Espanya, el PP va treure 275 vots, a deu de la distància",
-      "cifra": "275",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "distància hauria estat de 392 vots, no de 285. Aquell",
-      "cifra": "392",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "estat de 392 vots, no de 285. Aquell any, a la província",
-      "cifra": "285",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "any, a la província hi havia 24.016 electors inscrits al",
-      "cifra": "24.016",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "l'estranger, i n'hi van votar 2.335, menys d'un de cada",
-      "cifra": "2.335",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "pregat, que la Llei orgànica 12/2022 va suprimir, i",
-      "cifra": "12",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "2026, el PP va passar de 31.341 vots a 49.878, i Vox,",
-      "cifra": "31.341",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "va passar de 31.341 vots a 49.878, i Vox, de 22.706 a",
-      "cifra": "49.878",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "vots a 49.878, i Vox, de 22.706 a 49.119, més del doble.",
-      "cifra": "22.706",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "49.878, i Vox, de 22.706 a 49.119, més del doble. Els",
-      "cifra": "49.119",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "créixer el nombre de votants: 403.535 el 29N, sense el vot",
-      "cifra": "403.535",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "sense el vot exterior, contra 327.159 el 2023, amb el vot",
-      "cifra": "327.159",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "vot exterior inclòs. Són 76.376 votants més. Els dos",
-      "cifra": "76.376",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "més en vots que tots dos, 33.807, però no prou per a",
-      "cifra": "33.807",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "patron"
-    },
-    {
-      "texto": "va endur Unides Podem, amb 33.710 vots. La CUP en va treure",
-      "cifra": "33.710",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "vots. La CUP en va treure 31.703 i se'n va quedar fora",
-      "cifra": "31.703",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "i se'n va quedar fora per 2.008. Aquell any el PP tenia",
-      "cifra": "2.008",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "2.008. Aquell any el PP tenia 17.449 vots a la província.",
-      "cifra": "17.449",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "dato"
-    },
-    {
-      "texto": "CUP, que el 2023 havia tret 18.229 vots a la província,",
-      "cifra": "18.229",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "contexto"
-    },
-    {
-      "texto": "Els 18.229 vots que la CUP va treure",
-      "cifra": "18.229",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "hipotesis"
-    },
-    {
-      "texto": "treure el 2023 són més que els 16.901 que li faltaven a ERC.",
-      "cifra": "16.901",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "hipotesis"
-    },
-    {
-      "texto": "a barri. Alhora va treure 6.959 vots a la província.",
-      "cifra": "6.959",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "hipotesis"
-    },
-    {
-      "texto": "en el repartiment cal el 3% dels vots d'una província.",
-      "cifra": "3",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "contexto"
-    },
-    {
-      "texto": "els Comuns van treure el 4,2% dels vots vàlids i",
-      "cifra": "4,2",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "contexto"
-    },
-    {
-      "texto": "escó; Vox va entrar amb el 12,3%. El Consell d'Estat",
-      "cifra": "12,3",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "contexto"
-    },
-    {
-      "texto": "hi va haver una mesa amb tres-centes i escaig paperetes",
-      "cifra": "tres",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "hipotesis"
-    },
-    {
-      "texto": "amb el vot exterior. Els 16.901 vots són els que necessitava",
-      "cifra": "16.901",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "contexto"
-    },
-    {
-      "texto": "de Vox, n'haurien bastat 5.634). Els vots per secció",
-      "cifra": "5.634",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "contexto"
-    },
-    {
-      "texto": "Què eren 285 vots",
-      "cifra": "285",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "intertítulo"
-    },
-    {
-      "texto": "barrera que no és la del 3%",
-      "cifra": "3",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "intertítulo"
-    },
-    {
-      "texto": "Una papereta amb el número 285 i el mapa de la província:",
-      "cifra": "285",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "pie"
-    },
-    {
-      "texto": "Els 16.901 vots, al costat d'altres",
-      "cifra": "16.901",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "pie"
-    },
-    {
-      "texto": "línia discontínua marca els 16.901 vots que li faltaven",
-      "cifra": "16.901",
-      "calculo": "POR HACER (o pásala a «externas» con su fuente, o a «ignorar» con su motivo)",
-      "_donde": "pie"
-    }
-  ],
-  "externas": [],
-  "ignorar": [],
-  "permitir_espana": []
+ "pieza": "girona-esco-285-vots-29n",
+ "_datos_disponibles": {},
+ "cifras": [
+  {
+   "texto": "sisè va ser per a Vox, a 16.900 vots d'ERC",
+   "cifra": "16.900",
+   "calculo": "2*[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]+1"
+  },
+  {
+   "texto": "29N, a ERC li van faltar 16.901 vots per prendre el",
+   "cifra": "16.901",
+   "calculo": "2*[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]+1"
+  },
+  {
+   "texto": "al PP n'hi havien faltat 285.",
+   "cifra": "285",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['falta']['PP']"
+  },
+  {
+   "texto": "PP se'n va quedar fora per 285 vots, menys gent de",
+   "cifra": "285",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['falta']['PP']"
+  },
+  {
+   "texto": "província el va treure Vox, amb 49.119 vots, i el següent de",
+   "cifra": "49.119",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]"
+  },
+  {
+   "texto": "quocient d'ERC, va quedar a 40.669. Perquè ERC li prengués",
+   "cifra": "40.669",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]/2"
+  },
+  {
+   "texto": "l'escó, li haurien calgut 16.901 vots més, gairebé tants",
+   "cifra": "16.901",
+   "calculo": "2*[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]+1"
+  },
+  {
+   "texto": "van anar a votar a Olot (17.480). L'escó que el 2023",
+   "cifra": "17.480",
+   "calculo": "(lambda W:W['17114'][2])(json('actualidad/src/resumenes/datos/worker_29n_final.json')['mun'])"
+  },
+  {
+   "texto": "diputats per al PSC, amb 113.122 vots, i un per a ERC",
+   "cifra": "113.122",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='PSC'][0]"
+  },
+  {
+   "texto": "113.122 vots, i un per a ERC (81.338), Junts (70.905), el",
+   "cifra": "81.338",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]"
+  },
+  {
+   "texto": "per a ERC (81.338), Junts (70.905), el PP (49.878) i Vox",
+   "cifra": "70.905",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='JxCat'][0]"
+  },
+  {
+   "texto": "(81.338), Junts (70.905), el PP (49.878) i Vox (49.119). El",
+   "cifra": "49.878",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='PP'][0]"
+  },
+  {
+   "texto": "(70.905), el PP (49.878) i Vox (49.119). El 2023 havien estat",
+   "cifra": "49.119",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]"
+  },
+  {
+   "texto": "a Sumar. Junts va guanyar 7.654 vots i va perdre un",
+   "cifra": "7.654",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='JxCat'][0]-json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['Junts']"
+  },
+  {
+   "texto": "de Sumar, es van quedar en 16.773 vots, menys de la meitat",
+   "cifra": "16.773",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='COMUNS-FRONT AMPLI'][0]"
+  },
+  {
+   "texto": "vots, menys de la meitat dels 35.344 del 2023, i sense representació.",
+   "cifra": "35.344",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['Sumar']"
+  },
+  {
+   "texto": "dues vegades: amb els seus 113.122 vots i amb la meitat,",
+   "cifra": "113.122",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='PSC'][0]"
+  },
+  {
+   "texto": "113.122 vots i amb la meitat, 56.561. Després, el PP, amb",
+   "cifra": "56.561",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='PSC'][0]/2"
+  },
+  {
+   "texto": "56.561. Després, el PP, amb 49.878, i Vox, amb 49.119,",
+   "cifra": "49.878",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='PP'][0]"
+  },
+  {
+   "texto": "PP, amb 49.878, i Vox, amb 49.119, separats per 759 vots.",
+   "cifra": "49.119",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]"
+  },
+  {
+   "texto": "amb 49.119, separats per 759 vots. Tots dos van quedar",
+   "cifra": "759",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='PP'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]"
+  },
+  {
+   "texto": "el segon quocient d'ERC (40.669). Darrere seu hi havia",
+   "cifra": "40.669",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]/2"
+  },
+  {
+   "texto": "tercer quocient del PSC (37.707) i el segon de Junts",
+   "cifra": "37.707",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='PSC'][0]/3"
+  },
+  {
+   "texto": "(37.707) i el segon de Junts (35.452,5). Vox podia haver perdut",
+   "cifra": "35.452,5",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='JxCat'][0]/2"
+  },
+  {
+   "texto": "podia haver perdut fins a 8.449 vots i hauria conservat",
+   "cifra": "8.449",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]/2-1"
+  },
+  {
+   "texto": "Els 16.901 vots són el que li faltava",
+   "cifra": "16.901",
+   "calculo": "2*[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]+1"
+  },
+  {
+   "texto": "de Vox, n'haurien bastat 5.634, perquè cada un sumava",
+   "cifra": "5.634",
+   "calculo": "(lambda v,e:[x for x in range(0,20000) if v-x<(e+x)/2][0])([x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0],[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0])"
+  },
+  {
+   "texto": "així, són vint vegades els 285 del 2023. El 2023 l'últim",
+   "cifra": "285",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['falta']['PP']"
+  },
+  {
+   "texto": "Front Ampli li van faltar 122 vots per prendre l'últim",
+   "cifra": "122",
+   "calculo": "(lambda a:(lambda val:(lambda ok:(lambda q:(lambda uc,ult:sorted([int(uc*(len([1 for _,n in q if n==x[0]])+1)-x[1])+1 for x in ok if x[0]!=ult])[0])(q[-1][0],q[-1][1]))(sorted([(x[1]/k,x[0]) for x in ok for k in range(1,a['el']+1)],reverse=True)[:a['el']]))([x for x in a['c'] if x[1]>=0.03*val]))(sum(x[1] for x in a['c'])+a['bl']))(json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['33'])"
+  },
+  {
+   "texto": "on al PP li'n van faltar 493 per prendre'l a Vox,",
+   "cifra": "493",
+   "calculo": "(lambda a:(lambda val:(lambda ok:(lambda q:(lambda uc,ult:sorted([int(uc*(len([1 for _,n in q if n==x[0]])+1)-x[1])+1 for x in ok if x[0]!=ult])[0])(q[-1][0],q[-1][1]))(sorted([(x[1]/k,x[0]) for x in ok for k in range(1,a['el']+1)],reverse=True)[:a['el']]))([x for x in a['c'] if x[1]>=0.03*val]))(sum(x[1] for x in a['c'])+a['bl']))(json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['04'])"
+  },
+  {
+   "texto": "i Conca, on en van faltar 661, també al PP davant",
+   "cifra": "661",
+   "calculo": "(lambda a:(lambda val:(lambda ok:(lambda q:(lambda uc,ult:sorted([int(uc*(len([1 for _,n in q if n==x[0]])+1)-x[1])+1 for x in ok if x[0]!=ult])[0])(q[-1][0],q[-1][1]))(sorted([(x[1]/k,x[0]) for x in ok for k in range(1,a['el']+1)],reverse=True)[:a['el']]))([x for x in a['c'] if x[1]>=0.03*val]))(sum(x[1] for x in a['c'])+a['bl']))(json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['16'])"
+  },
+  {
+   "texto": "PP davant de Vox. De les 52 circumscripcions, Girona",
+   "cifra": "52",
+   "calculo": "len(json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR'])"
+  },
+  {
+   "texto": "a la província van emetre 2.283 vots vàlids, entre tots",
+   "cifra": "2.283",
+   "calculo": "[r for r in csv('actualidad/src/resumenes/datos/voto_exterior_cera_provincias_2023.csv') if int(r['prov'])==17][0]['validos_cera']"
+  },
+  {
+   "texto": "sisè escó amb un quocient de 31.625,5 vots; el PP, que es",
+   "cifra": "31.625,5",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['ultim_quocient']"
+  },
+  {
+   "texto": "PP, que es va quedar amb 31.341, se'l va mirar des de",
+   "cifra": "31.341",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['PP']"
+  },
+  {
+   "texto": "tercer quocient del PSC era a 31.149. Tres partits en 476",
+   "cifra": "31.149",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['PSOE']/3"
+  },
+  {
+   "texto": "a 31.149. Tres partits en 476 vots. A la província",
+   "cifra": "476",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['ultim_quocient']-json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['PSOE']/3"
+  },
+  {
+   "texto": "vots. A la província hi havia 863 meses electorals, i",
+   "cifra": "863",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['meses']"
+  },
+  {
+   "texto": "863 meses electorals, i en 701 hi van votar més de",
+   "cifra": "701",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['meses_mes_285_votants']"
+  },
+  {
+   "texto": "en 701 hi van votar més de 285 persones. Cap de les",
+   "cifra": "285",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['falta']['PP']"
+  },
+  {
+   "texto": "285 persones. Cap de les 536 seccions censals no",
+   "cifra": "536",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['seccions']"
+  },
+  {
+   "texto": "seccions censals no va donar 285 vots al PP: la que més,",
+   "cifra": "285",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['falta']['PP']"
+  },
+  {
+   "texto": "una de Montilivi, a Girona, 188. Si es juntaven tots",
+   "cifra": "188",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['pp_seccio_max']['vots']"
+  },
+  {
+   "texto": "Susqueda, Meranges i Albanyà, 238 persones, encara no",
+   "cifra": "238",
+   "calculo": "sum(x[2] for x in json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['pobles_petits'] if x[0] in ('La Vajol','Susqueda','Meranges','Albanyà'))"
+  },
+  {
+   "texto": "d'Espanya, el PP va treure 275 vots, a deu de la distància",
+   "cifra": "275",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['cera_vots']['PP']"
+  },
+  {
+   "texto": "distància hauria estat de 392 vots, no de 285. Aquell",
+   "cifra": "392",
+   "calculo": "(lambda V,C:(lambda R:(R['Junts']/2)-R['PP']+0)({k:V[k]-C.get(k,0) for k in V}))(json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots'],json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['cera_vots'])"
+  },
+  {
+   "texto": "estat de 392 vots, no de 285. Aquell any, a la província",
+   "cifra": "285",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['falta']['PP']"
+  },
+  {
+   "texto": "any, a la província hi havia 24.016 electors inscrits al",
+   "cifra": "24.016",
+   "calculo": "[r for r in csv('actualidad/src/resumenes/datos/voto_exterior_cera_provincias_2023.csv') if int(r['prov'])==17][0]['censo_cera']"
+  },
+  {
+   "texto": "l'estranger, i n'hi van votar 2.335, menys d'un de cada",
+   "cifra": "2.335",
+   "calculo": "[r for r in csv('actualidad/src/resumenes/datos/voto_exterior_cera_provincias_2023.csv') if int(r['prov'])==17][0]['votantes_cera']"
+  },
+  {
+   "texto": "2026, el PP va passar de 31.341 vots a 49.878, i Vox,",
+   "cifra": "31.341",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['PP']"
+  },
+  {
+   "texto": "va passar de 31.341 vots a 49.878, i Vox, de 22.706 a",
+   "cifra": "49.878",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='PP'][0]"
+  },
+  {
+   "texto": "vots a 49.878, i Vox, de 22.706 a 49.119, més del doble.",
+   "cifra": "22.706",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['Vox']"
+  },
+  {
+   "texto": "49.878, i Vox, de 22.706 a 49.119, més del doble. Els",
+   "cifra": "49.119",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]"
+  },
+  {
+   "texto": "créixer el nombre de votants: 403.535 el 29N, sense el vot",
+   "cifra": "403.535",
+   "calculo": "json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['vo']"
+  },
+  {
+   "texto": "sense el vot exterior, contra 327.159 el 2023, amb el vot",
+   "cifra": "327.159",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['valids']+json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['nuls']"
+  },
+  {
+   "texto": "vot exterior inclòs. Són 76.376 votants més. Els dos",
+   "cifra": "76.376",
+   "calculo": "json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['vo']-json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['valids']-json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['nuls']"
+  },
+  {
+   "texto": "més en vots que tots dos, 33.807, però no prou per a",
+   "cifra": "33.807",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]-json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['ERC']"
+  },
+  {
+   "texto": "va endur Unides Podem, amb 33.710 vots. La CUP en va treure",
+   "cifra": "33.710",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2019_11']['vots']['Unidas Podemos']"
+  },
+  {
+   "texto": "vots. La CUP en va treure 31.703 i se'n va quedar fora",
+   "cifra": "31.703",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2019_11']['vots']['CUP']"
+  },
+  {
+   "texto": "i se'n va quedar fora per 2.008. Aquell any el PP tenia",
+   "cifra": "2.008",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2019_11']['falta']['CUP']"
+  },
+  {
+   "texto": "2.008. Aquell any el PP tenia 17.449 vots a la província.",
+   "cifra": "17.449",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2019_11']['vots']['PP']"
+  },
+  {
+   "texto": "CUP, que el 2023 havia tret 18.229 vots a la província,",
+   "cifra": "18.229",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['CUP']"
+  },
+  {
+   "texto": "Els 18.229 vots que la CUP va treure",
+   "cifra": "18.229",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['CUP']"
+  },
+  {
+   "texto": "treure el 2023 són més que els 16.901 que li faltaven a ERC.",
+   "cifra": "16.901",
+   "calculo": "2*[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]+1"
+  },
+  {
+   "texto": "a barri. Alhora va treure 6.959 vots a la província.",
+   "cifra": "6.959",
+   "calculo": "[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ALHORA'][0]"
+  },
+  {
+   "texto": "els Comuns van treure el 4,2% dels vots vàlids i",
+   "cifra": "4,2",
+   "calculo": "(lambda a:100*[x[1] for x in a['c'] if x[0]=='COMUNS-FRONT AMPLI'][0]/(sum(x[1] for x in a['c'])+a['bl']))(json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17'])"
+  },
+  {
+   "texto": "escó; Vox va entrar amb el 12,3%. El Consell d'Estat",
+   "cifra": "12,3",
+   "calculo": "(lambda a:100*[x[1] for x in a['c'] if x[0]=='VOX'][0]/(sum(x[1] for x in a['c'])+a['bl']))(json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17'])"
+  },
+  {
+   "texto": "hi va haver una mesa amb tres-centes i escaig paperetes",
+   "cifra": "tres",
+   "condicion": "300<json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['votants_mitjana_mesa']<400"
+  },
+  {
+   "texto": "amb el vot exterior. Els 16.901 vots són els que necessitava",
+   "cifra": "16.901",
+   "calculo": "2*[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]+1"
+  },
+  {
+   "texto": "de Vox, n'haurien bastat 5.634). Els vots per secció",
+   "cifra": "5.634",
+   "calculo": "(lambda v,e:[x for x in range(0,20000) if v-x<(e+x)/2][0])([x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0],[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0])"
+  },
+  {
+   "texto": "Què eren 285 vots",
+   "cifra": "285",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['falta']['PP']"
+  },
+  {
+   "texto": "Una papereta amb el número 285 i el mapa de la província:",
+   "cifra": "285",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['falta']['PP']"
+  },
+  {
+   "texto": "Els 16.901 vots, al costat d'altres",
+   "cifra": "16.901",
+   "calculo": "2*[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]+1"
+  },
+  {
+   "texto": "línia discontínua marca els 16.901 vots que li faltaven",
+   "cifra": "16.901",
+   "calculo": "2*[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]+1"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "Durant tres anys, Girona va tenir",
+   "motivo": "del juliol del 2023 al novembre del 2026"
+  },
+  {
+   "texto": "més ajustat d'Espanya. El 23 de juliol del 2023,",
+   "motivo": "data"
+  },
+  {
+   "texto": "diumenge d'eleccions. El 29 de novembre del 2026,",
+   "motivo": "data"
+  },
+  {
+   "texto": "fórmula D'Hondt (article 163 de la LOREG): es divideixen",
+   "motivo": "article de la LOREG"
+  },
+  {
+   "texto": "els vots de cada partit per 1, per 2, per 3, i així",
+   "motivo": "divisors de la fórmula"
+  },
+  {
+   "texto": "de cada partit per 1, per 2, per 3, i així successivament,",
+   "motivo": "divisors de la fórmula"
+  },
+  {
+   "texto": "partit per 1, per 2, per 3, i així successivament,",
+   "motivo": "divisors de la fórmula"
+  },
+  {
+   "texto": "un punt d'equilibri entre tres partits, Junts, el PP",
+   "motivo": "Junts, el PP i el PSC"
+  },
+  {
+   "texto": "quocient del PSC era a 31.149. Tres partits en 476 vots.",
+   "motivo": "Junts, el PP i el PSC"
+  },
+  {
+   "texto": "pregat, que la Llei orgànica 12/2022 va suprimir, i",
+   "motivo": "número de la llei"
+  },
+  {
+   "texto": "en el repartiment cal el 3% dels vots d'una província.",
+   "motivo": "barrera legal (LOREG, art. 163)"
+  },
+  {
+   "texto": "barrera que no és la del 3%",
+   "motivo": "barrera legal (LOREG, art. 163)"
+  }
+ ],
+ "permitir_espana": []
 }
