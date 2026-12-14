@@ -6,12 +6,6 @@
  },
  "cifras": [
   {
-   "texto": "de Girona vota un de cada tres adults; a les zones",
-   "cifra": "tres",
-   "condicion": "0.30<json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['c23']['blocs']['vota']<0.36",
-   "nota": "Titular antic: «un de cada tres» és la dada del 2023; el 29N en van votar 44 de cada 100. Canvi de títol pendent de la decisió del Nacho."
-  },
-  {
    "texto": "sobre el cens va ser del 65,3% als blocs i del 75,9%",
    "cifra": "65,3",
    "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_e1960_79']>0.6)/sum(r['electorate'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
@@ -615,6 +609,16 @@
    "texto": "que a la província (12,5% i 12,2%). Els barris de la",
    "cifra": "12,2",
    "calculo": "(lambda S:100*sum(r['g29_VOX']*r['g29_votantes'] for r in S if True)/sum(r['g29_votantes'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Girona van votar 44 de cada 100 adults el 29N; a les zones de cases, 64",
+   "cifra": "44",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_e1960_79']>0.6)/sum(r['adults'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Girona van votar 44 de cada 100 adults el 29N; a les zones de cases, 64",
+   "cifra": "64",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_unifamiliar']>0.8)/sum(r['adults'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
   }
  ],
  "externas": [
@@ -744,6 +748,10 @@
   {
    "texto": "partit a les generals del 29 de novembre del 2026",
    "motivo": "data"
+  },
+  {
+   "texto": "Girona van votar 44 de cada 100 adults el 29N; a les zones de cases, 64",
+   "motivo": "base «de cada 100»"
   }
  ],
  "permitir_espana": []

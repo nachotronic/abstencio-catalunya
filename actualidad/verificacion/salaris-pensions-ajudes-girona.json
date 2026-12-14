@@ -6,12 +6,6 @@
  },
  "cifras": [
   {
-   "texto": "l'atur en la renda es vota 12 punts menys; on més",
-   "cifra": "12",
-   "condicion": "11.5<(lambda S:(lambda g:100*(g(0)-g(4)))(lambda q:sum(r['t23']*r['electorate'] for r in S if r['q_desempleo']==q)/sum(r['electorate'] for r in S if r['q_desempleo']==q)))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))<12.5",
-   "nota": "Titular antic: 12 punts és la diferència del 2023; el 29N és de 9,9 punts (al text). Canvi de títol pendent de la decisió del Nacho."
-  },
-  {
    "texto": "la Font de la Pólvora, el 32,7% de la renda són prestacions",
    "cifra": "32,7",
    "calculo": "(lambda S:[100*r['otras_prest'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
@@ -382,6 +376,11 @@
    "texto": "eleccions, del novembre del 2026. Tres seccions, a la Vajol,",
    "cifra": "Tres",
    "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['n']-1*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['n_dades']"
+  },
+  {
+   "texto": "l'atur en la renda es vota 10 punts menys; on més",
+   "cifra": "10",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==0)/sum(r['electorate'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))-(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==4)/sum(r['electorate'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
   }
  ],
  "externas": [],

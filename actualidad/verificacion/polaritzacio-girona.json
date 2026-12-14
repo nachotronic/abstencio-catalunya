@@ -208,19 +208,19 @@
    "texto": "partitVot a cada partit a les 57 seccions urbanes de",
    "cifra": "57",
    "calculo": "len(D['mapa']['s'])"
+  },
+  {
+   "texto": "vot independentista va de l'1% al 58% segons la secció",
+   "cifra": "1",
+   "calculo": "min(r[2] for r in D['mapa']['s'])"
+  },
+  {
+   "texto": "vot independentista va de l'1% al 58% segons la secció",
+   "cifra": "58",
+   "calculo": "max(r[2] for r in D['mapa']['s'])"
   }
  ],
  "externas": [
-  {
-   "texto": "vot independentista va del 4% al 75% segons la secció",
-   "cifra": "4",
-   "fuente": "https://analisi.transparenciacatalunya.cat/d/ntc4-rnwr"
-  },
-  {
-   "texto": "independentista va del 4% al 75% segons la secció",
-   "cifra": "75",
-   "fuente": "https://analisi.transparenciacatalunya.cat/d/ntc4-rnwr"
-  },
   {
    "texto": "independentista anava del 4,4% al 75,4% segons la",
    "cifra": "4,4",
