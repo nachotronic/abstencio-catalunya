@@ -45,8 +45,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['FA_PP'])"
     },
     {
-      "texto": "mayorías absolutas y el PSOE, 1.263. Entre las capitales",
-      "cifra": "1.263",
+      "texto": "mayorías absolutas y el PSOE, 1.279. Entre las capitales",
+      "cifra": "1.279",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['FA_PSOE'])"
     },
     {
