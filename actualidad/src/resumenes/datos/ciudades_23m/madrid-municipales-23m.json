@@ -17,6 +17,8 @@
    "Última Hora, Almeida, proclamado alcalde con mayoría absoluta (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 3486621,
   "pob22": 3280782,
@@ -24,8 +26,8 @@
   "crec96": 21.618536023858947,
   "crec22": 205839,
   "puesto": 1,
-  "m23_part": 68.53506282463754,
-  "m23_censo": 2409803,
+  "m23_part": 69.2141638507744,
+  "m23_censo": 2386159,
   "m23_votantes": 1651560,
   "m23_esc": 57,
   "m23_may": 29,
@@ -174,8 +176,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 4.8514152584338746,
-  "dif_part_23_26": 13.49061642645168,
+  "dif_part_23": 4.172314232297012,
+  "dif_part_23_26": 12.811515400314818,
   "secciones": 2450,
   "secciones_mapa": 2450,
   "sec_sin_m23": 0,
@@ -1279,16 +1281,16 @@
   },
   "sec_sin_g26": 7,
   "renta_anyo": 2024,
-  "part_q1": 54.59484070404141,
-  "part_q5": 77.48987959793979,
+  "part_q1": 55.05048918572143,
+  "part_q5": 78.47225495982546,
   "renta_q1_max": 19297.0,
   "renta_q5_min": 40442.0,
   "renta_min": 9414.0,
   "renta_max": 63712.0,
   "renta_min_sec": "Cañada Real, Villa de Vallecas · secc. 18-045",
   "renta_max_sec": "Jerónimos · secc. 03-069",
-  "part_sec_min": 7.473841554559043,
-  "part_sec_max": 94.69964664310955,
+  "part_sec_min": 7.558578987150415,
+  "part_sec_max": 95.71428571428571,
   "part_sec_min_nom": "Cañada Real, Villa de Vallecas · secc. 18-045",
   "part_sec_max_nom": "Pilar · secc. 08-066",
   "ciudad_renta_uc": 30456.160283633213,
@@ -1368,7 +1370,7 @@
     "l3_votos": 279015
    },
    "1999": {
-    "part": 60.44603574354462,
+    "part": 60.5448219465406,
     "n_esc": 53,
     "l1_pct": 49.475170219612586,
     "l1_esc": 28,
@@ -1381,7 +1383,7 @@
     "l3_votos": 128731
    },
    "2003": {
-    "part": 68.7062560914321,
+    "part": 68.92985164246797,
     "n_esc": 55,
     "l1_pct": 51.30232768297928,
     "l1_esc": 30,
@@ -1394,7 +1396,7 @@
     "l3_votos": 123015
    },
    "2007": {
-    "part": 65.49940652340875,
+    "part": 65.92938736148463,
     "n_esc": 57,
     "l1_pct": 55.645323395671994,
     "l1_esc": 34,
@@ -1407,7 +1409,7 @@
     "l3_votos": 136881
    },
    "2011": {
-    "part": 66.41715496735459,
+    "part": 67.23042519551298,
     "n_esc": 57,
     "l1_pct": 49.68917678784067,
     "l1_esc": 31,
@@ -1420,7 +1422,7 @@
     "l3_votos": 163706
    },
    "2015": {
-    "part": 68.16783523188876,
+    "part": 68.8571847691695,
     "n_esc": 57,
     "l1_pct": 34.550372619376205,
     "l1_esc": 21,
@@ -1433,7 +1435,7 @@
     "l3_votos": 249152
    },
    "2019": {
-    "part": 67.55760197392193,
+    "part": 68.22620654221042,
     "n_esc": 57,
     "l1_pct": 30.98908729976155,
     "l1_esc": 19,
@@ -1446,7 +1448,7 @@
     "l3_votos": 312536
    },
    "2023": {
-    "part": 68.53506282463754,
+    "part": 69.2141638507744,
     "n_esc": 57,
     "l1_pct": 44.490726421660945,
     "l1_esc": 29,

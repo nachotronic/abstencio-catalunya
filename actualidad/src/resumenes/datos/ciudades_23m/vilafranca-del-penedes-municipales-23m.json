@@ -14,6 +14,8 @@
    "Wikipedia, Vilafranca del Penedès (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 43646,
   "pob22": 40056,
@@ -21,8 +23,8 @@
   "crec96": 52.85959443841277,
   "crec22": 3590,
   "puesto": 169,
-  "m23_part": 54.68860081724672,
-  "m23_censo": 28388,
+  "m23_part": 54.88386891504931,
+  "m23_censo": 28287,
   "m23_votantes": 15525,
   "m23_esc": 21,
   "m23_may": 11,
@@ -132,8 +134,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 10.878957178149065,
-  "dif_part_23_26": 22.542374710745236,
+  "dif_part_23": 10.683689080346475,
+  "dif_part_23_26": 22.347106612942646,
   "secciones": 22,
   "secciones_mapa": 22,
   "sec_sin_m23": 0,
@@ -154,16 +156,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 50.41919629950853,
-  "part_q5": 57.30561970746728,
+  "part_q1": 50.528755613501374,
+  "part_q5": 57.509270704573545,
   "renta_q1_max": 20302.0,
   "renta_q5_min": 26442.0,
   "renta_min": 18361.0,
   "renta_max": 32304.0,
   "renta_min_sec": "Sección 02-001",
   "renta_max_sec": "Sección 03-004",
-  "part_sec_min": 46.378575776019474,
-  "part_sec_max": 60.90621707060063,
+  "part_sec_min": 46.548564447159436,
+  "part_sec_max": 61.228813559322035,
   "part_sec_min_nom": "Sección 02-006",
   "part_sec_max_nom": "Sección 04-006",
   "ciudad_renta_uc": 23773.051524585877,
@@ -243,7 +245,7 @@
     "l3_votos": 1447
    },
    "1999": {
-    "part": 58.74594155844156,
+    "part": 58.76502111075024,
     "n_esc": 21,
     "l1_pct": 54.407146346569895,
     "l1_esc": 13,
@@ -256,7 +258,7 @@
     "l3_votos": 1776
    },
    "2003": {
-    "part": 65.73810729730782,
+    "part": 65.83557688555933,
     "n_esc": 21,
     "l1_pct": 43.22718631178707,
     "l1_esc": 10,
@@ -269,7 +271,7 @@
     "l3_votos": 2244
    },
    "2007": {
-    "part": 58.40021401819155,
+    "part": 58.62875997544506,
     "n_esc": 21,
     "l1_pct": 32.16378118622869,
     "l1_esc": 8,
@@ -282,7 +284,7 @@
     "l3_votos": 1643
    },
    "2011": {
-    "part": 57.52720677146312,
+    "part": 57.852935588067645,
     "n_esc": 21,
     "l1_pct": 34.19945227439717,
     "l1_esc": 9,
@@ -295,7 +297,7 @@
     "l3_votos": 1614
    },
    "2015": {
-    "part": 57.93327019742114,
+    "part": 58.16207123528121,
     "n_esc": 21,
     "l1_pct": 33.07702084392476,
     "l1_esc": 8,
@@ -308,7 +310,7 @@
     "l3_votos": 2329
    },
    "2019": {
-    "part": 65.96104082806211,
+    "part": 66.24436022378632,
     "n_esc": 21,
     "l1_pct": 29.222769567597155,
     "l1_esc": 7,
@@ -321,7 +323,7 @@
     "l3_votos": 3625
    },
    "2023": {
-    "part": 54.68860081724672,
+    "part": 54.88386891504931,
     "n_esc": 21,
     "l1_pct": 30.095624836258843,
     "l1_esc": 8,

@@ -5,7 +5,7 @@
     {
       "texto": "Ciuca ganó en 39 de las 67 secciones",
       "cifra": "39",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CS\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CIUCA\"])"
     },
     {
       "texto": "Ciuca ganó en 39 de las 67 secciones de Telde;",
@@ -125,7 +125,7 @@
     {
       "texto": "fue la lista más votada en 39 de las 67 secciones",
       "cifra": "39",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CS\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CIUCA\"])"
     },
     {
       "texto": "lista más votada en 39 de las 67 secciones censales;",
@@ -228,13 +228,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 54,6 % del censo, 8,5 puntos",
-      "cifra": "54,6",
+      "texto": "desde 1979. En 2023 votó el 54,9 % del censo, 8,2 puntos",
+      "cifra": "54,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 54,6 % del censo, 8,5 puntos menos que en",
-      "cifra": "8,5",
+      "texto": "votó el 54,9 % del censo, 8,2 puntos menos que en",
+      "cifra": "8,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
@@ -243,8 +243,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 56,8 %. Son datos de barrios,",
-      "cifra": "56,8",
+      "texto": "censo; en el de más renta, el 57,2 %. Son datos de barrios,",
+      "cifra": "57,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/telde-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

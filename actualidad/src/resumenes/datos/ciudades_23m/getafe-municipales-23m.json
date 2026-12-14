@@ -17,8 +17,8 @@
    "Vivir Ediciones, Sara Hernández repite como alcaldesa de Getafe (junio de 2023)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 196337,
   "pob22": 183219,
@@ -26,8 +26,8 @@
   "crec96": 37.151858501044345,
   "crec22": 13118,
   "puesto": 33,
-  "m23_part": 69.59451977943293,
-  "m23_censo": 135469,
+  "m23_part": 70.2683163151226,
+  "m23_censo": 134170,
   "m23_votantes": 94279,
   "m23_esc": 27,
   "m23_may": 14,
@@ -123,13 +123,13 @@
   "gen_n_psoe": 13,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 13,
-   "PP": 4
+   "PP": 4,
+   "PSOE": 13
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 5.801083708336591,
-  "dif_part_23_26": 15.414199836473372,
+  "dif_part_23": 5.127287172646916,
+  "dif_part_23_26": 14.740403300783697,
   "secciones": 122,
   "secciones_mapa": 122,
   "sec_sin_m23": 0,
@@ -222,15 +222,15 @@
   },
   "sec_sin_g26": 5,
   "renta_anyo": 2024,
-  "part_q1": 58.711397243738055,
-  "part_q5": 77.3353656639811,
+  "part_q1": 59.66876245974544,
+  "part_q5": 77.72948974487244,
   "renta_q1_max": 18570.0,
   "renta_q5_min": 29847.0,
   "renta_min": 15263.0,
   "renta_max": 41044.0,
   "renta_min_sec": "Las Margaritas · secc. 02-005",
   "renta_max_sec": "Getafe Norte · secc. 02-017",
-  "part_sec_min": 46.57398212512413,
+  "part_sec_min": 47.088353413654616,
   "part_sec_max": 84.77443609022556,
   "part_sec_min_nom": "Sección 01-014",
   "part_sec_max_nom": "Sector III · secc. 03-023",
@@ -311,7 +311,7 @@
     "l3_votos": 21475
    },
    "1999": {
-    "part": 63.31857895519183,
+    "part": 63.34107111878465,
     "n_esc": 27,
     "l1_pct": 51.79706811542478,
     "l1_esc": 15,
@@ -324,7 +324,7 @@
     "l3_votos": 9307
    },
    "2003": {
-    "part": 70.58512756740062,
+    "part": 70.66381330555917,
     "n_esc": 27,
     "l1_pct": 46.450081074820474,
     "l1_esc": 14,
@@ -337,7 +337,7 @@
     "l3_votos": 11284
    },
    "2007": {
-    "part": 66.86296885542218,
+    "part": 67.27540920405306,
     "n_esc": 27,
     "l1_pct": 44.20090980863942,
     "l1_esc": 13,
@@ -350,7 +350,7 @@
     "l3_votos": 9348
    },
    "2011": {
-    "part": 69.9557558377714,
+    "part": 70.92269865266725,
     "n_esc": 27,
     "l1_pct": 41.35083532219571,
     "l1_esc": 12,
@@ -363,7 +363,7 @@
     "l3_votos": 11487
    },
    "2015": {
-    "part": 69.06058357095426,
+    "part": 69.96905249994063,
     "n_esc": 27,
     "l1_pct": 28.573552452510835,
     "l1_esc": 9,
@@ -376,7 +376,7 @@
     "l3_votos": 20647
    },
    "2019": {
-    "part": 67.58585624453234,
+    "part": 68.33697484709423,
     "n_esc": 27,
     "l1_pct": 35.157187958557515,
     "l1_esc": 11,
@@ -389,7 +389,7 @@
     "l3_votos": 14146
    },
    "2023": {
-    "part": 69.59451977943293,
+    "part": 70.2683163151226,
     "n_esc": 27,
     "l1_pct": 36.28267120410955,
     "l1_esc": 10,

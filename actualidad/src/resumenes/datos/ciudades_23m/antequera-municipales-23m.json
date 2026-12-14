@@ -14,6 +14,8 @@
    "Wikipedia, Antequera (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 42104,
   "pob22": 41184,
@@ -21,8 +23,8 @@
   "crec96": 4.785844055648192,
   "crec22": 920,
   "puesto": 180,
-  "m23_part": 60.109104358010235,
-  "m23_censo": 32446,
+  "m23_part": 60.326641714869005,
+  "m23_censo": 32329,
   "m23_votantes": 19503,
   "m23_esc": 21,
   "m23_may": 11,
@@ -117,8 +119,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.970806439239347,
-  "dif_part_23_26": 19.240285120828098,
+  "dif_part_23": 9.753269082380577,
+  "dif_part_23_26": 19.022747763969328,
   "secciones": 30,
   "secciones_mapa": 30,
   "sec_sin_m23": 0,
@@ -137,8 +139,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 55.62489735588767,
-  "part_q5": 65.13307984790875,
+  "part_q1": 55.81740276862228,
+  "part_q5": 65.33180778032036,
   "renta_q1_max": 17073.0,
   "renta_q5_min": 22694.0,
   "renta_min": 14992.0,
@@ -146,7 +148,7 @@
   "renta_min_sec": "Sección 03-003",
   "renta_max_sec": "Sección 01-006",
   "part_sec_min": 51.59629248197734,
-  "part_sec_max": 74.58432304038004,
+  "part_sec_max": 74.94033412887828,
   "part_sec_min_nom": "Sección 03-008",
   "part_sec_max_nom": "Sección 06-002",
   "ciudad_renta_uc": 20038.429953672425,
@@ -226,7 +228,7 @@
     "l3_votos": 3464
    },
    "1999": {
-    "part": 66.65554173366911,
+    "part": 66.70411416426295,
     "n_esc": 21,
     "l1_pct": 57.37119303869934,
     "l1_esc": 13,
@@ -239,7 +241,7 @@
     "l3_votos": 2037
    },
    "2003": {
-    "part": 63.91478427154296,
+    "part": 64.01232905407427,
     "n_esc": 21,
     "l1_pct": 48.0235017626322,
     "l1_esc": 11,
@@ -252,7 +254,7 @@
     "l3_votos": 2297
    },
    "2007": {
-    "part": 59.986156375277595,
+    "part": 60.17010443486562,
     "n_esc": 21,
     "l1_pct": 39.66224366706876,
     "l1_esc": 10,
@@ -265,7 +267,7 @@
     "l3_votos": 3110
    },
    "2011": {
-    "part": 66.0627679213993,
+    "part": 66.30967336683418,
     "n_esc": 21,
     "l1_pct": 44.5554971067859,
     "l1_esc": 11,
@@ -278,7 +280,7 @@
     "l3_votos": 3233
    },
    "2015": {
-    "part": 61.278686485477955,
+    "part": 61.50820900181035,
     "n_esc": 21,
     "l1_pct": 46.2890825217837,
     "l1_esc": 11,
@@ -291,7 +293,7 @@
     "l3_votos": 1853
    },
    "2019": {
-    "part": 61.65795092366247,
+    "part": 61.90890449263655,
     "n_esc": 21,
     "l1_pct": 46.92743076612088,
     "l1_esc": 11,
@@ -304,7 +306,7 @@
     "l3_votos": 2399
    },
    "2023": {
-    "part": 60.109104358010235,
+    "part": 60.326641714869005,
     "n_esc": 21,
     "l1_pct": 60.01559656875487,
     "l1_esc": 14,

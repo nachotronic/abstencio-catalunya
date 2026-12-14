@@ -18,6 +18,8 @@
    "La Veu de Montcada i Reixac, junio de 2023"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 38006,
   "pob22": 36666,
@@ -25,8 +27,8 @@
   "crec96": 40.409339441406836,
   "crec22": 1340,
   "puesto": 207,
-  "m23_part": 51.72611757501531,
-  "m23_censo": 26128,
+  "m23_part": 51.90092165898618,
+  "m23_censo": 26040,
   "m23_votantes": 13515,
   "m23_esc": 21,
   "m23_may": 11,
@@ -140,8 +142,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 13.903335191958163,
-  "dif_part_23_26": 26.303706529703746,
+  "dif_part_23": 13.728531107987294,
+  "dif_part_23_26": 26.128902445732876,
   "secciones": 22,
   "secciones_mapa": 22,
   "sec_sin_m23": 0,
@@ -159,16 +161,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 46.32599118942731,
-  "part_q5": 53.110773899848255,
+  "part_q1": 46.50627985140633,
+  "part_q5": 53.28146143437077,
   "renta_q1_max": 20352.0,
   "renta_q5_min": 25911.0,
   "renta_min": 14275.0,
   "renta_max": 29038.0,
   "renta_min_sec": "Sección 02-001",
   "renta_max_sec": "Sección 04-003",
-  "part_sec_min": 40.95860566448802,
-  "part_sec_max": 60.33640803038524,
+  "part_sec_min": 41.137855579868706,
+  "part_sec_max": 60.46764545948885,
   "part_sec_min_nom": "Sección 05-003",
   "part_sec_max_nom": "Sección 02-003",
   "ciudad_renta_uc": 22945.67113335486,
@@ -248,7 +250,7 @@
     "l3_votos": 2923
    },
    "1999": {
-    "part": 50.71570233681125,
+    "part": 50.72663762991073,
     "n_esc": 21,
     "l1_pct": 38.57559136098732,
     "l1_esc": 9,
@@ -261,7 +263,7 @@
     "l3_votos": 1900
    },
    "2003": {
-    "part": 58.23460704154847,
+    "part": 58.28810020876827,
     "n_esc": 21,
     "l1_pct": 54.30848772080999,
     "l1_esc": 12,
@@ -274,7 +276,7 @@
     "l3_votos": 1895
    },
    "2007": {
-    "part": 48.85467517837026,
+    "part": 48.940438871473354,
     "n_esc": 21,
     "l1_pct": 39.371565934065934,
     "l1_esc": 9,
@@ -287,7 +289,7 @@
     "l3_votos": 2056
    },
    "2011": {
-    "part": 49.43906686646957,
+    "part": 49.67243133265514,
     "n_esc": 21,
     "l1_pct": 30.430774388199797,
     "l1_esc": 7,
@@ -300,7 +302,7 @@
     "l3_votos": 2013
    },
    "2015": {
-    "part": 55.5860150973381,
+    "part": 55.81219084091272,
     "n_esc": 21,
     "l1_pct": 16.10699647659452,
     "l1_esc": 4,
@@ -313,7 +315,7 @@
     "l3_votos": 2120
    },
    "2019": {
-    "part": 59.6476183051376,
+    "part": 59.86932196095309,
     "n_esc": 21,
     "l1_pct": 24.416163736552086,
     "l1_esc": 7,
@@ -326,7 +328,7 @@
     "l3_votos": 2966
    },
    "2023": {
-    "part": 51.72611757501531,
+    "part": 51.90092165898618,
     "n_esc": 21,
     "l1_pct": 28.65566917966709,
     "l1_esc": 7,

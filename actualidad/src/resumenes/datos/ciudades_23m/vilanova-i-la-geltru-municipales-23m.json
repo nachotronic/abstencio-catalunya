@@ -14,6 +14,8 @@
    "Wikipedia, Vilanova i la Geltrú (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 73292,
   "pob22": 68152,
@@ -21,8 +23,8 @@
   "crec96": 52.758498509764685,
   "crec22": 5140,
   "puesto": 111,
-  "m23_part": 52.41134336514628,
-  "m23_censo": 51237,
+  "m23_part": 52.82580898986919,
+  "m23_censo": 50835,
   "m23_votantes": 26854,
   "m23_esc": 25,
   "m23_may": 13,
@@ -140,8 +142,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 14.507067671961238,
-  "dif_part_23_26": 25.993029861987267,
+  "dif_part_23": 14.09260204723833,
+  "dif_part_23_26": 25.57856423726436,
   "secciones": 40,
   "secciones_mapa": 40,
   "sec_sin_m23": 0,
@@ -158,16 +160,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 45.340619994346554,
-  "part_q5": 53.55553537371719,
+  "part_q1": 45.66331372176884,
+  "part_q5": 54.17049421275032,
   "renta_q1_max": 22070.0,
   "renta_q5_min": 27926.0,
   "renta_min": 15498.0,
   "renta_max": 34794.0,
   "renta_min_sec": "Sección 04-016",
   "renta_max_sec": "Sección 02-008",
-  "part_sec_min": 31.230283911671926,
-  "part_sec_max": 62.595419847328245,
+  "part_sec_min": 31.403647898493258,
+  "part_sec_max": 62.73224043715847,
   "part_sec_min_nom": "Sección 04-016",
   "part_sec_max_nom": "Sección 01-002",
   "ciudad_renta_uc": 25556.94029353385,
@@ -247,7 +249,7 @@
     "l3_votos": 3799
    },
    "1999": {
-    "part": 54.93758924047718,
+    "part": 55.01995064234149,
     "n_esc": 25,
     "l1_pct": 36.367467340918665,
     "l1_esc": 10,
@@ -260,7 +262,7 @@
     "l3_votos": 2058
    },
    "2003": {
-    "part": 59.997809899255365,
+    "part": 60.23129520919904,
     "n_esc": 25,
     "l1_pct": 35.923468826741924,
     "l1_esc": 10,
@@ -273,7 +275,7 @@
     "l3_votos": 2567
    },
    "2007": {
-    "part": 50.35748180955394,
+    "part": 50.68996263586956,
     "n_esc": 25,
     "l1_pct": 33.763992929888055,
     "l1_esc": 10,
@@ -286,7 +288,7 @@
     "l3_votos": 1986
    },
    "2011": {
-    "part": 51.84621161548731,
+    "part": 52.32430839193229,
     "n_esc": 25,
     "l1_pct": 28.80114566284779,
     "l1_esc": 9,
@@ -299,7 +301,7 @@
     "l3_votos": 2854
    },
    "2015": {
-    "part": 55.84468888524052,
+    "part": 56.25917426450826,
     "n_esc": 25,
     "l1_pct": 22.209891613953317,
     "l1_esc": 6,
@@ -312,7 +314,7 @@
     "l3_votos": 4421
    },
    "2019": {
-    "part": 62.42077570056205,
+    "part": 62.933788807394755,
     "n_esc": 25,
     "l1_pct": 24.993595491225822,
     "l1_esc": 7,
@@ -325,7 +327,7 @@
     "l3_votos": 3835
    },
    "2023": {
-    "part": 52.41134336514628,
+    "part": 52.82580898986919,
     "n_esc": 25,
     "l1_pct": 36.84708912541192,
     "l1_esc": 11,

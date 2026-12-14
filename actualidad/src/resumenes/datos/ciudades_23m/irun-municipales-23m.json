@@ -18,6 +18,8 @@
    "elDiario.es, Cristina Laborda releva a Santano (27-11-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 64027,
   "pob22": 62635,
@@ -25,8 +27,8 @@
   "crec96": 15.959431313954543,
   "crec22": 1392,
   "puesto": 123,
-  "m23_part": 53.83546356151692,
-  "m23_censo": 47491,
+  "m23_part": 54.07343174992597,
+  "m23_censo": 47282,
   "m23_votantes": 25567,
   "m23_esc": 25,
   "m23_may": 13,
@@ -122,13 +124,13 @@
   "gen_n_psoe": 15,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 15,
-   "SUMAR": 2
+   "SUMAR": 2,
+   "PSOE": 15
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 11.255329684739849,
-  "dif_part_23_26": 22.885772508649723,
+  "dif_part_23": 11.017361496330793,
+  "dif_part_23_26": 22.647804320240667,
   "secciones": 42,
   "secciones_mapa": 42,
   "sec_sin_m23": 0,
@@ -149,15 +151,15 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 50.232249502322496,
-  "part_q5": 56.23411824496019,
+  "part_q1": 50.48012803414244,
+  "part_q5": 56.47809442790302,
   "renta_q1_max": 22137.0,
   "renta_q5_min": 28138.0,
   "renta_min": 17318.0,
   "renta_max": 34857.0,
   "renta_min_sec": "Sección 03-016",
   "renta_max_sec": "Sección 03-019",
-  "part_sec_min": 44.260485651214125,
+  "part_sec_min": 44.45676274944567,
   "part_sec_max": 64.40349175557711,
   "part_sec_min_nom": "Sección 03-014",
   "part_sec_max_nom": "Sección 02-006",
@@ -238,7 +240,7 @@
     "l3_votos": 4489
    },
    "1999": {
-    "part": 61.355201227477245,
+    "part": 61.43290151137685,
     "n_esc": 25,
     "l1_pct": 30.229470243769576,
     "l1_esc": 8,
@@ -251,7 +253,7 @@
     "l3_votos": 6239
    },
    "2003": {
-    "part": 65.13066987083208,
+    "part": 65.31378652475148,
     "n_esc": 25,
     "l1_pct": 34.433450169049905,
     "l1_esc": 9,
@@ -264,7 +266,7 @@
     "l3_votos": 6042
    },
    "2007": {
-    "part": 53.02401190802617,
+    "part": 53.34581280788177,
     "n_esc": 25,
     "l1_pct": 39.620743610759256,
     "l1_esc": 12,
@@ -277,7 +279,7 @@
     "l3_votos": 4113
    },
    "2011": {
-    "part": 55.33665570989291,
+    "part": 55.68739596226898,
     "n_esc": 25,
     "l1_pct": 30.852101955579844,
     "l1_esc": 9,
@@ -290,7 +292,7 @@
     "l3_votos": 4406
    },
    "2015": {
-    "part": 60.143607557400664,
+    "part": 60.47536898600728,
     "n_esc": 25,
     "l1_pct": 33.42573835163663,
     "l1_esc": 10,
@@ -303,7 +305,7 @@
     "l3_votos": 5106
    },
    "2019": {
-    "part": 60.44329157703825,
+    "part": 60.77782725788324,
     "n_esc": 25,
     "l1_pct": 35.73260266273228,
     "l1_esc": 10,
@@ -316,7 +318,7 @@
     "l3_votos": 4391
    },
    "2023": {
-    "part": 53.83546356151692,
+    "part": 54.07343174992597,
     "n_esc": 25,
     "l1_pct": 32.654355235000395,
     "l1_esc": 10,

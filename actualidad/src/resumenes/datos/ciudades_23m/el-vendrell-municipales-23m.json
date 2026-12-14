@@ -18,6 +18,8 @@
    "Diari de Tarragona, el PP entra en el gobierno (22-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 42303,
   "pob22": 39072,
@@ -25,8 +27,8 @@
   "crec96": 122.53024723829564,
   "crec22": 3231,
   "puesto": 178,
-  "m23_part": 48.050495942290354,
-  "m23_censo": 27725,
+  "m23_part": 48.47712965321495,
+  "m23_censo": 27481,
   "m23_votantes": 13322,
   "m23_esc": 21,
   "m23_may": 11,
@@ -89,8 +91,8 @@
    "2023": "PSOE"
   },
   "mun_cuenta": {
-   "PSOE": 9,
-   "JUNTS": 3
+   "JUNTS": 3,
+   "PSOE": 9
   },
   "g26_part": 74.44753754682613,
   "g26_g1": "PSOE",
@@ -141,8 +143,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 13.650383823105543,
-  "dif_part_23_26": 26.397041604535772,
+  "dif_part_23": 13.223750112180944,
+  "dif_part_23_26": 25.970407893611174,
   "secciones": 21,
   "secciones_mapa": 21,
   "sec_sin_m23": 0,
@@ -159,15 +161,15 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 45.91280653950954,
-  "part_q5": 45.035742652899124,
+  "part_q1": 46.2559097148086,
+  "part_q5": 45.70737605804111,
   "renta_q1_max": 19164.0,
   "renta_q5_min": 23931.0,
   "renta_min": 16685.0,
   "renta_max": 26611.0,
   "renta_min_sec": "Sección 02-002",
   "renta_max_sec": "Sección 03-009",
-  "part_sec_min": 41.40203714799281,
+  "part_sec_min": 41.8534221683828,
   "part_sec_max": 59.06432748538012,
   "part_sec_min_nom": "Sección 02-004",
   "part_sec_max_nom": "Sección 03-010",
@@ -248,7 +250,7 @@
     "l3_votos": 920
    },
    "1999": {
-    "part": 61.80646700871018,
+    "part": 61.9950930524804,
     "n_esc": 21,
     "l1_pct": 43.46049046321526,
     "l1_esc": 10,
@@ -261,7 +263,7 @@
     "l3_votos": 871
    },
    "2003": {
-    "part": 62.294187661178334,
+    "part": 62.56101205299333,
     "n_esc": 21,
     "l1_pct": 37.407200447034405,
     "l1_esc": 9,
@@ -274,7 +276,7 @@
     "l3_votos": 1096
    },
    "2007": {
-    "part": 53.23954245637472,
+    "part": 53.69458128078818,
     "n_esc": 21,
     "l1_pct": 30.27725267800882,
     "l1_esc": 7,
@@ -287,7 +289,7 @@
     "l3_votos": 2253
    },
    "2011": {
-    "part": 52.34347189811336,
+    "part": 52.86832853946948,
     "n_esc": 21,
     "l1_pct": 25.52750709736822,
     "l1_esc": 7,
@@ -300,7 +302,7 @@
     "l3_votos": 2328
    },
    "2015": {
-    "part": 52.88110584763532,
+    "part": 53.38899996079815,
     "n_esc": 21,
     "l1_pct": 18.261711476874954,
     "l1_esc": 4,
@@ -313,7 +315,7 @@
     "l3_votos": 1798
    },
    "2019": {
-    "part": 56.12649714739109,
+    "part": 56.66170805202731,
     "n_esc": 21,
     "l1_pct": 27.140143806810475,
     "l1_esc": 8,
@@ -326,7 +328,7 @@
     "l3_votos": 1496
    },
    "2023": {
-    "part": 48.050495942290354,
+    "part": 48.47712965321495,
     "n_esc": 21,
     "l1_pct": 34.75312404754648,
     "l1_esc": 9,

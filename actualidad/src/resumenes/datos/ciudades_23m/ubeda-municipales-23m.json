@@ -18,6 +18,8 @@
    "BOE, anuncio del Ayuntamiento de Úbeda firmado por la alcaldesa (febrero de 2017)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 33453,
   "pob22": 34062,
@@ -25,8 +27,8 @@
   "crec96": 4.2604251075235355,
   "crec22": -609,
   "puesto": 239,
-  "m23_part": 61.28632821035764,
-  "m23_censo": 27458,
+  "m23_part": 61.357835630423686,
+  "m23_censo": 27426,
   "m23_votantes": 16828,
   "m23_esc": 21,
   "m23_may": 11,
@@ -120,8 +122,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 12.32569724498579,
-  "dif_part_23_26": 20.652402321525997,
+  "dif_part_23": 12.254189824919742,
+  "dif_part_23_26": 20.58089490145995,
   "secciones": 27,
   "secciones_mapa": 27,
   "sec_sin_m23": 0,
@@ -139,16 +141,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 56.6933867735471,
-  "part_q5": 64.23336686305504,
+  "part_q1": 56.76163723916533,
+  "part_q5": 64.29804372842348,
   "renta_q1_max": 16495.0,
   "renta_q5_min": 22375.0,
   "renta_min": 13441.0,
   "renta_max": 30841.0,
   "renta_min_sec": "Sección 03-008",
   "renta_max_sec": "Sección 01-007",
-  "part_sec_min": 47.93536804308797,
-  "part_sec_max": 66.66666666666667,
+  "part_sec_min": 48.108108108108105,
+  "part_sec_max": 66.80988184747584,
   "part_sec_min_nom": "Sección 03-004",
   "part_sec_max_nom": "Sección 01-004",
   "ciudad_renta_uc": 20083.69099218211,
@@ -228,7 +230,7 @@
     "l3_votos": 3702
    },
    "1999": {
-    "part": 69.50798528128675,
+    "part": 69.51325922834705,
     "n_esc": 21,
     "l1_pct": 43.80056133399373,
     "l1_esc": 9,
@@ -241,7 +243,7 @@
     "l3_votos": 1684
    },
    "2003": {
-    "part": 68.75139768915393,
+    "part": 68.7667760214733,
     "n_esc": 21,
     "l1_pct": 41.642116748499724,
     "l1_esc": 9,
@@ -254,7 +256,7 @@
     "l3_votos": 1784
    },
    "2007": {
-    "part": 64.11821740223364,
+    "part": 64.1896750071901,
     "n_esc": 21,
     "l1_pct": 44.318757386459566,
     "l1_esc": 10,
@@ -267,7 +269,7 @@
     "l3_votos": 1527
    },
    "2011": {
-    "part": 65.54474568996352,
+    "part": 65.63630502525162,
     "n_esc": 21,
     "l1_pct": 34.42059133521939,
     "l1_esc": 9,
@@ -280,7 +282,7 @@
     "l3_votos": 1800
    },
    "2015": {
-    "part": 64.3918724870764,
+    "part": 64.46592869465209,
     "n_esc": 21,
     "l1_pct": 44.42049129176831,
     "l1_esc": 12,
@@ -293,7 +295,7 @@
     "l3_votos": 1268
    },
    "2019": {
-    "part": 65.26691417654904,
+    "part": 65.36115222178104,
     "n_esc": 21,
     "l1_pct": 63.952582368655385,
     "l1_esc": 16,
@@ -306,7 +308,7 @@
     "l3_votos": 850
    },
    "2023": {
-    "part": 61.28632821035764,
+    "part": 61.357835630423686,
     "n_esc": 21,
     "l1_pct": 53.02866088631985,
     "l1_esc": 12,

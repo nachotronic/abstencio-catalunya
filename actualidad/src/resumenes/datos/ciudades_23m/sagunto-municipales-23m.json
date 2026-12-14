@@ -18,8 +18,8 @@
    "El Periòdic, Darío Moreno, investido alcalde (17-6-2023)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de abril de 2019, la lista más votada fue el PSOE: la versión anterior sumaba los votos de Compromís y de Unidas Podemos, que fueron por separado. En las de 2015, la lista de Compromís-Podemos sacó el 31,8 %, no el 40,9 %, que sumaba también los votos de IU. Se corrigen el recuento, el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de abril de 2019, la lista más votada fue el PSOE: la versión anterior sumaba los votos de Compromís y de Unidas Podemos, que fueron por separado. En las de 2015, la lista de Compromís-Podemos sacó el 31,8 %, no el 40,9 %, que sumaba también los votos de IU. Se corrigen el recuento, el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 75152,
   "pob22": 68066,
@@ -27,8 +27,8 @@
   "crec96": 29.271523178807946,
   "crec22": 7086,
   "puesto": 109,
-  "m23_part": 63.2299414464314,
-  "m23_censo": 50552,
+  "m23_part": 63.73297709010428,
+  "m23_censo": 50153,
   "m23_votantes": 31964,
   "m23_esc": 25,
   "m23_may": 13,
@@ -131,14 +131,14 @@
   "gen_n_psoe": 11,
   "gen_n": 17,
   "gen_cuenta": {
+   "PP": 4,
    "SUMAR": 2,
-   "PSOE": 11,
-   "PP": 4
+   "PSOE": 11
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 6.196643782211211,
-  "dif_part_23_26": 13.979513323368863,
+  "dif_part_23": 5.69360813853833,
+  "dif_part_23_26": 13.476477679695982,
   "secciones": 41,
   "secciones_mapa": 41,
   "sec_sin_m23": 0,
@@ -156,16 +156,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 53.69335077911264,
-  "part_q5": 69.01506143479985,
+  "part_q1": 54.11172380724047,
+  "part_q5": 69.48324022346368,
   "renta_q1_max": 18619.0,
   "renta_q5_min": 23668.0,
   "renta_min": 13414.0,
   "renta_max": 33267.0,
   "renta_min_sec": "Sección 05-002",
   "renta_max_sec": "Sección 08-001",
-  "part_sec_min": 36.95652173913044,
-  "part_sec_max": 77.01641684511064,
+  "part_sec_min": 37.10054559625877,
+  "part_sec_max": 77.07142857142857,
   "part_sec_min_nom": "Sección 05-002",
   "part_sec_max_nom": "Sección 04-002",
   "ciudad_renta_uc": 21302.123092475143,
@@ -245,7 +245,7 @@
     "l3_votos": 5571
    },
    "1999": {
-    "part": 57.66321495024675,
+    "part": 57.6713797358254,
     "n_esc": 25,
     "l1_pct": 26.218302875761438,
     "l1_esc": 8,
@@ -258,7 +258,7 @@
     "l3_votos": 4361
    },
    "2003": {
-    "part": 63.73134630570798,
+    "part": 63.80628028137607,
     "n_esc": 25,
     "l1_pct": 28.2576726342711,
     "l1_esc": 8,
@@ -271,7 +271,7 @@
     "l3_votos": 4380
    },
    "2007": {
-    "part": 62.42914979757085,
+    "part": 62.78127544636651,
     "n_esc": 25,
     "l1_pct": 32.18690400508582,
     "l1_esc": 9,
@@ -284,7 +284,7 @@
     "l3_votos": 6688
    },
    "2011": {
-    "part": 64.081967869877,
+    "part": 64.55525062555493,
     "n_esc": 25,
     "l1_pct": 33.26872358679419,
     "l1_esc": 9,
@@ -297,7 +297,7 @@
     "l3_votos": 4858
    },
    "2015": {
-    "part": 66.46833052413541,
+    "part": 66.99347074114252,
     "n_esc": 25,
     "l1_pct": 20.72921820880752,
     "l1_esc": 5,
@@ -310,7 +310,7 @@
     "l3_votos": 4823
    },
    "2019": {
-    "part": 60.345242874347655,
+    "part": 60.82505513181055,
     "n_esc": 25,
     "l1_pct": 23.312391391525196,
     "l1_esc": 7,
@@ -323,7 +323,7 @@
     "l3_votos": 4975
    },
    "2023": {
-    "part": 63.2299414464314,
+    "part": 63.73297709010428,
     "n_esc": 25,
     "l1_pct": 43.49018248290208,
     "l1_esc": 12,

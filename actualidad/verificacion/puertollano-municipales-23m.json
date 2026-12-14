@@ -183,23 +183,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 61,9 % del censo, 7,0 puntos",
-      "cifra": "61,9",
+      "texto": "desde 1979. En 2023 votó el 62,1 % del censo, 6,8 puntos",
+      "cifra": "62,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 61,9 % del censo, 7,0 puntos menos que en",
-      "cifra": "7,0",
+      "texto": "votó el 62,1 % del censo, 6,8 puntos menos que en",
+      "cifra": "6,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 50,7 % del censo; en el de",
-      "cifra": "50,7",
+      "texto": "las municipales de 2023 el 50,8 % del censo; en el de",
+      "cifra": "50,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 69,2 %. Son datos de barrios,",
-      "cifra": "69,2",
+      "texto": "censo; en el de más renta, el 69,3 %. Son datos de barrios,",
+      "cifra": "69,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puertollano-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

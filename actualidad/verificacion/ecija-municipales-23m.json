@@ -193,23 +193,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ecija-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 62,8 % del censo, 8,4 puntos",
-      "cifra": "62,8",
+      "texto": "desde 1979. En 2023 votó el 62,9 % del censo, 8,2 puntos",
+      "cifra": "62,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ecija-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 62,8 % del censo, 8,4 puntos menos que en",
-      "cifra": "8,4",
+      "texto": "votó el 62,9 % del censo, 8,2 puntos menos que en",
+      "cifra": "8,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ecija-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 57,2 % del censo; en el de",
-      "cifra": "57,2",
+      "texto": "las municipales de 2023 el 57,3 % del censo; en el de",
+      "cifra": "57,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ecija-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 66,7 %. Son datos de barrios,",
-      "cifra": "66,7",
+      "texto": "censo; en el de más renta, el 66,9 %. Son datos de barrios,",
+      "cifra": "66,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ecija-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

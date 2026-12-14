@@ -18,6 +18,8 @@
    "El Español, el PP gobernará Arroyomolinos con un partido local (19-7-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 38665,
   "pob22": 34833,
@@ -25,8 +27,8 @@
   "crec96": 1327.2794389073458,
   "crec22": 3832,
   "puesto": 201,
-  "m23_part": 69.84210313774582,
-  "m23_censo": 24763,
+  "m23_part": 70.7825161659982,
+  "m23_censo": 24434,
   "m23_votantes": 17295,
   "m23_esc": 21,
   "m23_may": 11,
@@ -137,8 +139,8 @@
   },
   "part_m_menos": 8,
   "part_n": 12,
-  "dif_part_23": 7.400016910174202,
-  "dif_part_23_26": 17.3761097928397,
+  "dif_part_23": 6.459603881921822,
+  "dif_part_23_26": 16.43569676458732,
   "secciones": 17,
   "secciones_mapa": 17,
   "sec_sin_m23": 0,
@@ -156,16 +158,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 65.22767593140154,
-  "part_q5": 73.63349393586975,
+  "part_q1": 66.4991961414791,
+  "part_q5": 74.33747064743375,
   "renta_q1_max": 27464.0,
   "renta_q5_min": 31590.0,
   "renta_min": 16036.0,
   "renta_max": 35250.0,
   "renta_min_sec": "Sección 01-013",
   "renta_max_sec": "Sección 01-009",
-  "part_sec_min": 51.641526175687666,
-  "part_sec_max": 77.12680577849117,
+  "part_sec_min": 52.52707581227437,
+  "part_sec_max": 77.75080906148867,
   "part_sec_min_nom": "Sección 01-013",
   "part_sec_max_nom": "Sección 01-017",
   "ciudad_renta_uc": 29951.54178324447,
@@ -233,7 +235,7 @@
     "l3_votos": 225
    },
    "1999": {
-    "part": 71.34746404239213,
+    "part": 71.40151515151516,
     "n_esc": 11,
     "l1_pct": 34.42184154175589,
     "l1_esc": 4,
@@ -246,7 +248,7 @@
     "l3_votos": 207
    },
    "2003": {
-    "part": 73.2135216089003,
+    "part": 73.3076263924593,
     "n_esc": 13,
     "l1_pct": 43.0338733431517,
     "l1_esc": 7,
@@ -259,7 +261,7 @@
     "l3_votos": 286
    },
    "2007": {
-    "part": 69.85554647042791,
+    "part": 70.67420377774714,
     "n_esc": 13,
     "l1_pct": 64.32920840699273,
     "l1_esc": 10,
@@ -272,7 +274,7 @@
     "l3_votos": 269
    },
    "2011": {
-    "part": 67.78604321643641,
+    "part": 68.6616433440976,
     "n_esc": 17,
     "l1_pct": 45.00749946432398,
     "l1_esc": 9,
@@ -285,7 +287,7 @@
     "l3_votos": 1045
    },
    "2015": {
-    "part": 67.82089552238806,
+    "part": 68.76891750591602,
     "n_esc": 21,
     "l1_pct": 28.319014426973578,
     "l1_esc": 7,
@@ -298,7 +300,7 @@
     "l3_votos": 1661
    },
    "2019": {
-    "part": 65.2124430955994,
+    "part": 66.07726311743225,
     "n_esc": 21,
     "l1_pct": 23.305579900671926,
     "l1_esc": 5,
@@ -311,7 +313,7 @@
     "l3_votos": 2015
    },
    "2023": {
-    "part": 69.84210313774582,
+    "part": 70.7825161659982,
     "n_esc": 21,
     "l1_pct": 35.20384254920337,
     "l1_esc": 8,

@@ -18,6 +18,8 @@
    "RTVC, Facundo repetirá como alcalde de Arucas (7-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 39330,
   "pob22": 38369,
@@ -25,8 +27,8 @@
   "crec96": 32.3395807395942,
   "crec22": 961,
   "puesto": 195,
-  "m23_part": 58.89060568603214,
-  "m23_censo": 32360,
+  "m23_part": 59.01644421046112,
+  "m23_censo": 32291,
   "m23_votantes": 19057,
   "m23_esc": 21,
   "m23_may": 11,
@@ -139,8 +141,8 @@
   },
   "part_m_menos": 9,
   "part_n": 12,
-  "dif_part_23": 10.466184782179717,
-  "dif_part_23_26": 20.152092991980318,
+  "dif_part_23": 10.340346257750738,
+  "dif_part_23_26": 20.02625446755134,
   "secciones": 27,
   "secciones_mapa": 27,
   "sec_sin_m23": 0,
@@ -158,15 +160,15 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 60.122699386503065,
-  "part_q5": 58.96808900843624,
+  "part_q1": 60.26406221739917,
+  "part_q5": 59.119882324099045,
   "renta_q1_max": 19956.0,
   "renta_q5_min": 24498.0,
   "renta_min": 18072.0,
   "renta_max": 27374.0,
   "renta_min_sec": "Sección 05-004",
   "renta_max_sec": "Sección 06-001",
-  "part_sec_min": 52.285318559556785,
+  "part_sec_min": 52.466990965948575,
   "part_sec_max": 65.34128561961563,
   "part_sec_min_nom": "Sección 05-003",
   "part_sec_max_nom": "Sección 05-002",
@@ -247,7 +249,7 @@
     "l3_votos": 3056
    },
    "1999": {
-    "part": 73.88201528138696,
+    "part": 73.93363089462449,
     "n_esc": 21,
     "l1_pct": 54.573782613288266,
     "l1_esc": 13,
@@ -260,7 +262,7 @@
     "l3_votos": 3081
    },
    "2003": {
-    "part": 75.16700877029297,
+    "part": 75.25126097515412,
     "n_esc": 21,
     "l1_pct": 35.586441355864416,
     "l1_esc": 9,
@@ -273,7 +275,7 @@
     "l3_votos": 4623
    },
    "2007": {
-    "part": 68.1293621726211,
+    "part": 68.22365234239845,
     "n_esc": 21,
     "l1_pct": 37.78459964185214,
     "l1_esc": 9,
@@ -286,7 +288,7 @@
     "l3_votos": 4283
    },
    "2011": {
-    "part": 67.82717553119502,
+    "part": 67.93981089233063,
     "n_esc": 21,
     "l1_pct": 30.631796996374934,
     "l1_esc": 7,
@@ -299,7 +301,7 @@
     "l3_votos": 3861
    },
    "2015": {
-    "part": 65.67292437863564,
+    "part": 65.78598861078002,
     "n_esc": 21,
     "l1_pct": 22.14782384754056,
     "l1_esc": 5,
@@ -312,7 +314,7 @@
     "l3_votos": 2941
    },
    "2019": {
-    "part": 60.59064755062466,
+    "part": 60.712238007262535,
     "n_esc": 21,
     "l1_pct": 36.082748351414594,
     "l1_esc": 9,
@@ -325,7 +327,7 @@
     "l3_votos": 2650
    },
    "2023": {
-    "part": 58.89060568603214,
+    "part": 59.01644421046112,
     "n_esc": 21,
     "l1_pct": 38.311723247431,
     "l1_esc": 9,

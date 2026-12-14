@@ -21,6 +21,8 @@
    "El Independiente, David Quirós, investido nuevo alcalde de L'Hospitalet (15-6-2024)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 298535,
   "pob22": 265444,
@@ -28,8 +30,8 @@
   "crec96": 17.049598118016075,
   "crec22": 33091,
   "puesto": 14,
-  "m23_part": 47.22012209571311,
-  "m23_censo": 177238,
+  "m23_part": 47.48751702224239,
+  "m23_censo": 176240,
   "m23_votantes": 83692,
   "m23_esc": 27,
   "m23_may": 14,
@@ -162,8 +164,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 14.876762532838754,
-  "dif_part_23_26": 27.98427668755518,
+  "dif_part_23": 14.609367606309469,
+  "dif_part_23_26": 27.716881761025896,
   "secciones": 195,
   "secciones_mapa": 195,
   "sec_sin_m23": 0,
@@ -306,16 +308,16 @@
   },
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 37.75304957176226,
-  "part_q5": 54.61436967734197,
+  "part_q1": 37.98844383507981,
+  "part_q5": 54.94786638347171,
   "renta_q1_max": 16682.0,
   "renta_q5_min": 24033.0,
   "renta_min": 13311.0,
   "renta_max": 33828.0,
   "renta_min_sec": "les Planes · secc. 04-035",
   "renta_max_sec": "Centre · secc. 01-041",
-  "part_sec_min": 31.25,
-  "part_sec_max": 64.82758620689656,
+  "part_sec_min": 31.593406593406595,
+  "part_sec_max": 65.05190311418686,
   "part_sec_min_nom": "la Torrassa · secc. 02-011",
   "part_sec_max_nom": "Bellvitge · secc. 06-018",
   "ciudad_renta_uc": 20562.309853654453,
@@ -395,7 +397,7 @@
     "l3_votos": 21161
    },
    "1999": {
-    "part": 47.83544845287324,
+    "part": 47.85865099292399,
     "n_esc": 27,
     "l1_pct": 55.73786883442821,
     "l1_esc": 18,
@@ -408,7 +410,7 @@
     "l3_votos": 11252
    },
    "2003": {
-    "part": 54.74618525901492,
+    "part": 54.81856979498489,
     "n_esc": 27,
     "l1_pct": 53.31496114657443,
     "l1_esc": 16,
@@ -421,7 +423,7 @@
     "l3_votos": 12505
    },
    "2007": {
-    "part": 46.52393809606673,
+    "part": 46.697204286535275,
     "n_esc": 27,
     "l1_pct": 52.75800280885273,
     "l1_esc": 17,
@@ -434,7 +436,7 @@
     "l3_votos": 8484
    },
    "2011": {
-    "part": 49.74455887282268,
+    "part": 50.246342801769934,
     "n_esc": 27,
     "l1_pct": 38.850769847445235,
     "l1_esc": 13,
@@ -447,7 +449,7 @@
     "l3_votos": 10431
    },
    "2015": {
-    "part": 53.14116107690478,
+    "part": 53.42440791084638,
     "n_esc": 27,
     "l1_pct": 33.23641747489486,
     "l1_esc": 11,
@@ -460,7 +462,7 @@
     "l3_votos": 9524
    },
    "2019": {
-    "part": 57.142695817146986,
+    "part": 57.48611158447224,
     "n_esc": 27,
     "l1_pct": 43.345336229900106,
     "l1_esc": 14,
@@ -473,7 +475,7 @@
     "l3_votos": 11899
    },
    "2023": {
-    "part": 47.22012209571311,
+    "part": 47.48751702224239,
     "n_esc": 27,
     "l1_pct": 38.43325552424378,
     "l1_esc": 13,
@@ -496,7 +498,5 @@
   "espana_mayores65_pct": 20.707317152551976,
   "edad_dif": -1.3660408265533093,
   "crec96_abs": 43485
- },
- "actualizado": "2026-12-12 12:45",
- "correcciones": "12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian."
+ }
 }

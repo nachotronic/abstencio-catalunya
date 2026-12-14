@@ -17,6 +17,8 @@
    "Vivir Ediciones, José Luis Sanz es investido alcalde (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 700722,
   "pob22": 681998,
@@ -24,8 +26,8 @@
   "crec96": 0.46380792760294387,
   "crec22": 18724,
   "puesto": 5,
-  "m23_part": 61.19213946759585,
-  "m23_censo": 532941,
+  "m23_part": 61.37109112567677,
+  "m23_censo": 531387,
   "m23_votantes": 326118,
   "m23_esc": 31,
   "m23_may": 16,
@@ -90,9 +92,9 @@
    "2023": "PP"
   },
   "mun_cuenta": {
+   "PP": 6,
    "UCD": 1,
-   "PSOE": 5,
-   "PP": 6
+   "PSOE": 5
   },
   "g26_part": 81.8345179126721,
   "g26_g1": "PP",
@@ -137,14 +139,14 @@
   "gen_n_psoe": 11,
   "gen_n": 17,
   "gen_cuenta": {
+   "PP": 5,
    "UCD": 1,
-   "PSOE": 11,
-   "PP": 5
+   "PSOE": 11
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 10.433687389751057,
-  "dif_part_23_26": 20.642378445076247,
+  "dif_part_23": 10.254735731670138,
+  "dif_part_23_26": 20.463426786995328,
   "secciones": 521,
   "secciones_mapa": 521,
   "sec_sin_m23": 0,
@@ -759,8 +761,8 @@
   },
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 43.881670703956544,
-  "part_q5": 73.46844312138099,
+  "part_q1": 43.962347404030005,
+  "part_q5": 73.76300778188843,
   "renta_q1_max": 16137.0,
   "renta_q5_min": 30808.0,
   "renta_min": 9414.0,
@@ -768,7 +770,7 @@
   "renta_min_sec": "Polígono Sur · secc. 05-013",
   "renta_max_sec": "Tabladilla-La Estrella · secc. 05-048",
   "part_sec_min": 16.346153846153847,
-  "part_sec_max": 81.2,
+  "part_sec_max": 81.3953488372093,
   "part_sec_min_nom": "Polígono Sur · secc. 05-045",
   "part_sec_max_nom": "La Buhaira · secc. 03-028",
   "ciudad_renta_uc": 23336.12743532555,
@@ -848,7 +850,7 @@
     "l3_votos": 92419
    },
    "1999": {
-    "part": 56.47928267278087,
+    "part": 56.50839600323619,
     "n_esc": 33,
     "l1_pct": 35.84804838357096,
     "l1_esc": 13,
@@ -861,7 +863,7 @@
     "l3_votos": 58093
    },
    "2003": {
-    "part": 58.46462405492145,
+    "part": 58.5294491794937,
     "n_esc": 33,
     "l1_pct": 38.63329960439794,
     "l1_esc": 14,
@@ -874,7 +876,7 @@
     "l3_votos": 41805
    },
    "2007": {
-    "part": 54.51419578951454,
+    "part": 54.61353288841129,
     "n_esc": 33,
     "l1_pct": 41.837285007894685,
     "l1_esc": 15,
@@ -887,7 +889,7 @@
     "l3_votos": 25772
    },
    "2011": {
-    "part": 62.57395478453716,
+    "part": 62.740788150315446,
     "n_esc": 33,
     "l1_pct": 49.31129312956242,
     "l1_esc": 20,
@@ -900,7 +902,7 @@
     "l3_votos": 24066
    },
    "2015": {
-    "part": 59.299586270471565,
+    "part": 59.45869118291638,
     "n_esc": 31,
     "l1_pct": 33.05137961477723,
     "l1_esc": 12,
@@ -913,7 +915,7 @@
     "l3_votos": 29888
    },
    "2019": {
-    "part": 58.602290305748994,
+    "part": 58.77013594071269,
     "n_esc": 31,
     "l1_pct": 39.2409111346121,
     "l1_esc": 13,
@@ -926,7 +928,7 @@
     "l3_votos": 44546
    },
    "2023": {
-    "part": 61.19213946759585,
+    "part": 61.37109112567677,
     "n_esc": 31,
     "l1_pct": 41.17236653198674,
     "l1_esc": 14,

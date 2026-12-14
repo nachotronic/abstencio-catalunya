@@ -328,28 +328,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/barcelona-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 59,5 % del censo, 7,9 puntos",
-      "cifra": "59,5",
+      "texto": "desde 1979. En 2023 votó el 60,6 % del censo, 6,7 puntos",
+      "cifra": "60,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barcelona-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 59,5 % del censo, 7,9 puntos menos que en",
-      "cifra": "7,9",
+      "texto": "votó el 60,6 % del censo, 6,7 puntos menos que en",
+      "cifra": "6,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barcelona-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 47,9 % del censo; en el de",
-      "cifra": "47,9",
+      "texto": "las municipales de 2023 el 48,7 % del censo; en el de",
+      "cifra": "48,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barcelona-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 68,0 %. La sección que menos",
-      "cifra": "68,0",
+      "texto": "censo; en el de más renta, el 69,5 %. La sección que menos",
+      "cifra": "69,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barcelona-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "el Gòtic, se quedó en el 26,5 %. Son datos de barrios,",
-      "cifra": "26,5",
+      "texto": "el Gòtic, se quedó en el 27,3 %. Son datos de barrios,",
+      "cifra": "27,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barcelona-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

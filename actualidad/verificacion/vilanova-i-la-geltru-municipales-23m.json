@@ -203,23 +203,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vilanova-i-la-geltru-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 52,4 % del censo, 14,5 puntos",
-      "cifra": "52,4",
+      "texto": "desde 1979. En 2023 votó el 52,8 % del censo, 14,1 puntos",
+      "cifra": "52,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vilanova-i-la-geltru-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 52,4 % del censo, 14,5 puntos menos que en",
-      "cifra": "14,5",
+      "texto": "votó el 52,8 % del censo, 14,1 puntos menos que en",
+      "cifra": "14,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vilanova-i-la-geltru-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 45,3 % del censo; en el de",
-      "cifra": "45,3",
+      "texto": "las municipales de 2023 el 45,7 % del censo; en el de",
+      "cifra": "45,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vilanova-i-la-geltru-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 53,6 %. Son datos de barrios,",
-      "cifra": "53,6",
+      "texto": "censo; en el de más renta, el 54,2 %. Son datos de barrios,",
+      "cifra": "54,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vilanova-i-la-geltru-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

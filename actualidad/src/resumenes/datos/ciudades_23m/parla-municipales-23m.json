@@ -17,8 +17,8 @@
    "The Objective, los alcaldes de la Comunidad de Madrid (19-6-2023)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 26,5 %, no el 32,8 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 26,5 %, no el 32,8 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 140054,
   "pob22": 130577,
@@ -26,8 +26,8 @@
   "crec96": 102.49844570073594,
   "crec22": 9477,
   "puesto": 51,
-  "m23_part": 61.26417751859448,
-  "m23_censo": 80938,
+  "m23_part": 61.64882573073241,
+  "m23_censo": 80433,
   "m23_votantes": 49586,
   "m23_esc": 27,
   "m23_may": 14,
@@ -138,8 +138,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 5.912234275508467,
-  "dif_part_23_26": 18.231356974621036,
+  "dif_part_23": 5.527586063370535,
+  "dif_part_23_26": 17.846708762483104,
   "secciones": 67,
   "secciones_mapa": 67,
   "sec_sin_m23": 0,
@@ -157,16 +157,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 52.72411257436995,
-  "part_q5": 69.4135951499544,
+  "part_q1": 53.14331918334344,
+  "part_q5": 69.72783616275936,
   "renta_q1_max": 16204.0,
   "renta_q5_min": 21487.0,
   "renta_min": 14073.0,
   "renta_max": 27517.0,
   "renta_min_sec": "Sección 01-002",
   "renta_max_sec": "Sección 01-053",
-  "part_sec_min": 45.646196150320804,
-  "part_sec_max": 73.23008849557522,
+  "part_sec_min": 46.41192917054986,
+  "part_sec_max": 73.61008154188288,
   "part_sec_min_nom": "Sección 01-011",
   "part_sec_max_nom": "Sección 01-053",
   "ciudad_renta_uc": 18953.295384343186,
@@ -246,7 +246,7 @@
     "l3_votos": 8963
    },
    "1999": {
-    "part": 54.50572580357461,
+    "part": 54.51544993934204,
     "n_esc": 25,
     "l1_pct": 41.060496346520964,
     "l1_esc": 11,
@@ -259,7 +259,7 @@
     "l3_votos": 5596
    },
    "2003": {
-    "part": 66.50617958008637,
+    "part": 66.53480096002649,
     "n_esc": 25,
     "l1_pct": 75.34568549496161,
     "l1_esc": 20,
@@ -272,7 +272,7 @@
     "l3_votos": 2530
    },
    "2007": {
-    "part": 62.79202731676328,
+    "part": 63.11983141224177,
     "n_esc": 25,
     "l1_pct": 74.42682120888618,
     "l1_esc": 20,
@@ -285,7 +285,7 @@
     "l3_votos": 2421
    },
    "2011": {
-    "part": 64.09981836419335,
+    "part": 64.97258975310169,
     "n_esc": 27,
     "l1_pct": 37.14119847771399,
     "l1_esc": 11,
@@ -298,7 +298,7 @@
     "l3_votos": 6671
    },
    "2015": {
-    "part": 61.81332851911075,
+    "part": 62.37881449671416,
     "n_esc": 27,
     "l1_pct": 23.237775463799224,
     "l1_esc": 7,
@@ -311,7 +311,7 @@
     "l3_votos": 8746
    },
    "2019": {
-    "part": 57.45642674167462,
+    "part": 57.867712153787785,
     "n_esc": 27,
     "l1_pct": 28.924674410418866,
     "l1_esc": 9,
@@ -324,7 +324,7 @@
     "l3_votos": 6740
    },
    "2023": {
-    "part": 61.26417751859448,
+    "part": 61.64882573073241,
     "n_esc": 27,
     "l1_pct": 37.88964895752263,
     "l1_esc": 11,

@@ -17,6 +17,8 @@
    "Demócrata, Sánchez vuelve al bastión socialista de Dos Hermanas"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 145169,
   "pob22": 137561,
@@ -24,8 +26,8 @@
   "crec96": 59.28482082117228,
   "crec22": 7608,
   "puesto": 49,
-  "m23_part": 52.34200812278543,
-  "m23_censo": 108091,
+  "m23_part": 52.4171731396383,
+  "m23_censo": 107936,
   "m23_votantes": 56577,
   "m23_esc": 27,
   "m23_may": 14,
@@ -129,8 +131,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 16.32642580869907,
-  "dif_part_23_26": 28.719169633596465,
+  "dif_part_23": 16.2512607918462,
+  "dif_part_23_26": 28.644004616743594,
   "secciones": 87,
   "secciones_mapa": 87,
   "sec_sin_m23": 0,
@@ -148,16 +150,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 43.81708572268784,
-  "part_q5": 57.799154516435166,
+  "part_q1": 43.85577630610743,
+  "part_q5": 57.95415224913495,
   "renta_q1_max": 17101.0,
   "renta_q5_min": 24970.0,
   "renta_min": 11042.0,
   "renta_max": 44244.0,
   "renta_min_sec": "Sección 02-010",
   "renta_max_sec": "Sección 05-020",
-  "part_sec_min": 29.820261437908496,
-  "part_sec_max": 64.10488245931283,
+  "part_sec_min": 29.918032786885245,
+  "part_sec_max": 64.68978102189782,
   "part_sec_min_nom": "Sección 05-006",
   "part_sec_max_nom": "Sección 03-006",
   "ciudad_renta_uc": 21798.438464959654,
@@ -237,7 +239,7 @@
     "l3_votos": 8088
    },
    "1999": {
-    "part": 51.17488128377272,
+    "part": 51.196538025746385,
     "n_esc": 25,
     "l1_pct": 56.999060528788085,
     "l1_esc": 16,
@@ -250,7 +252,7 @@
     "l3_votos": 4443
    },
    "2003": {
-    "part": 52.012534311463064,
+    "part": 52.054261681334175,
     "n_esc": 27,
     "l1_pct": 60.87292843580788,
     "l1_esc": 18,
@@ -263,7 +265,7 @@
     "l3_votos": 4168
    },
    "2007": {
-    "part": 45.719386962982675,
+    "part": 45.76963641409936,
     "n_esc": 27,
     "l1_pct": 59.62900752209158,
     "l1_esc": 18,
@@ -276,7 +278,7 @@
     "l3_votos": 4274
    },
    "2011": {
-    "part": 55.150645325678866,
+    "part": 55.2293367772038,
     "n_esc": 27,
     "l1_pct": 47.136783238211976,
     "l1_esc": 15,
@@ -289,7 +291,7 @@
     "l3_votos": 6049
    },
    "2015": {
-    "part": 51.10428462434245,
+    "part": 51.1834141044461,
     "n_esc": 27,
     "l1_pct": 48.52179092623846,
     "l1_esc": 15,
@@ -302,7 +304,7 @@
     "l3_votos": 6807
    },
    "2019": {
-    "part": 52.89505251762778,
+    "part": 52.97668467166118,
     "n_esc": 27,
     "l1_pct": 50.441179202348,
     "l1_esc": 16,
@@ -315,7 +317,7 @@
     "l3_votos": 6038
    },
    "2023": {
-    "part": 52.34200812278543,
+    "part": 52.4171731396383,
     "n_esc": 27,
     "l1_pct": 50.66501978053452,
     "l1_esc": 16,

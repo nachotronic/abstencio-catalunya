@@ -14,6 +14,8 @@
    "Wikipedia, Torre-Pacheco (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 42521,
   "pob22": 38140,
@@ -21,8 +23,8 @@
   "crec96": 108.99975423937084,
   "crec22": 4381,
   "puesto": 176,
-  "m23_part": 64.28899503950028,
-  "m23_censo": 21772,
+  "m23_part": 65.4401795315349,
+  "m23_censo": 21389,
   "m23_votantes": 13997,
   "m23_esc": 21,
   "m23_may": 11,
@@ -121,8 +123,8 @@
   },
   "part_m_menos": 10,
   "part_n": 12,
-  "dif_part_23": 5.421546163592311,
-  "dif_part_23_26": 15.820342375763218,
+  "dif_part_23": 4.270361671557694,
+  "dif_part_23_26": 14.669157883728602,
   "secciones": 21,
   "secciones_mapa": 21,
   "sec_sin_m23": 0,
@@ -140,17 +142,17 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 62.67877412031782,
-  "part_q5": 61.15412979351032,
+  "part_q1": 62.96465222348917,
+  "part_q5": 63.98533950617284,
   "renta_q1_max": 16883.0,
   "renta_q5_min": 19402.0,
   "renta_min": 13346.0,
   "renta_max": 20427.0,
   "renta_min_sec": "Sección 02-002",
   "renta_max_sec": "Sección 01-001",
-  "part_sec_min": 54.19058553386912,
-  "part_sec_max": 72.10682492581603,
-  "part_sec_min_nom": "Sección 01-005",
+  "part_sec_min": 55.44794188861985,
+  "part_sec_max": 72.42921013412817,
+  "part_sec_min_nom": "Sección 01-007",
   "part_sec_max_nom": "Sección 01-006",
   "ciudad_renta_uc": 17825.315889324167,
   "espana_renta_uc": 23525.663528343353,
@@ -229,7 +231,7 @@
     "l3_votos": 2773
    },
    "1999": {
-    "part": 75.76527289305719,
+    "part": 75.84925343939493,
     "n_esc": 21,
     "l1_pct": 37.403854463745574,
     "l1_esc": 8,
@@ -242,7 +244,7 @@
     "l3_votos": 2828
    },
    "2003": {
-    "part": 75.36539511189278,
+    "part": 75.55325875486382,
     "n_esc": 21,
     "l1_pct": 51.68820678513732,
     "l1_esc": 11,
@@ -255,7 +257,7 @@
     "l3_votos": 2199
    },
    "2007": {
-    "part": 72.24800871010257,
+    "part": 73.3151131011223,
     "n_esc": 21,
     "l1_pct": 57.237419251933964,
     "l1_esc": 13,
@@ -268,7 +270,7 @@
     "l3_votos": 1988
    },
    "2011": {
-    "part": 66.31218741774151,
+    "part": 68.42305394100711,
     "n_esc": 21,
     "l1_pct": 57.45039762229898,
     "l1_esc": 13,
@@ -281,7 +283,7 @@
     "l3_votos": 2019
    },
    "2015": {
-    "part": 62.82968718053568,
+    "part": 64.43023377712548,
     "n_esc": 21,
     "l1_pct": 32.70895770895771,
     "l1_esc": 8,
@@ -294,7 +296,7 @@
     "l3_votos": 2401
    },
    "2019": {
-    "part": 61.43972669594925,
+    "part": 63.32813521806932,
     "n_esc": 21,
     "l1_pct": 40.48094591355756,
     "l1_esc": 9,
@@ -307,7 +309,7 @@
     "l3_votos": 1634
    },
    "2023": {
-    "part": 64.28899503950028,
+    "part": 65.4401795315349,
     "n_esc": 21,
     "l1_pct": 34.71801528919659,
     "l1_esc": 8,

@@ -203,23 +203,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 54,1 % del censo, 9,5 puntos",
-      "cifra": "54,1",
+      "texto": "desde 1979. En 2023 votó el 54,3 % del censo, 9,2 puntos",
+      "cifra": "54,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 54,1 % del censo, 9,5 puntos menos que en",
-      "cifra": "9,5",
+      "texto": "votó el 54,3 % del censo, 9,2 puntos menos que en",
+      "cifra": "9,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 46,2 % del censo; en el de",
-      "cifra": "46,2",
+      "texto": "las municipales de 2023 el 46,4 % del censo; en el de",
+      "cifra": "46,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 60,3 %. La sección que menos",
-      "cifra": "60,3",
+      "texto": "censo; en el de más renta, el 60,8 %. La sección que menos",
+      "cifra": "60,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-cruz-de-tenerife-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

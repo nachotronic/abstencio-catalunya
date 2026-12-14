@@ -18,6 +18,8 @@
    "Valencia Plaza, coalición del PSPV y Compromís (2024)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 54215,
   "pob22": 51369,
@@ -25,8 +27,8 @@
   "crec96": 37.079646017699105,
   "crec22": 2846,
   "puesto": 144,
-  "m23_part": 64.34798837550323,
-  "m23_censo": 37507,
+  "m23_part": 65.26677303334326,
+  "m23_censo": 36979,
   "m23_votantes": 24135,
   "m23_esc": 25,
   "m23_may": 13,
@@ -131,8 +133,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 8.730305879261607,
-  "dif_part_23_26": 17.168156999533423,
+  "dif_part_23": 7.811521221421586,
+  "dif_part_23_26": 16.2493723416934,
   "secciones": 33,
   "secciones_mapa": 33,
   "sec_sin_m23": 0,
@@ -150,16 +152,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 58.87403237156932,
-  "part_q5": 70.15563349408154,
+  "part_q1": 59.774221206058876,
+  "part_q5": 70.98813352556283,
   "renta_q1_max": 18816.0,
   "renta_q5_min": 24910.0,
   "renta_min": 17200.0,
   "renta_max": 28196.0,
   "renta_min_sec": "Sección 02-006",
   "renta_max_sec": "Sección 04-008",
-  "part_sec_min": 50.17636684303351,
-  "part_sec_max": 76.10324729392173,
+  "part_sec_min": 50.577777777777776,
+  "part_sec_max": 77.32656514382403,
   "part_sec_min_nom": "Sección 04-004",
   "part_sec_max_nom": "Sección 02-001",
   "ciudad_renta_uc": 21802.666581827438,
@@ -239,7 +241,7 @@
     "l3_votos": 1659
    },
    "1999": {
-    "part": 65.25535369627156,
+    "part": 65.29736358062539,
     "n_esc": 21,
     "l1_pct": 48.716008512650745,
     "l1_esc": 11,
@@ -252,7 +254,7 @@
     "l3_votos": 1777
    },
    "2003": {
-    "part": 68.16717457553331,
+    "part": 68.256320836966,
     "n_esc": 21,
     "l1_pct": 46.86013116721677,
     "l1_esc": 11,
@@ -265,7 +267,7 @@
     "l3_votos": 3095
    },
    "2007": {
-    "part": 62.43885010718408,
+    "part": 63.617271505376344,
     "n_esc": 21,
     "l1_pct": 45.309867896090076,
     "l1_esc": 11,
@@ -278,7 +280,7 @@
     "l3_votos": 2413
    },
    "2011": {
-    "part": 63.929610865581544,
+    "part": 65.68375003460974,
     "n_esc": 25,
     "l1_pct": 43.53472371533004,
     "l1_esc": 12,
@@ -291,7 +293,7 @@
     "l3_votos": 2864
    },
    "2015": {
-    "part": 67.41699795852584,
+    "part": 68.83708173340648,
     "n_esc": 25,
     "l1_pct": 43.90361834152631,
     "l1_esc": 13,
@@ -304,7 +306,7 @@
     "l3_votos": 3908
    },
    "2019": {
-    "part": 61.50469716029227,
+    "part": 62.49150191716749,
     "n_esc": 25,
     "l1_pct": 46.29759299781182,
     "l1_esc": 13,
@@ -317,7 +319,7 @@
     "l3_votos": 2507
    },
    "2023": {
-    "part": 64.34798837550323,
+    "part": 65.26677303334326,
     "n_esc": 25,
     "l1_pct": 39.24411296404927,
     "l1_esc": 11,

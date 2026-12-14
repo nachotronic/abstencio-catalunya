@@ -14,6 +14,8 @@
    "Wikipedia, Sant Feliu de Llobregat (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 47010,
   "pob22": 45642,
@@ -21,8 +23,8 @@
   "crec96": 31.323853954241976,
   "crec22": 1368,
   "puesto": 162,
-  "m23_part": 56.332903595473425,
-  "m23_censo": 34905,
+  "m23_part": 56.62327938720267,
+  "m23_censo": 34726,
   "m23_votantes": 19663,
   "m23_esc": 21,
   "m23_may": 11,
@@ -135,8 +137,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 14.212824234333482,
-  "dif_part_23_26": 25.551731480469456,
+  "dif_part_23": 13.922448442604235,
+  "dif_part_23_26": 25.26135568874021,
   "secciones": 31,
   "secciones_mapa": 31,
   "sec_sin_m23": 0,
@@ -155,16 +157,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 50.16674606955693,
-  "part_q5": 60.39281841185685,
+  "part_q1": 50.31055900621118,
+  "part_q5": 60.862173649058896,
   "renta_q1_max": 21100.0,
   "renta_q5_min": 31984.0,
   "renta_min": 19497.0,
   "renta_max": 40463.0,
   "renta_min_sec": "Sección 05-003",
   "renta_max_sec": "Sección 07-002",
-  "part_sec_min": 45.491097070649055,
-  "part_sec_max": 65.05538771399799,
+  "part_sec_min": 45.99303135888502,
+  "part_sec_max": 65.58375634517766,
   "part_sec_min_nom": "Sección 03-002",
   "part_sec_max_nom": "Sección 01-002",
   "ciudad_renta_uc": 27840.59748509485,
@@ -244,7 +246,7 @@
     "l3_votos": 2922
    },
    "1999": {
-    "part": 53.46757570952909,
+    "part": 53.48792944833931,
     "n_esc": 21,
     "l1_pct": 40.37337468686628,
     "l1_esc": 10,
@@ -257,7 +259,7 @@
     "l3_votos": 2503
    },
    "2003": {
-    "part": 61.90575728619207,
+    "part": 61.994617224880386,
     "n_esc": 21,
     "l1_pct": 32.303520410633865,
     "l1_esc": 7,
@@ -270,7 +272,7 @@
     "l3_votos": 3179
    },
    "2007": {
-    "part": 55.17442574622282,
+    "part": 55.46226269486032,
     "n_esc": 21,
     "l1_pct": 35.93189964157706,
     "l1_esc": 8,
@@ -283,7 +285,7 @@
     "l3_votos": 2161
    },
    "2011": {
-    "part": 52.161677387431965,
+    "part": 52.46182078317937,
     "n_esc": 21,
     "l1_pct": 26.846737481031866,
     "l1_esc": 7,
@@ -296,7 +298,7 @@
     "l3_votos": 2855
    },
    "2015": {
-    "part": 58.013264998492616,
+    "part": 58.25386734477644,
     "n_esc": 21,
     "l1_pct": 23.73236851764459,
     "l1_esc": 6,
@@ -309,7 +311,7 @@
     "l3_votos": 2415
    },
    "2019": {
-    "part": 65.90749208582483,
+    "part": 66.2024496525733,
     "n_esc": 21,
     "l1_pct": 23.699370338945204,
     "l1_esc": 6,
@@ -322,7 +324,7 @@
     "l3_votos": 4777
    },
    "2023": {
-    "part": 56.332903595473425,
+    "part": 56.62327938720267,
     "n_esc": 21,
     "l1_pct": 33.33505634239636,
     "l1_esc": 8,

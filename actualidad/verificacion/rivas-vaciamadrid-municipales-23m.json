@@ -173,23 +173,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 75,1 % del censo, 3,9 puntos",
-      "cifra": "75,1",
+      "texto": "desde 1979. En 2023 votó el 75,7 % del censo, 3,3 puntos",
+      "cifra": "75,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 75,1 % del censo, 3,9 puntos menos que en",
-      "cifra": "3,9",
+      "texto": "votó el 75,7 % del censo, 3,3 puntos menos que en",
+      "cifra": "3,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 68,1 % del censo; en el de",
-      "cifra": "68,1",
+      "texto": "las municipales de 2023 el 69,0 % del censo; en el de",
+      "cifra": "69,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 77,1 %. Son datos de barrios,",
-      "cifra": "77,1",
+      "texto": "censo; en el de más renta, el 77,7 %. Son datos de barrios,",
+      "cifra": "77,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rivas-vaciamadrid-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

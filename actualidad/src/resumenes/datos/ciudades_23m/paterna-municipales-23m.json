@@ -14,8 +14,8 @@
    "Wikipedia, Paterna (alcaldes desde 1979)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista de Compromís-Podemos sacó el 28,4 %, no el 32,9 %, que sumaba también los votos de IU, que fue por separado. Compromís-Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Compromís-Podemos sacó el 28,4 %, no el 32,9 %, que sumaba también los votos de IU, que fue por separado. Compromís-Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 77165,
   "pob22": 71880,
@@ -23,8 +23,8 @@
   "crec96": 62.747289830008015,
   "crec22": 5285,
   "puesto": 105,
-  "m23_part": 66.34875554105659,
-  "m23_censo": 52111,
+  "m23_part": 66.90985795564501,
+  "m23_censo": 51674,
   "m23_votantes": 34575,
   "m23_esc": 25,
   "m23_may": 13,
@@ -129,8 +129,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 6.05434825680662,
-  "dif_part_23_26": 14.571478288851011,
+  "dif_part_23": 5.493245842218201,
+  "dif_part_23_26": 14.010375874262593,
   "secciones": 47,
   "secciones_mapa": 47,
   "sec_sin_m23": 0,
@@ -148,16 +148,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 54.25647724798607,
-  "part_q5": 72.3091547236034,
+  "part_q1": 54.547444456605014,
+  "part_q5": 73.22473158089596,
   "renta_q1_max": 18333.0,
   "renta_q5_min": 27053.0,
   "renta_min": 9874.0,
   "renta_max": 39593.0,
   "renta_min_sec": "Sección 01-039",
   "renta_max_sec": "Sección 01-037",
-  "part_sec_min": 30.93971631205674,
-  "part_sec_max": 76.63461538461539,
+  "part_sec_min": 31.13291703835861,
+  "part_sec_max": 77.07930367504835,
   "part_sec_min_nom": "Sección 01-039",
   "part_sec_max_nom": "Sección 01-031",
   "ciudad_renta_uc": 23104.77815758672,
@@ -237,7 +237,7 @@
     "l3_votos": 4716
    },
    "1999": {
-    "part": 59.04722323237571,
+    "part": 59.09788119069284,
     "n_esc": 21,
     "l1_pct": 38.19330160565761,
     "l1_esc": 9,
@@ -250,7 +250,7 @@
     "l3_votos": 2185
    },
    "2003": {
-    "part": 64.94363064652197,
+    "part": 65.10173748142074,
     "n_esc": 21,
     "l1_pct": 42.26310583580613,
     "l1_esc": 10,
@@ -263,7 +263,7 @@
     "l3_votos": 2062
    },
    "2007": {
-    "part": 63.71173184357542,
+    "part": 64.16338471925285,
     "n_esc": 25,
     "l1_pct": 53.53581621507347,
     "l1_esc": 15,
@@ -276,7 +276,7 @@
     "l3_votos": 2677
    },
    "2011": {
-    "part": 64.77840040753948,
+    "part": 65.43710504106544,
     "n_esc": 25,
     "l1_pct": 51.08251373100013,
     "l1_esc": 14,
@@ -289,7 +289,7 @@
     "l3_votos": 2433
    },
    "2015": {
-    "part": 67.24767495813916,
+    "part": 67.81543719737967,
     "n_esc": 25,
     "l1_pct": 22.54058638236007,
     "l1_esc": 6,
@@ -302,7 +302,7 @@
     "l3_votos": 6827
    },
    "2019": {
-    "part": 60.159346913144155,
+    "part": 60.66170650625297,
     "n_esc": 25,
     "l1_pct": 47.4144138247038,
     "l1_esc": 13,
@@ -315,7 +315,7 @@
     "l3_votos": 3975
    },
    "2023": {
-    "part": 66.34875554105659,
+    "part": 66.90985795564501,
     "n_esc": 25,
     "l1_pct": 48.608236905768166,
     "l1_esc": 14,

@@ -18,6 +18,8 @@
    "Alicante Plaza, Toni Pérez repite con mayoría absoluta (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 80369,
   "pob22": 69738,
@@ -25,8 +27,8 @@
   "crec96": 60.609512390087936,
   "crec22": 10631,
   "puesto": 97,
-  "m23_part": 54.45110396192323,
-  "m23_censo": 45382,
+  "m23_part": 56.17413048420095,
+  "m23_censo": 43990,
   "m23_votantes": 24711,
   "m23_esc": 25,
   "m23_may": 13,
@@ -134,8 +136,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 10.619655736731978,
-  "dif_part_23_26": 19.360674537355273,
+  "dif_part_23": 8.896629214454258,
+  "dif_part_23_26": 17.637648015077552,
   "secciones": 46,
   "secciones_mapa": 45,
   "sec_sin_m23": 0,
@@ -152,16 +154,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 44.19419951131414,
-  "part_q5": 60.04549684624134,
+  "part_q1": 46.145313366611205,
+  "part_q5": 62.52826531710994,
   "renta_q1_max": 16605.0,
   "renta_q5_min": 20569.0,
   "renta_min": 12794.0,
   "renta_max": 27859.0,
   "renta_min_sec": "Sección 03-005",
   "renta_max_sec": "Sección 02-009",
-  "part_sec_min": 35.63275434243176,
-  "part_sec_max": 72.03166226912928,
+  "part_sec_min": 37.9492600422833,
+  "part_sec_max": 73.28859060402685,
   "part_sec_min_nom": "Sección 02-003",
   "part_sec_max_nom": "Sección 01-001",
   "ciudad_renta_uc": 18582.507406582758,
@@ -241,7 +243,7 @@
     "l3_votos": 2112
    },
    "1999": {
-    "part": 57.55495847581827,
+    "part": 58.40955851367095,
     "n_esc": 25,
     "l1_pct": 48.591156666809624,
     "l1_esc": 14,
@@ -254,7 +256,7 @@
     "l3_votos": 1146
    },
    "2003": {
-    "part": 59.57233990531019,
+    "part": 61.457497305602054,
     "n_esc": 25,
     "l1_pct": 46.069648011395586,
     "l1_esc": 14,
@@ -267,7 +269,7 @@
     "l3_votos": 915
    },
    "2007": {
-    "part": 56.87330356361089,
+    "part": 60.07259947746873,
     "n_esc": 25,
     "l1_pct": 48.40860631905408,
     "l1_esc": 13,
@@ -280,7 +282,7 @@
     "l3_votos": 572
    },
    "2011": {
-    "part": 58.693035253654344,
+    "part": 63.20955644041115,
     "n_esc": 25,
     "l1_pct": 38.433623403073504,
     "l1_esc": 11,
@@ -293,7 +295,7 @@
     "l3_votos": 3375
    },
    "2015": {
-    "part": 53.54633127228987,
+    "part": 57.19115558861316,
     "n_esc": 25,
     "l1_pct": 26.90056134723336,
     "l1_esc": 8,
@@ -306,7 +308,7 @@
     "l3_votos": 3062
    },
    "2019": {
-    "part": 50.811070788334575,
+    "part": 53.08210574397625,
     "n_esc": 25,
     "l1_pct": 39.68123348780805,
     "l1_esc": 13,
@@ -319,7 +321,7 @@
     "l3_votos": 2015
    },
    "2023": {
-    "part": 54.45110396192323,
+    "part": 56.17413048420095,
     "n_esc": 25,
     "l1_pct": 57.03083520522769,
     "l1_esc": 16,

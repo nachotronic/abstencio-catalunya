@@ -21,8 +21,8 @@
    "Noticias para Municipios, los presupuestos de Leganés (11-12-2026)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 197096,
   "pob22": 186660,
@@ -30,8 +30,8 @@
   "crec96": 12.888832885625433,
   "crec22": 10436,
   "puesto": 32,
-  "m23_part": 69.13175771299179,
-  "m23_censo": 141320,
+  "m23_part": 69.45070412522837,
+  "m23_censo": 140671,
   "m23_votantes": 97697,
   "m23_esc": 27,
   "m23_may": 14,
@@ -139,13 +139,13 @@
   "gen_n_psoe": 13,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 13,
-   "PP": 4
+   "PP": 4,
+   "PSOE": 13
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 4.231276964755764,
-  "dif_part_23_26": 14.171566966683287,
+  "dif_part_23": 3.9123305525191796,
+  "dif_part_23_26": 13.852620554446702,
   "secciones": 142,
   "secciones_mapa": 142,
   "sec_sin_m23": 0,
@@ -164,16 +164,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 59.194706689260066,
-  "part_q5": 76.2239789196311,
+  "part_q1": 59.64712578258395,
+  "part_q5": 76.44354007557939,
   "renta_q1_max": 18295.0,
   "renta_q5_min": 26999.0,
   "renta_min": 15927.0,
   "renta_max": 37069.0,
   "renta_min_sec": "Sección 06-005",
   "renta_max_sec": "Sección 03-019",
-  "part_sec_min": 47.61450381679389,
-  "part_sec_max": 80.61919504643963,
+  "part_sec_min": 47.98076923076923,
+  "part_sec_max": 80.97014925373135,
   "part_sec_min_nom": "Sección 06-004",
   "part_sec_max_nom": "Sección 03-023",
   "ciudad_renta_uc": 22932.69486017056,
@@ -253,7 +253,7 @@
     "l3_votos": 24450
    },
    "1999": {
-    "part": 59.823449206505394,
+    "part": 59.84111361079865,
     "n_esc": 27,
     "l1_pct": 45.07621066594029,
     "l1_esc": 14,
@@ -266,7 +266,7 @@
     "l3_votos": 12594
    },
    "2003": {
-    "part": 67.96855652961446,
+    "part": 68.0065697254591,
     "n_esc": 27,
     "l1_pct": 37.33890739925819,
     "l1_esc": 11,
@@ -279,7 +279,7 @@
     "l3_votos": 15929
    },
    "2007": {
-    "part": 66.39061916927405,
+    "part": 66.62825618828816,
     "n_esc": 27,
     "l1_pct": 39.408915149671984,
     "l1_esc": 12,
@@ -292,7 +292,7 @@
     "l3_votos": 11920
    },
    "2011": {
-    "part": 68.51274950963425,
+    "part": 69.05705085805246,
     "n_esc": 27,
     "l1_pct": 40.08156537004132,
     "l1_esc": 12,
@@ -305,7 +305,7 @@
     "l3_votos": 12409
    },
    "2015": {
-    "part": 68.79583915984134,
+    "part": 69.20465637021302,
     "n_esc": 27,
     "l1_pct": 21.742231919937897,
     "l1_esc": 6,
@@ -318,7 +318,7 @@
     "l3_votos": 19463
    },
    "2019": {
-    "part": 66.0787155601835,
+    "part": 66.39496659715104,
     "n_esc": 27,
     "l1_pct": 32.31464427977899,
     "l1_esc": 10,
@@ -331,7 +331,7 @@
     "l3_votos": 14362
    },
    "2023": {
-    "part": 69.13175771299179,
+    "part": 69.45070412522837,
     "n_esc": 27,
     "l1_pct": 31.697921736339065,
     "l1_esc": 9,

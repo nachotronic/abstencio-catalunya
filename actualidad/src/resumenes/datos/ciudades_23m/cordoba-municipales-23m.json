@@ -17,6 +17,8 @@
    "El Debate, Bellido, investido por mayoría absoluta (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 323770,
   "pob22": 319515,
@@ -24,8 +26,8 @@
   "crec96": 5.721506752697159,
   "crec22": 4255,
   "puesto": 12,
-  "m23_part": 57.98386422222053,
-  "m23_censo": 263018,
+  "m23_part": 58.266759888592155,
+  "m23_censo": 261741,
   "m23_votantes": 152508,
   "m23_esc": 29,
   "m23_may": 15,
@@ -148,8 +150,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 13.067605208324736,
-  "dif_part_23_26": 22.584192545509893,
+  "dif_part_23": 12.784709541953113,
+  "dif_part_23_26": 22.30129687913827,
   "secciones": 255,
   "secciones_mapa": 255,
   "sec_sin_m23": 0,
@@ -221,16 +223,16 @@
   },
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 44.57541649822337,
-  "part_q5": 70.16741377733052,
+  "part_q1": 44.75443805943048,
+  "part_q5": 70.46523592532706,
   "renta_q1_max": 16871.0,
   "renta_q5_min": 27194.0,
   "renta_min": 9414.0,
   "renta_max": 51813.0,
   "renta_min_sec": "Sur · secc. 09-012",
   "renta_max_sec": "Norte Sierra · secc. 06-042",
-  "part_sec_min": 22.316043425814232,
-  "part_sec_max": 78.36363636363636,
+  "part_sec_min": 22.397094430992738,
+  "part_sec_max": 78.5063752276867,
   "part_sec_min_nom": "Sur · secc. 09-012",
   "part_sec_max_nom": "Poniente Sur · secc. 10-016",
   "ciudad_renta_uc": 22255.140451583382,
@@ -310,7 +312,7 @@
     "l3_votos": 26173
    },
    "1999": {
-    "part": 61.528830991830496,
+    "part": 61.54638766694408,
     "n_esc": 29,
     "l1_pct": 46.375807642009036,
     "l1_esc": 14,
@@ -323,7 +325,7 @@
     "l3_votos": 29810
    },
    "2003": {
-    "part": 61.39888397152203,
+    "part": 61.43387420967108,
     "n_esc": 29,
     "l1_pct": 41.861474857944714,
     "l1_esc": 13,
@@ -336,7 +338,7 @@
     "l3_votos": 20507
    },
    "2007": {
-    "part": 55.72524898596538,
+    "part": 55.774105628299694,
     "n_esc": 29,
     "l1_pct": 43.96293324004911,
     "l1_esc": 14,
@@ -349,7 +351,7 @@
     "l3_votos": 21974
    },
    "2011": {
-    "part": 63.32571230955446,
+    "part": 63.492834026814606,
     "n_esc": 29,
     "l1_pct": 48.800746502305195,
     "l1_esc": 16,
@@ -362,7 +364,7 @@
     "l3_votos": 24158
    },
    "2015": {
-    "part": 56.52253273149715,
+    "part": 56.75583828448368,
     "n_esc": 29,
     "l1_pct": 34.40201631480528,
     "l1_esc": 11,
@@ -375,7 +377,7 @@
     "l3_votos": 18460
    },
    "2019": {
-    "part": 56.15428830276015,
+    "part": 56.43204162044298,
     "n_esc": 29,
     "l1_pct": 29.83227953864937,
     "l1_esc": 9,
@@ -388,7 +390,7 @@
     "l3_votos": 22252
    },
    "2023": {
-    "part": 57.98386422222053,
+    "part": 58.266759888592155,
     "n_esc": 29,
     "l1_pct": 46.26708099278913,
     "l1_esc": 15,

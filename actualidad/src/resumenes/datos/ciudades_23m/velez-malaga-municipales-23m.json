@@ -22,6 +22,8 @@
    "El Español, Jesús María Claros, nuevo alcalde (30-10-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 88541,
   "pob22": 83899,
@@ -29,8 +31,8 @@
   "crec96": 66.8349946298355,
   "crec22": 4642,
   "puesto": 84,
-  "m23_part": 58.89438688727385,
-  "m23_censo": 64670,
+  "m23_part": 59.89557942411423,
+  "m23_censo": 63589,
   "m23_votantes": 38087,
   "m23_esc": 25,
   "m23_may": 13,
@@ -141,8 +143,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 7.018954011282901,
-  "dif_part_23_26": 18.314651621433526,
+  "dif_part_23": 6.017761474442523,
+  "dif_part_23_26": 17.31345908459315,
   "secciones": 50,
   "secciones_mapa": 50,
   "sec_sin_m23": 0,
@@ -162,16 +164,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 55.8660667935629,
-  "part_q5": 57.902454574434174,
+  "part_q1": 56.4176496286588,
+  "part_q5": 59.41772980045796,
   "renta_q1_max": 16190.0,
   "renta_q5_min": 21148.0,
   "renta_min": 12859.0,
   "renta_max": 27587.0,
   "renta_min_sec": "Sección 01-001",
   "renta_max_sec": "Sección 04-005",
-  "part_sec_min": 42.22529371112647,
-  "part_sec_max": 69.92930940728657,
+  "part_sec_min": 42.40111034004164,
+  "part_sec_max": 70.27322404371584,
   "part_sec_min_nom": "Sección 01-011",
   "part_sec_max_nom": "Sección 01-010",
   "ciudad_renta_uc": 19142.921864566782,
@@ -251,7 +253,7 @@
     "l3_votos": 5240
    },
    "1999": {
-    "part": 62.61231843260894,
+    "part": 62.820281079126936,
     "n_esc": 25,
     "l1_pct": 36.23783234054918,
     "l1_esc": 10,
@@ -264,7 +266,7 @@
     "l3_votos": 4644
    },
    "2003": {
-    "part": 63.4054031448645,
+    "part": 63.967175765758164,
     "n_esc": 25,
     "l1_pct": 35.122663745310895,
     "l1_esc": 10,
@@ -277,7 +279,7 @@
     "l3_votos": 5572
    },
    "2007": {
-    "part": 59.74751891706909,
+    "part": 60.70310990921383,
     "n_esc": 25,
     "l1_pct": 32.79580213732642,
     "l1_esc": 10,
@@ -290,7 +292,7 @@
     "l3_votos": 3234
    },
    "2011": {
-    "part": 65.79517576061458,
+    "part": 66.98266275317667,
     "n_esc": 25,
     "l1_pct": 46.737749295619025,
     "l1_esc": 13,
@@ -303,7 +305,7 @@
     "l3_votos": 3423
    },
    "2015": {
-    "part": 57.90988672344604,
+    "part": 58.99266925398879,
     "n_esc": 25,
     "l1_pct": 37.08681653029274,
     "l1_esc": 10,
@@ -316,7 +318,7 @@
     "l3_votos": 2548
    },
    "2019": {
-    "part": 58.02405276089487,
+    "part": 59.15038064792539,
     "n_esc": 25,
     "l1_pct": 28.89762673781772,
     "l1_esc": 9,
@@ -329,7 +331,7 @@
     "l3_votos": 7240
    },
    "2023": {
-    "part": 58.89438688727385,
+    "part": 59.89557942411423,
     "n_esc": 25,
     "l1_pct": 32.110627455143856,
     "l1_esc": 9,

@@ -18,6 +18,8 @@
    "El Español, Feijóo con las alcaldesas de Zaragoza, Huesca y Teruel (17-7-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 55960,
   "pob22": 53305,
@@ -25,8 +27,8 @@
   "crec96": 22.700462648277675,
   "crec22": 2655,
   "puesto": 140,
-  "m23_part": 62.80507811514096,
-  "m23_censo": 39621,
+  "m23_part": 63.19264563969729,
+  "m23_censo": 39378,
   "m23_votantes": 24884,
   "m23_esc": 25,
   "m23_may": 13,
@@ -142,8 +144,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 8.631882513976137,
-  "dif_part_23_26": 15.624928849340193,
+  "dif_part_23": 8.244314989419806,
+  "dif_part_23_26": 15.237361324783862,
   "secciones": 34,
   "secciones_mapa": 34,
   "sec_sin_m23": 0,
@@ -193,8 +195,8 @@
   },
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 49.390243902439025,
-  "part_q5": 69.77353546696612,
+  "part_q1": 49.834933973589436,
+  "part_q5": 70.07518796992481,
   "renta_q1_max": 19734.0,
   "renta_q5_min": 27708.0,
   "renta_min": 14007.0,
@@ -202,7 +204,7 @@
   "renta_min_sec": "Sección 04-002",
   "renta_max_sec": "Barrio de San José · secc. 08-004",
   "part_sec_min": 39.7489539748954,
-  "part_sec_max": 73.74773687386843,
+  "part_sec_max": 74.01574803149606,
   "part_sec_min_nom": "Sección 04-002",
   "part_sec_max_nom": "Barrio de San José · secc. 08-004",
   "ciudad_renta_uc": 23788.04594860742,
@@ -282,7 +284,7 @@
     "l3_votos": 5267
    },
    "1999": {
-    "part": 57.693606629776845,
+    "part": 57.73410284407009,
     "n_esc": 21,
     "l1_pct": 30.9510820149118,
     "l1_esc": 7,
@@ -295,7 +297,7 @@
     "l3_votos": 3119
    },
    "2003": {
-    "part": 64.0315594059406,
+    "part": 64.09766673549453,
     "n_esc": 21,
     "l1_pct": 47.93931526853805,
     "l1_esc": 12,
@@ -308,7 +310,7 @@
     "l3_votos": 2440
    },
    "2007": {
-    "part": 60.11648583872381,
+    "part": 60.54714875282269,
     "n_esc": 21,
     "l1_pct": 38.438632832729155,
     "l1_esc": 9,
@@ -321,7 +323,7 @@
     "l3_votos": 2092
    },
    "2011": {
-    "part": 63.22340727732872,
+    "part": 63.790093540738425,
     "n_esc": 25,
     "l1_pct": 38.06438213914849,
     "l1_esc": 11,
@@ -334,7 +336,7 @@
     "l3_votos": 1653
    },
    "2015": {
-    "part": 63.3251150141067,
+    "part": 63.79698863054389,
     "n_esc": 25,
     "l1_pct": 30.941795488844477,
     "l1_esc": 9,
@@ -347,7 +349,7 @@
     "l3_votos": 3336
    },
    "2019": {
-    "part": 63.18732291953965,
+    "part": 63.59713319537677,
     "n_esc": 25,
     "l1_pct": 33.36661341853035,
     "l1_esc": 10,
@@ -360,7 +362,7 @@
     "l3_votos": 2701
    },
    "2023": {
-    "part": 62.80507811514096,
+    "part": 63.19264563969729,
     "n_esc": 25,
     "l1_pct": 36.0724631767922,
     "l1_esc": 12,

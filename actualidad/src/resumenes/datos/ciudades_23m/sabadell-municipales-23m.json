@@ -13,6 +13,8 @@
    "Viquipèdia, llista d'alcaldes de Sabadell"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 228476,
   "pob22": 215760,
@@ -20,8 +22,8 @@
   "crec96": 22.970107320853828,
   "crec22": 12716,
   "puesto": 23,
-  "m23_part": 49.95878824767629,
-  "m23_censo": 157722,
+  "m23_part": 50.34051850810728,
+  "m23_censo": 156526,
   "m23_votantes": 78796,
   "m23_esc": 27,
   "m23_may": 14,
@@ -132,13 +134,13 @@
   "gen_n_psoe": 13,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 13,
-   "SUMAR": 4
+   "SUMAR": 4,
+   "PSOE": 13
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 16.391712080724595,
-  "dif_part_23_26": 28.583030068733954,
+  "dif_part_23": 16.009981820293604,
+  "dif_part_23_26": 28.201299808302963,
   "secciones": 158,
   "secciones_mapa": 158,
   "sec_sin_m23": 0,
@@ -159,16 +161,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 40.62374407201993,
-  "part_q5": 57.203343231056856,
+  "part_q1": 40.96619923806436,
+  "part_q5": 57.69348085295178,
   "renta_q1_max": 18837.0,
   "renta_q5_min": 30003.0,
   "renta_min": 13265.0,
   "renta_max": 43529.0,
   "renta_min_sec": "Sección 02-014",
   "renta_max_sec": "Sección 01-006",
-  "part_sec_min": 25.906735751295336,
-  "part_sec_max": 62.520369364475826,
+  "part_sec_min": 26.00780234070221,
+  "part_sec_max": 62.93056314926189,
   "part_sec_min_nom": "Sección 07-008",
   "part_sec_max_nom": "Sección 01-004",
   "ciudad_renta_uc": 24438.55801171954,
@@ -248,7 +250,7 @@
     "l3_votos": 14104
    },
    "1999": {
-    "part": 51.05834096508313,
+    "part": 51.09722724221614,
     "n_esc": 27,
     "l1_pct": 33.50601201132569,
     "l1_esc": 10,
@@ -261,7 +263,7 @@
     "l3_votos": 12502
    },
    "2003": {
-    "part": 56.9817574478553,
+    "part": 57.081158198501996,
     "n_esc": 27,
     "l1_pct": 48.61076288377818,
     "l1_esc": 15,
@@ -274,7 +276,7 @@
     "l3_votos": 9351
    },
    "2007": {
-    "part": 47.874598028876825,
+    "part": 48.04473653265741,
     "n_esc": 27,
     "l1_pct": 41.084350509270635,
     "l1_esc": 13,
@@ -287,7 +289,7 @@
     "l3_votos": 9550
    },
    "2011": {
-    "part": 49.794460987114284,
+    "part": 50.19890684252821,
     "n_esc": 27,
     "l1_pct": 38.323425449871465,
     "l1_esc": 13,
@@ -300,7 +302,7 @@
     "l3_votos": 8571
    },
    "2015": {
-    "part": 54.79765118703103,
+    "part": 55.15221414236193,
     "n_esc": 27,
     "l1_pct": 15.41061249747123,
     "l1_esc": 5,
@@ -313,7 +315,7 @@
     "l3_votos": 12426
    },
    "2019": {
-    "part": 62.05419546789438,
+    "part": 62.54871672235831,
     "n_esc": 27,
     "l1_pct": 29.857800257037436,
     "l1_esc": 10,
@@ -326,7 +328,7 @@
     "l3_votos": 10737
    },
    "2023": {
-    "part": 49.95878824767629,
+    "part": 50.34051850810728,
     "n_esc": 27,
     "l1_pct": 46.07098733655925,
     "l1_esc": 14,
@@ -349,7 +351,5 @@
   "espana_mayores65_pct": 20.707317152551976,
   "edad_dif": -1.3890759820239111,
   "crec96_abs": 42678
- },
- "actualizado": "2026-12-12 12:45",
- "correcciones": "12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian."
+ }
 }

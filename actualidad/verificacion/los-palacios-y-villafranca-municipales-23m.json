@@ -193,23 +193,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/los-palacios-y-villafranca-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 63,4 % del censo, 5,1 puntos",
-      "cifra": "63,4",
+      "texto": "desde 1979. En 2023 votó el 63,6 % del censo, 5,0 puntos",
+      "cifra": "63,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-palacios-y-villafranca-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 63,4 % del censo, 5,1 puntos menos que en",
-      "cifra": "5,1",
+      "texto": "votó el 63,6 % del censo, 5,0 puntos menos que en",
+      "cifra": "5,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-palacios-y-villafranca-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 58,0 % del censo; en el de",
-      "cifra": "58,0",
+      "texto": "las municipales de 2023 el 58,2 % del censo; en el de",
+      "cifra": "58,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-palacios-y-villafranca-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 67,9 %. Son datos de barrios,",
-      "cifra": "67,9",
+      "texto": "censo; en el de más renta, el 68,0 %. Son datos de barrios,",
+      "cifra": "68,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-palacios-y-villafranca-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

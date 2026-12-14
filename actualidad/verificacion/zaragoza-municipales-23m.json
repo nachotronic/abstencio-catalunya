@@ -208,28 +208,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 66,2 % del censo, 6,2 puntos",
-      "cifra": "66,2",
+      "texto": "desde 1979. En 2023 votó el 66,6 % del censo, 5,9 puntos",
+      "cifra": "66,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 66,2 % del censo, 6,2 puntos menos que en",
-      "cifra": "6,2",
+      "texto": "votó el 66,6 % del censo, 5,9 puntos menos que en",
+      "cifra": "5,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 55,1 % del censo; en el de",
-      "cifra": "55,1",
+      "texto": "las municipales de 2023 el 55,5 % del censo; en el de",
+      "cifra": "55,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 75,8 %. La sección que menos",
-      "cifra": "75,8",
+      "texto": "censo; en el de más renta, el 76,0 %. La sección que menos",
+      "cifra": "76,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "Oliver-Valdefierro, se quedó en el 34,8 %. Son datos de barrios,",
-      "cifra": "34,8",
+      "texto": "Oliver-Valdefierro, se quedó en el 35,1 %. Son datos de barrios,",
+      "cifra": "35,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zaragoza-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

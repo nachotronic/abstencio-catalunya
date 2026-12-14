@@ -33,8 +33,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arona-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
     },
     {
-      "texto": "la participación fue del 32,4 %.",
-      "cifra": "32,4",
+      "texto": "la participación fue del 38,8 %.",
+      "cifra": "38,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arona-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
@@ -228,23 +228,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arona-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 32,4 % del censo, 18,5 puntos",
-      "cifra": "32,4",
+      "texto": "desde 1979. En 2023 votó el 38,8 % del censo, 12,0 puntos",
+      "cifra": "38,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arona-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 32,4 % del censo, 18,5 puntos menos que en",
-      "cifra": "18,5",
+      "texto": "votó el 38,8 % del censo, 12,0 puntos menos que en",
+      "cifra": "12,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arona-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 31,5 % del censo; en el de",
-      "cifra": "31,5",
+      "texto": "las municipales de 2023 el 36,3 % del censo; en el de",
+      "cifra": "36,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arona-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 28,2 %. Son datos de barrios,",
-      "cifra": "28,2",
+      "texto": "censo; en el de más renta, el 36,3 %. Son datos de barrios,",
+      "cifra": "36,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arona-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

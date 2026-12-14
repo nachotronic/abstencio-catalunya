@@ -218,23 +218,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/coslada-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 69,9 % del censo, 6,0 puntos",
-      "cifra": "69,9",
+      "texto": "desde 1979. En 2023 votó el 70,9 % del censo, 5,0 puntos",
+      "cifra": "70,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coslada-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 69,9 % del censo, 6,0 puntos menos que en",
-      "cifra": "6,0",
+      "texto": "votó el 70,9 % del censo, 5,0 puntos menos que en",
+      "cifra": "5,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coslada-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 62,5 % del censo; en el de",
-      "cifra": "62,5",
+      "texto": "las municipales de 2023 el 64,2 % del censo; en el de",
+      "cifra": "64,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coslada-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 77,2 %. Son datos de barrios,",
-      "cifra": "77,2",
+      "texto": "censo; en el de más renta, el 77,5 %. Son datos de barrios,",
+      "cifra": "77,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coslada-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

@@ -17,6 +17,8 @@
    "Wikipedia, María José García-Pelayo"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 214622,
   "pob22": 212730,
@@ -24,8 +26,8 @@
   "crec96": 17.750138531511126,
   "crec22": 1892,
   "puesto": 27,
-  "m23_part": 56.17163113062801,
-  "m23_censo": 170109,
+  "m23_part": 56.30336277554195,
+  "m23_censo": 169711,
   "m23_votantes": 95553,
   "m23_esc": 27,
   "m23_may": 14,
@@ -87,9 +89,9 @@
    "2023": "PP"
   },
   "mun_cuenta": {
+   "PP": 3,
    "PA": 6,
-   "PSOE": 3,
-   "PP": 3
+   "PSOE": 3
   },
   "g26_part": 76.86407420620763,
   "g26_g1": "PP",
@@ -134,14 +136,14 @@
   "gen_n_psoe": 10,
   "gen_n": 17,
   "gen_cuenta": {
+   "PP": 6,
    "UCD": 1,
-   "PSOE": 10,
-   "PP": 6
+   "PSOE": 10
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 10.522372126162871,
-  "dif_part_23_26": 20.692443075579625,
+  "dif_part_23": 10.39064048124893,
+  "dif_part_23_26": 20.560711430665684,
   "secciones": 166,
   "secciones_mapa": 166,
   "sec_sin_m23": 0,
@@ -161,8 +163,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 41.89143513824106,
-  "part_q5": 66.1139015121316,
+  "part_q1": 41.93253713164394,
+  "part_q5": 66.36611001440538,
   "renta_q1_max": 14704.0,
   "renta_q5_min": 22347.0,
   "renta_min": 10398.0,
@@ -170,7 +172,7 @@
   "renta_min_sec": "Sección 07-012",
   "renta_max_sec": "Sección 02-025",
   "part_sec_min": 25.703125,
-  "part_sec_max": 88.37209302325581,
+  "part_sec_max": 88.715953307393,
   "part_sec_min_nom": "Sección 07-012",
   "part_sec_max_nom": "Sección 10-003",
   "ciudad_renta_uc": 19362.16547826006,
@@ -250,7 +252,7 @@
     "l3_votos": 15508
    },
    "1999": {
-    "part": 55.1230823378398,
+    "part": 55.140586923655746,
     "n_esc": 27,
     "l1_pct": 40.57356420194292,
     "l1_esc": 12,
@@ -263,7 +265,7 @@
     "l3_votos": 17912
    },
    "2003": {
-    "part": 59.69834523441965,
+    "part": 59.73837304847987,
     "n_esc": 27,
     "l1_pct": 32.21903289909472,
     "l1_esc": 9,
@@ -276,7 +278,7 @@
     "l3_votos": 24977
    },
    "2007": {
-    "part": 57.277320791720534,
+    "part": 57.362231813348345,
     "n_esc": 27,
     "l1_pct": 51.03277093151674,
     "l1_esc": 15,
@@ -289,7 +291,7 @@
     "l3_votos": 11967
    },
    "2011": {
-    "part": 60.5305898156063,
+    "part": 60.649459497488664,
     "n_esc": 27,
     "l1_pct": 46.55622387603221,
     "l1_esc": 15,
@@ -302,7 +304,7 @@
     "l3_votos": 13763
    },
    "2015": {
-    "part": 54.64277332819843,
+    "part": 54.7587604247698,
     "n_esc": 27,
     "l1_pct": 34.121640358953314,
     "l1_esc": 11,
@@ -315,7 +317,7 @@
     "l3_votos": 14631
    },
    "2019": {
-    "part": 52.58937221179031,
+    "part": 52.71452120485539,
     "n_esc": 27,
     "l1_pct": 31.939402961147817,
     "l1_esc": 10,
@@ -328,7 +330,7 @@
     "l3_votos": 11971
    },
    "2023": {
-    "part": 56.17163113062801,
+    "part": 56.30336277554195,
     "n_esc": 27,
     "l1_pct": 42.775496380339526,
     "l1_esc": 14,

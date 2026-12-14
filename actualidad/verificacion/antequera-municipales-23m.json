@@ -100,7 +100,7 @@
     {
       "texto": "es el del PP en 2023: el 60,0 %.",
       "cifra": "60,0",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"part\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"max_g1_pct\"])"
     },
     {
       "texto": "fue la lista más votada en 27 de las 30 secciones",
@@ -178,23 +178,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 60,1 % del censo, 10,0 puntos",
-      "cifra": "60,1",
+      "texto": "desde 1979. En 2023 votó el 60,3 % del censo, 9,8 puntos",
+      "cifra": "60,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 60,1 % del censo, 10,0 puntos menos que en",
-      "cifra": "10,0",
+      "texto": "votó el 60,3 % del censo, 9,8 puntos menos que en",
+      "cifra": "9,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 55,6 % del censo; en el de",
-      "cifra": "55,6",
+      "texto": "las municipales de 2023 el 55,8 % del censo; en el de",
+      "cifra": "55,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 65,1 %. Son datos de barrios,",
-      "cifra": "65,1",
+      "texto": "censo; en el de más renta, el 65,3 %. Son datos de barrios,",
+      "cifra": "65,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/antequera-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

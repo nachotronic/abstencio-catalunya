@@ -14,6 +14,8 @@
    "Wikipedia, San Fernando de Henares (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 39233,
   "pob22": 38904,
@@ -21,8 +23,8 @@
   "crec96": 32.15103745621126,
   "crec22": 329,
   "puesto": 197,
-  "m23_part": 70.23393016395691,
-  "m23_censo": 29154,
+  "m23_part": 71.03063100565443,
+  "m23_censo": 28827,
   "m23_votantes": 20476,
   "m23_esc": 21,
   "m23_may": 11,
@@ -134,8 +136,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 5.421355986434335,
-  "dif_part_23_26": 14.33528503651766,
+  "dif_part_23": 4.6246551447368205,
+  "dif_part_23_26": 13.538584194820146,
   "secciones": 23,
   "secciones_mapa": 23,
   "sec_sin_m23": 0,
@@ -153,16 +155,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 64.31448364749477,
-  "part_q5": 75.48076923076923,
+  "part_q1": 65.48556430446195,
+  "part_q5": 75.81211589113258,
   "renta_q1_max": 21234.0,
   "renta_q5_min": 24803.0,
   "renta_min": 19806.0,
   "renta_max": 31995.0,
   "renta_min_sec": "Sección 01-010",
   "renta_max_sec": "Sección 01-017",
-  "part_sec_min": 57.705779334500875,
-  "part_sec_max": 77.99847211611917,
+  "part_sec_min": 58.267020335985855,
+  "part_sec_max": 78.35763622409823,
   "part_sec_min_nom": "Sección 01-001",
   "part_sec_max_nom": "Sección 01-017",
   "ciudad_renta_uc": 23716.718580009798,
@@ -242,7 +244,7 @@
     "l3_votos": 3320
    },
    "1999": {
-    "part": 57.53473742883306,
+    "part": 57.562238597888864,
     "n_esc": 21,
     "l1_pct": 58.751913176568806,
     "l1_esc": 13,
@@ -255,7 +257,7 @@
     "l3_votos": 2415
    },
    "2003": {
-    "part": 66.88307004255932,
+    "part": 66.96035242290749,
     "n_esc": 21,
     "l1_pct": 50.72864185492172,
     "l1_esc": 11,
@@ -268,7 +270,7 @@
     "l3_votos": 4257
    },
    "2007": {
-    "part": 64.55971642157724,
+    "part": 65.85400780438907,
     "n_esc": 21,
     "l1_pct": 37.60380244755245,
     "l1_esc": 8,
@@ -281,7 +283,7 @@
     "l3_votos": 4517
    },
    "2011": {
-    "part": 67.3762358819183,
+    "part": 68.71075388424414,
     "n_esc": 21,
     "l1_pct": 43.277977575629365,
     "l1_esc": 10,
@@ -294,7 +296,7 @@
     "l3_votos": 2584
    },
    "2015": {
-    "part": 68.26475356120443,
+    "part": 69.3361359257313,
     "n_esc": 21,
     "l1_pct": 24.615542341603444,
     "l1_esc": 6,
@@ -307,7 +309,7 @@
     "l3_votos": 4139
    },
    "2019": {
-    "part": 68.65646142281145,
+    "part": 69.50671094506711,
     "n_esc": 21,
     "l1_pct": 26.407338713719987,
     "l1_esc": 6,
@@ -320,7 +322,7 @@
     "l3_votos": 2527
    },
    "2023": {
-    "part": 70.23393016395691,
+    "part": 71.03063100565443,
     "n_esc": 21,
     "l1_pct": 43.422222222222224,
     "l1_esc": 12,

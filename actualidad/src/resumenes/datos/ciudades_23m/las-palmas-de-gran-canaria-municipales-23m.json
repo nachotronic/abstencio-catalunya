@@ -17,8 +17,8 @@
    "Diario de Avisos, los ayuntamientos canarios se constituyen sin sorpresa en las grandes ciudades (junio de 2023)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 28,7 %, no el 31,7 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 28,7 %, no el 31,7 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 384340,
   "pob22": 378797,
@@ -26,8 +26,8 @@
   "crec96": 8.093361795237408,
   "crec22": 5543,
   "puesto": 9,
-  "m23_part": 50.23628845367383,
-  "m23_censo": 308098,
+  "m23_part": 50.75288068677409,
+  "m23_censo": 304962,
   "m23_votantes": 154777,
   "m23_esc": 29,
   "m23_may": 15,
@@ -161,8 +161,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 13.486767765728011,
-  "dif_part_23_26": 23.130420913401544,
+  "dif_part_23": 12.97017553262775,
+  "dif_part_23_26": 22.613828680301282,
   "secciones": 277,
   "secciones_mapa": 277,
   "sec_sin_m23": 0,
@@ -182,16 +182,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 41.6416020262783,
-  "part_q5": 57.37088650347288,
+  "part_q1": 41.74982640611051,
+  "part_q5": 58.285842160226764,
   "renta_q1_max": 17033.0,
   "renta_q5_min": 29313.0,
   "renta_min": 13429.0,
   "renta_max": 54344.0,
   "renta_min_sec": "Sección 01-061",
   "renta_max_sec": "Sección 02-037",
-  "part_sec_min": 27.552275522755227,
-  "part_sec_max": 67.65140324963072,
+  "part_sec_min": 28.699551569506728,
+  "part_sec_max": 67.85185185185185,
   "part_sec_min_nom": "Sección 03-044",
   "part_sec_max_nom": "Sección 02-037",
   "ciudad_renta_uc": 23858.03332708588,
@@ -271,7 +271,7 @@
     "l3_votos": 28249
    },
    "1999": {
-    "part": 54.3304180479671,
+    "part": 54.41900687870506,
     "n_esc": 29,
     "l1_pct": 57.81854814091214,
     "l1_esc": 19,
@@ -284,7 +284,7 @@
     "l3_votos": 22698
    },
    "2003": {
-    "part": 61.285906507521034,
+    "part": 61.476037308872606,
     "n_esc": 29,
     "l1_pct": 46.175687179064724,
     "l1_esc": 15,
@@ -297,7 +297,7 @@
     "l3_votos": 26379
    },
    "2007": {
-    "part": 56.61607012028613,
+    "part": 56.8428478765305,
     "n_esc": 29,
     "l1_pct": 41.900539273431164,
     "l1_esc": 15,
@@ -310,7 +310,7 @@
     "l3_votos": 10290
    },
    "2011": {
-    "part": 55.74040045836413,
+    "part": 56.12514508090394,
     "n_esc": 29,
     "l1_pct": 43.20984545654842,
     "l1_esc": 16,
@@ -323,7 +323,7 @@
     "l3_votos": 11096
    },
    "2015": {
-    "part": 56.49821044151248,
+    "part": 56.96314198591193,
     "n_esc": 29,
     "l1_pct": 28.76179077593971,
     "l1_esc": 10,
@@ -336,7 +336,7 @@
     "l3_votos": 27241
    },
    "2019": {
-    "part": 50.30550893715478,
+    "part": 50.828427305174706,
     "n_esc": 29,
     "l1_pct": 31.72814519814585,
     "l1_esc": 11,
@@ -349,7 +349,7 @@
     "l3_votos": 15919
    },
    "2023": {
-    "part": 50.23628845367383,
+    "part": 50.75288068677409,
     "n_esc": 29,
     "l1_pct": 33.08110091262276,
     "l1_esc": 12,

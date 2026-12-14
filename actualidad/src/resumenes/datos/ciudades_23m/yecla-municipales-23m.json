@@ -22,6 +22,8 @@
    "Murcia Plaza, PP y Vox gobiernan Yecla en coalición (febrero de 2024)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 37189,
   "pob22": 35234,
@@ -29,8 +31,8 @@
   "crec96": 30.87805736406828,
   "crec22": 1955,
   "puesto": 213,
-  "m23_part": 67.68266902409962,
-  "m23_censo": 26017,
+  "m23_part": 67.9228543876567,
+  "m23_censo": 25925,
   "m23_votantes": 17609,
   "m23_esc": 21,
   "m23_may": 11,
@@ -125,8 +127,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 7.034588859869956,
-  "dif_part_23_26": 15.171567497770553,
+  "dif_part_23": 6.794403496312881,
+  "dif_part_23_26": 14.931382134213479,
   "secciones": 31,
   "secciones_mapa": 31,
   "sec_sin_m23": 0,
@@ -144,17 +146,17 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 61.05046343975283,
-  "part_q5": 69.18131972017395,
+  "part_q1": 61.27765143684102,
+  "part_q5": 69.61567732115677,
   "renta_q1_max": 16273.0,
   "renta_q5_min": 20448.0,
   "renta_min": 14597.0,
   "renta_max": 23955.0,
   "renta_min_sec": "Sección 01-002",
   "renta_max_sec": "Sección 01-031",
-  "part_sec_min": 58.91132572431958,
-  "part_sec_max": 75.0,
-  "part_sec_min_nom": "Sección 01-008",
+  "part_sec_min": 59.43396226415094,
+  "part_sec_max": 75.43859649122807,
+  "part_sec_min_nom": "Sección 01-002",
   "part_sec_max_nom": "Sección 01-025",
   "ciudad_renta_uc": 18611.604823437676,
   "espana_renta_uc": 23525.663528343353,
@@ -233,7 +235,7 @@
     "l3_votos": 3270
    },
    "1999": {
-    "part": 74.781726783667,
+    "part": 74.79491929081767,
     "n_esc": 21,
     "l1_pct": 50.04760204688802,
     "l1_esc": 11,
@@ -246,7 +248,7 @@
     "l3_votos": 2668
    },
    "2003": {
-    "part": 77.1200689803837,
+    "part": 77.17330342120023,
     "n_esc": 21,
     "l1_pct": 43.26325308014016,
     "l1_esc": 10,
@@ -259,7 +261,7 @@
     "l3_votos": 2311
    },
    "2007": {
-    "part": 73.74158249158249,
+    "part": 74.01884162054834,
     "n_esc": 21,
     "l1_pct": 44.65448677309665,
     "l1_esc": 10,
@@ -272,7 +274,7 @@
     "l3_votos": 2182
    },
    "2011": {
-    "part": 71.77926475330538,
+    "part": 72.55429246628367,
     "n_esc": 21,
     "l1_pct": 52.45296086805956,
     "l1_esc": 12,
@@ -285,7 +287,7 @@
     "l3_votos": 2389
    },
    "2015": {
-    "part": 69.61990270141993,
+    "part": 70.0800254807501,
     "n_esc": 21,
     "l1_pct": 47.426234297399944,
     "l1_esc": 11,
@@ -298,7 +300,7 @@
     "l3_votos": 2821
    },
    "2019": {
-    "part": 70.6381983947635,
+    "part": 71.02005640864932,
     "n_esc": 21,
     "l1_pct": 53.071376669833995,
     "l1_esc": 12,
@@ -311,7 +313,7 @@
     "l3_votos": 1955
    },
    "2023": {
-    "part": 67.68266902409962,
+    "part": 67.9228543876567,
     "n_esc": 21,
     "l1_pct": 43.59647587373826,
     "l1_esc": 9,

@@ -198,23 +198,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/montcada-i-reixac-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 51,7 % del censo, 13,9 puntos",
-      "cifra": "51,7",
+      "texto": "desde 1979. En 2023 votó el 51,9 % del censo, 13,7 puntos",
+      "cifra": "51,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/montcada-i-reixac-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 51,7 % del censo, 13,9 puntos menos que en",
-      "cifra": "13,9",
+      "texto": "votó el 51,9 % del censo, 13,7 puntos menos que en",
+      "cifra": "13,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/montcada-i-reixac-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 46,3 % del censo; en el de",
-      "cifra": "46,3",
+      "texto": "las municipales de 2023 el 46,5 % del censo; en el de",
+      "cifra": "46,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/montcada-i-reixac-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 53,1 %. Son datos de barrios,",
-      "cifra": "53,1",
+      "texto": "censo; en el de más renta, el 53,3 %. Son datos de barrios,",
+      "cifra": "53,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/montcada-i-reixac-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

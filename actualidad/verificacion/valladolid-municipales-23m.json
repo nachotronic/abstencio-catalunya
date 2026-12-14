@@ -58,8 +58,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
     },
     {
-      "texto": "diferencia en una ciudad de más de 241.000 electores, y los dos",
-      "cifra": "241.000",
+      "texto": "diferencia en una ciudad de más de 240.000 electores, y los dos",
+      "cifra": "240.000",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['m23_censo']"
     },
     {
@@ -213,28 +213,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "elecciones desde 1979; en 2023, 8,3 puntos menos que en",
-      "cifra": "8,3",
+      "texto": "elecciones desde 1979; en 2023, 8,1 puntos menos que en",
+      "cifra": "8,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 57,4 % del censo; en el quinto",
-      "cifra": "57,4",
+      "texto": "las municipales de 2023 el 57,6 % del censo; en el quinto",
+      "cifra": "57,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "en el quinto más rico, el 73,2 %. La sección que menos",
-      "cifra": "73,2",
+      "texto": "en el quinto más rico, el 73,4 %. La sección que menos",
+      "cifra": "73,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "una de Pajarillos Bajos (45,2 %); la que más, una",
-      "cifra": "45,2",
+      "texto": "una de Pajarillos Bajos (45,4 %); la que más, una",
+      "cifra": "45,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {
-      "texto": "más, una de Huerta del Rey (78,6 %).",
-      "cifra": "78,6",
+      "texto": "más, una de Huerta del Rey (78,7 %).",
+      "cifra": "78,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valladolid-municipales-23m.json')['variables'][\"part_sec_max\"])"
     },
     {

@@ -198,23 +198,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/caceres-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 66,7 % del censo, 7,9 puntos",
-      "cifra": "66,7",
+      "texto": "desde 1979. En 2023 votó el 66,9 % del censo, 7,8 puntos",
+      "cifra": "66,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caceres-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 66,7 % del censo, 7,9 puntos menos que en",
-      "cifra": "7,9",
+      "texto": "votó el 66,9 % del censo, 7,8 puntos menos que en",
+      "cifra": "7,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caceres-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 57,7 % del censo; en el de",
-      "cifra": "57,7",
+      "texto": "las municipales de 2023 el 57,8 % del censo; en el de",
+      "cifra": "57,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caceres-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 73,1 %. Son datos de barrios,",
-      "cifra": "73,1",
+      "texto": "censo; en el de más renta, el 73,2 %. Son datos de barrios,",
+      "cifra": "73,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caceres-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

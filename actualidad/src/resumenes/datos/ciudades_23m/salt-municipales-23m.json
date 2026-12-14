@@ -26,6 +26,8 @@
    "InfoSalt, Cristina Alarcón, investida alcaldesa de Salt (diciembre de 2025)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 35133,
   "pob22": 32517,
@@ -33,8 +35,8 @@
   "crec96": 63.26502160881083,
   "crec22": 2616,
   "puesto": 225,
-  "m23_part": 45.802293957668205,
-  "m23_censo": 16914,
+  "m23_part": 47.57138470985569,
+  "m23_censo": 16285,
   "m23_votantes": 7747,
   "m23_esc": 21,
   "m23_may": 11,
@@ -145,8 +147,8 @@
   },
   "part_m_menos": 10,
   "part_n": 10,
-  "dif_part_23": 9.063156877684428,
-  "dif_part_23_26": 23.561257005225166,
+  "dif_part_23": 7.29406612549694,
+  "dif_part_23_26": 21.792166253037678,
   "secciones": 15,
   "secciones_mapa": 15,
   "sec_sin_m23": 0,
@@ -165,16 +167,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 38.84854771784232,
-  "part_q5": 53.588516746411486,
+  "part_q1": 40.519340005409795,
+  "part_q5": 55.2177485620378,
   "renta_q1_max": 15422.0,
   "renta_q5_min": 22526.0,
   "renta_min": 14563.0,
   "renta_max": 26719.0,
   "renta_min_sec": "Sección 01-003",
   "renta_max_sec": "Sección 01-009",
-  "part_sec_min": 37.04697986577181,
-  "part_sec_max": 58.42839036755387,
+  "part_sec_min": 38.764044943820224,
+  "part_sec_max": 60.26143790849673,
   "part_sec_min_nom": "Sección 02-006",
   "part_sec_max_nom": "Sección 01-002",
   "ciudad_renta_uc": 18031.060597076874,
@@ -241,7 +243,7 @@
     "l3_votos": 1155
    },
    "1999": {
-    "part": 53.80754586362063,
+    "part": 53.83549783549783,
     "n_esc": 21,
     "l1_pct": 36.649045204444924,
     "l1_esc": 8,
@@ -254,7 +256,7 @@
     "l3_votos": 756
    },
    "2003": {
-    "part": 58.07847321005216,
+    "part": 58.154302670623146,
     "n_esc": 21,
     "l1_pct": 36.30031752535081,
     "l1_esc": 8,
@@ -267,7 +269,7 @@
     "l3_votos": 1137
    },
    "2007": {
-    "part": 52.58564543441449,
+    "part": 52.823029113509975,
     "n_esc": 21,
     "l1_pct": 37.04072736330801,
     "l1_esc": 9,
@@ -280,7 +282,7 @@
     "l3_votos": 661
    },
    "2011": {
-    "part": 55.96617392462378,
+    "part": 57.348526200873366,
     "n_esc": 21,
     "l1_pct": 32.559817241793915,
     "l1_esc": 9,
@@ -293,7 +295,7 @@
     "l3_votos": 1161
    },
    "2015": {
-    "part": 53.40142735546389,
+    "part": 55.026312238564294,
     "n_esc": 21,
     "l1_pct": 23.035029087758385,
     "l1_esc": 6,
@@ -306,7 +308,7 @@
     "l3_votos": 1131
    },
    "2019": {
-    "part": 54.642901657734015,
+    "part": 56.73979162622145,
     "n_esc": 21,
     "l1_pct": 28.602569986232215,
     "l1_esc": 7,
@@ -319,7 +321,7 @@
     "l3_votos": 1448
    },
    "2023": {
-    "part": 45.802293957668205,
+    "part": 47.57138470985569,
     "n_esc": 21,
     "l1_pct": 25.22923762116846,
     "l1_esc": 6,

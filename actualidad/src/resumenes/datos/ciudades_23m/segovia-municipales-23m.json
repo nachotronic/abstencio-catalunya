@@ -18,6 +18,8 @@
    "El Español, José Mazarías devuelve la alcaldía de Segovia al PP (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 53240,
   "pob22": 50802,
@@ -25,8 +27,8 @@
   "crec96": -1.928638532245286,
   "crec22": 2438,
   "puesto": 148,
-  "m23_part": 65.55824421720916,
-  "m23_censo": 38433,
+  "m23_part": 65.9892095751925,
+  "m23_censo": 38182,
   "m23_votantes": 25196,
   "m23_esc": 25,
   "m23_may": 13,
@@ -127,8 +129,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.226863624377089,
-  "dif_part_23_26": 15.677052975534835,
+  "dif_part_23": 8.795898266393749,
+  "dif_part_23_26": 15.246087617551495,
   "secciones": 43,
   "secciones_mapa": 43,
   "sec_sin_m23": 0,
@@ -146,16 +148,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 2,
   "renta_anyo": 2024,
-  "part_q1": 61.76470588235294,
-  "part_q5": 68.67881548974943,
+  "part_q1": 62.435367114788,
+  "part_q5": 68.94805619078733,
   "renta_q1_max": 20780.0,
   "renta_q5_min": 27890.0,
   "renta_min": 14593.0,
   "renta_max": 34438.0,
   "renta_min_sec": "Sección 05-004",
   "renta_max_sec": "Sección 03-007",
-  "part_sec_min": 54.1838134430727,
-  "part_sec_max": 71.00472016183411,
+  "part_sec_min": 55.013927576601674,
+  "part_sec_max": 71.5839564921822,
   "part_sec_min_nom": "Sección 05-004",
   "part_sec_max_nom": "Sección 04-010",
   "ciudad_renta_uc": 23999.668341995544,
@@ -235,7 +237,7 @@
     "l3_votos": 4687
    },
    "1999": {
-    "part": 61.33327435194196,
+    "part": 61.35362966568577,
     "n_esc": 25,
     "l1_pct": 41.17754616931797,
     "l1_esc": 12,
@@ -248,7 +250,7 @@
     "l3_votos": 3824
    },
    "2003": {
-    "part": 69.75927896917956,
+    "part": 69.7987945801423,
     "n_esc": 25,
     "l1_pct": 39.66612111292962,
     "l1_esc": 12,
@@ -261,7 +263,7 @@
     "l3_votos": 2308
    },
    "2007": {
-    "part": 68.8558485306075,
+    "part": 69.52452440712158,
     "n_esc": 25,
     "l1_pct": 44.48903247746982,
     "l1_esc": 13,
@@ -274,7 +276,7 @@
     "l3_votos": 1237
    },
    "2011": {
-    "part": 70.14294049008168,
+    "part": 70.88564058469476,
     "n_esc": 25,
     "l1_pct": 42.62606371756101,
     "l1_esc": 12,
@@ -287,7 +289,7 @@
     "l3_votos": 1572
    },
    "2015": {
-    "part": 66.00954760196889,
+    "part": 66.4781785571941,
     "n_esc": 25,
     "l1_pct": 40.03201951665777,
     "l1_esc": 12,
@@ -300,7 +302,7 @@
     "l3_votos": 1894
    },
    "2019": {
-    "part": 67.99879202738072,
+    "part": 68.43971631205673,
     "n_esc": 25,
     "l1_pct": 33.28606083224482,
     "l1_esc": 10,
@@ -313,7 +315,7 @@
     "l3_votos": 3544
    },
    "2023": {
-    "part": 65.55824421720916,
+    "part": 65.9892095751925,
     "n_esc": 25,
     "l1_pct": 44.57821622709885,
     "l1_esc": 12,

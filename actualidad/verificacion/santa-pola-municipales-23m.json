@@ -173,23 +173,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-pola-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 58,2 % del censo, 9,4 puntos",
-      "cifra": "58,2",
+      "texto": "desde 1979. En 2023 votó el 60,3 % del censo, 7,2 puntos",
+      "cifra": "60,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-pola-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 58,2 % del censo, 9,4 puntos menos que en",
-      "cifra": "9,4",
+      "texto": "votó el 60,3 % del censo, 7,2 puntos menos que en",
+      "cifra": "7,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-pola-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 60,8 % del censo; en el de",
-      "cifra": "60,8",
+      "texto": "las municipales de 2023 el 61,6 % del censo; en el de",
+      "cifra": "61,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-pola-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 52,7 %. Son datos de barrios,",
-      "cifra": "52,7",
+      "texto": "censo; en el de más renta, el 56,2 %. Son datos de barrios,",
+      "cifra": "56,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-pola-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

@@ -283,28 +283,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/donostia-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 59,7 % del censo, 10,4 puntos",
-      "cifra": "59,7",
+      "texto": "desde 1979. En 2023 votó el 59,9 % del censo, 10,1 puntos",
+      "cifra": "59,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/donostia-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 59,7 % del censo, 10,4 puntos menos que en",
-      "cifra": "10,4",
+      "texto": "votó el 59,9 % del censo, 10,1 puntos menos que en",
+      "cifra": "10,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/donostia-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 52,1 % del censo; en el de",
-      "cifra": "52,1",
+      "texto": "las municipales de 2023 el 52,2 % del censo; en el de",
+      "cifra": "52,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/donostia-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 64,1 %. La sección que menos",
-      "cifra": "64,1",
+      "texto": "censo; en el de más renta, el 64,5 %. La sección que menos",
+      "cifra": "64,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/donostia-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "Bidebieta, se quedó en el 46,9 %. Son datos de barrios,",
-      "cifra": "46,9",
+      "texto": "Bidebieta, se quedó en el 47,2 %. Son datos de barrios,",
+      "cifra": "47,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/donostia-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

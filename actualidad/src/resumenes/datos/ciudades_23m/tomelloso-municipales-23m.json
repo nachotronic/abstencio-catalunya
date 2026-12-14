@@ -18,6 +18,8 @@
    "Vivir Ediciones, acuerdo del PP y Vox en Tomelloso (junio de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 37402,
   "pob22": 36024,
@@ -25,8 +27,8 @@
   "crec96": 26.417900358277556,
   "crec22": 1378,
   "puesto": 210,
-  "m23_part": 63.45055948846769,
-  "m23_censo": 26274,
+  "m23_part": 63.959332438135434,
+  "m23_censo": 26065,
   "m23_votantes": 16671,
   "m23_esc": 21,
   "m23_may": 11,
@@ -121,8 +123,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 6.467793643908578,
-  "dif_part_23_26": 15.025152404329631,
+  "dif_part_23": 5.959020694240834,
+  "dif_part_23_26": 14.516379454661887,
   "secciones": 24,
   "secciones_mapa": 24,
   "sec_sin_m23": 0,
@@ -140,16 +142,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 54.61401071641199,
-  "part_q5": 68.8427299703264,
+  "part_q1": 55.31658291457286,
+  "part_q5": 69.31284677763551,
   "renta_q1_max": 16190.0,
   "renta_q5_min": 19664.0,
   "renta_min": 12602.0,
   "renta_max": 20859.0,
   "renta_min_sec": "Sección 04-004",
   "renta_max_sec": "Sección 02-001",
-  "part_sec_min": 45.887445887445885,
-  "part_sec_max": 70.87053571428571,
+  "part_sec_min": 46.902654867256636,
+  "part_sec_max": 71.58962795941376,
   "part_sec_min_nom": "Sección 04-004",
   "part_sec_max_nom": "Sección 02-001",
   "ciudad_renta_uc": 17702.4000054404,
@@ -239,7 +241,7 @@
     "l2_votos": 6485
    },
    "2003": {
-    "part": 65.22164276401564,
+    "part": 65.2322738386308,
     "n_esc": 21,
     "l1_pct": 52.89891605747416,
     "l1_esc": 12,
@@ -252,7 +254,7 @@
     "l3_votos": 480
    },
    "2007": {
-    "part": 57.96402451077288,
+    "part": 58.32140015910899,
     "n_esc": 21,
     "l1_pct": 57.995735607675904,
     "l1_esc": 13,
@@ -265,7 +267,7 @@
     "l3_votos": 1268
    },
    "2011": {
-    "part": 65.61633281972264,
+    "part": 66.20030313629474,
     "n_esc": 21,
     "l1_pct": 55.83313553287444,
     "l1_esc": 13,
@@ -278,7 +280,7 @@
     "l3_votos": 893
    },
    "2015": {
-    "part": 60.32860286863474,
+    "part": 60.85042865890998,
     "n_esc": 21,
     "l1_pct": 33.97708252864684,
     "l1_esc": 8,
@@ -291,7 +293,7 @@
     "l3_votos": 2879
    },
    "2019": {
-    "part": 60.858788086794036,
+    "part": 61.29118979952377,
     "n_esc": 21,
     "l1_pct": 53.72823618470856,
     "l1_esc": 12,
@@ -304,7 +306,7 @@
     "l3_votos": 1415
    },
    "2023": {
-    "part": 63.45055948846769,
+    "part": 63.959332438135434,
     "n_esc": 21,
     "l1_pct": 44.68884445252378,
     "l1_esc": 10,

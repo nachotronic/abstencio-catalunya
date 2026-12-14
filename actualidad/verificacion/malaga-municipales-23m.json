@@ -198,23 +198,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 55,0 % del censo, 12,5 puntos",
-      "cifra": "55,0",
+      "texto": "desde 1979. En 2023 votó el 55,2 % del censo, 12,2 puntos",
+      "cifra": "55,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 55,0 % del censo, 12,5 puntos menos que en",
-      "cifra": "12,5",
+      "texto": "votó el 55,2 % del censo, 12,2 puntos menos que en",
+      "cifra": "12,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 41,4 % del censo; en el de",
-      "cifra": "41,4",
+      "texto": "las municipales de 2023 el 41,5 % del censo; en el de",
+      "cifra": "41,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 65,1 %. Son datos de barrios,",
-      "cifra": "65,1",
+      "texto": "censo; en el de más renta, el 65,5 %. Son datos de barrios,",
+      "cifra": "65,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/malaga-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

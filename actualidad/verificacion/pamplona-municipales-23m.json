@@ -223,28 +223,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pamplona-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 66,3 % del censo, 3,9 puntos",
-      "cifra": "66,3",
+      "texto": "desde 1979. En 2023 votó el 66,6 % del censo, 3,6 puntos",
+      "cifra": "66,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pamplona-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 66,3 % del censo, 3,9 puntos menos que en",
-      "cifra": "3,9",
+      "texto": "votó el 66,6 % del censo, 3,6 puntos menos que en",
+      "cifra": "3,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pamplona-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 56,9 % del censo; en el de",
-      "cifra": "56,9",
+      "texto": "las municipales de 2023 el 57,3 % del censo; en el de",
+      "cifra": "57,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pamplona-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 74,6 %. La sección que menos",
-      "cifra": "74,6",
+      "texto": "censo; en el de más renta, el 74,9 %. La sección que menos",
+      "cifra": "74,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pamplona-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "Etxabakoitz, se quedó en el 44,2 %. Son datos de barrios,",
-      "cifra": "44,2",
+      "texto": "Etxabakoitz, se quedó en el 44,5 %. Son datos de barrios,",
+      "cifra": "44,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pamplona-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

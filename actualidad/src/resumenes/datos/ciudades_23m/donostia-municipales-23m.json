@@ -17,8 +17,8 @@
    "Orain, Jon Insausti, investido alcalde de Donostia (29-10-2025)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 25,8 %, no el 28,9 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 25,8 %, no el 28,9 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 190134,
   "pob22": 187849,
@@ -26,8 +26,8 @@
   "crec96": 7.476202319849867,
   "crec22": 2285,
   "puesto": 35,
-  "m23_part": 59.65131601175795,
-  "m23_censo": 147985,
+  "m23_part": 59.92708955629175,
+  "m23_censo": 147304,
   "m23_votantes": 88275,
   "m23_esc": 27,
   "m23_may": 14,
@@ -149,8 +149,8 @@
   },
   "part_m_menos": 10,
   "part_n": 12,
-  "dif_part_23": 10.383389401331918,
-  "dif_part_23_26": 19.92713672591571,
+  "dif_part_23": 10.10761585679812,
+  "dif_part_23_26": 19.65136318138191,
   "secciones": 144,
   "secciones_mapa": 144,
   "sec_sin_m23": 0,
@@ -281,16 +281,16 @@
   },
   "sec_sin_g26": 3,
   "renta_anyo": 2024,
-  "part_q1": 52.05389657683904,
-  "part_q5": 64.1265710295798,
+  "part_q1": 52.22506393861892,
+  "part_q5": 64.47649743115167,
   "renta_q1_max": 26081.0,
   "renta_q5_min": 39539.0,
   "renta_min": 17502.0,
   "renta_max": 63712.0,
   "renta_min_sec": "Altza · secc. 07-021",
   "renta_max_sec": "Sección 06-001",
-  "part_sec_min": 46.918123275069,
-  "part_sec_max": 69.90363232023721,
+  "part_sec_min": 47.22222222222222,
+  "part_sec_max": 70.26825633383011,
   "part_sec_min_nom": "Mirakruz - Bidebieta · secc. 07-014",
   "part_sec_max_nom": "Antigua · secc. 06-026",
   "ciudad_renta_uc": 33908.77098016653,
@@ -370,7 +370,7 @@
     "l3_votos": 16270
    },
    "1999": {
-    "part": 63.424279621872664,
+    "part": 63.54288829581545,
     "n_esc": 27,
     "l1_pct": 29.293780211404616,
     "l1_esc": 8,
@@ -383,7 +383,7 @@
     "l3_votos": 21156
    },
    "2003": {
-    "part": 66.23850764463859,
+    "part": 66.44523139243086,
     "n_esc": 27,
     "l1_pct": 35.59566247571883,
     "l1_esc": 10,
@@ -396,7 +396,7 @@
     "l3_votos": 22262
    },
    "2007": {
-    "part": 54.62384051657869,
+    "part": 54.86706303245567,
     "n_esc": 27,
     "l1_pct": 37.42675879904635,
     "l1_esc": 11,
@@ -409,7 +409,7 @@
     "l3_votos": 12768
    },
    "2011": {
-    "part": 59.237334987392295,
+    "part": 59.55413365145425,
     "n_esc": 27,
     "l1_pct": 24.28642100297972,
     "l1_esc": 8,
@@ -422,7 +422,7 @@
     "l3_votos": 16502
    },
    "2015": {
-    "part": 66.32810819531082,
+    "part": 66.65383238427192,
     "n_esc": 27,
     "l1_pct": 29.651382519075394,
     "l1_esc": 9,
@@ -435,7 +435,7 @@
     "l3_votos": 20467
    },
    "2019": {
-    "part": 64.99391216020773,
+    "part": 65.29787449734735,
     "n_esc": 27,
     "l1_pct": 35.464057050648066,
     "l1_esc": 10,
@@ -448,7 +448,7 @@
     "l3_votos": 16851
    },
    "2023": {
-    "part": 59.65131601175795,
+    "part": 59.92708955629175,
     "n_esc": 27,
     "l1_pct": 27.949537618449593,
     "l1_esc": 9,

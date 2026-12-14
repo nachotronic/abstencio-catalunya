@@ -173,23 +173,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pozuelo-de-alarcon-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 75,7 % del censo, 6,2 puntos",
-      "cifra": "75,7",
+      "texto": "desde 1979. En 2023 votó el 76,3 % del censo, 5,6 puntos",
+      "cifra": "76,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pozuelo-de-alarcon-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 75,7 % del censo, 6,2 puntos menos que en",
-      "cifra": "6,2",
+      "texto": "votó el 76,3 % del censo, 5,6 puntos menos que en",
+      "cifra": "5,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pozuelo-de-alarcon-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 66,6 % del censo; en el de",
-      "cifra": "66,6",
+      "texto": "las municipales de 2023 el 67,3 % del censo; en el de",
+      "cifra": "67,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pozuelo-de-alarcon-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 77,7 %. Son datos de barrios,",
-      "cifra": "77,7",
+      "texto": "censo; en el de más renta, el 78,4 %. Son datos de barrios,",
+      "cifra": "78,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pozuelo-de-alarcon-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

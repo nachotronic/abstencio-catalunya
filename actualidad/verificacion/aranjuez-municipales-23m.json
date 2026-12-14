@@ -208,23 +208,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 64,7 % del censo, 6,6 puntos",
-      "cifra": "64,7",
+      "texto": "desde 1979. En 2023 votó el 65,4 % del censo, 5,8 puntos",
+      "cifra": "65,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 64,7 % del censo, 6,6 puntos menos que en",
-      "cifra": "6,6",
+      "texto": "votó el 65,4 % del censo, 5,8 puntos menos que en",
+      "cifra": "5,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 57,9 % del censo; en el de",
-      "cifra": "57,9",
+      "texto": "las municipales de 2023 el 59,0 % del censo; en el de",
+      "cifra": "59,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 71,4 %. Son datos de barrios,",
-      "cifra": "71,4",
+      "texto": "censo; en el de más renta, el 72,0 %. Son datos de barrios,",
+      "cifra": "72,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranjuez-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

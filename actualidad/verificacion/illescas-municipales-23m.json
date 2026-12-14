@@ -193,23 +193,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/illescas-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 62,3 % del censo, 9,8 puntos",
-      "cifra": "62,3",
+      "texto": "desde 1979. En 2023 votó el 62,7 % del censo, 9,4 puntos",
+      "cifra": "62,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/illescas-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 62,3 % del censo, 9,8 puntos menos que en",
-      "cifra": "9,8",
+      "texto": "votó el 62,7 % del censo, 9,4 puntos menos que en",
+      "cifra": "9,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/illescas-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 61,3 % del censo; en el de",
-      "cifra": "61,3",
+      "texto": "las municipales de 2023 el 61,9 % del censo; en el de",
+      "cifra": "61,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/illescas-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 63,1 %. Son datos de barrios,",
-      "cifra": "63,1",
+      "texto": "censo; en el de más renta, el 63,6 %. Son datos de barrios,",
+      "cifra": "63,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/illescas-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

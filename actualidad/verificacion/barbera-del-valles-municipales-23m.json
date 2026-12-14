@@ -188,23 +188,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/barbera-del-valles-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 51,8 % del censo, 17,2 puntos",
-      "cifra": "51,8",
+      "texto": "desde 1979. En 2023 votó el 52,1 % del censo, 16,9 puntos",
+      "cifra": "52,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barbera-del-valles-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 51,8 % del censo, 17,2 puntos menos que en",
-      "cifra": "17,2",
+      "texto": "votó el 52,1 % del censo, 16,9 puntos menos que en",
+      "cifra": "16,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barbera-del-valles-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 47,5 % del censo; en el de",
-      "cifra": "47,5",
+      "texto": "las municipales de 2023 el 47,8 % del censo; en el de",
+      "cifra": "47,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barbera-del-valles-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 53,5 %. Son datos de barrios,",
-      "cifra": "53,5",
+      "texto": "censo; en el de más renta, el 53,7 %. Son datos de barrios,",
+      "cifra": "53,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/barbera-del-valles-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

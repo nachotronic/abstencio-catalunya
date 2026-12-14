@@ -22,6 +22,8 @@
    "Diario de la Ribera, Antonio Linaje ya es alcalde de Aranda (junio de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 34360,
   "pob22": 33172,
@@ -29,8 +31,8 @@
   "crec96": 17.582643214016834,
   "crec22": 1188,
   "puesto": 232,
-  "m23_part": 60.95821004418143,
-  "m23_censo": 24671,
+  "m23_part": 61.37365328109696,
+  "m23_censo": 24504,
   "m23_votantes": 15039,
   "m23_esc": 21,
   "m23_may": 11,
@@ -133,8 +135,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.331704541889536,
-  "dif_part_23_26": 18.08183539745447,
+  "dif_part_23": 8.916261304974,
+  "dif_part_23_26": 17.666392160538933,
   "secciones": 22,
   "secciones_mapa": 22,
   "sec_sin_m23": 0,
@@ -153,16 +155,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 55.88160244960449,
-  "part_q5": 64.17456626721517,
+  "part_q1": 56.44329896907217,
+  "part_q5": 64.46280991735537,
   "renta_q1_max": 19974.0,
   "renta_q5_min": 25126.0,
   "renta_min": 17183.0,
   "renta_max": 26775.0,
   "renta_min_sec": "Sección 03-001",
   "renta_max_sec": "Sección 03-005",
-  "part_sec_min": 52.103559870550164,
-  "part_sec_max": 67.23646723646723,
+  "part_sec_min": 53.135313531353134,
+  "part_sec_max": 67.33238231098431,
   "part_sec_min_nom": "Sección 03-001",
   "part_sec_max_nom": "Sección 01-001",
   "ciudad_renta_uc": 22424.722587556163,
@@ -242,7 +244,7 @@
     "l3_votos": 2618
    },
    "1999": {
-    "part": 60.23864983041151,
+    "part": 60.25834934390713,
     "n_esc": 21,
     "l1_pct": 37.30011667009814,
     "l1_esc": 9,
@@ -255,7 +257,7 @@
     "l3_votos": 1681
    },
    "2003": {
-    "part": 66.27569528415961,
+    "part": 66.3077667553835,
     "n_esc": 21,
     "l1_pct": 37.49692950135102,
     "l1_esc": 9,
@@ -268,7 +270,7 @@
     "l3_votos": 1384
    },
    "2007": {
-    "part": 61.785227363862376,
+    "part": 62.03398019164184,
     "n_esc": 21,
     "l1_pct": 38.6627140974967,
     "l1_esc": 9,
@@ -281,7 +283,7 @@
     "l3_votos": 1745
    },
    "2011": {
-    "part": 62.74454665970353,
+    "part": 63.15810756166599,
     "n_esc": 21,
     "l1_pct": 36.66338905276958,
     "l1_esc": 8,
@@ -294,7 +296,7 @@
     "l3_votos": 1785
    },
    "2015": {
-    "part": 61.277970563599375,
+    "part": 61.644330310568975,
     "n_esc": 21,
     "l1_pct": 30.41554959785523,
     "l1_esc": 7,
@@ -307,7 +309,7 @@
     "l3_votos": 1818
    },
    "2019": {
-    "part": 63.56673083092717,
+    "part": 63.96949029420073,
     "n_esc": 21,
     "l1_pct": 31.33910386965377,
     "l1_esc": 7,
@@ -320,7 +322,7 @@
     "l3_votos": 2317
    },
    "2023": {
-    "part": 60.95821004418143,
+    "part": 61.37365328109696,
     "n_esc": 21,
     "l1_pct": 27.798028891589038,
     "l1_esc": 6,

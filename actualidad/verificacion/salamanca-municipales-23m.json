@@ -168,23 +168,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/salamanca-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 60,3 % del censo, 11,5 puntos",
-      "cifra": "60,3",
+      "texto": "desde 1979. En 2023 votó el 60,4 % del censo, 11,4 puntos",
+      "cifra": "60,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salamanca-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 60,3 % del censo, 11,5 puntos menos que en",
-      "cifra": "11,5",
+      "texto": "votó el 60,4 % del censo, 11,4 puntos menos que en",
+      "cifra": "11,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salamanca-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 54,8 % del censo; en el de",
-      "cifra": "54,8",
+      "texto": "las municipales de 2023 el 54,9 % del censo; en el de",
+      "cifra": "54,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salamanca-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 66,5 %. La sección que menos",
-      "cifra": "66,5",
+      "texto": "censo; en el de más renta, el 66,7 %. La sección que menos",
+      "cifra": "66,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salamanca-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

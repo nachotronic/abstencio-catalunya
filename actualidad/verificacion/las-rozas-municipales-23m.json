@@ -163,23 +163,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 74,1 % del censo, 6,2 puntos",
-      "cifra": "74,1",
+      "texto": "desde 1979. En 2023 votó el 74,9 % del censo, 5,4 puntos",
+      "cifra": "74,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 74,1 % del censo, 6,2 puntos menos que en",
-      "cifra": "6,2",
+      "texto": "votó el 74,9 % del censo, 5,4 puntos menos que en",
+      "cifra": "5,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 66,4 % del censo; en el de",
-      "cifra": "66,4",
+      "texto": "las municipales de 2023 el 67,4 % del censo; en el de",
+      "cifra": "67,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 76,5 %. Son datos de barrios,",
-      "cifra": "76,5",
+      "texto": "censo; en el de más renta, el 77,4 %. Son datos de barrios,",
+      "cifra": "77,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-rozas-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

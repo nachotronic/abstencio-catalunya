@@ -198,23 +198,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/san-roque-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 57,8 % del censo, 5,5 puntos",
-      "cifra": "57,8",
+      "texto": "desde 1979. En 2023 votó el 58,6 % del censo, 4,8 puntos",
+      "cifra": "58,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-roque-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 57,8 % del censo, 5,5 puntos menos que en",
-      "cifra": "5,5",
+      "texto": "votó el 58,6 % del censo, 4,8 puntos menos que en",
+      "cifra": "4,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-roque-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 57,6 % del censo; en el de",
-      "cifra": "57,6",
+      "texto": "las municipales de 2023 el 57,9 % del censo; en el de",
+      "cifra": "57,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-roque-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 52,8 %. Son datos de barrios,",
-      "cifra": "52,8",
+      "texto": "censo; en el de más renta, el 54,6 %. Son datos de barrios,",
+      "cifra": "54,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-roque-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

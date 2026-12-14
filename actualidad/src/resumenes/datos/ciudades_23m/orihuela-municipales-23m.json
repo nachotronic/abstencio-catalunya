@@ -22,6 +22,8 @@
    "Alicante Plaza, Vegara, investido alcalde con el pacto con Vox (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 86134,
   "pob22": 80784,
@@ -29,8 +31,8 @@
   "crec96": 69.80916331519596,
   "crec22": 5350,
   "puesto": 90,
-  "m23_part": 61.11432504139321,
-  "m23_censo": 50129,
+  "m23_part": 65.28298670303444,
+  "m23_censo": 46928,
   "m23_votantes": 30636,
   "m23_esc": 25,
   "m23_may": 13,
@@ -137,8 +139,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 11.602783524298395,
-  "dif_part_23_26": 18.86522324244104,
+  "dif_part_23": 7.434121862657165,
+  "dif_part_23_26": 14.69656158079981,
   "secciones": 42,
   "secciones_mapa": 42,
   "sec_sin_m23": 0,
@@ -159,16 +161,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 46.368640085917576,
-  "part_q5": 70.59746782463117,
+  "part_q1": 56.098749390937144,
+  "part_q5": 70.96129575094658,
   "renta_q1_max": 16636.0,
   "renta_q5_min": 21087.0,
   "renta_min": 11082.0,
   "renta_max": 24919.0,
   "renta_min_sec": "Sección 03-003",
   "renta_max_sec": "Sección 01-001",
-  "part_sec_min": 33.333333333333336,
-  "part_sec_max": 75.0,
+  "part_sec_min": 48.36825833047063,
+  "part_sec_max": 75.53571428571429,
   "part_sec_min_nom": "Sección 05-003",
   "part_sec_max_nom": "Sección 06-001",
   "ciudad_renta_uc": 17969.965602024255,
@@ -248,7 +250,7 @@
     "l3_votos": 1470
    },
    "1999": {
-    "part": 72.73975738155184,
+    "part": 73.28772388346529,
     "n_esc": 25,
     "l1_pct": 50.65817409766454,
     "l1_esc": 15,
@@ -261,7 +263,7 @@
     "l3_votos": 5124
    },
    "2003": {
-    "part": 71.85105363984674,
+    "part": 73.03152001947183,
     "n_esc": 25,
     "l1_pct": 51.24471582902771,
     "l1_esc": 14,
@@ -274,7 +276,7 @@
     "l3_votos": 4544
    },
    "2007": {
-    "part": 67.15887455045484,
+    "part": 71.81053203040173,
     "n_esc": 25,
     "l1_pct": 44.74635383639822,
     "l1_esc": 14,
@@ -287,7 +289,7 @@
     "l3_votos": 2851
    },
    "2011": {
-    "part": 64.86928426485943,
+    "part": 71.52445911895039,
     "n_esc": 25,
     "l1_pct": 45.362376724323326,
     "l1_esc": 12,
@@ -300,7 +302,7 @@
     "l3_votos": 4713
    },
    "2015": {
-    "part": 56.383744271484304,
+    "part": 62.620144278293054,
     "n_esc": 25,
     "l1_pct": 36.389723968297346,
     "l1_esc": 11,
@@ -313,7 +315,7 @@
     "l3_votos": 2866
    },
    "2019": {
-    "part": 55.092818045464284,
+    "part": 60.0220708389041,
     "n_esc": 25,
     "l1_pct": 33.83091666963554,
     "l1_esc": 9,
@@ -326,7 +328,7 @@
     "l3_votos": 5371
    },
    "2023": {
-    "part": 61.11432504139321,
+    "part": 65.28298670303444,
     "n_esc": 25,
     "l1_pct": 38.631565056743206,
     "l1_esc": 10,

@@ -18,6 +18,8 @@
    "El Debate, Javier Antón, nuevo alcalde de Soria (28-4-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 41317,
   "pob22": 39450,
@@ -25,8 +27,8 @@
   "crec96": 22.978242104949853,
   "crec22": 1867,
   "puesto": 181,
-  "m23_part": 58.920664513766354,
-  "m23_censo": 30037,
+  "m23_part": 59.63138919774925,
+  "m23_censo": 29679,
   "m23_votantes": 17698,
   "m23_esc": 21,
   "m23_may": 11,
@@ -131,8 +133,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 12.320340840392504,
-  "dif_part_23_26": 20.36274065864744,
+  "dif_part_23": 11.609616156409608,
+  "dif_part_23_26": 19.652015974664543,
   "secciones": 25,
   "secciones_mapa": 25,
   "sec_sin_m23": 0,
@@ -151,16 +153,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 51.910766246362755,
-  "part_q5": 62.65523358959196,
+  "part_q1": 52.91674906070793,
+  "part_q5": 63.06547619047619,
   "renta_q1_max": 21635.0,
   "renta_q5_min": 27882.0,
   "renta_min": 19532.0,
   "renta_max": 30334.0,
   "renta_min_sec": "Sección 02-011",
   "renta_max_sec": "Sección 02-012",
-  "part_sec_min": 50.544464609800364,
-  "part_sec_max": 66.7060212514758,
+  "part_sec_min": 51.765799256505574,
+  "part_sec_max": 67.34207389749702,
   "part_sec_min_nom": "Sección 02-011",
   "part_sec_max_nom": "Sección 02-014",
   "ciudad_renta_uc": 24421.802717900657,
@@ -237,7 +239,7 @@
     "l3_votos": 1715
    },
    "1999": {
-    "part": 53.4559244419004,
+    "part": 53.484626123062604,
     "n_esc": 21,
     "l1_pct": 41.868559339384426,
     "l1_esc": 10,
@@ -250,7 +252,7 @@
     "l3_votos": 2671
    },
    "2003": {
-    "part": 65.79282981436872,
+    "part": 65.93765532912022,
     "n_esc": 21,
     "l1_pct": 41.28800261523374,
     "l1_esc": 10,
@@ -263,7 +265,7 @@
     "l3_votos": 1684
    },
    "2007": {
-    "part": 62.992929018221375,
+    "part": 63.484993833082086,
     "n_esc": 21,
     "l1_pct": 42.59373423751611,
     "l1_esc": 9,
@@ -276,7 +278,7 @@
     "l3_votos": 1970
    },
    "2011": {
-    "part": 62.09345168313515,
+    "part": 63.39511661309076,
     "n_esc": 21,
     "l1_pct": 46.08026388125344,
     "l1_esc": 12,
@@ -289,7 +291,7 @@
     "l3_votos": 895
    },
    "2015": {
-    "part": 61.94891763463569,
+    "part": 63.03471895775972,
     "n_esc": 21,
     "l1_pct": 46.9891947657056,
     "l1_esc": 11,
@@ -302,7 +304,7 @@
     "l3_votos": 1501
    },
    "2019": {
-    "part": 62.21749099246642,
+    "part": 63.037201738957286,
     "n_esc": 21,
     "l1_pct": 49.51600893521966,
     "l1_esc": 12,
@@ -315,7 +317,7 @@
     "l3_votos": 1592
    },
    "2023": {
-    "part": 58.920664513766354,
+    "part": 59.63138919774925,
     "n_esc": 21,
     "l1_pct": 48.54140346847364,
     "l1_esc": 12,

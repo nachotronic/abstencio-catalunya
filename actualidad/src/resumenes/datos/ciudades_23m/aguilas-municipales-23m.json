@@ -14,6 +14,8 @@
    "Wikipedia, Águilas (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 38158,
   "pob22": 36403,
@@ -21,8 +23,8 @@
   "crec96": 48.46315461831765,
   "crec22": 1755,
   "puesto": 205,
-  "m23_part": 62.85767372723895,
-  "m23_censo": 26910,
+  "m23_part": 63.671610328991946,
+  "m23_censo": 26566,
   "m23_votantes": 16915,
   "m23_esc": 21,
   "m23_may": 11,
@@ -117,8 +119,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 5.7496322088341145,
-  "dif_part_23_26": 14.340857555707217,
+  "dif_part_23": 4.935695607081115,
+  "dif_part_23_26": 13.526920953954217,
   "secciones": 30,
   "secciones_mapa": 30,
   "sec_sin_m23": 0,
@@ -137,16 +139,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 57.12060525144637,
-  "part_q5": 69.01826127672858,
+  "part_q1": 57.37594993294591,
+  "part_q5": 70.16820057124723,
   "renta_q1_max": 16030.0,
   "renta_q5_min": 22316.0,
   "renta_min": 11399.0,
   "renta_max": 27309.0,
   "renta_min_sec": "Sección 01-017",
   "renta_max_sec": "Sección 01-009",
-  "part_sec_min": 47.53747323340471,
-  "part_sec_max": 75.66371681415929,
+  "part_sec_min": 47.6906552094522,
+  "part_sec_max": 76.25418060200668,
   "part_sec_min_nom": "Sección 01-017",
   "part_sec_max_nom": "Sección 01-016",
   "ciudad_renta_uc": 18503.31540720961,
@@ -226,7 +228,7 @@
     "l3_votos": 3780
    },
    "1999": {
-    "part": 69.61531313882178,
+    "part": 69.91088508374936,
     "n_esc": 21,
     "l1_pct": 28.547433485622143,
     "l1_esc": 7,
@@ -239,7 +241,7 @@
     "l3_votos": 3003
    },
    "2003": {
-    "part": 69.9451133144476,
+    "part": 70.55409206590168,
     "n_esc": 21,
     "l1_pct": 36.559071191630515,
     "l1_esc": 9,
@@ -252,7 +254,7 @@
     "l3_votos": 2355
    },
    "2007": {
-    "part": 65.97766294382397,
+    "part": 66.95990526137709,
     "n_esc": 21,
     "l1_pct": 44.02961261088774,
     "l1_esc": 10,
@@ -265,7 +267,7 @@
     "l3_votos": 2539
    },
    "2011": {
-    "part": 67.22935779816514,
+    "part": 68.73150193838843,
     "n_esc": 21,
     "l1_pct": 49.687767846210356,
     "l1_esc": 12,
@@ -278,7 +280,7 @@
     "l3_votos": 1171
    },
    "2015": {
-    "part": 61.670859789944494,
+    "part": 62.68723361071646,
     "n_esc": 21,
     "l1_pct": 41.971330878485006,
     "l1_esc": 10,
@@ -291,7 +293,7 @@
     "l3_votos": 1102
    },
    "2019": {
-    "part": 59.05545257954896,
+    "part": 60.01020247998744,
     "n_esc": 21,
     "l1_pct": 54.508358562590495,
     "l1_esc": 13,
@@ -304,7 +306,7 @@
     "l3_votos": 903
    },
    "2023": {
-    "part": 62.85767372723895,
+    "part": 63.671610328991946,
     "n_esc": 21,
     "l1_pct": 48.44058665070338,
     "l1_esc": 11,

@@ -14,6 +14,8 @@
    "Wikipedia, Alhaurín de la Torre (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 45570,
   "pob22": 42531,
@@ -21,8 +23,8 @@
   "crec96": 169.42178077332386,
   "crec22": 3039,
   "puesto": 166,
-  "m23_part": 55.819477434679335,
-  "m23_censo": 32417,
+  "m23_part": 56.70280772123339,
+  "m23_censo": 31912,
   "m23_votantes": 18095,
   "m23_esc": 21,
   "m23_may": 11,
@@ -125,8 +127,8 @@
   },
   "part_m_menos": 10,
   "part_n": 12,
-  "dif_part_23": 15.222453950327015,
-  "dif_part_23_26": 25.70442842947228,
+  "dif_part_23": 14.339123663772959,
+  "dif_part_23_26": 24.821098142918224,
   "secciones": 22,
   "secciones_mapa": 21,
   "sec_sin_m23": 0,
@@ -143,18 +145,18 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 55.5242203052422,
-  "part_q5": 59.190154823342596,
+  "part_q1": 55.98862495817999,
+  "part_q5": 60.25459688826025,
   "renta_q1_max": 18344.0,
   "renta_q5_min": 30854.0,
   "renta_min": 17504.0,
   "renta_max": 31760.0,
   "renta_min_sec": "Sección 01-021",
   "renta_max_sec": "Sección 01-017",
-  "part_sec_min": 46.839546191247976,
-  "part_sec_max": 61.1328125,
+  "part_sec_min": 49.09399773499434,
+  "part_sec_max": 61.76470588235294,
   "part_sec_min_nom": "Sección 01-019",
-  "part_sec_max_nom": "Sección 01-012",
+  "part_sec_max_nom": "Sección 01-013",
   "ciudad_renta_uc": 23529.151171327503,
   "espana_renta_uc": 23525.663528343353,
   "ciudad_edad_media": 40.423902645220146,
@@ -232,7 +234,7 @@
     "l3_votos": 1051
    },
    "1999": {
-    "part": 59.252736193231854,
+    "part": 59.4959893892503,
     "n_esc": 17,
     "l1_pct": 42.36416246918873,
     "l1_esc": 9,
@@ -245,7 +247,7 @@
     "l3_votos": 1513
    },
    "2003": {
-    "part": 57.66598756725696,
+    "part": 58.66503693468672,
     "n_esc": 21,
     "l1_pct": 58.518997873717296,
     "l1_esc": 14,
@@ -258,7 +260,7 @@
     "l3_votos": 1215
    },
    "2007": {
-    "part": 53.26885716699046,
+    "part": 54.89641364902507,
     "n_esc": 21,
     "l1_pct": 61.458250417893815,
     "l1_esc": 13,
@@ -271,7 +273,7 @@
     "l3_votos": 1704
    },
    "2011": {
-    "part": 56.49516612956995,
+    "part": 58.304981077258304,
     "n_esc": 21,
     "l1_pct": 57.20924057355284,
     "l1_esc": 13,
@@ -284,7 +286,7 @@
     "l3_votos": 1316
    },
    "2015": {
-    "part": 53.60778025655326,
+    "part": 55.07448789571695,
     "n_esc": 21,
     "l1_pct": 46.29811790937111,
     "l1_esc": 11,
@@ -297,7 +299,7 @@
     "l3_votos": 1837
    },
    "2019": {
-    "part": 57.05277907519851,
+    "part": 58.36120401337793,
     "n_esc": 21,
     "l1_pct": 51.74726438404518,
     "l1_esc": 12,
@@ -310,7 +312,7 @@
     "l3_votos": 1718
    },
    "2023": {
-    "part": 55.819477434679335,
+    "part": 56.70280772123339,
     "n_esc": 21,
     "l1_pct": 56.430563301728945,
     "l1_esc": 13,

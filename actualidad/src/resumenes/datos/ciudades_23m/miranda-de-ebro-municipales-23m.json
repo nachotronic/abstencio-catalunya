@@ -18,6 +18,8 @@
    "La de Miranda TV, investidura de Aitana Hernando (17 de junio de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 36953,
   "pob22": 35239,
@@ -25,8 +27,8 @@
   "crec96": 4.087093684862819,
   "crec22": 1714,
   "puesto": 216,
-  "m23_part": 51.29197537690295,
-  "m23_censo": 27129,
+  "m23_part": 51.788306226506386,
+  "m23_censo": 26869,
   "m23_votantes": 13915,
   "m23_esc": 21,
   "m23_may": 11,
@@ -74,9 +76,9 @@
    "2023": "PSOE"
   },
   "mun_cuenta": {
+   "PP": 3,
    "UCD": 1,
-   "PSOE": 8,
-   "PP": 3
+   "PSOE": 8
   },
   "g26_part": 76.85361394081869,
   "g26_g1": "PSOE",
@@ -122,13 +124,13 @@
   "gen_n_psoe": 14,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 14,
-   "PP": 3
+   "PP": 3,
+   "PSOE": 14
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 15.91929222873086,
-  "dif_part_23_26": 25.561638563915743,
+  "dif_part_23": 15.422961379127422,
+  "dif_part_23_26": 25.065307714312304,
   "secciones": 29,
   "secciones_mapa": 29,
   "sec_sin_m23": 0,
@@ -147,16 +149,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 2,
   "renta_anyo": 2024,
-  "part_q1": 44.004629629629626,
-  "part_q5": 53.147606587655844,
+  "part_q1": 44.73993880913156,
+  "part_q5": 53.584729981378025,
   "renta_q1_max": 20488.0,
   "renta_q5_min": 24919.0,
   "renta_min": 16313.0,
   "renta_max": 26670.0,
   "renta_min_sec": "Sección 02-003",
   "renta_max_sec": "Sección 03-014",
-  "part_sec_min": 35.54006968641115,
-  "part_sec_max": 62.0,
+  "part_sec_min": 37.15846994535519,
+  "part_sec_max": 62.41610738255034,
   "part_sec_min_nom": "Sección 02-003",
   "part_sec_max_nom": "Sección 04-001",
   "ciudad_renta_uc": 22671.624522730745,
@@ -236,7 +238,7 @@
     "l3_votos": 3527
    },
    "1999": {
-    "part": 60.161160893406446,
+    "part": 60.20947664301968,
     "n_esc": 21,
     "l1_pct": 41.36052128974273,
     "l1_esc": 10,
@@ -249,7 +251,7 @@
     "l3_votos": 1599
    },
    "2003": {
-    "part": 64.49219919497023,
+    "part": 64.59318984473911,
     "n_esc": 21,
     "l1_pct": 42.87280701754386,
     "l1_esc": 10,
@@ -262,7 +264,7 @@
     "l3_votos": 1539
    },
    "2007": {
-    "part": 56.13651424784626,
+    "part": 56.78565443271326,
     "n_esc": 21,
     "l1_pct": 43.499970278785,
     "l1_esc": 10,
@@ -275,7 +277,7 @@
     "l3_votos": 1883
    },
    "2011": {
-    "part": 59.26223471915378,
+    "part": 60.6010816731704,
     "n_esc": 21,
     "l1_pct": 43.767615760713255,
     "l1_esc": 10,
@@ -288,7 +290,7 @@
     "l3_votos": 1688
    },
    "2015": {
-    "part": 52.46997864369989,
+    "part": 53.18688338420044,
     "n_esc": 21,
     "l1_pct": 40.34788540245566,
     "l1_esc": 10,
@@ -301,7 +303,7 @@
     "l3_votos": 1437
    },
    "2019": {
-    "part": 60.50577358897802,
+    "part": 61.25496194326086,
     "n_esc": 21,
     "l1_pct": 49.12996519860794,
     "l1_esc": 11,
@@ -314,7 +316,7 @@
     "l3_votos": 1649
    },
    "2023": {
-    "part": 51.29197537690295,
+    "part": 51.788306226506386,
     "n_esc": 21,
     "l1_pct": 36.990801576872535,
     "l1_esc": 9,

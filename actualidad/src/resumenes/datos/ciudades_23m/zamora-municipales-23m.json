@@ -18,6 +18,8 @@
    "El Debate, IU busca sucesor a Guarido (7-5-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 60256,
   "pob22": 59475,
@@ -25,8 +27,8 @@
   "crec96": -5.529686593606442,
   "crec22": 781,
   "puesto": 133,
-  "m23_part": 59.84395213454075,
-  "m23_censo": 49472,
+  "m23_part": 59.98338634844095,
+  "m23_censo": 49357,
   "m23_votantes": 29606,
   "m23_esc": 25,
   "m23_may": 13,
@@ -137,8 +139,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.75340009596139,
-  "dif_part_23_26": 18.56023387409187,
+  "dif_part_23": 9.613965882061187,
+  "dif_part_23_26": 18.42079966019167,
   "secciones": 49,
   "secciones_mapa": 49,
   "sec_sin_m23": 0,
@@ -156,16 +158,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 2,
   "renta_anyo": 2024,
-  "part_q1": 55.377726969610364,
-  "part_q5": 64.18415034304465,
+  "part_q1": 55.478144684100016,
+  "part_q5": 64.2992329913338,
   "renta_q1_max": 19067.0,
   "renta_q5_min": 26393.0,
   "renta_min": 15409.0,
   "renta_max": 32260.0,
   "renta_min_sec": "Sección 05-007",
   "renta_max_sec": "Sección 01-005",
-  "part_sec_min": 51.2448132780083,
-  "part_sec_max": 67.5925925925926,
+  "part_sec_min": 51.351351351351354,
+  "part_sec_max": 67.67091541135574,
   "part_sec_min_nom": "Sección 05-007",
   "part_sec_max_nom": "Sección 01-005",
   "ciudad_renta_uc": 22446.330953166227,
@@ -245,7 +247,7 @@
     "l3_votos": 3062
    },
    "1999": {
-    "part": 55.425941780821915,
+    "part": 55.45066828458752,
     "n_esc": 25,
     "l1_pct": 50.1157445143621,
     "l1_esc": 15,
@@ -258,7 +260,7 @@
     "l3_votos": 1794
    },
    "2003": {
-    "part": 61.67737823338822,
+    "part": 61.72655751647884,
     "n_esc": 25,
     "l1_pct": 45.00376309847739,
     "l1_esc": 13,
@@ -271,7 +273,7 @@
     "l3_votos": 3562
    },
    "2007": {
-    "part": 60.15261001810925,
+    "part": 60.27554130476912,
     "n_esc": 25,
     "l1_pct": 43.82283696291936,
     "l1_esc": 12,
@@ -284,7 +286,7 @@
     "l3_votos": 4548
    },
    "2011": {
-    "part": 61.71111111111111,
+    "part": 61.874965185584045,
     "n_esc": 25,
     "l1_pct": 46.92689764451352,
     "l1_esc": 14,
@@ -297,7 +299,7 @@
     "l3_votos": 5296
    },
    "2015": {
-    "part": 61.711363164549795,
+    "part": 61.85143851552008,
     "n_esc": 25,
     "l1_pct": 32.381366729854875,
     "l1_esc": 10,
@@ -310,7 +312,7 @@
     "l3_votos": 5460
    },
    "2019": {
-    "part": 65.36199711804339,
+    "part": 65.49463414634147,
     "n_esc": 25,
     "l1_pct": 48.07553956834533,
     "l1_esc": 14,
@@ -323,7 +325,7 @@
     "l3_votos": 3918
    },
    "2023": {
-    "part": 59.84395213454075,
+    "part": 59.98338634844095,
     "n_esc": 25,
     "l1_pct": 37.53616775028083,
     "l1_esc": 10,

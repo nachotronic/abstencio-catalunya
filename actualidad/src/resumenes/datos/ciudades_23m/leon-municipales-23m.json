@@ -17,6 +17,8 @@
    "El Español, Diez gobernará en minoría (13-7-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 124662,
   "pob22": 120951,
@@ -24,8 +26,8 @@
   "crec96": -14.169455116288676,
   "crec22": 3711,
   "puesto": 54,
-  "m23_part": 60.44295152625029,
-  "m23_censo": 98837,
+  "m23_part": 60.637434023548515,
+  "m23_censo": 98520,
   "m23_votantes": 59740,
   "m23_esc": 27,
   "m23_may": 14,
@@ -141,8 +143,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 12.64089268029499,
-  "dif_part_23_26": 19.89798742001191,
+  "dif_part_23": 12.446410182996765,
+  "dif_part_23_26": 19.703504922713684,
   "secciones": 103,
   "secciones_mapa": 103,
   "sec_sin_m23": 0,
@@ -267,15 +269,15 @@
   },
   "sec_sin_g26": 2,
   "renta_anyo": 2024,
-  "part_q1": 52.72569798247402,
-  "part_q5": 64.40579403679425,
+  "part_q1": 52.90358859012371,
+  "part_q5": 64.54911518491046,
   "renta_q1_max": 20048.0,
   "renta_q5_min": 29681.0,
   "renta_min": 13923.0,
   "renta_max": 40416.0,
   "renta_min_sec": "Armunia · secc. 09-003",
   "renta_max_sec": "Centro · secc. 02-004",
-  "part_sec_min": 46.733668341708544,
+  "part_sec_min": 46.890756302521005,
   "part_sec_max": 69.79166666666667,
   "part_sec_min_nom": "Sección 03-008",
   "part_sec_max_nom": "Crucero · secc. 07-009",
@@ -356,7 +358,7 @@
     "l3_votos": 16878
    },
    "1999": {
-    "part": 58.015336262361984,
+    "part": 58.041601158971744,
     "n_esc": 27,
     "l1_pct": 44.61639681903999,
     "l1_esc": 13,
@@ -369,7 +371,7 @@
     "l3_votos": 16201
    },
    "2003": {
-    "part": 65.2714685619458,
+    "part": 65.32238447924443,
     "n_esc": 27,
     "l1_pct": 38.497725392886686,
     "l1_esc": 12,
@@ -382,7 +384,7 @@
     "l3_votos": 14889
    },
    "2007": {
-    "part": 62.98890685004148,
+    "part": 63.09089351494903,
     "n_esc": 27,
     "l1_pct": 44.166643871214816,
     "l1_esc": 13,
@@ -395,7 +397,7 @@
     "l3_votos": 7925
    },
    "2011": {
-    "part": 64.37585952044606,
+    "part": 64.58431100182081,
     "n_esc": 27,
     "l1_pct": 44.60605338062382,
     "l1_esc": 15,
@@ -408,7 +410,7 @@
     "l3_votos": 4615
    },
    "2015": {
-    "part": 62.227470930232556,
+    "part": 62.426254041038725,
     "n_esc": 27,
     "l1_pct": 31.76097187260589,
     "l1_esc": 10,
@@ -421,7 +423,7 @@
     "l3_votos": 8489
    },
    "2019": {
-    "part": 63.79179965627302,
+    "part": 63.979040058309614,
     "n_esc": 27,
     "l1_pct": 32.07031916709336,
     "l1_esc": 10,
@@ -434,7 +436,7 @@
     "l3_votos": 9013
    },
    "2023": {
-    "part": 60.44295152625029,
+    "part": 60.637434023548515,
     "n_esc": 27,
     "l1_pct": 35.25044155220605,
     "l1_esc": 11,

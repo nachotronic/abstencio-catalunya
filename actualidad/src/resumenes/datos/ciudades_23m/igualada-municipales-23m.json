@@ -14,6 +14,8 @@
    "Wikipedia, Igualada (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 42414,
   "pob22": 40767,
@@ -21,8 +23,8 @@
   "crec96": 30.456446850393704,
   "crec22": 1647,
   "puesto": 177,
-  "m23_part": 57.22645019448672,
-  "m23_censo": 29565,
+  "m23_part": 57.50654294551511,
+  "m23_censo": 29421,
   "m23_votantes": 16919,
   "m23_esc": 21,
   "m23_may": 11,
@@ -76,8 +78,8 @@
    "2023": "JUNTS"
   },
   "mun_cuenta": {
-   "PSOE": 3,
-   "JUNTS": 9
+   "JUNTS": 9,
+   "PSOE": 3
   },
   "g26_part": 75.77724067145648,
   "g26_g1": "PSOE",
@@ -124,13 +126,13 @@
   "gen_n": 17,
   "gen_cuenta": {
    "ERC": 3,
-   "PSOE": 5,
-   "JUNTS": 9
+   "JUNTS": 9,
+   "PSOE": 5
   },
   "part_m_menos": 10,
   "part_n": 12,
-  "dif_part_23": 6.665091415335922,
-  "dif_part_23_26": 18.55079047696976,
+  "dif_part_23": 6.384998664307538,
+  "dif_part_23_26": 18.270697725941375,
   "secciones": 25,
   "secciones_mapa": 25,
   "sec_sin_m23": 0,
@@ -148,16 +150,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 52.34776228906823,
-  "part_q5": 61.23389830508474,
+  "part_q1": 52.62769684676378,
+  "part_q5": 61.47563299754969,
   "renta_q1_max": 21634.0,
   "renta_q5_min": 27745.0,
   "renta_min": 14993.0,
   "renta_max": 30780.0,
   "renta_min_sec": "Sección 05-005",
   "renta_max_sec": "Sección 03-002",
-  "part_sec_min": 45.670009115770284,
-  "part_sec_max": 63.81401617250674,
+  "part_sec_min": 45.96330275229358,
+  "part_sec_max": 64.11645226811103,
   "part_sec_min_nom": "Sección 05-005",
   "part_sec_max_nom": "Sección 03-006",
   "ciudad_renta_uc": 23999.142294700057,
@@ -237,7 +239,7 @@
     "l3_votos": 1715
    },
    "1999": {
-    "part": 57.938718662952645,
+    "part": 57.96148762102104,
     "n_esc": 21,
     "l1_pct": 44.68429237947123,
     "l1_esc": 10,
@@ -250,7 +252,7 @@
     "l3_votos": 1455
    },
    "2003": {
-    "part": 62.39510738159579,
+    "part": 62.4550663771933,
     "n_esc": 21,
     "l1_pct": 42.62323238106143,
     "l1_esc": 10,
@@ -263,7 +265,7 @@
     "l3_votos": 2957
    },
    "2007": {
-    "part": 51.998302327226426,
+    "part": 52.13475177304964,
     "n_esc": 21,
     "l1_pct": 43.13940724478595,
     "l1_esc": 10,
@@ -276,7 +278,7 @@
     "l3_votos": 2288
    },
    "2011": {
-    "part": 57.450602753406095,
+    "part": 57.664494880790436,
     "n_esc": 21,
     "l1_pct": 41.18385537631034,
     "l1_esc": 10,
@@ -289,7 +291,7 @@
     "l3_votos": 1437
    },
    "2015": {
-    "part": 58.480191738333566,
+    "part": 58.69326824436662,
     "n_esc": 21,
     "l1_pct": 45.612864077669904,
     "l1_esc": 11,
@@ -302,7 +304,7 @@
     "l3_votos": 1981
    },
    "2019": {
-    "part": 66.42805520184466,
+    "part": 66.70352835470159,
     "n_esc": 21,
     "l1_pct": 39.023248556717114,
     "l1_esc": 9,
@@ -315,7 +317,7 @@
     "l3_votos": 3677
    },
    "2023": {
-    "part": 57.22645019448672,
+    "part": 57.50654294551511,
     "n_esc": 21,
     "l1_pct": 40.2152466367713,
     "l1_esc": 10,

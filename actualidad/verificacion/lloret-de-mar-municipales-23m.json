@@ -203,23 +203,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/lloret-de-mar-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 44,0 % del censo, 13,5 puntos",
-      "cifra": "44,0",
+      "texto": "desde 1979. En 2023 votó el 47,2 % del censo, 10,4 puntos",
+      "cifra": "47,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lloret-de-mar-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 44,0 % del censo, 13,5 puntos menos que en",
-      "cifra": "13,5",
+      "texto": "votó el 47,2 % del censo, 10,4 puntos menos que en",
+      "cifra": "10,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lloret-de-mar-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 44,2 % del censo; en el de",
-      "cifra": "44,2",
+      "texto": "las municipales de 2023 el 47,5 % del censo; en el de",
+      "cifra": "47,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lloret-de-mar-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 45,6 %. Son datos de barrios,",
-      "cifra": "45,6",
+      "texto": "censo; en el de más renta, el 48,6 %. Son datos de barrios,",
+      "cifra": "48,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lloret-de-mar-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

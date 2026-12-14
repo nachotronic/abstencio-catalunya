@@ -188,33 +188,33 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
     },
     {
-      "texto": "generales más cercanas en 11 de las 12 elecciones",
-      "cifra": "11",
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"part_m_menos\"])"
     },
     {
-      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
       "cifra": "12",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 50,1 % del censo, 12,5 puntos",
-      "cifra": "50,1",
+      "texto": "desde 1979. En 2023 votó el 52,0 % del censo, 10,5 puntos",
+      "cifra": "52,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 50,1 % del censo, 12,5 puntos menos que en",
-      "cifra": "12,5",
+      "texto": "votó el 52,0 % del censo, 10,5 puntos menos que en",
+      "cifra": "10,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 47,9 % del censo; en el de",
-      "cifra": "47,9",
+      "texto": "las municipales de 2023 el 48,5 % del censo; en el de",
+      "cifra": "48,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 49,0 %. Son datos de barrios,",
-      "cifra": "49,0",
+      "texto": "censo; en el de más renta, el 52,5 %. Son datos de barrios,",
+      "cifra": "52,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/marbella-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

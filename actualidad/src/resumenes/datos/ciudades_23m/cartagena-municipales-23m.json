@@ -21,6 +21,8 @@
    "El Debate, dos exconcejales de Vox frustran la moción de censura (27-5-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 221398,
   "pob22": 216961,
@@ -28,8 +30,8 @@
   "crec96": 29.86514784465313,
   "crec22": 4437,
   "puesto": 25,
-  "m23_part": 59.840247654354016,
-  "m23_censo": 156993,
+  "m23_part": 60.11941330056827,
+  "m23_censo": 156264,
   "m23_votantes": 93945,
   "m23_esc": 27,
   "m23_may": 14,
@@ -158,8 +160,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 7.333874674122981,
-  "dif_part_23_26": 18.39784308586198,
+  "dif_part_23": 7.054709027908729,
+  "dif_part_23_26": 18.118677439647726,
   "secciones": 182,
   "secciones_mapa": 182,
   "sec_sin_m23": 0,
@@ -285,8 +287,8 @@
   },
   "sec_sin_g26": 4,
   "renta_anyo": 2024,
-  "part_q1": 51.639755290341995,
-  "part_q5": 69.75476839237058,
+  "part_q1": 51.84426917267998,
+  "part_q5": 69.95621525944787,
   "renta_q1_max": 17029.0,
   "renta_q5_min": 25240.0,
   "renta_min": 9851.0,
@@ -294,7 +296,7 @@
   "renta_min_sec": "Santa Lucía · secc. 05-006",
   "renta_max_sec": "Cartagena Casco · secc. 03-028",
   "part_sec_min": 35.706340378198,
-  "part_sec_max": 75.139146567718,
+  "part_sec_max": 75.34883720930233,
   "part_sec_min_nom": "Cartagena Casco · secc. 04-005",
   "part_sec_max_nom": "El Plan · secc. 10-028",
   "ciudad_renta_uc": 20880.156797771044,
@@ -374,7 +376,7 @@
     "l3_votos": 9816
    },
    "1999": {
-    "part": 54.76167830647572,
+    "part": 54.82536983506206,
     "n_esc": 27,
     "l1_pct": 50.608758631885216,
     "l1_esc": 17,
@@ -387,7 +389,7 @@
     "l3_votos": 4519
    },
    "2003": {
-    "part": 59.10212604403949,
+    "part": 59.2592089074385,
     "n_esc": 27,
     "l1_pct": 55.695646138897885,
     "l1_esc": 16,
@@ -400,7 +402,7 @@
     "l3_votos": 4506
    },
    "2007": {
-    "part": 55.81983369059549,
+    "part": 56.188624794580946,
     "n_esc": 27,
     "l1_pct": 55.2769944075331,
     "l1_esc": 16,
@@ -413,7 +415,7 @@
     "l3_votos": 6308
    },
    "2011": {
-    "part": 56.272446475696626,
+    "part": 56.79724425218297,
     "n_esc": 27,
     "l1_pct": 58.17712238607015,
     "l1_esc": 19,
@@ -426,7 +428,7 @@
     "l3_votos": 5032
    },
    "2015": {
-    "part": 57.373680891044685,
+    "part": 57.83547116386684,
     "n_esc": 27,
     "l1_pct": 30.737186126262976,
     "l1_esc": 10,
@@ -439,7 +441,7 @@
     "l3_votos": 14700
    },
    "2019": {
-    "part": 56.74302066607966,
+    "part": 57.08972237783192,
     "n_esc": 27,
     "l1_pct": 27.44472984129896,
     "l1_esc": 8,
@@ -452,7 +454,7 @@
     "l3_votos": 18902
    },
    "2023": {
-    "part": 59.840247654354016,
+    "part": 60.11941330056827,
     "n_esc": 27,
     "l1_pct": 34.32276626123176,
     "l1_esc": 10,

@@ -203,23 +203,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 65,6 % del censo, 6,9 puntos",
-      "cifra": "65,6",
+      "texto": "desde 1979. En 2023 votó el 67,2 % del censo, 5,4 puntos",
+      "cifra": "67,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 65,6 % del censo, 6,9 puntos menos que en",
-      "cifra": "6,9",
+      "texto": "votó el 67,2 % del censo, 5,4 puntos menos que en",
+      "cifra": "5,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 60,3 % del censo; en el de",
-      "cifra": "60,3",
+      "texto": "las municipales de 2023 el 62,3 % del censo; en el de",
+      "cifra": "62,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 71,4 %. Son datos de barrios,",
-      "cifra": "71,4",
+      "texto": "censo; en el de más renta, el 72,6 %. Son datos de barrios,",
+      "cifra": "72,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gandia-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

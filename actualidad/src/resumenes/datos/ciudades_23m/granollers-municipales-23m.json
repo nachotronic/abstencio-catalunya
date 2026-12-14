@@ -18,6 +18,8 @@
    "NacióDigital, Barnusell mantiene la mayoría absoluta del PSC (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 66720,
   "pob22": 61983,
@@ -25,8 +27,8 @@
   "crec96": 30.949343486879542,
   "crec22": 4737,
   "puesto": 120,
-  "m23_part": 50.73494970222827,
-  "m23_censo": 44833,
+  "m23_part": 50.979425344031554,
+  "m23_censo": 44618,
   "m23_votantes": 22746,
   "m23_esc": 25,
   "m23_may": 13,
@@ -147,8 +149,8 @@
   },
   "part_m_menos": 11,
   "part_n": 11,
-  "dif_part_23": 15.277886690069899,
-  "dif_part_23_26": 28.036930774652525,
+  "dif_part_23": 15.033411048266615,
+  "dif_part_23_26": 27.79245513284924,
   "secciones": 35,
   "secciones_mapa": 35,
   "sec_sin_m23": 0,
@@ -166,16 +168,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 44.104053875610724,
-  "part_q5": 55.582028590878146,
+  "part_q1": 44.32647644326477,
+  "part_q5": 55.79726651480638,
   "renta_q1_max": 20654.0,
   "renta_q5_min": 30354.0,
   "renta_min": 16264.0,
   "renta_max": 32257.0,
   "renta_min_sec": "Sección 01-006",
   "renta_max_sec": "Sección 03-009",
-  "part_sec_min": 38.46880907372401,
-  "part_sec_max": 61.0200364298725,
+  "part_sec_min": 38.68821292775665,
+  "part_sec_max": 61.24314442413163,
   "part_sec_min_nom": "Sección 03-003",
   "part_sec_max_nom": "Sección 02-003",
   "ciudad_renta_uc": 25260.444150652376,
@@ -255,7 +257,7 @@
     "l3_votos": 2155
    },
    "1999": {
-    "part": 53.60669258866502,
+    "part": 53.65220877850893,
     "n_esc": 25,
     "l1_pct": 37.47015651251216,
     "l1_esc": 11,
@@ -268,7 +270,7 @@
     "l3_votos": 2075
    },
    "2003": {
-    "part": 60.44134235758601,
+    "part": 60.543785310734464,
     "n_esc": 25,
     "l1_pct": 37.58344719890689,
     "l1_esc": 10,
@@ -281,7 +283,7 @@
     "l3_votos": 3256
    },
    "2007": {
-    "part": 51.41608013644335,
+    "part": 51.608236485508996,
     "n_esc": 25,
     "l1_pct": 46.33150260526686,
     "l1_esc": 14,
@@ -294,7 +296,7 @@
     "l3_votos": 2102
    },
    "2011": {
-    "part": 51.8631568665755,
+    "part": 52.197100024576066,
     "n_esc": 25,
     "l1_pct": 42.49052621480309,
     "l1_esc": 13,
@@ -307,7 +309,7 @@
     "l3_votos": 2641
    },
    "2015": {
-    "part": 55.43348682826488,
+    "part": 55.75801749271137,
     "n_esc": 25,
     "l1_pct": 43.27864682691085,
     "l1_esc": 13,
@@ -320,7 +322,7 @@
     "l3_votos": 2737
    },
    "2019": {
-    "part": 63.052436152870854,
+    "part": 63.41280142086208,
     "n_esc": 25,
     "l1_pct": 43.11692052860898,
     "l1_esc": 14,
@@ -333,7 +335,7 @@
     "l3_votos": 3600
    },
    "2023": {
-    "part": 50.73494970222827,
+    "part": 50.979425344031554,
     "n_esc": 25,
     "l1_pct": 41.03645810204716,
     "l1_esc": 13,

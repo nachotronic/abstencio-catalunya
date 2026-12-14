@@ -213,33 +213,33 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manacor-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
     },
     {
-      "texto": "generales más cercanas en 9 de las 12 elecciones",
-      "cifra": "9",
+      "texto": "generales más cercanas en 8 de las 12 elecciones",
+      "cifra": "8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manacor-municipales-23m.json')['variables'][\"part_m_menos\"])"
     },
     {
-      "texto": "más cercanas en 9 de las 12 elecciones desde 1979.",
+      "texto": "más cercanas en 8 de las 12 elecciones desde 1979.",
       "cifra": "12",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/manacor-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 54,5 % del censo, 4,8 puntos",
-      "cifra": "54,5",
+      "texto": "desde 1979. En 2023 votó el 55,3 % del censo, 4,0 puntos",
+      "cifra": "55,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manacor-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 54,5 % del censo, 4,8 puntos menos que en",
-      "cifra": "4,8",
+      "texto": "votó el 55,3 % del censo, 4,0 puntos menos que en",
+      "cifra": "4,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manacor-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 51,3 % del censo; en el de",
-      "cifra": "51,3",
+      "texto": "las municipales de 2023 el 52,3 % del censo; en el de",
+      "cifra": "52,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manacor-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 59,1 %. Son datos de barrios,",
-      "cifra": "59,1",
+      "texto": "censo; en el de más renta, el 59,8 %. Son datos de barrios,",
+      "cifra": "59,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manacor-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

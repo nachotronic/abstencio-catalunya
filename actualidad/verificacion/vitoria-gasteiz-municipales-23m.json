@@ -203,13 +203,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['gen_n_pp']"
     },
     {
-      "texto": "municipales de 2023 movilizaron al 57,8 % del censo de Vitoria,",
-      "cifra": "57,8",
+      "texto": "municipales de 2023 movilizaron al 58,1 % del censo de Vitoria,",
+      "cifra": "58,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "serie desde 1991. Fueron 8,8 puntos menos que en",
-      "cifra": "8,8",
+      "texto": "serie desde 1991. Fueron 8,4 puntos menos que en",
+      "cifra": "8,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
@@ -218,18 +218,18 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "unidad de consumo votó el 51,6 %; en el de más renta,",
-      "cifra": "51,6",
+      "texto": "unidad de consumo votó el 52,0 %; en el de más renta,",
+      "cifra": "52,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "%; en el de más renta, el 63,4 %. La sección más abstencionista",
-      "cifra": "63,4",
+      "texto": "%; en el de más renta, el 63,8 %. La sección más abstencionista",
+      "cifra": "63,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "de Arriaga-Lakua, con el 44,1 %.",
-      "cifra": "44,1",
+      "texto": "de Arriaga-Lakua, con el 44,3 %.",
+      "cifra": "44,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vitoria-gasteiz-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

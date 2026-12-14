@@ -18,8 +18,8 @@
    "Europa Press, Monteserín revalida la alcaldía con Cambia Avilés (17-6-2023)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 76111,
   "pob22": 75877,
@@ -27,8 +27,8 @@
   "crec96": -11.184886109036595,
   "crec22": 234,
   "puesto": 107,
-  "m23_part": 60.63104036384309,
-  "m23_censo": 63324,
+  "m23_part": 60.759613862952996,
+  "m23_censo": 63190,
   "m23_votantes": 38394,
   "m23_esc": 25,
   "m23_may": 13,
@@ -141,8 +141,8 @@
   },
   "part_m_menos": 11,
   "part_n": 11,
-  "dif_part_23": 10.064250319071355,
-  "dif_part_23_26": 18.53549268300936,
+  "dif_part_23": 9.93567681996145,
+  "dif_part_23_26": 18.406919183899454,
   "secciones": 65,
   "secciones_mapa": 65,
   "sec_sin_m23": 0,
@@ -160,15 +160,15 @@
   "barrios_g26": {},
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 51.29067442283221,
-  "part_q5": 67.41549733877099,
+  "part_q1": 51.4543630892678,
+  "part_q5": 67.49948093293654,
   "renta_q1_max": 18579.0,
   "renta_q5_min": 26791.0,
   "renta_min": 14348.0,
   "renta_max": 31161.0,
   "renta_min_sec": "Sección 01-056",
   "renta_max_sec": "Sección 01-026",
-  "part_sec_min": 44.02173913043478,
+  "part_sec_min": 44.08163265306123,
   "part_sec_max": 72.54464285714286,
   "part_sec_min_nom": "Sección 01-056",
   "part_sec_max_nom": "Sección 01-018",
@@ -236,7 +236,7 @@
     "l3_votos": 9264
    },
    "1999": {
-    "part": 60.83858182213052,
+    "part": 60.8832079111087,
     "n_esc": 25,
     "l1_pct": 41.966329966329965,
     "l1_esc": 12,
@@ -249,7 +249,7 @@
     "l3_votos": 6027
    },
    "2003": {
-    "part": 61.16569412403311,
+    "part": 61.24215331938368,
     "n_esc": 25,
     "l1_pct": 36.42900207668088,
     "l1_esc": 10,
@@ -262,7 +262,7 @@
     "l3_votos": 6200
    },
    "2007": {
-    "part": 59.70394283033965,
+    "part": 59.81534463932772,
     "n_esc": 25,
     "l1_pct": 40.82025810045493,
     "l1_esc": 11,
@@ -275,7 +275,7 @@
     "l3_votos": 5904
    },
    "2011": {
-    "part": 64.06809391669422,
+    "part": 64.21767138883685,
     "n_esc": 25,
     "l1_pct": 33.8341072566694,
     "l1_esc": 10,
@@ -288,7 +288,7 @@
     "l3_votos": 9201
    },
    "2015": {
-    "part": 60.84865421385498,
+    "part": 61.0011795930404,
     "n_esc": 25,
     "l1_pct": 26.695236929104933,
     "l1_esc": 8,
@@ -301,7 +301,7 @@
     "l3_votos": 6835
    },
    "2019": {
-    "part": 58.706929337491445,
+    "part": 58.82505373229883,
     "n_esc": 25,
     "l1_pct": 36.43273173662079,
     "l1_esc": 10,
@@ -314,7 +314,7 @@
     "l3_votos": 5621
    },
    "2023": {
-    "part": 60.63104036384309,
+    "part": 60.759613862952996,
     "n_esc": 25,
     "l1_pct": 33.05365130621212,
     "l1_esc": 9,

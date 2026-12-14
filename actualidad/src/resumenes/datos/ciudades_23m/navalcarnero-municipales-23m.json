@@ -18,6 +18,8 @@
    "El Resurgir de Madrid, Adell, reelegido con el apoyo de Vecinos por Navalcarnero (junio de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 34323,
   "pob22": 31379,
@@ -25,8 +27,8 @@
   "crec96": 195.86242565296095,
   "crec22": 2944,
   "puesto": 233,
-  "m23_part": 67.66255805644873,
-  "m23_censo": 22392,
+  "m23_part": 68.59380659181456,
+  "m23_censo": 22088,
   "m23_votantes": 15151,
   "m23_esc": 21,
   "m23_may": 11,
@@ -132,8 +134,8 @@
   },
   "part_m_menos": 10,
   "part_n": 12,
-  "dif_part_23": 5.594427742909943,
-  "dif_part_23_26": 15.974856291772184,
+  "dif_part_23": 4.663179207544118,
+  "dif_part_23_26": 15.04360775640636,
   "secciones": 14,
   "secciones_mapa": 14,
   "sec_sin_m23": 0,
@@ -150,16 +152,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 64.21396283274737,
-  "part_q5": 70.07481296758105,
+  "part_q1": 65.14649681528662,
+  "part_q5": 71.06427818756586,
   "renta_q1_max": 21188.0,
   "renta_q5_min": 26429.0,
   "renta_min": 16078.0,
   "renta_max": 31076.0,
   "renta_min_sec": "Sección 01-001",
   "renta_max_sec": "Sección 01-013",
-  "part_sec_min": 55.7443915703603,
-  "part_sec_max": 75.45253863134658,
+  "part_sec_min": 56.74740484429066,
+  "part_sec_max": 75.95555555555555,
   "part_sec_min_nom": "Sección 01-001",
   "part_sec_max_nom": "Sección 01-005",
   "ciudad_renta_uc": 23929.57395724873,
@@ -239,7 +241,7 @@
     "l3_votos": 369
    },
    "1999": {
-    "part": 69.07921190188982,
+    "part": 69.13480885311871,
     "n_esc": 17,
     "l1_pct": 54.52807997647751,
     "l1_esc": 10,
@@ -252,7 +254,7 @@
     "l3_votos": 246
    },
    "2003": {
-    "part": 70.1287328137315,
+    "part": 70.20866210766263,
     "n_esc": 17,
     "l1_pct": 56.5772830761447,
     "l1_esc": 10,
@@ -265,7 +267,7 @@
     "l3_votos": 209
    },
    "2007": {
-    "part": 68.67132867132867,
+    "part": 69.046875,
     "n_esc": 17,
     "l1_pct": 64.2873484328529,
     "l1_esc": 12,
@@ -278,7 +280,7 @@
     "l3_votos": 177
    },
    "2011": {
-    "part": 66.17352351762348,
+    "part": 66.97089000238607,
     "n_esc": 21,
     "l1_pct": 52.87177611121273,
     "l1_esc": 12,
@@ -291,7 +293,7 @@
     "l3_votos": 870
    },
    "2015": {
-    "part": 66.7622241453916,
+    "part": 67.65882804363318,
     "n_esc": 21,
     "l1_pct": 27.31992747651228,
     "l1_esc": 6,
@@ -304,7 +306,7 @@
     "l3_votos": 2033
    },
    "2019": {
-    "part": 64.03461594876057,
+    "part": 64.94916935283908,
     "n_esc": 21,
     "l1_pct": 44.54866984468707,
     "l1_esc": 11,
@@ -317,7 +319,7 @@
     "l3_votos": 1577
    },
    "2023": {
-    "part": 67.66255805644873,
+    "part": 68.59380659181456,
     "n_esc": 21,
     "l1_pct": 41.45427787811894,
     "l1_esc": 10,

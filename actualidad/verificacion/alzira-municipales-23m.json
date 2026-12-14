@@ -248,23 +248,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 65,3 % del censo, 5,6 puntos",
-      "cifra": "65,3",
+      "texto": "desde 1979. En 2023 votó el 65,7 % del censo, 5,2 puntos",
+      "cifra": "65,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 65,3 % del censo, 5,6 puntos menos que en",
-      "cifra": "5,6",
+      "texto": "votó el 65,7 % del censo, 5,2 puntos menos que en",
+      "cifra": "5,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 59,6 % del censo; en el de",
-      "cifra": "59,6",
+      "texto": "las municipales de 2023 el 60,0 % del censo; en el de",
+      "cifra": "60,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 67,7 %. Son datos de barrios,",
-      "cifra": "67,7",
+      "texto": "censo; en el de más renta, el 68,1 %. Son datos de barrios,",
+      "cifra": "68,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alzira-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

@@ -193,23 +193,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/borriana-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 65,2 % del censo, 7,0 puntos",
-      "cifra": "65,2",
+      "texto": "desde 1979. En 2023 votó el 65,9 % del censo, 6,2 puntos",
+      "cifra": "65,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/borriana-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 65,2 % del censo, 7,0 puntos menos que en",
-      "cifra": "7,0",
+      "texto": "votó el 65,9 % del censo, 6,2 puntos menos que en",
+      "cifra": "6,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/borriana-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 53,8 % del censo; en el de",
-      "cifra": "53,8",
+      "texto": "las municipales de 2023 el 54,7 % del censo; en el de",
+      "cifra": "54,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/borriana-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 72,2 %. Son datos de barrios,",
-      "cifra": "72,2",
+      "texto": "censo; en el de más renta, el 72,7 %. Son datos de barrios,",
+      "cifra": "72,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/borriana-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

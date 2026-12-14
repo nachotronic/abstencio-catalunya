@@ -188,23 +188,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/benalmadena-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 50,6 % del censo, 15,0 puntos",
-      "cifra": "50,6",
+      "texto": "desde 1979. En 2023 votó el 52,6 % del censo, 13,0 puntos",
+      "cifra": "52,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benalmadena-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 50,6 % del censo, 15,0 puntos menos que en",
-      "cifra": "15,0",
+      "texto": "votó el 52,6 % del censo, 13,0 puntos menos que en",
+      "cifra": "13,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benalmadena-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 47,5 % del censo; en el de",
-      "cifra": "47,5",
+      "texto": "las municipales de 2023 el 49,3 % del censo; en el de",
+      "cifra": "49,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benalmadena-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 51,0 %. Son datos de barrios,",
-      "cifra": "51,0",
+      "texto": "censo; en el de más renta, el 54,0 %. Son datos de barrios,",
+      "cifra": "54,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benalmadena-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

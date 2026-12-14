@@ -18,6 +18,8 @@
    "Moncloa.com, Blanco deja la alcaldía de Azuqueca a Aparicio (marzo de 2024)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 36449,
   "pob22": 35182,
@@ -25,8 +27,8 @@
   "crec96": 127.6213076875039,
   "crec22": 1267,
   "puesto": 219,
-  "m23_part": 62.69006346096512,
-  "m23_censo": 23479,
+  "m23_part": 63.611219153809586,
+  "m23_censo": 23139,
   "m23_votantes": 14719,
   "m23_esc": 21,
   "m23_may": 11,
@@ -129,8 +131,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 8.3091918069194,
-  "dif_part_23_26": 18.438765745916967,
+  "dif_part_23": 7.388036114074936,
+  "dif_part_23_26": 17.517610053072502,
   "secciones": 19,
   "secciones_mapa": 19,
   "sec_sin_m23": 0,
@@ -148,16 +150,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 55.84526608249626,
-  "part_q5": 72.64584290307764,
+  "part_q1": 57.02749890877346,
+  "part_q5": 73.03163241745555,
   "renta_q1_max": 19175.0,
   "renta_q5_min": 25317.0,
   "renta_min": 16959.0,
   "renta_max": 29389.0,
   "renta_min_sec": "Sección 01-007",
   "renta_max_sec": "Sección 01-001",
-  "part_sec_min": 51.76085176085176,
-  "part_sec_max": 75.60096153846153,
+  "part_sec_min": 53.153910849453325,
+  "part_sec_max": 75.8745476477684,
   "part_sec_min_nom": "Sección 01-007",
   "part_sec_max_nom": "Sección 01-014",
   "ciudad_renta_uc": 22005.49774538442,
@@ -237,7 +239,7 @@
     "l3_votos": 1301
    },
    "1999": {
-    "part": 60.79617386411591,
+    "part": 60.91613812544045,
     "n_esc": 17,
     "l1_pct": 41.62193698949825,
     "l1_esc": 8,
@@ -250,7 +252,7 @@
     "l3_votos": 1247
    },
    "2003": {
-    "part": 65.02450828317926,
+    "part": 65.22280308688076,
     "n_esc": 21,
     "l1_pct": 39.29123213595983,
     "l1_esc": 9,
@@ -263,7 +265,7 @@
     "l3_votos": 1660
    },
    "2007": {
-    "part": 58.11872996173337,
+    "part": 59.59172852598091,
     "n_esc": 21,
     "l1_pct": 43.67299217555536,
     "l1_esc": 10,
@@ -276,7 +278,7 @@
     "l3_votos": 1363
    },
    "2011": {
-    "part": 64.57335961700929,
+    "part": 66.33878200491827,
     "n_esc": 21,
     "l1_pct": 47.911130794213165,
     "l1_esc": 11,
@@ -289,7 +291,7 @@
     "l3_votos": 964
    },
    "2015": {
-    "part": 63.78892578300278,
+    "part": 65.11244446480099,
     "n_esc": 21,
     "l1_pct": 41.41073478760046,
     "l1_esc": 10,
@@ -302,7 +304,7 @@
     "l3_votos": 1825
    },
    "2019": {
-    "part": 62.472685954024996,
+    "part": 63.49100599600266,
     "n_esc": 21,
     "l1_pct": 50.1628895184136,
     "l1_esc": 11,
@@ -315,7 +317,7 @@
     "l3_votos": 1782
    },
    "2023": {
-    "part": 62.69006346096512,
+    "part": 63.611219153809586,
     "n_esc": 21,
     "l1_pct": 39.200386686921696,
     "l1_esc": 9,

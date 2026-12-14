@@ -26,6 +26,8 @@
    "ESdiario, Margarita del Cid, reelegida alcaldesa (18-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 72000,
   "pob22": 68819,
@@ -33,8 +35,8 @@
   "crec96": 103.34387708992318,
   "crec22": 3181,
   "puesto": 112,
-  "m23_part": 53.04521525624753,
-  "m23_censo": 48059,
+  "m23_part": 54.31901474473707,
+  "m23_censo": 46932,
   "m23_votantes": 25493,
   "m23_esc": 25,
   "m23_may": 13,
@@ -131,8 +133,8 @@
   },
   "part_m_menos": 9,
   "part_n": 9,
-  "dif_part_23": 13.814894700991317,
-  "dif_part_23_26": 23.763390368872052,
+  "dif_part_23": 12.54109521250178,
+  "dif_part_23_26": 22.489590880382515,
   "secciones": 43,
   "secciones_mapa": 43,
   "sec_sin_m23": 0,
@@ -149,16 +151,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 44.99500055549383,
-  "part_q5": 58.33602410935314,
+  "part_q1": 46.190693430656935,
+  "part_q5": 59.94912067249198,
   "renta_q1_max": 16448.0,
   "renta_q5_min": 26816.0,
   "renta_min": 14088.0,
   "renta_max": 35265.0,
   "renta_min_sec": "Sección 01-027",
   "renta_max_sec": "Sección 01-041",
-  "part_sec_min": 40.49881235154394,
-  "part_sec_max": 64.15730337078652,
+  "part_sec_min": 41.891891891891895,
+  "part_sec_max": 64.88636363636364,
   "part_sec_min_nom": "Sección 01-029",
   "part_sec_max_nom": "Sección 01-034",
   "ciudad_renta_uc": 21404.274292881604,
@@ -199,7 +201,7 @@
     "l3_votos": 2178
    },
    "1999": {
-    "part": 53.66174283045629,
+    "part": 55.02855723863919,
     "n_esc": 21,
     "l1_pct": 54.77210751850409,
     "l1_esc": 13,
@@ -212,7 +214,7 @@
     "l3_votos": 1472
    },
    "2003": {
-    "part": 54.972093159171266,
+    "part": 57.10296260320544,
     "n_esc": 21,
     "l1_pct": 53.155844848743534,
     "l1_esc": 14,
@@ -225,7 +227,7 @@
     "l3_votos": 1348
    },
    "2007": {
-    "part": 48.55487034697972,
+    "part": 50.74808448954235,
     "n_esc": 25,
     "l1_pct": 60.96911335348051,
     "l1_esc": 17,
@@ -238,7 +240,7 @@
     "l3_votos": 1175
    },
    "2011": {
-    "part": 52.38392578386334,
+    "part": 54.66350181513544,
     "n_esc": 25,
     "l1_pct": 58.884386585050436,
     "l1_esc": 17,
@@ -251,7 +253,7 @@
     "l3_votos": 1990
    },
    "2015": {
-    "part": 53.02650048917436,
+    "part": 55.16051240071683,
     "n_esc": 25,
     "l1_pct": 36.123099261888434,
     "l1_esc": 11,
@@ -264,7 +266,7 @@
     "l3_votos": 3249
    },
    "2019": {
-    "part": 53.683988616000846,
+    "part": 55.33463711429813,
     "n_esc": 25,
     "l1_pct": 32.503863375203075,
     "l1_esc": 9,
@@ -277,7 +279,7 @@
     "l3_votos": 2844
    },
    "2023": {
-    "part": 53.04521525624753,
+    "part": 54.31901474473707,
     "n_esc": 25,
     "l1_pct": 57.445712474243145,
     "l1_esc": 17,

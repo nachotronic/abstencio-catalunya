@@ -208,23 +208,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/velez-malaga-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 58,9 % del censo, 7,0 puntos",
-      "cifra": "58,9",
+      "texto": "desde 1979. En 2023 votó el 59,9 % del censo, 6,0 puntos",
+      "cifra": "59,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/velez-malaga-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 58,9 % del censo, 7,0 puntos menos que en",
-      "cifra": "7,0",
+      "texto": "votó el 59,9 % del censo, 6,0 puntos menos que en",
+      "cifra": "6,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/velez-malaga-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 55,9 % del censo; en el de",
-      "cifra": "55,9",
+      "texto": "las municipales de 2023 el 56,4 % del censo; en el de",
+      "cifra": "56,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/velez-malaga-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 57,9 %. Son datos de barrios,",
-      "cifra": "57,9",
+      "texto": "censo; en el de más renta, el 59,4 %. Son datos de barrios,",
+      "cifra": "59,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/velez-malaga-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

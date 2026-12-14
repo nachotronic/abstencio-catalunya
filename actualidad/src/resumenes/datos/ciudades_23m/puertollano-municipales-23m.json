@@ -14,6 +14,8 @@
    "Wikipedia, Puertollano (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 46043,
   "pob22": 45539,
@@ -21,8 +23,8 @@
   "crec96": -9.314188923028443,
   "crec22": 504,
   "puesto": 165,
-  "m23_part": 61.94040042610145,
-  "m23_censo": 36611,
+  "m23_part": 62.05735865579334,
+  "m23_censo": 36542,
   "m23_votantes": 22677,
   "m23_esc": 21,
   "m23_may": 11,
@@ -122,8 +124,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 6.956470889262292,
-  "dif_part_23_26": 15.253496725536777,
+  "dif_part_23": 6.839512659570403,
+  "dif_part_23_26": 15.136538495844889,
   "secciones": 36,
   "secciones_mapa": 36,
   "sec_sin_m23": 0,
@@ -141,8 +143,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 50.67233651304448,
-  "part_q5": 69.17120387174833,
+  "part_q1": 50.78907959912453,
+  "part_q5": 69.28017450315075,
   "renta_q1_max": 17685.0,
   "renta_q5_min": 23717.0,
   "renta_min": 9882.0,
@@ -150,7 +152,7 @@
   "renta_min_sec": "Sección 05-001",
   "renta_max_sec": "Sección 03-005",
   "part_sec_min": 36.200716845878134,
-  "part_sec_max": 71.75427485750475,
+  "part_sec_max": 71.84527584020292,
   "part_sec_min_nom": "Sección 05-001",
   "part_sec_max_nom": "Sección 02-001",
   "ciudad_renta_uc": 20139.877105530977,
@@ -230,7 +232,7 @@
     "l3_votos": 4378
    },
    "1999": {
-    "part": 59.026282794350735,
+    "part": 59.04164694746805,
     "n_esc": 25,
     "l1_pct": 55.782367921096245,
     "l1_esc": 15,
@@ -243,7 +245,7 @@
     "l3_votos": 2214
    },
    "2003": {
-    "part": 63.50792134969025,
+    "part": 63.52814382991231,
     "n_esc": 25,
     "l1_pct": 44.705333540662416,
     "l1_esc": 12,
@@ -256,7 +258,7 @@
     "l3_votos": 2769
    },
    "2007": {
-    "part": 57.87747226242161,
+    "part": 57.91938209027275,
     "n_esc": 25,
     "l1_pct": 57.752686366689055,
     "l1_esc": 15,
@@ -269,7 +271,7 @@
     "l3_votos": 1930
    },
    "2011": {
-    "part": 63.214285714285715,
+    "part": 63.31889418864986,
     "n_esc": 25,
     "l1_pct": 44.505643691090334,
     "l1_esc": 12,
@@ -282,7 +284,7 @@
     "l3_votos": 2866
    },
    "2015": {
-    "part": 61.38596622142626,
+    "part": 61.49303565644233,
     "n_esc": 25,
     "l1_pct": 39.954723194072855,
     "l1_esc": 11,
@@ -295,7 +297,7 @@
     "l3_votos": 4143
    },
    "2019": {
-    "part": 57.73279564261024,
+    "part": 57.82364666386907,
     "n_esc": 21,
     "l1_pct": 42.77493606138108,
     "l1_esc": 10,
@@ -308,7 +310,7 @@
     "l3_votos": 3233
    },
    "2023": {
-    "part": 61.94040042610145,
+    "part": 62.05735865579334,
     "n_esc": 21,
     "l1_pct": 40.958732432190494,
     "l1_esc": 10,

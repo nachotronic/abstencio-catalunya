@@ -18,6 +18,8 @@
    "Ayuntamiento de Totana, Juan Pagán, nuevo alcalde (17 de junio de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 33412,
   "pob22": 32329,
@@ -25,8 +27,8 @@
   "crec96": 55.83228394198032,
   "crec22": 1083,
   "puesto": 240,
-  "m23_part": 62.716491385097335,
-  "m23_censo": 22345,
+  "m23_part": 63.183047790802526,
+  "m23_censo": 22180,
   "m23_votantes": 14014,
   "m23_esc": 21,
   "m23_may": 11,
@@ -132,8 +134,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 1.9718420235723713,
-  "dif_part_23_26": 12.123593902749143,
+  "dif_part_23": 1.5052856178671803,
+  "dif_part_23_26": 11.657037497043952,
   "secciones": 27,
   "secciones_mapa": 27,
   "sec_sin_m23": 0,
@@ -152,16 +154,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 59.354247767346,
-  "part_q5": 66.84590825071416,
+  "part_q1": 59.68224729449689,
+  "part_q5": 67.42372881355932,
   "renta_q1_max": 17201.0,
   "renta_q5_min": 18741.0,
   "renta_min": 16357.0,
   "renta_max": 23551.0,
   "renta_min_sec": "Sección 01-005",
   "renta_max_sec": "Sección 01-010",
-  "part_sec_min": 54.780652418447694,
-  "part_sec_max": 71.2248322147651,
+  "part_sec_min": 55.15288788221971,
+  "part_sec_max": 71.46464646464646,
   "part_sec_min_nom": "Sección 01-004",
   "part_sec_max_nom": "Sección 01-015",
   "ciudad_renta_uc": 18435.40894378953,
@@ -241,7 +243,7 @@
     "l3_votos": 2853
    },
    "1999": {
-    "part": 75.61166787973798,
+    "part": 75.66250210095804,
     "n_esc": 21,
     "l1_pct": 46.6281599279874,
     "l1_esc": 10,
@@ -254,7 +256,7 @@
     "l3_votos": 2697
    },
    "2003": {
-    "part": 77.03856824239787,
+    "part": 77.16870095902354,
     "n_esc": 21,
     "l1_pct": 44.62117446566783,
     "l1_esc": 11,
@@ -267,7 +269,7 @@
     "l3_votos": 2206
    },
    "2007": {
-    "part": 77.67360559351661,
+    "part": 78.12466702184336,
     "n_esc": 21,
     "l1_pct": 58.08641975308642,
     "l1_esc": 13,
@@ -280,7 +282,7 @@
     "l3_votos": 1566
    },
    "2011": {
-    "part": 69.80921944605849,
+    "part": 73.48488709924054,
     "n_esc": 21,
     "l1_pct": 49.2820258895098,
     "l1_esc": 11,
@@ -293,7 +295,7 @@
     "l3_votos": 2548
    },
    "2015": {
-    "part": 66.15142116235317,
+    "part": 67.16572018585441,
     "n_esc": 21,
     "l1_pct": 36.75892435917597,
     "l1_esc": 8,
@@ -306,7 +308,7 @@
     "l3_votos": 3119
    },
    "2019": {
-    "part": 61.12236042811686,
+    "part": 61.883145409283934,
     "n_esc": 21,
     "l1_pct": 27.313195548489666,
     "l1_esc": 6,
@@ -319,7 +321,7 @@
     "l3_votos": 2518
    },
    "2023": {
-    "part": 62.716491385097335,
+    "part": 63.183047790802526,
     "n_esc": 21,
     "l1_pct": 28.91679295662842,
     "l1_esc": 7,

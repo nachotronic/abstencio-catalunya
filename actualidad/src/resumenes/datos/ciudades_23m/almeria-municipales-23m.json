@@ -17,6 +17,8 @@
    "Wikipedia, Santiago Martínez Cabrejas"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 207540,
   "pob22": 199237,
@@ -24,8 +26,8 @@
   "crec96": 21.72219843639114,
   "crec22": 8303,
   "puesto": 30,
-  "m23_part": 53.29212319133901,
-  "m23_censo": 145757,
+  "m23_part": 53.48440092816371,
+  "m23_censo": 145233,
   "m23_votantes": 77677,
   "m23_esc": 27,
   "m23_may": 14,
@@ -87,9 +89,9 @@
    "2023": "PP"
   },
   "mun_cuenta": {
+   "PP": 8,
    "UCD": 1,
-   "PSOE": 3,
-   "PP": 8
+   "PSOE": 3
   },
   "g26_part": 77.67629794419577,
   "g26_g1": "PP",
@@ -134,14 +136,14 @@
   "gen_n_psoe": 6,
   "gen_n": 17,
   "gen_cuenta": {
+   "PP": 10,
    "UCD": 1,
-   "PSOE": 6,
-   "PP": 10
+   "PSOE": 6
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 13.63521717765348,
-  "dif_part_23_26": 24.384174752856758,
+  "dif_part_23": 13.44293944082878,
+  "dif_part_23_26": 24.19189701603206,
   "secciones": 132,
   "secciones_mapa": 132,
   "sec_sin_m23": 0,
@@ -160,8 +162,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 39.432526480822915,
-  "part_q5": 63.1843279158998,
+  "part_q1": 39.53078279536916,
+  "part_q5": 63.37807816264589,
   "renta_q1_max": 16328.0,
   "renta_q5_min": 26163.0,
   "renta_min": 9414.0,
@@ -169,7 +171,7 @@
   "renta_min_sec": "Sección 03-003",
   "renta_max_sec": "Sección 07-049",
   "part_sec_min": 23.875,
-  "part_sec_max": 71.8348623853211,
+  "part_sec_max": 72.033118675253,
   "part_sec_min_nom": "Sección 06-031",
   "part_sec_max_nom": "Sección 07-033",
   "ciudad_renta_uc": 21038.188808136685,
@@ -249,7 +251,7 @@
     "l3_votos": 13040
    },
    "1999": {
-    "part": 57.177747022994545,
+    "part": 57.21882359911718,
     "n_esc": 27,
     "l1_pct": 45.770211879847984,
     "l1_esc": 13,
@@ -262,7 +264,7 @@
     "l3_votos": 6049
    },
    "2003": {
-    "part": 59.883386593097825,
+    "part": 59.964137850603535,
     "n_esc": 27,
     "l1_pct": 38.35873673942202,
     "l1_esc": 11,
@@ -275,7 +277,7 @@
     "l3_votos": 13827
    },
    "2007": {
-    "part": 51.61772809572542,
+    "part": 51.76182684579171,
     "n_esc": 27,
     "l1_pct": 45.51840209196873,
     "l1_esc": 13,
@@ -288,7 +290,7 @@
     "l3_votos": 5068
    },
    "2011": {
-    "part": 56.364243749046835,
+    "part": 56.59110297709757,
     "n_esc": 27,
     "l1_pct": 58.49736804294727,
     "l1_esc": 18,
@@ -301,7 +303,7 @@
     "l3_votos": 6615
    },
    "2015": {
-    "part": 52.651504469699105,
+    "part": 52.85121861465734,
     "n_esc": 27,
     "l1_pct": 40.356175094705904,
     "l1_esc": 13,
@@ -314,7 +316,7 @@
     "l3_votos": 7422
    },
    "2019": {
-    "part": 54.691334063466094,
+    "part": 54.87619974961747,
     "n_esc": 27,
     "l1_pct": 43.45060548119822,
     "l1_esc": 13,
@@ -327,7 +329,7 @@
     "l3_votos": 6095
    },
    "2023": {
-    "part": 53.29212319133901,
+    "part": 53.48440092816371,
     "n_esc": 27,
     "l1_pct": 48.64440435555671,
     "l1_esc": 15,

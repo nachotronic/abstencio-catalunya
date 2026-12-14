@@ -188,23 +188,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/san-fernando-de-henares-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 70,2 % del censo, 5,4 puntos",
-      "cifra": "70,2",
+      "texto": "desde 1979. En 2023 votó el 71,0 % del censo, 4,6 puntos",
+      "cifra": "71,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-fernando-de-henares-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 70,2 % del censo, 5,4 puntos menos que en",
-      "cifra": "5,4",
+      "texto": "votó el 71,0 % del censo, 4,6 puntos menos que en",
+      "cifra": "4,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-fernando-de-henares-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 64,3 % del censo; en el de",
-      "cifra": "64,3",
+      "texto": "las municipales de 2023 el 65,5 % del censo; en el de",
+      "cifra": "65,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-fernando-de-henares-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 75,5 %. Son datos de barrios,",
-      "cifra": "75,5",
+      "texto": "censo; en el de más renta, el 75,8 %. Son datos de barrios,",
+      "cifra": "75,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-fernando-de-henares-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

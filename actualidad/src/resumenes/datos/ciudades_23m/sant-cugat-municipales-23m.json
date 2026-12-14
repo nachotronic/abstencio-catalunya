@@ -17,6 +17,8 @@
    "Nació Digital, el tripartito de ERC acaba con tres décadas de JxCat (2019)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian. 12-12-2026, 13:00: en las generales, la victoria de 2015 (Democràcia i Llibertat) no fue de CiU; ahora se atribuye al espacio de CiU y Junts. Las cifras no cambian. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 98727,
   "pob22": 95725,
@@ -24,8 +26,8 @@
   "crec96": 109.12306714679092,
   "crec22": 3002,
   "puesto": 72,
-  "m23_part": 57.41155330367926,
-  "m23_censo": 67894,
+  "m23_part": 58.476101893246124,
+  "m23_censo": 66658,
   "m23_votantes": 38979,
   "m23_esc": 25,
   "m23_may": 13,
@@ -155,8 +157,8 @@
   },
   "part_m_menos": 10,
   "part_n": 12,
-  "dif_part_23": 14.992288445568725,
-  "dif_part_23_26": 26.42843219897103,
+  "dif_part_23": 13.927739856001864,
+  "dif_part_23_26": 25.36388360940417,
   "secciones": 52,
   "secciones_mapa": 52,
   "sec_sin_m23": 0,
@@ -180,16 +182,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 55.04778972520908,
-  "part_q5": 61.086600277322574,
+  "part_q1": 55.780871670702176,
+  "part_q5": 62.34401132124019,
   "renta_q1_max": 32046.0,
   "renta_q5_min": 51695.0,
   "renta_min": 25036.0,
   "renta_max": 63712.0,
   "renta_min_sec": "Sección 01-010",
   "renta_max_sec": "Sección 02-001",
-  "part_sec_min": 43.21951219512195,
-  "part_sec_max": 65.72143452877398,
+  "part_sec_min": 44.21157684630739,
+  "part_sec_max": 66.893039049236,
   "part_sec_min_nom": "Sección 06-001",
   "part_sec_max_nom": "Sección 02-001",
   "ciudad_renta_uc": 41826.43941343207,
@@ -269,7 +271,7 @@
     "l3_votos": 3058
    },
    "1999": {
-    "part": 53.946953663259336,
+    "part": 54.333529865300015,
     "n_esc": 25,
     "l1_pct": 31.560417452533635,
     "l1_esc": 9,
@@ -282,7 +284,7 @@
     "l3_votos": 3310
    },
    "2003": {
-    "part": 63.84731899424417,
+    "part": 64.75094215959365,
     "n_esc": 25,
     "l1_pct": 37.228157191911485,
     "l1_esc": 10,
@@ -295,7 +297,7 @@
     "l3_votos": 4418
    },
    "2007": {
-    "part": 56.277555963441635,
+    "part": 57.28346077543866,
     "n_esc": 25,
     "l1_pct": 45.28098225730284,
     "l1_esc": 14,
@@ -308,7 +310,7 @@
     "l3_votos": 3454
    },
    "2011": {
-    "part": 54.42069661608202,
+    "part": 55.48975354337817,
     "n_esc": 25,
     "l1_pct": 46.1075865715041,
     "l1_esc": 15,
@@ -321,7 +323,7 @@
     "l3_votos": 2773
    },
    "2015": {
-    "part": 60.05786582973715,
+    "part": 61.10972506361958,
     "n_esc": 25,
     "l1_pct": 36.969001148105626,
     "l1_esc": 11,
@@ -334,7 +336,7 @@
     "l3_votos": 4727
    },
    "2019": {
-    "part": 69.30688411478752,
+    "part": 70.60900405789693,
     "n_esc": 25,
     "l1_pct": 27.525098012554672,
     "l1_esc": 9,
@@ -347,7 +349,7 @@
     "l3_votos": 5360
    },
    "2023": {
-    "part": 57.41155330367926,
+    "part": 58.476101893246124,
     "n_esc": 25,
     "l1_pct": 28.173575129533678,
     "l1_esc": 9,
@@ -370,7 +372,5 @@
   "espana_mayores65_pct": 20.707317152551976,
   "edad_dif": -3.7176632331398096,
   "crec96_abs": 51517
- },
- "actualizado": "2026-12-12 13:00",
- "correcciones": "12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian. 12-12-2026, 13:00: en las generales, la victoria de 2015 (Democràcia i Llibertat) no fue de CiU; ahora se atribuye al espacio de CiU y Junts. Las cifras no cambian."
+ }
 }

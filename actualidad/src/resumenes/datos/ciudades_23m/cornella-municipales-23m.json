@@ -13,6 +13,8 @@
    "Viquipèdia, llista d'alcaldes de Cornellà de Llobregat"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 93625,
   "pob22": 89039,
@@ -20,8 +22,8 @@
   "crec96": 13.498605891623217,
   "crec22": 4586,
   "puesto": 76,
-  "m23_part": 51.51190963154086,
-  "m23_censo": 63562,
+  "m23_part": 51.73656100875391,
+  "m23_censo": 63286,
   "m23_votantes": 32742,
   "m23_esc": 25,
   "m23_may": 13,
@@ -137,8 +139,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 15.492077849991219,
-  "dif_part_23_26": 27.118261172797915,
+  "dif_part_23": 15.267426472778169,
+  "dif_part_23_26": 26.893609795584865,
   "secciones": 66,
   "secciones_mapa": 66,
   "sec_sin_m23": 0,
@@ -154,16 +156,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 43.44821476034376,
-  "part_q5": 55.44504097202599,
+  "part_q1": 43.64931019136627,
+  "part_q5": 55.69684927618507,
   "renta_q1_max": 19202.0,
   "renta_q5_min": 26460.0,
   "renta_min": 15124.0,
   "renta_max": 33481.0,
   "renta_min_sec": "Sección 05-008",
   "renta_max_sec": "Sección 03-004",
-  "part_sec_min": 37.648809523809526,
-  "part_sec_max": 63.63636363636363,
+  "part_sec_min": 37.987987987987985,
+  "part_sec_max": 63.96551724137931,
   "part_sec_min_nom": "Sección 05-003",
   "part_sec_max_nom": "Sección 04-005",
   "ciudad_renta_uc": 22623.176548713567,
@@ -243,7 +245,7 @@
     "l3_votos": 5345
    },
    "1999": {
-    "part": 50.88847101354207,
+    "part": 50.90924999635425,
     "n_esc": 25,
     "l1_pct": 55.81274831577129,
     "l1_esc": 16,
@@ -256,7 +258,7 @@
     "l3_votos": 3988
    },
    "2003": {
-    "part": 58.17742630315712,
+    "part": 58.2123558661884,
     "n_esc": 25,
     "l1_pct": 52.59986728599867,
     "l1_esc": 14,
@@ -269,7 +271,7 @@
     "l3_votos": 5163
    },
    "2007": {
-    "part": 50.35090582666884,
+    "part": 50.44641397128561,
     "n_esc": 25,
     "l1_pct": 56.629960252818144,
     "l1_esc": 16,
@@ -282,7 +284,7 @@
     "l3_votos": 3521
    },
    "2011": {
-    "part": 50.08866121564378,
+    "part": 50.47485109199206,
     "n_esc": 25,
     "l1_pct": 42.083347213431495,
     "l1_esc": 14,
@@ -295,7 +297,7 @@
     "l3_votos": 3566
    },
    "2015": {
-    "part": 56.2282320841024,
+    "part": 56.52398393004082,
     "n_esc": 25,
     "l1_pct": 38.49995694480324,
     "l1_esc": 11,
@@ -308,7 +310,7 @@
     "l3_votos": 3932
    },
    "2019": {
-    "part": 60.749747027573996,
+    "part": 61.029575272403825,
     "n_esc": 25,
     "l1_pct": 47.448074313745956,
     "l1_esc": 14,
@@ -321,7 +323,7 @@
     "l3_votos": 3813
    },
    "2023": {
-    "part": 51.51190963154086,
+    "part": 51.73656100875391,
     "n_esc": 25,
     "l1_pct": 43.36556581914795,
     "l1_esc": 13,

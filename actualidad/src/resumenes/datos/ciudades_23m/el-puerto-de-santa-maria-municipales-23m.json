@@ -18,6 +18,8 @@
    "Diario Bahía de Cádiz, Beardo, reelegido alcalde (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 90021,
   "pob22": 89435,
@@ -25,8 +27,8 @@
   "crec96": 24.235440242892636,
   "crec22": 586,
   "puesto": 82,
-  "m23_part": 55.13477013111249,
-  "m23_censo": 71084,
+  "m23_part": 55.33014273008344,
+  "m23_censo": 70833,
   "m23_votantes": 39192,
   "m23_esc": 25,
   "m23_may": 13,
@@ -143,8 +145,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 12.59323621144209,
-  "dif_part_23_26": 21.98452220953203,
+  "dif_part_23": 12.397863612471141,
+  "dif_part_23_26": 21.789149610561083,
   "secciones": 65,
   "secciones_mapa": 65,
   "sec_sin_m23": 0,
@@ -161,16 +163,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 44.505836575875485,
-  "part_q5": 62.003336834950254,
+  "part_q1": 44.58216401621453,
+  "part_q5": 62.47431666770438,
   "renta_q1_max": 15903.0,
   "renta_q5_min": 25056.0,
   "renta_min": 12735.0,
   "renta_max": 50173.0,
   "renta_min_sec": "Sección 01-008",
   "renta_max_sec": "Sección 02-001",
-  "part_sec_min": 39.31972789115646,
-  "part_sec_max": 66.64265129682997,
+  "part_sec_min": 39.3732970027248,
+  "part_sec_max": 67.66642282370154,
   "part_sec_min_nom": "Sección 01-010",
   "part_sec_max_nom": "Sección 02-001",
   "ciudad_renta_uc": 21296.679284609694,
@@ -250,7 +252,7 @@
     "l3_votos": 3047
    },
    "1999": {
-    "part": 52.276007745115294,
+    "part": 52.3414230071027,
     "n_esc": 25,
     "l1_pct": 38.699186991869915,
     "l1_esc": 10,
@@ -263,7 +265,7 @@
     "l3_votos": 5317
    },
    "2003": {
-    "part": 51.32500564862335,
+    "part": 51.43125141507908,
     "n_esc": 25,
     "l1_pct": 32.48793413456989,
     "l1_esc": 10,
@@ -276,7 +278,7 @@
     "l3_votos": 4990
    },
    "2007": {
-    "part": 46.8716379009895,
+    "part": 47.06276150627615,
     "n_esc": 25,
     "l1_pct": 38.907462105228994,
     "l1_esc": 11,
@@ -289,7 +291,7 @@
     "l3_votos": 4997
    },
    "2011": {
-    "part": 53.16374962919015,
+    "part": 53.41330750316668,
     "n_esc": 25,
     "l1_pct": 37.953236191121654,
     "l1_esc": 11,
@@ -302,7 +304,7 @@
     "l3_votos": 4886
    },
    "2015": {
-    "part": 51.11107866612159,
+    "part": 51.33292275206757,
     "n_esc": 25,
     "l1_pct": 31.327729157070475,
     "l1_esc": 9,
@@ -315,7 +317,7 @@
     "l3_votos": 5277
    },
    "2019": {
-    "part": 53.42319150782402,
+    "part": 53.642739932910274,
     "n_esc": 25,
     "l1_pct": 29.392988678215797,
     "l1_esc": 9,
@@ -328,7 +330,7 @@
     "l3_votos": 4070
    },
    "2023": {
-    "part": 55.13477013111249,
+    "part": 55.33014273008344,
     "n_esc": 25,
     "l1_pct": 46.549505969534785,
     "l1_esc": 14,

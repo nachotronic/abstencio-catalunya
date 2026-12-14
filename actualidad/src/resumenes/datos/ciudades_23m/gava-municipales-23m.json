@@ -18,6 +18,8 @@
    "3Cat, resultados de Gavà (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 48462,
   "pob22": 46974,
@@ -25,8 +27,8 @@
   "crec96": 27.581940239568258,
   "crec22": 1488,
   "puesto": 158,
-  "m23_part": 48.11372177754827,
-  "m23_censo": 34857,
+  "m23_part": 48.511758410228225,
+  "m23_censo": 34571,
   "m23_votantes": 16771,
   "m23_esc": 21,
   "m23_may": 11,
@@ -134,8 +136,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 18.069923669295044,
-  "dif_part_23_26": 30.12574708692059,
+  "dif_part_23": 17.67188703661509,
+  "dif_part_23_26": 29.727710454240636,
   "secciones": 29,
   "secciones_mapa": 29,
   "sec_sin_m23": 0,
@@ -155,17 +157,17 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 43.36359706009512,
-  "part_q5": 47.5035297137723,
+  "part_q1": 43.53928519751121,
+  "part_q5": 48.4107259646828,
   "renta_q1_max": 22681.0,
   "renta_q5_min": 28137.0,
   "renta_min": 20823.0,
   "renta_max": 49282.0,
   "renta_min_sec": "Sección 03-005",
   "renta_max_sec": "Sección 01-008",
-  "part_sec_min": 38.70779976717113,
-  "part_sec_max": 59.774436090225564,
-  "part_sec_min_nom": "Sección 01-007",
+  "part_sec_min": 38.92663043478261,
+  "part_sec_max": 60.22727272727273,
+  "part_sec_min_nom": "Sección 03-005",
   "part_sec_max_nom": "Sección 03-007",
   "ciudad_renta_uc": 27474.277885356154,
   "espana_renta_uc": 23525.663528343353,
@@ -244,7 +246,7 @@
     "l3_votos": 2373
    },
    "1999": {
-    "part": 48.74566037735849,
+    "part": 48.832637754793446,
     "n_esc": 21,
     "l1_pct": 59.03494590225096,
     "l1_esc": 15,
@@ -257,7 +259,7 @@
     "l3_votos": 1829
    },
    "2003": {
-    "part": 54.35508434864105,
+    "part": 54.5660355168764,
     "n_esc": 21,
     "l1_pct": 50.3674483951151,
     "l1_esc": 12,
@@ -270,7 +272,7 @@
     "l3_votos": 1755
    },
    "2007": {
-    "part": 45.208973392846794,
+    "part": 45.53761714302397,
     "n_esc": 21,
     "l1_pct": 48.68981541241771,
     "l1_esc": 12,
@@ -283,7 +285,7 @@
     "l3_votos": 1582
    },
    "2011": {
-    "part": 49.236743041764235,
+    "part": 49.67552857441909,
     "n_esc": 21,
     "l1_pct": 35.12851897184822,
     "l1_esc": 9,
@@ -296,7 +298,7 @@
     "l3_votos": 2283
    },
    "2015": {
-    "part": 53.66837964172691,
+    "part": 54.070260625383916,
     "n_esc": 21,
     "l1_pct": 30.652528548123982,
     "l1_esc": 8,
@@ -309,7 +311,7 @@
     "l3_votos": 2232
    },
    "2019": {
-    "part": 60.227404235620874,
+    "part": 60.690962099125365,
     "n_esc": 21,
     "l1_pct": 42.063147746444926,
     "l1_esc": 11,
@@ -322,7 +324,7 @@
     "l3_votos": 2363
    },
    "2023": {
-    "part": 48.11372177754827,
+    "part": 48.511758410228225,
     "n_esc": 21,
     "l1_pct": 40.129234857177366,
     "l1_esc": 10,

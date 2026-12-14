@@ -198,23 +198,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mazarron-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 56,0 % del censo, 7,8 puntos",
-      "cifra": "56,0",
+      "texto": "desde 1979. En 2023 votó el 61,4 % del censo, 2,4 puntos",
+      "cifra": "61,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mazarron-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 56,0 % del censo, 7,8 puntos menos que en",
-      "cifra": "7,8",
+      "texto": "votó el 61,4 % del censo, 2,4 puntos menos que en",
+      "cifra": "2,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mazarron-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 55,8 % del censo; en el de",
-      "cifra": "55,8",
+      "texto": "las municipales de 2023 el 58,9 % del censo; en el de",
+      "cifra": "58,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mazarron-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 57,6 %. Son datos de barrios,",
-      "cifra": "57,6",
+      "texto": "censo; en el de más renta, el 64,7 %. Son datos de barrios,",
+      "cifra": "64,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mazarron-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

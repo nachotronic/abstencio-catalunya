@@ -178,28 +178,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 58,0 % del censo, 13,1 puntos",
-      "cifra": "58,0",
+      "texto": "desde 1979. En 2023 votó el 58,3 % del censo, 12,8 puntos",
+      "cifra": "58,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 58,0 % del censo, 13,1 puntos menos que en",
-      "cifra": "13,1",
+      "texto": "votó el 58,3 % del censo, 12,8 puntos menos que en",
+      "cifra": "12,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 44,6 % del censo; en el de",
-      "cifra": "44,6",
+      "texto": "las municipales de 2023 el 44,8 % del censo; en el de",
+      "cifra": "44,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 70,2 %. La sección que menos",
-      "cifra": "70,2",
+      "texto": "censo; en el de más renta, el 70,5 %. La sección que menos",
+      "cifra": "70,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "distrito Sur, se quedó en el 22,3 %. Son datos de barrios,",
-      "cifra": "22,3",
+      "texto": "distrito Sur, se quedó en el 22,4 %. Son datos de barrios,",
+      "cifra": "22,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cordoba-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

@@ -18,6 +18,8 @@
    "A Quien la Sierra, Carla Greciano, nueva alcaldesa de Galapagar (junio de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 37226,
   "pob22": 34834,
@@ -25,8 +27,8 @@
   "crec96": 125.57110828334244,
   "crec22": 2392,
   "puesto": 212,
-  "m23_part": 65.80076539487418,
-  "m23_censo": 25869,
+  "m23_part": 68.25454108023578,
+  "m23_censo": 24939,
   "m23_votantes": 17022,
   "m23_esc": 21,
   "m23_may": 11,
@@ -80,9 +82,9 @@
    "2023": "PP"
   },
   "mun_cuenta": {
+   "PP": 10,
    "UCD": 1,
-   "PSOE": 1,
-   "PP": 10
+   "PSOE": 1
   },
   "g26_part": 83.8923601793997,
   "g26_g1": "PP",
@@ -128,13 +130,13 @@
   "gen_n_psoe": 5,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 5,
-   "PP": 12
+   "PP": 12,
+   "PSOE": 5
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 9.98564640649711,
-  "dif_part_23_26": 18.091594784525526,
+  "dif_part_23": 7.531870721135505,
+  "dif_part_23_26": 15.63781909916392,
   "secciones": 13,
   "secciones_mapa": 13,
   "sec_sin_m23": 0,
@@ -151,17 +153,17 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 59.34642482386449,
-  "part_q5": 74.57291853983097,
+  "part_q1": 62.101960784313725,
+  "part_q5": 76.47058823529412,
   "renta_q1_max": 21599.0,
   "renta_q5_min": 34984.0,
   "renta_min": 18388.0,
   "renta_max": 41736.0,
   "renta_min_sec": "Sección 01-011",
   "renta_max_sec": "Sección 01-008",
-  "part_sec_min": 56.07843137254902,
-  "part_sec_max": 77.40948495665477,
-  "part_sec_min_nom": "Sección 01-003",
+  "part_sec_min": 60.0293542074364,
+  "part_sec_max": 79.18622848200313,
+  "part_sec_min_nom": "Sección 01-004",
   "part_sec_max_nom": "Sección 01-008",
   "ciudad_renta_uc": 27956.296343525628,
   "espana_renta_uc": 23525.663528343353,
@@ -240,7 +242,7 @@
     "l3_votos": 904
    },
    "1999": {
-    "part": 61.58199275131939,
+    "part": 61.91663470144483,
     "n_esc": 17,
     "l1_pct": 38.34688346883469,
     "l1_esc": 8,
@@ -253,7 +255,7 @@
     "l3_votos": 781
    },
    "2003": {
-    "part": 68.49074226690841,
+    "part": 68.99490812486164,
     "n_esc": 21,
     "l1_pct": 44.84178237003552,
     "l1_esc": 12,
@@ -266,7 +268,7 @@
     "l3_votos": 732
    },
    "2007": {
-    "part": 66.30082945579608,
+    "part": 67.66983274829651,
     "n_esc": 21,
     "l1_pct": 38.39722353683546,
     "l1_esc": 9,
@@ -279,7 +281,7 @@
     "l3_votos": 1504
    },
    "2011": {
-    "part": 65.98426689413326,
+    "part": 68.54386137639067,
     "n_esc": 21,
     "l1_pct": 39.49376375641966,
     "l1_esc": 10,
@@ -292,7 +294,7 @@
     "l3_votos": 1699
    },
    "2015": {
-    "part": 63.97194213064446,
+    "part": 66.76427525622255,
     "n_esc": 21,
     "l1_pct": 38.45136132581297,
     "l1_esc": 10,
@@ -305,7 +307,7 @@
     "l3_votos": 1729
    },
    "2019": {
-    "part": 63.76343646544325,
+    "part": 66.28569000679809,
     "n_esc": 21,
     "l1_pct": 26.954108306977343,
     "l1_esc": 6,
@@ -318,7 +320,7 @@
     "l3_votos": 2694
    },
    "2023": {
-    "part": 65.80076539487418,
+    "part": 68.25454108023578,
     "n_esc": 21,
     "l1_pct": 41.17016205910391,
     "l1_esc": 10,

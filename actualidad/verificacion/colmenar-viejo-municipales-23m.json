@@ -173,23 +173,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 68,7 % del censo, 6,0 puntos",
-      "cifra": "68,7",
+      "texto": "desde 1979. En 2023 votó el 69,3 % del censo, 5,4 puntos",
+      "cifra": "69,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 68,7 % del censo, 6,0 puntos menos que en",
-      "cifra": "6,0",
+      "texto": "votó el 69,3 % del censo, 5,4 puntos menos que en",
+      "cifra": "5,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 59,9 % del censo; en el de",
-      "cifra": "59,9",
+      "texto": "las municipales de 2023 el 60,4 % del censo; en el de",
+      "cifra": "60,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 72,3 %. Son datos de barrios,",
-      "cifra": "72,3",
+      "texto": "censo; en el de más renta, el 73,1 %. Son datos de barrios,",
+      "cifra": "73,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/colmenar-viejo-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

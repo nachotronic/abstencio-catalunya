@@ -188,23 +188,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/eivissa-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 46,4 % del censo, 13,3 puntos",
-      "cifra": "46,4",
+      "texto": "desde 1979. En 2023 votó el 48,3 % del censo, 11,4 puntos",
+      "cifra": "48,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/eivissa-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 46,4 % del censo, 13,3 puntos menos que en",
-      "cifra": "13,3",
+      "texto": "votó el 48,3 % del censo, 11,4 puntos menos que en",
+      "cifra": "11,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/eivissa-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 38,0 % del censo; en el de",
-      "cifra": "38,0",
+      "texto": "las municipales de 2023 el 40,3 % del censo; en el de",
+      "cifra": "40,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/eivissa-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 49,9 %. Son datos de barrios,",
-      "cifra": "49,9",
+      "texto": "censo; en el de más renta, el 51,8 %. Son datos de barrios,",
+      "cifra": "51,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/eivissa-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

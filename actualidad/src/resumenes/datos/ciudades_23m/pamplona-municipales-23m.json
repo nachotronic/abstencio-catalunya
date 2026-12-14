@@ -21,6 +21,8 @@
    "Ayuntamiento de Pamplona, Joseba Asiron (EH Bildu), nuevo alcalde de Pamplona (28-12-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 211402,
   "pob22": 203418,
@@ -28,8 +30,8 @@
   "crec96": 27.13692047702958,
   "crec22": 7984,
   "puesto": 29,
-  "m23_part": 66.31359509553064,
-  "m23_censo": 153982,
+  "m23_part": 66.62773398757635,
+  "m23_censo": 153256,
   "m23_votantes": 102111,
   "m23_esc": 27,
   "m23_may": 14,
@@ -148,8 +150,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 3.891590540819891,
-  "dif_part_23_26": 13.520263212844853,
+  "dif_part_23": 3.5774516487741863,
+  "dif_part_23_26": 13.206124320799148,
   "secciones": 151,
   "secciones_mapa": 151,
   "sec_sin_m23": 0,
@@ -282,15 +284,15 @@
   },
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 56.89279302385227,
-  "part_q5": 74.61674222237602,
+  "part_q1": 57.25624314383429,
+  "part_q5": 74.8602576120543,
   "renta_q1_max": 22384.0,
   "renta_q5_min": 33631.0,
   "renta_min": 15190.0,
   "renta_max": 45432.0,
   "renta_min_sec": "Etxabakoitz · secc. 04-012",
   "renta_max_sec": "Segundo Ensanche · secc. 02-002",
-  "part_sec_min": 44.15422885572139,
+  "part_sec_min": 44.48621553884712,
   "part_sec_max": 82.19800181653042,
   "part_sec_min_nom": "Etxabakoitz · secc. 04-012",
   "part_sec_max_nom": "Iturrama · secc. 04-024",
@@ -371,7 +373,7 @@
     "l3_votos": 14973
    },
    "1999": {
-    "part": 60.75366717248356,
+    "part": 60.79941281059978,
     "n_esc": 27,
     "l1_pct": 40.55137057961917,
     "l1_esc": 12,
@@ -384,7 +386,7 @@
     "l3_votos": 14186
    },
    "2003": {
-    "part": 67.20671405593318,
+    "part": 67.32942177865279,
     "n_esc": 27,
     "l1_pct": 42.29765814431724,
     "l1_esc": 13,
@@ -397,7 +399,7 @@
     "l3_votos": 10380
    },
    "2007": {
-    "part": 71.70008203445447,
+    "part": 71.97926000105413,
     "n_esc": 27,
     "l1_pct": 42.85504263451926,
     "l1_esc": 13,
@@ -410,7 +412,7 @@
     "l3_votos": 16578
    },
    "2011": {
-    "part": 66.54965307297809,
+    "part": 66.92268975930612,
     "n_esc": 27,
     "l1_pct": 35.796653876948355,
     "l1_esc": 11,
@@ -423,7 +425,7 @@
     "l3_votos": 11269
    },
    "2015": {
-    "part": 69.27748438139591,
+    "part": 69.64435089991635,
     "n_esc": 27,
     "l1_pct": 31.032900965264155,
     "l1_esc": 10,
@@ -436,7 +438,7 @@
     "l3_votos": 16114
    },
    "2019": {
-    "part": 70.71803669412397,
+    "part": 71.09417170241058,
     "n_esc": 27,
     "l1_pct": 40.575115515846825,
     "l1_esc": 13,
@@ -449,7 +451,7 @@
     "l3_votos": 17417
    },
    "2023": {
-    "part": 66.31359509553064,
+    "part": 66.62773398757635,
     "n_esc": 27,
     "l1_pct": 30.30371847785304,
     "l1_esc": 9,

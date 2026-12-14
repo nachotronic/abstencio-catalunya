@@ -183,24 +183,24 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/teruel-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 67,3 % del censo, 6,0 puntos",
-      "cifra": "67,3",
+      "texto": "desde 1979. En 2023 votó el 67,8 % del censo, 5,6 puntos",
+      "cifra": "67,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/teruel-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 67,3 % del censo, 6,0 puntos menos que en",
-      "cifra": "6,0",
+      "texto": "votó el 67,8 % del censo, 5,6 puntos menos que en",
+      "cifra": "5,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/teruel-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 62,4 % del censo; en el de",
-      "cifra": "62,4",
+      "texto": "las municipales de 2023 el 62,9 % del censo; en el de",
+      "cifra": "62,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/teruel-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 74,0 %. Son datos de barrios,",
-      "cifra": "74,0",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/teruel-municipales-23m.json')['variables'][\"g26_PODEMOS_votos\"])"
+      "texto": "censo; en el de más renta, el 74,2 %. Son datos de barrios,",
+      "cifra": "74,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/teruel-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
       "texto": "Teruel tenía 28.994 habitantes en 1996 y",

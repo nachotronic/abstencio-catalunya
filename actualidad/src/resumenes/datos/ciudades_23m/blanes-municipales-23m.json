@@ -14,6 +14,8 @@
    "Wikipedia, Blanes (alcaldes desde 1979, municipales e investidura de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 42985,
   "pob22": 40579,
@@ -21,8 +23,8 @@
   "crec96": 55.107711182477544,
   "crec22": 2406,
   "puesto": 173,
-  "m23_part": 46.83440448516341,
-  "m23_censo": 29252,
+  "m23_part": 47.58762027163153,
+  "m23_censo": 28789,
   "m23_votantes": 13700,
   "m23_esc": 21,
   "m23_may": 11,
@@ -144,8 +146,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 16.63269474609408,
-  "dif_part_23_26": 27.229301089927908,
+  "dif_part_23": 15.879478959625963,
+  "dif_part_23_26": 26.47608530345979,
   "secciones": 22,
   "secciones_mapa": 22,
   "sec_sin_m23": 0,
@@ -165,16 +167,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 40.3723008190618,
-  "part_q5": 55.06656804733728,
+  "part_q1": 41.269599634647584,
+  "part_q5": 55.893393393393396,
   "renta_q1_max": 19296.0,
   "renta_q5_min": 24736.0,
   "renta_min": 16699.0,
   "renta_max": 38458.0,
   "renta_min_sec": "Sección 02-010",
   "renta_max_sec": "Sección 01-007",
-  "part_sec_min": 37.811791383219955,
-  "part_sec_max": 57.57575757575758,
+  "part_sec_min": 38.53264009243212,
+  "part_sec_max": 57.96610169491525,
   "part_sec_min_nom": "Sección 02-010",
   "part_sec_max_nom": "Sección 02-008",
   "ciudad_renta_uc": 21546.748946965345,
@@ -254,7 +256,7 @@
     "l3_votos": 1369
    },
    "1999": {
-    "part": 56.45154630661877,
+    "part": 56.78920041536864,
     "n_esc": 21,
     "l1_pct": 38.05590382771591,
     "l1_esc": 9,
@@ -267,7 +269,7 @@
     "l3_votos": 1255
    },
    "2003": {
-    "part": 60.05570605517189,
+    "part": 60.65510597302505,
     "n_esc": 21,
     "l1_pct": 35.95606079959126,
     "l1_esc": 8,
@@ -280,7 +282,7 @@
     "l3_votos": 1908
    },
    "2007": {
-    "part": 52.30591713842715,
+    "part": 53.073320649787796,
     "n_esc": 21,
     "l1_pct": 34.07797974191758,
     "l1_esc": 8,
@@ -293,7 +295,7 @@
     "l3_votos": 1319
    },
    "2011": {
-    "part": 49.860754070265635,
+    "part": 50.84653194975423,
     "n_esc": 21,
     "l1_pct": 33.6078117029804,
     "l1_esc": 9,
@@ -306,7 +308,7 @@
     "l3_votos": 1967
    },
    "2015": {
-    "part": 53.3021027790497,
+    "part": 54.273213068895025,
     "n_esc": 21,
     "l1_pct": 17.465730524908057,
     "l1_esc": 4,
@@ -319,7 +321,7 @@
     "l3_votos": 2458
    },
    "2019": {
-    "part": 57.49680986814121,
+    "part": 58.63577212261423,
     "n_esc": 21,
     "l1_pct": 20.257872551450532,
     "l1_esc": 5,
@@ -332,7 +334,7 @@
     "l3_votos": 2951
    },
    "2023": {
-    "part": 46.83440448516341,
+    "part": 47.58762027163153,
     "n_esc": 21,
     "l1_pct": 22.018484288354898,
     "l1_esc": 6,

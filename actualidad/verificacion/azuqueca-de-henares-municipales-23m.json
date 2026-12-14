@@ -188,23 +188,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/azuqueca-de-henares-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 62,7 % del censo, 8,3 puntos",
-      "cifra": "62,7",
+      "texto": "desde 1979. En 2023 votó el 63,6 % del censo, 7,4 puntos",
+      "cifra": "63,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/azuqueca-de-henares-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 62,7 % del censo, 8,3 puntos menos que en",
-      "cifra": "8,3",
+      "texto": "votó el 63,6 % del censo, 7,4 puntos menos que en",
+      "cifra": "7,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/azuqueca-de-henares-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 55,8 % del censo; en el de",
-      "cifra": "55,8",
+      "texto": "las municipales de 2023 el 57,0 % del censo; en el de",
+      "cifra": "57,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/azuqueca-de-henares-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 72,6 %. Son datos de barrios,",
-      "cifra": "72,6",
+      "texto": "censo; en el de más renta, el 73,0 %. Son datos de barrios,",
+      "cifra": "73,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/azuqueca-de-henares-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

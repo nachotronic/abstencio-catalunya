@@ -17,6 +17,8 @@
    "Diario Bahía de Cádiz, investidura de Román (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 92494,
   "pob22": 87493,
@@ -24,8 +26,8 @@
   "crec96": 74.5136884209732,
   "crec22": 5001,
   "puesto": 80,
-  "m23_part": 47.769970092046805,
-  "m23_censo": 68878,
+  "m23_part": 48.011148076810834,
+  "m23_censo": 68532,
   "m23_votantes": 32903,
   "m23_esc": 25,
   "m23_may": 13,
@@ -133,8 +135,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 14.819684171836798,
-  "dif_part_23_26": 26.939631235489983,
+  "dif_part_23": 14.578506187072769,
+  "dif_part_23_26": 26.698453250725954,
   "secciones": 56,
   "secciones_mapa": 56,
   "sec_sin_m23": 0,
@@ -153,17 +155,17 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 42.991484635320255,
-  "part_q5": 54.07934131736527,
+  "part_q1": 43.157660001486654,
+  "part_q5": 54.5248726495189,
   "renta_q1_max": 15654.0,
   "renta_q5_min": 21142.0,
   "renta_min": 13227.0,
   "renta_max": 28310.0,
   "renta_min_sec": "Sección 04-005",
   "renta_max_sec": "Sección 05-001",
-  "part_sec_min": 31.84656556645852,
+  "part_sec_min": 31.98501872659176,
   "part_sec_max": 59.62343096234309,
-  "part_sec_min_nom": "Sección 05-014",
+  "part_sec_min_nom": "Sección 05-012",
   "part_sec_max_nom": "Sección 01-005",
   "ciudad_renta_uc": 18755.10110694578,
   "espana_renta_uc": 23525.663528343353,
@@ -242,7 +244,7 @@
     "l3_votos": 2573
    },
    "1999": {
-    "part": 45.227838964304844,
+    "part": 45.27211280736511,
     "n_esc": 25,
     "l1_pct": 62.20676769773718,
     "l1_esc": 19,
@@ -255,7 +257,7 @@
     "l3_votos": 906
    },
    "2003": {
-    "part": 45.34028081619665,
+    "part": 45.44421631749955,
     "n_esc": 25,
     "l1_pct": 58.10198424919706,
     "l1_esc": 16,
@@ -268,7 +270,7 @@
     "l3_votos": 1863
    },
    "2007": {
-    "part": 43.441217447218946,
+    "part": 43.66192126097338,
     "n_esc": 25,
     "l1_pct": 39.67279320860463,
     "l1_esc": 11,
@@ -281,7 +283,7 @@
     "l3_votos": 2675
    },
    "2011": {
-    "part": 51.9940545776412,
+    "part": 52.37806827167348,
     "n_esc": 25,
     "l1_pct": 37.25886339937435,
     "l1_esc": 11,
@@ -294,7 +296,7 @@
     "l3_votos": 2856
    },
    "2015": {
-    "part": 48.34016979872174,
+    "part": 48.68227231971308,
     "n_esc": 25,
     "l1_pct": 36.78931987247609,
     "l1_esc": 11,
@@ -307,7 +309,7 @@
     "l3_votos": 3357
    },
    "2019": {
-    "part": 46.31850894999077,
+    "part": 46.63982657169402,
     "n_esc": 25,
     "l1_pct": 33.187276315349365,
     "l1_esc": 9,
@@ -320,7 +322,7 @@
     "l3_votos": 4070
    },
    "2023": {
-    "part": 47.769970092046805,
+    "part": 48.011148076810834,
     "n_esc": 25,
     "l1_pct": 39.52358998002151,
     "l1_esc": 11,

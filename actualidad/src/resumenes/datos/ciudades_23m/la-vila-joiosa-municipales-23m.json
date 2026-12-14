@@ -14,6 +14,8 @@
    "Wikipedia, Villajoyosa (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 38264,
   "pob22": 34828,
@@ -21,8 +23,8 @@
   "crec96": 67.34015568967024,
   "crec22": 3436,
   "puesto": 203,
-  "m23_part": 61.05482474058338,
-  "m23_censo": 24478,
+  "m23_part": 62.18274111675127,
+  "m23_censo": 24034,
   "m23_votantes": 14945,
   "m23_esc": 21,
   "m23_may": 11,
@@ -134,8 +136,8 @@
   },
   "part_m_menos": 10,
   "part_n": 12,
-  "dif_part_23": 5.832339742306836,
-  "dif_part_23_26": 15.0856412915794,
+  "dif_part_23": 4.704423366138947,
+  "dif_part_23_26": 13.95772491541151,
   "secciones": 19,
   "secciones_mapa": 19,
   "sec_sin_m23": 0,
@@ -152,16 +154,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 54.18666666666667,
-  "part_q5": 68.36560364464692,
+  "part_q1": 55.55960627050674,
+  "part_q5": 69.6143809799942,
   "renta_q1_max": 17318.0,
   "renta_q5_min": 22014.0,
   "renta_min": 16203.0,
   "renta_max": 28554.0,
   "renta_min_sec": "Sección 03-005",
   "renta_max_sec": "Sección 01-010",
-  "part_sec_min": 39.46731234866828,
-  "part_sec_max": 75.43035993740219,
+  "part_sec_min": 41.55513065646909,
+  "part_sec_max": 76.5079365079365,
   "part_sec_min_nom": "Sección 03-005",
   "part_sec_max_nom": "Sección 01-002",
   "ciudad_renta_uc": 19408.788853075475,
@@ -241,7 +243,7 @@
     "l3_votos": 1507
    },
    "1999": {
-    "part": 71.81837561287571,
+    "part": 72.11430406164713,
     "n_esc": 21,
     "l1_pct": 48.891377379619264,
     "l1_esc": 12,
@@ -254,7 +256,7 @@
     "l3_votos": 975
    },
    "2003": {
-    "part": 70.71037152481021,
+    "part": 71.86653722344285,
     "n_esc": 21,
     "l1_pct": 49.53130590339892,
     "l1_esc": 12,
@@ -267,7 +269,7 @@
     "l3_votos": 1130
    },
    "2007": {
-    "part": 65.58185850721948,
+    "part": 67.33432475137094,
     "n_esc": 21,
     "l1_pct": 43.18576690527486,
     "l1_esc": 10,
@@ -280,7 +282,7 @@
     "l3_votos": 1260
    },
    "2011": {
-    "part": 64.41041479003131,
+    "part": 66.68739174845672,
     "n_esc": 21,
     "l1_pct": 43.80990954502498,
     "l1_esc": 11,
@@ -293,7 +295,7 @@
     "l3_votos": 1867
    },
    "2015": {
-    "part": 62.089171974522294,
+    "part": 63.882214164008914,
     "n_esc": 21,
     "l1_pct": 24.94580040562277,
     "l1_esc": 6,
@@ -306,7 +308,7 @@
     "l3_votos": 1994
    },
    "2019": {
-    "part": 56.61386545978194,
+    "part": 58.110562101440095,
     "n_esc": 21,
     "l1_pct": 31.474015978890275,
     "l1_esc": 8,
@@ -319,7 +321,7 @@
     "l3_votos": 2048
    },
    "2023": {
-    "part": 61.05482474058338,
+    "part": 62.18274111675127,
     "n_esc": 21,
     "l1_pct": 38.78491998915107,
     "l1_esc": 10,

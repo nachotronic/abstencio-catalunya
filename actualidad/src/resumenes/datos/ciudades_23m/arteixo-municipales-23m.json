@@ -18,6 +18,8 @@
    "El Debate, entrevista a Carlos Calvelo (6 de septiembre de 2025)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 34899,
   "pob22": 33076,
@@ -25,8 +27,8 @@
   "crec96": 66.99684180304335,
   "crec22": 1823,
   "puesto": 228,
-  "m23_part": 55.70480101316345,
-  "m23_censo": 26057,
+  "m23_part": 55.84195745008272,
+  "m23_censo": 25993,
   "m23_votantes": 14515,
   "m23_esc": 21,
   "m23_may": 11,
@@ -130,8 +132,8 @@
   },
   "part_m_menos": 10,
   "part_n": 12,
-  "dif_part_23": 12.786186508019725,
-  "dif_part_23_26": 22.0415625893811,
+  "dif_part_23": 12.649030071100455,
+  "dif_part_23_26": 21.90440615246183,
   "secciones": 19,
   "secciones_mapa": 18,
   "sec_sin_m23": 0,
@@ -148,16 +150,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 52.5678770035983,
-  "part_q5": 61.67189132706374,
+  "part_q1": 52.662624938554806,
+  "part_q5": 61.85286103542234,
   "renta_q1_max": 19382.0,
   "renta_q5_min": 24925.0,
   "renta_min": 18102.0,
   "renta_max": 29141.0,
   "renta_min_sec": "Sección 04-004",
   "renta_max_sec": "Sección 01-005",
-  "part_sec_min": 48.52411807055436,
-  "part_sec_max": 65.37421100090171,
+  "part_sec_min": 48.59408795962509,
+  "part_sec_max": 65.4332129963899,
   "part_sec_min_nom": "Sección 01-004",
   "part_sec_max_nom": "Sección 02-001",
   "ciudad_renta_uc": 21574.0846511356,
@@ -237,7 +239,7 @@
     "l3_votos": 1396
    },
    "1999": {
-    "part": 57.9144908616188,
+    "part": 57.9523187459177,
     "n_esc": 21,
     "l1_pct": 55.99242065371862,
     "l1_esc": 13,
@@ -250,7 +252,7 @@
     "l3_votos": 1242
    },
    "2003": {
-    "part": 58.06145675265554,
+    "part": 58.17732585764516,
     "n_esc": 21,
     "l1_pct": 52.57918552036199,
     "l1_esc": 12,
@@ -263,7 +265,7 @@
     "l3_votos": 2180
    },
    "2007": {
-    "part": 57.50872117757169,
+    "part": 57.646055437100216,
     "n_esc": 21,
     "l1_pct": 34.443783462224864,
     "l1_esc": 8,
@@ -276,7 +278,7 @@
     "l3_votos": 3054
    },
    "2011": {
-    "part": 58.950926389584374,
+    "part": 59.14838385530062,
     "n_esc": 21,
     "l1_pct": 47.29866013542717,
     "l1_esc": 11,
@@ -289,7 +291,7 @@
     "l3_votos": 2185
    },
    "2015": {
-    "part": 58.318688953369566,
+    "part": 58.474020652352074,
     "n_esc": 21,
     "l1_pct": 49.24242424242424,
     "l1_esc": 13,
@@ -302,7 +304,7 @@
     "l3_votos": 1571
    },
    "2019": {
-    "part": 57.44412968209002,
+    "part": 57.60050499072869,
     "n_esc": 21,
     "l1_pct": 52.537561448452536,
     "l1_esc": 12,
@@ -315,7 +317,7 @@
     "l3_votos": 1403
    },
    "2023": {
-    "part": 55.70480101316345,
+    "part": 55.84195745008272,
     "n_esc": 21,
     "l1_pct": 59.577592838660046,
     "l1_esc": 14,

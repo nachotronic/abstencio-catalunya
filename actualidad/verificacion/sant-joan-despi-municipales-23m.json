@@ -188,23 +188,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 57,6 % del censo, 14,8 puntos",
-      "cifra": "57,6",
+      "texto": "desde 1979. En 2023 votó el 58,2 % del censo, 14,2 puntos",
+      "cifra": "58,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 57,6 % del censo, 14,8 puntos menos que en",
-      "cifra": "14,8",
+      "texto": "votó el 58,2 % del censo, 14,2 puntos menos que en",
+      "cifra": "14,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 53,5 % del censo; en el de",
-      "cifra": "53,5",
+      "texto": "las municipales de 2023 el 54,0 % del censo; en el de",
+      "cifra": "54,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 57,7 %. Son datos de barrios,",
-      "cifra": "57,7",
+      "texto": "censo; en el de más renta, el 58,3 %. Son datos de barrios,",
+      "cifra": "58,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-joan-despi-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

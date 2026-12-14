@@ -22,8 +22,8 @@
    "Galiciapress, el BNG ratifica a Lores como candidato (8-5-2026)"
   ]
  ],
- "actualizado": "2026-12-12 15:36",
- "correcciones": "12-12-2026: en el mapa de 2023, el cambio de Ciudadanos desde 2019 sumaba en 2019 la lista Ciudadanos de Galicia (ADCG), que es otro partido. Se corrige.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en el mapa de 2023, el cambio de Ciudadanos desde 2019 sumaba en 2019 la lista Ciudadanos de Galicia (ADCG), que es otro partido. Se corrige. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 83932,
   "pob22": 82828,
@@ -31,8 +31,8 @@
   "crec96": 12.983429132957314,
   "crec22": 1104,
   "puesto": 94,
-  "m23_part": 62.830095414987795,
-  "m23_censo": 66761,
+  "m23_part": 62.96969060093375,
+  "m23_censo": 66613,
   "m23_votantes": 41946,
   "m23_esc": 25,
   "m23_may": 13,
@@ -145,8 +145,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 12.535882881822857,
-  "dif_part_23_26": 18.525008077226218,
+  "dif_part_23": 12.3962876958769,
+  "dif_part_23_26": 18.38541289128026,
   "secciones": 62,
   "secciones_mapa": 62,
   "sec_sin_m23": 0,
@@ -217,8 +217,8 @@
   },
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 59.628728485176175,
-  "part_q5": 66.0239484187903,
+  "part_q1": 59.71482718166231,
+  "part_q5": 66.18244490951619,
   "renta_q1_max": 19472.0,
   "renta_q5_min": 27638.0,
   "renta_min": 15956.0,
@@ -226,7 +226,7 @@
   "renta_min_sec": "Mourente · secc. 04-009",
   "renta_max_sec": "Pontevedra · secc. 02-002",
   "part_sec_min": 52.459016393442624,
-  "part_sec_max": 69.72820993439551,
+  "part_sec_max": 69.85915492957747,
   "part_sec_min_nom": "Lourizán · secc. 03-003",
   "part_sec_max_nom": "Sección 07-001",
   "ciudad_renta_uc": 23940.11908897896,
@@ -306,7 +306,7 @@
     "l3_votos": 7361
    },
    "1999": {
-    "part": 60.330106427755396,
+    "part": 60.36549597653606,
     "n_esc": 25,
     "l1_pct": 38.90840652446675,
     "l1_esc": 11,
@@ -319,7 +319,7 @@
     "l3_votos": 7028
    },
    "2003": {
-    "part": 63.20477695820161,
+    "part": 63.266109751638396,
     "n_esc": 25,
     "l1_pct": 38.92965813495615,
     "l1_esc": 10,
@@ -332,7 +332,7 @@
     "l3_votos": 8004
    },
    "2007": {
-    "part": 60.43600082006424,
+    "part": 60.514575065006156,
     "n_esc": 25,
     "l1_pct": 44.147652229357384,
     "l1_esc": 12,
@@ -345,7 +345,7 @@
     "l3_votos": 9807
    },
    "2011": {
-    "part": 67.30772159030347,
+    "part": 67.4504837183752,
     "n_esc": 25,
     "l1_pct": 39.51782931524429,
     "l1_esc": 11,
@@ -358,7 +358,7 @@
     "l3_votos": 5803
    },
    "2015": {
-    "part": 60.148752399232244,
+    "part": 60.281630874197866,
     "n_esc": 25,
     "l1_pct": 43.0816656559531,
     "l1_esc": 12,
@@ -371,7 +371,7 @@
     "l3_votos": 4277
    },
    "2019": {
-    "part": 62.31348289483491,
+    "part": 62.46059139061963,
     "n_esc": 25,
     "l1_pct": 39.79163652148748,
     "l1_esc": 11,
@@ -384,7 +384,7 @@
     "l3_votos": 5797
    },
    "2023": {
-    "part": 62.830095414987795,
+    "part": 62.96969060093375,
     "n_esc": 25,
     "l1_pct": 38.877363952142034,
     "l1_esc": 11,

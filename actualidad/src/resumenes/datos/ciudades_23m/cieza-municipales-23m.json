@@ -22,6 +22,8 @@
    "Murcia Plaza, el PP rompe con Vox su coalición en Cieza (5 de marzo de 2024)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 35595,
   "pob22": 35298,
@@ -29,8 +31,8 @@
   "crec96": 12.357954545454541,
   "crec22": 297,
   "puesto": 222,
-  "m23_part": 60.10977201197513,
-  "m23_censo": 26054,
+  "m23_part": 60.24620119253703,
+  "m23_censo": 25995,
   "m23_votantes": 15661,
   "m23_esc": 21,
   "m23_may": 11,
@@ -139,8 +141,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.343554643647629,
-  "dif_part_23_26": 19.728287775430367,
+  "dif_part_23": 9.207125463085731,
+  "dif_part_23_26": 19.59185859486847,
   "secciones": 34,
   "secciones_mapa": 34,
   "sec_sin_m23": 0,
@@ -161,16 +163,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 53.97569814538478,
-  "part_q5": 66.6432953549518,
+  "part_q1": 54.07945322511747,
+  "part_q5": 66.7603160667252,
   "renta_q1_max": 16632.0,
   "renta_q5_min": 20072.0,
   "renta_min": 13706.0,
   "renta_max": 22443.0,
   "renta_min_sec": "Sección 01-021",
   "renta_max_sec": "Sección 01-028",
-  "part_sec_min": 46.51162790697674,
-  "part_sec_max": 69.24050632911393,
+  "part_sec_min": 46.875,
+  "part_sec_max": 69.32826362484157,
   "part_sec_min_nom": "Sección 02-001",
   "part_sec_max_nom": "Sección 01-010",
   "ciudad_renta_uc": 18541.679701416575,
@@ -250,7 +252,7 @@
     "l3_votos": 2336
    },
    "1999": {
-    "part": 66.90444461864075,
+    "part": 66.91231233585512,
     "n_esc": 21,
     "l1_pct": 45.0836634541477,
     "l1_esc": 10,
@@ -263,7 +265,7 @@
     "l3_votos": 1601
    },
    "2003": {
-    "part": 66.30092214310727,
+    "part": 66.31124255749698,
     "n_esc": 21,
     "l1_pct": 59.75876544669781,
     "l1_esc": 13,
@@ -276,7 +278,7 @@
     "l3_votos": 1258
    },
    "2007": {
-    "part": 60.62403697996918,
+    "part": 60.677796198480934,
     "n_esc": 21,
     "l1_pct": 56.979126648738635,
     "l1_esc": 13,
@@ -289,7 +291,7 @@
     "l3_votos": 1396
    },
    "2011": {
-    "part": 60.622823984526114,
+    "part": 60.85588909168576,
     "n_esc": 21,
     "l1_pct": 49.608642214891,
     "l1_esc": 12,
@@ -302,7 +304,7 @@
     "l3_votos": 1845
    },
    "2015": {
-    "part": 59.88184747583244,
+    "part": 60.086993340775244,
     "n_esc": 21,
     "l1_pct": 34.61838512547133,
     "l1_esc": 8,
@@ -315,7 +317,7 @@
     "l3_votos": 1819
    },
    "2019": {
-    "part": 57.11973486454199,
+    "part": 57.22558974556967,
     "n_esc": 21,
     "l1_pct": 41.152878798178236,
     "l1_esc": 10,
@@ -328,7 +330,7 @@
     "l3_votos": 1222
    },
    "2023": {
-    "part": 60.10977201197513,
+    "part": 60.24620119253703,
     "n_esc": 21,
     "l1_pct": 39.380844888745564,
     "l1_esc": 9,

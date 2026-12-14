@@ -223,23 +223,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/tarragona-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 51,7 % del censo, 14,3 puntos",
-      "cifra": "51,7",
+      "texto": "desde 1979. En 2023 votó el 52,1 % del censo, 13,8 puntos",
+      "cifra": "52,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tarragona-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 51,7 % del censo, 14,3 puntos menos que en",
-      "cifra": "14,3",
+      "texto": "votó el 52,1 % del censo, 13,8 puntos menos que en",
+      "cifra": "13,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tarragona-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 39,9 % del censo; en el de",
-      "cifra": "39,9",
+      "texto": "las municipales de 2023 el 40,2 % del censo; en el de",
+      "cifra": "40,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tarragona-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 59,0 %. Son datos de barrios,",
-      "cifra": "59,0",
+      "texto": "censo; en el de más renta, el 59,7 %. Son datos de barrios,",
+      "cifra": "59,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tarragona-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

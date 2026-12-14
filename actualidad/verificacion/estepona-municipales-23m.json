@@ -163,23 +163,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 49,4 % del censo, 15,3 puntos",
-      "cifra": "49,4",
+      "texto": "desde 1979. En 2023 votó el 51,9 % del censo, 12,9 puntos",
+      "cifra": "51,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 49,4 % del censo, 15,3 puntos menos que en",
-      "cifra": "15,3",
+      "texto": "votó el 51,9 % del censo, 12,9 puntos menos que en",
+      "cifra": "12,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 49,7 % del censo; en el de",
-      "cifra": "49,7",
+      "texto": "las municipales de 2023 el 51,5 % del censo; en el de",
+      "cifra": "51,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 49,7 %. Son datos de barrios,",
-      "cifra": "49,7",
+      "texto": "censo; en el de más renta, el 53,2 %. Son datos de barrios,",
+      "cifra": "53,2",
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/estepona-municipales-23m.json')['variables']['part_q5']"
     },
     {

@@ -213,23 +213,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 59,8 % del censo, 9,8 puntos",
-      "cifra": "59,8",
+      "texto": "desde 1979. En 2023 votó el 60,0 % del censo, 9,6 puntos",
+      "cifra": "60,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 59,8 % del censo, 9,8 puntos menos que en",
-      "cifra": "9,8",
+      "texto": "votó el 60,0 % del censo, 9,6 puntos menos que en",
+      "cifra": "9,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 55,4 % del censo; en el de",
-      "cifra": "55,4",
+      "texto": "las municipales de 2023 el 55,5 % del censo; en el de",
+      "cifra": "55,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 64,2 %. Son datos de barrios,",
-      "cifra": "64,2",
+      "texto": "censo; en el de más renta, el 64,3 %. Son datos de barrios,",
+      "cifra": "64,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zamora-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

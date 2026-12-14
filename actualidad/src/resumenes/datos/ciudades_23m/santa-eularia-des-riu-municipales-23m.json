@@ -18,6 +18,8 @@
    "Noudiari, el segundo mandato de Carmen Ferrer (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 43245,
   "pob22": 40548,
@@ -25,8 +27,8 @@
   "crec96": 122.31647131400369,
   "crec22": 2697,
   "puesto": 171,
-  "m23_part": 42.62320467655143,
-  "m23_censo": 25831,
+  "m23_part": 44.11941494690443,
+  "m23_censo": 24955,
   "m23_votantes": 11010,
   "m23_esc": 21,
   "m23_may": 11,
@@ -120,8 +122,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 15.685191000921556,
-  "dif_part_23_26": 25.309031296054606,
+  "dif_part_23": 14.18898073056856,
+  "dif_part_23_26": 23.81282102570161,
   "secciones": 18,
   "secciones_mapa": 18,
   "sec_sin_m23": 0,
@@ -138,16 +140,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 33.38274533056626,
-  "part_q5": 46.99029126213592,
+  "part_q1": 34.925558312655085,
+  "part_q5": 48.71665827881228,
   "renta_q1_max": 24989.0,
   "renta_q5_min": 33485.0,
   "renta_min": 24535.0,
   "renta_max": 35943.0,
   "renta_min_sec": "Sección 02-001",
   "renta_max_sec": "Sección 04-001",
-  "part_sec_min": 30.47091412742382,
-  "part_sec_max": 54.40047253396338,
+  "part_sec_min": 31.976744186046513,
+  "part_sec_max": 55.98784194528876,
   "part_sec_min_nom": "Sección 02-001",
   "part_sec_max_nom": "Sección 03-001",
   "ciudad_renta_uc": 28390.235918845676,
@@ -227,7 +229,7 @@
     "l3_votos": 410
    },
    "1999": {
-    "part": 54.3674210492186,
+    "part": 55.52317880794702,
     "n_esc": 21,
     "l1_pct": 57.540547083030745,
     "l1_esc": 13,
@@ -240,7 +242,7 @@
     "l3_votos": 285
    },
    "2003": {
-    "part": 55.032375326593204,
+    "part": 56.429819452533486,
     "n_esc": 21,
     "l1_pct": 59.04016692749087,
     "l1_esc": 14,
@@ -253,7 +255,7 @@
     "l3_votos": 358
    },
    "2007": {
-    "part": 50.16115004860081,
+    "part": 51.92501191547953,
     "n_esc": 21,
     "l1_pct": 60.728995057660626,
     "l1_esc": 13,
@@ -263,7 +265,7 @@
     "l2_votos": 3550
    },
    "2011": {
-    "part": 46.67699967122258,
+    "part": 48.51117836571317,
     "n_esc": 21,
     "l1_pct": 60.04507734863231,
     "l1_esc": 14,
@@ -276,7 +278,7 @@
     "l3_votos": 578
    },
    "2015": {
-    "part": 44.361943116033224,
+    "part": 46.03831084022638,
     "n_esc": 21,
     "l1_pct": 48.27022871420334,
     "l1_esc": 12,
@@ -289,7 +291,7 @@
     "l3_votos": 1589
    },
    "2019": {
-    "part": 46.42098087179693,
+    "part": 48.36432003342386,
     "n_esc": 21,
     "l1_pct": 51.56903765690377,
     "l1_esc": 13,
@@ -302,7 +304,7 @@
     "l3_votos": 1248
    },
    "2023": {
-    "part": 42.62320467655143,
+    "part": 44.11941494690443,
     "n_esc": 21,
     "l1_pct": 62.160915298025465,
     "l1_esc": 14,

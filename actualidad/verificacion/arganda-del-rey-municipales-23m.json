@@ -173,23 +173,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 60,7 % del censo, 12,7 puntos",
-      "cifra": "60,7",
+      "texto": "desde 1979. En 2023 votó el 65,5 % del censo, 7,9 puntos",
+      "cifra": "65,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 60,7 % del censo, 12,7 puntos menos que en",
-      "cifra": "12,7",
+      "texto": "votó el 65,5 % del censo, 7,9 puntos menos que en",
+      "cifra": "7,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 52,7 % del censo; en el de",
-      "cifra": "52,7",
+      "texto": "las municipales de 2023 el 58,7 % del censo; en el de",
+      "cifra": "58,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 70,2 %. Son datos de barrios,",
-      "cifra": "70,2",
+      "texto": "censo; en el de más renta, el 72,6 %. Son datos de barrios,",
+      "cifra": "72,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arganda-del-rey-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

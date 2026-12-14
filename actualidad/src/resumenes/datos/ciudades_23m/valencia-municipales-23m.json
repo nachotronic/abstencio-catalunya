@@ -17,6 +17,8 @@
    "VilaWeb, el PP recupera la alcaldía de València con María José Catalá (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 850520,
   "pob22": 792492,
@@ -24,8 +26,8 @@
   "crec96": 13.906436868122075,
   "crec22": 58028,
   "puesto": 3,
-  "m23_part": 71.49888173825482,
-  "m23_censo": 583942,
+  "m23_part": 72.09769777513763,
+  "m23_censo": 579092,
   "m23_votantes": 417512,
   "m23_esc": 33,
   "m23_may": 17,
@@ -156,8 +158,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 4.593183857873569,
-  "dif_part_23_26": 11.393323546332994,
+  "dif_part_23": 3.9943678209907603,
+  "dif_part_23_26": 10.794507509450185,
   "secciones": 591,
   "secciones_mapa": 591,
   "sec_sin_m23": 0,
@@ -603,8 +605,8 @@
   },
   "sec_sin_g26": 8,
   "renta_anyo": 2024,
-  "part_q1": 60.62594024336831,
-  "part_q5": 79.36165086855026,
+  "part_q1": 61.12236376028338,
+  "part_q5": 80.12850085136007,
   "renta_q1_max": 19183.0,
   "renta_q5_min": 30037.0,
   "renta_min": 12879.0,
@@ -612,7 +614,7 @@
   "renta_min_sec": "els Orriols · secc. 15-007",
   "renta_max_sec": "Exposició · secc. 06-006",
   "part_sec_min": 45.223700120918984,
-  "part_sec_max": 90.5940594059406,
+  "part_sec_max": 91.4085914085914,
   "part_sec_min_nom": "Na Rovella · secc. 10-033",
   "part_sec_max_nom": "Sección 03-034",
   "ciudad_renta_uc": 24864.948742526874,
@@ -692,7 +694,7 @@
     "l3_votos": 67532
    },
    "1999": {
-    "part": 63.66566435177151,
+    "part": 63.73745956737087,
     "n_esc": 33,
     "l1_pct": 53.24100219176583,
     "l1_esc": 20,
@@ -705,7 +707,7 @@
     "l3_votos": 25602
    },
    "2003": {
-    "part": 68.2968332540712,
+    "part": 68.51463523265637,
     "n_esc": 33,
     "l1_pct": 51.13524414951951,
     "l1_esc": 19,
@@ -718,7 +720,7 @@
     "l3_votos": 31382
    },
    "2007": {
-    "part": 67.98381966758551,
+    "part": 68.44309135335382,
     "n_esc": 33,
     "l1_pct": 56.66703616060455,
     "l1_esc": 21,
@@ -731,7 +733,7 @@
     "l3_votos": 19808
    },
    "2011": {
-    "part": 68.73568362454328,
+    "part": 69.42407690476273,
     "n_esc": 33,
     "l1_pct": 52.542189419417205,
     "l1_esc": 20,
@@ -744,7 +746,7 @@
     "l3_votos": 35881
    },
    "2015": {
-    "part": 71.53922613191908,
+    "part": 72.12638500649497,
     "n_esc": 33,
     "l1_pct": 25.735341759636775,
     "l1_esc": 10,
@@ -757,7 +759,7 @@
     "l3_votos": 64129
    },
    "2019": {
-    "part": 65.79655438920486,
+    "part": 66.3229402840047,
     "n_esc": 33,
     "l1_pct": 27.43939382220469,
     "l1_esc": 10,
@@ -770,7 +772,7 @@
     "l3_votos": 74848
    },
    "2023": {
-    "part": 71.49888173825482,
+    "part": 72.09769777513763,
     "n_esc": 33,
     "l1_pct": 36.61854565462917,
     "l1_esc": 13,

@@ -163,23 +163,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 54,5 % del censo, 10,6 puntos",
-      "cifra": "54,5",
+      "texto": "desde 1979. En 2023 votó el 56,2 % del censo, 8,9 puntos",
+      "cifra": "56,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 54,5 % del censo, 10,6 puntos menos que en",
-      "cifra": "10,6",
+      "texto": "votó el 56,2 % del censo, 8,9 puntos menos que en",
+      "cifra": "8,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 44,2 % del censo; en el de",
-      "cifra": "44,2",
+      "texto": "las municipales de 2023 el 46,1 % del censo; en el de",
+      "cifra": "46,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 60,0 %. Son datos de barrios,",
-      "cifra": "60,0",
+      "texto": "censo; en el de más renta, el 62,5 %. Son datos de barrios,",
+      "cifra": "62,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/benidorm-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

@@ -17,6 +17,8 @@
    "Alicante Plaza, Barcala rechaza la oferta de pacto de Vox y será alcalde como candidato de la lista más votada (6-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 372249,
   "pob22": 338577,
@@ -24,8 +26,8 @@
   "crec96": 35.571806815574504,
   "crec22": 33672,
   "puesto": 10,
-  "m23_part": 60.54536403845212,
-  "m23_censo": 245084,
+  "m23_part": 61.13127484705543,
+  "m23_censo": 242735,
   "m23_votantes": 148387,
   "m23_esc": 29,
   "m23_may": 15,
@@ -93,8 +95,8 @@
    "2023": "PP"
   },
   "mun_cuenta": {
-   "PSOE": 4,
-   "PP": 8
+   "PP": 8,
+   "PSOE": 4
   },
   "g26_part": 77.7077010428453,
   "g26_g1": "PP",
@@ -139,13 +141,13 @@
   "gen_n_psoe": 7,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 7,
-   "PP": 10
+   "PP": 10,
+   "PSOE": 7
   },
   "part_m_menos": 11,
   "part_n": 11,
-  "dif_part_23": 9.275333640798252,
-  "dif_part_23_26": 17.16233700439318,
+  "dif_part_23": 8.689422832194943,
+  "dif_part_23_26": 16.57642619578987,
   "secciones": 246,
   "secciones_mapa": 246,
   "sec_sin_m23": 1,
@@ -446,8 +448,8 @@
   },
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 45.84873865036847,
-  "part_q5": 69.8655134030401,
+  "part_q1": 46.28881948147584,
+  "part_q5": 70.77864458165416,
   "renta_q1_max": 14849.0,
   "renta_q5_min": 27080.0,
   "renta_min": 9414.0,
@@ -455,9 +457,9 @@
   "renta_min_sec": "Virgen del Carmen · secc. 04-001",
   "renta_max_sec": "Cabo de las Huertas · secc. 04-026",
   "part_sec_min": 30.74433656957929,
-  "part_sec_max": 77.37341772151899,
+  "part_sec_max": 77.7992277992278,
   "part_sec_min_nom": "Virgen del Carmen · secc. 04-001",
-  "part_sec_max_nom": "Ensanche - Diputación · secc. 01-008",
+  "part_sec_max_nom": "Ensanche - Diputación · secc. 01-007",
   "ciudad_renta_uc": 20991.685648474515,
   "espana_renta_uc": 23525.663528343353,
   "ciudad_edad_media": 43.37582558705073,
@@ -535,7 +537,7 @@
     "l3_votos": 17349
    },
    "1999": {
-    "part": 57.64011902372621,
+    "part": 57.790395534597245,
     "n_esc": 27,
     "l1_pct": 49.10860476273884,
     "l1_esc": 15,
@@ -548,7 +550,7 @@
     "l3_votos": 8153
    },
    "2003": {
-    "part": 61.419997735250824,
+    "part": 61.75071681565188,
     "n_esc": 27,
     "l1_pct": 47.75737011292139,
     "l1_esc": 14,
@@ -561,7 +563,7 @@
     "l3_votos": 9243
    },
    "2007": {
-    "part": 59.73382572962992,
+    "part": 60.25786547920487,
     "n_esc": 29,
     "l1_pct": 44.14649191508237,
     "l1_esc": 15,
@@ -574,7 +576,7 @@
     "l3_votos": 7014
    },
    "2011": {
-    "part": 61.189581768094165,
+    "part": 61.911338037983505,
     "n_esc": 29,
     "l1_pct": 52.135990102773576,
     "l1_esc": 18,
@@ -587,7 +589,7 @@
     "l3_votos": 11008
    },
    "2015": {
-    "part": 62.60705268889952,
+    "part": 63.27872543582773,
     "n_esc": 29,
     "l1_pct": 25.582740124823033,
     "l1_esc": 8,
@@ -600,7 +602,7 @@
     "l3_votos": 28156
    },
    "2019": {
-    "part": 55.49767686436257,
+    "part": 56.03240176193913,
     "n_esc": 29,
     "l1_pct": 29.3323525915359,
     "l1_esc": 9,
@@ -613,7 +615,7 @@
     "l3_votos": 22267
    },
    "2023": {
-    "part": 60.54536403845212,
+    "part": 61.13127484705543,
     "n_esc": 29,
     "l1_pct": 40.74061479869423,
     "l1_esc": 14,

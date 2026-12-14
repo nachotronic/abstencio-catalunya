@@ -223,23 +223,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 50,2 % del censo, 13,5 puntos",
-      "cifra": "50,2",
+      "texto": "desde 1979. En 2023 votó el 50,8 % del censo, 13,0 puntos",
+      "cifra": "50,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 50,2 % del censo, 13,5 puntos menos que en",
-      "cifra": "13,5",
+      "texto": "votó el 50,8 % del censo, 13,0 puntos menos que en",
+      "cifra": "13,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 41,6 % del censo; en el de",
-      "cifra": "41,6",
+      "texto": "las municipales de 2023 el 41,7 % del censo; en el de",
+      "cifra": "41,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 57,4 %. Son datos de barrios,",
-      "cifra": "57,4",
+      "texto": "censo; en el de más renta, el 58,3 %. Son datos de barrios,",
+      "cifra": "58,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-palmas-de-gran-canaria-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

@@ -243,24 +243,24 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/blanes-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 46,8 % del censo, 16,6 puntos",
-      "cifra": "46,8",
+      "texto": "desde 1979. En 2023 votó el 47,6 % del censo, 15,9 puntos",
+      "cifra": "47,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/blanes-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 46,8 % del censo, 16,6 puntos menos que en",
-      "cifra": "16,6",
+      "texto": "votó el 47,6 % del censo, 15,9 puntos menos que en",
+      "cifra": "15,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/blanes-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 40,4 % del censo; en el de",
-      "cifra": "40,4",
+      "texto": "las municipales de 2023 el 41,3 % del censo; en el de",
+      "cifra": "41,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/blanes-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 55,1 %. Son datos de barrios,",
-      "cifra": "55,1",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/blanes-municipales-23m.json')['variables'][\"crec96\"])"
+      "texto": "censo; en el de más renta, el 55,9 %. Son datos de barrios,",
+      "cifra": "55,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/blanes-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
       "texto": "Blanes tenía 27.713 habitantes en 1996 y",

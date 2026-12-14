@@ -223,23 +223,23 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gijon-municipales-23m.json')['variables'][\"part_n\"])"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 63,9 % del censo, 8,5 puntos",
-      "cifra": "63,9",
+      "texto": "desde 1979. En 2023 votó el 64,1 % del censo, 8,3 puntos",
+      "cifra": "64,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gijon-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 63,9 % del censo, 8,5 puntos menos que en",
-      "cifra": "8,5",
+      "texto": "votó el 64,1 % del censo, 8,3 puntos menos que en",
+      "cifra": "8,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gijon-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 56,6 % del censo; en el de",
-      "cifra": "56,6",
+      "texto": "las municipales de 2023 el 56,8 % del censo; en el de",
+      "cifra": "56,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gijon-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 70,3 %. La sección que menos",
-      "cifra": "70,3",
+      "texto": "censo; en el de más renta, el 70,6 %. La sección que menos",
+      "cifra": "70,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/gijon-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

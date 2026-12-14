@@ -26,6 +26,8 @@
    "Ayuntamiento de El Prat, primer pleno de Alba Bou (2025)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 66860,
   "pob22": 65030,
@@ -33,8 +35,8 @@
   "crec96": 5.6991542170579335,
   "crec22": 1830,
   "puesto": 119,
-  "m23_part": 51.35351593785039,
-  "m23_censo": 49944,
+  "m23_part": 52.03700697938646,
+  "m23_censo": 49288,
   "m23_votantes": 25648,
   "m23_esc": 25,
   "m23_may": 13,
@@ -140,13 +142,13 @@
   "gen_n_psoe": 15,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 15,
-   "SUMAR": 2
+   "SUMAR": 2,
+   "PSOE": 15
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 15.622059662462632,
-  "dif_part_23_26": 28.331148766371555,
+  "dif_part_23": 14.93856862092656,
+  "dif_part_23_26": 27.647657724835483,
   "secciones": 40,
   "secciones_mapa": 40,
   "sec_sin_m23": 0,
@@ -165,16 +167,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 40.813499559249465,
-  "part_q5": 55.21327014218009,
+  "part_q1": 41.26034373010821,
+  "part_q5": 55.942376950780314,
   "renta_q1_max": 22341.0,
   "renta_q5_min": 27682.0,
   "renta_min": 12267.0,
   "renta_max": 30337.0,
   "renta_min_sec": "Sección 04-006",
   "renta_max_sec": "Sección 01-002",
-  "part_sec_min": 22.238372093023255,
-  "part_sec_max": 60.11764705882353,
+  "part_sec_min": 22.270742358078603,
+  "part_sec_max": 60.40189125295508,
   "part_sec_min_nom": "Sección 04-006",
   "part_sec_max_nom": "Sección 02-006",
   "ciudad_renta_uc": 24592.509431064143,
@@ -254,7 +256,7 @@
     "l3_votos": 3100
    },
    "1999": {
-    "part": 49.219871919270325,
+    "part": 49.23802682922094,
     "n_esc": 25,
     "l1_pct": 46.90163739444158,
     "l1_esc": 14,
@@ -267,7 +269,7 @@
     "l3_votos": 2468
    },
    "2003": {
-    "part": 53.779498162812175,
+    "part": 53.85039153189312,
     "n_esc": 25,
     "l1_pct": 40.19636576787808,
     "l1_esc": 12,
@@ -280,7 +282,7 @@
     "l3_votos": 3461
    },
    "2007": {
-    "part": 47.489961885738744,
+    "part": 47.739053824246525,
     "n_esc": 25,
     "l1_pct": 38.655063972773874,
     "l1_esc": 11,
@@ -293,7 +295,7 @@
     "l3_votos": 3270
    },
    "2011": {
-    "part": 48.82107040629312,
+    "part": 49.349513956828545,
     "n_esc": 25,
     "l1_pct": 37.54852065901837,
     "l1_esc": 11,
@@ -306,7 +308,7 @@
     "l3_votos": 4504
    },
    "2015": {
-    "part": 54.27090376380437,
+    "part": 54.79520066197766,
     "n_esc": 25,
     "l1_pct": 35.588525461030585,
     "l1_esc": 11,
@@ -319,7 +321,7 @@
     "l3_votos": 2385
    },
    "2019": {
-    "part": 60.05082899673242,
+    "part": 60.81254978858999,
     "n_esc": 25,
     "l1_pct": 33.47928595486696,
     "l1_esc": 11,
@@ -332,7 +334,7 @@
     "l3_votos": 3347
    },
    "2023": {
-    "part": 51.35351593785039,
+    "part": 52.03700697938646,
     "n_esc": 25,
     "l1_pct": 32.39614097263241,
     "l1_esc": 9,
