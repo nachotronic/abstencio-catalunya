@@ -47,3 +47,23 @@ CORRECCIONES = {
     'a-illa-vilanova-de-arousa': [(D, 'Se quita de «Lo que no sabemos» que la fecha de la segregación no estaba documentada: la pieza ya la '
                                       'documenta (1 de enero de 1997) con el Diario Oficial de Galicia.')],
 }
+
+C = '2026-12-14'
+CERE = ('El censo de las municipales sumaba dos veces a los extranjeros de la Unión Europea inscritos: el «censo del INE» que publica '
+        'Interior ya los incluye y se volvían a añadir. Con el censo correcto, la participación municipal sube algo, sobre todo donde viven '
+        'muchos europeos. ')
+for _slug, _txt in {
+    'capitales-municipales': CERE + 'Las capitales que votaron menos que el resto de su provincia en mayo de 2023 pasan de 45 a 46 (en 2015, de 44 a 45). '
+        'Las de más distancia son ahora Zamora (−14,9), Soria (−14,4), Cuenca (−13,7), Huelva (−12,4), Salamanca (−11,7) y, empatadas, Ávila y Badajoz (−11,6). '
+        'Las que votaron más que su provincia son cuatro y no cinco: Toledo queda 0,4 puntos por debajo.',
+    'pueblos-pequenos': CERE + 'La participación municipal de España pasa del 63,2 % al 63,9 %. En los pueblos de 250 a 1.000 habitantes votaron más '
+        'en mayo casi tres de cada cuatro (antes, dos de cada tres); en los de menos de 100, el 54,4 % (antes, la mitad). En los de 2.000 a 5.000 la '
+        'participación municipal pasa a ser algo mayor que la de las generales (72,8 % frente a 72,6 %). De menos de 2.000 habitantes, 3.858 municipios '
+        'votaron más en mayo (antes 3.494), y de más de 20.000, 7 (antes 4). El titular no cambia.',
+    'jodar': CERE + 'La participación municipal de la provincia de Jaén pasa del 69,4 % al 69,5 % en 2023 y del 68,9 % al 69,0 % en 2019. En la tabla también suben una décima la provincia en 2007, 2011 y 2015 y Jódar en 2011 y 2015. La conclusión no cambia.',
+    'vigo': CERE + 'La participación de Vigo en las municipales de mayo de 2023 pasa del 57,3 % al 57,5 %.',
+    'los-palacios-y-villafranca': CERE + 'La participación de Los Palacios en las municipales de mayo de 2023 pasa del 63,4 % al 63,6 %.',
+    'sant-cugat-badia': CERE + 'La participación en las municipales de mayo de 2023 pasa del 57,4 % al 58,5 % en Sant Cugat y del 48,2 % al 48,3 % en Badia.',
+    'badalona': CERE + 'La participación de Badalona en las municipales pasa del 57,9 % al 58,1 % en 2023, del 57,4 % al 57,5 % en 2015 y del 63,6 % al 63,9 % en 2019.',
+}.items():
+    CORRECCIONES.setdefault(_slug, []).append((C, _txt))

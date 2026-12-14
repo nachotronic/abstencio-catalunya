@@ -363,7 +363,7 @@ def piezas3(C):
         cuerpo=[
             ('sub', 'La ciudad que no va a votar'),
             ('dato', f'El 28 de mayo de 2023 se eligieron todos los ayuntamientos de España. En {km_["n_menos_m23"]} de las 50 capitales de provincia se votó menos que en el resto de los municipios de su provincia. '
-                     f'Las mayores distancias, en Zamora ({S(kc["Zamora"]["m23_dif"])} puntos), Soria ({S(kc["Soria"]["m23_dif"])}), Cuenca ({S(kc["Cuenca"]["m23_dif"])}), Badajoz ({S(kc["Badajoz"]["m23_dif"])}) y, empatadas, Ávila y Salamanca ({S(kc["Salamanca"]["m23_dif"])}).'),
+                     f'Las mayores distancias, en Zamora ({S(kc["Zamora"]["m23_dif"])} puntos), Soria ({S(kc["Soria"]["m23_dif"])}), Cuenca ({S(kc["Cuenca"]["m23_dif"])}), Huelva ({S(kc["Huelva"]["m23_dif"])}), Salamanca ({S(kc["Salamanca"]["m23_dif"])}) y, empatadas, Ávila y Badajoz ({S(kc["Badajoz"]["m23_dif"])}).'),
             ('dato', f'Dos meses después, en las generales del 23 de julio, la distancia casi desapareció. Zamora votó el {P(kc["Zamora"]["g23_capital"])} y el resto de su provincia, el {P(kc["Zamora"]["g23_resto"])}: {D(kc["Zamora"]["g23_dif"])} puntos de diferencia. '
                      f'En Soria, {D(kc["Soria"]["g23_dif"])}. En {km_["n_menos_g23"]} capitales se votó menos que en su provincia, pero en ninguna a más de 10 puntos.'),
             ('patrón', 'En buena parte de España, lo que moviliza en las municipales es el pueblo, no la ciudad. Las capitales votan para el Congreso casi como su provincia y se quedan muy atrás cuando lo que se elige es el alcalde.'),
@@ -372,20 +372,20 @@ def piezas3(C):
                      f'Zamora estuvo {D(kc["Zamora"]["m19_dif"])} puntos por debajo en 2019 y {D(kc["Zamora"]["m15_dif"])} en 2015; Badajoz, {D(kc["Badajoz"]["m19_dif"])} y {D(kc["Badajoz"]["m15_dif"])}.'),
             ('dato', f'Las 50 capitales votaron menos en las municipales de mayo que en las generales de julio. La diferencia más grande, en {gm["capital"]}: {P(gm["m23_capital"])} frente a {P(gm["g23_capital"])}.'),
             ('sub', 'Las excepciones'),
-            ('dato', f'En cinco capitales se votó más que en el resto de su provincia. Barcelona ({S(kc["Barcelona"]["m23_dif"])}) y Cádiz ({S(kc["Cádiz"]["m23_dif"])}) son los casos más claros; '
-                     f'València, Murcia y Toledo votaron más o menos lo mismo que su entorno ({S(kc["València"]["m23_dif"])}, {S(kc["Murcia"]["m23_dif"])} y {S(kc["Toledo"]["m23_dif"])}).'),
-            ('dato', 'El Atlas ya mostró el otro lado de esta historia en la serie «Quién no vota»: los pueblos de menos de 2.000 habitantes son los únicos que votan más para elegir alcalde que para elegir al Gobierno.'),
+            ('dato', f'En cuatro capitales se votó más que en el resto de su provincia. Barcelona ({S(kc["Barcelona"]["m23_dif"])}) y Cádiz ({S(kc["Cádiz"]["m23_dif"])}) son los casos más claros; '
+                     f'València y Murcia votaron algo más que su entorno ({S(kc["València"]["m23_dif"])} y {S(kc["Murcia"]["m23_dif"])}), y Toledo y Donostia, casi lo mismo ({S(kc["Toledo"]["m23_dif"])} y {S(kc["Donostia/San Sebastián"]["m23_dif"])}).'),
+            ('dato', 'El Atlas ya mostró el otro lado de esta historia en la serie «Quién no vota»: los pueblos pequeños son los únicos que votan más para elegir alcalde que para elegir al Gobierno.'),
         ],
         no_sabemos=['Por qué. La competencia entre listas, la cercanía a los candidatos en los pueblos y el peso de los vecinos inscritos que no viven allí son hipótesis que esta pieza no ha contrastado con dos fuentes.'],
         tabla=dict(caption='Participación en las municipales de mayo de 2023 y en las generales de julio en las 50 capitales de provincia y en el resto de su provincia (%)',
                    cabecera=['Capital', 'Municipales capital', 'Municipales resto', 'Diferencia', 'Generales capital', 'Generales resto', 'Diferencia '],
                    filas=[[f['capital'], num(f['m23_capital']), num(f['m23_resto']), S(f['m23_dif']), num(f['g23_capital']), num(f['g23_resto']), S(f['g23_dif'])] for f in km_['capitales']]),
-        grafico=(divergente([{'capital': f['capital'], 'dif': f['m23_dif']} for f in km_['capitales'][:12] + km_['capitales'][-5:]], 'dif', 'capital',
+        grafico=(divergente([{'capital': f['capital'], 'dif': f['m23_dif']} for f in km_['capitales'][:12] + km_['capitales'][-4:]], 'dif', 'capital',
                             'Participación de la capital menos la del resto de su provincia, municipales de 2023', mas='var(--muted)', menos='var(--muted)'),
-                 'Diferencia entre la participación de la capital y la del resto de su provincia en las municipales de mayo de 2023 (puntos): las doce capitales con más distancia a la baja y las cinco que votaron más que su entorno.'),
+                 'Diferencia entre la participación de la capital y la del resto de su provincia en las municipales de mayo de 2023 (puntos): las doce capitales con más distancia a la baja y las cuatro que votaron más que su entorno.'),
         compara='Cada una de las 50 capitales de provincia frente al resto de los municipios de su provincia, en las municipales de 2015, 2019 y 2023 y en las generales de 2023. Ceuta y Melilla quedan fuera porque la ciudad es toda la circunscripción.',
         limites='Participación = votantes / censo. El censo de las municipales incluye a los residentes de la Unión Europea inscritos, que votan menos; el de las generales, solo a los españoles residentes. La comparación capital-provincia no se ve afectada por ese cambio, pero la comparación municipales-generales sí, algo.',
-        csv='capitales-municipales.csv', fuentes=['interior'], lugares=['Zamora', 'Soria', 'Cuenca', 'Badajoz', 'Ávila', 'Salamanca'],
+        csv='capitales-municipales.csv', fuentes=['interior'], lugares=['Zamora', 'Soria', 'Cuenca', 'Huelva', 'Salamanca', 'Ávila', 'Badajoz'],
         faq=None,
     ))
 

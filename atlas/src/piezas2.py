@@ -378,12 +378,12 @@ def piezas2(C):
                      'Los mismos municipios, casi los mismos censos y dos preguntas distintas: quién gobierna el pueblo y quién gobierna el país.'),
             ('dato', f'En el conjunto de España se votó más en julio ({P(pq["total_generales"])}) que en mayo ({P(pq["total_municipales"])}). Pero la diferencia depende del tamaño del municipio. En las ciudades de más de 100.000 habitantes, la participación fue del {P(t["100.000+"]["part_municipales"])} en las municipales y del {P(t["100.000+"]["part_generales"])} en las generales. '
                      f'En las de 20.000 a 50.000, del {P(t["20.000-49.999"]["part_municipales"])} y del {P(t["20.000-49.999"]["part_generales"])}.'),
-            ('sub', 'El punto de giro, en torno a los 2.000 habitantes'),
+            ('sub', 'El punto de giro, entre 2.000 y 5.000 habitantes'),
             ('dato', f'A medida que el municipio se hace más pequeño, la distancia se cierra. En los pueblos de 2.000 a 5.000 habitantes las dos participaciones casi coinciden ({P(t["2.000-4.999"]["part_municipales"])} y {P(t["2.000-4.999"]["part_generales"])}). '
-                     f'Por debajo de los 2.000, las municipales ganan: {P(t["250-499"]["part_municipales"])} frente a {P(t["250-499"]["part_generales"])} en los de 250 a 500 habitantes.'),
-            ('dato', f'En los pueblos de 250 a 1.000 habitantes, alrededor de dos de cada tres votaron más en mayo que en julio ({P(t["250-499"]["pct_mas_municipales"])} y {P(t["500-999"]["pct_mas_municipales"])}). En las ciudades de más de 100.000, ninguna.'),
+                     f'Por debajo de los 2.000, las municipales ganan con claridad: {P(t["250-499"]["part_municipales"])} frente a {P(t["250-499"]["part_generales"])} en los de 250 a 500 habitantes.'),
+            ('dato', f'En los pueblos de 250 a 1.000 habitantes, casi tres de cada cuatro votaron más en mayo que en julio ({P(t["250-499"]["pct_mas_municipales"])} y {P(t["500-999"]["pct_mas_municipales"])}). En las ciudades de más de 100.000, ninguna.'),
             ('patrón', 'Cuanto más cerca está el ayuntamiento, más se vota para elegirlo. En una ciudad, las municipales son una elección menor; en un pueblo pequeño, la que más se vota.'),
-            ('dato', f'En los municipios de menos de 100 habitantes las dos participaciones son casi iguales ({P(t["<100"]["part_municipales"])} y {P(t["<100"]["part_generales"])}), y la mitad de ellos votó más en mayo y la otra mitad, más en julio.'),
+            ('dato', f'En los municipios de menos de 100 habitantes la distancia vuelve a estrecharse ({P(t["<100"]["part_municipales"])} y {P(t["<100"]["part_generales"])}), y algo más de la mitad de ellos ({P(t["<100"]["pct_mas_municipales"])}) votó más en mayo que en julio.'),
         ],
         no_sabemos=['Por qué. La cercanía a los candidatos, la ausencia de alternativa en muchos pueblos con una sola lista o la movilización vecinal son explicaciones plausibles que esta pieza no ha contrastado con dos fuentes.'],
         tabla=dict(caption='Participación en las municipales de mayo y las generales de julio de 2023 por tamaño del municipio (%)',
