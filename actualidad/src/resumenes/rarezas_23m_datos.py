@@ -41,16 +41,17 @@ def campos(lineas, pos, nombres):
 
 
 CATALUNYA = {'08', '17', '25', '43'}
-IZQ = re.compile(r'PODEM|^I\.?U\.?\b|IZQUIERDA UNIDA|ESQUERRA UNIDA|COMPROM[IÍ]S|ACORD PER GUANYAR|M[ÁA]S MADRID|COMUNS|EN COM[UÚ]N?\b|'
+IZQ = re.compile(r'PODEM|^I\.?U\.?\b|IZQUIERDA UNIDA|ESQUERRA UNIDA|COMPROM[IÍ]S\b|ACORD PER GUANYAR|ACUERDO PARA GANAR|M[ÁA]S MADRID|COMUNS|EN COM[UÚ]N?\b|'
                  r'CON ANDALUC|ADELANTE|EUPV|SUMAR|UNIDAS|M[ÉE]S PER|M[ÉE]S-|^M[ÉE]S\b')
-
-
 def familia(ine, a, nm):
-    """Familia de una candidatura por sus siglas y su nombre oficial (fichero 03 de Interior). En Cataluña, «Compromís Municipal»
-    (CM) es la marca municipal de Junts; fuera, «Compromís» es la coalición valenciana."""
+    """Familia de una candidatura por sus siglas y su nombre oficial (fichero 03 de Interior). Versión del editor (14-12-2026):
+    en Cataluña, «Compromís Municipal» (CM) es Junts, «Candidatura de Progrés» es el PSC y «Compromís per X» son listas locales;
+    fuera, «Compromís» es la coalición valenciana."""
     a, nm, cat = str(a).upper().strip(), str(nm).upper(), ine[:2] in CATALUNYA
     if re.match(r'^(PP\b|PP-|P\.P\.)', a) or 'PARTIDO POPULAR' in nm:
         return 'PP'
+    if cat and re.search(r'CANDIDATURA DE PROGR[ÉÈE]S', nm):   # marca municipal del PSC (Interior la acumula al PSC)
+        return 'PSOE'
     if 'PSOE' in a or re.match(r'^PSC\b|^PSC[ -]', a) or 'PSC-CP' in a or 'PARTIT DELS SOCIALISTES' in nm:
         return 'PSOE'
     if a == 'VOX':
@@ -61,7 +62,7 @@ def familia(ine, a, nm):
         return 'PNV'
     if a.startswith('ERC') or 'ESQUERRA REPUBLICANA' in nm:
         return 'ERC'
-    if cat and ('JUNTS' in nm or 'COMPROM' in nm and 'MUNICIPAL' in nm or re.search(r'(^|[ -])CM$', a) or a.startswith(('JUNTS', 'JXCAT', 'CM'))):
+    if cat and 'EN COMÚ' not in nm and ('JUNTS' in nm or 'COMPROM' in nm and 'MUNICIPAL' in nm or re.search(r'(^|[ -])CM$', a) or a.startswith(('JUNTS', 'JXCAT', 'CM'))):
         return 'JUNTS'
     if a in ('BNG', 'B.N.G.') or 'BLOQUE NACIONALISTA GALEGO' in nm:
         return 'BNG'
@@ -69,6 +70,8 @@ def familia(ine, a, nm):
         return 'CC'
     if a == 'CS' or a.startswith('CS-') or nm.startswith(('CIUDADANOS', 'CIUTADANS')):
         return 'CS'
+    if cat and re.search(r'COMPROM[IÍ]S\b', nm) and not re.search(r'PODEM|COMÚ|ACORD PER GUANYAR', nm):
+        return 'OTRO'   # en Cataluña, «Compromís per X» son listas locales, no la coalición valenciana
     if IZQ.search(a) or IZQ.search(nm):
         return 'IZQ'
     return 'OTRO'

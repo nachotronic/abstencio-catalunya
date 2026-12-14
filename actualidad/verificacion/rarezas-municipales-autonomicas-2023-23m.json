@@ -175,13 +175,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['municipios_cerradas']"
     },
     {
-      "texto": "fue la lista más votada en 1.926 y el PSOE, en 1.682.",
+      "texto": "fue la lista más votada en 1.926 y el PSOE, en 1.712.",
       "cifra": "1.926",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['mas_votada']['PP']"
     },
     {
-      "texto": "votada en 1.926 y el PSOE, en 1.682. Ciudadanos, en plena",
-      "cifra": "1.682",
+      "texto": "votada en 1.926 y el PSOE, en 1.712. Ciudadanos, en plena",
+      "cifra": "1.712",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['mas_votada']['PSOE']"
     },
     {
@@ -470,13 +470,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['conc_fam']['PP']"
     },
     {
-      "texto": "23.440 concejales y el PSOE, 20.492. Las listas locales",
-      "cifra": "20.492",
+      "texto": "23.440 concejales y el PSOE, 20.800. Las listas locales",
+      "cifra": "20.800",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['conc_fam']['PSOE']"
     },
     {
-      "texto": "Las listas locales y otras, 10.212. A Vox cada concejal",
-      "cifra": "10.212",
+      "texto": "Las listas locales y otras, 10.055. A Vox cada concejal",
+      "cifra": "10.055",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['conc_fam']['OTRO']"
     },
     {
