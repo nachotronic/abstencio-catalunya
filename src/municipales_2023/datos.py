@@ -3,7 +3,7 @@
 Fuente: el fichero oficial por municipio del Ministerio del Interior, 04202305_MUNI.zip (Infoelectoral, área de
 descargas; Interior no deja bajarlo desde servidores, así que lo baja Nacho y se guarda en la carpeta del proyecto).
 - 03: candidaturas (siglas y nombre).
-- 05: totales por municipio (censo INE + CERE, blancos, nulos y votos a candidaturas), distrito 99 = todo el municipio.
+- 05: totales por municipio (censo del INE, que ya incluye a los extranjeros inscritos (CERE): no se suman; blancos, nulos y votos a candidaturas), distrito 99 = todo el municipio.
 - 06: votos y concejales de cada candidatura en cada municipio (distrito 99).
 - 11: municipios de hasta 250 habitantes, que votan con listas abiertas (art. 184 LOREG): solo totales.
 Posiciones de los registros según FICHEROS.doc, como en generales-2026/src/otras_elecciones.py.
@@ -35,7 +35,7 @@ def main(ruta):
     res = {}
     for p, m, d, censo, cere, bl, nu, vc in campos(lee('05'), [(12, 13), (14, 16), (17, 18), (142, 149), (158, 165), (190, 197), (198, 205), (206, 213)]):
         if d == '99' and m != '999':
-            res[p + m] = {'pob': int(pob.get(p + m, 0)), 'ab': 0, 'censo': int(censo) + int(cere), 'bl': int(bl), 'nu': int(nu), 'vc': int(vc), 'l': []}
+            res[p + m] = {'pob': int(pob.get(p + m, 0)), 'ab': 0, 'censo': int(censo), 'bl': int(bl), 'nu': int(nu), 'vc': int(vc), 'l': []}
     for p, m, d, i, v, c in campos(lee('06'), [(10, 11), (12, 14), (15, 16), (17, 22), (23, 30), (31, 33)]):
         if d == '99' and p + m in res and int(v) > 0:
             s, n = cand[i]
@@ -43,7 +43,7 @@ def main(ruta):
     for p, m, censo, cere, bl, nu, vc in campos(lee('11'), [(12, 13), (14, 16), (131, 133), (137, 139), (149, 151), (152, 154), (155, 157)]):
         if m != '999':
             n = 3 if int(pob.get(p + m, 0)) <= 100 else 5
-            res[p + m] = {'pob': int(pob.get(p + m, 0)), 'ab': 1, 'n': n, 'censo': int(censo) + int(cere), 'bl': int(bl), 'nu': int(nu), 'vc': int(vc), 'l': []}
+            res[p + m] = {'pob': int(pob.get(p + m, 0)), 'ab': 1, 'n': n, 'censo': int(censo), 'bl': int(bl), 'nu': int(nu), 'vc': int(vc), 'l': []}
     for k, r in res.items():
         r['l'].sort(key=lambda l: (-l[3], l[0]))
         if not r['ab']:
