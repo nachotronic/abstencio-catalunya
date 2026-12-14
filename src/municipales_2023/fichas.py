@@ -93,6 +93,11 @@ def bloque_a(cod, nombre):
         if len(empatan) > 1:   # empate a votos: decide el reparto (art. 163 LOREG, sorteo si persiste)
             h.append('<p><span class="tipo t-dato">Dato</span>Empataron a votos, con ' + pct(top[3] / valido) + ' del voto válido cada una, '
                      + ' y '.join(escape(nombre_lista(l[0], l[1])[0]) + f' ({l[4]} concejal{"es" if l[4] != 1 else ""})' for l in empatan) + '.</p>')
+            if r.get('sorteo'):   # el fichero de Interior trae el reparto provisional; aquí va el resultado del sorteo (datos.py, SORTEOS)
+                so = r['sorteo']
+                h.append(f'<p><span class="tipo t-dato">Dato</span>El concejal empatado se sorteó {escape(so["como"])} y lo ganó el {escape(so["gana"])}, '
+                         f'que se quedó también la alcaldía (<a href="{escape(so["fuente"][1])}">{escape(so["fuente"][0])}</a>). '
+                         'El fichero de resultados de Interior recoge el resultado provisional, no el del sorteo.</p>')
         else:
             falta = may - top[4]
             h.append(f'<p><span class="tipo t-dato">Dato</span>La lista más votada fue {escape(s)}, con {pct(top[3] / valido)} del voto válido y {top[4]} '

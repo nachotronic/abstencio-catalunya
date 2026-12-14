@@ -55,9 +55,9 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['CAP_ABS'])"
     },
     {
-      "texto": "por mesa de Interior; en 28 municipios el último",
-      "cifra": "28",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['N_EMP_R'])"
+      "texto": "según el fichero oficial, en 27 municipios",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['EMP_OF'])"
     },
     {
       "texto": "Tres de cada cuatro ayuntamientos",
@@ -66,6 +66,16 @@
     {
       "texto": "Tres de cada cuatro ayuntamientos tienen",
       "condicion": "0.72 < json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['PCT_MA'] / 100 < 0.78"
+    },
+    {
+      "texto": "En 18 fue para la lista con más votos",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['EMP_OF_VOTOS'])"
+    },
+    {
+      "texto": "y en 9 se sorteó entre dos listas",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['mayorias']['EMP_OF_SORTEO'])"
     }
   ],
   "externas": [],
