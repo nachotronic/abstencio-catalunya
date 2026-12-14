@@ -1,0 +1,629 @@
+{
+  "pieza": "rarezas-municipales-autonomicas-2023-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "pueblo donde no votó nadie, 23 listas sin un solo voto",
+      "cifra": "23",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['lista_sin_votos']['n']"
+    },
+    {
+      "texto": "listas sin un solo voto y 1.012 ayuntamientos sin concejalas:",
+      "cifra": "1.012",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['sin_mujeres'])"
+    },
+    {
+      "texto": "concejales sorteados, las 247 listas que dejó fuera",
+      "cifra": "247",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['barrera'])"
+    },
+    {
+      "texto": "Villaseca de Arciel (Soria) había 21 electores y fueron a",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['nadie_voto']['42213']['censo']"
+    },
+    {
+      "texto": "electores y fueron a votar 0. El PP y el PSOE habían",
+      "cifra": "0",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['nadie_voto']['42213']['votantes']"
+    },
+    {
+      "texto": "En 23 municipios hubo una",
+      "cifra": "23",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['lista_sin_votos']['n']"
+    },
+    {
+      "texto": "en otro sitio. El PP tuvo 13 listas a cero, casi",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['lista_sin_votos']['por_siglas']['PP']"
+    },
+    {
+      "texto": "Gipuzkoa y Bizkaia; Vox, 4 (Tàrbena, Escúzar, Montejo",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['lista_sin_votos']['por_siglas']['VOX']"
+    },
+    {
+      "texto": "Betancuria), y el PSOE y el PSC, 3. Vox sacó un solo voto",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['lista_sin_votos']['por_siglas']['PSOE']"
+    },
+    {
+      "texto": "Vox sacó un solo voto en 3 municipios más: Turrillas,",
+      "cifra": "3",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['uno'])"
+    },
+    {
+      "texto": "y Torre-Cardela. Y otras 245 listas sacaron menos",
+      "cifra": "245",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['lista_sin_votos']['n_menos_que_candidatos_con_votos']"
+    },
+    {
+      "texto": "Barcelona tuvo 24 candidaturas y Madrid,",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['listas_max']['08019']"
+    },
+    {
+      "texto": "24 candidaturas y Madrid, 21. Pero la rareza está",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['listas_max']['28079']"
+    },
+    {
+      "texto": "El Hornillo (Ávila), con 270 habitantes: se presentaron",
+      "cifra": "270",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['mas_listas']['05100']['pob']"
+    },
+    {
+      "texto": "habitantes: se presentaron 6 listas para siete concejales,",
+      "cifra": "6",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['mas_listas']['05100']['filas'])"
+    },
+    {
+      "texto": "presentaron 6 listas para siete concejales, y ganó Vox",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['mas_listas']['05100']['concejales']"
+    },
+    {
+      "texto": "concejales, y ganó Vox con 50 votos, dos más que la",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['mas_listas']['05100']['filas'][0][2]"
+    },
+    {
+      "texto": "una candidatura, que sacó 61 votos y los siete concejales.",
+      "cifra": "61",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['blanco_gana']['31248']['filas'][0][2]"
+    },
+    {
+      "texto": "candidatura, que sacó 61 votos y los siete concejales. Hubo 37",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['blanco_gana']['31248']['filas'][0][4]"
+    },
+    {
+      "texto": "los siete concejales. Hubo 37 votos en blanco y 27",
+      "cifra": "37",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['blanco_gana']['31248']['blancos']"
+    },
+    {
+      "texto": "Hubo 37 votos en blanco y 27 nulos: 64 papeletas",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['blanco_gana']['31248']['nulos']"
+    },
+    {
+      "texto": "votos en blanco y 27 nulos: 64 papeletas que no fueron",
+      "cifra": "64",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['blanco_gana']['31248']['blancos'] + json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['blanco_gana']['31248']['nulos']"
+    },
+    {
+      "texto": "también con una sola lista, el 34,9 % de los votos fue nulo.",
+      "cifra": "34,9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['nulos']['44251']['pct_nulos']"
+    },
+    {
+      "texto": "provincia. Con nuestro cálculo, 247 listas habrían sacado",
+      "cifra": "247",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['barrera'])"
+    },
+    {
+      "texto": "concejal sin esa barrera; 31 eran de Vox. La más",
+      "cifra": "31",
+      "calculo": "sum(b['fam'] == 'VOX' for b in json('actualidad/src/resumenes/datos/rarezas_23m.json')['barrera'])"
+    },
+    {
+      "texto": "fue Podemos-IU en Madrid: 80.219 votos, el 4,89 %, que",
+      "cifra": "80.219",
+      "calculo": "max(b['votos'] for b in json('actualidad/src/resumenes/datos/rarezas_23m.json')['barrera'])"
+    },
+    {
+      "texto": "Madrid: 80.219 votos, el 4,89 %, que habrían sido",
+      "cifra": "4,89",
+      "calculo": "[b['pct'] for b in json('actualidad/src/resumenes/datos/rarezas_23m.json')['barrera'] if b['votos'] == 80219][0]"
+    },
+    {
+      "texto": "4,89 %, que habrían sido 3 concejales. Sin la barrera,",
+      "cifra": "3",
+      "calculo": "[b['conc'] for b in json('actualidad/src/resumenes/datos/rarezas_23m.json')['barrera'] if b['votos'] == 80219][0]"
+    },
+    {
+      "texto": "en Madrid: habría sacado 27 concejales de 57, no",
+      "cifra": "27",
+      "calculo": "sum(1 for q, s in sorted([(f[2] / k, f[0]) for f in json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['barrera']['28079']['filas'] for k in range(1, 58)], reverse=True)[:57] if s == 'PP')"
+    },
+    {
+      "texto": "habría sacado 27 concejales de 57, no 29. En Zaragoza",
+      "cifra": "57",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['barrera']['28079']['concejales']"
+    },
+    {
+      "texto": "sacado 27 concejales de 57, no 29. En Zaragoza se quedaron",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['barrera']['28079']['filas'][0][4]"
+    },
+    {
+      "texto": "se quedaron fuera la CHA (4,75 %) y Podemos (4,49 %).",
+      "cifra": "4,75",
+      "calculo": "[b['pct'] for b in json('actualidad/src/resumenes/datos/rarezas_23m.json')['barrera'] if b['siglas'] == 'CHA' and b['ine'] == '50297'][0]"
+    },
+    {
+      "texto": "la CHA (4,75 %) y Podemos (4,49 %).",
+      "cifra": "4,49",
+      "calculo": "[b['pct'] for b in json('actualidad/src/resumenes/datos/rarezas_23m.json')['barrera'] if b['siglas'] == 'PODEMOS-AV' and b['ine'] == '50297'][0]"
+    },
+    {
+      "texto": "De los 5.272 municipios con listas",
+      "cifra": "5.272",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['municipios_cerradas']"
+    },
+    {
+      "texto": "fue la lista más votada en 1.926 y el PSOE, en 1.682.",
+      "cifra": "1.926",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['mas_votada']['PP']"
+    },
+    {
+      "texto": "votada en 1.926 y el PSOE, en 1.682. Ciudadanos, en plena",
+      "cifra": "1.682",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['mas_votada']['PSOE']"
+    },
+    {
+      "texto": "todavía fue la más votada en 26, el mayor El Astillero",
+      "cifra": "26",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['gana_cs'])"
+    },
+    {
+      "texto": "(Cantabria). Vox lo fue solo en 9, el mayor Náquera (Valencia).",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['mas_votada']['VOX']"
+    },
+    {
+      "texto": "en la capital y en otros 7 pueblos.",
+      "cifra": "7",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['gana_xav']) - 1"
+    },
+    {
+      "texto": "más baja fue la de Arona (38,8 %), seguida de Adeje",
+      "cifra": "38,8",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['part_baja_ciudad']['38006']['part']"
+    },
+    {
+      "texto": "(38,8 %), seguida de Adeje (41,6 %) y Arrecife (42,6",
+      "cifra": "41,6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['part_baja_ciudad']['38001']['part']"
+    },
+    {
+      "texto": "Adeje (41,6 %) y Arrecife (42,6 %); la más alta, Tres",
+      "cifra": "42,6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['part_baja_ciudad']['35004']['part']"
+    },
+    {
+      "texto": "la más alta, Tres Cantos (77,1 %). En el otro extremo,",
+      "cifra": "77,1",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['part_alta_ciudad']['28903']['part']"
+    },
+    {
+      "texto": "Lancha (Córdoba) votaron 303 de sus 311 electores,",
+      "cifra": "303",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['part_alta']['14028']['votantes']"
+    },
+    {
+      "texto": "(Córdoba) votaron 303 de sus 311 electores, el 97,4 %.",
+      "cifra": "311",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['part_alta']['14028']['censo']"
+    },
+    {
+      "texto": "de sus 311 electores, el 97,4 %. Los pueblos de listas",
+      "cifra": "97,4",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['part_alta']['14028']['part']"
+    },
+    {
+      "texto": "inscriben en el censo. En 21 municipios son uno de",
+      "cifra": "21",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['cere'])"
+    },
+    {
+      "texto": "cada cuatro electores o más; 9 están en Alicante. Entre",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['cere']['n25_prov']['03']"
+    },
+    {
+      "texto": "Fulgencio (Alicante), con el 39,6 %, y entre los de más",
+      "cifra": "39,6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['cere']['03118']['pct_cere']"
+    },
+    {
+      "texto": "más de 20.000, Calp, con el 26,1 %.",
+      "cifra": "26,1",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['cere']['03047']['pct_cere']"
+    },
+    {
+      "texto": "De los 66.976 concejales elegidos",
+      "cifra": "66.976",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['concejales']"
+    },
+    {
+      "texto": "concejales elegidos en 2023, 27.209 son mujeres, el 40,6",
+      "cifra": "27.209",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['concejalas']"
+    },
+    {
+      "texto": "2023, 27.209 son mujeres, el 40,6 %. Pero en 1.012 ayuntamientos",
+      "cifra": "40,6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['pct_concejalas']"
+    },
+    {
+      "texto": "mujeres, el 40,6 %. Pero en 1.012 ayuntamientos no salió",
+      "cifra": "1.012",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['sin_mujeres'])"
+    },
+    {
+      "texto": "paridad; con listas cerradas, 82. El mayor es Santa Marina",
+      "cifra": "82",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['mujeres']['sin_cerradas']"
+    },
+    {
+      "texto": "Marina del Rey (León), con 1.801 habitantes. Al revés,",
+      "cifra": "1.801",
+      "calculo": "max(v['pob'] for v in json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['sin_mujeres'].values())"
+    },
+    {
+      "texto": "habitantes. Al revés, en 63 todos los concejales",
+      "cifra": "63",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['solo_mujeres'])"
+    },
+    {
+      "texto": "Vox presentó lista en 1.921 municipios, donde vive",
+      "cifra": "1.921",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['municipios']"
+    },
+    {
+      "texto": "municipios, donde vive el 83,0 % de la población, y",
+      "cifra": "83,0",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['pob_cubierta']"
+    },
+    {
+      "texto": "% de la población, y sacó 1.667 concejales. Es el partido",
+      "cifra": "1.667",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['concejales']"
+    },
+    {
+      "texto": "entre sus concejales: el 32,7 %, frente al 37,1 %",
+      "cifra": "32,7",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['mujeres']"
+    },
+    {
+      "texto": "concejales: el 32,7 %, frente al 37,1 % del PP y el 43,5 %",
+      "cifra": "37,1",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['mujeres_pp']"
+    },
+    {
+      "texto": "frente al 37,1 % del PP y el 43,5 % del PSOE. Tuvo mayoría",
+      "cifra": "43,5",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['mujeres_psoe']"
+    },
+    {
+      "texto": "Tuvo mayoría absoluta en 24 ayuntamientos, solo",
+      "cifra": "24",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['absoluta_cerradas']) + len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['absoluta_abiertas'])"
+    },
+    {
+      "texto": "cerradas: Roales (Zamora), con el 51,5 % de los votos y 5 de",
+      "cifra": "51,5",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['vox_top']['49178']['pct_vox']"
+    },
+    {
+      "texto": "el 51,5 % de los votos y 5 de 9 concejales, y Puente",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['vox_top']['49178']['filas'][0][4]"
+    },
+    {
+      "texto": "51,5 % de los votos y 5 de 9 concejales, y Puente",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['vox_top']['49178']['concejales']"
+    },
+    {
+      "texto": "Puente de Génave (Jaén), con 6 de 11. En tres pueblos",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['vox_absoluta']['23071']['filas'][0][4]"
+    },
+    {
+      "texto": "de Génave (Jaén), con 6 de 11. En tres pueblos de",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['vox_absoluta']['23071']['concejales']"
+    },
+    {
+      "texto": "Génave (Jaén), con 6 de 11. En tres pueblos de Burgos, Orbaneja",
+      "cifra": "tres",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['solo_pp_vox'])"
+    },
+    {
+      "texto": "y Vox; ganó el PP en los tres.",
+      "cifra": "tres",
+      "calculo": "sum(v['filas'][0][1] == 'PP' for v in json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['solo_pp_vox'].values())"
+    },
+    {
+      "texto": "después en las generales: 1.575.110 frente a 2.632.228,",
+      "cifra": "1.575.110",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['cmp']['m23']"
+    },
+    {
+      "texto": "generales: 1.575.110 frente a 2.632.228, y 3.828.943 el 29N.",
+      "cifra": "2.632.228",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['cmp']['g23']"
+    },
+    {
+      "texto": "1.575.110 frente a 2.632.228, y 3.828.943 el 29N. Solo en 101",
+      "cifra": "3.828.943",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['cmp']['g26']"
+    },
+    {
+      "texto": "3.828.943 el 29N. Solo en 101 sacó más votos en las",
+      "cifra": "101",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['cmp']['mas_en_municipales']"
+    },
+    {
+      "texto": "municipales; el mayor, Palma (32.586 frente a 31.110). Y",
+      "cifra": "32.586",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['mas_en_municipales'][0][1]"
+    },
+    {
+      "texto": "mayor, Palma (32.586 frente a 31.110). Y donde no se presentó",
+      "cifra": "31.110",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['mas_en_municipales'][0][2]"
+    },
+    {
+      "texto": "donde no se presentó en 2023, 6.166 municipios, sacó el",
+      "cifra": "6.166",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['sin_lista']['municipios']"
+    },
+    {
+      "texto": "6.166 municipios, sacó el 29N 609.610 votos, el 13,4 % de",
+      "cifra": "609.610",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['sin_lista']['votos_29n']"
+    },
+    {
+      "texto": "el 29N 609.610 votos, el 13,4 % de los suyos. Fue",
+      "cifra": "13,4",
+      "calculo": "100 * json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['sin_lista']['votos_29n'] / json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['sin_lista']['votos_29n_total']"
+    },
+    {
+      "texto": "partido más votado el 29N en 78 municipios; en 38 de",
+      "cifra": "78",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['sin_lista']['gana_29n_total']"
+    },
+    {
+      "texto": "29N en 78 municipios; en 38 de ellos no tenía lista",
+      "cifra": "38",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['sin_lista']['gana_29n']"
+    },
+    {
+      "texto": "tener lista es Don Benito (4.021).",
+      "cifra": "4.021",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['vox_29n_sin_lista_votos']['06044']['vox_29n']"
+    },
+    {
+      "texto": "municipales de 2023 eligieron 66.976 concejales en 8.087",
+      "cifra": "66.976",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['concejales']"
+    },
+    {
+      "texto": "eligieron 66.976 concejales en 8.087 municipios: 5.272 con",
+      "cifra": "8.087",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['municipios']"
+    },
+    {
+      "texto": "concejales en 8.087 municipios: 5.272 con listas cerradas",
+      "cifra": "5.272",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['municipios_cerradas']"
+    },
+    {
+      "texto": "5.272 con listas cerradas y 2.815 pequeños, de 250 habitantes",
+      "cifra": "2.815",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['municipios_abiertas']"
+    },
+    {
+      "texto": "abiertas. Se presentaron 26.488 candidaturas (una por",
+      "cifra": "26.488",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['candidaturas_cerradas'] + json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['candidaturas_abiertas']"
+    },
+    {
+      "texto": "municipio y partido), con 242.597 candidatos titulares",
+      "cifra": "242.597",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['candidatos_titulares_cerradas']"
+    },
+    {
+      "texto": "cerradas. El censo era de 35.522.806 electores, 415.080 de",
+      "cifra": "35.522.806",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['censo']"
+    },
+    {
+      "texto": "de 35.522.806 electores, 415.080 de ellos europeos. En",
+      "cifra": "415.080",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['cere']"
+    },
+    {
+      "texto": "de listas cerradas votó el 63,8 %.",
+      "cifra": "63,8",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['participacion_cerradas']"
+    },
+    {
+      "texto": "El PP sacó 23.440 concejales y el PSOE,",
+      "cifra": "23.440",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['conc_fam']['PP']"
+    },
+    {
+      "texto": "23.440 concejales y el PSOE, 20.492. Las listas locales",
+      "cifra": "20.492",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['conc_fam']['PSOE']"
+    },
+    {
+      "texto": "Las listas locales y otras, 10.212. A Vox cada concejal",
+      "cifra": "10.212",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['conc_fam']['OTRO']"
+    },
+    {
+      "texto": "concejal le costó, de media, 1.036 votos, y al PP, 386:",
+      "cifra": "1.036",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['votos_por_concejal']['VOX']"
+    },
+    {
+      "texto": "media, 1.036 votos, y al PP, 386: Vox tuvo más votos",
+      "cifra": "386",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['votos_por_concejal']['PP']"
+    },
+    {
+      "texto": "23 listas sin un solo voto",
+      "cifra": "23",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['lista_sin_votos']['n']"
+    },
+    {
+      "texto": "Seis listas para 270 vecinos",
+      "cifra": "Seis",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['mas_listas']['05100']['filas'])"
+    },
+    {
+      "texto": "Seis listas para 270 vecinos",
+      "cifra": "270",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['mas_listas']['05100']['pob']"
+    },
+    {
+      "texto": "1.012 ayuntamientos sin una",
+      "cifra": "1.012",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['sin_mujeres'])"
+    },
+    {
+      "texto": "1.012 ayuntamientos sin una",
+      "cifra": "1.012",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['sin_mujeres'])"
+    },
+    {
+      "texto": "municipiosVotos de Vox en los 1.613 municipios donde presentó",
+      "cifra": "1.613",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['vox']['cmp']['n']"
+    },
+    {
+      "texto": "Los 66.976 concejales, por partidoConcejales",
+      "cifra": "66.976",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['agregados']['concejales']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "sus diputados y además hay nueve de lista regional. La",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Canarias_de_2023"
+    },
+    {
+      "texto": "Agrupación Socialista Gomera sacó 3 escaños con 6.765 votos,",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Canarias_de_2023"
+    },
+    {
+      "texto": "Gomera sacó 3 escaños con 6.765 votos, porque las barreras",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Canarias_de_2023"
+    },
+    {
+      "texto": "porque las barreras son del 15 % en la isla o del 4",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Canarias_de_2023"
+    },
+    {
+      "texto": "del 15 % en la isla o del 4 % en el archipiélago;",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Canarias_de_2023"
+    },
+    {
+      "texto": "el archipiélago; Vox, con 71.738 votos, sacó 4 (Wikipedia).",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Canarias_de_2023"
+    },
+    {
+      "texto": "Vox, con 71.738 votos, sacó 4 (Wikipedia). En Baleares,",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Canarias_de_2023"
+    },
+    {
+      "texto": "quedó sin ningún diputado con 16.927 votos, el 3,79 %, por",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_las_Islas_Baleares_de_2023"
+    },
+    {
+      "texto": "diputado con 16.927 votos, el 3,79 %, por debajo de la",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_las_Islas_Baleares_de_2023"
+    },
+    {
+      "texto": "debajo de la barrera del 5 % (Wikipedia).",
+      "fuente": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_las_Islas_Baleares_de_2023"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "dejó fuera la barrera del 5 % y la cara menos conocida",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "ayuntamientos de España y doce parlamentos autonómicos.",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "prevé la Ley Electoral (art. 182) cuando no hay concejales",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "municipales, una lista necesita el 5 % de los votos válidos",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "reparto (Ley Electoral, art. 180); en el Congreso basta",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "180); en el Congreso basta el 3 % de la provincia. Con",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "Entre las ciudades de más de 20.000 habitantes con listas",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "municipios son uno de cada cuatro electores o más; 9 están",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "Alicante. Entre los de más de 1.000 habitantes, el récord",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "listas que dejó fuera el 5 %",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "Donde uno de cada cuatro electores es europeo",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "Arrecife (42,6 %); la más alta, Tres Cantos (77,1 %). En",
+      "motivo": "nombre propio, umbral de tamaño o regla de cálculo, no un dato"
+    },
+    {
+      "texto": "%, y entre los de más de 20.000, Calp, con el 26,1 %.",
+      "motivo": "nombre propio, umbral de tamaño o regla de cálculo, no un dato"
+    },
+    {
+      "texto": "cerradas y 2.815 pequeños, de 250 habitantes o menos,",
+      "motivo": "nombre propio, umbral de tamaño o regla de cálculo, no un dato"
+    }
+  ],
+  "permitir_espana": []
+}

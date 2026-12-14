@@ -20,11 +20,13 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (464)
+## Pendientes (466)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
-| 2026-12-12 | [`adeje-municipales-23m`](https://mapaelectoral.es/actualidad/adeje-municipales-23m/) | El PSOE ganó en las 18 secciones de Adeje, donde solo votó el 35,7 % | primer gráfico de la pieza |
+| 2026-12-14 | [`rarezas-municipales-autonomicas-2023-23m`](https://mapaelectoral.es/actualidad/rarezas-municipales-autonomicas-2023-23m/) | Un pueblo donde no votó nadie, 23 listas sin un solo voto y 1.012 ayuntamientos sin concejalas: las rarezas de las municipales | primer gráfico de la pieza |
+| 2026-12-14 | [`sorteos-empates-concejales-alcaldes-23m`](https://mapaelectoral.es/actualidad/sorteos-empates-concejales-alcaldes-23m/) | Monedas, dados y bolsas: cómo resuelve la ley un empate en unas municipales, y los sorteos de 2023 | primer gráfico de la pieza |
+| 2026-12-12 | [`adeje-municipales-23m`](https://mapaelectoral.es/actualidad/adeje-municipales-23m/) | El PSOE ganó en las 18 secciones de Adeje, donde solo votó el 41,6 % | primer gráfico de la pieza |
 | 2026-12-12 | [`aguilas-municipales-23m`](https://mapaelectoral.es/actualidad/aguilas-municipales-23m/) | El PSOE ganó en 28 de las 30 secciones de Águilas; en el 29N, el PP, en 23 | primer gráfico de la pieza |
 | 2026-12-12 | [`aguimes-municipales-23m`](https://mapaelectoral.es/actualidad/aguimes-municipales-23m/) | Roque Aguayro ganó en las 23 secciones de Agüimes; en el 29N, el PSOE ganó en 13 | primer gráfico de la pieza |
 | 2026-12-12 | [`alcala-de-guadaira-municipales-23m`](https://mapaelectoral.es/actualidad/alcala-de-guadaira-municipales-23m/) | El PSOE ganó en 45 de las 49 secciones de Alcalá de Guadaíra, que gobierna desde 1979 | primer gráfico de la pieza |
@@ -441,7 +443,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 | 2026-10-22 | [`termometro-temas-inmigracion-29n`](https://mapaelectoral.es/actualidad/termometro-temas-inmigracion-29n/) | La inmigración preocupa más, salvo a los votantes de Vox | gráfico |
 | 2026-10-22 | [`inmigracion-preocupa-voto-vox-29n`](https://mapaelectoral.es/actualidad/inmigracion-preocupa-voto-vox-29n/) | Donde más preocupa la inmigración, más votó Vox, salvo en Cataluña | gráfico |
 | 2026-10-22 | [`frontera-renta-pp-junts-pnv-29n`](https://mapaelectoral.es/actualidad/frontera-renta-pp-junts-pnv-29n/) | El PP ya gana a Junts en seis de cada diez barrios catalanes | gráfico |
-| 2026-10-22 | [`polaritzacio-girona`](https://mapaelectoral.es/actualidad/polaritzacio-girona/) | A Girona el vot independentista va del 4% al 75% segons la secció | primer gráfico de la pieza |
+| 2026-10-22 | [`polaritzacio-girona`](https://mapaelectoral.es/actualidad/polaritzacio-girona/) | A Girona el vot independentista va de l'1% al 58% segons la secció | primer gráfico de la pieza |
 | 2026-10-22 | [`girona-1936-participacio`](https://mapaelectoral.es/actualidad/girona-1936-participacio/) | El 1936 Salt votava més que avui: 76 % de participació, contra el 69 % del 29N | primer gráfico de la pieza |
 | 2026-10-22 | [`capitales-partidas-por-barrios`](https://mapaelectoral.es/actualidad/capitales-partidas-por-barrios/) | Sevilla vota por barrios y Lugo, mezclada: el índice que mide qué capitales están partidas por el voto | primer gráfico de la pieza |
 | 2026-10-22 | [`republica-mapa-1936-hoy`](https://mapaelectoral.es/actualidad/republica-mapa-1936-hoy/) | El mapa de 1936 apenas se parece al de hoy: 1.545 pueblos que votaron a las derechas eligen ahora a la izquierda | primer gráfico de la pieza |

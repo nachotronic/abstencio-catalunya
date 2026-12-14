@@ -1,0 +1,242 @@
+{
+  "pieza": "sorteos-empates-concejales-alcaldes-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "En diez ayuntamientos, dos listas",
+      "cifra": "diez",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['sorteo']) + 1"
+    },
+    {
+      "texto": "totales. No hay sorteo. Pasó en 18 municipios en 2023.",
+      "cifra": "18",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['cociente'])"
+    },
+    {
+      "texto": "Tahal (Almería), el PSOE sacó 207 votos y el PP, 69: el",
+      "cifra": "207",
+      "calculo": "[c['votos_gana'] for c in json('actualidad/src/resumenes/datos/rarezas_23m.json')['cociente'] if c['ine'] == '04090'][0]"
+    },
+    {
+      "texto": "PSOE sacó 207 votos y el PP, 69: el tercer cociente",
+      "cifra": "69",
+      "calculo": "[c['votos_pierde'] for c in json('actualidad/src/resumenes/datos/rarezas_23m.json')['cociente'] if c['ine'] == '04090'][0]"
+    },
+    {
+      "texto": "tercer cociente del PSOE (207 entre 3) era igual al",
+      "cifra": "207",
+      "calculo": "[c['votos_gana'] for c in json('actualidad/src/resumenes/datos/rarezas_23m.json')['cociente'] if c['ine'] == '04090'][0]"
+    },
+    {
+      "texto": "fichero oficial de Interior hay 9 municipios donde dos",
+      "cifra": "9",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['sorteo'])"
+    },
+    {
+      "texto": "se jugaron un concejal. En 6 de ellos ese concejal",
+      "cifra": "6",
+      "calculo": "sum(s['absoluta'] for s in json('actualidad/src/resumenes/datos/rarezas_23m.json')['sorteo'])"
+    },
+    {
+      "texto": "(Zaragoza): el recuento dio 807 votos al PSOE y 806",
+      "cifra": "807",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['san_mateo']['50235']['filas'][0][2]"
+    },
+    {
+      "texto": "recuento dio 807 votos al PSOE y 806 al PP, pero el escrutinio",
+      "cifra": "806",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['san_mateo']['50235']['filas'][1][2]"
+    },
+    {
+      "texto": "Gestalgar, el fichero da cuatro concejales al PP; los",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['sorteo']['46133']['filas'][0][4]"
+    },
+    {
+      "texto": "vez sorteo (art. 196). En 2 municipios las dos listas",
+      "cifra": "2",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['empate_alcaldia'])"
+    },
+    {
+      "texto": "concejales: Freila (Granada), con 198 votos y tres concejales",
+      "cifra": "198",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['empate_alcaldia'][0]['votos']"
+    },
+    {
+      "texto": "(Granada), con 198 votos y tres concejales cada una,",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['empate_alcaldia'][0]['conc']"
+    },
+    {
+      "texto": "y Corera (La Rioja), con 75. En los dos había un",
+      "cifra": "75",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['empate_alcaldia'][1]['votos']"
+    },
+    {
+      "texto": "también a sorteo. En 2023 hubo 210 municipios donde el",
+      "cifra": "210",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['empate_abiertas'])"
+    },
+    {
+      "texto": "donde no votó ninguno de sus 21 electores en 2023 (acta",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['nadie_voto']['42213']['censo']"
+    },
+    {
+      "texto": "según nuestro cálculo, en 112 municipios un solo voto",
+      "cifra": "112",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['unvoto'])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Electoral dejó un empate a 807, y una ficha sacada",
+      "fuente": "https://www.ultimahora.es/noticias/comunidades/2023/06/02/1949399/sorteo-adjudica-alcaldia-san-mateo-gallego-tras-empate-votos-psoe.html"
+    },
+    {
+      "texto": "candidato del PSOE sacó un 11 y el representante del",
+      "fuente": "https://valenciaplaza.com/raul-pardos-pspv-revalida-alcaldia-gestalgar-tras-ganar-sorteo-dados"
+    },
+    {
+      "texto": "representante del PP, un 9 (Valencia Plaza). En",
+      "fuente": "https://valenciaplaza.com/raul-pardos-pspv-revalida-alcaldia-gestalgar-tras-ganar-sorteo-dados"
+    },
+    {
+      "texto": "quedó fuera. Público contó tres antes del escrutinio:",
+      "fuente": "https://www.publico.es/politica/empates-28m-alcaldias-decidiran-moneda-aire.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "eso. La Ley Electoral prevé tres tipos de empate y los",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "mayo de 2023 pasaron los tres. Esta pieza los repasa,",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "cada lista se dividen entre 1, 2, 3… y los concejales",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "lista se dividen entre 1, 2, 3… y los concejales",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "lista se dividen entre 1, 2, 3… y los concejales van",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "cocientes iguales, la ley (art. 163.1.d) se lo da a la lista",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "de forma alternativa (art. 163.1.d). En el fichero",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "votos, otra vez sorteo (art. 196). En 2 municipios las",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "En los municipios de 250 habitantes o menos no",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "listas, sino personas (art. 184). Cada partido presenta",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "Cada partido presenta hasta tres candidatos en los de",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "candidatos en los de hasta 100 habitantes y hasta cinco",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "hasta 100 habitantes y hasta cinco en los de 101 a 250,",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "habitantes y hasta cinco en los de 101 a 250, y cada elector",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "hasta cinco en los de 101 a 250, y cada elector puede",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "marcar hasta dos o hasta cuatro nombres, de cualquier",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "sistema mayoritario (art. 179.2), y el gobierno es",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "Bases de Régimen Local (art. 29), funcionan así los",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "los municipios de menos de 100 habitantes; pueden mantenerlo",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "acuerdan por unanimidad sus tres concejales y la mayoría",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "celebran elecciones parciales en seis meses (art. 181). Si",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "parciales en seis meses (art. 181). Si tampoco hay entonces,",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "una comisión gestora (art. 182). Es lo que pasó en",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "entrar en el reparto es el 5 % de los votos válidos,",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "contados los blancos (art. 180), frente al 3 % de la",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "blancos (art. 180), frente al 3 % de la provincia en",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "la población oficial (art. 179), de 3 a 25 hasta los",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "población oficial (art. 179), de 3 a 25 hasta los 100.000",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "oficial (art. 179), de 3 a 25 hasta los 100.000 habitantes",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "179), de 3 a 25 hasta los 100.000 habitantes y uno más",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "habitantes y uno más por cada 100.000. Y los márgenes son",
+      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
+    },
+    {
+      "texto": "cociente del PSOE (207 entre 3) era igual al primero",
+      "motivo": "nombre propio, umbral de tamaño o regla de cálculo, no un dato"
+    }
+  ],
+  "permitir_espana": []
+}
