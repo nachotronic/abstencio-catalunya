@@ -1769,7 +1769,7 @@ PIEZAS = [
         lugar='Comunidad de Madrid',
     ),
     dict(
-        slug='participacion-navarra-municipios-29n', fecha='2026-11-04', actualizado='2026-11-05 07:32',
+        slug='participacion-navarra-municipios-29n', fecha='2026-11-04', actualizado='2026-12-14 13:30',
         titulo='En la Navarra donde EH Bildu pasa del 40 % votó el 64 %; donde no llega al 15 %, el 71 %: el mapa de la participación, pueblo a pueblo', serie='29n', figura=0,
         descripcion='Fontellas votó un 80,9 % y Olazti un 59,9 %. En Navarra la participación apenas va ligada a la renta; al voto a EH Bildu, bastante más. Pamplona votó el 70,2 %, y a su alrededor la participación bajó respecto a 2019.',
         compara='La participación en las generales de julio de 2023 y de noviembre de 2019 y en las municipales de mayo de 2023 en los 86 municipios navarros de 1.000 habitantes o más, con su voto a EH Bildu y su renta.',
@@ -1781,7 +1781,7 @@ PIEZAS = [
     ),
     dict(
         slug='psoe-valencia-abalos-municipios-29n', fecha='2026-11-06', actualizado='2026-11-07 07:33',
-        correcciones='7-11-2026: el PSOE sacó en 2023 en la provincia de Valencia el 32,3 % de los votos, no el 32,4 % (la cifra se había redondeado dos veces). La diferencia con noviembre de 2019, 5,1 puntos, no cambia.',
+        correcciones='7-11-2026: el PSOE sacó en 2023 en la provincia de Valencia el 32,3 % de los votos, no el 32,4 % (la cifra se había redondeado dos veces). La diferencia con noviembre de 2019, 5,1 puntos, no cambia. 14-12-2026: el censo de las municipales de 2023 contaba dos veces a los extranjeros inscritos para votar (el censo del INE que da Interior ya los incluye). Corregido, en los municipios con más voto a EH Bildu la participación municipal pasa del 65,2 % al 65,4 %, y en los de menos, del 70,6 % al 71,1 %; la distancia, de 5,4 a 5,6 puntos. Las generales no cambian.',
         titulo='La lista del PSOE por Valencia con Ábalos de número dos sacó en 2023 el 32,3 %, su mejor resultado desde 2008; el 29N, con Pilar Bernabé, el modelo le da los mismos 5 escaños', serie='29n', figura=0,
         descripcion='La UCO registró el 5 de noviembre la casa del exministro en Valencia. En la provincia, el PSOE fue el más votado en 134 de los 266 municipios en 2023 y subió respecto a noviembre de 2019 en 232. Para el 29N, el modelo, con encuestas anteriores al registro, le da 5 escaños en la mediana.',
         compara='El voto al PSOE en la provincia de Valencia en las ocho generales desde 2004, por municipio en 2023, las listas proclamadas de 2023 y 2026 y el reparto que da el modelo de encuestas de Mapa Electoral del 5 de noviembre.',
@@ -3454,8 +3454,8 @@ PIEZAS += [
     ),
     dict(
         slug='quien-vota-barrios-renta-edad-inmigracion', fecha='2026-10-28',
-        actualizado='2026-11-12 08:15',
-        correcciones='12-11-2026: el recuento de secciones y municipios ganados en 2023 sumaba UPN al PP y daba a la segunda fuerza las secciones donde ganaron listas sin código propio en el mapa (Teruel Existe, Nueva Canarias, la CUP…). Ahora cuenta cada lista por separado: el PP ganó en 18.008 secciones, no 18.243, y en 4.445 municipios, no 4.553; el PSOE, en 16.157 secciones, no 16.044, y en 2.667 municipios, no 2.624; UPN, en 48 secciones y 15 municipios. Vox había ganado en 1.883 secciones en 2019, no 1.868, y 1.724 pasaron al PP, no 1.711.',
+        actualizado='2026-12-14 13:30',
+        correcciones='12-11-2026: el recuento de secciones y municipios ganados en 2023 sumaba UPN al PP y daba a la segunda fuerza las secciones donde ganaron listas sin código propio en el mapa (Teruel Existe, Nueva Canarias, la CUP…). Ahora cuenta cada lista por separado: el PP ganó en 18.008 secciones, no 18.243, y en 4.445 municipios, no 4.553; el PSOE, en 16.157 secciones, no 16.044, y en 2.667 municipios, no 2.624; UPN, en 48 secciones y 15 municipios. Vox había ganado en 1.883 secciones en 2019, no 1.868, y 1.724 pasaron al PP, no 1.711. 14-12-2026: el censo de las municipales contaba dos veces a los extranjeros inscritos para votar (el censo del INE que da Interior ya los incluye). Corregido, la distancia entre barrios en las municipales de 2011 pasa de 3,8 a 3,4 puntos, y en las de 2023 sigue en 11,9 (58,9 % frente a 70,8 %, antes 58,1 % y 70,1 %).',
         titulo='En los barrios ricos se vota 15 puntos más que en los pobres, y en las europeas, 22: quién vota en España según la renta, la edad y la inmigración', serie='29n',
         descripcion='En el 10% de secciones censales con más renta votó el 77,8% en las generales de 2023; en el 10% más pobre, el 62,6%. La distancia era de 7,9 puntos en 2004. Vox saca más en los barrios jóvenes y la inmigración baja la participación, pero no sube el voto a Vox.',
         compara='La participación y el voto en las elecciones al Congreso de 2004 a 2023, y en las municipales y europeas recientes, en las 36.462 secciones censales de España, agrupadas en diez tramos con el mismo censo según la renta, la pobreza, la edad media, la población extranjera, los estudios y el paro que el INE mide en cada sección.',
