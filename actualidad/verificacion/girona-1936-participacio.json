@@ -1,0 +1,553 @@
+{
+ "pieza": "girona-1936-participacio",
+ "_datos_disponibles": {
+  "D": "dict"
+ },
+ "cifras": [
+  {
+   "texto": "Salt votava més que avui: 76 % de participació, contra",
+   "cifra": "76",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "de participació, contra el 69 % del 29N",
+   "cifra": "69",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "A 45 dels 219 municipis de",
+   "cifra": "45",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:sum(100*r['1936_02_part']>100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "A 45 dels 219 municipis de la demarcació",
+   "cifra": "219",
+   "calculo": "len([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'])"
+  },
+  {
+   "texto": "les generals del 29N: el 77 % a Girona ciutat, contra",
+   "cifra": "77",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Girona'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "Girona ciutat, contra el 76 %; el 73 % a Figueres,",
+   "cifra": "76",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Girona'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "ciutat, contra el 76 %; el 73 % a Figueres, contra",
+   "cifra": "73",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Figueres'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "73 % a Figueres, contra el 68 %. El 1933, la primera",
+   "cifra": "68",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Figueres'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "del 1936, a Salt hi havia 2.632 electors i van votar-ne",
+   "cifra": "2.632",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[r['1936_02_censo'] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "2.632 electors i van votar-ne 1.996: el 75,8 %. El 29 de",
+   "cifra": "1.996",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[r['1936_02_votantes'] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "i van votar-ne 1.996: el 75,8 %. El 29 de novembre",
+   "cifra": "75,8",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "novembre del 2026 n'hi havia 17.032 i en van votar 11.814:",
+   "cifra": "17.032",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "havia 17.032 i en van votar 11.814: el 69,4 %. Són sis",
+   "cifra": "11.814",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[W[str(int(r['mun_code'])).zfill(5)][2] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "i en van votar 11.814: el 69,4 %. Són sis punts menys.",
+   "cifra": "69,4",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "on menys es va votar: el 54,9 %.",
+   "cifra": "54,9",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*M['2023_07_part'][ix[str(int(r['mun_code'])).zfill(5)]] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "la regla. Al conjunt dels 219 municipis de la demarcació,",
+   "cifra": "219",
+   "calculo": "len([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'])"
+  },
+  {
+   "texto": "demarcació, el 1936 va votar el 71,7 % del cens, i el 29N,",
+   "cifra": "71,7",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(r['1936_02_votantes'] for r in S)/sum(r['1936_02_censo'] for r in S))([r for r in R if True]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "% del cens, i el 29N, el 74,0 %: la demarcació va",
+   "cifra": "74,0",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(W[str(int(r['mun_code'])).zfill(5)][2] for r in S)/sum(W[str(int(r['mun_code'])).zfill(5)][1] for r in S))([r for r in R if True]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "noranta anys, cosa que el 2023 (62,2 %) no havia passat.",
+   "cifra": "62,2",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(M['2023_07_part'][ix[str(int(r['mun_code'])).zfill(5)]]*M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S)/sum(M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S))([r for r in R if True]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "sota. A Olot es va passar del 77,2 % al 72,0 %; a Banyoles,",
+   "cifra": "77,2",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Olot'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "es va passar del 77,2 % al 72,0 %; a Banyoles, del 82,6",
+   "cifra": "72,0",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Olot'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "al 72,0 %; a Banyoles, del 82,6 % al 76,7 %; a Blanes,",
+   "cifra": "82,6",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Banyoles'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "a Banyoles, del 82,6 % al 76,7 %; a Blanes, del 81,8",
+   "cifra": "76,7",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Banyoles'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "al 76,7 %; a Blanes, del 81,8 % al 74,1 %, i a Lloret",
+   "cifra": "81,8",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Blanes'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "%; a Blanes, del 81,8 % al 74,1 %, i a Lloret de Mar,",
+   "cifra": "74,1",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Blanes'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "%, i a Lloret de Mar, del 70,9 % al 69,9 %. El 2023,",
+   "cifra": "70,9",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Lloret de Mar'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "Lloret de Mar, del 70,9 % al 69,9 %. El 2023, 128 municipis",
+   "cifra": "69,9",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Lloret de Mar'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "70,9 % al 69,9 %. El 2023, 128 municipis havien votat",
+   "cifra": "128",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:sum(100*r['1936_02_part']>100*M['2023_07_part'][ix[str(int(r['mun_code'])).zfill(5)]] for r in R))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "menys que el 1936; el 29N, 45.",
+   "cifra": "45",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:sum(100*r['1936_02_part']>100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "això pesa molt. El 29N, el 34,5 % dels adults que hi",
+   "cifra": "34,5",
+   "calculo": "100*json('src/girona/resumen_29n.json')['towns']['Salt']['sin29']"
+  },
+  {
+   "texto": "conjunt de la demarcació, el 19 %, segons hem calculat",
+   "cifra": "19",
+   "calculo": "100*json('src/girona/resumen_29n.json')['prov']['sin29']"
+  },
+  {
+   "texto": "residents hi va votar el 45,5 %. El 69 % del 29N diu",
+   "cifra": "45,5",
+   "calculo": "100*json('src/girona/resumen_29n.json')['towns']['Salt']['vota29']"
+  },
+  {
+   "texto": "hi va votar el 45,5 %. El 69 % del 29N diu quants",
+   "cifra": "69",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "Queralbs, el 1936 va votar el 41,1 % i el 29N, el 84,4",
+   "cifra": "41,1",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Queralbs'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "votar el 41,1 % i el 29N, el 84,4 %. A Maçanet de Cabrenys,",
+   "cifra": "84,4",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Queralbs'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "A Maçanet de Cabrenys, el 40,2 % i el 73,2 %. En tots",
+   "cifra": "40,2",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Maçanet de Cabrenys'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "Cabrenys, el 40,2 % i el 73,2 %. En tots dos casos,",
+   "cifra": "73,2",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Maçanet de Cabrenys'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "dues excepcions soltes. Als 117 municipis que el 1936",
+   "cifra": "117",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:len([r for r in R if r['1936_02_censo']<500]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "500 electors, va votar el 68,1 % del cens, i el 29N,",
+   "cifra": "68,1",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(r['1936_02_votantes'] for r in S)/sum(r['1936_02_censo'] for r in S))([r for r in R if r['1936_02_censo']<500]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "% del cens, i el 29N, el 78,0 %; 102 d'aquests pobles",
+   "cifra": "78,0",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(W[str(int(r['mun_code'])).zfill(5)][2] for r in S)/sum(W[str(int(r['mun_code'])).zfill(5)][1] for r in S))([r for r in R if r['1936_02_censo']<500]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "cens, i el 29N, el 78,0 %; 102 d'aquests pobles voten",
+   "cifra": "102",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:sum(100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1]>100*r['1936_02_part'] for r in R if r['1936_02_censo']<500))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "més que aleshores. A les 20 poblacions de més de",
+   "cifra": "20",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:len([r for r in R if r['1936_02_censo']>2000]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "la participació va ser del 75,4 % el 1936 i del 73,2",
+   "cifra": "75,4",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(r['1936_02_votantes'] for r in S)/sum(r['1936_02_censo'] for r in S))([r for r in R if r['1936_02_censo']>2000]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "del 75,4 % el 1936 i del 73,2 % el 29N, i només set",
+   "cifra": "73,2",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(W[str(int(r['mun_code'])).zfill(5)][2] for r in S)/sum(W[str(int(r['mun_code'])).zfill(5)][1] for r in S))([r for r in R if r['1936_02_censo']>2000]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "distància era encara més gran: 68,2 % als pobles petits",
+   "cifra": "68,2",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(M['2023_07_part'][ix[str(int(r['mun_code'])).zfill(5)]]*M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S)/sum(M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S))([r for r in R if r['1936_02_censo']<500]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "68,2 % als pobles petits i 60,7 % a les viles grans.",
+   "cifra": "60,7",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(M['2023_07_part'][ix[str(int(r['mun_code'])).zfill(5)]]*M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S)/sum(M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S))([r for r in R if r['1936_02_censo']>2000]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "passa una cosa semblant. Als 31 municipis amb el nucli",
+   "cifra": "31",
+   "calculo": "(lambda AL:(lambda R,WW,M:(lambda W,ix:len([r for r in R if AL[str(int(r['mun_code'])).zfill(5)]>800]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json')))(json('actualidad/src/resumenes/datos/altitud_municipis_girona_wikidata.json')['alt'])"
+  },
+  {
+   "texto": "Wikidata), el 1936 va votar el 66,0 % del cens, sis punts",
+   "cifra": "66,0",
+   "calculo": "(lambda AL:(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(r['1936_02_votantes'] for r in S)/sum(r['1936_02_censo'] for r in S))([r for r in R if AL[str(int(r['mun_code'])).zfill(5)]>800]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json')))(json('actualidad/src/resumenes/datos/altitud_municipis_girona_wikidata.json')['alt'])"
+  },
+  {
+   "texto": "cens, sis punts menys que als 188 municipis més baixos",
+   "cifra": "188",
+   "calculo": "(lambda AL:(lambda R,WW,M:(lambda W,ix:len([r for r in R if AL[str(int(r['mun_code'])).zfill(5)]<=800]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json')))(json('actualidad/src/resumenes/datos/altitud_municipis_girona_wikidata.json')['alt'])"
+  },
+  {
+   "texto": "188 municipis més baixos (72,2 %). El 2023, la diferència",
+   "cifra": "72,2",
+   "calculo": "(lambda AL:(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(r['1936_02_votantes'] for r in S)/sum(r['1936_02_censo'] for r in S))([r for r in R if AL[str(int(r['mun_code'])).zfill(5)]<=800]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json')))(json('actualidad/src/resumenes/datos/altitud_municipis_girona_wikidata.json')['alt'])"
+  },
+  {
+   "texto": "diferència havia desaparegut (62,0 % i 62,2 %), i el 29N",
+   "cifra": "62,0",
+   "calculo": "(lambda AL:(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(M['2023_07_part'][ix[str(int(r['mun_code'])).zfill(5)]]*M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S)/sum(M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S))([r for r in R if AL[str(int(r['mun_code'])).zfill(5)]>800]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json')))(json('actualidad/src/resumenes/datos/altitud_municipis_girona_wikidata.json')['alt'])"
+  },
+  {
+   "texto": "havia desaparegut (62,0 % i 62,2 %), i el 29N era de",
+   "cifra": "62,2",
+   "calculo": "(lambda AL:(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(M['2023_07_part'][ix[str(int(r['mun_code'])).zfill(5)]]*M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S)/sum(M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S))([r for r in R if AL[str(int(r['mun_code'])).zfill(5)]<=800]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json')))(json('actualidad/src/resumenes/datos/altitud_municipis_girona_wikidata.json')['alt'])"
+  },
+  {
+   "texto": "el 29N era de dos punts: 72,1 % i 74,1 %.",
+   "cifra": "72,1",
+   "calculo": "(lambda AL:(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(W[str(int(r['mun_code'])).zfill(5)][2] for r in S)/sum(W[str(int(r['mun_code'])).zfill(5)][1] for r in S))([r for r in R if AL[str(int(r['mun_code'])).zfill(5)]>800]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json')))(json('actualidad/src/resumenes/datos/altitud_municipis_girona_wikidata.json')['alt'])"
+  },
+  {
+   "texto": "era de dos punts: 72,1 % i 74,1 %.",
+   "cifra": "74,1",
+   "calculo": "(lambda AL:(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(W[str(int(r['mun_code'])).zfill(5)][2] for r in S)/sum(W[str(int(r['mun_code'])).zfill(5)][1] for r in S))([r for r in R if AL[str(int(r['mun_code'])).zfill(5)]<=800]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json')))(json('actualidad/src/resumenes/datos/altitud_municipis_girona_wikidata.json')['alt'])"
+  },
+  {
+   "texto": "mateixa el 1933 i el 1936, el 41,1 %, amb xifres diferents:",
+   "cifra": "41,1",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1933_11_part'] for r in R if r['municipio']=='Queralbs'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "%, amb xifres diferents: 136 votants de 331 electors",
+   "cifra": "136",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[r['1933_11_votantes'] for r in R if r['municipio']=='Queralbs'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "diferents: 136 votants de 331 electors i 141 de 343.",
+   "cifra": "331",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[r['1933_11_censo'] for r in R if r['municipio']=='Queralbs'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "votants de 331 electors i 141 de 343.",
+   "cifra": "141",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[r['1936_02_votantes'] for r in R if r['municipio']=='Queralbs'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "de 331 electors i 141 de 343.",
+   "cifra": "343",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[r['1936_02_censo'] for r in R if r['municipio']=='Queralbs'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "la participació va ser del 61,9 %, deu punts menys que",
+   "cifra": "61,9",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(r['1933_11_votantes'] for r in S)/sum(r['1933_11_censo'] for r in S))([r for r in R if isinstance(r['1933_11_censo'],float)]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "i dotze menys que el 29N (74,0 %), i gairebé la mateixa",
+   "cifra": "74,0",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(W[str(int(r['mun_code'])).zfill(5)][2] for r in S)/sum(W[str(int(r['mun_code'])).zfill(5)][1] for r in S))([r for r in R if True]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "gairebé la mateixa que el 2023 (62,2 %). Només a deu municipis",
+   "cifra": "62,2",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:100*sum(M['2023_07_part'][ix[str(int(r['mun_code'])).zfill(5)]]*M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S)/sum(M['2023_07_censo'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S))([r for r in R if True]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "Lloret de Mar va votar el 31,5 % del cens; dos anys",
+   "cifra": "31,5",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1933_11_part'] for r in R if r['municipio']=='Lloret de Mar'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "i tres mesos després, el 70,9 %.",
+   "cifra": "70,9",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_part'] for r in R if r['municipio']=='Lloret de Mar'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "El 1933, ERC va guanyar a 160 dels 216 municipis amb",
+   "cifra": "160",
+   "calculo": "len([r for r in [r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'] if r['1933_11_gana']=='ERC'])"
+  },
+  {
+   "texto": "ERC va guanyar a 160 dels 216 municipis amb dades,",
+   "cifra": "216",
+   "calculo": "len([r for r in [r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'] if r['1933_11_gana'] in ('ERC','LLIGA','DER','SUMAR')])"
+  },
+  {
+   "texto": "dades, i la Lliga Catalana, a 53. La Lliga va arribar",
+   "cifra": "53",
+   "calculo": "len([r for r in [r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'] if r['1933_11_gana']=='LLIGA'])"
+  },
+  {
+   "texto": "53. La Lliga va arribar al 75,7 % a Blanes i també va",
+   "cifra": "75,7",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1933_11_LLIGA'] for r in R if r['municipio']=='Blanes'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "guanyar a Salt, per poc: 48,0 %, contra el 45,2 %",
+   "cifra": "48,0",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1933_11_LLIGA'] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "per poc: 48,0 %, contra el 45,2 % d'ERC. El 1936, el",
+   "cifra": "45,2",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1933_11_ERC'] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "d'Esquerres, amb ERC, va guanyar a 135 dels 218 municipis amb",
+   "cifra": "135",
+   "calculo": "len([r for r in [r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'] if r['1936_02_gana']=='FP'])"
+  },
+  {
+   "texto": "ERC, va guanyar a 135 dels 218 municipis amb dades,",
+   "cifra": "218",
+   "calculo": "len([r for r in [r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'] if r['1936_02_gana'] in ('FP','DER')])"
+  },
+  {
+   "texto": "d'Ordre, amb la Lliga, a 83. A Girona ciutat, el",
+   "cifra": "83",
+   "calculo": "len([r for r in [r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'] if r['1936_02_gana']=='DER'])"
+  },
+  {
+   "texto": "d'Esquerres va treure el 52,3 %; a Salt, el 65,9 %.",
+   "cifra": "52,3",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_FP'] for r in R if r['municipio']=='Girona'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "treure el 52,3 %; a Salt, el 65,9 %.",
+   "cifra": "65,9",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[100*r['1936_02_FP'] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "municipi a municipi, és de −0,11, on 1 seria una coincidència",
+   "cifra": "0,11",
+   "calculo": "-(lambda R,WW,M:(lambda W,ix:(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['1933_11_ERC'] for r in S],[W[str(int(r['mun_code'])).zfill(5)][5+WW['siglas'].index('ERC')]/(sum(W[str(int(r['mun_code'])).zfill(5)][5:])+W[str(int(r['mun_code'])).zfill(5)][3]) for r in S]))([r for r in R if isinstance(r['1933_11_ERC'],float)]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "1933 i Junts del 29N, de 0,11. Entre el Front d'Esquerres",
+   "cifra": "0,11",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['1933_11_LLIGA'] for r in S],[W[str(int(r['mun_code'])).zfill(5)][5+WW['siglas'].index('JxCat')]/(sum(W[str(int(r['mun_code'])).zfill(5)][5:])+W[str(int(r['mun_code'])).zfill(5)][3]) for r in S]))([r for r in R if isinstance(r['1933_11_LLIGA'],float)]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "Comuns i ERC del 29N, de 0,08. Amb el 2023 passava",
+   "cifra": "0,08",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['1936_02_FP'] for r in S],[W[str(int(r['mun_code'])).zfill(5)][5+WW['siglas'].index('PSC')]/(sum(W[str(int(r['mun_code'])).zfill(5)][5:])+W[str(int(r['mun_code'])).zfill(5)][3])+W[str(int(r['mun_code'])).zfill(5)][5+WW['siglas'].index('COMUNS-FRONT AMPLI')]/(sum(W[str(int(r['mun_code'])).zfill(5)][5:])+W[str(int(r['mun_code'])).zfill(5)][3])+W[str(int(r['mun_code'])).zfill(5)][5+WW['siglas'].index('ERC')]/(sum(W[str(int(r['mun_code'])).zfill(5)][5:])+W[str(int(r['mun_code'])).zfill(5)][3]) for r in S]))([r for r in R if isinstance(r['1936_02_FP'],float)]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "el 2023 passava el mateix: 0,02, 0,03 i 0,26. Per al",
+   "cifra": "0,02",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['1933_11_ERC'] for r in S],[M['2023_07_ERC'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S]))([r for r in R if isinstance(r['1933_11_ERC'],float)]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "passava el mateix: 0,02, 0,03 i 0,26. Per al conjunt",
+   "cifra": "0,03",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['1933_11_LLIGA'] for r in S],[M['2023_07_JUNTS'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S]))([r for r in R if isinstance(r['1933_11_LLIGA'],float)]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "passava el mateix: 0,02, 0,03 i 0,26. Per al conjunt de Catalunya,",
+   "cifra": "0,26",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['1936_02_FP'] for r in S],[M['2023_07_PSOE'][ix[str(int(r['mun_code'])).zfill(5)]]+M['2023_07_SUMAR'][ix[str(int(r['mun_code'])).zfill(5)]]+M['2023_07_ERC'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S]))([r for r in R if isinstance(r['1936_02_FP'],float)]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "municipi a municipi, és de 0,52, gairebé la mateixa",
+   "cifra": "0,52",
+   "calculo": "(lambda RN:(lambda R,WW,M:(lambda W,ix:(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([100*W[str(int(r['mun_code'])).zfill(5)][2]/W[str(int(r['mun_code'])).zfill(5)][1] for r in S],[RN[str(int(r['mun_code'])).zfill(5)] for r in S]))([r for r in R if str(int(r['mun_code'])).zfill(5) in RN]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json')))({str(int(x['mun_code'])).zfill(5):x['renta_uc'] for x in csv('generales-2026/descargas/municipios.csv') if str(int(x['mun_code'])).zfill(5)[:2]=='17' and isinstance(x['renta_uc'],float)})"
+  },
+  {
+   "texto": "gairebé la mateixa que el 2023 (0,53). Salt és el municipi",
+   "cifra": "0,53",
+   "calculo": "(lambda RN:(lambda R,WW,M:(lambda W,ix:(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([100*M['2023_07_part'][ix[str(int(r['mun_code'])).zfill(5)]] for r in S],[RN[str(int(r['mun_code'])).zfill(5)] for r in S]))([r for r in R if str(int(r['mun_code'])).zfill(5) in RN]))(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json')))({str(int(x['mun_code'])).zfill(5):x['renta_uc'] for x in csv('generales-2026/descargas/municipios.csv') if str(int(x['mun_code'])).zfill(5)[:2]=='17' and isinstance(x['renta_uc'],float)})"
+  },
+  {
+   "texto": "Catalunya hi va votar el 65,4 % del cens, contra el",
+   "cifra": "65,4",
+   "calculo": "json('actualidad/src/comunidades/generales.json')['ccaa']['cataluna']['serie']['2023_07']['part']"
+  },
+  {
+   "texto": "65,4 % del cens, contra el 70,4 % del conjunt d'Espanya;",
+   "cifra": "70,4",
+   "calculo": "json('actualidad/src/comunidades/generales.json')['espana']['2023_07']['part']"
+  },
+  {
+   "texto": "tardor, i hi va votar el 77,2 %, contra el 79,5 %",
+   "cifra": "77,2",
+   "calculo": "(lambda WW:(lambda W:100*sum(W[c][2] for c in [c for c in W if c[:2] in ('08','17','25','43')])/sum(W[c][1] for c in [c for c in W if c[:2] in ('08','17','25','43')]))(WW['mun']))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))"
+  },
+  {
+   "texto": "votar el 77,2 %, contra el 79,5 % d'Espanya, sense comptar",
+   "cifra": "79,5",
+   "calculo": "(lambda W:100*sum(W[c][2] for c in W)/sum(W[c][1] for c in W))(json('actualidad/src/resumenes/datos/worker_29n_final.json')['mun'])"
+  },
+  {
+   "texto": "el de llavors: Salt tenia 2.632 electors i el 29N en",
+   "cifra": "2.632",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[r['1936_02_censo'] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "electors i el 29N en tenia 17.032. Alguns municipis d'aleshores",
+   "cifra": "17.032",
+   "calculo": "(lambda R,WW,M:(lambda W,ix:[W[str(int(r['mun_code'])).zfill(5)][1] for r in R if r['municipio']=='Salt'][0])(WW['mun'],{c:i for i,c in enumerate(M['cod'])}))([r for r in csv('generales-2026/descargas/municipios_republica.csv') if str(int(r['mun_code'])).zfill(5)[:2]=='17'],json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "Els 15 municipis més poblatsParticipació",
+   "cifra": "15",
+   "calculo": "len(D['dots'])"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "els de 18 a 24 anys eren el 15 % dels que deien que",
+   "cifra": "15",
+   "fuente": "https://www.cis.es/documents/d/cis/es3420vpMT_a"
+  },
+  {
+   "texto": "havien votat, i només el 8 % del total d'enquestats.",
+   "cifra": "8",
+   "fuente": "https://www.cis.es/documents/d/cis/es3420vpMT_a"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "El 16 de febrer del 1936,",
+   "motivo": "data"
+  },
+  {
+   "texto": "votar-ne 1.996: el 75,8 %. El 29 de novembre del 2026",
+   "motivo": "data"
+  },
+  {
+   "texto": "menys. I és molt més que el 23 de juliol del 2023,",
+   "motivo": "data"
+  },
+  {
+   "texto": "però només els majors de 23 anys; avui, tots els",
+   "motivo": "edat de vot fixada per la llei"
+  },
+  {
+   "texto": "23 anys; avui, tots els de 18 en amunt. Deixar fora",
+   "motivo": "edat de vot fixada per la llei"
+  },
+  {
+   "texto": "del CIS del 2023, els de 18 a 24 anys eren el 15",
+   "motivo": "franja d’edat de l’enquesta"
+  },
+  {
+   "texto": "CIS del 2023, els de 18 a 24 anys eren el 15 % dels",
+   "motivo": "franja d’edat de l’enquesta"
+  },
+  {
+   "texto": "que el 1936 tenien menys de 500 electors, va votar el",
+   "motivo": "llindar de la franja"
+  },
+  {
+   "texto": "les 20 poblacions de més de 2.000 electors, la participació",
+   "motivo": "llindar de la franja"
+  },
+  {
+   "texto": "amb el nucli per sobre dels 800 metres (segons Wikidata),",
+   "motivo": "llindar de la franja"
+  },
+  {
+   "texto": "eleccions del 1936 es van fer el 16 de febrer, en ple hivern,",
+   "motivo": "data"
+  },
+  {
+   "texto": "Les eleccions del 19 de novembre del 1933",
+   "motivo": "data"
+  },
+  {
+   "texto": "31,5 % del cens; dos anys i tres mesos després, el 70,9",
+   "motivo": "interval entre el 19-11-1933 i el 16-2-1936"
+  },
+  {
+   "texto": "dir en el seu discurs de l'1 d'octubre del 1931.",
+   "motivo": "data"
+  },
+  {
+   "texto": "municipi, és de −0,11, on 1 seria una coincidència",
+   "motivo": "escala de la correlació"
+  },
+  {
+   "texto": "una coincidència perfecta i 0, cap. Entre la Lliga",
+   "motivo": "escala de la correlació"
+  },
+  {
+   "texto": "només votaven els majors de 23 anys, i avui, els de",
+   "motivo": "edat de vot fixada per la llei"
+  },
+  {
+   "texto": "de 23 anys, i avui, els de 18 en amunt. La participació",
+   "motivo": "edat de vot fixada per la llei"
+  },
+  {
+   "texto": "del 1936 i les generals del 29 de novembre del 2026,",
+   "motivo": "data"
+  },
+  {
+   "texto": "del 1936, del 2023 i del 29 de novembre del 2026",
+   "motivo": "data"
+  }
+ ],
+ "permitir_espana": []
+}
