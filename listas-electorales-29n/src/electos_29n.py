@@ -231,7 +231,7 @@ def en_resultados(t, D):
               f'<p data-tipo="dato">Quién consigue escaño en el Congreso en cada provincia, lista a lista. Cada nombre lleva a su ficha ({con} de 350): '
               f'quién es, con la fuente, y para quienes ya eran diputados, sus declaraciones de bienes al Congreso.</p>'
               f'<p class="electos-aviso">{e(aviso(D))}</p>{"".join(partes)}</section><!--/electos-->')
-    i = t.index('<h2 id="escanos">')
+    i = t.rindex('<', 0, t.index(' id="escanos"'))   # antes del bloque de escaños (un <h2> hasta el 14-12-2026; ahora un <p>)
     return con_estilo(t[:i] + bloque + t[i:])
 
 
