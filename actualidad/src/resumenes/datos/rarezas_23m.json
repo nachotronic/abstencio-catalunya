@@ -3115,6 +3115,76 @@
 ],
 "siglas_un_voto": "CUP -ALTRNATIVA MUNICIPALISTA"
 },
+"08295": {
+"nombre": "Vallirana",
+"prov": "Barcelona",
+"pob": 15658,
+"censo": 11991,
+"votantes": 5966,
+"blancos": 108,
+"nulos": 52,
+"concejales": 17,
+"listas_abiertas": 0,
+"filas": [
+[
+"PSC-CP",
+"PSOE",
+2238,
+378,
+8
+],
+[
+"ERC - AM",
+"ERC",
+1039,
+176,
+4
+],
+[
+"VET",
+"OTRO",
+732,
+124,
+2
+],
+[
+"CM",
+"JUNTS",
+517,
+87,
+1
+],
+[
+"VOX",
+"VOX",
+505,
+85,
+1
+],
+[
+"VECP - C",
+"IZQ",
+363,
+61,
+1
+],
+[
+"PP",
+"PP",
+295,
+50,
+0
+],
+[
+"CS",
+"CS",
+117,
+20,
+0
+]
+],
+"siglas_un_voto": "PP"
+},
 "09091": {
 "nombre": "Castrojeriz",
 "prov": "Burgos",
@@ -75596,451 +75666,568 @@
 "unvoto": [
 {
 "ine": "01001",
-"siglas": "PSE-EE (PSOE)"
+"siglas": "PSE-EE (PSOE)",
+"barrera": false
 },
 {
 "ine": "02011",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "02027",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "02038",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "03007",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "03045",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "04045",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "04090",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "06012",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "08094",
-"siglas": "CM"
+"siglas": "CM",
+"barrera": false
 },
 {
 "ine": "08122",
-"siglas": "F.I.C."
+"siglas": "F.I.C.",
+"barrera": false
 },
 {
 "ine": "08127",
-"siglas": "CUP-AMUNT"
+"siglas": "CUP-AMUNT",
+"barrera": false
 },
 {
 "ine": "08137",
-"siglas": "AMD-CP"
+"siglas": "AMD-CP",
+"barrera": false
 },
 {
 "ine": "08236",
-"siglas": "CUP -ALTRNATIVA MUNICIPALISTA"
+"siglas": "CUP -ALTRNATIVA MUNICIPALISTA",
+"barrera": false
+},
+{
+"ine": "08295",
+"siglas": "PP",
+"barrera": true
 },
 {
 "ine": "09091",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "10055",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "10903",
-"siglas": "VOX"
+"siglas": "VOX",
+"barrera": false
 },
 {
 "ine": "12005",
-"siglas": "MÉS - COMPROMÍS : ACORD PER GUANYAR"
+"siglas": "MÉS - COMPROMÍS : ACORD PER GUANYAR",
+"barrera": false
 },
 {
 "ine": "12026",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "12031",
-"siglas": "ACORD PER GUANYAR"
+"siglas": "ACORD PER GUANYAR",
+"barrera": false
 },
 {
 "ine": "13025",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "13063",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "14070",
-"siglas": "CDEI"
+"siglas": "CDEI",
+"barrera": false
 },
 {
 "ine": "14072",
-"siglas": "CON ANDALUCÍA"
+"siglas": "CON ANDALUCÍA",
+"barrera": false
 },
 {
 "ine": "15028",
-"siglas": "PACOR"
+"siglas": "PACOR",
+"barrera": false
 },
 {
 "ine": "15042",
-"siglas": "B.N.G."
+"siglas": "B.N.G.",
+"barrera": false
 },
 {
 "ine": "15079",
-"siglas": "PSDEG-PSOE"
+"siglas": "PSDEG-PSOE",
+"barrera": false
 },
 {
 "ine": "16246",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "17159",
-"siglas": "CM"
+"siglas": "CM",
+"barrera": false
 },
 {
 "ine": "17178",
-"siglas": "IXSPP-AM"
+"siglas": "IXSPP-AM",
+"barrera": false
 },
 {
 "ine": "18025",
-"siglas": "PSOE-A"
+"siglas": "PSOE-A",
+"barrera": false
 },
 {
 "ine": "18067",
-"siglas": "PSOE-A"
+"siglas": "PSOE-A",
+"barrera": false
 },
 {
 "ine": "18167",
-"siglas": "PODEMOS-AV"
+"siglas": "PODEMOS-AV",
+"barrera": false
 },
 {
 "ine": "18907",
-"siglas": "PSOE-A"
+"siglas": "PSOE-A",
+"barrera": false
 },
 {
 "ine": "21012",
-"siglas": "PSOE-A"
+"siglas": "PSOE-A",
+"barrera": false
 },
 {
 "ine": "21073",
-"siglas": "PSOE-A"
+"siglas": "PSOE-A",
+"barrera": false
 },
 {
 "ine": "22069",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "22150",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "22172",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "22234",
-"siglas": "CS-TÚ ARAGÓN"
+"siglas": "CS-TÚ ARAGÓN",
+"barrera": false
 },
 {
 "ine": "22905",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "24009",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "24094",
-"siglas": "UPL"
+"siglas": "UPL",
+"barrera": false
 },
 {
 "ine": "24103",
-"siglas": "ESPAÑA VACIADA"
+"siglas": "ESPAÑA VACIADA",
+"barrera": false
 },
 {
 "ine": "24113",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "24153",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "24199",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "24218",
-"siglas": "U.P.L."
+"siglas": "U.P.L.",
+"barrera": false
 },
 {
 "ine": "24902",
-"siglas": "XPU"
+"siglas": "XPU",
+"barrera": false
 },
 {
 "ine": "25002",
-"siglas": "AXA - AMUNT"
+"siglas": "AXA - AMUNT",
+"barrera": false
 },
 {
 "ine": "25053",
-"siglas": "CM"
+"siglas": "CM",
+"barrera": false
 },
 {
 "ine": "25079",
-"siglas": "ERC - AM"
+"siglas": "ERC - AM",
+"barrera": false
 },
 {
 "ine": "25209",
-"siglas": "JUNTS PER SORT LA VALL D'ASSUA EL BATLLIU CM"
+"siglas": "JUNTS PER SORT LA VALL D'ASSUA EL BATLLIU CM",
+"barrera": false
 },
 {
 "ine": "25244",
-"siglas": "FP-AM"
+"siglas": "FP-AM",
+"barrera": false
 },
 {
 "ine": "25250",
-"siglas": "CM"
+"siglas": "CM",
+"barrera": false
 },
 {
 "ine": "26157",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "28050",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "28088",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "28094",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "28095",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "28108",
-"siglas": "VOX"
+"siglas": "VOX",
+"barrera": false
 },
 {
 "ine": "28140",
-"siglas": "VOX"
+"siglas": "VOX",
+"barrera": false
 },
 {
 "ine": "28155",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "29002",
-"siglas": "UA"
+"siglas": "UA",
+"barrera": false
 },
 {
 "ine": "29033",
-"siglas": "PSOE-A"
+"siglas": "PSOE-A",
+"barrera": false
 },
 {
 "ine": "31104",
-"siglas": "FEP"
+"siglas": "FEP",
+"barrera": false
 },
 {
 "ine": "31159",
-"siglas": "EH BILDU"
+"siglas": "EH BILDU",
+"barrera": false
 },
 {
 "ine": "31206",
-"siglas": "UPN"
+"siglas": "UPN",
+"barrera": false
 },
 {
 "ine": "31250",
-"siglas": "GBAI"
+"siglas": "GBAI",
+"barrera": false
 },
 {
 "ine": "31251",
-"siglas": "GEROA BAI"
+"siglas": "GEROA BAI",
+"barrera": false
 },
 {
 "ine": "33022",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "33075",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "34088",
-"siglas": "GITV"
+"siglas": "GITV",
+"barrera": false
 },
 {
 "ine": "34141",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "34159",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "35030",
-"siglas": "AMF"
+"siglas": "AMF",
+"barrera": false
 },
 {
 "ine": "37022",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "37177",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "37269",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "37339",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "39021",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "40219",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "41009",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "41904",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "43103",
-"siglas": "CM"
+"siglas": "CM",
+"barrera": false
 },
 {
 "ine": "43121",
-"siglas": "SI-SOLIDARITAT"
+"siglas": "SI-SOLIDARITAT",
+"barrera": false
 },
 {
 "ine": "43144",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "43902",
-"siglas": "CM"
+"siglas": "CM",
+"barrera": false
 },
 {
 "ine": "44016",
-"siglas": "PAR"
+"siglas": "PAR",
+"barrera": false
 },
 {
 "ine": "45014",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "45094",
-"siglas": "VOX"
+"siglas": "VOX",
+"barrera": false
 },
 {
 "ine": "45176",
-"siglas": "VOX"
+"siglas": "VOX",
+"barrera": false
 },
 {
 "ine": "45203",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "46049",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "46057",
-"siglas": "ACORD PER GUANYAR"
+"siglas": "ACORD PER GUANYAR",
+"barrera": false
 },
 {
 "ine": "46133",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "46259",
-"siglas": "UCIN"
+"siglas": "UCIN",
+"barrera": false
 },
 {
 "ine": "47003",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "47057",
-"siglas": "PP"
+"siglas": "PP",
+"barrera": false
 },
 {
 "ine": "47117",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "47145",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "47204",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "48071",
-"siglas": "EH BILDU"
+"siglas": "EH BILDU",
+"barrera": false
 },
 {
 "ine": "48075",
-"siglas": "EH BILDU"
+"siglas": "EH BILDU",
+"barrera": false
 },
 {
 "ine": "49024",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "49147",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "49201",
-"siglas": "ZSI"
+"siglas": "ZSI",
+"barrera": false
 },
 {
 "ine": "50026",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "50043",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "50079",
-"siglas": "PAR"
+"siglas": "PAR",
+"barrera": false
 },
 {
 "ine": "50092",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 },
 {
 "ine": "50129",
-"siglas": "PSOE"
+"siglas": "PSOE",
+"barrera": false
 }
 ],
 "empate_alcaldia": [
@@ -78204,2144 +78391,3474 @@
 }
 },
 "municipio": {
-"40903": [
-"Marazoleja",
-"Segovia",
-103
-],
-"31104": [
-"Falces",
-"Navarra",
-2332
-],
-"37091": [
-"Casillas de Flores",
-"Salamanca",
-185
-],
-"09123": [
-"Espinosa del Camino",
-"Burgos",
-42
-],
-"28903": [
-"Tres Cantos",
-"Madrid",
-50187
-],
-"50050": [
-"Bijuesca",
-"Zaragoza",
-89
-],
-"44032": [
-"Bádenas",
-"Teruel",
-19
-],
-"44250": [
-"Veguillas de la Sierra",
-"Teruel",
-21
-],
-"16101": [
-"El Hito",
-"Cuenca",
-151
-],
-"19081": [
-"Cendejas de la Torre",
-"Guadalajara",
-24
-],
-"31192": [
-"Olóriz/Oloritz",
-"Navarra",
-212
-],
-"09373": [
-"Sotresgudo",
-"Burgos",
-433
-],
-"42108": [
-"Maján",
-"Soria",
-8
-],
-"45170": [
-"Torrecilla de la Jara",
-"Toledo",
-208
-],
-"09071": [
-"Carcedo de Bureba",
-"Burgos",
-43
-],
-"16246": [
-"Villalba del Rey",
-"Cuenca",
-481
-],
-"37255": [
-"Pizarral",
-"Salamanca",
-49
-],
-"50258": [
-"Torralbilla",
-"Zaragoza",
-51
-],
-"19162": [
-"Luzaga",
-"Guadalajara",
-65
-],
-"44228": [
-"Torremocha de Jiloca",
-"Teruel",
-106
-],
-"50173": [
-"Monterde",
-"Zaragoza",
-133
-],
-"46171": [
-"Moncada",
-"Valencia/València",
-21913
-],
-"16135": [
-"Moya",
-"Cuenca",
-128
-],
-"12141": [
-"Zorita del Maestrazgo",
-"Castellón/Castelló",
-107
-],
-"46124": [
-"Fontanars dels Alforins",
-"Valencia/València",
-953
-],
-"31110": [
-"Gallipienzo/Galipentzu",
-"Navarra",
-103
-],
-"44194": [
-"Ráfales",
-"Teruel",
-146
-],
-"40089": [
-"Fuentesaúco de Fuentidueña",
-"Segovia",
-237
-],
-"10063": [
-"Cerezo",
-"Cáceres",
-151
-],
-"16095": [
-"Graja de Campalbo",
-"Cuenca",
-96
-],
-"09128": [
-"Frandovínez",
-"Burgos",
-97
-],
-"40142": [
-"Navares de Ayuso",
-"Segovia",
-50
-],
-"08298": [
-"Vic",
-"Barcelona",
-47545
-],
-"42117": [
-"Molinos de Duero",
-"Soria",
-169
-],
-"47064": [
-"Fontihoyuelo",
+"47118": [
+"Piñel de Abajo",
 "Valladolid",
-37
-],
-"26110": [
-"Ojacastro",
-"La Rioja",
-187
-],
-"47008": [
-"Almenara de Adaja",
-"Valladolid",
-23
-],
-"31089": [
-"Enériz/Eneritz",
-"Navarra",
-297
-],
-"20008": [
-"Amezketa",
-"Gipuzkoa",
-948
-],
-"24134": [
-"La Robla",
-"León",
-3654
-],
-"22112": [
-"Fraga",
-"Huesca",
-15294
-],
-"34216": [
-"Villalcón",
-"Palencia",
-58
-],
-"36029": [
-"Moaña",
-"Pontevedra",
-19474
-],
-"34067": [
-"Dehesa de Montejo",
-"Palencia",
-136
-],
-"34156": [
-"Riberos de la Cueza",
-"Palencia",
-57
-],
-"47134": [
-"Roales de Campos",
-"Valladolid",
-175
-],
-"28130": [
-"San Fernando de Henares",
-"Madrid",
-38904
-],
-"42189": [
-"Ucero",
-"Soria",
-85
-],
-"31112": [
-"Garaioa",
-"Navarra",
-91
-],
-"16107": [
-"Huélamo",
-"Cuenca",
-73
-],
-"06012": [
-"Arroyo de San Serván",
-"Badajoz",
-4054
-],
-"34107": [
-"Micieces de Ojeda",
-"Palencia",
-72
-],
-"04094": [
-"Turrillas",
-"Almería",
-270
-],
-"24218": [
-"Villanueva de las Manzanas",
-"León",
-499
-],
-"08159": [
-"Parets del Vallès",
-"Barcelona",
-18889
+152
 ],
 "44043": [
 "Blesa",
 "Teruel",
 88
 ],
-"47057": [
-"Cubillas de Santa Marta",
-"Valladolid",
-368
-],
-"26149": [
-"Tobía",
-"La Rioja",
-50
-],
-"44220": [
-"Torralba de los Sisones",
-"Teruel",
-151
-],
-"19241": [
-"Romanillos de Atienza",
-"Guadalajara",
-32
-],
-"09102": [
-"Cillaperlata",
-"Burgos",
-36
-],
-"50186": [
-"Navardún",
-"Zaragoza",
-35
-],
-"40099": [
-"Honrubia de la Cuesta",
-"Segovia",
-59
-],
-"40190": [
-"Santo Domingo de Pirón",
-"Segovia",
-47
-],
-"19238": [
-"Riofrío del Llano",
-"Guadalajara",
-58
-],
-"26016": [
-"Arenzana de Arriba",
-"La Rioja",
-36
-],
-"07027": [
-"Inca",
-"Illes Balears",
-34093
-],
-"19268": [
-"Tierzo",
-"Guadalajara",
-36
-],
-"03119": [
-"Sant Joan d'Alacant",
-"Alicante",
-24450
-],
-"05132": [
-"Mombeltrán",
+"05088": [
+"Grandes y San Martín",
 "Ávila",
-933
-],
-"16142": [
-"Olmedilla de Alarcón",
-"Cuenca",
-136
-],
-"03011": [
-"L'Alfàs del Pi",
-"Alicante",
-20668
-],
-"09276": [
-"La Puebla de Arganzón",
-"Burgos",
-526
-],
-"43037": [
-"Calafell",
-"Tarragona",
-29102
-],
-"42003": [
-"Adradas",
-"Soria",
-60
-],
-"47080": [
-"Manzanillo",
-"Valladolid",
-54
-],
-"37277": [
-"Salvatierra de Tormes",
-"Salamanca",
-76
-],
-"31219": [
-"Sansol",
-"Navarra",
-101
-],
-"50058": [
-"Bubierca",
-"Zaragoza",
-60
-],
-"40186": [
-"Santa Marta del Cerro",
-"Segovia",
-39
-],
-"12097": [
-"Sacañet",
-"Castellón/Castelló",
-52
-],
-"50054": [
-"Bordalba",
-"Zaragoza",
-49
-],
-"42053": [
-"Carrascosa de Abajo",
-"Soria",
-17
-],
-"34089": [
-"Itero de la Vega",
-"Palencia",
-150
-],
-"09428": [
-"Villaescusa de Roa",
-"Burgos",
-100
-],
-"19249": [
-"San Andrés del Rey",
-"Guadalajara",
-36
-],
-"09066": [
-"Campolara",
-"Burgos",
-54
-],
-"08113": [
-"Manresa",
-"Barcelona",
-77452
-],
-"22126": [
-"Ibieca",
-"Huesca",
-110
-],
-"05246": [
-"Tórtoles",
-"Ávila",
-43
-],
-"35011": [
-"Ingenio",
-"Las Palmas",
-31932
-],
-"47062": [
-"Fombellida",
-"Valladolid",
-181
-],
-"09316": [
-"Revilla Vallejera",
-"Burgos",
-111
-],
-"42059": [
-"Centenera de Andaluz",
-"Soria",
-22
-],
-"44041": [
-"Bezas",
-"Teruel",
-63
-],
-"29033": [
-"Canillas de Aceituno",
-"Málaga",
-1722
-],
-"19076": [
-"Castellar de la Muela",
-"Guadalajara",
-27
-],
-"16132": [
-"Mota de Altarejos",
-"Cuenca",
-34
-],
-"41069": [
-"Los Palacios y Villafranca",
-"Sevilla",
-38662
-],
-"37126": [
-"Espadaña",
-"Salamanca",
 33
 ],
-"42079": [
-"Escobosa de Almazán",
+"42092": [
+"Fuentes de Magaña",
 "Soria",
-20
-],
-"19139": [
-"Hombrados",
-"Guadalajara",
-45
-],
-"40109": [
-"Languilla",
-"Segovia",
-75
-],
-"22151": [
-"Loscorrales",
-"Huesca",
-98
-],
-"26045": [
-"Cellorigo",
-"La Rioja",
-9
-],
-"03066": [
-"Elda",
-"Alicante",
-52297
-],
-"19123": [
-"Fuentelviejo",
-"Guadalajara",
-52
-],
-"19271": [
-"Tordellego",
-"Guadalajara",
-49
-],
-"37381": [
-"La Zarza de Pumareda",
-"Salamanca",
-139
-],
-"19311": [
-"Valverde de los Arroyos",
-"Guadalajara",
-88
-],
-"47083": [
-"Matilla de los Caños",
-"Valladolid",
-99
-],
-"50007": [
-"Aladrén",
-"Zaragoza",
-59
-],
-"04051": [
-"Huécija",
-"Almería",
-503
-],
-"05224": [
-"Santa María del Arroyo",
-"Ávila",
-111
-],
-"34146": [
-"Reinoso de Cerrato",
-"Palencia",
-56
-],
-"41058": [
-"Mairena del Alcor",
-"Sevilla",
-23938
-],
-"09200": [
-"Mambrillas de Lara",
-"Burgos",
-47
-],
-"19165": [
-"Majaelrayo",
-"Guadalajara",
 54
-],
-"19218": [
-"Pinilla de Jadraque",
-"Guadalajara",
-52
 ],
 "34214": [
 "Villalba de Guardo",
 "Palencia",
 200
 ],
-"42177": [
-"Tajueco",
-"Soria",
-58
+"19244": [
+"Sacecorbo",
+"Guadalajara",
+99
 ],
-"48058": [
-"Mallabia",
-"Bizkaia",
-1185
+"09075": [
+"Cardeñuela Riopico",
+"Burgos",
+107
 ],
-"50245": [
-"Sigüés",
-"Zaragoza",
-73
+"19288": [
+"Tortuero",
+"Guadalajara",
+18
 ],
-"01041": [
-"Navaridas",
-"Araba/Álava",
-200
+"34903": [
+"Loma de Ucieza",
+"Palencia",
+189
 ],
-"05209": [
-"San García de Ingelmos",
+"05131": [
+"Mirueña de los Infanzones",
 "Ávila",
-67
+90
 ],
-"43115": [
-"Pradell de la Teixeta",
-"Tarragona",
-172
+"42208": [
+"Villar del Campo",
+"Soria",
+26
 ],
-"43143": [
-"Savallà del Comtat",
-"Tarragona",
-52
+"47001": [
+"Adalia",
+"Valladolid",
+54
+],
+"49224": [
+"Trefacio",
+"Zamora",
+185
 ],
 "03138": [
 "El Verger",
 "Alicante",
 4986
 ],
-"37241": [
-"Pelarrodríguez",
-"Salamanca",
-166
-],
-"47046": [
-"Castroponce",
-"Valladolid",
-139
-],
-"16071": [
-"Castillo-Albaráñez",
-"Cuenca",
-22
-],
-"43144": [
-"La Secuita",
-"Tarragona",
-1765
-],
-"03078": [
-"Hondón de los Frailes",
-"Alicante",
-1261
-],
-"47140": [
-"Saelices de Mayorga",
-"Valladolid",
-110
-],
-"34185": [
-"Triollo",
-"Palencia",
-75
-],
-"44005": [
-"Aguilar del Alfambra",
-"Teruel",
-81
-],
-"05135": [
-"Muñana",
-"Ávila",
-463
-],
-"28061": [
-"Galapagar",
-"Madrid",
-34834
-],
-"48039": [
-"Garai",
-"Bizkaia",
-334
-],
-"19334": [
-"Zarzuela de Jadraque",
+"19271": [
+"Tordellego",
 "Guadalajara",
-54
+49
 ],
-"42158": [
-"Rioseco de Soria",
-"Soria",
-129
+"08127": [
+"Monistrol de Montserrat",
+"Barcelona",
+3166
 ],
-"37121": [
-"Encinas de Abajo",
-"Salamanca",
-611
-],
-"05151": [
-"Navacepedilla de Corneja",
-"Ávila",
-91
-],
-"46096": [
-"Cerdà",
-"Valencia/València",
-351
-],
-"37030": [
-"Añover de Tormes",
-"Salamanca",
-89
-],
-"25913": [
-"Riu de Cerdanya",
-"Lleida",
-100
-],
-"09064": [
-"Caleruega",
-"Burgos",
-415
-],
-"07026": [
-"Eivissa",
-"Illes Balears",
-50715
-],
-"19097": [
-"Congostrina",
-"Guadalajara",
-13
-],
-"19237": [
-"Rillo de Gallo",
-"Guadalajara",
-47
-],
-"17012": [
-"Avinyonet de Puigventós",
-"Girona",
-1676
-],
-"24199": [
-"Vegaquemada",
-"León",
-428
-],
-"15079": [
-"Santiso",
-"A Coruña",
-1509
-],
-"20062": [
-"Ormaiztegi",
-"Gipuzkoa",
-1242
-],
-"40005": [
-"Alconada de Maderuelo",
-"Segovia",
-24
-],
-"24191": [
-"Vallecillo",
-"León",
-114
-],
-"31265": [
-"Zúñiga",
-"Navarra",
-74
-],
-"10097": [
-"Higuera",
-"Cáceres",
-104
-],
-"50128": [
-"Isuerre",
-"Zaragoza",
-33
-],
-"44127": [
-"Jabaloyas",
-"Teruel",
-65
-],
-"25061": [
-"Cabó",
-"Lleida",
-98
-],
-"44227": [
-"Torre los Negros",
-"Teruel",
-81
-],
-"50043": [
-"Bárboles",
-"Zaragoza",
-297
-],
-"24153": [
-"Santa Cristina de Valmadrigal",
-"León",
-273
-],
-"18078": [
-"Freila",
+"18072": [
+"Escúzar",
 "Granada",
-906
+835
 ],
-"44019": [
-"Alobras",
-"Teruel",
-67
-],
-"47209": [
-"Villalán de Campos",
-"Valladolid",
-38
-],
-"37333": [
-"Valdelacasa",
-"Salamanca",
-206
-],
-"48059": [
-"Mañaria",
-"Bizkaia",
-530
-],
-"49075": [
-"Fresno de la Polvorosa",
-"Zamora",
-116
-],
-"19111": [
-"Escariche",
-"Guadalajara",
-186
-],
-"28014": [
-"Arganda del Rey",
-"Madrid",
-57553
-],
-"12031": [
-"Borriol",
-"Castellón/Castelló",
-5749
-],
-"50084": [
-"Clarés de Ribota",
+"50257": [
+"Torralba de Ribota",
 "Zaragoza",
-71
-],
-"16078": [
-"Cuenca",
-"Cuenca",
-53389
-],
-"49180": [
-"Roelos de Sayago",
-"Zamora",
-138
-],
-"19256": [
-"Sienes",
-"Guadalajara",
-48
-],
-"03047": [
-"Calp",
-"Alicante",
-24096
-],
-"39070": [
-"San Miguel de Aguayo",
-"Cantabria",
-154
-],
-"40084": [
-"Fuente el Olmo de Íscar",
-"Segovia",
-45
-],
-"10216": [
-"Zarza de Granadilla",
-"Cáceres",
-1803
-],
-"16160": [
-"Pineda de Gigüela",
-"Cuenca",
-62
-],
-"37036": [
-"San Miguel del Robledo",
-"Salamanca",
-51
-],
-"19106": [
-"Chillarón del Rey",
-"Guadalajara",
-85
-],
-"22075": [
-"Camporrélls",
-"Huesca",
-136
-],
-"15083": [
-"Toques",
-"A Coruña",
-1089
-],
-"40171": [
-"Ribota",
-"Segovia",
-48
-],
-"38001": [
-"Adeje",
-"Santa Cruz de Tenerife",
-49270
+168
 ],
 "42087": [
 "Fuentecantos",
 "Soria",
 67
 ],
-"09067": [
-"Canicosa de la Sierra",
-"Burgos",
-426
-],
-"22095": [
-"Chía",
-"Huesca",
-87
-],
-"19217": [
-"Peralveche",
-"Guadalajara",
-47
-],
-"28140": [
-"Serranillos del Valle",
-"Madrid",
-4509
-],
-"22096": [
-"Chimillas",
-"Huesca",
-402
-],
-"34051": [
-"Castrillo de Onielo",
-"Palencia",
-108
-],
-"43905": [
-"Salou",
-"Tarragona",
-29028
-],
-"50098": [
-"Encinacorba",
-"Zaragoza",
-185
-],
-"05199": [
-"San Bartolomé de Béjar",
-"Ávila",
-47
-],
-"05159": [
-"Navalonguilla",
-"Ávila",
-205
-],
-"42163": [
-"San Felices",
-"Soria",
-61
-],
-"17066": [
-"Figueres",
-"Girona",
-47088
-],
-"50188": [
-"Nombrevilla",
-"Zaragoza",
-35
-],
-"26073": [
-"Herramélluri",
-"La Rioja",
-104
-],
-"42110": [
-"Matalebreras",
-"Soria",
-66
-],
-"37089": [
-"Casafranca",
-"Salamanca",
-59
-],
-"43103": [
-"Perafort",
-"Tarragona",
-1292
-],
-"47204": [
-"Villafranca de Duero",
-"Valladolid",
-251
-],
-"18067": [
-"Diezma",
-"Granada",
-763
-],
-"21002": [
-"Aljaraque",
-"Huelva",
-22078
-],
-"31111": [
-"Gallués/Galoze",
-"Navarra",
-92
-],
-"28115": [
-"Pozuelo de Alarcón",
-"Madrid",
-87728
-],
-"49238": [
-"Villabrázaro",
+"49078": [
+"Friera de Valverde",
 "Zamora",
-239
+133
 ],
-"36057": [
-"Vigo",
-"Pontevedra",
-292374
+"44211": [
+"Segura de los Baños",
+"Teruel",
+42
 ],
-"19270": [
-"Tordelrábano",
-"Guadalajara",
-12
+"12026": [
+"Benassal",
+"Castellón/Castelló",
+1040
 ],
-"40163": [
-"Puebla de Pedraza",
-"Segovia",
-48
-],
-"16202": [
-"Talayuelas",
-"Cuenca",
-856
-],
-"15031": [
-"Culleredo",
-"A Coruña",
-30790
-],
-"37274": [
-"Salamanca",
-"Salamanca",
-142412
-],
-"42187": [
-"Torrubia de Soria",
-"Soria",
+"44178": [
+"Las Parras de Castellote",
+"Teruel",
 60
 ],
-"09052": [
-"Berzosa de Bureba",
-"Burgos",
+"19020": [
+"Almadrones",
+"Guadalajara",
+54
+],
+"26113": [
+"Pazuengos",
+"La Rioja",
 27
 ],
-"17074": [
-"Fortià",
-"Girona",
-778
+"18102": [
+"Íllora",
+"Granada",
+10020
 ],
-"26115": [
-"Pinillos",
-"La Rioja",
-21
+"09144": [
+"La Gallega",
+"Burgos",
+44
 ],
-"26060": [
-"Estollo",
-"La Rioja",
-82
+"28108": [
+"Pedrezuela",
+"Madrid",
+6307
 ],
-"50210": [
-"Los Pintanos",
-"Zaragoza",
-37
-],
-"46131": [
-"Gandia",
-"Valencia/València",
-75911
-],
-"37124": [
-"Endrinal",
-"Salamanca",
-205
-],
-"19281": [
-"Torremocha de Jadraque",
-"Guadalajara",
-18
-],
-"08093": [
-"Gisclareny",
-"Barcelona",
-28
+"16101": [
+"El Hito",
+"Cuenca",
+151
 ],
 "09077": [
 "Cascajares de Bureba",
 "Burgos",
 27
 ],
-"44023": [
-"Allueva",
-"Teruel",
-21
-],
-"48021": [
-"Busturia",
-"Bizkaia",
-1667
-],
-"03099": [
-"Orihuela",
-"Alicante",
-80784
-],
-"07033": [
-"Manacor",
-"Illes Balears",
-45352
-],
-"40215": [
-"Valtiendas",
-"Segovia",
-82
-],
-"31001": [
-"Abáigar",
-"Navarra",
-80
-],
-"42070": [
-"Cubilla",
-"Soria",
-25
-],
-"08094": [
-"La Granada",
-"Barcelona",
-2207
-],
-"37249": [
-"Peralejos de Arriba",
-"Salamanca",
-36
-],
-"47157": [
-"Sardón de Duero",
-"Valladolid",
-596
-],
-"09454": [
-"Villanueva de Teba",
-"Burgos",
-43
-],
-"24069": [
-"Escobar de Campos",
-"León",
-31
-],
-"44003": [
-"Aguatón",
-"Teruel",
-16
-],
-"42129": [
-"Navaleno",
-"Soria",
-745
-],
-"05241": [
-"El Tiemblo",
-"Ávila",
-4373
-],
-"17114": [
-"Olot",
-"Girona",
-36716
-],
-"09358": [
-"Santo Domingo de Silos",
-"Burgos",
-264
-],
-"09129": [
-"Fresneda de la Sierra Tirón",
-"Burgos",
-94
-],
-"19227": [
-"Prados Redondos",
-"Guadalajara",
-54
-],
-"19098": [
-"Copernal",
-"Guadalajara",
-34
-],
-"28001": [
-"La Acebeda",
+"28160": [
+"Valdemorillo",
 "Madrid",
-62
+13453
 ],
-"44011": [
-"Alcaine",
-"Teruel",
-46
-],
-"42206": [
-"Villanueva de Gormaz",
+"42060": [
+"Cerbón",
 "Soria",
-8
+30
 ],
-"42172": [
-"Soliedra",
-"Soria",
-31
-],
-"08163": [
-"Pineda de Mar",
-"Barcelona",
-28083
-],
-"22247": [
-"Viacamp y Litera",
-"Huesca",
-39
-],
-"11006": [
-"Arcos de la Frontera",
-"Cádiz",
-30953
-],
-"43018": [
-"Arnes",
-"Tarragona",
-448
-],
-"06044": [
-"Don Benito",
-"Badajoz",
-37310
-],
-"09184": [
-"Jaramillo Quemado",
+"09242": [
+"Padilla de Abajo",
 "Burgos",
-9
-],
-"26174": [
-"Villarta-Quintana",
-"La Rioja",
-136
+70
 ],
 "22105": [
 "Estopiñán del Castillo",
 "Huesca",
 117
 ],
-"37003": [
-"Ahigal de los Aceiteros",
-"Salamanca",
-101
-],
-"03130": [
-"Tollos",
-"Alicante",
-30
-],
-"09430": [
-"Villaespasa",
+"09473": [
+"Villegas",
 "Burgos",
-28
+94
 ],
-"09070": [
-"Carazo",
-"Burgos",
-30
-],
-"38028": [
-"Puerto de la Cruz",
-"Santa Cruz de Tenerife",
-30349
-],
-"08139": [
-"Mura",
-"Barcelona",
-232
-],
-"30039": [
-"Totana",
-"Murcia",
-32329
-],
-"49078": [
-"Friera de Valverde",
-"Zamora",
-133
-],
-"16137": [
-"Narboneta",
-"Cuenca",
-41
-],
-"50283": [
-"Villadoz",
+"50198": [
+"Oseja",
 "Zaragoza",
-90
+52
 ],
-"10090": [
-"Guijo de Granadilla",
-"Cáceres",
-494
-],
-"50129": [
-"Jaraba",
-"Zaragoza",
-280
-],
-"09415": [
-"Valle de Valdelucio",
-"Burgos",
-333
-],
-"05215": [
-"San Martín de la Vega del Alberche",
-"Ávila",
-162
-],
-"28078": [
-"Madarcos",
-"Madrid",
-63
-],
-"19314": [
-"Viana de Jadraque",
-"Guadalajara",
-41
-],
-"34213": [
-"Villalaco",
-"Palencia",
-59
-],
-"45094": [
-"Mascaraque",
-"Toledo",
-414
-],
-"23069": [
-"Porcuna",
-"Jaén",
-6080
-],
-"10135": [
-"Nuñomoral",
-"Cáceres",
-1218
-],
-"09173": [
-"Huerta de Arriba",
-"Burgos",
-127
-],
-"19284": [
-"Torremochuela",
-"Guadalajara",
-8
-],
-"34081": [
-"Guaza de Campos",
-"Palencia",
-56
-],
-"34116": [
-"Osornillo",
-"Palencia",
-56
-],
-"37334": [
-"Valdelageve",
-"Salamanca",
-66
-],
-"22232": [
-"Torralba de Aragón",
-"Huesca",
-105
-],
-"47049": [
-"Cervillego de la Cruz",
-"Valladolid",
-91
-],
-"42207": [
-"Villar del Ala",
+"42070": [
+"Cubilla",
 "Soria",
-48
+25
 ],
-"49216": [
-"Tapioles",
+"49057": [
+"Cubo de Benavente",
 "Zamora",
-137
+121
 ],
-"50095": [
-"Ejea de los Caballeros",
+"08051": [
+"Castellar del Vallès",
+"Barcelona",
+24933
+],
+"12040": [
+"Castellón de la Plana/Castelló de la Plana",
+"Castellón/Castelló",
+171857
+],
+"26053": [
+"Corera",
+"La Rioja",
+286
+],
+"06137": [
+"Valdecaballeros",
+"Badajoz",
+1075
+],
+"50295": [
+"Vistabella",
 "Zaragoza",
-17124
+52
 ],
-"16001": [
-"Abia de la Obispalía",
+"28156": [
+"Valdeavero",
+"Madrid",
+1701
+],
+"16165": [
+"Poyatos",
 "Cuenca",
-60
+58
 ],
-"10042": [
-"Campillo de Deleitosa",
-"Cáceres",
-81
+"08298": [
+"Vic",
+"Barcelona",
+47545
 ],
-"47153": [
-"Santervás de Campos",
-"Valladolid",
-105
+"49025": [
+"Bretó",
+"Zamora",
+156
 ],
-"47203": [
-"Villafrades de Campos",
-"Valladolid",
-61
+"46049": [
+"Bellús",
+"Valencia/València",
+301
 ],
-"09001": [
-"Abajas",
+"29084": [
+"Ronda",
+"Málaga",
+33401
+],
+"09232": [
+"Neila",
 "Burgos",
-29
-],
-"05165": [
-"Navarredonda de Gredos",
-"Ávila",
-429
-],
-"40072": [
-"Encinillas",
-"Segovia",
-331
-],
-"39087": [
-"Torrelavega",
-"Cantabria",
-51142
-],
-"07011": [
-"Calvià",
-"Illes Balears",
-52458
-],
-"09179": [
-"Iglesiarrubia",
-"Burgos",
-45
-],
-"37182": [
-"Martinamor",
-"Salamanca",
-77
-],
-"37339": [
-"Valero",
-"Salamanca",
-297
+139
 ],
 "09310": [
 "Reinoso",
 "Burgos",
 15
 ],
-"26078": [
-"Hornos de Moncalvillo",
-"La Rioja",
-95
-],
-"49152": [
-"Pereruela",
-"Zamora",
-521
-],
-"12063": [
-"Fuente la Reina",
-"Castellón/Castelló",
-58
-],
-"44258": [
-"Villar del Salz",
-"Teruel",
-63
-],
-"40060": [
-"Condado de Castilnovo",
-"Segovia",
-86
-],
-"26063": [
-"Fonzaleche",
-"La Rioja",
-138
-],
-"13063": [
-"Piedrabuena",
-"Ciudad Real",
-4363
-],
-"44106": [
-"Fortanete",
-"Teruel",
-209
-],
-"34124": [
-"Payo de Ojeda",
-"Palencia",
-63
-],
-"44164": [
-"Nogueras",
-"Teruel",
-27
-],
-"31145": [
-"Lazagurría",
-"Navarra",
-185
-],
-"29069": [
-"Marbella",
-"Málaga",
-150725
-],
-"19296": [
-"Utande",
+"19123": [
+"Fuentelviejo",
 "Guadalajara",
-34
+52
 ],
-"08301": [
-"Viladecans",
-"Barcelona",
-66720
+"35004": [
+"Arrecife",
+"Las Palmas",
+63750
 ],
-"19198": [
-"Negredo",
-"Guadalajara",
-16
+"10903": [
+"Alagón del Río",
+"Cáceres",
+924
 ],
-"22223": [
-"Sopeira",
-"Huesca",
-93
+"41004": [
+"Alcalá de Guadaíra",
+"Sevilla",
+75917
 ],
-"40049": [
-"Castroserna de Abajo",
-"Segovia",
-33
-],
-"42062": [
-"Cigudosa",
+"42194": [
+"Valdemaluque",
 "Soria",
-19
+148
 ],
-"45021": [
-"Borox",
-"Toledo",
-4032
-],
-"24902": [
-"Villaornate y Castro",
-"León",
-333
-],
-"50274": [
-"Val de San Martín",
+"50260": [
+"Torrelapaja",
 "Zaragoza",
-60
-],
-"16217": [
-"Tribaldos",
-"Cuenca",
-99
-],
-"45014": [
-"Añover de Tajo",
-"Toledo",
-5225
-],
-"11028": [
-"Puerto Real",
-"Cádiz",
-41963
-],
-"37324": [
-"Tordillos",
-"Salamanca",
-332
+35
 ],
 "50197": [
 "Orés",
 "Zaragoza",
 95
 ],
-"28033": [
-"Campo Real",
-"Madrid",
-6651
-],
-"40200": [
-"Tabanera la Luenga",
-"Segovia",
-52
-],
-"34169": [
-"Santervás de la Vega",
-"Palencia",
-420
-],
-"31035": [
-"Armañanzas",
-"Navarra",
-51
-],
-"34024": [
-"Baquerín de Campos",
-"Palencia",
-27
-],
-"49017": [
-"Asturianos",
-"Zamora",
-266
-],
-"08236": [
-"Sant Quintí de Mediona",
-"Barcelona",
-2393
-],
-"04087": [
-"Suflí",
-"Almería",
-203
-],
-"50138": [
-"Lechón",
-"Zaragoza",
-47
-],
-"04022": [
-"Bédar",
-"Almería",
-1009
-],
-"47089": [
-"Melgar de Arriba",
-"Valladolid",
-168
-],
-"05117": [
-"Mamblas",
+"05043": [
+"Cabezas del Pozo",
 "Ávila",
-198
+79
 ],
-"17038": [
-"Campllong",
-"Girona",
-535
+"39008": [
+"El Astillero",
+"Cantabria",
+18153
 ],
-"09345": [
-"Santa Cruz de la Salceda",
-"Burgos",
-139
-],
-"49201": [
-"Santa Croya de Tera",
-"Zamora",
-291
-],
-"19116": [
-"Estriégana",
+"19162": [
+"Luzaga",
 "Guadalajara",
-12
-],
-"16068": [
-"Castillejo de Iniesta",
-"Cuenca",
-115
-],
-"34086": [
-"Hontoria de Cerrato",
-"Palencia",
-102
-],
-"11022": [
-"La Línea de la Concepción",
-"Cádiz",
-63271
-],
-"20004": [
-"Albiztur",
-"Gipuzkoa",
-316
-],
-"40218": [
-"Valle de Tabladillo",
-"Segovia",
-76
-],
-"49018": [
-"Ayoó de Vidriales",
-"Zamora",
-273
-],
-"19046": [
-"Azuqueca de Henares",
-"Guadalajara",
-35182
-],
-"44251": [
-"Villafranca del Campo",
-"Teruel",
-301
-],
-"05026": [
-"Bercial de Zapardiel",
-"Ávila",
-190
-],
-"29002": [
-"Alcaucín",
-"Málaga",
-2487
-],
-"42212": [
-"Villasayas",
-"Soria",
 65
-],
-"34041": [
-"Calahorra de Boedo",
-"Palencia",
-89
-],
-"37186": [
-"La Mata de Ledesma",
-"Salamanca",
-106
-],
-"06078": [
-"Malpartida de la Serena",
-"Badajoz",
-528
-],
-"24022": [
-"Borrenes",
-"León",
-306
-],
-"43161": [
-"Valls",
-"Tarragona",
-24727
-],
-"24103": [
-"Oencia",
-"León",
-267
-],
-"16206": [
-"Tinajas",
-"Cuenca",
-196
-],
-"34082": [
-"Hérmedes de Cerrato",
-"Palencia",
-78
-],
-"08202": [
-"Sant Celoni",
-"Barcelona",
-18285
-],
-"50238": [
-"Santa Eulalia de Gállego",
-"Zaragoza",
-102
-],
-"30038": [
-"Las Torres de Cotillas",
-"Murcia",
-21980
-],
-"18167": [
-"Purullena",
-"Granada",
-2329
-],
-"47028": [
-"Cabezón de Valderaduey",
-"Valladolid",
-42
-],
-"44216": [
-"Teruel",
-"Teruel",
-35900
-],
-"16110": [
-"Huerta de la Obispalía",
-"Cuenca",
-116
-],
-"19146": [
-"La Huerce",
-"Guadalajara",
-54
-],
-"26057": [
-"Daroca de Rioja",
-"La Rioja",
-56
-],
-"44249": [
-"El Vallecillo",
-"Teruel",
-41
-],
-"49233": [
-"Vegalatrave",
-"Zamora",
-81
-],
-"44060": [
-"Cañada de Benatanduz",
-"Teruel",
-35
-],
-"42155": [
-"Retortillo de Soria",
-"Soria",
-152
-],
-"42024": [
-"Arancón",
-"Soria",
-82
-],
-"42219": [
-"Yelo",
-"Soria",
-44
-],
-"44179": [
-"Peñarroya de Tastavins",
-"Teruel",
-450
-],
-"19088": [
-"Ciruelas",
-"Guadalajara",
-120
-],
-"40028": [
-"Bercial",
-"Segovia",
-98
-],
-"09191": [
-"Jurisdicción de Lara",
-"Burgos",
-40
-],
-"08177": [
-"La Quar",
-"Barcelona",
-47
-],
-"42018": [
-"Almaluez",
-"Soria",
-132
-],
-"37176": [
-"Madroñal",
-"Salamanca",
-140
-],
-"34071": [
-"Espinosa de Villagonzalo",
-"Palencia",
-164
-],
-"09010": [
-"Alcocero de Mola",
-"Burgos",
-40
-],
-"49240": [
-"Villadepera",
-"Zamora",
-183
-],
-"19322": [
-"Villaseca de Henares",
-"Guadalajara",
-26
-],
-"03133": [
-"Torrevieja",
-"Alicante",
-83547
-],
-"03085": [
-"Llíber",
-"Alicante",
-967
-],
-"48036": [
-"Galdakao",
-"Bizkaia",
-29285
-],
-"42118": [
-"Momblona",
-"Soria",
-18
-],
-"31139": [
-"Lana",
-"Navarra",
-155
-],
-"05217": [
-"San Miguel de Corneja",
-"Ávila",
-55
-],
-"50002": [
-"Acered",
-"Zaragoza",
-138
-],
-"09086": [
-"Castrillo del Val",
-"Burgos",
-829
-],
-"06101": [
-"Peraleda del Zaucejo",
-"Badajoz",
-500
-],
-"37329": [
-"Tremedal de Tormes",
-"Salamanca",
-37
-],
-"22055": [
-"Berbegal",
-"Huesca",
-335
-],
-"34222": [
-"Villameriel",
-"Palencia",
-109
-],
-"05108": [
-"Junciana",
-"Ávila",
-39
-],
-"08021": [
-"Bellprat",
-"Barcelona",
-74
-],
-"10118": [
-"Mata de Alcántara",
-"Cáceres",
-292
-],
-"35026": [
-"Telde",
-"Las Palmas",
-102472
-],
-"16070": [
-"Castillejo-Sierra",
-"Cuenca",
-28
-],
-"22175": [
-"Peralta de Calasanz",
-"Huesca",
-221
-],
-"10008": [
-"Alcántara",
-"Cáceres",
-1361
-],
-"44208": [
-"Santa Cruz de Nogueras",
-"Teruel",
-25
-],
-"50090": [
-"Cubel",
-"Zaragoza",
-153
-],
-"50052": [
-"Bisimbre",
-"Zaragoza",
-80
-],
-"34087": [
-"Hornillos de Cerrato",
-"Palencia",
-153
-],
-"50176": [
-"Morata de Jiloca",
-"Zaragoza",
-250
 ],
 "50065": [
 "Cabolafuente",
 "Zaragoza",
 49
 ],
-"26088": [
-"Leza de Río Leza",
+"11007": [
+"Barbate",
+"Cádiz",
+22872
+],
+"12137": [
+"Villores",
+"Castellón/Castelló",
+53
+],
+"19106": [
+"Chillarón del Rey",
+"Guadalajara",
+85
+],
+"28116": [
+"Pozuelo del Rey",
+"Madrid",
+1178
+],
+"49238": [
+"Villabrázaro",
+"Zamora",
+239
+],
+"05173": [
+"Ojos-Albos",
+"Ávila",
+83
+],
+"44224": [
+"Torre de las Arcas",
+"Teruel",
+24
+],
+"40083": [
+"Fuente el Olmo de Fuentidueña",
+"Segovia",
+180
+],
+"16109": [
+"Huérguina",
+"Cuenca",
+50
+],
+"44053": [
+"Camañas",
+"Teruel",
+137
+],
+"08101": [
+"L'Hospitalet de Llobregat",
+"Barcelona",
+265444
+],
+"34067": [
+"Dehesa de Montejo",
+"Palencia",
+136
+],
+"26029": [
+"Bergasillas Bajera",
+"La Rioja",
+33
+],
+"22218": [
+"Senés de Alcubierre",
+"Huesca",
+46
+],
+"47003": [
+"Aguilar de Campos",
+"Valladolid",
+276
+],
+"42048": [
+"Caltojar",
+"Soria",
+53
+],
+"16146": [
+"Pajarón",
+"Cuenca",
+77
+],
+"31145": [
+"Lazagurría",
+"Navarra",
+185
+],
+"47026": [
+"Bustillo de Chaves",
+"Valladolid",
+68
+],
+"04017": [
+"Arboleas",
+"Almería",
+4532
+],
+"49204": [
+"Santa María de Valverde",
+"Zamora",
+58
+],
+"34177": [
+"Soto de Cerrato",
+"Palencia",
+187
+],
+"19145": [
+"Hortezuela de Océn",
+"Guadalajara",
+38
+],
+"05079": [
+"Gallegos de Altamiros",
+"Ávila",
+58
+],
+"24050": [
+"Castrotierra de Valmadrigal",
+"León",
+109
+],
+"44150": [
+"Miravete de la Sierra",
+"Teruel",
+27
+],
+"34089": [
+"Itero de la Vega",
+"Palencia",
+150
+],
+"41069": [
+"Los Palacios y Villafranca",
+"Sevilla",
+38662
+],
+"10159": [
+"Robledollano",
+"Cáceres",
+282
+],
+"06012": [
+"Arroyo de San Serván",
+"Badajoz",
+4054
+],
+"23071": [
+"Puente de Génave",
+"Jaén",
+2175
+],
+"19096": [
+"Condemios de Arriba",
+"Guadalajara",
+106
+],
+"28001": [
+"La Acebeda",
+"Madrid",
+62
+],
+"44023": [
+"Allueva",
+"Teruel",
+21
+],
+"22107": [
+"Fanlo",
+"Huesca",
+106
+],
+"22006": [
+"Aisa",
+"Huesca",
+339
+],
+"24902": [
+"Villaornate y Castro",
+"León",
+333
+],
+"50091": [
+"Las Cuerlas",
+"Zaragoza",
+39
+],
+"37278": [
+"San Cristóbal de la Cuesta",
+"Salamanca",
+1069
+],
+"05026": [
+"Bercial de Zapardiel",
+"Ávila",
+190
+],
+"26152": [
+"Torrecilla sobre Alesanco",
+"La Rioja",
+48
+],
+"08094": [
+"La Granada",
+"Barcelona",
+2207
+],
+"50026": [
+"Alpartir",
+"Zaragoza",
+602
+],
+"50043": [
+"Bárboles",
+"Zaragoza",
+297
+],
+"19095": [
+"Condemios de Abajo",
+"Guadalajara",
+11
+],
+"47132": [
+"Ramiro",
+"Valladolid",
+47
+],
+"10156": [
+"Robledillo de Gata",
+"Cáceres",
+86
+],
+"08163": [
+"Pineda de Mar",
+"Barcelona",
+28083
+],
+"45058": [
+"Domingo Pérez",
+"Toledo",
+306
+],
+"42021": [
+"Almazul",
+"Soria",
+60
+],
+"06078": [
+"Malpartida de la Serena",
+"Badajoz",
+528
+],
+"09112": [
+"Coruña del Conde",
+"Burgos",
+104
+],
+"47143": [
+"San Llorente",
+"Valladolid",
+105
+],
+"13095": [
+"Villar del Pozo",
+"Ciudad Real",
+54
+],
+"44167": [
+"Obón",
+"Teruel",
+35
+],
+"09011": [
+"Alfoz de Bricia",
+"Burgos",
+76
+],
+"26020": [
+"Ausejo",
+"La Rioja",
+786
+],
+"44041": [
+"Bezas",
+"Teruel",
+63
+],
+"37277": [
+"Salvatierra de Tormes",
+"Salamanca",
+76
+],
+"19155": [
+"Irueste",
+"Guadalajara",
+81
+],
+"40028": [
+"Bercial",
+"Segovia",
+98
+],
+"19901": [
+"Semillas",
+"Guadalajara",
+35
+],
+"09037": [
+"Barbadillo de Herreros",
+"Burgos",
+110
+],
+"05241": [
+"El Tiemblo",
+"Ávila",
+4373
+],
+"21005": [
+"Almonte",
+"Huelva",
+25448
+],
+"05067": [
+"Chamartín",
+"Ávila",
+63
+],
+"05106": [
+"Hoyos de Miguel Muñoz",
+"Ávila",
+25
+],
+"45131": [
+"Pelahustán",
+"Toledo",
+342
+],
+"37139": [
+"Fuentes de Béjar",
+"Salamanca",
+223
+],
+"07054": [
+"Santa Eulària des Riu",
+"Illes Balears",
+40548
+],
+"34131": [
+"Población de Arroyo",
+"Palencia",
+52
+],
+"21013": [
+"Bollullos Par del Condado",
+"Huelva",
+14293
+],
+"46154": [
+"Llanera de Ranes",
+"Valencia/València",
+1066
+],
+"09249": [
+"Palazuelos de Muñó",
+"Burgos",
+55
+],
+"42189": [
+"Ucero",
+"Soria",
+85
+],
+"40161": [
+"Carabias",
+"Segovia",
+44
+],
+"15030": [
+"A Coruña",
+"A Coruña",
+244700
+],
+"09415": [
+"Valle de Valdelucio",
+"Burgos",
+333
+],
+"44127": [
+"Jabaloyas",
+"Teruel",
+65
+],
+"09340": [
+"San Millán de Lara",
+"Burgos",
+65
+],
+"31225": [
+"Sorlada",
+"Navarra",
+45
+],
+"25221": [
+"Tírvia",
+"Lleida",
+132
+],
+"03119": [
+"Sant Joan d'Alacant",
+"Alicante",
+24450
+],
+"19267": [
+"Terzaga",
+"Guadalajara",
+20
+],
+"15080": [
+"Sobrado",
+"A Coruña",
+1767
+],
+"50168": [
+"Mianos",
+"Zaragoza",
+28
+],
+"15058": [
+"Oleiros",
+"A Coruña",
+37271
+],
+"09059": [
+"Burgos",
+"Burgos",
+173483
+],
+"40165": [
+"Rebollo",
+"Segovia",
+75
+],
+"24107": [
+"Pajares de los Oteros",
+"León",
+235
+],
+"36057": [
+"Vigo",
+"Pontevedra",
+292374
+],
+"09155": [
+"Haza",
+"Burgos",
+29
+],
+"25201": [
+"Sarroca de Bellera",
+"Lleida",
+113
+],
+"02083": [
+"Villavaliente",
+"Albacete",
+202
+],
+"45062": [
+"Escalonilla",
+"Toledo",
+1440
+],
+"11004": [
+"Algeciras",
+"Cádiz",
+122368
+],
+"05078": [
+"Fuentes de Año",
+"Ávila",
+92
+],
+"37223": [
+"Olmedo de Camaces",
+"Salamanca",
+100
+],
+"23042": [
+"Hinojares",
+"Jaén",
+335
+],
+"09444": [
+"Villamayor de Treviño",
+"Burgos",
+61
+],
+"42059": [
+"Centenera de Andaluz",
+"Soria",
+22
+],
+"50050": [
+"Bijuesca",
+"Zaragoza",
+89
+],
+"50291": [
+"Villar de los Navarros",
+"Zaragoza",
+141
+],
+"49165": [
+"Prado",
+"Zamora",
+47
+],
+"19176": [
+"Mazuecos",
+"Guadalajara",
+260
+],
+"12089": [
+"Peníscola/Peñíscola",
+"Castellón/Castelló",
+8210
+],
+"37244": [
+"Peñacaballera",
+"Salamanca",
+142
+],
+"37071": [
+"La Calzada de Béjar",
+"Salamanca",
+87
+],
+"29054": [
+"Fuengirola",
+"Málaga",
+83226
+],
+"19150": [
+"Hueva",
+"Guadalajara",
+97
+],
+"09311": [
+"Retuerta",
+"Burgos",
+65
+],
+"09090": [
+"Castrillo Mota de Judíos",
+"Burgos",
+48
+],
+"47186": [
+"Valladolid",
+"Valladolid",
+295639
+],
+"42076": [
+"Deza",
+"Soria",
+194
+],
+"47209": [
+"Villalán de Campos",
+"Valladolid",
+38
+],
+"44055": [
+"Camarillas",
+"Teruel",
+84
+],
+"47098": [
+"Mucientes",
+"Valladolid",
+659
+],
+"09335": [
+"San Adrián de Juarros",
+"Burgos",
+95
+],
+"49013": [
+"Argujillo",
+"Zamora",
+219
+],
+"47080": [
+"Manzanillo",
+"Valladolid",
+54
+],
+"50235": [
+"San Mateo de Gállego",
+"Zaragoza",
+3452
+],
+"50184": [
+"Murero",
+"Zaragoza",
+104
+],
+"09390": [
+"Torresandino",
+"Burgos",
+583
+],
+"46056": [
+"Beniatjar",
+"Valencia/València",
+207
+],
+"08021": [
+"Bellprat",
+"Barcelona",
+74
+],
+"37117": [
+"Doñinos de Salamanca",
+"Salamanca",
+2251
+],
+"13041": [
+"Fontanarejo",
+"Ciudad Real",
+246
+],
+"19306": [
+"Valderrebollo",
+"Guadalajara",
+23
+],
+"43902": [
+"Sant Jaume d'Enveja",
+"Tarragona",
+3669
+],
+"09054": [
+"Bozoó",
+"Burgos",
+100
+],
+"05084": [
+"Gilbuena",
+"Ávila",
+58
+],
+"31177": [
+"Murieta",
+"Navarra",
+347
+],
+"09241": [
+"Orbaneja Riopico",
+"Burgos",
+355
+],
+"42044": [
+"Cabrejas del Campo",
+"Soria",
+50
+],
+"09220": [
+"Miraveche",
+"Burgos",
+94
+],
+"09352": [
+"Santa María del Mercadillo",
+"Burgos",
+97
+],
+"09430": [
+"Villaespasa",
+"Burgos",
+28
+],
+"44203": [
+"Salcedillo",
+"Teruel",
+11
+],
+"28143": [
+"Somosierra",
+"Madrid",
+87
+],
+"50092": [
+"Chiprana",
+"Zaragoza",
+515
+],
+"16143": [
+"Olmedilla de Eliz",
+"Cuenca",
+17
+],
+"26044": [
+"Castroviejo",
+"La Rioja",
+48
+],
+"25202": [
+"Senterada",
+"Lleida",
+161
+],
+"34001": [
+"Abarca de Campos",
+"Palencia",
+43
+],
+"48075": [
+"Orozko",
+"Bizkaia",
+2664
+],
+"22069": [
+"Broto",
+"Huesca",
+577
+],
+"37274": [
+"Salamanca",
+"Salamanca",
+142412
+],
+"05053": [
+"Casasola",
+"Ávila",
+67
+],
+"05159": [
+"Navalonguilla",
+"Ávila",
+205
+],
+"31248": [
+"Luzaide/Valcarlos",
+"Navarra",
+317
+],
+"09381": [
+"Tinieblas de la Sierra",
+"Burgos",
+27
+],
+"08095": [
+"Granera",
+"Barcelona",
+80
+],
+"50245": [
+"Sigüés",
+"Zaragoza",
+73
+],
+"19016": [
+"Algar de Mesa",
+"Guadalajara",
+48
+],
+"09167": [
+"Hornillos del Camino",
+"Burgos",
+54
+],
+"19034": [
+"Anquela del Pedregal",
+"Guadalajara",
+26
+],
+"08096": [
+"Granollers",
+"Barcelona",
+61983
+],
+"34031": [
+"Belmonte de Campos",
+"Palencia",
+32
+],
+"34006": [
+"Alba de Cerrato",
+"Palencia",
+79
+],
+"42004": [
+"Ágreda",
+"Soria",
+2983
+],
+"45168": [
+"Toledo",
+"Toledo",
+85085
+],
+"49240": [
+"Villadepera",
+"Zamora",
+183
+],
+"05217": [
+"San Miguel de Corneja",
+"Ávila",
+55
+],
+"42168": [
+"Santa María de las Hoyas",
+"Soria",
+96
+],
+"44001": [
+"Ababuj",
+"Teruel",
+72
+],
+"37097": [
+"Castraz",
+"Salamanca",
+36
+],
+"16142": [
+"Olmedilla de Alarcón",
+"Cuenca",
+136
+],
+"47106": [
+"Olmos de Peñafiel",
+"Valladolid",
+42
+],
+"46259": [
+"Villargordo del Cabriel",
+"Valencia/València",
+602
+],
+"10106": [
+"Jarilla",
+"Cáceres",
+137
+],
+"16162": [
+"Portalrubio de Guadamejud",
+"Cuenca",
+31
+],
+"16132": [
+"Mota de Altarejos",
+"Cuenca",
+34
+],
+"49075": [
+"Fresno de la Polvorosa",
+"Zamora",
+116
+],
+"22096": [
+"Chimillas",
+"Huesca",
+402
+],
+"28088": [
+"Montejo de la Sierra",
+"Madrid",
+372
+],
+"03078": [
+"Hondón de los Frailes",
+"Alicante",
+1261
+],
+"08137": [
+"Montseny",
+"Barcelona",
+370
+],
+"37353": [
+"Villalba de los Llanos",
+"Salamanca",
+120
+],
+"19178": [
+"Megina",
+"Guadalajara",
+36
+],
+"03047": [
+"Calp",
+"Alicante",
+24096
+],
+"28033": [
+"Campo Real",
+"Madrid",
+6651
+],
+"37176": [
+"Madroñal",
+"Salamanca",
+140
+],
+"25032": [
+"Arsèguel",
+"Lleida",
+80
+],
+"44157": [
+"Monterde de Albarracín",
+"Teruel",
+55
+],
+"40126": [
+"Melque de Cercos",
+"Segovia",
+62
+],
+"47153": [
+"Santervás de Campos",
+"Valladolid",
+105
+],
+"14070": [
+"Villanueva del Duque",
+"Córdoba",
+1431
+],
+"19258": [
+"Solanillos del Extremo",
+"Guadalajara",
+87
+],
+"37249": [
+"Peralejos de Arriba",
+"Salamanca",
+36
+],
+"34091": [
+"Lagartos",
+"Palencia",
+126
+],
+"42065": [
+"Cirujales del Río",
+"Soria",
+20
+],
+"19129": [
+"Gascueña de Bornova",
+"Guadalajara",
+30
+],
+"34227": [
+"Villanueva del Rebollar",
+"Palencia",
+65
+],
+"37243": [
+"La Peña",
+"Salamanca",
+80
+],
+"44062": [
+"Cañada Vellida",
+"Teruel",
+38
+],
+"49005": [
+"Alfaraz de Sayago",
+"Zamora",
+127
+],
+"39022": [
+"Cillorigo de Liébana",
+"Cantabria",
+1306
+],
+"08200": [
+"Sant Boi de Llobregat",
+"Barcelona",
+83371
+],
+"34175": [
+"La Serna",
+"Palencia",
+89
+],
+"42125": [
+"Muriel Viejo",
+"Soria",
+78
+],
+"42013": [
+"Aldehuela de Periáñez",
+"Soria",
+35
+],
+"49178": [
+"Roales",
+"Zamora",
+1001
+],
+"34084": [
+"Herrera de Valdecañas",
+"Palencia",
+149
+],
+"17155": [
+"Salt",
+"Girona",
+32517
+],
+"11009": [
+"Benaocaz",
+"Cádiz",
+695
+],
+"19114": [
+"Esplegares",
+"Guadalajara",
+33
+],
+"50108": [
+"Fombuena",
+"Zaragoza",
+59
+],
+"09411": [
+"Valle de Oca",
+"Burgos",
+165
+],
+"24118": [
+"Prado de la Guzpeña",
+"León",
+103
+],
+"09466": [
+"Villaverde del Monte",
+"Burgos",
+115
+],
+"19321": [
+"Villares de Jadraque",
+"Guadalajara",
+49
+],
+"38028": [
+"Puerto de la Cruz",
+"Santa Cruz de Tenerife",
+30349
+],
+"22150": [
+"Loporzano",
+"Huesca",
+574
+],
+"33060": [
+"San Martín del Rey Aurelio",
+"Asturias",
+15505
+],
+"34114": [
+"Olmos de Ojeda",
+"Palencia",
+195
+],
+"17018": [
+"Bellcaire d'Empordà",
+"Girona",
+713
+],
+"03066": [
+"Elda",
+"Alicante",
+52297
+],
+"37036": [
+"San Miguel del Robledo",
+"Salamanca",
+51
+],
+"26039": [
+"Canillas de Río Tuerto",
 "La Rioja",
 40
+],
+"22233": [
+"Torre la Ribera",
+"Huesca",
+101
+],
+"22029": [
+"Antillón",
+"Huesca",
+136
+],
+"18905": [
+"Las Gabias",
+"Granada",
+22312
+],
+"44217": [
+"Toril y Masegoso",
+"Teruel",
+37
+],
+"49039": [
+"Casaseca de las Chanas",
+"Zamora",
+375
+],
+"43121": [
+"Rasquera",
+"Tarragona",
+822
+],
+"50098": [
+"Encinacorba",
+"Zaragoza",
+185
+],
+"19263": [
+"Taragudo",
+"Guadalajara",
+43
+],
+"13068": [
+"Puebla de Don Rodrigo",
+"Ciudad Real",
+1119
+],
+"44264": [
+"Villel",
+"Teruel",
+329
+],
+"10090": [
+"Guijo de Granadilla",
+"Cáceres",
+494
+],
+"49118": [
+"Milles de la Polvorosa",
+"Zamora",
+204
+],
+"24207": [
+"Villademor de la Vega",
+"León",
+290
+],
+"15031": [
+"Culleredo",
+"A Coruña",
+30790
+],
+"22905": [
+"Lupiñén-Ortilla",
+"Huesca",
+354
+],
+"47215": [
+"Villamuriel de Campos",
+"Valladolid",
+47
+],
+"37118": [
+"Éjeme",
+"Salamanca",
+126
+],
+"50186": [
+"Navardún",
+"Zaragoza",
+35
+],
+"08147": [
+"Olesa de Montserrat",
+"Barcelona",
+24272
+],
+"31219": [
+"Sansol",
+"Navarra",
+101
+],
+"26167": [
+"Villalobar de Rioja",
+"La Rioja",
+67
+],
+"14072": [
+"Villaralto",
+"Córdoba",
+1111
+],
+"50264": [
+"Tosos",
+"Zaragoza",
+162
+],
+"35018": [
+"San Bartolomé",
+"Las Palmas",
+18989
+],
+"22215": [
+"Seira",
+"Huesca",
+159
+],
+"45014": [
+"Añover de Tajo",
+"Toledo",
+5225
+],
+"05232": [
+"La Serrada",
+"Ávila",
+125
+],
+"10201": [
+"Valdemorales",
+"Cáceres",
+210
+],
+"12092": [
+"Puebla de Arenoso",
+"Castellón/Castelló",
+162
+],
+"19322": [
+"Villaseca de Henares",
+"Guadalajara",
+26
+],
+"24152": [
+"Santa Colomba de Somoza",
+"León",
+529
+],
+"40005": [
+"Alconada de Maderuelo",
+"Segovia",
+24
+],
+"02011": [
+"Ayna",
+"Albacete",
+582
+],
+"49077": [
+"Fresno de Sayago",
+"Zamora",
+156
+],
+"06044": [
+"Don Benito",
+"Badajoz",
+37310
+],
+"29051": [
+"Estepona",
+"Málaga",
+74493
+],
+"37186": [
+"La Mata de Ledesma",
+"Salamanca",
+106
+],
+"50273": [
+"Valdehorna",
+"Zaragoza",
+27
+],
+"09375": [
+"Tamarón",
+"Burgos",
+44
+],
+"09361": [
+"Sargentes de la Lora",
+"Burgos",
+119
+],
+"26040": [
+"Cañas",
+"La Rioja",
+89
+],
+"44142": [
+"Maicas",
+"Teruel",
+31
+],
+"50220": [
+"Puendeluna",
+"Zaragoza",
+48
+],
+"10040": [
+"Calzadilla",
+"Cáceres",
+473
+],
+"37377": [
+"Yecla de Yeltes",
+"Salamanca",
+224
+],
+"38017": [
+"Granadilla de Abona",
+"Santa Cruz de Tenerife",
+52447
+],
+"17079": [
+"Girona",
+"Girona",
+102666
+],
+"10209": [
+"Villamesías",
+"Cáceres",
+256
+],
+"22090": [
+"Colungo",
+"Huesca",
+123
+],
+"24033": [
+"Campo de Villavidel",
+"León",
+201
+],
+"29033": [
+"Canillas de Aceituno",
+"Málaga",
+1722
+],
+"24084": [
+"Izagre",
+"León",
+146
+],
+"41904": [
+"El Palmar de Troya",
+"Sevilla",
+2343
+],
+"49249": [
+"Villalonso",
+"Zamora",
+70
+],
+"19284": [
+"Torremochuela",
+"Guadalajara",
+8
+],
+"34051": [
+"Castrillo de Onielo",
+"Palencia",
+108
+],
+"40061": [
+"Corral de Ayllón",
+"Segovia",
+79
+],
+"45111": [
+"Navalmoralejo",
+"Toledo",
+51
+],
+"19208": [
+"Pálmaces de Jadraque",
+"Guadalajara",
+42
 ],
 "07040": [
 "Palma",
 "Illes Balears",
 415940
 ],
-"50063": [
-"El Buste",
-"Zaragoza",
-71
-],
-"05001": [
-"Adanero",
-"Ávila",
-214
-],
-"05251": [
-"Vadillo de la Sierra",
-"Ávila",
-63
-],
-"28095": [
-"Navalagamella",
-"Madrid",
-2809
-],
-"02038": [
-"La Herrera",
-"Albacete",
-304
-],
-"17016": [
-"Bàscara",
-"Girona",
-1034
-],
-"09413": [
-"Valle de Valdebezana",
+"09173": [
+"Huerta de Arriba",
 "Burgos",
-459
+127
 ],
-"38024": [
-"Los Llanos de Aridane",
-"Santa Cruz de Tenerife",
-20551
+"15017": [
+"Cambre",
+"A Coruña",
+24505
+],
+"44093": [
+"Cuevas de Almudén",
+"Teruel",
+126
+],
+"49024": [
+"La Bóveda de Toro",
+"Zamora",
+683
+],
+"50142": [
+"Lobera de Onsella",
+"Zaragoza",
+26
+],
+"43161": [
+"Valls",
+"Tarragona",
+24727
+],
+"19163": [
+"Luzón",
+"Guadalajara",
+65
+],
+"45176": [
+"Ugena",
+"Toledo",
+5615
+],
+"44130": [
+"Jorcas",
+"Teruel",
+36
+],
+"09095": [
+"Celada del Camino",
+"Burgos",
+96
+],
+"31111": [
+"Gallués/Galoze",
+"Navarra",
+92
+],
+"09133": [
+"Fresno de Rodilla",
+"Burgos",
+47
 ],
 "26153": [
 "Torre en Cameros",
 "La Rioja",
 10
 ],
+"43143": [
+"Savallà del Comtat",
+"Tarragona",
+52
+],
+"46226": [
+"Sempere",
+"Valencia/València",
+26
+],
+"06015": [
+"Badajoz",
+"Badajoz",
+150146
+],
+"09417": [
+"Vallejera",
+"Burgos",
+39
+],
+"25055": [
+"Biosca",
+"Lleida",
+182
+],
+"05226": [
+"Santa María de los Caballeros",
+"Ávila",
+61
+],
+"28134": [
+"San Sebastián de los Reyes",
+"Madrid",
+91083
+],
+"42062": [
+"Cigudosa",
+"Soria",
+19
+],
+"03038": [
+"Benimarfull",
+"Alicante",
+410
+],
+"31083": [
+"Echarri/Etxarri",
+"Navarra",
+71
+],
+"29070": [
+"Mijas",
+"Málaga",
+89502
+],
+"09265": [
+"Piérnigas",
+"Burgos",
+42
+],
+"34223": [
+"Villamoronta",
+"Palencia",
+242
+],
+"16095": [
+"Graja de Campalbo",
+"Cuenca",
+96
+],
+"19317": [
+"Villanueva de Alcorón",
+"Guadalajara",
+135
+],
+"44231": [
+"Torrijas",
+"Teruel",
+35
+],
+"05266": [
+"Zapardiel de la Cañada",
+"Ávila",
+88
+],
+"42158": [
+"Rioseco de Soria",
+"Soria",
+129
+],
+"28118": [
+"Puebla de la Sierra",
+"Madrid",
+84
+],
+"05069": [
+"Donjimeno",
+"Ávila",
+69
+],
+"25060": [
+"Cabanabona",
+"Lleida",
+62
+],
+"40051": [
+"Castroserracín",
+"Segovia",
+39
+],
+"19187": [
+"Miralrío",
+"Guadalajara",
+64
+],
+"45080": [
+"Illán de Vacas",
+"Toledo",
+3
+],
+"37050": [
+"Berrocal de Huebra",
+"Salamanca",
+77
+],
+"09200": [
+"Mambrillas de Lara",
+"Burgos",
+47
+],
+"49012": [
+"Argañín",
+"Zamora",
+74
+],
+"08301": [
+"Viladecans",
+"Barcelona",
+66720
+],
+"42206": [
+"Villanueva de Gormaz",
+"Soria",
+8
+],
+"19033": [
+"Anquela del Ducado",
+"Guadalajara",
+54
+],
+"34107": [
+"Micieces de Ojeda",
+"Palencia",
+72
+],
+"46094": [
+"Catarroja",
+"Valencia/València",
+28679
+],
+"16107": [
+"Huélamo",
+"Cuenca",
+73
+],
+"37319": [
+"El Tejado",
+"Salamanca",
+84
+],
+"08180": [
+"Ripollet",
+"Barcelona",
+39031
+],
+"49007": [
+"Almaraz de Duero",
+"Zamora",
+401
+],
+"08087": [
+"Gallifa",
+"Barcelona",
+186
+],
+"40060": [
+"Condado de Castilnovo",
+"Segovia",
+86
+],
+"24094": [
+"Mansilla de las Mulas",
+"León",
+1679
+],
+"50283": [
+"Villadoz",
+"Zaragoza",
+90
+],
+"09373": [
+"Sotresgudo",
+"Burgos",
+433
+],
+"09102": [
+"Cillaperlata",
+"Burgos",
+36
+],
+"50084": [
+"Clarés de Ribota",
+"Zaragoza",
+71
+],
+"04904": [
+"Balanegra",
+"Almería",
+2886
+],
+"37266": [
+"La Redonda",
+"Salamanca",
+65
+],
+"16110": [
+"Huerta de la Obispalía",
+"Cuenca",
+116
+],
+"42082": [
+"Estepa de San Juan",
+"Soria",
+10
+],
+"26174": [
+"Villarta-Quintana",
+"La Rioja",
+136
+],
+"16115": [
+"Laguna del Marquesado",
+"Cuenca",
+56
+],
+"28150": [
+"Torrejón de Velasco",
+"Madrid",
+4685
+],
+"07048": [
+"Sant Josep de sa Talaia",
+"Illes Balears",
+28813
+],
+"28006": [
+"Alcobendas",
+"Madrid",
+117041
+],
+"37079": [
+"Canillas de Abajo",
+"Salamanca",
+78
+],
+"34213": [
+"Villalaco",
+"Palencia",
+59
+],
+"50094": [
+"Daroca",
+"Zaragoza",
+1921
+],
+"46178": [
+"Náquera",
+"Valencia/València",
+7728
+],
+"28020": [
+"Berzosa del Lozoya",
+"Madrid",
+227
+],
+"37034": [
+"El Arco",
+"Salamanca",
+91
+],
+"42134": [
+"Ólvega",
+"Soria",
+3673
+],
+"48908": [
+"Murueta",
+"Bizkaia",
+327
+],
+"09103": [
+"Cilleruelo de Abajo",
+"Burgos",
+208
+],
+"40109": [
+"Languilla",
+"Segovia",
+75
+],
+"47170": [
+"Torre de Peñafiel",
+"Valladolid",
+48
+],
+"43146": [
+"Senan",
+"Tarragona",
+44
+],
+"42016": [
+"Aliud",
+"Soria",
+22
+],
+"50058": [
+"Bubierca",
+"Zaragoza",
+60
+],
+"40201": [
+"Tolocirio",
+"Segovia",
+42
+],
+"24159": [
+"Santa Marina del Rey",
+"León",
+1801
+],
+"47125": [
+"Pozuelo de la Orden",
+"Valladolid",
+49
+],
+"18178": [
+"Torre-Cardela",
+"Granada",
+709
+],
+"42079": [
+"Escobosa de Almazán",
+"Soria",
+20
+],
+"30038": [
+"Las Torres de Cotillas",
+"Murcia",
+21980
+],
+"37225": [
+"Pajares de la Laguna",
+"Salamanca",
+104
+],
+"50009": [
+"Alarba",
+"Zaragoza",
+104
+],
+"41038": [
+"Dos Hermanas",
+"Sevilla",
+137561
+],
+"47145": [
+"San Miguel del Arroyo",
+"Valladolid",
+646
+],
+"23069": [
+"Porcuna",
+"Jaén",
+6080
+],
+"37091": [
+"Casillas de Flores",
+"Salamanca",
+185
+],
+"43038": [
+"Cambrils",
+"Tarragona",
+35675
+],
+"40903": [
+"Marazoleja",
+"Segovia",
+103
+],
+"17901": [
+"Cruïlles, Monells i Sant Sadurní de l'Heura",
+"Girona",
+1338
+],
+"19324": [
+"Villel de Mesa",
+"Guadalajara",
+173
+],
+"05029": [
+"Bernuy-Zapardiel",
+"Ávila",
+90
+],
+"26057": [
+"Daroca de Rioja",
+"La Rioja",
+56
+],
+"23063": [
+"Navas de San Juan",
+"Jaén",
+4465
+],
+"11030": [
+"Rota",
+"Cádiz",
+29491
+],
+"16129": [
+"Montalbanejo",
+"Cuenca",
+93
+],
+"13063": [
+"Piedrabuena",
+"Ciudad Real",
+4363
+],
+"19268": [
+"Tierzo",
+"Guadalajara",
+36
+],
+"01001": [
+"Alegría-Dulantzi",
+"Araba/Álava",
+2960
+],
+"50120": [
+"Godojos",
+"Zaragoza",
+49
+],
+"37044": [
+"Barruecopardo",
+"Salamanca",
+422
+],
+"42057": [
+"Castilruiz",
+"Soria",
+150
+],
+"39087": [
+"Torrelavega",
+"Cantabria",
+51142
+],
+"49262": [
+"Villardeciervos",
+"Zamora",
+400
+],
+"16148": [
+"Palomares del Campo",
+"Cuenca",
+560
+],
+"15042": [
+"Lousame",
+"A Coruña",
+3210
+],
+"18167": [
+"Purullena",
+"Granada",
+2329
+],
+"07046": [
+"Sant Antoni de Portmany",
+"Illes Balears",
+27431
+],
+"46171": [
+"Moncada",
+"Valencia/València",
+21913
+],
+"19097": [
+"Congostrina",
+"Guadalajara",
+13
+],
+"26115": [
+"Pinillos",
+"La Rioja",
+21
+],
+"37006": [
+"La Alamedilla",
+"Salamanca",
+117
+],
+"40119": [
+"Martín Miguel",
+"Segovia",
+236
+],
+"16122": [
+"Mariana",
+"Cuenca",
+312
+],
+"19310": [
+"Valtablado del Río",
+"Guadalajara",
+8
+],
+"09239": [
+"Oquillas",
+"Burgos",
+51
+],
+"09358": [
+"Santo Domingo de Silos",
+"Burgos",
+264
+],
+"05153": [
+"Nava del Barco",
+"Ávila",
+87
+],
+"37177": [
+"El Maíllo",
+"Salamanca",
+276
+],
+"50095": [
+"Ejea de los Caballeros",
+"Zaragoza",
+17124
+],
+"34081": [
+"Guaza de Campos",
+"Palencia",
+56
+],
+"44159": [
+"Moscardón",
+"Teruel",
+52
+],
+"08123": [
+"Molins de Rei",
+"Barcelona",
+26242
+],
+"09269": [
+"Pinilla de los Moros",
+"Burgos",
+37
+],
+"08057": [
+"Castell de l'Areny",
+"Barcelona",
+69
+],
+"09303": [
+"Rábanos",
+"Burgos",
+80
+],
+"14073": [
+"Villaviciosa de Córdoba",
+"Córdoba",
+3160
+],
+"19270": [
+"Tordelrábano",
+"Guadalajara",
+12
+],
+"16218": [
+"Uclés",
+"Cuenca",
+222
+],
+"19148": [
+"Huertahernando",
+"Guadalajara",
+57
+],
+"16219": [
+"Uña",
+"Cuenca",
+84
+],
+"29065": [
+"Júzcar",
+"Málaga",
+247
+],
+"09244": [
+"Padrones de Bureba",
+"Burgos",
+47
+],
+"05058": [
+"Cepeda la Mora",
+"Ávila",
+74
+],
+"09179": [
+"Iglesiarrubia",
+"Burgos",
+45
+],
+"37242": [
+"Pelayos",
+"Salamanca",
+76
+],
+"02038": [
+"La Herrera",
+"Albacete",
+304
+],
+"08073": [
+"Cornellà de Llobregat",
+"Barcelona",
+89039
+],
+"05116": [
+"Malpartida de Corneja",
+"Ávila",
+101
+],
+"50188": [
+"Nombrevilla",
+"Zaragoza",
+35
+],
+"25196": [
+"Sant Esteve de la Sarga",
+"Lleida",
+123
+],
+"45170": [
+"Torrecilla de la Jara",
+"Toledo",
+208
+],
+"31241": [
+"Urraul Alto",
+"Navarra",
+138
+],
+"41021": [
+"Camas",
+"Sevilla",
+27443
+],
+"09316": [
+"Revilla Vallejera",
+"Burgos",
+111
+],
+"05199": [
+"San Bartolomé de Béjar",
+"Ávila",
+47
+],
+"43123": [
+"Reus",
+"Tarragona",
+106741
+],
+"09044": [
+"Barrios de Colina",
+"Burgos",
+56
+],
+"44111": [
+"Fuentes Calientes",
+"Teruel",
+89
+],
+"50246": [
+"Sisamón",
+"Zaragoza",
+45
+],
+"37226": [
+"Palacios del Arzobispo",
+"Salamanca",
+159
+],
+"09351": [
+"Santa María del Invierno",
+"Burgos",
+62
+],
+"37348": [
+"Ventosa del Río Almar",
+"Salamanca",
+98
+],
+"42177": [
+"Tajueco",
+"Soria",
+58
+],
+"33073": [
+"Tineo",
+"Asturias",
+9009
+],
+"40198": [
+"Sotillo",
+"Segovia",
+29
+],
+"42187": [
+"Torrubia de Soria",
+"Soria",
+60
+],
+"18168": [
+"Quéntar",
+"Granada",
+972
+],
+"05001": [
+"Adanero",
+"Ávila",
+214
+],
+"44156": [
+"Monteagudo del Castillo",
+"Teruel",
+43
+],
+"25209": [
+"Sort",
+"Lleida",
+2192
+],
+"26121": [
+"Rabanera",
+"La Rioja",
+31
+],
+"05126": [
+"Mesegar de Corneja",
+"Ávila",
+57
+],
+"50035": [
+"Artieda",
+"Zaragoza",
+82
+],
+"26164": [
+"Ventrosa",
+"La Rioja",
+53
+],
+"08113": [
+"Manresa",
+"Barcelona",
+77452
+],
+"31265": [
+"Zúñiga",
+"Navarra",
+74
+],
+"37257": [
+"Pozos de Hinojo",
+"Salamanca",
+57
+],
+"44227": [
+"Torre los Negros",
+"Teruel",
+81
+],
+"46069": [
+"Benissuera",
+"Valencia/València",
+188
+],
+"44256": [
+"Villanueva del Rebollar de la Sierra",
+"Teruel",
+44
+],
+"44164": [
+"Nogueras",
+"Teruel",
+27
+],
+"50021": [
+"Almochuel",
+"Zaragoza",
+22
+],
+"34224": [
+"Villamuera de la Cueza",
+"Palencia",
+38
+],
+"19049": [
+"Bañuelos",
+"Guadalajara",
+14
+],
+"08166": [
+"La Pobla de Lillet",
+"Barcelona",
+1079
+],
+"10135": [
+"Nuñomoral",
+"Cáceres",
+1218
+],
+"34127": [
+"Perales",
+"Palencia",
+103
+],
+"42038": [
+"Borjabad",
+"Soria",
+33
+],
+"47157": [
+"Sardón de Duero",
+"Valladolid",
+596
+],
+"37196": [
+"Monforte de la Sierra",
+"Salamanca",
+59
+],
+"34171": [
+"Santibáñez de la Peña",
+"Palencia",
+978
+],
+"19199": [
+"Ocentejo",
+"Guadalajara",
+16
+],
+"50192": [
+"Nuévalos",
+"Zaragoza",
+279
+],
+"31190": [
+"Olejua",
+"Navarra",
+49
+],
+"10083": [
+"Garvín",
+"Cáceres",
+96
+],
+"37121": [
+"Encinas de Abajo",
+"Salamanca",
+611
+],
+"50048": [
+"Berrueco",
+"Zaragoza",
+32
+],
+"28155": [
+"Valdaracete",
+"Madrid",
+627
+],
 "22045": [
 "Baldellou",
 "Huesca",
+79
+],
+"43069": [
+"Gratallops",
+"Tarragona",
+236
+],
+"50033": [
+"Ardisa",
+"Zaragoza",
+74
+],
+"34901": [
+"Osorno la Mayor",
+"Palencia",
+1159
+],
+"08136": [
+"Montornès del Vallès",
+"Barcelona",
+16707
+],
+"25101": [
+"La Granadella",
+"Lleida",
+724
+],
+"44213": [
+"Singra",
+"Teruel",
+80
+],
+"09429": [
+"Villaescusa la Sombría",
+"Burgos",
+57
+],
+"03031": [
+"Benidorm",
+"Alicante",
+69738
+],
+"44060": [
+"Cañada de Benatanduz",
+"Teruel",
+35
+],
+"42166": [
+"Santa Cruz de Yanguas",
+"Soria",
+57
+],
+"05151": [
+"Navacepedilla de Corneja",
+"Ávila",
+91
+],
+"19075": [
+"Castejón de Henares",
+"Guadalajara",
+61
+],
+"26093": [
+"Mansilla de la Sierra",
+"La Rioja",
+52
+],
+"19067": [
+"El Cardoso de la Sierra",
+"Guadalajara",
+49
+],
+"49244": [
+"Villageriz",
+"Zamora",
+45
+],
+"48044": [
+"Getxo",
+"Bizkaia",
+76365
+],
+"24031": [
+"Calzada del Coto",
+"León",
+224
+],
+"34234": [
+"Villasila de Valdavia",
+"Palencia",
+64
+],
+"16030": [
+"Bascuñana de San Pedro",
+"Cuenca",
+24
+],
+"09067": [
+"Canicosa de la Sierra",
+"Burgos",
+426
+],
+"34159": [
+"San Cebrián de Campos",
+"Palencia",
+424
+],
+"16074": [
+"La Cierva",
+"Cuenca",
+37
+],
+"37229": [
+"Palencia de Negrilla",
+"Salamanca",
+147
+],
+"42135": [
+"Oncala",
+"Soria",
+65
+],
+"09273": [
+"Prádanos de Bureba",
+"Burgos",
+55
+],
+"44180": [
+"Peracense",
+"Teruel",
+78
+],
+"44251": [
+"Villafranca del Campo",
+"Teruel",
+301
+],
+"37329": [
+"Tremedal de Tormes",
+"Salamanca",
+37
+],
+"19157": [
+"Jirueque",
+"Guadalajara",
+49
+],
+"44016": [
+"Alfambra",
+"Teruel",
+490
+],
+"19241": [
+"Romanillos de Atienza",
+"Guadalajara",
+32
+],
+"05247": [
+"La Torre",
+"Ávila",
+238
+],
+"32004": [
+"Avión",
+"Ourense",
+1770
+],
+"09382": [
+"Tobar",
+"Burgos",
+26
+],
+"49097": [
+"Justel",
+"Zamora",
+69
+],
+"08125": [
+"Montcada i Reixac",
+"Barcelona",
+36666
+],
+"38006": [
+"Arona",
+"Santa Cruz de Tenerife",
+82982
+],
+"08046": [
+"Cardedeu",
+"Barcelona",
+18785
+],
+"35019": [
+"San Bartolomé de Tirajana",
+"Las Palmas",
+52936
+],
+"17066": [
+"Figueres",
+"Girona",
+47088
+],
+"39096": [
+"Vega de Liébana",
+"Cantabria",
+713
+],
+"10105": [
+"Jarandilla de la Vera",
+"Cáceres",
+2860
+],
+"36004": [
+"Bueu",
+"Pontevedra",
+11978
+],
+"09251": [
+"Pancorbo",
+"Burgos",
+421
+],
+"10161": [
+"Ruanes",
+"Cáceres",
+80
+],
+"19066": [
+"Cañizar",
+"Guadalajara",
+57
+],
+"09191": [
+"Jurisdicción de Lara",
+"Burgos",
+40
+],
+"05142": [
+"Muñosancho",
+"Ávila",
+89
+],
+"07027": [
+"Inca",
+"Illes Balears",
+34093
+],
+"19239": [
+"Robledillo de Mohernando",
+"Guadalajara",
+148
+],
+"28174": [
+"Villamanta",
+"Madrid",
+2714
+],
+"49017": [
+"Asturianos",
+"Zamora",
+266
+],
+"18020": [
+"Arenas del Rey",
+"Granada",
+623
+],
+"09195": [
+"Llano de Bureba",
+"Burgos",
+51
+],
+"19218": [
+"Pinilla de Jadraque",
+"Guadalajara",
+52
+],
+"09259": [
+"Pedrosa de Río Úrbel",
+"Burgos",
+258
+],
+"44206": [
+"San Agustín",
+"Teruel",
+134
+],
+"37126": [
+"Espadaña",
+"Salamanca",
+33
+],
+"19073": [
+"Casas de San Galindo",
+"Guadalajara",
+21
+],
+"48020": [
+"Bilbao",
+"Bizkaia",
+344127
+],
+"16029": [
+"Barchín del Hoyo",
+"Cuenca",
+97
+],
+"49133": [
+"Moreruela de Tábara",
+"Zamora",
+302
+],
+"50215": [
+"Pozuel de Ariza",
+"Zaragoza",
+24
+],
+"09184": [
+"Jaramillo Quemado",
+"Burgos",
+9
+],
+"05179": [
+"Papatrigo",
+"Ávila",
+230
+],
+"03118": [
+"San Fulgencio",
+"Alicante",
+9091
+],
+"19217": [
+"Peralveche",
+"Guadalajara",
+47
+],
+"09071": [
+"Carcedo de Bureba",
+"Burgos",
+43
+],
+"42202": [
+"Velilla de los Ajos",
+"Soria",
+18
+],
+"08307": [
+"Vilanova i la Geltrú",
+"Barcelona",
+68152
+],
+"19302": [
+"Valdegrudas",
+"Guadalajara",
+53
+],
+"15073": [
+"Ribeira",
+"A Coruña",
+26897
+],
+"34161": [
+"San Cristóbal de Boedo",
+"Palencia",
+23
+],
+"05165": [
+"Navarredonda de Gredos",
+"Ávila",
+429
+],
+"44106": [
+"Fortanete",
+"Teruel",
+209
+],
+"49145": [
+"Pedralba de la Pradería",
+"Zamora",
+212
+],
+"25224": [
+"Els Torms",
+"Lleida",
+149
+],
+"19311": [
+"Valverde de los Arroyos",
+"Guadalajara",
+88
+],
+"24023": [
+"Brazuelo",
+"León",
+340
+],
+"47014": [
+"Barruelo del Valle",
+"Valladolid",
+43
+],
+"49216": [
+"Tapioles",
+"Zamora",
+137
+],
+"50205": [
+"Las Pedrosas",
+"Zaragoza",
+97
+],
+"37333": [
+"Valdelacasa",
+"Salamanca",
+206
+],
+"49184": [
+"Samir de los Caños",
+"Zamora",
+163
+],
+"19237": [
+"Rillo de Gallo",
+"Guadalajara",
+47
+],
+"34087": [
+"Hornillos de Cerrato",
+"Palencia",
+153
+],
+"05246": [
+"Tórtoles",
+"Ávila",
+43
+],
+"35002": [
+"Agüimes",
+"Las Palmas",
+32067
+],
+"24063": [
+"Cubillas de Rueda",
+"León",
+388
+],
+"05205": [
+"Sanchorreja",
+"Ávila",
+84
+],
+"37233": [
+"Pastores",
+"Salamanca",
+52
+],
+"46131": [
+"Gandia",
+"Valencia/València",
+75911
+],
+"44258": [
+"Villar del Salz",
+"Teruel",
+63
+],
+"42115": [
+"Miño de Medinaceli",
+"Soria",
+83
+],
+"40091": [
+"Fuentesoto",
+"Segovia",
+101
+],
+"04902": [
+"El Ejido",
+"Almería",
+87500
+],
+"19165": [
+"Majaelrayo",
+"Guadalajara",
+54
+],
+"37292": [
+"San Pelayo de Guareña",
+"Salamanca",
+98
+],
+"48031": [
+"Elantxobe",
+"Bizkaia",
+349
+],
+"37304": [
+"Sepulcro-Hilario",
+"Salamanca",
+163
+],
+"17016": [
+"Bàscara",
+"Girona",
+1034
+],
+"24123": [
+"Quintana del Castillo",
+"León",
+709
+],
+"19289": [
+"Traíd",
+"Guadalajara",
+24
+],
+"50075": [
+"Castejón de Alarba",
+"Zaragoza",
+73
+],
+"21002": [
+"Aljaraque",
+"Huelva",
+22078
+],
+"37361": [
+"Villar de Samaniego",
+"Salamanca",
+81
+],
+"10155": [
+"Riolobos",
+"Cáceres",
+1197
+],
+"19108": [
+"Durón",
+"Guadalajara",
+109
+],
+"16137": [
+"Narboneta",
+"Cuenca",
+41
+],
+"40142": [
+"Navares de Ayuso",
+"Segovia",
+50
+],
+"40178": [
+"San Cristóbal de la Vega",
+"Segovia",
+88
+],
+"41091": [
+"Sevilla",
+"Sevilla",
+681998
+],
+"05157": [
+"Navalacruz",
+"Ávila",
+215
+],
+"48084": [
+"Sestao",
+"Bizkaia",
+27533
+],
+"37145": [
+"Gallegos de Argañán",
+"Salamanca",
+257
+],
+"19303": [
+"Valdelcubo",
+"Guadalajara",
+38
+],
+"26060": [
+"Estollo",
+"La Rioja",
+82
+],
+"34116": [
+"Osornillo",
+"Palencia",
+56
+],
+"50221": [
+"Purujosa",
+"Zaragoza",
+27
+],
+"50256": [
+"Torralba de los Frailes",
+"Zaragoza",
+73
+],
+"28096": [
+"Navalcarnero",
+"Madrid",
+31379
+],
+"16057": [
+"Carrascosa",
+"Cuenca",
+68
+],
+"05229": [
+"Santo Domingo de las Posadas",
+"Ávila",
+72
+],
+"28095": [
+"Navalagamella",
+"Madrid",
+2809
+],
+"34141": [
+"Quintana del Puente",
+"Palencia",
+290
+],
+"42118": [
+"Momblona",
+"Soria",
+18
+],
+"09398": [
+"Úrbel del Castillo",
+"Burgos",
+67
+],
+"19318": [
+"Villanueva de Argecilla",
+"Guadalajara",
+39
+],
+"37147": [
+"Garcibuey",
+"Salamanca",
+193
+],
+"48021": [
+"Busturia",
+"Bizkaia",
+1667
+],
+"03079": [
+"Ibi",
+"Alicante",
+23677
+],
+"19335": [
+"Zorita de los Canes",
+"Guadalajara",
+60
+],
+"40158": [
+"Perosillo",
+"Segovia",
+16
+],
+"42141": [
+"La Póveda de Soria",
+"Soria",
+114
+],
+"09384": [
+"Tordómar",
+"Burgos",
+324
+],
+"19133": [
+"Heras de Ayuso",
+"Guadalajara",
+231
+],
+"24103": [
+"Oencia",
+"León",
+267
+],
+"16131": [
+"Monteagudo de las Salinas",
+"Cuenca",
+120
+],
+"24191": [
+"Vallecillo",
+"León",
+114
+],
+"33036": [
+"Llanes",
+"Asturias",
+13545
+],
+"22172": [
+"Peñalba",
+"Huesca",
+757
+],
+"41053": [
+"Lebrija",
+"Sevilla",
+27665
+],
+"37289": [
+"San Muñoz",
+"Salamanca",
+210
+],
+"40225": [
+"Villacastín",
+"Segovia",
+1524
+],
+"47135": [
+"Robladillo",
+"Valladolid",
+87
+],
+"35007": [
+"Betancuria",
+"Las Palmas",
+789
+],
+"09082": [
+"Castildelgado",
+"Burgos",
+37
+],
+"42110": [
+"Matalebreras",
+"Soria",
+66
+],
+"44208": [
+"Santa Cruz de Nogueras",
+"Teruel",
+25
+],
+"05249": [
+"Umbrías",
+"Ávila",
+100
+],
+"31250": [
+"Bera",
+"Navarra",
+3771
+],
+"09093": [
+"Cayuela",
+"Burgos",
+189
+],
+"12141": [
+"Zorita del Maestrazgo",
+"Castellón/Castelló",
+107
+],
+"34178": [
+"Tabanera de Cerrato",
+"Palencia",
+141
+],
+"49099": [
+"Losacio",
+"Zamora",
+86
+],
+"42207": [
+"Villar del Ala",
+"Soria",
+48
+],
+"09255": [
+"Partido de la Sierra en Tobalina",
+"Burgos",
+81
+],
+"50224": [
+"Retascón",
+"Zaragoza",
+60
+],
+"26178": [
+"Viniegra de Abajo",
+"La Rioja",
 79
 ],
 "03131": [
@@ -80349,5259 +81866,869 @@
 "Alicante",
 332
 ],
-"28079": [
-"Madrid",
-"Madrid",
-3280782
-],
-"12089": [
-"Peníscola/Peñíscola",
-"Castellón/Castelló",
-8210
-],
-"44163": [
-"Noguera de Albarracín",
-"Teruel",
-138
-],
-"26169": [
-"Villanueva de Cameros",
-"La Rioja",
-72
-],
-"19303": [
-"Valdelcubo",
+"19002": [
+"Ablanque",
 "Guadalajara",
-38
-],
-"08086": [
-"Les Franqueses del Vallès",
-"Barcelona",
-20322
-],
-"37180": [
-"El Manzano",
-"Salamanca",
-62
-],
-"19091": [
-"Cogollor",
-"Guadalajara",
-20
-],
-"50061": [
-"Bureta",
-"Zaragoza",
-213
-],
-"03079": [
-"Ibi",
-"Alicante",
-23677
-],
-"08295": [
-"Vallirana",
-"Barcelona",
-15658
-],
-"37082": [
-"Cantalpino",
-"Salamanca",
-803
-],
-"42093": [
-"Fuentestrún",
-"Soria",
-39
-],
-"28176": [
-"Villanueva de la Cañada",
-"Madrid",
-22845
-],
-"50086": [
-"Codos",
-"Zaragoza",
-232
-],
-"24118": [
-"Prado de la Guzpeña",
-"León",
-103
-],
-"16902": [
-"Valdetórtola",
-"Cuenca",
-127
-],
-"09091": [
-"Castrojeriz",
-"Burgos",
-767
-],
-"01006": [
-"Armiñón",
-"Araba/Álava",
-235
-],
-"19235": [
-"Riba de Saelices",
-"Guadalajara",
-115
-],
-"09206": [
-"Mazuela",
-"Burgos",
-58
-],
-"31248": [
-"Luzaide/Valcarlos",
-"Navarra",
-317
-],
-"28045": [
-"Colmenar Viejo",
-"Madrid",
-53389
-],
-"16215": [
-"Tragacete",
-"Cuenca",
-277
-],
-"28120": [
-"Rascafría",
-"Madrid",
-1736
-],
-"42044": [
-"Cabrejas del Campo",
-"Soria",
-50
-],
-"37360": [
-"Villar de Peralonso",
-"Salamanca",
-207
-],
-"07054": [
-"Santa Eulària des Riu",
-"Illes Balears",
-40548
-],
-"26183": [
-"Zorraquín",
-"La Rioja",
-91
-],
-"22069": [
-"Broto",
-"Huesca",
-577
-],
-"24113": [
-"Pobladura de Pelayo García",
-"León",
-372
-],
-"44048": [
-"Cabra de Mora",
-"Teruel",
-69
-],
-"34167": [
-"Santa Cecilia del Alcor",
-"Palencia",
-105
-],
-"11008": [
-"Los Barrios",
-"Cádiz",
-24069
-],
-"44181": [
-"Peralejos",
-"Teruel",
-85
-],
-"49184": [
-"Samir de los Caños",
-"Zamora",
-163
-],
-"05025": [
-"Becedillas",
-"Ávila",
-78
-],
-"40033": [
-"Brieva",
-"Segovia",
-94
-],
-"05139": [
-"Muñogrande",
-"Ávila",
-73
-],
-"10055": [
-"Casas del Monte",
-"Cáceres",
-775
-],
-"05039": [
-"Brabos",
-"Ávila",
-41
-],
-"47098": [
-"Mucientes",
-"Valladolid",
-659
-],
-"06017": [
-"Baterno",
-"Badajoz",
-248
-],
-"40105": [
-"Juarros de Riomoros",
-"Segovia",
-49
-],
-"50155": [
-"Malanquilla",
-"Zaragoza",
-90
-],
-"43148": [
-"Tarragona",
-"Tarragona",
-134883
-],
-"44264": [
-"Villel",
-"Teruel",
-329
-],
-"48048": [
-"Ibarrangelu",
-"Bizkaia",
-680
-],
-"49135": [
-"Muelas del Pan",
-"Zamora",
-588
-],
-"37266": [
-"La Redonda",
-"Salamanca",
-65
-],
-"25209": [
-"Sort",
-"Lleida",
-2192
-],
-"03050": [
-"El Campello",
-"Alicante",
-29409
-],
-"34141": [
-"Quintana del Puente",
-"Palencia",
-290
-],
-"09351": [
-"Santa María del Invierno",
-"Burgos",
-62
-],
-"36038": [
-"Pontevedra",
-"Pontevedra",
-82828
-],
-"05056": [
-"Castellanos de Zapardiel",
-"Ávila",
-90
-],
-"24213": [
-"Villamartín de Don Sancho",
-"León",
-156
-],
-"04045": [
-"Fiñana",
-"Almería",
-1978
-],
-"30041": [
-"La Unión",
-"Murcia",
-20656
-],
-"19055": [
-"Bujalaro",
-"Guadalajara",
-44
-],
-"41004": [
-"Alcalá de Guadaíra",
-"Sevilla",
-75917
-],
-"34015": [
-"Arconada",
-"Palencia",
-42
-],
-"16116": [
-"Lagunaseca",
-"Cuenca",
-55
-],
-"40003": [
-"Adrados",
-"Segovia",
-120
-],
-"35017": [
-"Puerto del Rosario",
-"Las Palmas",
-42024
-],
-"40061": [
-"Corral de Ayllón",
-"Segovia",
-79
-],
-"31159": [
-"Lumbier",
-"Navarra",
-1297
-],
-"31146": [
-"Leache/Leatxe",
-"Navarra",
-32
-],
-"42060": [
-"Cerbón",
-"Soria",
-30
-],
-"49190": [
-"San Martín de Valderaduey",
-"Zamora",
-57
-],
-"37304": [
-"Sepulcro-Hilario",
-"Salamanca",
-163
-],
-"34037": [
-"Buenavista de Valdavia",
-"Palencia",
-311
-],
-"24207": [
-"Villademor de la Vega",
-"León",
-290
-],
-"50080": [
-"Cerveruela",
-"Zaragoza",
-39
-],
-"49199": [
-"Santa Colomba de las Monjas",
-"Zamora",
-246
-],
-"19155": [
-"Irueste",
-"Guadalajara",
-81
-],
-"46094": [
-"Catarroja",
-"Valencia/València",
-28679
-],
-"17018": [
-"Bellcaire d'Empordà",
-"Girona",
-713
-],
-"22164": [
-"Olvena",
-"Huesca",
-67
-],
-"42116": [
-"Miño de San Esteban",
-"Soria",
-44
-],
-"24050": [
-"Castrotierra de Valmadrigal",
-"León",
-109
-],
-"34176": [
-"Sotobañado y Priorato",
-"Palencia",
-155
-],
-"47186": [
-"Valladolid",
-"Valladolid",
-295639
-],
-"19258": [
-"Solanillos del Extremo",
-"Guadalajara",
-87
-],
-"40144": [
-"Navares de las Cuevas",
-"Segovia",
-22
-],
-"26038": [
-"Canales de la Sierra",
-"La Rioja",
-83
-],
-"16067": [
-"Castejón",
-"Cuenca",
-124
-],
-"06011": [
-"Almendralejo",
-"Badajoz",
-33669
-],
-"44213": [
-"Singra",
-"Teruel",
-80
-],
-"08305": [
-"Vilafranca del Penedès",
-"Barcelona",
-40056
-],
-"44256": [
-"Villanueva del Rebollar de la Sierra",
-"Teruel",
-44
-],
-"09195": [
-"Llano de Bureba",
-"Burgos",
-51
-],
-"31054": [
-"Bertizarana",
-"Navarra",
-599
-],
-"46087": [
-"Casas Altas",
-"Valencia/València",
-132
-],
-"09011": [
-"Alfoz de Bricia",
-"Burgos",
-76
-],
-"05245": [
-"Tornadizos de Ávila",
-"Ávila",
-451
-],
-"37319": [
-"El Tejado",
-"Salamanca",
-84
-],
-"01059": [
-"Vitoria-Gasteiz",
-"Araba/Álava",
-253672
-],
-"37096": [
-"Castillejo de Martín Viejo",
-"Salamanca",
-215
-],
-"40127": [
-"Membibre de la Hoz",
-"Segovia",
-39
-],
-"37177": [
-"El Maíllo",
-"Salamanca",
-276
-],
-"28123": [
-"Rivas-Vaciamadrid",
-"Madrid",
-96690
-],
-"09447": [
-"Villamiel de la Sierra",
-"Burgos",
-44
-],
-"26010": [
-"Alesón",
-"La Rioja",
-90
-],
-"46159": [
-"Manises",
-"Valencia/València",
-31170
-],
-"50171": [
-"Moneva",
-"Zaragoza",
-115
-],
-"33031": [
-"Langreo",
-"Asturias",
-38262
-],
-"26136": [
-"Santa Eulalia Bajera",
-"La Rioja",
-111
-],
-"08200": [
-"Sant Boi de Llobregat",
-"Barcelona",
-83371
-],
-"40222": [
-"Veganzones",
-"Segovia",
-212
-],
-"05096": [
-"La Hija de Dios",
-"Ávila",
-86
-],
-"26109": [
-"Ochánduri",
-"La Rioja",
-79
-],
-"42213": [
-"Villaseca de Arciel",
-"Soria",
-24
-],
-"47059": [
-"Curiel de Duero",
-"Valladolid",
-112
-],
-"37256": [
-"Poveda de las Cintas",
-"Salamanca",
-205
-],
-"05252": [
-"Valdecasa",
-"Ávila",
-61
-],
-"15028": [
-"Corcubión",
-"A Coruña",
-1670
-],
-"26152": [
-"Torrecilla sobre Alesanco",
-"La Rioja",
-48
-],
-"37159": [
-"Herguijuela del Campo",
-"Salamanca",
-68
-],
-"05232": [
-"La Serrada",
-"Ávila",
-125
-],
-"29084": [
-"Ronda",
-"Málaga",
-33401
-],
-"42001": [
-"Abejar",
-"Soria",
-273
-],
-"09054": [
-"Bozoó",
-"Burgos",
-100
-],
-"47168": [
-"Torrecilla de la Torre",
-"Valladolid",
-34
-],
-"42140": [
-"Portillo de Soria",
-"Soria",
-13
-],
-"08087": [
-"Gallifa",
-"Barcelona",
-186
-],
-"37148": [
-"Garcihernández",
-"Salamanca",
-426
-],
-"47126": [
-"Puras",
-"Valladolid",
-44
-],
-"34020": [
-"Ayuela",
-"Palencia",
-54
-],
-"19039": [
-"Argecilla",
-"Guadalajara",
-70
-],
-"16250": [
-"Villanueva de Guadamejud",
-"Cuenca",
-64
-],
-"16126": [
-"Mira",
-"Cuenca",
-924
-],
-"34096": [
-"Lomas",
-"Palencia",
-44
-],
-"37079": [
-"Canillas de Abajo",
-"Salamanca",
-78
-],
-"44103": [
-"Formiche Alto",
-"Teruel",
-159
-],
-"05029": [
-"Bernuy-Zapardiel",
-"Ávila",
-90
-],
-"09473": [
-"Villegas",
-"Burgos",
-94
-],
-"47149": [
-"San Pelayo",
-"Valladolid",
-48
-],
-"47143": [
-"San Llorente",
-"Valladolid",
-105
-],
-"34084": [
-"Herrera de Valdecañas",
-"Palencia",
-149
-],
-"19104": [
-"Chequilla",
-"Guadalajara",
-16
-],
-"42130": [
-"Nepas",
-"Soria",
-51
-],
-"44044": [
-"Bordón",
-"Teruel",
-111
-],
-"49147": [
-"Peleagonzalo",
-"Zamora",
-270
-],
-"24152": [
-"Santa Colomba de Somoza",
-"León",
-529
-],
-"16275": [
-"Vindel",
-"Cuenca",
-12
-],
-"19079": [
-"Castilnuevo",
-"Guadalajara",
-6
-],
-"34093": [
-"La Vid de Ojeda",
-"Palencia",
-87
-],
-"45080": [
-"Illán de Vacas",
-"Toledo",
-3
-],
-"25101": [
-"La Granadella",
-"Lleida",
-724
-],
-"22202": [
-"Salas Bajas",
-"Huesca",
-190
-],
-"42038": [
-"Borjabad",
-"Soria",
-33
-],
-"37204": [
-"Morasverdes",
-"Salamanca",
-232
-],
-"42076": [
-"Deza",
-"Soria",
-194
-],
-"06111": [
-"Rena",
-"Badajoz",
-610
-],
-"18025": [
-"Beas de Guadix",
-"Granada",
-319
-],
-"36053": [
-"Soutomaior",
-"Pontevedra",
-7543
-],
-"22207": [
-"San Juan de Plan",
-"Huesca",
-158
-],
-"26178": [
-"Viniegra de Abajo",
-"La Rioja",
-79
-],
-"44243": [
-"Valdecuenca",
-"Teruel",
-31
-],
-"47199": [
-"Villacid de Campos",
-"Valladolid",
-86
-],
-"28022": [
-"Boadilla del Monte",
-"Madrid",
-62627
-],
-"09269": [
-"Pinilla de los Moros",
-"Burgos",
-37
-],
-"49059": [
-"Cuelgamures",
-"Zamora",
-81
-],
-"19176": [
-"Mazuecos",
-"Guadalajara",
-260
-],
-"37097": [
-"Castraz",
-"Salamanca",
-36
-],
-"09037": [
-"Barbadillo de Herreros",
-"Burgos",
-110
-],
-"22106": [
-"Fago",
-"Huesca",
-25
-],
-"24043": [
-"Castrillo de Cabrera",
-"León",
-106
-],
-"49188": [
-"San Esteban del Molar",
-"Zamora",
-108
-],
-"16104": [
-"Hontecillas",
-"Cuenca",
-62
-],
-"39022": [
-"Cillorigo de Liébana",
-"Cantabria",
-1306
-],
-"22133": [
-"Labuerda",
-"Huesca",
-146
-],
-"47091": [
-"Monasterio de Vega",
-"Valladolid",
-81
-],
-"34131": [
-"Población de Arroyo",
-"Palencia",
-52
-],
-"42042": [
-"Buitrago",
-"Soria",
-71
-],
-"35004": [
-"Arrecife",
-"Las Palmas",
-63750
-],
-"19335": [
-"Zorita de los Canes",
-"Guadalajara",
-60
-],
-"35018": [
-"San Bartolomé",
-"Las Palmas",
-18989
-],
-"19285": [
-"Torrubia",
-"Guadalajara",
-23
-],
-"50108": [
-"Fombuena",
-"Zaragoza",
-59
-],
-"05266": [
-"Zapardiel de la Cañada",
-"Ávila",
-88
-],
-"08137": [
-"Montseny",
-"Barcelona",
-370
-],
-"37252": [
-"Pinedas",
-"Salamanca",
-104
-],
-"40097": [
-"Grajera",
-"Segovia",
-250
-],
-"09104": [
-"Cilleruelo de Arriba",
-"Burgos",
-43
-],
-"42008": [
-"Alcubilla de las Peñas",
-"Soria",
-54
-],
-"40208": [
-"Turégano",
-"Segovia",
-978
-],
-"09335": [
-"San Adrián de Juarros",
-"Burgos",
-95
-],
-"09361": [
-"Sargentes de la Lora",
-"Burgos",
-119
-],
-"40016": [
-"Aldeonte",
-"Segovia",
-55
-],
-"34039": [
-"Bustillo del Páramo de Carrión",
-"Palencia",
-53
-],
-"09255": [
-"Partido de la Sierra en Tobalina",
-"Burgos",
-81
-],
-"37074": [
-"Campillo de Azaba",
-"Salamanca",
-146
-],
-"26181": [
-"Zarzosa",
-"La Rioja",
-12
-],
-"37071": [
-"La Calzada de Béjar",
-"Salamanca",
-87
-],
-"31121": [
-"Guirguillano",
-"Navarra",
-70
-],
-"09219": [
-"Miranda de Ebro",
-"Burgos",
-35239
-],
-"19186": [
-"Mirabueno",
-"Guadalajara",
-83
-],
-"15005": [
-"Arteixo",
-"A Coruña",
-33076
-],
-"15030": [
-"A Coruña",
-"A Coruña",
-244700
-],
-"21012": [
-"Berrocal",
-"Huelva",
-302
-],
-"50220": [
-"Puendeluna",
-"Zaragoza",
-48
-],
-"26067": [
-"Gallinero de Cameros",
-"La Rioja",
-17
-],
-"22233": [
-"Torre la Ribera",
-"Huesca",
-101
-],
-"37377": [
-"Yecla de Yeltes",
-"Salamanca",
-224
-],
-"22218": [
-"Senés de Alcubierre",
-"Huesca",
-46
-],
-"45113": [
-"Los Navalucillos",
-"Toledo",
-1987
-],
-"13041": [
-"Fontanarejo",
-"Ciudad Real",
-246
-],
-"49085": [
-"Galende",
-"Zamora",
-973
-],
-"37262": [
-"Puertas",
-"Salamanca",
-68
-],
-"09055": [
-"Brazacorta",
-"Burgos",
-48
-],
-"08184": [
-"Rubí",
-"Barcelona",
-79007
-],
-"09095": [
-"Celada del Camino",
-"Burgos",
-96
-],
-"49183": [
-"Salce",
-"Zamora",
-89
-],
-"31170": [
-"Mirafuentes",
-"Navarra",
-59
-],
-"42201": [
-"Velilla de la Sierra",
-"Soria",
-28
-],
-"19172": [
-"Masegoso de Tajuña",
-"Guadalajara",
-57
-],
-"37050": [
-"Berrocal de Huebra",
-"Salamanca",
-77
-],
-"09440": [
-"Villalbilla de Gumiel",
-"Burgos",
-86
-],
-"13034": [
-"Ciudad Real",
-"Ciudad Real",
-74850
-],
-"24190": [
-"Valverde-Enrique",
-"León",
-152
-],
-"45176": [
-"Ugena",
-"Toledo",
-5615
-],
-"12102": [
-"Santa Magdalena de Pulpis",
-"Castellón/Castelló",
-776
-],
-"10159": [
-"Robledollano",
-"Cáceres",
-282
-],
-"50087": [
-"Contamina",
-"Zaragoza",
-31
-],
-"50096": [
-"Embid de Ariza",
-"Zaragoza",
-31
-],
-"16199": [
-"Solera de Gabaldón",
-"Cuenca",
-36
-],
-"50092": [
-"Chiprana",
-"Zaragoza",
-515
-],
-"19033": [
-"Anquela del Ducado",
-"Guadalajara",
-54
-],
-"05198": [
-"Salvadiós",
-"Ávila",
-74
-],
-"19199": [
-"Ocentejo",
-"Guadalajara",
-16
-],
-"41034": [
-"Coria del Río",
-"Sevilla",
-30714
-],
-"31033": [
-"Aria",
-"Navarra",
-48
-],
-"44165": [
-"Nogueruelas",
-"Teruel",
-205
-],
-"12118": [
-"Torrechiva",
-"Castellón/Castelló",
-89
-],
-"29057": [
-"Genalguacil",
-"Málaga",
-393
-],
-"16193": [
-"San Pedro Palmiches",
-"Cuenca",
-49
-],
-"40221": [
-"Valleruela de Sepúlveda",
-"Segovia",
-53
-],
-"39089": [
-"Tudanca",
-"Cantabria",
-150
-],
-"49165": [
-"Prado",
-"Zamora",
-47
-],
-"37009": [
-"Alba de Yeltes",
-"Salamanca",
-211
-],
-"03038": [
-"Benimarfull",
-"Alicante",
-410
-],
-"25079": [
-"Cubells",
-"Lleida",
-356
-],
-"24089": [
-"León",
-"León",
-120951
-],
-"37106": [
-"Cipérez",
-"Salamanca",
-247
-],
-"19197": [
-"Las Navas de Jadraque",
-"Guadalajara",
-33
-],
-"34189": [
-"Valdeolmillos",
-"Palencia",
-55
-],
-"15058": [
-"Oleiros",
-"A Coruña",
-37271
-],
-"36060": [
-"Vilagarcía de Arousa",
-"Pontevedra",
-37677
-],
-"47142": [
-"San Cebrián de Mazote",
-"Valladolid",
-114
-],
-"50069": [
-"Calcena",
-"Zaragoza",
-74
-],
-"04902": [
-"El Ejido",
-"Almería",
-87500
-],
-"42073": [
-"Cueva de Ágreda",
-"Soria",
-72
-],
-"50260": [
-"Torrelapaja",
-"Zaragoza",
-35
-],
-"44218": [
-"Tormón",
-"Teruel",
-26
-],
-"46069": [
-"Benissuera",
-"Valencia/València",
-188
-],
-"09467": [
-"Villaverde-Mogina",
-"Burgos",
-74
-],
-"19177": [
-"Medranda",
-"Guadalajara",
-68
-],
-"18087": [
-"Granada",
-"Granada",
-228682
-],
-"40202": [
-"Torreadrada",
-"Segovia",
-52
-],
-"05083": [
-"Gemuño",
-"Ávila",
-154
-],
-"34127": [
-"Perales",
-"Palencia",
-103
-],
-"26040": [
-"Cañas",
-"La Rioja",
-89
-],
-"49249": [
-"Villalonso",
-"Zamora",
-70
-],
-"37157": [
-"Herguijuela de Ciudad Rodrigo",
-"Salamanca",
-69
-],
-"50297": [
-"Zaragoza",
-"Zaragoza",
-673010
-],
-"44063": [
-"Cañizar del Olivar",
-"Teruel",
-103
-],
-"04017": [
-"Arboleas",
-"Almería",
-4532
-],
-"16008": [
-"Alcalá de la Vega",
-"Cuenca",
-79
-],
-"19269": [
-"La Toba",
-"Guadalajara",
-76
-],
-"37044": [
-"Barruecopardo",
-"Salamanca",
-422
-],
-"26104": [
-"Navajún",
-"La Rioja",
-9
-],
-"26062": [
-"Foncea",
-"La Rioja",
-93
-],
-"09380": [
-"Terradillos de Esgueva",
-"Burgos",
-69
-],
-"10209": [
-"Villamesías",
-"Cáceres",
-256
-],
-"50021": [
-"Almochuel",
-"Zaragoza",
-22
-],
-"47185": [
-"Valverde de Campos",
-"Valladolid",
-81
-],
-"46133": [
-"Gestalgar",
-"Valencia/València",
-547
-],
-"18907": [
-"Valle del Zalabí",
-"Granada",
-2087
-],
-"10156": [
-"Robledillo de Gata",
-"Cáceres",
-86
-],
-"26161": [
-"Valdemadera",
-"La Rioja",
-13
-],
-"42013": [
-"Aldehuela de Periáñez",
-"Soria",
-35
-],
-"09078": [
-"Cascajares de la Sierra",
-"Burgos",
-31
-],
-"09390": [
-"Torresandino",
-"Burgos",
-583
-],
-"50093": [
-"Chodes",
-"Zaragoza",
-96
-],
-"37366": [
-"Villarmuerto",
-"Salamanca",
-39
-],
-"28174": [
-"Villamanta",
-"Madrid",
-2714
-],
-"40161": [
-"Carabias",
-"Segovia",
-44
-],
-"49057": [
-"Cubo de Benavente",
-"Zamora",
-121
-],
-"07048": [
-"Sant Josep de sa Talaia",
-"Illes Balears",
-28813
-],
-"40210": [
-"Urueñas",
-"Segovia",
-104
-],
-"14070": [
-"Villanueva del Duque",
-"Córdoba",
-1431
-],
-"37006": [
-"La Alamedilla",
-"Salamanca",
-117
-],
-"37244": [
-"Peñacaballera",
-"Salamanca",
-142
-],
-"42183": [
-"Tejado",
-"Soria",
-91
-],
-"44150": [
-"Miravete de la Sierra",
-"Teruel",
-27
-],
-"45142": [
-"Quintanar de la Orden",
-"Toledo",
-11069
-],
-"09281": [
-"Quintana del Pidio",
-"Burgos",
-150
-],
-"42141": [
-"La Póveda de Soria",
-"Soria",
-114
-],
-"15073": [
-"Ribeira",
-"A Coruña",
-26897
-],
-"42168": [
-"Santa María de las Hoyas",
-"Soria",
-96
-],
-"08090": [
-"Gaià",
-"Barcelona",
-179
-],
-"16034": [
-"Belmontejo",
-"Cuenca",
-141
-],
-"16249": [
-"Villamayor de Santiago",
-"Cuenca",
-2433
-],
-"16213": [
-"Torrubia del Castillo",
-"Cuenca",
-41
-],
-"24031": [
-"Calzada del Coto",
-"León",
-224
-],
-"16143": [
-"Olmedilla de Eliz",
-"Cuenca",
-17
-],
-"09075": [
-"Cardeñuela Riopico",
-"Burgos",
-107
-],
-"34046": [
-"Cardeñosa de Volpejera",
-"Palencia",
-54
-],
-"25060": [
-"Cabanabona",
-"Lleida",
-62
-],
-"19108": [
-"Durón",
-"Guadalajara",
-109
-],
-"17095": [
-"Lloret de Mar",
-"Girona",
-38941
-],
-"47215": [
-"Villamuriel de Campos",
-"Valladolid",
-47
-],
-"15042": [
-"Lousame",
-"A Coruña",
-3210
-],
-"10052": [
-"Casas de Don Antonio",
-"Cáceres",
-184
-],
-"16264": [
-"Villarejo de Fuentes",
-"Cuenca",
-392
-],
-"24094": [
-"Mansilla de las Mulas",
-"León",
-1679
-],
-"46235": [
-"Sueca",
-"Valencia/València",
-27738
-],
-"44176": [
-"Palomar de Arroyos",
-"Teruel",
-172
-],
-"34031": [
-"Belmonte de Campos",
-"Palencia",
-32
-],
-"01056": [
-"Harana/Valle de Arana",
-"Araba/Álava",
-226
-],
-"26175": [
-"Villavelayo",
-"La Rioja",
-40
-],
-"11007": [
-"Barbate",
-"Cádiz",
-22872
-],
-"05188": [
-"Poveda",
-"Ávila",
-43
-],
-"34109": [
-"Moratinos",
-"Palencia",
 63
-],
-"37147": [
-"Garcibuey",
-"Salamanca",
-193
-],
-"17125": [
-"Pardines",
-"Girona",
-165
-],
-"05264": [
-"Viñegra de Moraña",
-"Ávila",
-46
-],
-"48027": [
-"Durango",
-"Bizkaia",
-29609
-],
-"19017": [
-"Algora",
-"Guadalajara",
-80
-],
-"04072": [
-"Partaloa",
-"Almería",
-1003
-],
-"19282": [
-"Torremocha del Campo",
-"Guadalajara",
-183
-],
-"42089": [
-"Fuentelsaz de Soria",
-"Soria",
-63
-],
-"41009": [
-"Almadén de la Plata",
-"Sevilla",
-1326
-],
-"09133": [
-"Fresno de Rodilla",
-"Burgos",
-47
-],
-"03062": [
-"Daya Vieja",
-"Alicante",
-683
-],
-"44183": [
-"Pitarque",
-"Teruel",
-69
-],
-"09090": [
-"Castrillo Mota de Judíos",
-"Burgos",
-48
-],
-"34231": [
-"Villarrabé",
-"Palencia",
-186
-],
-"44157": [
-"Monterde de Albarracín",
-"Teruel",
-55
-],
-"44224": [
-"Torre de las Arcas",
-"Teruel",
-24
-],
-"10105": [
-"Jarandilla de la Vera",
-"Cáceres",
-2860
-],
-"44066": [
-"Castel de Cabra",
-"Teruel",
-95
-],
-"05901": [
-"San Juan de Gredos",
-"Ávila",
-251
-],
-"09445": [
-"Villambistia",
-"Burgos",
-45
-],
-"19109": [
-"Embid",
-"Guadalajara",
-28
-],
-"08279": [
-"Terrassa",
-"Barcelona",
-224114
-],
-"19317": [
-"Villanueva de Alcorón",
-"Guadalajara",
-135
-],
-"09155": [
-"Haza",
-"Burgos",
-29
-],
-"16254": [
-"Villar de Domingo García",
-"Cuenca",
-222
-],
-"05048": [
-"Cantiveros",
-"Ávila",
-97
-],
-"37231": [
-"Parada de Rubiales",
-"Salamanca",
-258
-],
-"44148": [
-"Mezquita de Jarque",
-"Teruel",
-84
-],
-"24009": [
-"Balboa",
-"León",
-271
-],
-"37380": [
-"Zarapicos",
-"Salamanca",
-60
-],
-"05045": [
-"Cabizuela",
-"Ávila",
-85
-],
-"19266": [
-"Tendilla",
-"Guadalajara",
-315
-],
-"42086": [
-"Fuentecambrón",
-"Soria",
-33
-],
-"37293": [
-"Santa María de Sando",
-"Salamanca",
-99
-],
-"37100": [
-"Cerezal de Peñahorcada",
-"Salamanca",
-71
-],
-"37133": [
-"Fresnedoso",
-"Salamanca",
-99
-],
-"48908": [
-"Murueta",
-"Bizkaia",
-327
-],
-"49055": [
-"Cotanes del Monte",
-"Zamora",
-97
-],
-"19145": [
-"Hortezuela de Océn",
-"Guadalajara",
-38
-],
-"18154": [
-"La Peza",
-"Granada",
-1149
-],
-"47079": [
-"Llano de Olmedo",
-"Valladolid",
-52
-],
-"23063": [
-"Navas de San Juan",
-"Jaén",
-4465
-],
-"50295": [
-"Vistabella",
-"Zaragoza",
-52
-],
-"50082": [
-"Cimballa",
-"Zaragoza",
-86
-],
-"18017": [
-"Almuñécar",
-"Granada",
-26748
-],
-"50079": [
-"Cervera de la Cañada",
-"Zaragoza",
-264
-],
-"44021": [
-"Allepuz",
-"Teruel",
-124
-],
-"19187": [
-"Miralrío",
-"Guadalajara",
-64
-],
-"50011": [
-"Albeta",
-"Zaragoza",
-144
-],
-"28020": [
-"Berzosa del Lozoya",
-"Madrid",
-227
-],
-"26093": [
-"Mansilla de la Sierra",
-"La Rioja",
-52
-],
-"19133": [
-"Heras de Ayuso",
-"Guadalajara",
-231
-],
-"49168": [
-"Quintanilla del Monte",
-"Zamora",
-104
-],
-"08307": [
-"Vilanova i la Geltrú",
-"Barcelona",
-68152
-],
-"16043": [
-"Campillos-Paravientos",
-"Cuenca",
-103
-],
-"37316": [
-"Tamames",
-"Salamanca",
-811
-],
-"07019": [
-"Escorca",
-"Illes Balears",
-187
-],
-"37292": [
-"San Pelayo de Guareña",
-"Salamanca",
-98
-],
-"42071": [
-"Cubo de la Solana",
-"Soria",
-166
-],
-"38038": [
-"Santa Cruz de Tenerife",
-"Santa Cruz de Tenerife",
-208688
-],
-"18178": [
-"Torre-Cardela",
-"Granada",
-709
-],
-"26172": [
-"Villarejo",
-"La Rioja",
-34
-],
-"50016": [
-"Aldehuela de Liestos",
-"Zaragoza",
-52
-],
-"38017": [
-"Granadilla de Abona",
-"Santa Cruz de Tenerife",
-52447
-],
-"49228": [
-"Valdefinjas",
-"Zamora",
-61
-],
-"09424": [
-"Viloria de Rioja",
-"Burgos",
-37
-],
-"26044": [
-"Castroviejo",
-"La Rioja",
-48
-],
-"44061": [
-"La Cañada de Verich",
-"Teruel",
-97
-],
-"44177": [
-"Pancrudo",
-"Teruel",
-123
-],
-"02003": [
-"Albacete",
-"Albacete",
-172357
-],
-"44109": [
-"Frías de Albarracín",
-"Teruel",
-105
-],
-"09391": [
-"Tórtoles de Esgueva",
-"Burgos",
-406
-],
-"45131": [
-"Pelahustán",
-"Toledo",
-342
-],
-"19279": [
-"Torre del Burgo",
-"Guadalajara",
-474
-],
-"09229": [
-"Nava de Roa",
-"Burgos",
-200
-],
-"40213": [
-"Valdevacas y Guijar",
-"Segovia",
-93
-],
-"08238": [
-"Sant Quirze del Vallès",
-"Barcelona",
-20180
-],
-"19095": [
-"Condemios de Abajo",
-"Guadalajara",
-11
-],
-"37196": [
-"Monforte de la Sierra",
-"Salamanca",
-59
-],
-"50184": [
-"Murero",
-"Zaragoza",
-104
-],
-"19178": [
-"Megina",
-"Guadalajara",
-36
-],
-"49167": [
-"Pueblica de Valverde",
-"Zamora",
-182
-],
-"09223": [
-"Monasterio de la Sierra",
-"Burgos",
-42
-],
-"43151": [
-"La Torre de Fontaubella",
-"Tarragona",
-125
-],
-"09143": [
-"Galbarros",
-"Burgos",
-29
-],
-"07005": [
-"Andratx",
-"Illes Balears",
-11735
-],
-"28016": [
-"El Atazar",
-"Madrid",
-107
-],
-"31100": [
-"Eulate",
-"Navarra",
-275
-],
-"50214": [
-"Pomer",
-"Zaragoza",
-26
-],
-"46154": [
-"Llanera de Ranes",
-"Valencia/València",
-1066
-],
-"19049": [
-"Bañuelos",
-"Guadalajara",
-14
-],
-"16218": [
-"Uclés",
-"Cuenca",
-222
-],
-"03061": [
-"Daya Nueva",
-"Alicante",
-1758
-],
-"43902": [
-"Sant Jaume d'Enveja",
-"Tarragona",
-3669
-],
-"12026": [
-"Benassal",
-"Castellón/Castelló",
-1040
-],
-"42092": [
-"Fuentes de Magaña",
-"Soria",
-54
-],
-"37002": [
-"Agallas",
-"Salamanca",
-131
-],
-"05052": [
-"Casas del Puerto",
-"Ávila",
-80
-],
-"50094": [
-"Daroca",
-"Zaragoza",
-1921
-],
-"50294": [
-"Villarroya del Campo",
-"Zaragoza",
-82
-],
-"44189": [
-"Pozondón",
-"Teruel",
-48
-],
-"21021": [
-"Cartaya",
-"Huelva",
-20717
-],
-"19125": [
-"Gajanejos",
-"Guadalajara",
-61
-],
-"44036": [
-"Bea",
-"Teruel",
-33
-],
-"19061": [
-"Campisábalos",
-"Guadalajara",
-67
-],
-"22006": [
-"Aisa",
-"Huesca",
-339
-],
-"34091": [
-"Lagartos",
-"Palencia",
-126
-],
-"50291": [
-"Villar de los Navarros",
-"Zaragoza",
-141
-],
-"05110": [
-"Lanzahíta",
-"Ávila",
-819
-],
-"50026": [
-"Alpartir",
-"Zaragoza",
-602
-],
-"19066": [
-"Cañizar",
-"Guadalajara",
-57
-],
-"19016": [
-"Algar de Mesa",
-"Guadalajara",
-48
-],
-"37368": [
-"Villasdardo",
-"Salamanca",
-23
-],
-"42090": [
-"Fuentepinilla",
-"Soria",
-81
-],
-"17178": [
-"Sant Pere Pescador",
-"Girona",
-2079
-],
-"13068": [
-"Puebla de Don Rodrigo",
-"Ciudad Real",
-1119
-],
-"41053": [
-"Lebrija",
-"Sevilla",
-27665
-],
-"16122": [
-"Mariana",
-"Cuenca",
-312
-],
-"42200": [
-"Velamazán",
-"Soria",
-66
-],
-"09265": [
-"Piérnigas",
-"Burgos",
-42
-],
-"08019": [
-"Barcelona",
-"Barcelona",
-1636193
-],
-"18181": [
-"Turón",
-"Granada",
-235
-],
-"26054": [
-"Cornago",
-"La Rioja",
-310
-],
-"45159": [
-"Sartajada",
-"Toledo",
-107
-],
-"44018": [
-"Almohaja",
-"Teruel",
-16
-],
-"34035": [
-"Boadilla de Rioseco",
-"Palencia",
-111
-],
-"22235": [
-"Torres de Alcanadre",
-"Huesca",
-85
-],
-"25215": [
-"Talarn",
-"Lleida",
-562
-],
-"45146": [
-"Retamoso de la Jara",
-"Toledo",
-97
-],
-"05142": [
-"Muñosancho",
-"Ávila",
-89
-],
-"42157": [
-"La Riba de Escalote",
-"Soria",
-9
-],
-"04904": [
-"Balanegra",
-"Almería",
-2886
-],
-"40118": [
-"Marazuela",
-"Segovia",
-53
-],
-"24141": [
-"San Adrián del Valle",
-"León",
-100
-],
-"09253": [
-"Pardilla",
-"Burgos",
-119
-],
-"46031": [
-"Alginet",
-"Valencia/València",
-14219
-],
-"19243": [
-"Rueda de la Sierra",
-"Guadalajara",
-41
-],
-"44001": [
-"Ababuj",
-"Teruel",
-72
-],
-"42121": [
-"Montenegro de Cameros",
-"Soria",
-46
-],
-"16123": [
-"Masegosa",
-"Cuenca",
-62
-],
-"09100": [
-"Cerratón de Juarros",
-"Burgos",
-55
-],
-"44102": [
-"Fonfría",
-"Teruel",
-30
-],
-"06015": [
-"Badajoz",
-"Badajoz",
-150146
-],
-"13078": [
-"Socuéllamos",
-"Ciudad Real",
-12098
-],
-"13025": [
-"Cabezarados",
-"Ciudad Real",
-300
-],
-"26065": [
-"Galbárruli",
-"La Rioja",
-75
-],
-"09398": [
-"Úrbel del Castillo",
-"Burgos",
-67
-],
-"16129": [
-"Montalbanejo",
-"Cuenca",
-93
-],
-"50273": [
-"Valdehorna",
-"Zaragoza",
-27
-],
-"29051": [
-"Estepona",
-"Málaga",
-74493
-],
-"49013": [
-"Argujillo",
-"Zamora",
-219
-],
-"34204": [
-"Villacidaler",
-"Palencia",
-46
-],
-"50286": [
-"Villalba de Perejil",
-"Zaragoza",
-100
-],
-"09034": [
-"Los Balbases",
-"Burgos",
-316
-],
-"42023": [
-"Alpanseque",
-"Soria",
-53
-],
-"50212": [
-"Pleitas",
-"Zaragoza",
-38
-],
-"09312": [
-"La Revilla y Ahedo",
-"Burgos",
-94
-],
-"19263": [
-"Taragudo",
-"Guadalajara",
-43
-],
-"14028": [
-"Fuente la Lancha",
-"Córdoba",
-329
-],
-"40229": [
-"Villaverde de Montejo",
-"Segovia",
-28
-],
-"49204": [
-"Santa María de Valverde",
-"Zamora",
-58
-],
-"34178": [
-"Tabanera de Cerrato",
-"Palencia",
-141
-],
-"44206": [
-"San Agustín",
-"Teruel",
-134
-],
-"37313": [
-"Sotoserrano",
-"Salamanca",
-543
-],
-"36002": [
-"Barro",
-"Pontevedra",
-3637
-],
-"31086": [
-"Valle de Egüés/Eguesibar",
-"Navarra",
-21795
-],
-"18103": [
-"Ítrabo",
-"Granada",
-937
-],
-"40224": [
-"Ventosilla y Tejadilla",
-"Segovia",
-18
-],
-"19129": [
-"Gascueña de Bornova",
-"Guadalajara",
-30
-],
-"44111": [
-"Fuentes Calientes",
-"Teruel",
-89
-],
-"02040": [
-"Hoya-Gonzalo",
-"Albacete",
-561
-],
-"03054": [
-"Castell de Castells",
-"Alicante",
-426
-],
-"05228": [
-"Santiago del Collado",
-"Ávila",
-171
-],
-"11009": [
-"Benaocaz",
-"Cádiz",
-695
-],
-"45058": [
-"Domingo Pérez",
-"Toledo",
-306
-],
-"40080": [
-"Fresno de la Fuente",
-"Segovia",
-73
-],
-"09214": [
-"Merindad de Montija",
-"Burgos",
-733
-],
-"19114": [
-"Esplegares",
-"Guadalajara",
-33
-],
-"19193": [
-"Montarrón",
-"Guadalajara",
-26
-],
-"49079": [
-"Fuente Encalada",
-"Zamora",
-102
-],
-"16057": [
-"Carrascosa",
-"Cuenca",
-68
-],
-"41904": [
-"El Palmar de Troya",
-"Sevilla",
-2343
-],
-"30030": [
-"Murcia",
-"Murcia",
-462979
-],
-"42048": [
-"Caltojar",
-"Soria",
-53
-],
-"43146": [
-"Senan",
-"Tarragona",
-44
-],
-"09464": [
-"Villatuelda",
-"Burgos",
-46
-],
-"44093": [
-"Cuevas de Almudén",
-"Teruel",
-126
-],
-"22905": [
-"Lupiñén-Ortilla",
-"Huesca",
-354
-],
-"39003": [
-"Anievas",
-"Cantabria",
-267
-],
-"42120": [
-"Montejo de Tiermes",
-"Soria",
-141
-],
-"40172": [
-"Riofrío de Riaza",
-"Segovia",
-37
-],
-"42041": [
-"Buberos",
-"Soria",
-29
-],
-"37320": [
-"Tejeda y Segoyuela",
-"Salamanca",
-92
-],
-"50142": [
-"Lobera de Onsella",
-"Zaragoza",
-26
-],
-"32004": [
-"Avión",
-"Ourense",
-1770
-],
-"26020": [
-"Ausejo",
-"La Rioja",
-786
-],
-"35002": [
-"Agüimes",
-"Las Palmas",
-32067
-],
-"19260": [
-"El Sotillo",
-"Guadalajara",
-35
-],
-"44136": [
-"Lidón",
-"Teruel",
-53
-],
-"34901": [
-"Osorno la Mayor",
-"Palencia",
-1159
-],
-"16219": [
-"Uña",
-"Cuenca",
-84
-],
-"04079": [
-"Roquetas de Mar",
-"Almería",
-102881
-],
-"50144": [
-"Longás",
-"Zaragoza",
-42
-],
-"05079": [
-"Gallegos de Altamiros",
-"Ávila",
-58
-],
-"32066": [
-"Quintela de Leirado",
-"Ourense",
-626
-],
-"09144": [
-"La Gallega",
-"Burgos",
-44
-],
-"08267": [
-"Sentmenat",
-"Barcelona",
-9417
-],
-"42173": [
-"Soria",
-"Soria",
-39450
-],
-"03039": [
-"Benimassot",
-"Alicante",
-93
-],
-"44110": [
-"Fuenferrada",
-"Teruel",
-35
-],
-"31083": [
-"Echarri/Etxarri",
-"Navarra",
-71
-],
-"26160": [
-"Uruñuela",
-"La Rioja",
-984
-],
-"50253": [
-"Terrer",
-"Zaragoza",
-565
-],
-"08002": [
-"Aguilar de Segarra",
-"Barcelona",
-287
-],
-"42194": [
-"Valdemaluque",
-"Soria",
-148
-],
-"26167": [
-"Villalobar de Rioja",
-"La Rioja",
-67
-],
-"16115": [
-"Laguna del Marquesado",
-"Cuenca",
-56
-],
-"19118": [
-"Fuembellida",
-"Guadalajara",
-12
-],
-"09103": [
-"Cilleruelo de Abajo",
-"Burgos",
-208
-],
-"38019": [
-"Guía de Isora",
-"Santa Cruz de Tenerife",
-21711
-],
-"50168": [
-"Mianos",
-"Zaragoza",
-28
-],
-"49118": [
-"Milles de la Polvorosa",
-"Zamora",
-204
-],
-"43069": [
-"Gratallops",
-"Tarragona",
-236
-],
-"29094": [
-"Vélez-Málaga",
-"Málaga",
-83899
-],
-"31184": [
-"Oco",
-"Navarra",
-73
-],
-"09139": [
-"Fuentemolinos",
-"Burgos",
-94
-],
-"37233": [
-"Pastores",
-"Salamanca",
-52
-],
-"50005": [
-"Aguilón",
-"Zaragoza",
-244
-],
-"19073": [
-"Casas de San Galindo",
-"Guadalajara",
-21
-],
-"40165": [
-"Rebollo",
-"Segovia",
-75
-],
-"42027": [
-"Arévalo de la Sierra",
-"Soria",
-72
-],
-"09429": [
-"Villaescusa la Sombría",
-"Burgos",
-57
-],
-"49114": [
-"Matilla la Seca",
-"Zamora",
-36
-],
-"24159": [
-"Santa Marina del Rey",
-"León",
-1801
-],
-"18102": [
-"Íllora",
-"Granada",
-10020
-],
-"03031": [
-"Benidorm",
-"Alicante",
-69738
-],
-"50205": [
-"Las Pedrosas",
-"Zaragoza",
-97
-],
-"44184": [
-"Plou",
-"Teruel",
-47
-],
-"03007": [
-"Alcocer de Planes",
-"Alicante",
-254
-],
-"09226": [
-"Monterrubio de la Demanda",
-"Burgos",
-56
-],
-"25201": [
-"Sarroca de Bellera",
-"Lleida",
-113
-],
-"34009": [
-"Amayuelas de Arriba",
-"Palencia",
-40
-],
-"16159": [
-"Pinarejo",
-"Cuenca",
-189
-],
-"26135": [
-"Santa Engracia del Jubera",
-"La Rioja",
-181
-],
-"16162": [
-"Portalrubio de Guadamejud",
-"Cuenca",
-31
-],
-"19067": [
-"El Cardoso de la Sierra",
-"Guadalajara",
-49
-],
-"21005": [
-"Almonte",
-"Huelva",
-25448
-],
-"48033": [
-"Ereño",
-"Bizkaia",
-267
-],
-"45165": [
-"Talavera de la Reina",
-"Toledo",
-83247
-],
-"16024": [
-"Arguisuelas",
-"Cuenca",
-133
-],
-"09101": [
-"Ciadoncha",
-"Burgos",
-78
-],
-"40051": [
-"Castroserracín",
-"Segovia",
-39
-],
-"28118": [
-"Puebla de la Sierra",
-"Madrid",
-84
-],
-"48075": [
-"Orozko",
-"Bizkaia",
-2664
-],
-"34061": [
-"Collazos de Boedo",
-"Palencia",
-97
-],
-"09044": [
-"Barrios de Colina",
-"Burgos",
-56
-],
-"09303": [
-"Rábanos",
-"Burgos",
-80
-],
-"05060": [
-"Cisla",
-"Ávila",
-102
-],
-"12010": [
-"Almedíjar",
-"Castellón/Castelló",
-269
-],
-"49229": [
-"Valdescorriel",
-"Zamora",
-130
-],
-"24018": [
-"Bercianos del Real Camino",
-"León",
-187
-],
-"28155": [
-"Valdaracete",
-"Madrid",
-627
-],
-"49224": [
-"Trefacio",
-"Zamora",
-185
-],
-"10106": [
-"Jarilla",
-"Cáceres",
-137
-],
-"19254": [
-"Selas",
-"Guadalajara",
-40
-],
-"24046": [
-"Castrocalbón",
-"León",
-931
-],
-"19318": [
-"Villanueva de Argecilla",
-"Guadalajara",
-39
-],
-"19210": [
-"Paredes de Sigüenza",
-"Guadalajara",
-23
-],
-"19148": [
-"Huertahernando",
-"Guadalajara",
-57
-],
-"37127": [
-"Espeja",
-"Salamanca",
-219
-],
-"31225": [
-"Sorlada",
-"Navarra",
-45
-],
-"37114": [
-"Chagarcía Medianero",
-"Salamanca",
-62
-],
-"41017": [
-"Bormujos",
-"Sevilla",
-22536
-],
-"05267": [
-"Zapardiel de la Ribera",
-"Ávila",
-92
-],
-"50192": [
-"Nuévalos",
-"Zaragoza",
-279
-],
-"28018": [
-"Becerril de la Sierra",
-"Madrid",
-6197
-],
-"47125": [
-"Pozuelo de la Orden",
-"Valladolid",
-49
-],
-"22067": [
-"Bonansa",
-"Huesca",
-91
-],
-"34159": [
-"San Cebrián de Campos",
-"Palencia",
-424
-],
-"25045": [
-"Bausen",
-"Lleida",
-66
-],
-"46178": [
-"Náquera",
-"Valencia/València",
-7728
-],
-"16266": [
-"Villarejo-Periesteban",
-"Cuenca",
-383
-],
-"19250": [
-"Santiuste",
-"Guadalajara",
-14
-],
-"03009": [
-"Alcoy/Alcoi",
-"Alicante",
-58960
-],
-"24158": [
-"Santa María de Ordás",
-"León",
-333
-],
-"03082": [
-"Jávea/Xàbia",
-"Alicante",
-28731
-],
-"09476": [
-"Villoruebo",
-"Burgos",
-69
-],
-"06058": [
-"La Garrovilla",
-"Badajoz",
-2317
-],
-"39052": [
-"Piélagos",
-"Cantabria",
-26279
-],
-"09485": [
-"Zuñeda",
-"Burgos",
-57
-],
-"26082": [
-"Laguna de Cameros",
-"La Rioja",
-109
-],
-"09381": [
-"Tinieblas de la Sierra",
-"Burgos",
-27
-],
-"28156": [
-"Valdeavero",
-"Madrid",
-1701
-],
-"22168": [
-"Palo",
-"Huesca",
-30
-],
-"42134": [
-"Ólvega",
-"Soria",
-3673
-],
-"42100": [
-"Hinojosa del Campo",
-"Soria",
-26
-],
-"05064": [
-"Constanzana",
-"Ávila",
-101
-],
-"42182": [
-"Taroda",
-"Soria",
-46
-],
-"16109": [
-"Huérguina",
-"Cuenca",
-50
-],
-"12018": [
-"Azuébar",
-"Castellón/Castelló",
-318
-],
-"46111": [
-"Chiva",
-"Valencia/València",
-16285
-],
-"12092": [
-"Puebla de Arenoso",
-"Castellón/Castelló",
-162
-],
-"03045": [
-"Bolulla",
-"Alicante",
-413
-],
-"41095": [
-"Utrera",
-"Sevilla",
-51402
-],
-"37004": [
-"Ahigal de Villarino",
-"Salamanca",
-27
-],
-"50239": [
-"Santed",
-"Zaragoza",
-66
-],
-"25166": [
-"Pinell de Solsonès",
-"Lleida",
-190
-],
-"47003": [
-"Aguilar de Campos",
-"Valladolid",
-276
-],
-"08057": [
-"Castell de l'Areny",
-"Barcelona",
-69
-],
-"02083": [
-"Villavaliente",
-"Albacete",
-202
-],
-"22029": [
-"Antillón",
-"Huesca",
-136
-],
-"37145": [
-"Gallegos de Argañán",
-"Salamanca",
-257
-],
-"44133": [
-"Lanzuela",
-"Teruel",
-25
-],
-"05067": [
-"Chamartín",
-"Ávila",
-63
-],
-"10161": [
-"Ruanes",
-"Cáceres",
-80
-],
-"49025": [
-"Bretó",
-"Zamora",
-156
-],
-"31241": [
-"Urraul Alto",
-"Navarra",
-138
-],
-"05173": [
-"Ojos-Albos",
-"Ávila",
-83
-],
-"09382": [
-"Tobar",
-"Burgos",
-26
-],
-"12137": [
-"Villores",
-"Castellón/Castelló",
-53
-],
-"05024": [
-"Becedas",
-"Ávila",
-172
-],
-"18140": [
-"Motril",
-"Granada",
-58798
-],
-"08245": [
-"Santa Coloma de Gramenet",
-"Barcelona",
-117981
-],
-"42166": [
-"Santa Cruz de Yanguas",
-"Soria",
-57
-],
-"40214": [
-"Valseca",
-"Segovia",
-223
-],
-"19223": [
-"Poveda de la Sierra",
-"Guadalajara",
-116
-],
-"10077": [
-"Garciaz",
-"Cáceres",
-696
-],
-"25221": [
-"Tírvia",
-"Lleida",
-132
-],
-"28050": [
-"Cubas de la Sagra",
-"Madrid",
-6698
-],
-"05239": [
-"Sotalbo",
-"Ávila",
-239
-],
-"44203": [
-"Salcedillo",
-"Teruel",
-11
-],
-"49086": [
-"Gallegos del Pan",
-"Zamora",
-111
-],
-"37307": [
-"Serradilla del Llano",
-"Salamanca",
-144
-],
-"19310": [
-"Valtablado del Río",
-"Guadalajara",
-8
-],
-"40019": [
-"Arahuetes",
-"Segovia",
-26
-],
-"49077": [
-"Fresno de Sayago",
-"Zamora",
-156
-],
-"11033": [
-"San Roque",
-"Cádiz",
-33018
-],
-"09243": [
-"Padilla de Arriba",
-"Burgos",
-84
-],
-"16012": [
-"Alconchel de la Estrella",
-"Cuenca",
-77
-],
-"37269": [
-"Robleda",
-"Salamanca",
-458
-],
-"09225": [
-"Moncalvillo",
-"Burgos",
-81
-],
-"25032": [
-"Arsèguel",
-"Lleida",
-80
-],
-"45105": [
-"Montesclaros",
-"Toledo",
-384
-],
-"40059": [
-"Collado Hermoso",
-"Segovia",
-130
-],
-"03006": [
-"Alcalalí",
-"Alicante",
-1349
-],
-"30016": [
-"Cartagena",
-"Murcia",
-216961
-],
-"42057": [
-"Castilruiz",
-"Soria",
-150
-],
-"37154": [
-"Guadramiro",
-"Salamanca",
-134
-],
-"41038": [
-"Dos Hermanas",
-"Sevilla",
-137561
-],
-"22125": [
-"Huesca",
-"Huesca",
-53305
-],
-"23071": [
-"Puente de Génave",
-"Jaén",
-2175
-],
-"34094": [
-"Ledigos",
-"Palencia",
-64
-],
-"28080": [
-"Majadahonda",
-"Madrid",
-72179
-],
-"42125": [
-"Muriel Viejo",
-"Soria",
-78
-],
-"05066": [
-"Cuevas del Valle",
-"Ávila",
-523
-],
-"03105": [
-"El Pinós /Pinoso",
-"Alicante",
-8084
-],
-"26100": [
-"Muro de Aguas",
-"La Rioja",
-63
-],
-"03118": [
-"San Fulgencio",
-"Alicante",
-9091
-],
-"46226": [
-"Sempere",
-"Valencia/València",
-26
-],
-"10040": [
-"Calzadilla",
-"Cáceres",
-473
-],
-"23042": [
-"Hinojares",
-"Jaén",
-335
-],
-"37336": [
-"Valdemierque",
-"Salamanca",
-60
-],
-"49169": [
-"Quintanilla del Olmo",
-"Zamora",
-44
-],
-"50120": [
-"Godojos",
-"Zaragoza",
-49
-],
-"49202": [
-"Santa Eufemia del Barco",
-"Zamora",
-174
-],
-"42197": [
-"Valderrodilla",
-"Soria",
-65
-],
-"15017": [
-"Cambre",
-"A Coruña",
-24505
-],
-"44244": [
-"Valdelinares",
-"Teruel",
-78
-],
-"09478": [
-"Vizcaínos",
-"Burgos",
-47
-],
-"45062": [
-"Escalonilla",
-"Toledo",
-1440
-],
-"47016": [
-"Benafarces",
-"Valladolid",
-68
-],
-"19089": [
-"Ciruelos del Pinar",
-"Guadalajara",
-24
-],
-"09444": [
-"Villamayor de Treviño",
-"Burgos",
-61
-],
-"50048": [
-"Berrueco",
-"Zaragoza",
-32
-],
-"16017": [
-"Almodóvar del Pinar",
-"Cuenca",
-386
-],
-"50148": [
-"Luesia",
-"Zaragoza",
-333
-],
-"09411": [
-"Valle de Oca",
-"Burgos",
-165
-],
-"19070": [
-"Casa de Uceda",
-"Guadalajara",
-92
-],
-"50215": [
-"Pozuel de Ariza",
-"Zaragoza",
-24
-],
-"37117": [
-"Doñinos de Salamanca",
-"Salamanca",
-2251
-],
-"19080": [
-"Cendejas de Enmedio",
-"Guadalajara",
-67
-],
-"28160": [
-"Valdemorillo",
-"Madrid",
-13453
-],
-"09419": [
-"Valluércanes",
-"Burgos",
-67
-],
-"49223": [
-"Trabazos",
-"Zamora",
-855
-],
-"50151": [
-"Luna",
-"Zaragoza",
-694
-],
-"09340": [
-"San Millán de Lara",
-"Burgos",
-65
-],
-"13095": [
-"Villar del Pozo",
-"Ciudad Real",
-54
-],
-"44217": [
-"Toril y Masegoso",
-"Teruel",
-37
-],
-"05058": [
-"Cepeda la Mora",
-"Ávila",
-74
-],
-"44268": [
-"La Zoma",
-"Teruel",
-30
-],
-"47145": [
-"San Miguel del Arroyo",
-"Valladolid",
-646
-],
-"10903": [
-"Alagón del Río",
-"Cáceres",
-924
-],
-"49243": [
-"Villaferrueña",
-"Zamora",
-107
-],
-"50067": [
-"Calatayud",
-"Zaragoza",
-19776
-],
-"19244": [
-"Sacecorbo",
-"Guadalajara",
-99
-],
-"19075": [
-"Castejón de Henares",
-"Guadalajara",
-61
-],
-"28006": [
-"Alcobendas",
-"Madrid",
-117041
-],
-"42015": [
-"Alentisque",
-"Soria",
-26
-],
-"08051": [
-"Castellar del Vallès",
-"Barcelona",
-24933
-],
-"34154": [
-"Revilla de Collazos",
-"Palencia",
-80
-],
-"34184": [
-"Torremormojón",
-"Palencia",
-44
-],
-"09259": [
-"Pedrosa de Río Úrbel",
-"Burgos",
-258
-],
-"08176": [
-"Pujalt",
-"Barcelona",
-204
-],
-"26164": [
-"Ventrosa",
-"La Rioja",
-53
-],
-"42037": [
-"Bliecos",
-"Soria",
-27
-],
-"42004": [
-"Ágreda",
-"Soria",
-2983
-],
-"19306": [
-"Valderrebollo",
-"Guadalajara",
-23
-],
-"50075": [
-"Castejón de Alarba",
-"Zaragoza",
-73
-],
-"50133": [
-"Lagata",
-"Zaragoza",
-109
-],
-"34220": [
-"Villamartín de Campos",
-"Palencia",
-181
-],
-"18020": [
-"Arenas del Rey",
-"Granada",
-623
-],
-"19060": [
-"Campillo de Ranas",
-"Guadalajara",
-109
-],
-"05176": [
-"Padiernos",
-"Ávila",
-287
-],
-"16165": [
-"Poyatos",
-"Cuenca",
-58
-],
-"10201": [
-"Valdemorales",
-"Cáceres",
-210
-],
-"24006": [
-"Ardón",
-"León",
-569
-],
-"44178": [
-"Las Parras de Castellote",
-"Teruel",
-60
-],
-"49178": [
-"Roales",
-"Zamora",
-1001
-],
-"33003": [
-"Amieva",
-"Asturias",
-603
-],
-"09417": [
-"Vallejera",
-"Burgos",
-39
-],
-"09321": [
-"Roa",
-"Burgos",
-2201
-],
-"34088": [
-"Husillos",
-"Palencia",
-371
-],
-"12138": [
-"Vinaròs",
-"Castellón/Castelló",
-29120
-],
-"04090": [
-"Tahal",
-"Almería",
-346
-],
-"34130": [
-"Piña de Campos",
-"Palencia",
-199
-],
-"22243": [
-"Valle de Bardají",
-"Huesca",
-58
-],
-"05040": [
-"Bularros",
-"Ávila",
-59
-],
-"12116": [
-"Torralba del Pinar",
-"Castellón/Castelló",
-60
-],
-"25154": [
-"Els Omells de na Gaia",
-"Lleida",
-127
-],
-"37278": [
-"San Cristóbal de la Cuesta",
-"Salamanca",
-1069
-],
-"09482": [
-"Zarzosa de Río Pisuerga",
-"Burgos",
-32
-],
-"09306": [
-"Rebolledo de la Torre",
-"Burgos",
-94
-],
-"49038": [
-"Casaseca de Campeán",
-"Zamora",
-96
-],
-"49087": [
-"Gallegos del Río",
-"Zamora",
-478
-],
-"31095": [
-"Esparza de Salazar/Espartza Zaraitzu",
-"Navarra",
-74
-],
-"37223": [
-"Olmedo de Camaces",
-"Salamanca",
-100
-],
-"24023": [
-"Brazuelo",
-"León",
-340
-],
-"16163": [
-"Portilla",
-"Cuenca",
-58
-],
-"24029": [
-"Cabrillanes",
-"León",
-713
-],
-"05113": [
-"Los Llanos de Tormes",
-"Ávila",
-62
-],
-"50198": [
-"Oseja",
-"Zaragoza",
-52
-],
-"42208": [
-"Villar del Campo",
-"Soria",
-26
-],
-"13005": [
-"Alcázar de San Juan",
-"Ciudad Real",
-30516
-],
-"28116": [
-"Pozuelo del Rey",
-"Madrid",
-1178
-],
-"40166": [
-"Remondo",
-"Segovia",
-298
-],
-"15065": [
-"Padrón",
-"A Coruña",
-8349
-],
-"09273": [
-"Prádanos de Bureba",
-"Burgos",
-55
-],
-"40055": [
-"Cilleruelo de San Mamés",
-"Segovia",
-36
-],
-"10170": [
-"Santiago del Campo",
-"Cáceres",
-239
-],
-"40198": [
-"Sotillo",
-"Segovia",
-29
-],
-"41065": [
-"Morón de la Frontera",
-"Sevilla",
-27357
-],
-"49262": [
-"Villardeciervos",
-"Zamora",
-400
-],
-"05043": [
-"Cabezas del Pozo",
-"Ávila",
-79
-],
-"37317": [
-"Tarazona de Guareña",
-"Salamanca",
-275
-],
-"12127": [
-"Vallibona",
-"Castellón/Castelló",
-61
-],
-"37142": [
-"Galindo y Perahuy",
-"Salamanca",
-659
-],
-"37363": [
-"Villares de Yeltes",
-"Salamanca",
-104
-],
-"08015": [
-"Badalona",
-"Barcelona",
-223506
-],
-"09167": [
-"Hornillos del Camino",
-"Burgos",
-54
-],
-"19204": [
-"Orea",
-"Guadalajara",
-189
-],
-"33060": [
-"San Martín del Rey Aurelio",
-"Asturias",
-15505
-],
-"05170": [
-"Navatejares",
-"Ávila",
-58
-],
-"49097": [
-"Justel",
-"Zamora",
-69
-],
-"28112": [
-"Pinilla del Valle",
-"Madrid",
-198
-],
-"02009": [
-"Almansa",
-"Albacete",
-24224
-],
-"09334": [
-"Salinillas de Bureba",
-"Burgos",
-50
-],
-"12008": [
-"Algimia de Almonacid",
-"Castellón/Castelló",
-247
-],
-"19267": [
-"Terzaga",
-"Guadalajara",
-20
-],
-"34224": [
-"Villamuera de la Cueza",
-"Palencia",
-38
-],
-"44204": [
-"Saldón",
-"Teruel",
-22
-],
-"47001": [
-"Adalia",
-"Valladolid",
-54
-],
-"24084": [
-"Izagre",
-"León",
-146
-],
-"37353": [
-"Villalba de los Llanos",
-"Salamanca",
-120
-],
-"26039": [
-"Canillas de Río Tuerto",
-"La Rioja",
-40
-],
-"50224": [
-"Retascón",
-"Zaragoza",
-60
-],
-"25244": [
-"Vilagrassa",
-"Lleida",
-605
-],
-"47132": [
-"Ramiro",
-"Valladolid",
-47
-],
-"19003": [
-"Adobes",
-"Guadalajara",
-28
-],
-"34227": [
-"Villanueva del Rebollar",
-"Palencia",
-65
-],
-"50015": [
-"Alconchel de Ariza",
-"Zaragoza",
-80
-],
-"28094": [
-"Navalafuente",
-"Madrid",
-1574
-],
-"42021": [
-"Almazul",
-"Soria",
-60
-],
-"24063": [
-"Cubillas de Rueda",
-"León",
-388
-],
-"18072": [
-"Escúzar",
-"Granada",
-835
-],
-"34133": [
-"Población de Cerrato",
-"Palencia",
-107
-],
-"37281": [
-"Sanchón de la Sagrada",
-"Salamanca",
-37
-],
-"44129": [
-"Jatiel",
-"Teruel",
-46
-],
-"09112": [
-"Coruña del Conde",
-"Burgos",
-104
-],
-"26076": [
-"Hormilleja",
-"La Rioja",
-132
-],
-"05034": [
-"Blasconuño de Matacabras",
-"Ávila",
-14
-],
-"08205": [
-"Sant Cugat del Vallès",
-"Barcelona",
-95725
-],
-"10037": [
-"Cáceres",
-"Cáceres",
-95456
-],
-"09178": [
-"Ibrillos",
-"Burgos",
-36
-],
-"49088": [
-"Gamones",
-"Zamora",
-94
-],
-"37001": [
-"Abusejo",
-"Salamanca",
-161
-],
-"09047": [
-"Belbimbre",
-"Burgos",
-56
-],
-"28117": [
-"Prádena del Rincón",
-"Madrid",
-147
-],
-"46057": [
-"Benicolet",
-"Valencia/València",
-597
-],
-"09085": [
-"Castrillo de la Vega",
-"Burgos",
-627
-],
-"34902": [
-"Valle del Retortillo",
-"Palencia",
-178
-],
-"28150": [
-"Torrejón de Velasco",
-"Madrid",
-4685
-],
-"09166": [
-"Las Hormazas",
-"Burgos",
-98
-],
-"50045": [
-"Belchite",
-"Zaragoza",
-1533
-],
-"40225": [
-"Villacastín",
-"Segovia",
-1524
-],
-"10155": [
-"Riolobos",
-"Cáceres",
-1197
-],
-"48028": [
-"Ea",
-"Bizkaia",
-824
-],
-"30019": [
-"Cieza",
-"Murcia",
-35298
-],
-"40006": [
-"Aldealcorvo",
-"Segovia",
-19
-],
-"34032": [
-"Berzosilla",
-"Palencia",
-40
-],
-"16209": [
-"Torralba",
-"Cuenca",
-109
-],
-"42204": [
-"Viana de Duero",
-"Soria",
-54
-],
-"50042": [
-"Balconchán",
-"Zaragoza",
-18
-],
-"05140": [
-"Muñomer del Peco",
-"Ávila",
-109
-],
-"05157": [
-"Navalacruz",
-"Ávila",
-215
-],
-"44231": [
-"Torrijas",
-"Teruel",
-35
-],
-"40191": [
-"Santo Tomé del Puerto",
-"Segovia",
-252
-],
-"16131": [
-"Monteagudo de las Salinas",
-"Cuenca",
-120
-],
-"50003": [
-"Agón",
-"Zaragoza",
-139
-],
-"50284": [
-"Villafeliche",
-"Zaragoza",
-154
-],
-"22028": [
-"Ansó",
-"Huesca",
-406
-],
-"09347": [
-"Santa Gadea del Cid",
-"Burgos",
-155
-],
-"31250": [
-"Bera",
-"Navarra",
-3771
-],
-"29077": [
-"Parauta",
-"Málaga",
-272
-],
-"38006": [
-"Arona",
-"Santa Cruz de Tenerife",
-82982
-],
-"16091": [
-"Fuertescusa",
-"Cuenca",
-69
-],
-"50009": [
-"Alarba",
-"Zaragoza",
-104
-],
-"10120": [
-"Mesas de Ibor",
-"Cáceres",
-157
-],
-"09422": [
-"La Vid de Bureba",
-"Burgos",
-24
-],
-"42016": [
-"Aliud",
-"Soria",
-22
-],
-"09027": [
-"Arraya de Oca",
-"Burgos",
-45
-],
-"42106": [
-"La Losilla",
-"Soria",
-13
-],
-"41091": [
-"Sevilla",
-"Sevilla",
-681998
-],
-"50246": [
-"Sisamón",
-"Zaragoza",
-45
-],
-"17155": [
-"Salt",
-"Girona",
-32517
-],
-"49160": [
-"Pobladura de Valderaduey",
-"Zamora",
-37
-],
-"05118": [
-"Mancera de Arriba",
-"Ávila",
-70
-],
-"44016": [
-"Alfambra",
-"Teruel",
-490
-],
-"12084": [
-"Onda",
-"Castellón/Castelló",
-25099
-],
-"03901": [
-"Els Poblets",
-"Alicante",
-2735
-],
-"13033": [
-"Castellar de Santiago",
-"Ciudad Real",
-1819
-],
-"08194": [
-"Sant Adrià de Besòs",
-"Barcelona",
-36918
-],
-"25194": [
-"Sant Ramon",
-"Lleida",
-480
-],
-"19119": [
-"Fuencemillán",
-"Guadalajara",
-79
-],
-"09365": [
-"La Sequera de Haza",
-"Burgos",
-26
-],
-"42105": [
-"Liceras",
-"Soria",
-48
-],
-"29070": [
-"Mijas",
-"Málaga",
-89502
-],
-"37116": [
-"Doñinos de Ledesma",
-"Salamanca",
-64
-],
-"26113": [
-"Pazuengos",
-"La Rioja",
-27
-],
-"48084": [
-"Sestao",
-"Bizkaia",
-27533
-],
-"33073": [
-"Tineo",
-"Asturias",
-9009
-],
-"37139": [
-"Fuentes de Béjar",
-"Salamanca",
-223
-],
-"16247": [
-"Villalgordo del Marquesado",
-"Cuenca",
-66
-],
-"24041": [
-"Carucedo",
-"León",
-501
-],
-"46145": [
-"Xàtiva",
-"Valencia/València",
-29637
-],
-"37264": [
-"Puerto Seguro",
-"Salamanca",
-61
-],
-"42216": [
-"Vizmanos",
-"Soria",
-26
-],
-"49099": [
-"Losacio",
-"Zamora",
-86
-],
-"31232": [
-"Tudela",
-"Navarra",
-37247
-],
-"05131": [
-"Mirueña de los Infanzones",
-"Ávila",
-90
-],
-"07036": [
-"Marratxí",
-"Illes Balears",
-38902
-],
-"43155": [
-"Tortosa",
-"Tarragona",
-33890
-],
-"23007": [
-"Arjonilla",
-"Jaén",
-3535
-],
-"20079": [
-"Zarautz",
-"Gipuzkoa",
-23101
-],
-"49133": [
-"Moreruela de Tábara",
-"Zamora",
-302
-],
-"28143": [
-"Somosierra",
-"Madrid",
-87
-],
-"44121": [
-"Gúdar",
-"Teruel",
-73
-],
-"09132": [
-"Fresno de Río Tirón",
-"Burgos",
-172
-],
-"09346": [
-"Santa Cruz del Valle Urbión",
-"Burgos",
-103
-],
-"42082": [
-"Estepa de San Juan",
-"Soria",
-10
-],
-"05116": [
-"Malpartida de Corneja",
-"Ávila",
-101
-],
-"28040": [
-"Ciempozuelos",
-"Madrid",
-25383
 ],
 "16097": [
 "Henarejos",
 "Cuenca",
 129
 ],
-"31206": [
-"Puente la Reina/Gares",
-"Navarra",
-2905
-],
-"05205": [
-"Sanchorreja",
-"Ávila",
-84
-],
-"37056": [
-"La Bouza",
-"Salamanca",
-57
-],
-"06114": [
-"Risco",
-"Badajoz",
-121
-],
-"34170": [
-"Santibáñez de Ecla",
-"Palencia",
-48
-],
-"34223": [
-"Villamoronta",
-"Palencia",
-242
-],
-"16029": [
-"Barchín del Hoyo",
-"Cuenca",
-97
-],
-"09466": [
-"Villaverde del Monte",
-"Burgos",
-115
-],
-"31190": [
-"Olejua",
-"Navarra",
-49
-],
-"34234": [
-"Villasila de Valdavia",
-"Palencia",
-64
-],
-"49244": [
-"Villageriz",
-"Zamora",
-45
-],
-"09093": [
-"Cayuela",
-"Burgos",
-189
-],
-"47026": [
-"Bustillo de Chaves",
-"Valladolid",
-68
-],
-"11030": [
-"Rota",
-"Cádiz",
-29491
-],
-"47207": [
-"Villagarcía de Campos",
-"Valladolid",
-288
-],
-"05229": [
-"Santo Domingo de las Posadas",
-"Ávila",
-72
-],
-"09363": [
-"Sasamón",
-"Burgos",
-957
-],
-"43038": [
-"Cambrils",
-"Tarragona",
-35675
-],
-"49256": [
-"Villanázar",
-"Zamora",
-274
-],
-"09079": [
-"Castellanos de Castro",
-"Burgos",
-48
-],
-"34062": [
-"Congosto de Valdavia",
-"Palencia",
-147
-],
-"26157": [
-"Tricio",
-"La Rioja",
-371
-],
-"21041": [
-"Huelva",
-"Huelva",
-141854
-],
-"49094": [
-"Hermisende",
-"Zamora",
-248
-],
-"09389": [
-"Torrepadre",
-"Burgos",
-72
-],
-"44125": [
-"Huesa del Común",
-"Teruel",
-71
-],
-"09244": [
-"Padrones de Bureba",
-"Burgos",
-47
-],
-"44180": [
-"Peracense",
-"Teruel",
-78
-],
-"44024": [
-"Anadón",
-"Teruel",
-33
-],
-"28088": [
-"Montejo de la Sierra",
-"Madrid",
-372
-],
-"24107": [
-"Pajares de los Oteros",
-"León",
-235
-],
-"34175": [
-"La Serna",
-"Palencia",
-89
-],
-"42217": [
-"Vozmediano",
-"Soria",
-35
-],
-"25202": [
-"Senterada",
-"Lleida",
-161
-],
-"44236": [
-"Tronchón",
-"Teruel",
-61
-],
-"17901": [
-"Cruïlles, Monells i Sant Sadurní de l'Heura",
-"Girona",
-1338
-],
-"16176": [
-"Rada de Haro",
-"Cuenca",
-49
-],
-"25136": [
-"La Molsosa",
-"Lleida",
-99
-],
-"50041": [
-"Bagüés",
-"Zaragoza",
-15
-],
-"16074": [
-"La Cierva",
-"Cuenca",
-37
-],
-"25120": [
-"Lleida",
-"Lleida",
-140797
-],
-"50072": [
-"Carenas",
-"Zaragoza",
-178
-],
-"44088": [
-"La Cuba",
-"Teruel",
-42
-],
-"19188": [
-"Mochales",
-"Guadalajara",
-38
-],
-"47017": [
-"Bercero",
-"Valladolid",
-179
-],
-"09378": [
-"Tejada",
-"Burgos",
-34
-],
-"47018": [
-"Berceruelo",
-"Valladolid",
-38
-],
-"25250": [
-"Vilanova de Meià",
-"Lleida",
-413
-],
-"19288": [
-"Tortuero",
-"Guadalajara",
-18
-],
-"44200": [
-"Rubielos de la Cérida",
-"Teruel",
-32
-],
-"40119": [
-"Martín Miguel",
-"Segovia",
-236
-],
-"17160": [
-"Sant Feliu de Guíxols",
-"Girona",
-22149
-],
-"42075": [
-"Dévanos",
-"Soria",
-77
-],
-"34113": [
-"Olea de Boedo",
-"Palencia",
-37
-],
-"18905": [
-"Las Gabias",
-"Granada",
-22312
-],
-"50211": [
-"Plasencia de Jalón",
-"Zaragoza",
-325
-],
-"46049": [
-"Bellús",
-"Valencia/València",
-301
-],
-"20045": [
-"Irun",
-"Gipuzkoa",
-62635
-],
-"26095": [
-"Matute",
-"La Rioja",
-93
-],
-"28096": [
-"Navalcarnero",
-"Madrid",
-31379
-],
-"34147": [
-"Renedo de la Vega",
-"Palencia",
-198
-],
-"34006": [
-"Alba de Cerrato",
-"Palencia",
-79
-],
-"26022": [
-"Azofra",
-"La Rioja",
-209
-],
-"08112": [
-"Manlleu",
-"Barcelona",
-20883
-],
-"31251": [
-"Viana",
-"Navarra",
-4366
-],
-"17037": [
-"Campelles",
-"Girona",
-162
-],
-"05008": [
-"Aldeaseca",
-"Ávila",
-217
-],
-"22172": [
-"Peñalba",
-"Huesca",
-757
-],
-"16011": [
-"Alcohujate",
-"Cuenca",
-26
-],
-"07046": [
-"Sant Antoni de Portmany",
-"Illes Balears",
-27431
-],
-"15075": [
-"Sada",
-"A Coruña",
-16627
-],
-"09050": [
-"Berberana",
-"Burgos",
-52
-],
-"12087": [
-"Palanques",
-"Castellón/Castelló",
-38
-],
-"09007": [
-"Aguilar de Bureba",
-"Burgos",
-51
-],
-"37226": [
-"Palacios del Arzobispo",
-"Salamanca",
-159
-],
-"34114": [
-"Olmos de Ojeda",
-"Palencia",
-195
-],
-"16156": [
-"La Peraleja",
-"Cuenca",
-97
-],
-"37379": [
-"Zamayón",
-"Salamanca",
-197
-],
-"40140": [
-"Navalilla",
-"Segovia",
-99
-],
-"47099": [
-"La Mudarra",
-"Valladolid",
-165
-],
-"40087": [
-"Fuentepiñel",
-"Segovia",
-78
-],
-"40092": [
-"Fuentidueña",
-"Segovia",
-135
-],
-"36004": [
-"Bueu",
-"Pontevedra",
-11978
-],
-"16040": [
-"Buenache de la Sierra",
-"Cuenca",
-106
-],
-"08076": [
-"Esparreguera",
-"Barcelona",
-22365
-],
-"46095": [
-"Caudete de las Fuentes",
-"Valencia/València",
-701
-],
-"47135": [
-"Robladillo",
-"Valladolid",
-87
-],
-"20006": [
-"Alkiza",
-"Gipuzkoa",
-357
-],
-"31079": [
-"Desojo",
-"Navarra",
-68
-],
-"16147": [
-"Pajaroncillo",
-"Cuenca",
-63
-],
-"44260": [
-"Villarluengo",
-"Teruel",
-174
-],
-"16272": [
-"Villas de la Ventosa",
-"Cuenca",
-210
-],
-"49145": [
-"Pedralba de la Pradería",
-"Zamora",
-212
-],
-"49092": [
-"Granucillo",
-"Zamora",
-114
-],
-"08263": [
-"Sant Vicenç dels Horts",
-"Barcelona",
-28079
-],
-"15054": [
-"Narón",
-"A Coruña",
-38938
+"33044": [
+"Oviedo",
+"Asturias",
+215167
 ],
 "19038": [
 "Arbeteta",
 "Guadalajara",
 19
 ],
-"42083": [
-"Frechilla de Almazán",
-"Soria",
-21
+"26157": [
+"Tricio",
+"La Rioja",
+371
 ],
-"09120": [
-"Encío",
+"19314": [
+"Viana de Jadraque",
+"Guadalajara",
+41
+],
+"44197": [
+"Ródenas",
+"Teruel",
+62
+],
+"09007": [
+"Aguilar de Bureba",
+"Burgos",
+51
+],
+"16071": [
+"Castillo-Albaráñez",
+"Cuenca",
+22
+],
+"28061": [
+"Galapagar",
+"Madrid",
+34834
+],
+"26136": [
+"Santa Eulalia Bajera",
+"La Rioja",
+111
+],
+"26078": [
+"Hornos de Moncalvillo",
+"La Rioja",
+95
+],
+"09380": [
+"Terradillos de Esgueva",
+"Burgos",
+69
+],
+"03001": [
+"L'Atzúbia",
+"Alicante",
+616
+],
+"34154": [
+"Revilla de Collazos",
+"Palencia",
+80
+],
+"28080": [
+"Majadahonda",
+"Madrid",
+72179
+],
+"19119": [
+"Fuencemillán",
+"Guadalajara",
+79
+],
+"16147": [
+"Pajaroncillo",
+"Cuenca",
+63
+],
+"12138": [
+"Vinaròs",
+"Castellón/Castelló",
+29120
+],
+"24141": [
+"San Adrián del Valle",
+"León",
+100
+],
+"08295": [
+"Vallirana",
+"Barcelona",
+15658
+],
+"40140": [
+"Navalilla",
+"Segovia",
+99
+],
+"09454": [
+"Villanueva de Teba",
 "Burgos",
 43
 ],
-"09249": [
-"Palazuelos de Muñó",
-"Burgos",
-55
+"47064": [
+"Fontihoyuelo",
+"Valladolid",
+37
 ],
-"19330": [
-"Yélamos de Arriba",
-"Guadalajara",
-82
+"37001": [
+"Abusejo",
+"Salamanca",
+161
 ],
-"05100": [
-"El Hornillo",
+"05008": [
+"Aldeaseca",
 "Ávila",
-270
+217
+],
+"08076": [
+"Esparreguera",
+"Barcelona",
+22365
+],
+"37089": [
+"Casafranca",
+"Salamanca",
+59
+],
+"39089": [
+"Tudanca",
+"Cantabria",
+150
+],
+"15005": [
+"Arteixo",
+"A Coruña",
+33076
+],
+"47117": [
+"Piña de Esgueva",
+"Valladolid",
+318
+],
+"26160": [
+"Uruñuela",
+"La Rioja",
+984
+],
+"39021": [
+"Cieza",
+"Cantabria",
+548
+],
+"50253": [
+"Terrer",
+"Zaragoza",
+565
+],
+"09229": [
+"Nava de Roa",
+"Burgos",
+200
+],
+"22128": [
+"Ilche",
+"Huesca",
+188
+],
+"09175": [
+"Humada",
+"Burgos",
+118
+],
+"19061": [
+"Campisábalos",
+"Guadalajara",
+67
+],
+"19188": [
+"Mochales",
+"Guadalajara",
+38
+],
+"44200": [
+"Rubielos de la Cérida",
+"Teruel",
+32
+],
+"47018": [
+"Berceruelo",
+"Valladolid",
+38
+],
+"09178": [
+"Ibrillos",
+"Burgos",
+36
+],
+"49055": [
+"Cotanes del Monte",
+"Zamora",
+97
 ],
 "17159": [
 "Sant Feliu de Buixalleu",
 "Girona",
 839
 ],
-"08180": [
-"Ripollet",
-"Barcelona",
-39031
+"34146": [
+"Reinoso de Cerrato",
+"Palencia",
+56
 ],
-"08056": [
-"Castelldefels",
-"Barcelona",
-67307
+"34020": [
+"Ayuela",
+"Palencia",
+54
 ],
-"44142": [
-"Maicas",
-"Teruel",
-31
+"46095": [
+"Caudete de las Fuentes",
+"Valencia/València",
+701
 ],
-"17031": [
-"Cabanelles",
-"Girona",
-279
-],
-"05191": [
-"Pradosegar",
-"Ávila",
-122
-],
-"29065": [
-"Júzcar",
-"Málaga",
-247
-],
-"09298": [
-"Quintanilla San García",
+"09464": [
+"Villatuelda",
 "Burgos",
+46
+],
+"09055": [
+"Brazacorta",
+"Burgos",
+48
+],
+"31054": [
+"Bertizarana",
+"Navarra",
+599
+],
+"42105": [
+"Liceras",
+"Soria",
+48
+],
+"08194": [
+"Sant Adrià de Besòs",
+"Barcelona",
+36918
+],
+"47134": [
+"Roales de Campos",
+"Valladolid",
+175
+],
+"06011": [
+"Almendralejo",
+"Badajoz",
+33669
+],
+"50067": [
+"Calatayud",
+"Zaragoza",
+19776
+],
+"40171": [
+"Ribota",
+"Segovia",
+48
+],
+"34902": [
+"Valle del Retortillo",
+"Palencia",
+178
+],
+"45105": [
+"Montesclaros",
+"Toledo",
+384
+],
+"09253": [
+"Pardilla",
+"Burgos",
+119
+],
+"16209": [
+"Torralba",
+"Cuenca",
+109
+],
+"01041": [
+"Navaridas",
+"Araba/Álava",
+200
+],
+"40080": [
+"Fresno de la Fuente",
+"Segovia",
 73
 ],
-"44052": [
-"Calomarde",
-"Teruel",
-77
+"37381": [
+"La Zarza de Pumareda",
+"Salamanca",
+139
 ],
-"19324": [
-"Villel de Mesa",
+"50042": [
+"Balconchán",
+"Zaragoza",
+18
+],
+"40072": [
+"Encinillas",
+"Segovia",
+331
+],
+"03099": [
+"Orihuela",
+"Alicante",
+80784
+],
+"49094": [
+"Hermisende",
+"Zamora",
+248
+],
+"19139": [
+"Hombrados",
 "Guadalajara",
-173
-],
-"26131": [
-"San Millán de Yécora",
-"La Rioja",
-34
-],
-"42159": [
-"Rollamienta",
-"Soria",
 45
+],
+"03130": [
+"Tollos",
+"Alicante",
+30
+],
+"09467": [
+"Villaverde-Mogina",
+"Burgos",
+74
+],
+"24213": [
+"Villamartín de Don Sancho",
+"León",
+156
+],
+"45142": [
+"Quintanar de la Orden",
+"Toledo",
+11069
+],
+"19221": [
+"Piqueras",
+"Guadalajara",
+42
+],
+"40097": [
+"Grajera",
+"Segovia",
+250
+],
+"16001": [
+"Abia de la Obispalía",
+"Cuenca",
+60
+],
+"22243": [
+"Valle de Bardají",
+"Huesca",
+58
+],
+"05216": [
+"San Martín del Pimpollar",
+"Ávila",
+213
+],
+"24190": [
+"Valverde-Enrique",
+"León",
+152
+],
+"37002": [
+"Agallas",
+"Salamanca",
+131
+],
+"31095": [
+"Esparza de Salazar/Espartza Zaraitzu",
+"Navarra",
+74
+],
+"37305": [
+"Sequeros",
+"Salamanca",
+235
+],
+"31001": [
+"Abáigar",
+"Navarra",
+80
+],
+"40034": [
+"Caballar",
+"Segovia",
+72
+],
+"18067": [
+"Diezma",
+"Granada",
+763
+],
+"26076": [
+"Hormilleja",
+"La Rioja",
+132
+],
+"09132": [
+"Fresno de Río Tirón",
+"Burgos",
+172
+],
+"28045": [
+"Colmenar Viejo",
+"Madrid",
+53389
+],
+"40229": [
+"Villaverde de Montejo",
+"Segovia",
+28
+],
+"44183": [
+"Pitarque",
+"Teruel",
+69
+],
+"12031": [
+"Borriol",
+"Castellón/Castelló",
+5749
+],
+"16091": [
+"Fuertescusa",
+"Cuenca",
+69
+],
+"05052": [
+"Casas del Puerto",
+"Ávila",
+80
+],
+"49272": [
+"Villaveza de Valverde",
+"Zamora",
+70
+],
+"50274": [
+"Val de San Martín",
+"Zaragoza",
+60
+],
+"37256": [
+"Poveda de las Cintas",
+"Salamanca",
+205
+],
+"19079": [
+"Castilnuevo",
+"Guadalajara",
+6
+],
+"03139": [
+"Villajoyosa/la Vila Joiosa",
+"Alicante",
+34828
+],
+"22067": [
+"Bonansa",
+"Huesca",
+91
+],
+"37124": [
+"Endrinal",
+"Salamanca",
+205
+],
+"28112": [
+"Pinilla del Valle",
+"Madrid",
+198
+],
+"22175": [
+"Peralta de Calasanz",
+"Huesca",
+221
+],
+"02003": [
+"Albacete",
+"Albacete",
+172357
+],
+"19259": [
+"Somolinos",
+"Guadalajara",
+31
+],
+"30030": [
+"Murcia",
+"Murcia",
+462979
+],
+"31206": [
+"Puente la Reina/Gares",
+"Navarra",
+2905
+],
+"45049": [
+"Cervera de los Montes",
+"Toledo",
+508
+],
+"05209": [
+"San García de Ingelmos",
+"Ávila",
+67
+],
+"50082": [
+"Cimballa",
+"Zaragoza",
+86
+],
+"49263": [
+"Villar de Fallaves",
+"Zamora",
+46
+],
+"07019": [
+"Escorca",
+"Illes Balears",
+187
+],
+"19298": [
+"Valdearenas",
+"Guadalajara",
+76
+],
+"05251": [
+"Vadillo de la Sierra",
+"Ávila",
+63
+],
+"42216": [
+"Vizmanos",
+"Soria",
+26
+],
+"25053": [
+"Benavent de Segrià",
+"Lleida",
+1563
+],
+"09070": [
+"Carazo",
+"Burgos",
+30
+],
+"40099": [
+"Honrubia de la Cuesta",
+"Segovia",
+59
+],
+"37082": [
+"Cantalpino",
+"Salamanca",
+803
+],
+"49079": [
+"Fuente Encalada",
+"Zamora",
+102
+],
+"05064": [
+"Constanzana",
+"Ávila",
+101
+],
+"09377": [
+"Tardajos",
+"Burgos",
+812
+],
+"35017": [
+"Puerto del Rosario",
+"Las Palmas",
+42024
+],
+"09440": [
+"Villalbilla de Gumiel",
+"Burgos",
+86
 ],
 "19001": [
 "Abánades",
 "Guadalajara",
 61
 ],
-"05249": [
-"Umbrías",
-"Ávila",
-100
+"37169": [
+"Larrodrigo",
+"Salamanca",
+188
 ],
-"16910": [
-"Villar y Velasco",
+"44260": [
+"Villarluengo",
+"Teruel",
+174
+],
+"37343": [
+"Vallejera de Riofrío",
+"Salamanca",
+69
+],
+"28148": [
+"Torrejón de Ardoz",
+"Madrid",
+134733
+],
+"09321": [
+"Roa",
+"Burgos",
+2201
+],
+"35028": [
+"Tías",
+"Las Palmas",
+21083
+],
+"26100": [
+"Muro de Aguas",
+"La Rioja",
+63
+],
+"47149": [
+"San Pelayo",
+"Valladolid",
+48
+],
+"09058": [
+"Buniel",
+"Burgos",
+602
+],
+"40166": [
+"Remondo",
+"Segovia",
+298
+],
+"10118": [
+"Mata de Alcántara",
+"Cáceres",
+292
+],
+"34216": [
+"Villalcón",
+"Palencia",
+58
+],
+"09476": [
+"Villoruebo",
+"Burgos",
+69
+],
+"49114": [
+"Matilla la Seca",
+"Zamora",
+36
+],
+"05190": [
+"Pozanco",
+"Ávila",
+49
+],
+"18124": [
+"Lújar",
+"Granada",
+483
+],
+"48033": [
+"Ereño",
+"Bizkaia",
+267
+],
+"28079": [
+"Madrid",
+"Madrid",
+3280782
+],
+"38038": [
+"Santa Cruz de Tenerife",
+"Santa Cruz de Tenerife",
+208688
+],
+"36024": [
+"Lalín",
+"Pontevedra",
+20201
+],
+"09230": [
+"Navas de Bureba",
+"Burgos",
+27
+],
+"26135": [
+"Santa Engracia del Jubera",
+"La Rioja",
+181
+],
+"50007": [
+"Aladrén",
+"Zaragoza",
+59
+],
+"25087": [
+"Esterri de Cardós",
+"Lleida",
+62
+],
+"44234": [
+"Tramacastiel",
+"Teruel",
+66
+],
+"44028": [
+"Argente",
+"Teruel",
+208
+],
+"08159": [
+"Parets del Vallès",
+"Barcelona",
+18889
+],
+"25194": [
+"Sant Ramon",
+"Lleida",
+480
+],
+"05056": [
+"Castellanos de Zapardiel",
+"Ávila",
+90
+],
+"18051": [
+"Colomera",
+"Granada",
+1291
+],
+"16128": [
+"Monreal del Llano",
+"Cuenca",
+50
+],
+"19228": [
+"Puebla de Beleña",
+"Guadalajara",
+49
+],
+"09363": [
+"Sasamón",
+"Burgos",
+957
+],
+"16008": [
+"Alcalá de la Vega",
 "Cuenca",
 79
 ],
-"42032": [
-"Bayubas de Abajo",
-"Soria",
-139
+"19091": [
+"Cogollor",
+"Guadalajara",
+20
 ],
-"16270": [
-"Villarrubio",
-"Cuenca",
-189
+"19281": [
+"Torremocha de Jadraque",
+"Guadalajara",
+18
 ],
-"47014": [
-"Barruelo del Valle",
-"Valladolid",
-43
-],
-"23060": [
-"Martos",
-"Jaén",
-24329
-],
-"43123": [
-"Reus",
-"Tarragona",
-106741
-],
-"44130": [
-"Jorcas",
-"Teruel",
+"40055": [
+"Cilleruelo de San Mamés",
+"Segovia",
 36
 ],
-"21073": [
-"Villablanca",
-"Huelva",
-2945
-],
-"16088": [
-"Fuentelespino de Moya",
-"Cuenca",
-103
-],
-"08147": [
-"Olesa de Montserrat",
-"Barcelona",
-24272
-],
-"09446": [
-"Villamedianilla",
-"Burgos",
-9
-],
-"22139": [
-"Laperdiguera",
-"Huesca",
-95
-],
-"19054": [
-"Budia",
-"Guadalajara",
-197
-],
-"49005": [
-"Alfaraz de Sayago",
-"Zamora",
-127
-],
-"22215": [
-"Seira",
-"Huesca",
-159
-],
-"40056": [
-"Cobos de Fuentidueña",
-"Segovia",
-42
-],
-"22234": [
-"Torrente de Cinca",
-"Huesca",
-1151
-],
-"43121": [
-"Rasquera",
-"Tarragona",
-822
-],
-"44151": [
-"Molinos",
-"Teruel",
-227
-],
-"40047": [
-"Castro de Fuentidueña",
-"Segovia",
-47
-],
-"50264": [
-"Tosos",
+"50070": [
+"Calmarza",
 "Zaragoza",
-162
+63
 ],
-"37243": [
-"La Peña",
-"Salamanca",
-80
+"08263": [
+"Sant Vicenç dels Horts",
+"Barcelona",
+28079
 ],
-"26101": [
-"Muro en Cameros",
-"La Rioja",
-35
+"30027": [
+"Molina de Segura",
+"Murcia",
+74762
 ],
-"10108": [
-"Ladrillar",
-"Cáceres",
-184
+"44243": [
+"Valdecuenca",
+"Teruel",
+31
 ],
-"14072": [
-"Villaralto",
-"Córdoba",
-1111
+"36010": [
+"Catoira",
+"Pontevedra",
+3295
 ],
-"05084": [
-"Gilbuena",
-"Ávila",
-58
+"42003": [
+"Adradas",
+"Soria",
+60
+],
+"09088": [
+"Castrillo de Riopisuerga",
+"Burgos",
+56
+],
+"34088": [
+"Husillos",
+"Palencia",
+371
 ],
 "05019": [
 "Ávila",
 "Ávila",
 57730
 ],
-"17205": [
-"Ullastret",
-"Girona",
-250
+"20006": [
+"Alkiza",
+"Gipuzkoa",
+357
 ],
-"09239": [
-"Oquillas",
-"Burgos",
-51
-],
-"09232": [
-"Neila",
-"Burgos",
-139
-],
-"40025": [
-"Barbolla",
-"Segovia",
-141
-],
-"40126": [
-"Melque de Cercos",
-"Segovia",
-62
-],
-"45022": [
-"Buenaventura",
+"45094": [
+"Mascaraque",
 "Toledo",
-403
+414
 ],
-"43171": [
-"Vila-seca",
-"Tarragona",
-22681
+"44052": [
+"Calomarde",
+"Teruel",
+77
 ],
-"05179": [
-"Papatrigo",
-"Ávila",
-230
-],
-"46097": [
-"Cofrentes",
-"Valencia/València",
-1112
-],
-"22160": [
-"Naval",
-"Huesca",
+"33075": [
+"Villanueva de Oscos",
+"Asturias",
 263
 ],
 "05197": [
@@ -85609,1399 +82736,524 @@
 "Ávila",
 110
 ],
-"15080": [
-"Sobrado",
-"A Coruña",
-1767
-],
-"05053": [
-"Casasola",
-"Ávila",
-67
-],
-"19321": [
-"Villares de Jadraque",
-"Guadalajara",
-49
-],
-"18051": [
-"Colomera",
-"Granada",
-1291
-],
-"22203": [
-"Salillas",
-"Huesca",
-102
-],
-"16276": [
-"Yémeda",
-"Cuenca",
-17
-],
-"36010": [
-"Catoira",
-"Pontevedra",
-3295
-],
-"37361": [
-"Villar de Samaniego",
-"Salamanca",
-81
-],
-"02027": [
-"Corral-Rubio",
-"Albacete",
-300
-],
-"42115": [
-"Miño de Medinaceli",
-"Soria",
-83
-],
-"26173": [
-"Villarroya",
-"La Rioja",
-5
-],
-"19298": [
-"Valdearenas",
-"Guadalajara",
-76
-],
-"26176": [
-"Villaverde de Rioja",
-"La Rioja",
-55
-],
-"34161": [
-"San Cristóbal de Boedo",
+"34220": [
+"Villamartín de Campos",
 "Palencia",
-23
+181
 ],
-"44156": [
-"Monteagudo del Castillo",
-"Teruel",
-43
-],
-"46056": [
-"Beniatjar",
-"Valencia/València",
-207
-],
-"09384": [
-"Tordómar",
-"Burgos",
-324
-],
-"43134": [
-"El Rourell",
-"Tarragona",
-395
-],
-"31213": [
-"Saldías",
-"Navarra",
-120
-],
-"26032": [
-"Brieva de Cameros",
-"La Rioja",
-46
-],
-"25002": [
-"Àger",
-"Lleida",
-580
-],
-"06137": [
-"Valdecaballeros",
-"Badajoz",
-1075
-],
-"35030": [
-"Tuineje",
-"Las Palmas",
-15572
-],
-"08136": [
-"Montornès del Vallès",
-"Barcelona",
-16707
-],
-"47169": [
-"Torre de Esgueva",
-"Valladolid",
-60
-],
-"42185": [
-"Torreblacos",
-"Soria",
-26
-],
-"48031": [
-"Elantxobe",
-"Bizkaia",
-349
-],
-"08260": [
-"Santa Perpètua de Mogoda",
-"Barcelona",
-25930
-],
-"19002": [
-"Ablanque",
+"19204": [
+"Orea",
 "Guadalajara",
-63
-],
-"12027": [
-"Benicarló",
-"Castellón/Castelló",
-27780
-],
-"19136": [
-"Hijes",
-"Guadalajara",
-19
-],
-"33036": [
-"Llanes",
-"Asturias",
-13545
-],
-"40219": [
-"Vallelado",
-"Segovia",
-721
-],
-"47106": [
-"Olmos de Peñafiel",
-"Valladolid",
-42
-],
-"44053": [
-"Camañas",
-"Teruel",
-137
-],
-"16146": [
-"Pajarón",
-"Cuenca",
-77
-],
-"37305": [
-"Sequeros",
-"Salamanca",
-235
-],
-"08095": [
-"Granera",
-"Barcelona",
-80
-],
-"09352": [
-"Santa María del Mercadillo",
-"Burgos",
-97
-],
-"16048": [
-"Cañamares",
-"Cuenca",
-445
-],
-"34177": [
-"Soto de Cerrato",
-"Palencia",
-187
-],
-"08123": [
-"Molins de Rei",
-"Barcelona",
-26242
-],
-"10083": [
-"Garvín",
-"Cáceres",
-96
-],
-"08046": [
-"Cardedeu",
-"Barcelona",
-18785
-],
-"19239": [
-"Robledillo de Mohernando",
-"Guadalajara",
-148
-],
-"49130": [
-"Morales de Valverde",
-"Zamora",
-165
-],
-"25224": [
-"Els Torms",
-"Lleida",
-149
-],
-"37348": [
-"Ventosa del Río Almar",
-"Salamanca",
-98
-],
-"24123": [
-"Quintana del Castillo",
-"León",
-709
-],
-"41021": [
-"Camas",
-"Sevilla",
-27443
-],
-"46041": [
-"Aras de los Olmos",
-"Valencia/València",
-380
-],
-"19154": [
-"Las Inviernas",
-"Guadalajara",
-61
-],
-"44234": [
-"Tramacastiel",
-"Teruel",
-66
-],
-"08125": [
-"Montcada i Reixac",
-"Barcelona",
-36666
-],
-"35007": [
-"Betancuria",
-"Las Palmas",
-789
-],
-"47229": [
-"Villavicencio de los Caballeros",
-"Valladolid",
-232
-],
-"19182": [
-"La Mierla",
-"Guadalajara",
-38
-],
-"47118": [
-"Piñel de Abajo",
-"Valladolid",
-152
-],
-"44028": [
-"Argente",
-"Teruel",
-208
-],
-"01001": [
-"Alegría-Dulantzi",
-"Araba/Álava",
-2960
-],
-"21013": [
-"Bollullos Par del Condado",
-"Huelva",
-14293
-],
-"47117": [
-"Piña de Esgueva",
-"Valladolid",
-318
-],
-"19045": [
-"Auñón",
-"Guadalajara",
-151
-],
-"05018": [
-"Avellaneda",
-"Ávila",
-27
-],
-"40034": [
-"Caballar",
-"Segovia",
-72
-],
-"26053": [
-"Corera",
-"La Rioja",
-286
-],
-"43014": [
-"Amposta",
-"Tarragona",
-21807
-],
-"42009": [
-"Aldealafuente",
-"Soria",
-80
-],
-"04028": [
-"Bentarique",
-"Almería",
-239
-],
-"40158": [
-"Perosillo",
-"Segovia",
-16
-],
-"17079": [
-"Girona",
-"Girona",
-102666
-],
-"04084": [
-"Sierro",
-"Almería",
-384
-],
-"44092": [
-"El Cuervo",
-"Teruel",
-72
-],
-"19329": [
-"Yélamos de Abajo",
-"Guadalajara",
-65
-],
-"04035": [
-"Cuevas del Almanzora",
-"Almería",
-14790
-],
-"44159": [
-"Moscardón",
-"Teruel",
-52
-],
-"21022": [
-"Castaño del Robledo",
-"Huelva",
-227
-],
-"49012": [
-"Argañín",
-"Zamora",
-74
-],
-"05088": [
-"Grandes y San Martín",
-"Ávila",
-33
-],
-"33022": [
-"Degaña",
-"Asturias",
-821
-],
-"44055": [
-"Camarillas",
-"Teruel",
-84
-],
-"03014": [
-"Alicante/Alacant",
-"Alicante",
-338577
-],
-"10204": [
-"Valverde de la Vera",
-"Cáceres",
-445
-],
-"24125": [
-"Quintana y Congosto",
-"León",
-398
-],
-"48044": [
-"Getxo",
-"Bizkaia",
-76365
-],
-"44197": [
-"Ródenas",
-"Teruel",
-62
-],
-"34903": [
-"Loma de Ucieza",
-"Palencia",
 189
 ],
-"16148": [
-"Palomares del Campo",
-"Cuenca",
-560
-],
-"39093": [
-"Valdeprado del Río",
-"Cantabria",
-322
-],
-"26139": [
-"San Torcuato",
-"La Rioja",
-69
-],
-"34171": [
-"Santibáñez de la Peña",
-"Palencia",
-978
-],
-"37229": [
-"Palencia de Negrilla",
+"37360": [
+"Villar de Peralonso",
 "Salamanca",
-147
+207
 ],
-"25053": [
-"Benavent de Segrià",
-"Lleida",
-1563
-],
-"33044": [
-"Oviedo",
-"Asturias",
-215167
-],
-"22150": [
-"Loporzano",
-"Huesca",
-574
-],
-"09906": [
-"Merindad de Río Ubierna",
-"Burgos",
-1392
-],
-"22122": [
-"Hoz de Jaca",
-"Huesca",
-77
-],
-"05069": [
-"Donjimeno",
-"Ávila",
-69
-],
-"22050": [
-"Barbuñales",
-"Huesca",
-98
-],
-"19208": [
-"Pálmaces de Jadraque",
-"Guadalajara",
-42
-],
-"08096": [
-"Granollers",
-"Barcelona",
-61983
-],
-"39008": [
-"El Astillero",
-"Cantabria",
-18153
-],
-"26029": [
-"Bergasillas Bajera",
-"La Rioja",
-33
-],
-"26012": [
-"Almarza de Cameros",
-"La Rioja",
-37
-],
-"09088": [
-"Castrillo de Riopisuerga",
-"Burgos",
-56
-],
-"47216": [
-"Villán de Tordesillas",
-"Valladolid",
-128
-],
-"45111": [
-"Navalmoralejo",
-"Toledo",
-51
-],
-"50256": [
-"Torralba de los Frailes",
-"Zaragoza",
-73
-],
-"24086": [
-"Joarilla de las Matas",
-"León",
-259
-],
-"35019": [
-"San Bartolomé de Tirajana",
-"Las Palmas",
-52936
-],
-"09311": [
-"Retuerta",
-"Burgos",
-65
-],
-"03001": [
-"L'Atzúbia",
-"Alicante",
-616
-],
-"39096": [
-"Vega de Liébana",
-"Cantabria",
-713
-],
-"24226": [
-"Villaselán",
-"León",
-185
-],
-"31214": [
-"Salinas de Oro/Jaitz",
-"Navarra",
-106
-],
-"40083": [
-"Fuente el Olmo de Fuentidueña",
-"Segovia",
-180
-],
-"19901": [
-"Semillas",
-"Guadalajara",
-35
-],
-"37257": [
-"Pozos de Hinojo",
+"37313": [
+"Sotoserrano",
 "Salamanca",
-57
+543
 ],
-"45049": [
-"Cervera de los Montes",
-"Toledo",
-508
-],
-"42176": [
-"Tajahuerce",
-"Soria",
-24
-],
-"19224": [
-"Pozo de Almoguera",
-"Guadalajara",
-110
-],
-"49024": [
-"La Bóveda de Toro",
-"Zamora",
-683
-],
-"49273": [
-"Viñas",
-"Zamora",
-160
-],
-"37034": [
-"El Arco",
-"Salamanca",
-91
-],
-"17109": [
-"Montagut i Oix",
-"Girona",
-958
-],
-"19020": [
-"Almadrones",
-"Guadalajara",
-54
-],
-"22128": [
-"Ilche",
-"Huesca",
-188
-],
-"09905": [
-"Valle de Sedano",
-"Burgos",
-417
-],
-"31160": [
-"Luquin",
-"Navarra",
-132
-],
-"17903": [
-"Sant Julià del Llor i Bonmatí",
-"Girona",
-1347
-],
-"05070": [
-"Donvidas",
-"Ávila",
-30
-],
-"08231": [
-"Sant Pere de Ribes",
-"Barcelona",
-31688
-],
-"18168": [
-"Quéntar",
-"Granada",
-972
-],
-"50037": [
-"Atea",
-"Zaragoza",
-141
-],
-"37149": [
-"Garcirrey",
-"Salamanca",
-56
-],
-"34052": [
-"Castrillo de Villavega",
-"Palencia",
-171
-],
-"19228": [
-"Puebla de Beleña",
-"Guadalajara",
-49
-],
-"10071": [
-"Descargamaría",
-"Cáceres",
-106
-],
-"08169": [
-"El Prat de Llobregat",
-"Barcelona",
-65030
-],
-"44211": [
-"Segura de los Baños",
-"Teruel",
-42
-],
-"08122": [
-"Mediona",
-"Barcelona",
-2517
-],
-"40168": [
-"Riaguas de San Bartolomé",
-"Segovia",
-29
-],
-"44062": [
-"Cañada Vellida",
-"Teruel",
-38
-],
-"16181": [
-"Rozalén del Monte",
-"Cuenca",
-58
-],
-"47034": [
-"Canillas de Esgueva",
-"Valladolid",
-69
-],
-"18124": [
-"Lújar",
-"Granada",
-483
-],
-"25087": [
-"Esterri de Cardós",
-"Lleida",
-62
-],
-"47170": [
-"Torre de Peñafiel",
-"Valladolid",
-48
-],
-"09251": [
-"Pancorbo",
-"Burgos",
-421
-],
-"19255": [
-"Setiles",
-"Guadalajara",
-86
-],
-"34246": [
-"Villovieco",
-"Palencia",
-68
-],
-"09230": [
-"Navas de Bureba",
-"Burgos",
-27
-],
-"48020": [
-"Bilbao",
-"Bizkaia",
-344127
-],
-"22190": [
-"El Pueyo de Araguás",
-"Huesca",
-168
-],
-"40178": [
-"San Cristóbal de la Vega",
-"Segovia",
-88
-],
-"04085": [
-"Somontín",
-"Almería",
-445
-],
-"19163": [
-"Luzón",
-"Guadalajara",
-65
-],
-"40201": [
-"Tolocirio",
-"Segovia",
-42
-],
-"44094": [
-"Cuevas Labradas",
-"Teruel",
-133
-],
-"47013": [
-"Barcial de la Loma",
-"Valladolid",
-96
-],
-"40164": [
-"Rapariegos",
-"Segovia",
-198
-],
-"05226": [
-"Santa María de los Caballeros",
-"Ávila",
-61
-],
-"47137": [
-"Roturas",
-"Valladolid",
-30
-],
-"19090": [
-"Cobeta",
-"Guadalajara",
-108
-],
-"49259": [
-"Villanueva de las Peras",
-"Zamora",
-86
-],
-"08073": [
-"Cornellà de Llobregat",
-"Barcelona",
-89039
-],
-"46259": [
-"Villargordo del Cabriel",
-"Valencia/València",
-602
-],
-"09241": [
-"Orbaneja Riopico",
-"Burgos",
-355
-],
-"02011": [
-"Ayna",
-"Albacete",
-582
-],
-"05153": [
-"Nava del Barco",
-"Ávila",
-87
-],
-"48071": [
-"Muskiz",
-"Bizkaia",
-7367
-],
-"49176": [
-"Riofrío de Aliste",
-"Zamora",
-632
-],
-"09375": [
-"Tamarón",
-"Burgos",
-44
-],
-"45168": [
-"Toledo",
-"Toledo",
-85085
-],
-"50033": [
-"Ardisa",
-"Zaragoza",
-74
-],
-"03127": [
-"Tàrbena",
-"Alicante",
-624
-],
-"19189": [
-"Mohernando",
-"Guadalajara",
-167
-],
-"28134": [
-"San Sebastián de los Reyes",
-"Madrid",
-91083
-],
-"42006": [
-"Alconaba",
-"Soria",
-199
-],
-"34001": [
-"Abarca de Campos",
-"Palencia",
-43
-],
-"08080": [
-"Fígols",
-"Barcelona",
-45
-],
-"44020": [
-"Alpeñés",
-"Teruel",
-20
-],
-"37343": [
-"Vallejera de Riofrío",
-"Salamanca",
-69
-],
-"44239": [
-"Valacloche",
-"Teruel",
-26
-],
-"44167": [
-"Obón",
-"Teruel",
-35
-],
-"05216": [
-"San Martín del Pimpollar",
-"Ávila",
-213
-],
-"16030": [
-"Bascuñana de San Pedro",
-"Cuenca",
-24
-],
-"47040": [
-"Castrobol",
-"Valladolid",
-56
-],
-"44034": [
-"Bañón",
-"Teruel",
-157
-],
-"45065": [
-"La Estrella",
-"Toledo",
-194
-],
-"45010": [
-"Aldeanueva de San Bartolomé",
-"Toledo",
-416
-],
-"35016": [
-"Las Palmas de Gran Canaria",
-"Las Palmas",
-378797
-],
-"19034": [
-"Anquela del Pedregal",
-"Guadalajara",
-26
-],
-"37169": [
-"Larrodrigo",
-"Salamanca",
-188
-],
-"28148": [
-"Torrejón de Ardoz",
-"Madrid",
-134733
-],
-"19110": [
-"Escamilla",
-"Guadalajara",
-63
-],
-"04061": [
-"Lúcar",
-"Almería",
-803
-],
-"26146": [
-"Soto en Cameros",
-"La Rioja",
-81
-],
-"50070": [
-"Calmarza",
-"Zaragoza",
-63
-],
-"16192": [
-"San Martín de Boniches",
-"Cuenca",
-46
-],
-"19289": [
-"Traíd",
-"Guadalajara",
-24
-],
-"37215": [
-"Nava de Sotrobal",
-"Salamanca",
-164
-],
-"49263": [
-"Villar de Fallaves",
-"Zamora",
-46
-],
-"35028": [
-"Tías",
-"Las Palmas",
-21083
-],
-"49007": [
-"Almaraz de Duero",
-"Zamora",
-401
-],
-"24033": [
-"Campo de Villavidel",
-"León",
-201
-],
-"19259": [
-"Somolinos",
-"Guadalajara",
-31
-],
-"39021": [
-"Cieza",
-"Cantabria",
-548
-],
-"05078": [
-"Fuentes de Año",
-"Ávila",
-92
-],
-"37242": [
-"Pelayos",
-"Salamanca",
-76
-],
-"09058": [
-"Buniel",
-"Burgos",
-602
-],
-"41086": [
-"San Juan de Aznalfarache",
-"Sevilla",
-22138
-],
-"42065": [
-"Cirujales del Río",
-"Soria",
-20
-],
-"50235": [
-"San Mateo de Gállego",
-"Zaragoza",
-3452
-],
-"42135": [
-"Oncala",
+"42212": [
+"Villasayas",
 "Soria",
 65
 ],
-"12005": [
-"L'Alcora",
-"Castellón/Castelló",
-10468
+"40059": [
+"Collado Hermoso",
+"Segovia",
+130
 ],
-"50221": [
-"Purujosa",
-"Zaragoza",
-27
-],
-"04026": [
-"Benitagla",
-"Almería",
-53
-],
-"26121": [
-"Rabanera",
-"La Rioja",
-31
-],
-"05177": [
-"Pajares de Adaja",
-"Ávila",
-127
+"11028": [
+"Puerto Real",
+"Cádiz",
+41963
 ],
 "34048": [
 "Castil de Vela",
 "Palencia",
 60
 ],
-"09175": [
-"Humada",
-"Burgos",
-118
-],
-"19157": [
-"Jirueque",
-"Guadalajara",
-49
-],
-"19096": [
-"Condemios de Arriba",
-"Guadalajara",
-106
-],
-"25196": [
-"Sant Esteve de la Sarga",
-"Lleida",
-123
-],
-"37022": [
-"Aldeaseca de la Frontera",
+"37182": [
+"Martinamor",
 "Salamanca",
-251
+77
 ],
-"19159": [
-"Ledanca",
-"Guadalajara",
-107
+"05066": [
+"Cuevas del Valle",
+"Ávila",
+523
 ],
-"47227": [
-"Villavellid",
-"Valladolid",
-50
+"48027": [
+"Durango",
+"Bizkaia",
+29609
 ],
-"45203": [
-"Yuncler",
-"Toledo",
-4582
+"05252": [
+"Valdecasa",
+"Ávila",
+61
 ],
-"42167": [
-"Santa María de Huerta",
-"Soria",
-250
+"16910": [
+"Villar y Velasco",
+"Cuenca",
+79
 ],
-"22090": [
-"Colungo",
-"Huesca",
-123
+"30019": [
+"Cieza",
+"Murcia",
+35298
 ],
-"09377": [
-"Tardajos",
-"Burgos",
-812
-],
-"31177": [
-"Murieta",
-"Navarra",
-347
-],
-"47141": [
-"Salvador de Zapardiel",
-"Valladolid",
+"34167": [
+"Santa Cecilia del Alcor",
+"Palencia",
 105
 ],
-"09425": [
-"Vilviestre del Pinar",
-"Burgos",
-528
+"48028": [
+"Ea",
+"Bizkaia",
+824
 ],
-"03139": [
-"Villajoyosa/la Vila Joiosa",
-"Alicante",
-34828
+"31008": [
+"Aguilar de Codés",
+"Navarra",
+76
 ],
-"19150": [
-"Hueva",
+"19255": [
+"Setiles",
 "Guadalajara",
-97
+86
 ],
-"34228": [
-"Villanuño de Valdavia",
-"Palencia",
-94
-],
-"49120": [
-"Molezuelas de la Carballeda",
-"Zamora",
-51
-],
-"09248": [
-"Palazuelos de la Sierra",
-"Burgos",
-92
-],
-"09082": [
-"Castildelgado",
-"Burgos",
-37
-],
-"50149": [
-"Luesma",
-"Zaragoza",
-38
-],
-"42202": [
-"Velilla de los Ajos",
-"Soria",
-18
-],
-"09220": [
-"Miraveche",
-"Burgos",
-94
-],
-"37118": [
-"Éjeme",
+"37157": [
+"Herguijuela de Ciudad Rodrigo",
 "Salamanca",
-126
+69
 ],
-"09032": [
-"Avellanosa de Muñó",
-"Burgos",
-100
-],
-"09059": [
-"Burgos",
-"Burgos",
-173483
-],
-"50275": [
-"Valmadrid",
-"Zaragoza",
-110
-],
-"43127": [
-"Riudecanyes",
-"Tarragona",
-1279
-],
-"36024": [
-"Lalín",
-"Pontevedra",
-20201
-],
-"40150": [
-"Orejana",
+"40144": [
+"Navares de las Cuevas",
 "Segovia",
-67
+22
 ],
-"50091": [
-"Las Cuerlas",
-"Zaragoza",
-39
-],
-"50035": [
-"Artieda",
-"Zaragoza",
-82
-],
-"05106": [
-"Hoyos de Miguel Muñoz",
+"05100": [
+"El Hornillo",
 "Ávila",
+270
+],
+"40006": [
+"Aldealcorvo",
+"Segovia",
+19
+],
+"22095": [
+"Chía",
+"Huesca",
+87
+],
+"37159": [
+"Herguijuela del Campo",
+"Salamanca",
+68
+],
+"47204": [
+"Villafranca de Duero",
+"Valladolid",
+251
+],
+"09446": [
+"Villamedianilla",
+"Burgos",
+9
+],
+"38019": [
+"Guía de Isora",
+"Santa Cruz de Tenerife",
+21711
+],
+"34176": [
+"Sotobañado y Priorato",
+"Palencia",
+155
+],
+"36038": [
+"Pontevedra",
+"Pontevedra",
+82828
+],
+"16068": [
+"Castillejo de Iniesta",
+"Cuenca",
+115
+],
+"05045": [
+"Cabizuela",
+"Ávila",
+85
+],
+"18181": [
+"Turón",
+"Granada",
+235
+],
+"42053": [
+"Carrascosa de Abajo",
+"Soria",
+17
+],
+"29057": [
+"Genalguacil",
+"Málaga",
+393
+],
+"44103": [
+"Formiche Alto",
+"Teruel",
+159
+],
+"44133": [
+"Lanzuela",
+"Teruel",
 25
+],
+"19189": [
+"Mohernando",
+"Guadalajara",
+167
+],
+"44011": [
+"Alcaine",
+"Teruel",
+46
+],
+"47137": [
+"Roturas",
+"Valladolid",
+30
+],
+"15028": [
+"Corcubión",
+"A Coruña",
+1670
+],
+"26054": [
+"Cornago",
+"La Rioja",
+310
+],
+"34184": [
+"Torremormojón",
+"Palencia",
+44
+],
+"16043": [
+"Campillos-Paravientos",
+"Cuenca",
+103
+],
+"37116": [
+"Doñinos de Ledesma",
+"Salamanca",
+64
+],
+"04045": [
+"Fiñana",
+"Almería",
+1978
 ],
 "09416": [
 "Valle de Zamanzas",
 "Burgos",
 46
 ],
-"22107": [
-"Fanlo",
-"Huesca",
-106
+"41009": [
+"Almadén de la Plata",
+"Sevilla",
+1326
 ],
-"09013": [
-"Altable",
-"Burgos",
-47
-],
-"49039": [
-"Casaseca de las Chanas",
-"Zamora",
-375
-],
-"05190": [
-"Pozanco",
-"Ávila",
-49
-],
-"19302": [
-"Valdegrudas",
-"Guadalajara",
-53
-],
-"28108": [
-"Pedrezuela",
-"Madrid",
-6307
-],
-"16128": [
-"Monreal del Llano",
+"16250": [
+"Villanueva de Guadamejud",
 "Cuenca",
-50
+64
 ],
-"19221": [
-"Piqueras",
+"30016": [
+"Cartagena",
+"Murcia",
+216961
+],
+"03045": [
+"Bolulla",
+"Alicante",
+413
+],
+"09206": [
+"Mazuela",
+"Burgos",
+58
+],
+"38024": [
+"Los Llanos de Aridane",
+"Santa Cruz de Tenerife",
+20551
+],
+"19081": [
+"Cendejas de la Torre",
 "Guadalajara",
-42
+24
 ],
-"29054": [
-"Fuengirola",
-"Málaga",
-83226
+"31100": [
+"Eulate",
+"Navarra",
+275
 ],
-"05247": [
-"La Torre",
-"Ávila",
-238
-],
-"49272": [
-"Villaveza de Valverde",
+"49120": [
+"Molezuelas de la Carballeda",
 "Zamora",
+51
+],
+"40089": [
+"Fuentesaúco de Fuentidueña",
+"Segovia",
+237
+],
+"37009": [
+"Alba de Yeltes",
+"Salamanca",
+211
+],
+"47216": [
+"Villán de Tordesillas",
+"Valladolid",
+128
+],
+"42197": [
+"Valderrodilla",
+"Soria",
+65
+],
+"37293": [
+"Santa María de Sando",
+"Salamanca",
+99
+],
+"49135": [
+"Muelas del Pan",
+"Zamora",
+588
+],
+"31121": [
+"Guirguillano",
+"Navarra",
 70
 ],
-"40091": [
-"Fuentesoto",
-"Segovia",
-101
+"47203": [
+"Villafrades de Campos",
+"Valladolid",
+61
 ],
-"42097": [
-"Gormaz",
-"Soria",
-25
+"26139": [
+"San Torcuato",
+"La Rioja",
+69
 ],
-"31203": [
-"Petilla de Aragón",
-"Navarra",
-30
+"44034": [
+"Bañón",
+"Teruel",
+157
 ],
-"09041": [
-"Barrio de Muñó",
+"50171": [
+"Moneva",
+"Zaragoza",
+115
+],
+"22202": [
+"Salas Bajas",
+"Huesca",
+190
+],
+"17037": [
+"Campelles",
+"Girona",
+162
+],
+"46096": [
+"Cerdà",
+"Valencia/València",
+351
+],
+"16181": [
+"Rozalén del Monte",
+"Cuenca",
+58
+],
+"50294": [
+"Villarroya del Campo",
+"Zaragoza",
+82
+],
+"28130": [
+"San Fernando de Henares",
+"Madrid",
+38904
+],
+"09485": [
+"Zuñeda",
 "Burgos",
-32
-],
-"05126": [
-"Mesegar de Corneja",
-"Ávila",
 57
 ],
-"12040": [
-"Castellón de la Plana/Castelló de la Plana",
-"Castellón/Castelló",
-171857
+"10077": [
+"Garciaz",
+"Cáceres",
+696
 ],
-"37289": [
-"San Muñoz",
-"Salamanca",
-210
+"47083": [
+"Matilla de los Caños",
+"Valladolid",
+99
 ],
-"11004": [
-"Algeciras",
-"Cádiz",
-122368
+"22075": [
+"Camporrélls",
+"Huesca",
+136
 ],
-"08166": [
-"La Pobla de Lillet",
+"08090": [
+"Gaià",
 "Barcelona",
-1079
+179
 ],
-"33075": [
-"Villanueva de Oscos",
-"Asturias",
-263
+"40025": [
+"Barbolla",
+"Segovia",
+141
 ],
-"25055": [
-"Biosca",
-"Lleida",
-182
+"44216": [
+"Teruel",
+"Teruel",
+35900
 ],
-"37225": [
-"Pajares de la Laguna",
-"Salamanca",
-104
+"08169": [
+"El Prat de Llobregat",
+"Barcelona",
+65030
 ],
-"09242": [
-"Padilla de Abajo",
+"05110": [
+"Lanzahíta",
+"Ávila",
+819
+],
+"26161": [
+"Valdemadera",
+"La Rioja",
+13
+],
+"49130": [
+"Morales de Valverde",
+"Zamora",
+165
+],
+"05113": [
+"Los Llanos de Tormes",
+"Ávila",
+62
+],
+"09166": [
+"Las Hormazas",
 "Burgos",
+98
+],
+"09086": [
+"Castrillo del Val",
+"Burgos",
+829
+],
+"16276": [
+"Yémeda",
+"Cuenca",
+17
+],
+"47046": [
+"Castroponce",
+"Valladolid",
+139
+],
+"42027": [
+"Arévalo de la Sierra",
+"Soria",
+72
+],
+"49018": [
+"Ayoó de Vidriales",
+"Zamora",
+273
+],
+"09378": [
+"Tejada",
+"Burgos",
+34
+],
+"42117": [
+"Molinos de Duero",
+"Soria",
+169
+],
+"49087": [
+"Gallegos del Río",
+"Zamora",
+478
+],
+"16902": [
+"Valdetórtola",
+"Cuenca",
+127
+],
+"16270": [
+"Villarrubio",
+"Cuenca",
+189
+],
+"49233": [
+"Vegalatrave",
+"Zamora",
+81
+],
+"17205": [
+"Ullastret",
+"Girona",
+250
+],
+"44094": [
+"Cuevas Labradas",
+"Teruel",
+133
+],
+"10117": [
+"Marchagaz",
+"Cáceres",
+243
+],
+"09100": [
+"Cerratón de Juarros",
+"Burgos",
+55
+],
+"16160": [
+"Pineda de Gigüela",
+"Cuenca",
+62
+],
+"44024": [
+"Anadón",
+"Teruel",
+33
+],
+"09010": [
+"Alcocero de Mola",
+"Burgos",
+40
+],
+"05118": [
+"Mancera de Arriba",
+"Ávila",
 70
 ],
 "34192": [
@@ -87009,80 +83261,4015 @@
 "Palencia",
 84
 ],
-"08101": [
-"L'Hospitalet de Llobregat",
+"06017": [
+"Baterno",
+"Badajoz",
+248
+],
+"16017": [
+"Almodóvar del Pinar",
+"Cuenca",
+386
+],
+"40163": [
+"Puebla de Pedraza",
+"Segovia",
+48
+],
+"26063": [
+"Fonzaleche",
+"La Rioja",
+138
+],
+"04087": [
+"Suflí",
+"Almería",
+203
+],
+"03085": [
+"Llíber",
+"Alicante",
+967
+],
+"08112": [
+"Manlleu",
 "Barcelona",
-265444
+20883
 ],
-"42195": [
-"Valdenebro",
-"Soria",
-90
+"18154": [
+"La Peza",
+"Granada",
+1149
 ],
-"31008": [
-"Aguilar de Codés",
-"Navarra",
-76
+"16040": [
+"Buenache de la Sierra",
+"Cuenca",
+106
 ],
-"10117": [
-"Marchagaz",
-"Cáceres",
-243
-],
-"30027": [
-"Molina de Segura",
-"Murcia",
-74762
-],
-"09407": [
-"Valmala",
+"09281": [
+"Quintana del Pidio",
 "Burgos",
-27
+150
 ],
-"50257": [
-"Torralba de Ribota",
+"45203": [
+"Yuncler",
+"Toledo",
+4582
+],
+"10071": [
+"Descargamaría",
+"Cáceres",
+106
+],
+"23007": [
+"Arjonilla",
+"Jaén",
+3535
+],
+"50045": [
+"Belchite",
 "Zaragoza",
-168
+1533
 ],
-"24115": [
-"Ponferrada",
-"León",
-63052
+"05176": [
+"Padiernos",
+"Ávila",
+287
 ],
-"34202": [
-"Villabasta de Valdavia",
+"34041": [
+"Calahorra de Boedo",
 "Palencia",
-34
+89
 ],
-"37063": [
-"La Cabeza de Béjar",
+"25002": [
+"Àger",
+"Lleida",
+580
+],
+"46235": [
+"Sueca",
+"Valencia/València",
+27738
+],
+"09248": [
+"Palazuelos de la Sierra",
+"Burgos",
+92
+],
+"19110": [
+"Escamilla",
+"Guadalajara",
+63
+],
+"09120": [
+"Encío",
+"Burgos",
+43
+],
+"25061": [
+"Cabó",
+"Lleida",
+98
+],
+"16126": [
+"Mira",
+"Cuenca",
+924
+],
+"19210": [
+"Paredes de Sigüenza",
+"Guadalajara",
+23
+],
+"39093": [
+"Valdeprado del Río",
+"Cantabria",
+322
+],
+"42009": [
+"Aldealafuente",
+"Soria",
+80
+],
+"37264": [
+"Puerto Seguro",
 "Salamanca",
+61
+],
+"44244": [
+"Valdelinares",
+"Teruel",
+78
+],
+"42100": [
+"Hinojosa del Campo",
+"Soria",
+26
+],
+"31170": [
+"Mirafuentes",
+"Navarra",
+59
+],
+"34133": [
+"Población de Cerrato",
+"Palencia",
+107
+],
+"50079": [
+"Cervera de la Cañada",
+"Zaragoza",
+264
+],
+"19250": [
+"Santiuste",
+"Guadalajara",
+14
+],
+"33022": [
+"Degaña",
+"Asturias",
+821
+],
+"42071": [
+"Cubo de la Solana",
+"Soria",
+166
+],
+"41058": [
+"Mairena del Alcor",
+"Sevilla",
+23938
+],
+"40150": [
+"Orejana",
+"Segovia",
+67
+],
+"03039": [
+"Benimassot",
+"Alicante",
+93
+],
+"37180": [
+"El Manzano",
+"Salamanca",
+62
+],
+"34035": [
+"Boadilla de Rioseco",
+"Palencia",
+111
+],
+"31184": [
+"Oco",
+"Navarra",
+73
+],
+"08267": [
+"Sentmenat",
+"Barcelona",
+9417
+],
+"42116": [
+"Miño de San Esteban",
+"Soria",
+44
+],
+"16249": [
+"Villamayor de Santiago",
+"Cuenca",
+2433
+],
+"50096": [
+"Embid de Ariza",
+"Zaragoza",
+31
+],
+"03133": [
+"Torrevieja",
+"Alicante",
+83547
+],
+"44088": [
+"La Cuba",
+"Teruel",
+42
+],
+"47013": [
+"Barcial de la Loma",
+"Valladolid",
+96
+],
+"03061": [
+"Daya Nueva",
+"Alicante",
+1758
+],
+"02040": [
+"Hoya-Gonzalo",
+"Albacete",
+561
+],
+"10055": [
+"Casas del Monte",
+"Cáceres",
+775
+],
+"45113": [
+"Los Navalucillos",
+"Toledo",
+1987
+],
+"42083": [
+"Frechilla de Almazán",
+"Soria",
+21
+],
+"24009": [
+"Balboa",
+"León",
+271
+],
+"42089": [
+"Fuentelsaz de Soria",
+"Soria",
+63
+],
+"16264": [
+"Villarejo de Fuentes",
+"Cuenca",
+392
+],
+"50037": [
+"Atea",
+"Zaragoza",
+141
+],
+"01059": [
+"Vitoria-Gasteiz",
+"Araba/Álava",
+253672
+],
+"46124": [
+"Fontanars dels Alforins",
+"Valencia/València",
+953
+],
+"09101": [
+"Ciadoncha",
+"Burgos",
+78
+],
+"50214": [
+"Pomer",
+"Zaragoza",
+26
+],
+"03901": [
+"Els Poblets",
+"Alicante",
+2735
+],
+"37269": [
+"Robleda",
+"Salamanca",
+458
+],
+"29069": [
+"Marbella",
+"Málaga",
+150725
+],
+"50149": [
+"Luesma",
+"Zaragoza",
+38
+],
+"50238": [
+"Santa Eulalia de Gállego",
+"Zaragoza",
+102
+],
+"44176": [
+"Palomar de Arroyos",
+"Teruel",
+172
+],
+"47016": [
+"Benafarces",
+"Valladolid",
+68
+],
+"25244": [
+"Vilagrassa",
+"Lleida",
+605
+],
+"26082": [
+"Laguna de Cameros",
+"La Rioja",
+109
+],
+"18907": [
+"Valle del Zalabí",
+"Granada",
+2087
+],
+"42204": [
+"Viana de Duero",
+"Soria",
+54
+],
+"05267": [
+"Zapardiel de la Ribera",
+"Ávila",
+92
+],
+"04079": [
+"Roquetas de Mar",
+"Almería",
+102881
+],
+"37281": [
+"Sanchón de la Sagrada",
+"Salamanca",
+37
+],
+"31159": [
+"Lumbier",
+"Navarra",
+1297
+],
+"09091": [
+"Castrojeriz",
+"Burgos",
+767
+],
+"46031": [
+"Alginet",
+"Valencia/València",
+14219
+],
+"40056": [
+"Cobos de Fuentidueña",
+"Segovia",
+42
+],
+"42041": [
+"Buberos",
+"Soria",
+29
+],
+"45165": [
+"Talavera de la Reina",
+"Toledo",
+83247
+],
+"50086": [
+"Codos",
+"Zaragoza",
+232
+],
+"34124": [
+"Payo de Ojeda",
+"Palencia",
+63
+],
+"26110": [
+"Ojacastro",
+"La Rioja",
+187
+],
+"19249": [
+"San Andrés del Rey",
+"Guadalajara",
+36
+],
+"46159": [
+"Manises",
+"Valencia/València",
+31170
+],
+"44181": [
+"Peralejos",
+"Teruel",
+85
+],
+"16048": [
+"Cañamares",
+"Cuenca",
+445
+],
+"45010": [
+"Aldeanueva de San Bartolomé",
+"Toledo",
+416
+],
+"19172": [
+"Masegoso de Tajuña",
+"Guadalajara",
 57
 ],
-"08127": [
-"Monistrol de Montserrat",
-"Barcelona",
-3166
+"04094": [
+"Turrillas",
+"Almería",
+270
 ],
-"50040": [
-"Badules",
+"09243": [
+"Padilla de Arriba",
+"Burgos",
+84
+],
+"08002": [
+"Aguilar de Segarra",
+"Barcelona",
+287
+],
+"42023": [
+"Alpanseque",
+"Soria",
+53
+],
+"41095": [
+"Utrera",
+"Sevilla",
+51402
+],
+"50069": [
+"Calcena",
 "Zaragoza",
 74
+],
+"09306": [
+"Rebolledo de la Torre",
+"Burgos",
+94
+],
+"31203": [
+"Petilla de Aragón",
+"Navarra",
+30
+],
+"26095": [
+"Matute",
+"La Rioja",
+93
+],
+"42086": [
+"Fuentecambrón",
+"Soria",
+33
+],
+"42219": [
+"Yelo",
+"Soria",
+44
+],
+"17125": [
+"Pardines",
+"Girona",
+165
+],
+"42201": [
+"Velilla de la Sierra",
+"Soria",
+28
+],
+"42182": [
+"Taroda",
+"Soria",
+46
+],
+"22164": [
+"Olvena",
+"Huesca",
+67
+],
+"19003": [
+"Adobes",
+"Guadalajara",
+28
+],
+"24041": [
+"Carucedo",
+"León",
+501
+],
+"19111": [
+"Escariche",
+"Guadalajara",
+186
+],
+"41086": [
+"San Juan de Aznalfarache",
+"Sevilla",
+22138
+],
+"37030": [
+"Añover de Tormes",
+"Salamanca",
+89
+],
+"47008": [
+"Almenara de Adaja",
+"Valladolid",
+23
+],
+"48071": [
+"Muskiz",
+"Bizkaia",
+7367
+],
+"40127": [
+"Membibre de la Hoz",
+"Segovia",
+39
+],
+"12063": [
+"Fuente la Reina",
+"Castellón/Castelló",
+58
+],
+"43144": [
+"La Secuita",
+"Tarragona",
+1765
+],
+"31139": [
+"Lana",
+"Navarra",
+155
+],
+"25215": [
+"Talarn",
+"Lleida",
+562
+],
+"21012": [
+"Berrocal",
+"Huelva",
+302
+],
+"31251": [
+"Viana",
+"Navarra",
+4366
+],
+"43148": [
+"Tarragona",
+"Tarragona",
+134883
+],
+"22207": [
+"San Juan de Plan",
+"Huesca",
+158
+],
+"22106": [
+"Fago",
+"Huesca",
+25
+],
+"40191": [
+"Santo Tomé del Puerto",
+"Segovia",
+252
+],
+"31035": [
+"Armañanzas",
+"Navarra",
+51
+],
+"34109": [
+"Moratinos",
+"Palencia",
+63
+],
+"50275": [
+"Valmadrid",
+"Zaragoza",
+110
+],
+"46041": [
+"Aras de los Olmos",
+"Valencia/València",
+380
+],
+"50286": [
+"Villalba de Perejil",
+"Zaragoza",
+100
+],
+"47227": [
+"Villavellid",
+"Valladolid",
+50
+],
+"11006": [
+"Arcos de la Frontera",
+"Cádiz",
+30953
+],
+"30039": [
+"Totana",
+"Murcia",
+32329
+],
+"50138": [
+"Lechón",
+"Zaragoza",
+47
+],
+"19070": [
+"Casa de Uceda",
+"Guadalajara",
+92
+],
+"19266": [
+"Tendilla",
+"Guadalajara",
+315
+],
+"20079": [
+"Zarautz",
+"Gipuzkoa",
+23101
+],
+"16104": [
+"Hontecillas",
+"Cuenca",
+62
+],
+"48058": [
+"Mallabia",
+"Bizkaia",
+1185
+],
+"37380": [
+"Zarapicos",
+"Salamanca",
+60
+],
+"21041": [
+"Huelva",
+"Huelva",
+141854
+],
+"43151": [
+"La Torre de Fontaubella",
+"Tarragona",
+125
+],
+"22028": [
+"Ansó",
+"Huesca",
+406
+],
+"03006": [
+"Alcalalí",
+"Alicante",
+1349
+],
+"31146": [
+"Leache/Leatxe",
+"Navarra",
+32
+],
+"19193": [
+"Montarrón",
+"Guadalajara",
+26
+],
+"07033": [
+"Manacor",
+"Illes Balears",
+45352
 ],
 "24005": [
 "La Antigua",
 "León",
 333
 ],
-"14073": [
-"Villaviciosa de Córdoba",
+"43018": [
+"Arnes",
+"Tarragona",
+448
+],
+"49188": [
+"San Esteban del Molar",
+"Zamora",
+108
+],
+"09334": [
+"Salinillas de Bureba",
+"Burgos",
+50
+],
+"09052": [
+"Berzosa de Bureba",
+"Burgos",
+27
+],
+"04061": [
+"Lúcar",
+"Almería",
+803
+],
+"46145": [
+"Xàtiva",
+"Valencia/València",
+29637
+],
+"28014": [
+"Arganda del Rey",
+"Madrid",
+57553
+],
+"44129": [
+"Jatiel",
+"Teruel",
+46
+],
+"08184": [
+"Rubí",
+"Barcelona",
+79007
+],
+"09013": [
+"Altable",
+"Burgos",
+47
+],
+"44136": [
+"Lidón",
+"Teruel",
+53
+],
+"05245": [
+"Tornadizos de Ávila",
+"Ávila",
+451
+],
+"09413": [
+"Valle de Valdebezana",
+"Burgos",
+459
+],
+"44044": [
+"Bordón",
+"Teruel",
+111
+],
+"18087": [
+"Granada",
+"Granada",
+228682
+],
+"24069": [
+"Escobar de Campos",
+"León",
+31
+],
+"44121": [
+"Gúdar",
+"Teruel",
+73
+],
+"49201": [
+"Santa Croya de Tera",
+"Zamora",
+291
+],
+"47062": [
+"Fombellida",
+"Valladolid",
+181
+],
+"13034": [
+"Ciudad Real",
+"Ciudad Real",
+74850
+],
+"16163": [
+"Portilla",
+"Cuenca",
+58
+],
+"40224": [
+"Ventosilla y Tejadilla",
+"Segovia",
+18
+],
+"50080": [
+"Cerveruela",
+"Zaragoza",
+39
+],
+"37379": [
+"Zamayón",
+"Salamanca",
+197
+],
+"40092": [
+"Fuentidueña",
+"Segovia",
+135
+],
+"16217": [
+"Tribaldos",
+"Cuenca",
+99
+],
+"26169": [
+"Villanueva de Cameros",
+"La Rioja",
+72
+],
+"44003": [
+"Aguatón",
+"Teruel",
+16
+],
+"43134": [
+"El Rourell",
+"Tarragona",
+395
+],
+"05117": [
+"Mamblas",
+"Ávila",
+198
+],
+"46097": [
+"Cofrentes",
+"Valencia/València",
+1112
+],
+"49167": [
+"Pueblica de Valverde",
+"Zamora",
+182
+],
+"49259": [
+"Villanueva de las Peras",
+"Zamora",
+86
+],
+"26176": [
+"Villaverde de Rioja",
+"La Rioja",
+55
+],
+"19223": [
+"Poveda de la Sierra",
+"Guadalajara",
+116
+],
+"24125": [
+"Quintana y Congosto",
+"León",
+398
+],
+"43905": [
+"Salou",
+"Tarragona",
+29028
+],
+"23060": [
+"Martos",
+"Jaén",
+24329
+],
+"50148": [
+"Luesia",
+"Zaragoza",
+333
+],
+"50297": [
+"Zaragoza",
+"Zaragoza",
+673010
+],
+"24218": [
+"Villanueva de las Manzanas",
+"León",
+499
+],
+"40168": [
+"Riaguas de San Bartolomé",
+"Segovia",
+29
+],
+"12102": [
+"Santa Magdalena de Pulpis",
+"Castellón/Castelló",
+776
+],
+"26131": [
+"San Millán de Yécora",
+"La Rioja",
+34
+],
+"43171": [
+"Vila-seca",
+"Tarragona",
+22681
+],
+"04022": [
+"Bédar",
+"Almería",
+1009
+],
+"44066": [
+"Castel de Cabra",
+"Teruel",
+95
+],
+"42018": [
+"Almaluez",
+"Soria",
+132
+],
+"19045": [
+"Auñón",
+"Guadalajara",
+151
+],
+"26067": [
+"Gallinero de Cameros",
+"La Rioja",
+17
+],
+"05228": [
+"Santiago del Collado",
+"Ávila",
+171
+],
+"40047": [
+"Castro de Fuentidueña",
+"Segovia",
+47
+],
+"03011": [
+"L'Alfàs del Pi",
+"Alicante",
+20668
+],
+"10008": [
+"Alcántara",
+"Cáceres",
+1361
+],
+"35011": [
+"Ingenio",
+"Las Palmas",
+31932
+],
+"47049": [
+"Cervillego de la Cruz",
+"Valladolid",
+91
+],
+"15065": [
+"Padrón",
+"A Coruña",
+8349
+],
+"19039": [
+"Argecilla",
+"Guadalajara",
+70
+],
+"17038": [
+"Campllong",
+"Girona",
+535
+],
+"19334": [
+"Zarzuela de Jadraque",
+"Guadalajara",
+54
+],
+"19017": [
+"Algora",
+"Guadalajara",
+80
+],
+"28016": [
+"El Atazar",
+"Madrid",
+107
+],
+"04035": [
+"Cuevas del Almanzora",
+"Almería",
+14790
+],
+"15079": [
+"Santiso",
+"A Coruña",
+1509
+],
+"09345": [
+"Santa Cruz de la Salceda",
+"Burgos",
+139
+],
+"49228": [
+"Valdefinjas",
+"Zamora",
+61
+],
+"26016": [
+"Arenzana de Arriba",
+"La Rioja",
+36
+],
+"05060": [
+"Cisla",
+"Ávila",
+102
+],
+"26173": [
+"Villarroya",
+"La Rioja",
+5
+],
+"34094": [
+"Ledigos",
+"Palencia",
+64
+],
+"26088": [
+"Leza de Río Leza",
+"La Rioja",
+40
+],
+"08177": [
+"La Quar",
+"Barcelona",
+47
+],
+"26032": [
+"Brieva de Cameros",
+"La Rioja",
+46
+],
+"19186": [
+"Mirabueno",
+"Guadalajara",
+83
+],
+"09129": [
+"Fresneda de la Sierra Tirón",
+"Burgos",
+94
+],
+"16215": [
+"Tragacete",
+"Cuenca",
+277
+],
+"19159": [
+"Ledanca",
+"Guadalajara",
+107
+],
+"22235": [
+"Torres de Alcanadre",
+"Huesca",
+85
+],
+"09906": [
+"Merindad de Río Ubierna",
+"Burgos",
+1392
+],
+"43155": [
+"Tortosa",
+"Tarragona",
+33890
+],
+"17160": [
+"Sant Feliu de Guíxols",
+"Girona",
+22149
+],
+"40016": [
+"Aldeonte",
+"Segovia",
+55
+],
+"49176": [
+"Riofrío de Aliste",
+"Zamora",
+632
+],
+"06058": [
+"La Garrovilla",
+"Badajoz",
+2317
+],
+"13025": [
+"Cabezarados",
+"Ciudad Real",
+300
+],
+"44204": [
+"Saldón",
+"Teruel",
+22
+],
+"50054": [
+"Bordalba",
+"Zaragoza",
+49
+],
+"24029": [
+"Cabrillanes",
+"León",
+713
+],
+"09419": [
+"Valluércanes",
+"Burgos",
+67
+],
+"17074": [
+"Fortià",
+"Girona",
+778
+],
+"09001": [
+"Abajas",
+"Burgos",
+29
+],
+"43127": [
+"Riudecanyes",
+"Tarragona",
+1279
+],
+"42195": [
+"Valdenebro",
+"Soria",
+90
+],
+"22232": [
+"Torralba de Aragón",
+"Huesca",
+105
+],
+"34024": [
+"Baquerín de Campos",
+"Palencia",
+27
+],
+"44163": [
+"Noguera de Albarracín",
+"Teruel",
+138
+],
+"37368": [
+"Villasdardo",
+"Salamanca",
+23
+],
+"08205": [
+"Sant Cugat del Vallès",
+"Barcelona",
+95725
+],
+"49147": [
+"Peleagonzalo",
+"Zamora",
+270
+],
+"50155": [
+"Malanquilla",
+"Zaragoza",
+90
+],
+"09425": [
+"Vilviestre del Pinar",
+"Burgos",
+528
+],
+"40214": [
+"Valseca",
+"Segovia",
+223
+],
+"44063": [
+"Cañizar del Olivar",
+"Teruel",
+103
+],
+"10170": [
+"Santiago del Campo",
+"Cáceres",
+239
+],
+"16176": [
+"Rada de Haro",
+"Cuenca",
+49
+],
+"44250": [
+"Veguillas de la Sierra",
+"Teruel",
+21
+],
+"34169": [
+"Santervás de la Vega",
+"Palencia",
+420
+],
+"50239": [
+"Santed",
+"Zaragoza",
+66
+],
+"03007": [
+"Alcocer de Planes",
+"Alicante",
+254
+],
+"42185": [
+"Torreblacos",
+"Soria",
+26
+],
+"18025": [
+"Beas de Guadix",
+"Granada",
+319
+],
+"45022": [
+"Buenaventura",
+"Toledo",
+403
+],
+"37056": [
+"La Bouza",
+"Salamanca",
+57
+],
+"19116": [
+"Estriégana",
+"Guadalajara",
+12
+],
+"04051": [
+"Huécija",
+"Almería",
+503
+],
+"09027": [
+"Arraya de Oca",
+"Burgos",
+45
+],
+"22055": [
+"Berbegal",
+"Huesca",
+335
+],
+"33031": [
+"Langreo",
+"Asturias",
+38262
+],
+"05188": [
+"Poveda",
+"Ávila",
+43
+],
+"22050": [
+"Barbuñales",
+"Huesca",
+98
+],
+"09104": [
+"Cilleruelo de Arriba",
+"Burgos",
+43
+],
+"04085": [
+"Somontín",
+"Almería",
+445
+],
+"42001": [
+"Abejar",
+"Soria",
+273
+],
+"16034": [
+"Belmontejo",
+"Cuenca",
+141
+],
+"16135": [
+"Moya",
+"Cuenca",
+128
+],
+"47091": [
+"Monasterio de Vega",
+"Valladolid",
+81
+],
+"49152": [
+"Pereruela",
+"Zamora",
+521
+],
+"36053": [
+"Soutomaior",
+"Pontevedra",
+7543
+],
+"24086": [
+"Joarilla de las Matas",
+"León",
+259
+],
+"19254": [
+"Selas",
+"Guadalajara",
+40
+],
+"35026": [
+"Telde",
+"Las Palmas",
+102472
+],
+"49243": [
+"Villaferrueña",
+"Zamora",
+107
+],
+"28120": [
+"Rascafría",
+"Madrid",
+1736
+],
+"05191": [
+"Pradosegar",
+"Ávila",
+122
+],
+"06111": [
+"Rena",
+"Badajoz",
+610
+],
+"09128": [
+"Frandovínez",
+"Burgos",
+97
+],
+"28022": [
+"Boadilla del Monte",
+"Madrid",
+62627
+],
+"44220": [
+"Torralba de los Sisones",
+"Teruel",
+151
+],
+"37307": [
+"Serradilla del Llano",
+"Salamanca",
+144
+],
+"44020": [
+"Alpeñés",
+"Teruel",
+20
+],
+"16206": [
+"Tinajas",
+"Cuenca",
+196
+],
+"09276": [
+"La Puebla de Arganzón",
+"Burgos",
+526
+],
+"05108": [
+"Junciana",
+"Ávila",
+39
+],
+"08236": [
+"Sant Quintí de Mediona",
+"Barcelona",
+2393
+],
+"31110": [
+"Gallipienzo/Galipentzu",
+"Navarra",
+103
+],
+"04072": [
+"Partaloa",
+"Almería",
+1003
+],
+"42157": [
+"La Riba de Escalote",
+"Soria",
+9
+],
+"05070": [
+"Donvidas",
+"Ávila",
+30
+],
+"37204": [
+"Morasverdes",
+"Salamanca",
+232
+],
+"37255": [
+"Pizarral",
+"Salamanca",
+49
+],
+"49088": [
+"Gamones",
+"Zamora",
+94
+],
+"44268": [
+"La Zoma",
+"Teruel",
+30
+],
+"49169": [
+"Quintanilla del Olmo",
+"Zamora",
+44
+],
+"43014": [
+"Amposta",
+"Tarragona",
+21807
+],
+"05096": [
+"La Hija de Dios",
+"Ávila",
+86
+],
+"31112": [
+"Garaioa",
+"Navarra",
+91
+],
+"08122": [
+"Mediona",
+"Barcelona",
+2517
+],
+"49190": [
+"San Martín de Valderaduey",
+"Zamora",
+57
+],
+"50258": [
+"Torralbilla",
+"Zaragoza",
+51
+],
+"03062": [
+"Daya Vieja",
+"Alicante",
+683
+],
+"05215": [
+"San Martín de la Vega del Alberche",
+"Ávila",
+162
+],
+"19235": [
+"Riba de Saelices",
+"Guadalajara",
+115
+],
+"05139": [
+"Muñogrande",
+"Ávila",
+73
+],
+"50133": [
+"Lagata",
+"Zaragoza",
+109
+],
+"44092": [
+"El Cuervo",
+"Teruel",
+72
+],
+"37336": [
+"Valdemierque",
+"Salamanca",
+60
+],
+"49256": [
+"Villanázar",
+"Zamora",
+274
+],
+"47141": [
+"Salvador de Zapardiel",
+"Valladolid",
+105
+],
+"08238": [
+"Sant Quirze del Vallès",
+"Barcelona",
+20180
+],
+"47028": [
+"Cabezón de Valderaduey",
+"Valladolid",
+42
+],
+"22133": [
+"Labuerda",
+"Huesca",
+146
+],
+"37106": [
+"Cipérez",
+"Salamanca",
+247
+],
+"34052": [
+"Castrillo de Villavega",
+"Palencia",
+171
+],
+"04084": [
+"Sierro",
+"Almería",
+384
+],
+"07036": [
+"Marratxí",
+"Illes Balears",
+38902
+],
+"50093": [
+"Chodes",
+"Zaragoza",
+96
+],
+"49086": [
+"Gallegos del Pan",
+"Zamora",
+111
+],
+"47099": [
+"La Mudarra",
+"Valladolid",
+165
+],
+"17109": [
+"Montagut i Oix",
+"Girona",
+958
+],
+"37114": [
+"Chagarcía Medianero",
+"Salamanca",
+62
+],
+"42176": [
+"Tajahuerce",
+"Soria",
+24
+],
+"50016": [
+"Aldehuela de Liestos",
+"Zaragoza",
+52
+],
+"48036": [
+"Galdakao",
+"Bizkaia",
+29285
+],
+"44102": [
+"Fonfría",
+"Teruel",
+30
+],
+"49183": [
+"Salce",
+"Zamora",
+89
+],
+"25079": [
+"Cubells",
+"Lleida",
+356
+],
+"37063": [
+"La Cabeza de Béjar",
+"Salamanca",
+57
+],
+"10120": [
+"Mesas de Ibor",
+"Cáceres",
+157
+],
+"49160": [
+"Pobladura de Valderaduey",
+"Zamora",
+37
+],
+"37366": [
+"Villarmuerto",
+"Salamanca",
+39
+],
+"12018": [
+"Azuébar",
+"Castellón/Castelló",
+318
+],
+"22203": [
+"Salillas",
+"Huesca",
+102
+],
+"09905": [
+"Valle de Sedano",
+"Burgos",
+417
+],
+"08202": [
+"Sant Celoni",
+"Barcelona",
+18285
+],
+"22160": [
+"Naval",
+"Huesca",
+263
+],
+"34147": [
+"Renedo de la Vega",
+"Palencia",
+198
+],
+"16088": [
+"Fuentelespino de Moya",
+"Cuenca",
+103
+],
+"05224": [
+"Santa María del Arroyo",
+"Ávila",
+111
+],
+"24089": [
+"León",
+"León",
+120951
+],
+"24022": [
+"Borrenes",
+"León",
+306
+],
+"16202": [
+"Talayuelas",
+"Cuenca",
+856
+],
+"09347": [
+"Santa Gadea del Cid",
+"Burgos",
+155
+],
+"39052": [
+"Piélagos",
+"Cantabria",
+26279
+],
+"19136": [
+"Hijes",
+"Guadalajara",
+19
+],
+"09050": [
+"Berberana",
+"Burgos",
+52
+],
+"37004": [
+"Ahigal de Villarino",
+"Salamanca",
+27
+],
+"34009": [
+"Amayuelas de Arriba",
+"Palencia",
+40
+],
+"19154": [
+"Las Inviernas",
+"Guadalajara",
+61
+],
+"50040": [
+"Badules",
+"Zaragoza",
+74
+],
+"49085": [
+"Galende",
+"Zamora",
+973
+],
+"24158": [
+"Santa María de Ordás",
+"León",
+333
+],
+"10063": [
+"Cerezo",
+"Cáceres",
+151
+],
+"26101": [
+"Muro en Cameros",
+"La Rioja",
+35
+],
+"47169": [
+"Torre de Esgueva",
+"Valladolid",
+60
+],
+"05018": [
+"Avellaneda",
+"Ávila",
+27
+],
+"47142": [
+"San Cebrián de Mazote",
+"Valladolid",
+114
+],
+"50011": [
+"Albeta",
+"Zaragoza",
+144
+],
+"12127": [
+"Vallibona",
+"Castellón/Castelló",
+61
+],
+"44236": [
+"Tronchón",
+"Teruel",
+61
+],
+"19104": [
+"Chequilla",
+"Guadalajara",
+16
+],
+"22151": [
+"Loscorrales",
+"Huesca",
+98
+],
+"19238": [
+"Riofrío del Llano",
+"Guadalajara",
+58
+],
+"05198": [
+"Salvadiós",
+"Ávila",
+74
+],
+"26012": [
+"Almarza de Cameros",
+"La Rioja",
+37
+],
+"42173": [
+"Soria",
+"Soria",
+39450
+],
+"34046": [
+"Cardeñosa de Volpejera",
+"Palencia",
+54
+],
+"24018": [
+"Bercianos del Real Camino",
+"León",
+187
+],
+"08245": [
+"Santa Coloma de Gramenet",
+"Barcelona",
+117981
+],
+"11008": [
+"Los Barrios",
+"Cádiz",
+24069
+],
+"42155": [
+"Retortillo de Soria",
+"Soria",
+152
+],
+"04028": [
+"Bentarique",
+"Almería",
+239
+],
+"16272": [
+"Villas de la Ventosa",
+"Cuenca",
+210
+],
+"18140": [
+"Motril",
+"Granada",
+58798
+],
+"12027": [
+"Benicarló",
+"Castellón/Castelló",
+27780
+],
+"10042": [
+"Campillo de Deleitosa",
+"Cáceres",
+81
+],
+"34246": [
+"Villovieco",
+"Palencia",
+68
+],
+"42129": [
+"Navaleno",
+"Soria",
+745
+],
+"09034": [
+"Los Balbases",
+"Burgos",
+316
+],
+"34037": [
+"Buenavista de Valdavia",
+"Palencia",
+311
+],
+"19182": [
+"La Mierla",
+"Guadalajara",
+38
+],
+"47059": [
+"Curiel de Duero",
+"Valladolid",
+112
+],
+"16247": [
+"Villalgordo del Marquesado",
+"Cuenca",
+66
+],
+"16246": [
+"Villalba del Rey",
+"Cuenca",
+481
+],
+"19088": [
+"Ciruelas",
+"Guadalajara",
+120
+],
+"09407": [
+"Valmala",
+"Burgos",
+27
+],
+"29094": [
+"Vélez-Málaga",
+"Málaga",
+83899
+],
+"24199": [
+"Vegaquemada",
+"León",
+428
+],
+"42015": [
+"Alentisque",
+"Soria",
+26
+],
+"50212": [
+"Pleitas",
+"Zaragoza",
+38
+],
+"44151": [
+"Molinos",
+"Teruel",
+227
+],
+"34185": [
+"Triollo",
+"Palencia",
+75
+],
+"19146": [
+"La Huerce",
+"Guadalajara",
+54
+],
+"47089": [
+"Melgar de Arriba",
+"Valladolid",
+168
+],
+"44019": [
+"Alobras",
+"Teruel",
+67
+],
+"05040": [
+"Bularros",
+"Ávila",
+59
+],
+"37334": [
+"Valdelageve",
+"Salamanca",
+66
+],
+"42008": [
+"Alcubilla de las Peñas",
+"Soria",
+54
+],
+"02027": [
+"Corral-Rubio",
+"Albacete",
+300
+],
+"16116": [
+"Lagunaseca",
+"Cuenca",
+55
+],
+"03014": [
+"Alicante/Alacant",
+"Alicante",
+338577
+],
+"13005": [
+"Alcázar de San Juan",
+"Ciudad Real",
+30516
+],
+"09219": [
+"Miranda de Ebro",
+"Burgos",
+35239
+],
+"41017": [
+"Bormujos",
+"Sevilla",
+22536
+],
+"15083": [
+"Toques",
+"A Coruña",
+1089
+],
+"17012": [
+"Avinyonet de Puigventós",
+"Girona",
+1676
+],
+"26104": [
+"Navajún",
+"La Rioja",
+9
+],
+"07005": [
+"Andratx",
+"Illes Balears",
+11735
+],
+"50087": [
+"Contamina",
+"Zaragoza",
+31
+],
+"10097": [
+"Higuera",
+"Cáceres",
+104
+],
+"44036": [
+"Bea",
+"Teruel",
+33
+],
+"34156": [
+"Riberos de la Cueza",
+"Palencia",
+57
+],
+"49223": [
+"Trabazos",
+"Zamora",
+855
+],
+"34130": [
+"Piña de Campos",
+"Palencia",
+199
+],
+"50003": [
+"Agón",
+"Zaragoza",
+139
+],
+"37215": [
+"Nava de Sotrobal",
+"Salamanca",
+164
+],
+"49273": [
+"Viñas",
+"Zamora",
+160
+],
+"40164": [
+"Rapariegos",
+"Segovia",
+198
+],
+"08176": [
+"Pujalt",
+"Barcelona",
+204
+],
+"18103": [
+"Ítrabo",
+"Granada",
+937
+],
+"12008": [
+"Algimia de Almonacid",
+"Castellón/Castelló",
+247
+],
+"43037": [
+"Calafell",
+"Tarragona",
+29102
+],
+"01056": [
+"Harana/Valle de Arana",
+"Araba/Álava",
+226
+],
+"44032": [
+"Bádenas",
+"Teruel",
+19
+],
+"12116": [
+"Torralba del Pinar",
+"Castellón/Castelló",
+60
+],
+"34082": [
+"Hérmedes de Cerrato",
+"Palencia",
+78
+],
+"34086": [
+"Hontoria de Cerrato",
+"Palencia",
+102
+],
+"42075": [
+"Dévanos",
+"Soria",
+77
+],
+"09478": [
+"Vizcaínos",
+"Burgos",
+47
+],
+"10052": [
+"Casas de Don Antonio",
+"Cáceres",
+184
+],
+"34170": [
+"Santibáñez de Ecla",
+"Palencia",
+48
+],
+"42106": [
+"La Losilla",
+"Soria",
+13
+],
+"26175": [
+"Villavelayo",
+"La Rioja",
+40
+],
+"31213": [
+"Saldías",
+"Navarra",
+120
+],
+"05083": [
+"Gemuño",
+"Ávila",
+154
+],
+"08056": [
+"Castelldefels",
+"Barcelona",
+67307
+],
+"19054": [
+"Budia",
+"Guadalajara",
+197
+],
+"40084": [
+"Fuente el Olmo de Íscar",
+"Segovia",
+45
+],
+"26172": [
+"Villarejo",
+"La Rioja",
+34
+],
+"43103": [
+"Perafort",
+"Tarragona",
+1292
+],
+"42120": [
+"Montejo de Tiermes",
+"Soria",
+141
+],
+"44048": [
+"Cabra de Mora",
+"Teruel",
+69
+],
+"47017": [
+"Bercero",
+"Valladolid",
+179
+],
+"45021": [
+"Borox",
+"Toledo",
+4032
+],
+"28115": [
+"Pozuelo de Alarcón",
+"Madrid",
+87728
+],
+"37074": [
+"Campillo de Azaba",
+"Salamanca",
+146
+],
+"44005": [
+"Aguilar del Alfambra",
+"Teruel",
+81
+],
+"25250": [
+"Vilanova de Meià",
+"Lleida",
+413
+],
+"37022": [
+"Aldeaseca de la Frontera",
+"Salamanca",
+251
+],
+"49180": [
+"Roelos de Sayago",
+"Zamora",
+138
+],
+"19285": [
+"Torrubia",
+"Guadalajara",
+23
+],
+"40202": [
+"Torreadrada",
+"Segovia",
+52
+],
+"19197": [
+"Las Navas de Jadraque",
+"Guadalajara",
+33
+],
+"16266": [
+"Villarejo-Periesteban",
+"Cuenca",
+383
+],
+"49199": [
+"Santa Colomba de las Monjas",
+"Zamora",
+246
+],
+"09066": [
+"Campolara",
+"Burgos",
+54
+],
+"20045": [
+"Irun",
+"Gipuzkoa",
+62635
+],
+"24006": [
+"Ardón",
+"León",
+569
+],
+"17031": [
+"Cabanelles",
+"Girona",
+279
+],
+"16067": [
+"Castejón",
+"Cuenca",
+124
+],
+"29002": [
+"Alcaucín",
+"Málaga",
+2487
+],
+"50061": [
+"Bureta",
+"Zaragoza",
+213
+],
+"41065": [
+"Morón de la Frontera",
+"Sevilla",
+27357
+],
+"10108": [
+"Ladrillar",
+"Cáceres",
+184
+],
+"26146": [
+"Soto en Cameros",
+"La Rioja",
+81
+],
+"18017": [
+"Almuñécar",
+"Granada",
+26748
+],
+"48048": [
+"Ibarrangelu",
+"Bizkaia",
+680
+],
+"24043": [
+"Castrillo de Cabrera",
+"León",
+106
+],
+"50063": [
+"El Buste",
+"Zaragoza",
+71
+],
+"09391": [
+"Tórtoles de Esgueva",
+"Burgos",
+406
+],
+"25045": [
+"Bausen",
+"Lleida",
+66
+],
+"19098": [
+"Copernal",
+"Guadalajara",
+34
+],
+"50284": [
+"Villafeliche",
+"Zaragoza",
+154
+],
+"31089": [
+"Enériz/Eneritz",
+"Navarra",
+297
+],
+"40215": [
+"Valtiendas",
+"Segovia",
+82
+],
+"28176": [
+"Villanueva de la Cañada",
+"Madrid",
+22845
+],
+"42217": [
+"Vozmediano",
+"Soria",
+35
+],
+"37363": [
+"Villares de Yeltes",
+"Salamanca",
+104
+],
+"46087": [
+"Casas Altas",
+"Valencia/València",
+132
+],
+"25913": [
+"Riu de Cerdanya",
+"Lleida",
+100
+],
+"31214": [
+"Salinas de Oro/Jaitz",
+"Navarra",
+106
+],
+"34204": [
+"Villacidaler",
+"Palencia",
+46
+],
+"28018": [
+"Becerril de la Sierra",
+"Madrid",
+6197
+],
+"18078": [
+"Freila",
+"Granada",
+906
+],
+"26038": [
+"Canales de la Sierra",
+"La Rioja",
+83
+],
+"42090": [
+"Fuentepinilla",
+"Soria",
+81
+],
+"44189": [
+"Pozondón",
+"Teruel",
+48
+],
+"47185": [
+"Valverde de Campos",
+"Valladolid",
+81
+],
+"34093": [
+"La Vid de Ojeda",
+"Palencia",
+87
+],
+"09389": [
+"Torrepadre",
+"Burgos",
+72
+],
+"40186": [
+"Santa Marta del Cerro",
+"Segovia",
+39
+],
+"22168": [
+"Palo",
+"Huesca",
+30
+],
+"44018": [
+"Almohaja",
+"Teruel",
+16
+],
+"47040": [
+"Castrobol",
+"Valladolid",
+56
+],
+"50005": [
+"Aguilón",
+"Zaragoza",
+244
+],
+"09424": [
+"Viloria de Rioja",
+"Burgos",
+37
+],
+"32066": [
+"Quintela de Leirado",
+"Ourense",
+626
+],
+"09298": [
+"Quintanilla San García",
+"Burgos",
+73
+],
+"16159": [
+"Pinarejo",
+"Cuenca",
+189
+],
+"17095": [
+"Lloret de Mar",
+"Girona",
+38941
+],
+"19046": [
+"Azuqueca de Henares",
+"Guadalajara",
+35182
+],
+"50176": [
+"Morata de Jiloca",
+"Zaragoza",
+250
+],
+"16213": [
+"Torrubia del Castillo",
+"Cuenca",
+41
+],
+"50210": [
+"Los Pintanos",
+"Zaragoza",
+37
+],
+"42200": [
+"Velamazán",
+"Soria",
+66
+],
+"37096": [
+"Castillejo de Martín Viejo",
+"Salamanca",
+215
+],
+"42130": [
+"Nepas",
+"Soria",
+51
+],
+"09428": [
+"Villaescusa de Roa",
+"Burgos",
+100
+],
+"44177": [
+"Pancrudo",
+"Teruel",
+123
+],
+"26045": [
+"Cellorigo",
+"La Rioja",
+9
+],
+"37100": [
+"Cerezal de Peñahorcada",
+"Salamanca",
+71
+],
+"26181": [
+"Zarzosa",
+"La Rioja",
+12
+],
+"26109": [
+"Ochánduri",
+"La Rioja",
+79
+],
+"40033": [
+"Brieva",
+"Segovia",
+94
+],
+"34071": [
+"Espinosa de Villagonzalo",
+"Palencia",
+164
+],
+"12005": [
+"L'Alcora",
+"Castellón/Castelló",
+10468
+],
+"09041": [
+"Barrio de Muñó",
+"Burgos",
+32
+],
+"31232": [
+"Tudela",
+"Navarra",
+37247
+],
+"30041": [
+"La Unión",
+"Murcia",
+20656
+],
+"47229": [
+"Villavicencio de los Caballeros",
+"Valladolid",
+232
+],
+"05140": [
+"Muñomer del Peco",
+"Ávila",
+109
+],
+"03082": [
+"Jávea/Xàbia",
+"Alicante",
+28731
+],
+"50052": [
+"Bisimbre",
+"Zaragoza",
+80
+],
+"08260": [
+"Santa Perpètua de Mogoda",
+"Barcelona",
+25930
+],
+"16192": [
+"San Martín de Boniches",
+"Cuenca",
+46
+],
+"37252": [
+"Pinedas",
+"Salamanca",
+104
+],
+"19080": [
+"Cendejas de Enmedio",
+"Guadalajara",
+67
+],
+"19269": [
+"La Toba",
+"Guadalajara",
+76
+],
+"22126": [
+"Ibieca",
+"Huesca",
+110
+],
+"40190": [
+"Santo Domingo de Pirón",
+"Segovia",
+47
+],
+"44165": [
+"Nogueruelas",
+"Teruel",
+205
+],
+"05132": [
+"Mombeltrán",
+"Ávila",
+933
+],
+"37262": [
+"Puertas",
+"Salamanca",
+68
+],
+"44125": [
+"Huesa del Común",
+"Teruel",
+71
+],
+"15075": [
+"Sada",
+"A Coruña",
+16627
+],
+"09346": [
+"Santa Cruz del Valle Urbión",
+"Burgos",
+103
+],
+"19125": [
+"Gajanejos",
+"Guadalajara",
+61
+],
+"07026": [
+"Eivissa",
+"Illes Balears",
+50715
+],
+"05239": [
+"Sotalbo",
+"Ávila",
+239
+],
+"34202": [
+"Villabasta de Valdavia",
+"Palencia",
+34
+],
+"06101": [
+"Peraleda del Zaucejo",
+"Badajoz",
+500
+],
+"19177": [
+"Medranda",
+"Guadalajara",
+68
+],
+"47126": [
+"Puras",
+"Valladolid",
+44
+],
+"19055": [
+"Bujalaro",
+"Guadalajara",
+44
+],
+"34222": [
+"Villameriel",
+"Palencia",
+109
+],
+"44184": [
+"Plou",
+"Teruel",
+47
+],
+"29077": [
+"Parauta",
+"Málaga",
+272
+],
+"50072": [
+"Carenas",
+"Zaragoza",
+178
+],
+"19256": [
+"Sienes",
+"Guadalajara",
+48
+],
+"42032": [
+"Bayubas de Abajo",
+"Soria",
+139
+],
+"28094": [
+"Navalafuente",
+"Madrid",
+1574
+],
+"13078": [
+"Socuéllamos",
+"Ciudad Real",
+12098
+],
+"39070": [
+"San Miguel de Aguayo",
+"Cantabria",
+154
+],
+"42183": [
+"Tejado",
+"Soria",
+91
+],
+"03127": [
+"Tàrbena",
+"Alicante",
+624
+],
+"12097": [
+"Sacañet",
+"Castellón/Castelló",
+52
+],
+"09214": [
+"Merindad de Montija",
+"Burgos",
+733
+],
+"14028": [
+"Fuente la Lancha",
 "Córdoba",
-3160
+329
+],
+"50211": [
+"Plasencia de Jalón",
+"Zaragoza",
+325
+],
+"09139": [
+"Fuentemolinos",
+"Burgos",
+94
+],
+"09422": [
+"La Vid de Bureba",
+"Burgos",
+24
+],
+"34062": [
+"Congosto de Valdavia",
+"Palencia",
+147
+],
+"01006": [
+"Armiñón",
+"Araba/Álava",
+235
+],
+"47199": [
+"Villacid de Campos",
+"Valladolid",
+86
+],
+"05034": [
+"Blasconuño de Matacabras",
+"Ávila",
+14
+],
+"05048": [
+"Cantiveros",
+"Ávila",
+97
+],
+"19330": [
+"Yélamos de Arriba",
+"Guadalajara",
+82
+],
+"24134": [
+"La Robla",
+"León",
+3654
+],
+"34039": [
+"Bustillo del Páramo de Carrión",
+"Palencia",
+53
+],
+"46111": [
+"Chiva",
+"Valencia/València",
+16285
+],
+"37316": [
+"Tamames",
+"Salamanca",
+811
+],
+"40003": [
+"Adrados",
+"Segovia",
+120
+],
+"09482": [
+"Zarzosa de Río Pisuerga",
+"Burgos",
+32
+],
+"19279": [
+"Torre del Burgo",
+"Guadalajara",
+474
+],
+"16193": [
+"San Pedro Palmiches",
+"Cuenca",
+49
+],
+"33003": [
+"Amieva",
+"Asturias",
+603
+],
+"21022": [
+"Castaño del Robledo",
+"Huelva",
+227
+],
+"19089": [
+"Ciruelos del Pinar",
+"Guadalajara",
+24
+],
+"05024": [
+"Becedas",
+"Ávila",
+172
+],
+"50151": [
+"Luna",
+"Zaragoza",
+694
+],
+"05901": [
+"San Juan de Gredos",
+"Ávila",
+251
+],
+"19076": [
+"Castellar de la Muela",
+"Guadalajara",
+27
+],
+"40218": [
+"Valle de Tabladillo",
+"Segovia",
+76
+],
+"44021": [
+"Allepuz",
+"Teruel",
+124
+],
+"49092": [
+"Granucillo",
+"Zamora",
+114
+],
+"19227": [
+"Prados Redondos",
+"Guadalajara",
+54
+],
+"19060": [
+"Campillo de Ranas",
+"Guadalajara",
+109
+],
+"19109": [
+"Embid",
+"Guadalajara",
+28
+],
+"06114": [
+"Risco",
+"Badajoz",
+121
+],
+"16254": [
+"Villar de Domingo García",
+"Cuenca",
+222
+],
+"26062": [
+"Foncea",
+"La Rioja",
+93
+],
+"49202": [
+"Santa Eufemia del Barco",
+"Zamora",
+174
+],
+"40200": [
+"Tabanera la Luenga",
+"Segovia",
+52
+],
+"19118": [
+"Fuembellida",
+"Guadalajara",
+12
+],
+"42159": [
+"Rollamienta",
+"Soria",
+45
+],
+"05264": [
+"Viñegra de Moraña",
+"Ávila",
+46
+],
+"42006": [
+"Alconaba",
+"Soria",
+199
+],
+"10037": [
+"Cáceres",
+"Cáceres",
+95456
+],
+"37127": [
+"Espeja",
+"Salamanca",
+219
+],
+"40221": [
+"Valleruela de Sepúlveda",
+"Segovia",
+53
+],
+"12118": [
+"Torrechiva",
+"Castellón/Castelló",
+89
+],
+"28903": [
+"Tres Cantos",
+"Madrid",
+50187
+],
+"25166": [
+"Pinell de Solsonès",
+"Lleida",
+190
+],
+"05135": [
+"Muñana",
+"Ávila",
+463
+],
+"48039": [
+"Garai",
+"Bizkaia",
+334
+],
+"28050": [
+"Cubas de la Sagra",
+"Madrid",
+6698
+],
+"08139": [
+"Mura",
+"Barcelona",
+232
+],
+"09365": [
+"La Sequera de Haza",
+"Burgos",
+26
+],
+"20004": [
+"Albiztur",
+"Gipuzkoa",
+316
+],
+"39003": [
+"Anievas",
+"Cantabria",
+267
+],
+"21021": [
+"Cartaya",
+"Huelva",
+20717
+],
+"31104": [
+"Falces",
+"Navarra",
+2332
+],
+"50128": [
+"Isuerre",
+"Zaragoza",
+33
+],
+"09223": [
+"Monasterio de la Sierra",
+"Burgos",
+42
+],
+"31192": [
+"Olóriz/Oloritz",
+"Navarra",
+212
+],
+"09225": [
+"Moncalvillo",
+"Burgos",
+81
+],
+"49168": [
+"Quintanilla del Monte",
+"Zamora",
+104
+],
+"44179": [
+"Peñarroya de Tastavins",
+"Teruel",
+450
+],
+"28117": [
+"Prádena del Rincón",
+"Madrid",
+147
+],
+"45159": [
+"Sartajada",
+"Toledo",
+107
+],
+"40049": [
+"Castroserna de Abajo",
+"Segovia",
+33
+],
+"34061": [
+"Collazos de Boedo",
+"Palencia",
+97
+],
+"50041": [
+"Bagüés",
+"Zaragoza",
+15
+],
+"22190": [
+"El Pueyo de Araguás",
+"Huesca",
+168
+],
+"31086": [
+"Valle de Egüés/Eguesibar",
+"Navarra",
+21795
+],
+"42108": [
+"Maján",
+"Soria",
+8
+],
+"09226": [
+"Monterrubio de la Demanda",
+"Burgos",
+56
+],
+"42163": [
+"San Felices",
+"Soria",
+61
+],
+"41034": [
+"Coria del Río",
+"Sevilla",
+30714
+],
+"26065": [
+"Galbárruli",
+"La Rioja",
+75
+],
+"46057": [
+"Benicolet",
+"Valencia/València",
+597
+],
+"44228": [
+"Torremocha de Jiloca",
+"Teruel",
+106
+],
+"36029": [
+"Moaña",
+"Pontevedra",
+19474
+],
+"47168": [
+"Torrecilla de la Torre",
+"Valladolid",
+34
+],
+"40210": [
+"Urueñas",
+"Segovia",
+104
+],
+"13033": [
+"Castellar de Santiago",
+"Ciudad Real",
+1819
+],
+"40118": [
+"Marazuela",
+"Segovia",
+53
+],
+"36002": [
+"Barro",
+"Pontevedra",
+3637
+],
+"05170": [
+"Navatejares",
+"Ávila",
+58
+],
+"45065": [
+"La Estrella",
+"Toledo",
+194
+],
+"28040": [
+"Ciempozuelos",
+"Madrid",
+25383
+],
+"08080": [
+"Fígols",
+"Barcelona",
+45
+],
+"09123": [
+"Espinosa del Camino",
+"Burgos",
+42
+],
+"38001": [
+"Adeje",
+"Santa Cruz de Tenerife",
+49270
+],
+"09445": [
+"Villambistia",
+"Burgos",
+45
+],
+"11033": [
+"San Roque",
+"Cádiz",
+33018
+],
+"31160": [
+"Luquin",
+"Navarra",
+132
+],
+"36060": [
+"Vilagarcía de Arousa",
+"Pontevedra",
+37677
+],
+"44194": [
+"Ráfales",
+"Teruel",
+146
+],
+"47207": [
+"Villagarcía de Campos",
+"Valladolid",
+288
+],
+"10204": [
+"Valverde de la Vera",
+"Cáceres",
+445
+],
+"09447": [
+"Villamiel de la Sierra",
+"Burgos",
+44
+],
+"24046": [
+"Castrocalbón",
+"León",
+931
+],
+"37133": [
+"Fresnedoso",
+"Salamanca",
+99
+],
+"05025": [
+"Becedillas",
+"Ávila",
+78
+],
+"42121": [
+"Montenegro de Cameros",
+"Soria",
+46
+],
+"19224": [
+"Pozo de Almoguera",
+"Guadalajara",
+110
+],
+"44109": [
+"Frías de Albarracín",
+"Teruel",
+105
+],
+"22139": [
+"Laperdiguera",
+"Huesca",
+95
+],
+"22247": [
+"Viacamp y Litera",
+"Huesca",
+39
+],
+"48059": [
+"Mañaria",
+"Bizkaia",
+530
+],
+"34032": [
+"Berzosilla",
+"Palencia",
+40
+],
+"42213": [
+"Villaseca de Arciel",
+"Soria",
+24
+],
+"16078": [
+"Cuenca",
+"Cuenca",
+53389
+],
+"42140": [
+"Portillo de Soria",
+"Soria",
+13
+],
+"09079": [
+"Castellanos de Castro",
+"Burgos",
+48
+],
+"16275": [
+"Vindel",
+"Cuenca",
+12
+],
+"40105": [
+"Juarros de Riomoros",
+"Segovia",
+49
+],
+"37241": [
+"Pelarrodríguez",
+"Salamanca",
+166
+],
+"50144": [
+"Longás",
+"Zaragoza",
+42
+],
+"49059": [
+"Cuelgamures",
+"Zamora",
+81
+],
+"49038": [
+"Casaseca de Campeán",
+"Zamora",
+96
+],
+"19090": [
+"Cobeta",
+"Guadalajara",
+108
+],
+"37339": [
+"Valero",
+"Salamanca",
+297
+],
+"42042": [
+"Buitrago",
+"Soria",
+71
+],
+"37320": [
+"Tejeda y Segoyuela",
+"Salamanca",
+92
+],
+"08279": [
+"Terrassa",
+"Barcelona",
+224114
+],
+"50015": [
+"Alconchel de Ariza",
+"Zaragoza",
+80
+],
+"15054": [
+"Narón",
+"A Coruña",
+38938
+],
+"22223": [
+"Sopeira",
+"Huesca",
+93
+],
+"08086": [
+"Les Franqueses del Vallès",
+"Barcelona",
+20322
+],
+"17114": [
+"Olot",
+"Girona",
+36716
+],
+"31033": [
+"Aria",
+"Navarra",
+48
+],
+"50090": [
+"Cubel",
+"Zaragoza",
+153
+],
+"07011": [
+"Calvià",
+"Illes Balears",
+52458
+],
+"44239": [
+"Valacloche",
+"Teruel",
+26
+],
+"09032": [
+"Avellanosa de Muñó",
+"Burgos",
+100
+],
+"43115": [
+"Pradell de la Teixeta",
+"Tarragona",
+172
+],
+"03050": [
+"El Campello",
+"Alicante",
+29409
+],
+"44110": [
+"Fuenferrada",
+"Teruel",
+35
+],
+"34231": [
+"Villarrabé",
+"Palencia",
+186
+],
+"42167": [
+"Santa María de Huerta",
+"Soria",
+250
+],
+"25154": [
+"Els Omells de na Gaia",
+"Lleida",
+127
+],
+"20008": [
+"Amezketa",
+"Gipuzkoa",
+948
+],
+"37231": [
+"Parada de Rubiales",
+"Salamanca",
+258
+],
+"34015": [
+"Arconada",
+"Palencia",
+42
+],
+"40222": [
+"Veganzones",
+"Segovia",
+212
+],
+"19329": [
+"Yélamos de Abajo",
+"Guadalajara",
+65
+],
+"37324": [
+"Tordillos",
+"Salamanca",
+332
+],
+"24226": [
+"Villaselán",
+"León",
+185
+],
+"16024": [
+"Arguisuelas",
+"Cuenca",
+133
+],
+"40019": [
+"Arahuetes",
+"Segovia",
+26
+],
+"37142": [
+"Galindo y Perahuy",
+"Salamanca",
+659
+],
+"45146": [
+"Retamoso de la Jara",
+"Toledo",
+97
+],
+"37148": [
+"Garcihernández",
+"Salamanca",
+426
+],
+"16156": [
+"La Peraleja",
+"Cuenca",
+97
+],
+"47079": [
+"Llano de Olmedo",
+"Valladolid",
+52
+],
+"34096": [
+"Lomas",
+"Palencia",
+44
+],
+"08305": [
+"Vilafranca del Penedès",
+"Barcelona",
+40056
+],
+"40219": [
+"Vallelado",
+"Segovia",
+721
+],
+"44148": [
+"Mezquita de Jarque",
+"Teruel",
+84
+],
+"28123": [
+"Rivas-Vaciamadrid",
+"Madrid",
+96690
+],
+"49229": [
+"Valdescorriel",
+"Zamora",
+130
 ],
 "11012": [
 "Cádiz",
 "Cádiz",
 113066
+],
+"22234": [
+"Torrente de Cinca",
+"Huesca",
+1151
+],
+"42073": [
+"Cueva de Ágreda",
+"Soria",
+72
+],
+"16123": [
+"Masegosa",
+"Cuenca",
+62
+],
+"22125": [
+"Huesca",
+"Huesca",
+53305
+],
+"19282": [
+"Torremocha del Campo",
+"Guadalajara",
+183
+],
+"35016": [
+"Las Palmas de Gran Canaria",
+"Las Palmas",
+378797
+],
+"03105": [
+"El Pinós /Pinoso",
+"Alicante",
+8084
+],
+"26149": [
+"Tobía",
+"La Rioja",
+50
+],
+"47034": [
+"Canillas de Esgueva",
+"Valladolid",
+69
+],
+"08019": [
+"Barcelona",
+"Barcelona",
+1636193
+],
+"17903": [
+"Sant Julià del Llor i Bonmatí",
+"Girona",
+1347
+],
+"46133": [
+"Gestalgar",
+"Valencia/València",
+547
+],
+"19198": [
+"Negredo",
+"Guadalajara",
+16
+],
+"09085": [
+"Castrillo de la Vega",
+"Burgos",
+627
+],
+"12084": [
+"Onda",
+"Castellón/Castelló",
+25099
+],
+"42024": [
+"Arancón",
+"Soria",
+82
+],
+"11022": [
+"La Línea de la Concepción",
+"Cádiz",
+63271
+],
+"19260": [
+"El Sotillo",
+"Guadalajara",
+35
+],
+"34228": [
+"Villanuño de Valdavia",
+"Palencia",
+94
+],
+"24153": [
+"Santa Cristina de Valmadrigal",
+"León",
+273
+],
+"24115": [
+"Ponferrada",
+"León",
+63052
+],
+"19243": [
+"Rueda de la Sierra",
+"Guadalajara",
+41
+],
+"08093": [
+"Gisclareny",
+"Barcelona",
+28
+],
+"35030": [
+"Tuineje",
+"Las Palmas",
+15572
+],
+"42172": [
+"Soliedra",
+"Soria",
+31
+],
+"16070": [
+"Castillejo-Sierra",
+"Cuenca",
+28
+],
+"12087": [
+"Palanques",
+"Castellón/Castelló",
+38
+],
+"44249": [
+"El Vallecillo",
+"Teruel",
+41
+],
+"44218": [
+"Tormón",
+"Teruel",
+26
+],
+"28140": [
+"Serranillos del Valle",
+"Madrid",
+4509
+],
+"03009": [
+"Alcoy/Alcoi",
+"Alicante",
+58960
+],
+"09078": [
+"Cascajares de la Sierra",
+"Burgos",
+31
+],
+"47057": [
+"Cubillas de Santa Marta",
+"Valladolid",
+368
+],
+"37003": [
+"Ahigal de los Aceiteros",
+"Salamanca",
+101
+],
+"40172": [
+"Riofrío de Riaza",
+"Segovia",
+37
+],
+"28078": [
+"Madarcos",
+"Madrid",
+63
+],
+"16011": [
+"Alcohujate",
+"Cuenca",
+26
+],
+"04090": [
+"Tahal",
+"Almería",
+346
+],
+"08015": [
+"Badalona",
+"Barcelona",
+223506
+],
+"34189": [
+"Valdeolmillos",
+"Palencia",
+55
+],
+"04026": [
+"Benitagla",
+"Almería",
+53
+],
+"26073": [
+"Herramélluri",
+"La Rioja",
+104
+],
+"22112": [
+"Fraga",
+"Huesca",
+15294
+],
+"50129": [
+"Jaraba",
+"Zaragoza",
+280
+],
+"50173": [
+"Monterde",
+"Zaragoza",
+133
+],
+"05177": [
+"Pajares de Adaja",
+"Ávila",
+127
+],
+"16012": [
+"Alconchel de la Estrella",
+"Cuenca",
+77
+],
+"10216": [
+"Zarza de Granadilla",
+"Cáceres",
+1803
+],
+"05039": [
+"Brabos",
+"Ávila",
+41
+],
+"26010": [
+"Alesón",
+"La Rioja",
+90
+],
+"17178": [
+"Sant Pere Pescador",
+"Girona",
+2079
+],
+"22122": [
+"Hoz de Jaca",
+"Huesca",
+77
+],
+"09312": [
+"La Revilla y Ahedo",
+"Burgos",
+94
+],
+"24113": [
+"Pobladura de Pelayo García",
+"León",
+372
+],
+"42097": [
+"Gormaz",
+"Soria",
+25
+],
+"47140": [
+"Saelices de Mayorga",
+"Valladolid",
+110
+],
+"37149": [
+"Garcirrey",
+"Salamanca",
+56
+],
+"42037": [
+"Bliecos",
+"Soria",
+27
+],
+"25120": [
+"Lleida",
+"Lleida",
+140797
+],
+"16199": [
+"Solera de Gabaldón",
+"Cuenca",
+36
+],
+"42093": [
+"Fuentestrún",
+"Soria",
+39
+],
+"09064": [
+"Caleruega",
+"Burgos",
+415
+],
+"03054": [
+"Castell de Castells",
+"Alicante",
+426
+],
+"34113": [
+"Olea de Boedo",
+"Palencia",
+37
+],
+"50002": [
+"Acered",
+"Zaragoza",
+138
+],
+"09047": [
+"Belbimbre",
+"Burgos",
+56
+],
+"25136": [
+"La Molsosa",
+"Lleida",
+99
+],
+"37154": [
+"Guadramiro",
+"Salamanca",
+134
+],
+"26022": [
+"Azofra",
+"La Rioja",
+209
+],
+"09143": [
+"Galbarros",
+"Burgos",
+29
+],
+"40208": [
+"Turégano",
+"Segovia",
+978
+],
+"21073": [
+"Villablanca",
+"Huelva",
+2945
+],
+"31079": [
+"Desojo",
+"Navarra",
+68
+],
+"37317": [
+"Tarazona de Guareña",
+"Salamanca",
+275
+],
+"08231": [
+"Sant Pere de Ribes",
+"Barcelona",
+31688
+],
+"26183": [
+"Zorraquín",
+"La Rioja",
+91
+],
+"12010": [
+"Almedíjar",
+"Castellón/Castelló",
+269
+],
+"20062": [
+"Ormaiztegi",
+"Gipuzkoa",
+1242
+],
+"19296": [
+"Utande",
+"Guadalajara",
+34
+],
+"02009": [
+"Almansa",
+"Albacete",
+24224
+],
+"40087": [
+"Fuentepiñel",
+"Segovia",
+78
+],
+"44061": [
+"La Cañada de Verich",
+"Teruel",
+97
+],
+"40213": [
+"Valdevacas y Guijar",
+"Segovia",
+93
 ]
 }
 }

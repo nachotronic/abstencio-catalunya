@@ -245,6 +245,10 @@ TAH = next(c for c in COC if c['ine'] == '04090')
 UNV = D['unvoto']
 UNV_G = sorted(UNV, key=lambda u: -MU[u['ine']][2])
 EAB = D['empate_abiertas']
+assert nm(UNV_G[0]['ine']) == 'Vallirana' and UNV_G[0]['barrera']
+VAL_PP = next(f[2] for f in C['unvoto'][UNV_G[0]['ine']]['filas'] if f[0] == 'PP')
+VAL_VAL = sum(f[2] for f in C['unvoto'][UNV_G[0]['ine']]['filas']) + C['unvoto'][UNV_G[0]['ine']]['blancos']
+assert VAL_PP == 295 and VAL_VAL == 5914
 EAL = D['empate_alcaldia']
 SM = C['san_mateo']['50235']
 assert [f[2] for f in SM['filas'][:2]] == [807, 806]
@@ -289,7 +293,7 @@ C2 = f'''
 <h2>Sin candidatos o sin votantes</h2>
 <p data-tipo="dato">Si en un municipio no se presenta ninguna candidatura, se celebran elecciones parciales en seis meses (art. 181). Si tampoco hay entonces, o si no queda elegido nadie, la Diputación nombra una comisión gestora (art. 182). Es lo que pasó en Villaseca de Arciel (Soria), donde no votó ninguno de sus 21 electores en 2023 (<a href="{DIPSORIA}">acta de la Diputación de Soria</a>).</p>
 <h2>Un voto, un concejal</h2>
-<p data-tipo="dato">La barrera para entrar en el reparto es el 5 % de los votos válidos, contados los blancos (art. 180), frente al 3 % de la provincia en el Congreso. El número de concejales no lo elige el ayuntamiento: sale de la población oficial (art. 179), de 3 a 25 hasta los 100.000 habitantes y uno más por cada 100.000. Y los márgenes son mínimos: según nuestro cálculo, en {len(UNV)} municipios un solo voto más a una lista le habría dado un concejal más. El mayor es {nm(UNV_G[0]['ine'])} ({pv(UNV_G[0]['ine'])}), seguido de {nm(UNV_G[1]['ine'])} ({pv(UNV_G[1]['ine'])}).</p>
+<p data-tipo="dato">La barrera para entrar en el reparto es el 5 % de los votos válidos, contados los blancos (art. 180), frente al 3 % de la provincia en el Congreso. El número de concejales no lo elige el ayuntamiento: sale de la población oficial (art. 179), de 3 a 25 hasta los 100.000 habitantes; a partir de ahí, uno más por cada 100.000 o fracción, y otro si el total sale par. Y los márgenes son mínimos: según nuestro cálculo, en {len(UNV)} municipios un solo voto más a una lista le habría dado un concejal más. El mayor es {nm(UNV_G[0]['ine'])} ({pv(UNV_G[0]['ine'])}): el PP sacó {n(VAL_PP)} votos de {n(VAL_VAL)} válidos, cuando el 5 % eran {n(VAL_VAL * 0.05, 1)}; con uno más habría pasado la barrera y habría tenido concejal. Le siguen {nm(UNV_G[1]['ine'])} ({pv(UNV_G[1]['ine'])}) y {nm(UNV_G[2]['ine'])} ({pv(UNV_G[2]['ine'])}).</p>
 <p data-tipo="contexto">Las rarezas que no son empates están en {L(S1, 'la otra pieza de esta serie')}.</p>
 '''
 Q2 = [('¿Qué pasa si dos partidos empatan en unas elecciones municipales?', 'Si empatan en el cociente del último concejal, se lo lleva la lista con más votos. Si tienen exactamente los mismos votos, se sortea (Ley Electoral, art. 163.1.d). Si empatan por la alcaldía sin mayoría absoluta, también se sortea (art. 196).'),

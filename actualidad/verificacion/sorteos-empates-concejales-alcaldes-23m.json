@@ -85,9 +85,24 @@
       "calculo": "json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['nadie_voto']['42213']['censo']"
     },
     {
-      "texto": "según nuestro cálculo, en 112 municipios un solo voto",
-      "cifra": "112",
+      "texto": "según nuestro cálculo, en 113 municipios un solo voto",
+      "cifra": "113",
       "calculo": "len(json('actualidad/src/resumenes/datos/rarezas_23m.json')['unvoto'])"
+    },
+    {
+      "texto": "el PP sacó 295 votos",
+      "cifra": "295",
+      "calculo": "[f[2] for f in json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['unvoto']['08295']['filas'] if f[0] == 'PP'][0]"
+    },
+    {
+      "texto": "votos de 5.914 válidos",
+      "cifra": "5.914",
+      "calculo": "(sum(f[2] for f in json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['unvoto']['08295']['filas']) + json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['unvoto']['08295']['blancos'])"
+    },
+    {
+      "texto": "el 5 % eran 295,7",
+      "cifra": "295,7",
+      "calculo": "0.05 * (sum(f[2] for f in json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['unvoto']['08295']['filas']) + json('actualidad/src/resumenes/datos/rarezas_23m.json')['casos']['unvoto']['08295']['blancos'])"
     }
   ],
   "externas": [
@@ -226,16 +241,20 @@
       "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
     },
     {
-      "texto": "179), de 3 a 25 hasta los 100.000 habitantes y uno más",
-      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
-    },
-    {
-      "texto": "habitantes y uno más por cada 100.000. Y los márgenes son",
-      "motivo": "regla legal, número de artículo o recuento descriptivo, no un dato calculado"
-    },
-    {
       "texto": "cociente del PSOE (207 entre 3) era igual al primero",
       "motivo": "nombre propio, umbral de tamaño o regla de cálculo, no un dato"
+    },
+    {
+      "texto": "179), de 3 a 25 hasta los 100.000 habitantes; a partir",
+      "motivo": "escala legal del art. 179"
+    },
+    {
+      "texto": "uno más por cada 100.000 o fracción",
+      "motivo": "escala legal del art. 179"
+    },
+    {
+      "texto": "válidos, cuando el 5 % eran",
+      "motivo": "barrera legal del art. 180"
     }
   ],
   "permitir_espana": []

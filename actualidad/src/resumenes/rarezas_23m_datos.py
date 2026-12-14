@@ -210,12 +210,16 @@ def main(ruta):
             if k not in v and e > 0:
                 fila = g[g.cand == k].iloc[0]
                 barrera.append(dict(ine=ine, siglas=cand[k], fam=fila.fam, votos=int(fila.votos), pct=100 * fila.votos / val, conc=int(e)))
-        # 4. un voto más a una lista le habría dado un concejal más (los demás votos, iguales; reparto con la regla del art. 163)
-        for k in v:
-            v2 = dict(v)
+        # 4. un voto más a una lista le habría dado un concejal más (los demás votos, iguales; reparto con la regla del art. 163).
+        # Cuentan también las listas a las que ese voto les habría hecho pasar el 5 % (Vallirana, editor 14-12); el voto de más
+        # sube también los votos válidos y, con ellos, la barrera de las demás.
+        todos = dict(zip(g.cand, g.votos))
+        for k in todos:
+            v2 = dict(todos)
             v2[k] += 1
-            if dhondt(v2, n_esc, contra=k)[k] > base[k]:   # sin contar los casos en que el voto de más solo lleva a un sorteo
-                unvoto.append(dict(ine=ine, siglas=cand[k]))
+            ok2 = {x: y for x, y in v2.items() if y >= 0.05 * (val + 1)}
+            if k in ok2 and dhondt(ok2, n_esc, contra=k)[k] > base.get(k, 0):   # sin contar los casos en que el voto de más solo lleva a un sorteo
+                unvoto.append(dict(ine=ine, siglas=cand[k], barrera=k not in v))
                 break
     D['sorteo'] = sorteo
     D['cociente'] = cociente
