@@ -6556,6 +6556,37 @@ PIEZAS += [dict(
     fuentes=[INTERIOR, ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
     enlaces=[], lugar='España')]
 ANTETITULOS['mayorias-absolutas-ayuntamientos-23m'] = 'Mayorías absolutas'
+# Rarezas y sorteos de las municipales de 2023 (Nacho, 14-12-2026: «Hazlas todas», «Y cosas sobre Vox», «Y cosas más agregadas»,
+# «Habría que hacer una pieza con el sistema de voto por sorteo y todas las peculiaridades»). Script: resumenes/rarezas_23m.py.
+PIEZAS += [dict(
+    slug='rarezas-municipales-autonomicas-2023-23m', fecha='2026-12-14',
+    titulo='Un pueblo donde no votó nadie, 23 listas sin un solo voto y 1.012 ayuntamientos sin concejalas: las rarezas de las municipales', serie='29n', figura=5,
+    descripcion='Lo que casi nadie cuenta de las elecciones municipales de 2023, con los datos oficiales: el pueblo que se quedó sin ayuntamiento, las listas que no sacaron ni un voto, los concejales sorteados, las 247 listas que dejó fuera la barrera del 5 % y la cara menos conocida de Vox.',
+    compara='Los municipios más raros de las municipales del 28 de mayo de 2023, los concejales por partido y sexo, y el voto de Vox en municipales y generales en los mismos municipios.',
+    limites='Las listas que habrían entrado sin la barrera y la participación son cálculo propio con los votos oficiales. En los pueblos de listas abiertas el fichero no da bien el número de votantes, y no entran en la participación. El 29N, sin el voto exterior.',
+    calculo="Fichero oficial de Interior 04202305_MUNI (candidaturas, candidatos con su sexo, votos y concejales por municipio); familias de partido por siglas y nombre oficial; ley D'Hondt con la regla del art. 163.1.d y la barrera del art. 180. Script: actualidad/src/resumenes/rarezas_23m.py (datos de rarezas_23m_datos.py).",
+    fuentes=[INTERIOR, ('https://www.vozpopuli.com/espana/elecciones-municipales-2023/pueblo-vecinos-no-votar-28-m.html', 'Vozpópuli (EFE), los vecinos de Villaseca de Arciel no votan'),
+             ('https://www.dipsoria.es/sites/dipsoria/files/public/uploads/ATM/actas_nueva_comision/acta_30-01-2024.pdf', 'Diputación de Soria, acta del 30-1-2024'),
+             ('https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Canarias_de_2023', 'Wikipedia, elecciones al Parlamento de Canarias de 2023'),
+             ('https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_las_Islas_Baleares_de_2023', 'Wikipedia, elecciones al Parlamento de las Islas Baleares de 2023'),
+             ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['rarezas-municipales-autonomicas-2023-23m'] = 'Rarezas del 23-M'
+PIEZAS += [dict(
+    slug='sorteos-empates-concejales-alcaldes-23m', fecha='2026-12-14',
+    titulo='Monedas, dados y bolsas: cómo resuelve la ley un empate en unas municipales, y los sorteos de 2023', serie='29n', figura=0,
+    descripcion='En diez ayuntamientos, dos listas empataron a votos en 2023 y un sorteo decidió un concejal, y casi siempre la alcaldía. La ley manda sortear, pero no dice cómo: hubo monedas, dados y fichas en una bolsa. Repasamos todas las reglas peculiares del sistema.',
+    compara='Las reglas de la Ley Electoral para los empates (arts. 163, 184 y 196) y el resto de peculiaridades del sistema municipal, con los casos de 2023.',
+    limites='En los empates a votos, el reparto del fichero de Interior es el provisional del sistema informático; quién ganó cada sorteo sale de la prensa, y en dos municipios no lo hemos podido confirmar. Los empates de cociente y el «un voto más» son cálculo propio.',
+    calculo="Fichero oficial de Interior 04202305_MUNI; ley D'Hondt con la regla del art. 163.1.d y la barrera del art. 180. Script: actualidad/src/resumenes/rarezas_23m.py (datos de rarezas_23m_datos.py).",
+    fuentes=[('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)'),
+             ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392', 'BOE, Ley 7/1985, de Bases del Régimen Local (texto consolidado)'), INTERIOR,
+             ('https://www.3cat.cat/3catinfo/dues-monedes-han-decidit-les-alcaldies-de-sant-feliu-de-buixalleu-i-rasquera/noticia/3233123/', '3Cat, dos monedas deciden las alcaldías de Sant Feliu de Buixalleu y Rasquera'),
+             ('https://valenciaplaza.com/raul-pardos-pspv-revalida-alcaldia-gestalgar-tras-ganar-sorteo-dados', 'Valencia Plaza, un sorteo con dados da la alcaldía de Gestalgar'),
+             ('https://www.ultimahora.es/noticias/comunidades/2023/06/02/1949399/sorteo-adjudica-alcaldia-san-mateo-gallego-tras-empate-votos-psoe.html', 'Europa Press (Última Hora), sorteo en San Mateo de Gállego'),
+             ('https://www.publico.es/politica/empates-28m-alcaldias-decidiran-moneda-aire.html', 'Público, los empates del 28M')],
+    enlaces=[], lugar='España')]
+ANTETITULOS['sorteos-empates-concejales-alcaldes-23m'] = 'Sorteos y empates'
 # Las 30 ciudades más grandes ante el 23-M (Nacho, 11-12-2026: «Haz 30 piezas mas. De los municipios mas grandes con historia electoral,
 # alcaldes dataos socioeconomicos y mapas interactivos»). Título, entradilla y fuentes, de actualidad/src/resumenes/ciudades_23m.py.
 # Título y descripción para Google de la serie (Nacho, 11-12-2026: «Que nos sirvan como SEO»; «Aplícalo»). El titular de la
