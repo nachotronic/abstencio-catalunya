@@ -56,14 +56,14 @@ TXT_CA = {'cat': 'Província de Girona', 'frank': 'El 29N va votar més que el {
           'fevo': 'Participació a les tretze eleccions del 2015 al 2026', 'qaria': 'Participació per cinquena part de renda a les tretze eleccions del 2015 al 2026'}
 
 TEXTS = {
-    'es': dict(title='Girona, la provincia catalana donde menos adultos votan · Abstención por sección censal',
-               headline='Girona, la provincia catalana donde menos adultos votan',
-               desc='De cada 100 adultos de la provincia de Girona, 49 votaron el 23J de 2023, 21 no tenían derecho a voto y 30 se abstuvieron. Mapa 3D de las 536 secciones censales cruzado con renta, estudios, paro y población extranjera: Salt, Lloret, Castelló d\'Empúries, Figueres y Girona.',
+    'es': dict(title='Girona, la provincia catalana con más adultos sin derecho a voto · Abstención por sección censal',
+               headline='Girona, la provincia catalana con más adultos sin derecho a voto',
+               desc='De cada 100 adultos de la provincia de Girona, 60 votaron el 29N de 2026, 19 no tenían derecho a voto y 21 se abstuvieron. Mapa 3D de las 536 secciones censales cruzado con renta, estudios, paro y población extranjera: Salt, Lloret, Castelló d\'Empúries, Figueres y Girona.',
                url='girona.html', locale='es_ES', place='Provincia de Girona',
                kw=['abstención', 'participación electoral', 'provincia de Girona', 'sección censal', 'renta', 'población extranjera', 'Salt', 'Lloret de Mar', "Castelló d'Empúries", 'Figueres']),
-    'ca': dict(title='Girona, la província catalana on menys adults voten · Abstenció per secció censal',
-               headline='Girona, la província catalana on menys adults voten',
-               desc='De cada 100 adults de la província de Girona, 49 van votar el 23J de 2023, 21 no tenien dret a vot i 30 es van abstenir. Mapa 3D de les 536 seccions censals creuat amb renda, estudis, atur i població estrangera: Salt, Lloret, Castelló d\'Empúries, Figueres i Girona.',
+    'ca': dict(title='Girona, la província catalana amb més adults sense dret a vot · Abstenció per secció censal',
+               headline='Girona, la província catalana amb més adults sense dret a vot',
+               desc='De cada 100 adults de la província de Girona, 60 van votar el 29N de 2026, 19 no tenien dret a vot i 21 es van abstenir. Mapa 3D de les 536 seccions censals creuat amb renda, estudis, atur i població estrangera: Salt, Lloret, Castelló d\'Empúries, Figueres i Girona.',
                url='girona-ca.html', locale='ca_ES', place='Província de Girona',
                kw=['abstenció', 'participació electoral', 'província de Girona', 'secció censal', 'renda', 'població estrangera', 'Salt', 'Lloret de Mar', "Castelló d'Empúries", 'Figueres']),
 }

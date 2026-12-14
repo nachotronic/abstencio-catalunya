@@ -598,7 +598,7 @@ Todas las cifras salen de datos oficiales (Ministerio del Interior, INE, Idescat
 - [Encuestas de las generales del 29N]({BASE}encuestas/): todas las encuestas desde 2023 con su fuente, una página por encuestadora y por provincia, el [simulador de pactos]({BASE}encuestas/simulador-pactos/) (quién puede gobernar: qué partidos suman 176) y la [calculadora de escaños]({BASE}encuestas/calculadora-escanos/).
 - [Actualidad]({BASE}actualidad/): piezas al hilo de la actualidad y la historia electoral de cada comunidad desde 1977 (lista completa más abajo).
 - [¿Quién no vota en Cataluña?]({BASE}abstencion.html): abstención por sección censal en Cataluña, en castellano y [catalán]({BASE}ca.html).
-- [Girona, la provincia catalana donde menos adultos votan]({BASE}girona.html): las 536 secciones censales de la provincia de Girona, con quién no puede votar (sin nacionalidad española) y quién, pudiendo, no votó; en castellano y [catalán]({BASE}girona-ca.html).
+- [Girona, la provincia catalana con más adultos sin derecho a voto]({BASE}girona.html): las 536 secciones censales de la provincia de Girona, con quién no puede votar (sin nacionalidad española) y quién, pudiendo, no votó; en castellano y [catalán]({BASE}girona-ca.html).
 - [Sobre el autor]({BASE}sobre-mi.html)
 
 {secciones}
