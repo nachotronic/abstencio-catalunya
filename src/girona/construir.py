@@ -18,7 +18,7 @@ import base64, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 HERE = ROOT / 'src' / 'girona'
 BASE = 'https://mapaelectoral.es/'
-PUBLISHED, MODIFIED = '2026-10-13', '2026-12-14T10:35:00+01:00'
+PUBLISHED, MODIFIED = '2026-10-13', '2026-12-14T10:45:00+01:00'
 START, END = '<div class="wide">\n<header class="col">', '<script src="https://unpkg.com/deck.gl'
 
 R = json.load(open(HERE / 'resumen.json', encoding='utf-8'))
