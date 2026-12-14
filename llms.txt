@@ -166,6 +166,7 @@ Solo en las municipales, y solo los ciudadanos de la UE y de países con conveni
 
 Piezas al hilo de la actualidad y series de historia electoral por comunidad, con datos verificados y enlazados.
 
+- [El partido de Tchiroma, que ganó a Biya en 4 de las 10 regiones de Camerún, boicotea las legislativas del 7 de febrero](https://mapaelectoral.es/actualidad/camerun-legislativas-biya-tchiroma-mapa/): Camerún elige el 7 de febrero a los 180 diputados y a los concejales de sus 360 municipios.
 - [Monedas, dados y bolsas: cómo resuelve la ley un empate en unas municipales, y los sorteos de 2023](https://mapaelectoral.es/actualidad/sorteos-empates-concejales-alcaldes-23m/): En diez ayuntamientos, dos listas empataron a votos en 2023 y un sorteo decidió un concejal, y casi siempre la alcaldía.
 - [Un pueblo donde no votó nadie, 23 listas sin un solo voto y 1.012 ayuntamientos sin concejalas: las rarezas de las municipales](https://mapaelectoral.es/actualidad/rarezas-municipales-autonomicas-2023-23m/): Lo que casi nadie cuenta de las elecciones municipales de 2023, con los datos oficiales: el pueblo que se quedó sin ayuntamiento…
 - [Metodología de Actualidad: fuentes, cruces, regresiones, encuestas y límites](https://mapaelectoral.es/actualidad/metodologia.html): Cómo se hacen las piezas de Actualidad de Mapa Electoral: más de veinte fuentes (Interior, INE, Agencia Tributaria, Catastro, SERPAVI, CIS), comparaciones por grupos, controles, regresiones con efectos fijos y errores agrupados, encuestas, análisis espacial y límites de los datos agregados.
