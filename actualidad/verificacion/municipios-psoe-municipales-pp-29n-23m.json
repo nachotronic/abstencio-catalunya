@@ -5,8 +5,8 @@
   },
   "cifras": [
     {
-      "texto": "El PP ganó el 29N en 717 municipios donde el",
-      "cifra": "717",
+      "texto": "El PP ganó el 29N en 718 municipios donde el",
+      "cifra": "718",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PP'])"
     },
     {
@@ -15,18 +15,18 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PS'])"
     },
     {
-      "texto": "federaciones) fue la más votada en 1.668 de los 5.088 municipios",
-      "cifra": "1.668",
+      "texto": "federaciones) fue la más votada en 1.696 de los 5.088 municipios",
+      "cifra": "1.696",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_PS_M'])"
     },
     {
-      "texto": "más votada en 1.668 de los 5.088 municipios de más de",
+      "texto": "más votada en 1.696 de los 5.088 municipios de más de",
       "cifra": "5.088",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_C3'])"
     },
     {
-      "texto": "lista. El 29N, el PP ganó en 717 de ellos. El cambio",
-      "cifra": "717",
+      "texto": "lista. El 29N, el PP ganó en 718 de ellos. El cambio",
+      "cifra": "718",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PP'])"
     },
     {
@@ -35,28 +35,28 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PS'])"
     },
     {
-      "texto": "como el más votado el 29N en 922 de sus 1.668 municipios.",
-      "cifra": "922",
+      "texto": "como el más votado el 29N en 942 de sus 1.696 municipios.",
+      "cifra": "942",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_PS_KEEP'])"
     },
     {
-      "texto": "votado el 29N en 922 de sus 1.668 municipios.",
-      "cifra": "1.668",
+      "texto": "votado el 29N en 942 de sus 1.696 municipios.",
+      "cifra": "1.696",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_PS_M'])"
     },
     {
-      "texto": "presenta a las generales (708 de los 5.088), así que",
-      "cifra": "708",
+      "texto": "presenta a las generales (663 de los 5.088), así que",
+      "cifra": "663",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_LOC'])"
     },
     {
-      "texto": "las generales (708 de los 5.088), así que no entran",
+      "texto": "las generales (663 de los 5.088), así que no entran",
       "cifra": "5.088",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_C3'])"
     },
     {
-      "texto": "Los 1.024 municipios que cambian",
-      "cifra": "1.024",
+      "texto": "Los 1.025 municipios que cambian",
+      "cifra": "1.025",
       "calculo": "json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PP'] + json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['psoe_pp']['N_A_PS']"
     }
   ],

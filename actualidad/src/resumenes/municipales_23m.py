@@ -472,6 +472,9 @@ FA = MA[MA.absoluta].mayor_fam.value_counts()
 CAPS = [c for c in R.CAPITALES if c in MA.index]
 CAP_ABS = [nom(c) for c in CAPS if MA.at[c, 'absoluta']]
 N_EMP_R = int(MA.empate_reparto.astype(str).eq('True').sum())
+# Empates en el último concejal según el fichero oficial de Interior (04202305_MUNI, ficheros 05 y 06), contados el 14-12-2026:
+# 18 empates de cociente, que la ley resuelve a favor de la lista con más votos (art. 163.1.d), y 9 empates a votos, que se sortean.
+EMP_OF_VOTOS, EMP_OF_SORTEO = 18, 9
 POP9 = {c: ['Mayoría absoluta' if r.absoluta else 'Sin mayoría absoluta', filas_listas(c)] for c, r in MA.iterrows()}
 D9 = {'M23': {'m': {'colores': {c: COLF.get(r.mayor_fam, 'var(--otros)') for c, r in MA[MA.absoluta].iterrows()}, 'pop': POP9,
                     'etiqueta': 'Ayuntamientos con mayoría absoluta de una lista tras las municipales de 2023'}}}
@@ -493,14 +496,14 @@ C9 = f'''
 {g9b}
 <p data-tipo="dato">El PP sumó {n(int(FA.get('PP', 0)))} mayorías absolutas y el PSOE, {n(int(FA.get('PSOE', 0)))}. Entre las capitales de provincia, hubo una lista con mayoría absoluta en {len(CAP_ABS)}: {", ".join(CAP_ABS[:-1])} y {CAP_ABS[-1]}.</p>
 {g9m}
-<p data-tipo="contexto">Una mayoría absoluta en mayo no garantiza toda la legislatura: hay mociones de censura, tránsfugas y concejales que dejan el grupo. Esta pieza cuenta el reparto del día de las elecciones, calculado con los votos por mesa de Interior; en {N_EMP_R} municipios el último concejal se decidió por sorteo entre dos listas empatadas, y allí puede no coincidir con el oficial. En los municipios de 250 habitantes o menos se vota a personas, con listas abiertas, y no entran.</p>
+<p data-tipo="contexto">Una mayoría absoluta en mayo no garantiza toda la legislatura: hay mociones de censura, tránsfugas y concejales que dejan el grupo. Esta pieza cuenta el reparto del día de las elecciones, calculado con los votos por mesa de Interior; según el fichero oficial, en {EMP_OF_VOTOS + EMP_OF_SORTEO} municipios el último concejal quedó empatado en el cociente. En {EMP_OF_VOTOS} fue para la lista con más votos, como manda la ley, y en {EMP_OF_SORTEO} se sorteó entre dos listas con los mismos votos. En esos nueve, nuestro reparto puede no coincidir con el oficial. En los municipios de 250 habitantes o menos se vota a personas, con listas abiertas, y no entran.</p>
 '''
 Q9 = [('¿Cuántos ayuntamientos tienen mayoría absoluta?',
        f'Tras las municipales de 2023, {n(N_MA_ABS)} de los {n(N_MA)} municipios de más de 250 habitantes, el {p1(PCT_MA)} %, tuvieron una lista con más de la mitad de los concejales.'),
       ('¿Qué pasa si nadie tiene mayoría absoluta en un ayuntamiento?', 'Los concejales votan al alcalde entre los cabezas de lista. Si ninguno tiene la mayoría absoluta, es alcalde el cabeza de la lista más votada.')]
 F9 = ('Ministerio del Interior: municipales del 28-5-2023, por mesa, con todas las candidaturas. Concejales por municipio: escala del art. 179 de la Ley Electoral con el padrón '
       'del INE a 1-1-2022. Reparto: ley D\'Hondt entre las listas con al menos el 5 % de los votos válidos (candidaturas y blancos). Script: actualidad/src/resumenes/municipales_23m.py.')
-CIF['mayorias'] = dict(TA0=TA[0][2], N_MA=N_MA, N_MA_ABS=N_MA_ABS, PCT_MA=PCT_MA, PCT20A=PCT20A, N_EMP_R=N_EMP_R, CAP_ABS=len(CAP_ABS), **{f'FA_{k}': int(v) for k, v in FA.items()})
+CIF['mayorias'] = dict(TA0=TA[0][2], N_MA=N_MA, N_MA_ABS=N_MA_ABS, PCT_MA=PCT_MA, PCT20A=PCT20A, N_EMP_R=N_EMP_R, EMP_OF=EMP_OF_VOTOS + EMP_OF_SORTEO, EMP_OF_VOTOS=EMP_OF_VOTOS, EMP_OF_SORTEO=EMP_OF_SORTEO, CAP_ABS=len(CAP_ABS), **{f'FA_{k}': int(v) for k, v in FA.items()})
 
 # =============================================================== escribir
 PIEZAS = [
