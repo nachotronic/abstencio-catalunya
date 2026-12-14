@@ -1,0 +1,750 @@
+{
+ "pieza": "blocs-i-cases-girona",
+ "_datos_disponibles": {
+  "MP": "lista de 536: [\"1700101001\", \"Agullana\", \"M452.5 40.9L453 43.2L453.8 44L454.5 44L454.1 44.3L456.1 47.7L457 48.3L458.3 47.8L458.6 48.6L",
+  "ly": "dict"
+ },
+ "cifras": [
+  {
+   "texto": "de Girona vota un de cada tres adults; a les zones",
+   "cifra": "tres",
+   "condicion": "0.30<json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['c23']['blocs']['vota']<0.36",
+   "nota": "Titular antic: «un de cada tres» és la dada del 2023; el 29N en van votar 44 de cada 100. Canvi de títol pendent de la decisió del Nacho."
+  },
+  {
+   "texto": "sobre el cens va ser del 65,3% als blocs i del 75,9%",
+   "cifra": "65,3",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_e1960_79']>0.6)/sum(r['electorate'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "del 65,3% als blocs i del 75,9% a les cases el 29 de",
+   "cifra": "75,9",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_unifamiliar']>0.8)/sum(r['electorate'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "29 de novembre, segons els 511.090 habitatges del Cadastre",
+   "cifra": "511.090",
+   "calculo": "(lambda S:sum(r['viv_catastro'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "blocs, el PSC va treure el 43,8%; a les cases, el 22,5%.",
+   "cifra": "43,8",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6)/sum(r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "el 43,8%; a les cases, el 22,5%. Són els extrems: secció",
+   "cifra": "22,5",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "província de Girona hi ha 205.879 edificis residencials",
+   "cifra": "205.879",
+   "calculo": "(lambda S:sum(r['edif_res'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "edificis residencials amb 511.090 habitatges. Els he situat",
+   "cifra": "511.090",
+   "calculo": "(lambda S:sum(r['viv_catastro'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "situat un per un dins de les 536 seccions censals, els",
+   "cifra": "536",
+   "calculo": "(lambda S:len([r for r in S if True]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Hi ha 20 seccions on més del",
+   "cifra": "20",
+   "calculo": "(lambda S:len([r for r in S if r['pct_e1960_79']>0.6]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "entre 1960 i 1979. Hi viuen 38.477 persones, a Girona,",
+   "cifra": "38.477",
+   "calculo": "(lambda S:sum(r['population'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "que hi vivien, en van votar 44. Uns altres 33 no eren",
+   "cifra": "44",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_e1960_79']>0.6)/sum(r['adults'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "van votar 44. Uns altres 33 no eren al cens electoral,",
+   "cifra": "33",
+   "calculo": "(lambda S:100*sum(max(0.0,r['adults']-r['electorate']) for r in S if r['pct_e1960_79']>0.6)/sum(r['adults'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "nacionalitat espanyola, i 23 hi eren i no van votar.",
+   "cifra": "23",
+   "calculo": "(lambda S:100-100*sum(r['voters'] for r in S if r['pct_e1960_79']>0.6)/sum(r['adults'] for r in S if r['pct_e1960_79']>0.6)-100*sum(max(0.0,r['adults']-r['electorate']) for r in S if r['pct_e1960_79']>0.6)/sum(r['adults'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "la província, en van votar 59 de cada 100. El juliol",
+   "cifra": "59",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if True)/sum(r['adults'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "participació, n'hi havien votat 33 als blocs i 49 a la",
+   "cifra": "33",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['c23']['blocs']['vota']"
+  },
+  {
+   "texto": "havien votat 33 als blocs i 49 a la província. Aquests",
+   "cifra": "49",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['c23']['prov']['vota']"
+  },
+  {
+   "texto": "hi ha les zones de cases: 125 seccions on més del",
+   "cifra": "125",
+   "calculo": "(lambda S:len([r for r in S if r['pct_unifamiliar']>0.8]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "d'un sol habitatge. Hi viuen 97.824 persones, sobretot a",
+   "cifra": "97.824",
+   "calculo": "(lambda S:sum(r['population'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "100 adults, en van votar 64 (el 2023, 57); només",
+   "cifra": "64",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_unifamiliar']>0.8)/sum(r['adults'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "en van votar 64 (el 2023, 57); només 15 no tenien",
+   "cifra": "57",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['c23']['cases']['vota']"
+  },
+  {
+   "texto": "votar 64 (el 2023, 57); només 15 no tenien dret a vot.",
+   "cifra": "15",
+   "calculo": "(lambda S:100*sum(max(0.0,r['adults']-r['electorate']) for r in S if r['pct_unifamiliar']>0.8)/sum(r['adults'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "mateixos a tots dos llocs: 23 de cada 100 adults als",
+   "cifra": "23",
+   "calculo": "(lambda S:100-100*sum(r['voters'] for r in S if r['pct_e1960_79']>0.6)/sum(r['adults'] for r in S if r['pct_e1960_79']>0.6)-100*sum(max(0.0,r['adults']-r['electorate']) for r in S if r['pct_e1960_79']>0.6)/sum(r['adults'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "cada 100 adults als blocs i 20 a les cases. Gairebé",
+   "cifra": "20",
+   "calculo": "(lambda S:100-100*sum(r['voters'] for r in S if r['pct_unifamiliar']>0.8)/sum(r['adults'] for r in S if r['pct_unifamiliar']>0.8)-100*sum(max(0.0,r['adults']-r['electorate']) for r in S if r['pct_unifamiliar']>0.8)/sum(r['adults'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "sobre el cens, va ser del 65,3% als blocs i del 75,9%",
+   "cifra": "65,3",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_e1960_79']>0.6)/sum(r['electorate'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "del 65,3% als blocs i del 75,9% a les cases. Als blocs,",
+   "cifra": "75,9",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_unifamiliar']>0.8)/sum(r['electorate'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "per unitat de consum era de 16.201 euros i l'atur, del",
+   "cifra": "16.201",
+   "calculo": "(lambda S:1*sum(r['net_income_equiv']*r['population'] for r in S if (r['pct_e1960_79']>0.6) and isinstance(r['net_income_equiv'],float))/sum(r['population'] for r in S if (r['pct_e1960_79']>0.6) and isinstance(r['net_income_equiv'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "16.201 euros i l'atur, del 25,9%; a les cases, de 25.551",
+   "cifra": "25,9",
+   "calculo": "(lambda S:100*sum(r['unemployment_rate']*r['population'] for r in S if (r['pct_e1960_79']>0.6) and isinstance(r['unemployment_rate'],float))/sum(r['population'] for r in S if (r['pct_e1960_79']>0.6) and isinstance(r['unemployment_rate'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "del 25,9%; a les cases, de 25.551 euros i del 11,7%.",
+   "cifra": "25.551",
+   "calculo": "(lambda S:1*sum(r['net_income_equiv']*r['population'] for r in S if (r['pct_unifamiliar']>0.8) and isinstance(r['net_income_equiv'],float))/sum(r['population'] for r in S if (r['pct_unifamiliar']>0.8) and isinstance(r['net_income_equiv'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "cases, de 25.551 euros i del 11,7%.",
+   "cifra": "11,7",
+   "calculo": "(lambda S:100*sum(r['unemployment_rate']*r['population'] for r in S if (r['pct_unifamiliar']>0.8) and isinstance(r['unemployment_rate'],float))/sum(r['population'] for r in S if (r['pct_unifamiliar']>0.8) and isinstance(r['unemployment_rate'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "cases i la participació donen 0,28, i el pes dels blocs",
+   "cifra": "0,28",
+   "calculo": "(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['pct_unifamiliar'] for r in S if isinstance(r['pct_unifamiliar'],float)],[r['voters']/r['electorate'] for r in S if isinstance(r['pct_unifamiliar'],float)]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "dels blocs de 1960-1979, −0,42. La renda de la secció",
+   "cifra": "0,42",
+   "calculo": "-(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['pct_e1960_79'] for r in S if isinstance(r['pct_e1960_79'],float)],[r['voters']/r['electorate'] for r in S if isinstance(r['pct_e1960_79'],float)]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "La renda de la secció dona 0,68 i el percentatge de",
+   "cifra": "0,68",
+   "calculo": "(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['net_income_equiv'] for r in S if isinstance(r['net_income_equiv'],float)],[r['voters']/r['electorate'] for r in S if isinstance(r['net_income_equiv'],float)]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "de població estrangera, −0,60: tots dos diuen més",
+   "cifra": "0,60",
+   "calculo": "-(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['pct_foreign'] for r in S if isinstance(r['pct_foreign'],float)],[r['voters']/r['electorate'] for r in S if isinstance(r['pct_foreign'],float)]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "gairebé no hi té relació (0,08).",
+   "cifra": "0,08",
+   "calculo": "(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['anyo_mediano'] for r in S if isinstance(r['anyo_mediano'],float)],[r['voters']/r['electorate'] for r in S if isinstance(r['anyo_mediano'],float)]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "és l'exemple més net. El 99,7% dels seus 602 habitatges",
+   "cifra": "99,7",
+   "calculo": "(lambda S:100*[r['pct_e1960_79'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "més net. El 99,7% dels seus 602 habitatges són d'aquells",
+   "cifra": "602",
+   "calculo": "(lambda S:1*[r['viv_catastro'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "es vota de la ciutat: el 49,8% el 29 de novembre,",
+   "cifra": "49,8",
+   "calculo": "(lambda S:[100*r['voters']/r['electorate'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "49,8% el 29 de novembre, i el 33,4% el juliol del 2023.",
+   "cifra": "33,4",
+   "calculo": "(lambda S:100*[r['t23'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Figueres: el 29N hi va votar el 38,4% dels electors, i el",
+   "cifra": "38,4",
+   "calculo": "(lambda S:[100*r['voters']/r['electorate'] for r in S if int(r['tract_code'])==1706601005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "38,4% dels electors, i el 82,5% dels habitatges són",
+   "cifra": "82,5",
+   "calculo": "(lambda S:100*[r['pct_e1960_79'] for r in S if int(r['tract_code'])==1706601005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "amb el tipus d'edifici. Als 20 barris de blocs dels",
+   "cifra": "20",
+   "calculo": "(lambda S:len([r for r in S if r['pct_e1960_79']>0.6]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "setanta, el PSC va treure el 43,8% el 29 de novembre,",
+   "cifra": "43,8",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6)/sum(r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "el 29 de novembre, Vox el 15,2% i ERC el 14,1%; el",
+   "cifra": "15,2",
+   "calculo": "(lambda S:100*sum(r['g29_VOX']*r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6)/sum(r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "novembre, Vox el 15,2% i ERC el 14,1%; el PP es va quedar",
+   "cifra": "14,1",
+   "calculo": "(lambda S:100*sum(r['g29_ERC']*r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6)/sum(r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "el PP es va quedar en el 11,9% i Junts en el 8,0%.",
+   "cifra": "11,9",
+   "calculo": "(lambda S:100*sum(r['g29_PP']*r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6)/sum(r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "en el 11,9% i Junts en el 8,0%. A les zones de cases,",
+   "cifra": "8,0",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6)/sum(r['g29_votantes'] for r in S if r['pct_e1960_79']>0.6))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "cases, el PSC va baixar al 22,5% i ERC, amb el 23,2%,",
+   "cifra": "22,5",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "baixar al 22,5% i ERC, amb el 23,2%, hi va ser el partit",
+   "cifra": "23,2",
+   "calculo": "(lambda S:100*sum(r['g29_ERC']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "votat; Junts hi va treure el 20,9%. A tota la província,",
+   "cifra": "20,9",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "província, el PSC va treure el 28,4%, ERC el 20,4% i Junts",
+   "cifra": "28,4",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if True)/sum(r['g29_votantes'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "va treure el 28,4%, ERC el 20,4% i Junts el 17,9%. El",
+   "cifra": "20,4",
+   "calculo": "(lambda S:100*sum(r['g29_ERC']*r['g29_votantes'] for r in S if True)/sum(r['g29_votantes'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "28,4%, ERC el 20,4% i Junts el 17,9%. El 2023 el contrast",
+   "cifra": "17,9",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if True)/sum(r['g29_votantes'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "ja hi era: el PSC tenia el 41,2% als blocs i el 23,2%",
+   "cifra": "41,2",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['c23']['blocs']['PSOE']"
+  },
+  {
+   "texto": "tenia el 41,2% als blocs i el 23,2% a les cases. Són resultats",
+   "cifra": "23,2",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['c23']['cases']['PSOE']"
+  },
+  {
+   "texto": "cases, el PSC va treure el 32,2% i Junts el 14,0%. On",
+   "cifra": "32,2",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['pct_unifamiliar']<=0.2)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']<=0.2))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "treure el 32,2% i Junts el 14,0%. On en són entre el",
+   "cifra": "14,0",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['pct_unifamiliar']<=0.2)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']<=0.2))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "80%, el PSC va baixar al 24,5% i Junts i ERC van pujar",
+   "cifra": "24,5",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if 0.6<r['pct_unifamiliar']<=0.8)/sum(r['g29_votantes'] for r in S if 0.6<r['pct_unifamiliar']<=0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "ERC van pujar tots dos al 22,7%: gairebé empatats.",
+   "cifra": "22,7",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if 0.6<r['pct_unifamiliar']<=0.8)/sum(r['g29_votantes'] for r in S if 0.6<r['pct_unifamiliar']<=0.8))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "cases i el vot al PSC donen −0,53 en la mateixa escala,",
+   "cifra": "0,53",
+   "calculo": "-(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['pct_unifamiliar'] for r in S if isinstance(r['pct_unifamiliar'],float)],[r['g29_PSOE'] for r in S if isinstance(r['pct_unifamiliar'],float)]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "escala, i amb ERC i Junts, 0,46 i 0,41.",
+   "cifra": "0,46",
+   "calculo": "(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['pct_unifamiliar'] for r in S if isinstance(r['pct_unifamiliar'],float)],[r['g29_ERC'] for r in S if isinstance(r['pct_unifamiliar'],float)]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "i amb ERC i Junts, 0,46 i 0,41.",
+   "cifra": "0,41",
+   "calculo": "(lambda S:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['pct_unifamiliar'] for r in S if isinstance(r['pct_unifamiliar'],float)],[r['g29_JUNTS'] for r in S if isinstance(r['pct_unifamiliar'],float)]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "l'any de construcció. En 45 de les 125 seccions",
+   "cifra": "45",
+   "calculo": "(lambda S:len([r for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "construcció. En 45 de les 125 seccions de cases, almenys",
+   "cifra": "125",
+   "calculo": "(lambda S:len([r for r in S if r['pct_unifamiliar']>0.8]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "o Vilademuls, i hi viuen 15.557 persones. En les altres",
+   "cifra": "15.557",
+   "calculo": "(lambda S:sum(r['population'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "15.557 persones. En les altres 80, almenys la meitat són",
+   "cifra": "80",
+   "calculo": "(lambda S:len([r for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "són del 1960 ençà: hi viuen 82.267 persones, sobretot a",
+   "cifra": "82.267",
+   "calculo": "(lambda S:sum(r['population'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "la participació va ser del 76,3%, ERC va treure el 26,3%,",
+   "cifra": "76,3",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960)/sum(r['electorate'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "del 76,3%, ERC va treure el 26,3%, Junts el 24,3% i el",
+   "cifra": "26,3",
+   "calculo": "(lambda S:100*sum(r['g29_ERC']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "treure el 26,3%, Junts el 24,3% i el PSC el 20,1%.",
+   "cifra": "24,3",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Junts el 24,3% i el PSC el 20,1%. A les zones de cases",
+   "cifra": "20,1",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "ser gairebé la mateixa, el 75,8%, però el PSC va pujar",
+   "cifra": "75,8",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960)/sum(r['electorate'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "75,8%, però el PSC va pujar al 23,0% i Junts va baixar al",
+   "cifra": "23,0",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "23,0% i Junts va baixar al 20,2%. Si només es miren",
+   "cifra": "20,2",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "20,2%. Si només es miren les 33 seccions on almenys",
+   "cifra": "33",
+   "calculo": "(lambda S:len([r for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "la participació va ser del 74,8%, a tocar de la mitjana",
+   "cifra": "74,8",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980)/sum(r['electorate'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "mitjana de la província (74,1%), i el PSC (24,1%)",
+   "cifra": "74,1",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if True)/sum(r['electorate'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "província (74,1%), i el PSC (24,1%) va treure més vots",
+   "cifra": "24,1",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "treure més vots que Junts (17,2%). Vox hi va arribar",
+   "cifra": "17,2",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "(17,2%). Vox hi va arribar al 15,8%, per sobre del 12,2%",
+   "cifra": "15,8",
+   "calculo": "(lambda S:100*sum(r['g29_VOX']*r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980)/sum(r['g29_votantes'] for r in S if r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "arribar al 15,8%, per sobre del 12,2% provincial. Les urbanitzacions",
+   "cifra": "12,2",
+   "calculo": "(lambda S:100*sum(r['g29_VOX']*r['g29_votantes'] for r in S if True)/sum(r['g29_votantes'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "per unitat de consum era de 26.061 euros als pobles vells",
+   "cifra": "26.061",
+   "calculo": "(lambda S:1*sum(r['net_income_equiv']*r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960) and isinstance(r['net_income_equiv'],float))/sum(r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960) and isinstance(r['net_income_equiv'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "euros als pobles vells i de 25.456 a les urbanitzacions,",
+   "cifra": "25.456",
+   "calculo": "(lambda S:1*sum(r['net_income_equiv']*r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960) and isinstance(r['net_income_equiv'],float))/sum(r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960) and isinstance(r['net_income_equiv'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "i a les del 1980 ençà, de 24.870, davant dels 22.570",
+   "cifra": "24.870",
+   "calculo": "(lambda S:1*sum(r['net_income_equiv']*r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980) and isinstance(r['net_income_equiv'],float))/sum(r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1980) and isinstance(r['net_income_equiv'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "ençà, de 24.870, davant dels 22.570 de la província. Tenia",
+   "cifra": "22.570",
+   "calculo": "(lambda S:1*sum(r['net_income_equiv']*r['population'] for r in S if (True) and isinstance(r['net_income_equiv'],float))/sum(r['population'] for r in S if (True) and isinstance(r['net_income_equiv'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Tenia estudis superiors el 35,9% de la població als",
+   "cifra": "35,9",
+   "calculo": "(lambda S:100*sum(r['pct_higher_ed_completed']*r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960) and isinstance(r['pct_higher_ed_completed'],float))/sum(r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']<1960) and isinstance(r['pct_higher_ed_completed'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "la població als pobles, el 31,7% a les urbanitzacions",
+   "cifra": "31,7",
+   "calculo": "(lambda S:100*sum(r['pct_higher_ed_completed']*r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960) and isinstance(r['pct_higher_ed_completed'],float))/sum(r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960) and isinstance(r['pct_higher_ed_completed'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "a les urbanitzacions i el 27,9% a tota la província.",
+   "cifra": "27,9",
+   "calculo": "(lambda S:100*sum(r['pct_higher_ed_completed']*r['population'] for r in S if (True) and isinstance(r['pct_higher_ed_completed'],float))/sum(r['population'] for r in S if (True) and isinstance(r['pct_higher_ed_completed'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "urbanitzacions tenen una renda un 13% més alta que la mitjana",
+   "cifra": "13",
+   "calculo": "100*((lambda S:1*sum(r['net_income_equiv']*r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960) and isinstance(r['net_income_equiv'],float))/sum(r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960) and isinstance(r['net_income_equiv'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))/(lambda S:1*sum(r['net_income_equiv']*r['population'] for r in S if (True) and isinstance(r['net_income_equiv'],float))/sum(r['population'] for r in S if (True) and isinstance(r['net_income_equiv'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))-1)"
+  },
+  {
+   "texto": "la mitjana provincial i un 57% més alta que la dels",
+   "cifra": "57",
+   "calculo": "100*((lambda S:1*sum(r['net_income_equiv']*r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960) and isinstance(r['net_income_equiv'],float))/sum(r['population'] for r in S if (r['pct_unifamiliar']>0.8 and r['anyo_mediano']>=1960) and isinstance(r['net_income_equiv'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))/(lambda S:1*sum(r['net_income_equiv']*r['population'] for r in S if (r['pct_e1960_79']>0.6) and isinstance(r['net_income_equiv'],float))/sum(r['population'] for r in S if (r['pct_e1960_79']>0.6) and isinstance(r['net_income_equiv'],float)))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))-1)"
+  },
+  {
+   "texto": "Viabrea i Sils van passar de 15.109 a 35.630 habitants,",
+   "cifra": "15.109",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['padro']['urb'][0]"
+  },
+  {
+   "texto": "Sils van passar de 15.109 a 35.630 habitants, un 136% més,",
+   "cifra": "35.630",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['padro']['urb'][1]"
+  },
+  {
+   "texto": "15.109 a 35.630 habitants, un 136% més, segons l'INE.",
+   "cifra": "136",
+   "calculo": "100*(json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['padro']['urb'][1]/json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['padro']['urb'][0]-1)"
+  },
+  {
+   "texto": "La província va créixer un 53%. Riells i Viabrea,",
+   "cifra": "53",
+   "calculo": "100*(json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['padro']['prov'][1]/json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['padro']['prov'][0]-1)"
+  },
+  {
+   "texto": "cas extrem, va passar de 1.429 a 4.426. A Ca n'Hosta,",
+   "cifra": "1.429",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['padro']['per_mun']['Riells i Viabrea'][0]"
+  },
+  {
+   "texto": "extrem, va passar de 1.429 a 4.426. A Ca n'Hosta, una de",
+   "cifra": "4.426",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['padro']['per_mun']['Riells i Viabrea'][1]"
+  },
+  {
+   "texto": "d'urbanització, de mitjana, un de cada tres habitatges (33,1%) encara",
+   "cifra": "tres",
+   "condicion": "0.30<json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['cases_urb']['segona']<0.36"
+  },
+  {
+   "texto": "de cada tres habitatges (33,1%) encara no era la residència",
+   "cifra": "33,1",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['cases_urb']['segona']"
+  },
+  {
+   "texto": "res: el model n'explicava el 69,7% de la variació i, amb",
+   "cifra": "69,7",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['model']['part_base']['r2']"
+  },
+  {
+   "texto": "variació i, amb el Cadastre, el 70,8%. L'edifici assenyala",
+   "cifra": "70,8",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['model']['part_cad']['r2']"
+  },
+  {
+   "texto": "al PSC passa d'explicar el 72,2% de la variació a explicar-ne",
+   "cifra": "72,2",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['model']['PSOE_base']['r2']"
+  },
+  {
+   "texto": "variació a explicar-ne el 76,5%. Amb la mateixa renda,",
+   "cifra": "76,5",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['model']['PSOE']['r2']"
+  },
+  {
+   "texto": "estrangera, una secció amb 32 punts més d'habitatges",
+   "cifra": "32",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['model']['PSOE']['coef']['pct_unifamiliar']['sd']"
+  },
+  {
+   "texto": "d'habitatges en cases dona al PSC 2,5 punts menys i a Junts",
+   "cifra": "2,5",
+   "calculo": "-1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['model']['PSOE']['coef']['pct_unifamiliar']['b']"
+  },
+  {
+   "texto": "2,5 punts menys i a Junts 1,3 punts més. A ERC, 1,2",
+   "cifra": "1,3",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['model']['JUNTS']['coef']['pct_unifamiliar']['b']"
+  },
+  {
+   "texto": "Junts 1,3 punts més. A ERC, 1,2 punts més.",
+   "cifra": "1,2",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['model']['ERC']['coef']['pct_unifamiliar']['b']"
+  },
+  {
+   "texto": "PSC que s'encerta passa del 65,0% al 71,0% en afegir",
+   "cifra": "65,0",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['robustesa']['cv']['PSC_base']"
+  },
+  {
+   "texto": "s'encerta passa del 65,0% al 71,0% en afegir el Cadastre,",
+   "cifra": "71,0",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['robustesa']['cv']['PSC_cad']"
+  },
+  {
+   "texto": "amb prou feines es mou (del 65,2% al 65,9%). La segona,",
+   "cifra": "65,2",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['robustesa']['cv']['part_base']"
+  },
+  {
+   "texto": "feines es mou (del 65,2% al 65,9%). La segona, comparar",
+   "cifra": "65,9",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['robustesa']['cv']['part_cad']"
+  },
+  {
+   "texto": "del mateix municipi, als 56 que en tenen més d'una:",
+   "cifra": "56",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['robustesa']['fe']['municipis']"
+  },
+  {
+   "texto": "d'una: el PSC encara hi perd 1,3 punts per cada 32 punts",
+   "cifra": "1,3",
+   "calculo": "-1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['robustesa']['fe']['PSC']['pct_unifamiliar']"
+  },
+  {
+   "texto": "hi perd 1,3 punts per cada 32 punts més de cases i",
+   "cifra": "32",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['model']['PSOE']['coef']['pct_unifamiliar']['sd']"
+  },
+  {
+   "texto": "de cases i ERC n'hi guanya 1,0, però en el cas de Junts",
+   "cifra": "1,0",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['robustesa']['fe']['ERC']['pct_unifamiliar']"
+  },
+  {
+   "texto": "la diferència desapareix (0,0 punts, dins del marge",
+   "cifra": "0,0",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona.json')['robustesa']['fe']['Junts']['pct_unifamiliar']"
+  },
+  {
+   "texto": "I la bombolla? A les 45 seccions on més del",
+   "cifra": "45",
+   "calculo": "(lambda S:len([r for r in S if r['pct_e1998_08']>0.4]))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "la participació va ser del 76,2%, una mica per sobre",
+   "cifra": "76,2",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['pct_e1998_08']>0.4)/sum(r['electorate'] for r in S if r['pct_e1998_08']>0.4))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "mitjana de la província (74,1%). El PP hi va treure",
+   "cifra": "74,1",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if True)/sum(r['electorate'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "(74,1%). El PP hi va treure el 14,4% i Vox el 13,4%, un",
+   "cifra": "14,4",
+   "calculo": "(lambda S:100*sum(r['g29_PP']*r['g29_votantes'] for r in S if r['pct_e1998_08']>0.4)/sum(r['g29_votantes'] for r in S if r['pct_e1998_08']>0.4))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "treure el 14,4% i Vox el 13,4%, un o dos punts més",
+   "cifra": "13,4",
+   "calculo": "(lambda S:100*sum(r['g29_VOX']*r['g29_votantes'] for r in S if r['pct_e1998_08']>0.4)/sum(r['g29_votantes'] for r in S if r['pct_e1998_08']>0.4))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "punts més que a la província (12,5% i 12,2%). Els barris",
+   "cifra": "12,5",
+   "calculo": "(lambda S:100*sum(r['g29_PP']*r['g29_votantes'] for r in S if True)/sum(r['g29_votantes'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  },
+  {
+   "texto": "que a la província (12,5% i 12,2%). Els barris de la",
+   "cifra": "12,2",
+   "calculo": "(lambda S:100*sum(r['g29_VOX']*r['g29_votantes'] for r in S if True)/sum(r['g29_votantes'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/blocs-i-cases-girona-seccions.csv'))"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "residència», i el 2022 ja hi havia 55 persones empadronades,",
+   "cifra": "55",
+   "fuente": "https://naciodigital.cat/baixmontseny/societat/viure-en-urbanitzacions-allegals-selva-problema-afegit.html"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "del 75,9% a les cases el 29 de novembre, segons",
+   "motivo": "data"
+  },
+  {
+   "texto": "trossos de barri d'entre 500 i 2.000 electors que",
+   "motivo": "definició de secció censal"
+  },
+  {
+   "texto": "trossos de barri d'entre 500 i 2.000 electors que tenen resultats",
+   "motivo": "definició de secció censal"
+  },
+  {
+   "texto": "votar a les generals del 29 de novembre del 2026.",
+   "motivo": "data"
+  },
+  {
+   "texto": "ha 20 seccions on més del 60% dels habitatges es",
+   "motivo": "llindar de la definició"
+  },
+  {
+   "texto": "d'Empordà, Palamós i Ripoll. El 29 de novembre, de cada",
+   "motivo": "data"
+  },
+  {
+   "texto": "El 29 de novembre, de cada 100 adults que hi vivien,",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "província, en van votar 59 de cada 100. El juliol del 2023,",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "província. Aquests «de cada 100 adults» no són la participació",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "cases: 125 seccions on més del 80% dels habitatges són",
+   "motivo": "llindar de la definició"
+  },
+  {
+   "texto": "i Viabrea i Sils. De cada 100 adults, en van votar",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "tots dos llocs: 23 de cada 100 adults als blocs i 20",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "no forta. En una escala on 1 vol dir una relació",
+   "motivo": "escala de la correlació"
+  },
+  {
+   "texto": "dir una relació perfecta i 0, cap relació, el pes",
+   "motivo": "escala de la correlació"
+  },
+  {
+   "texto": "de la ciutat: el 49,8% el 29 de novembre, i el 33,4%",
+   "motivo": "data"
+  },
+  {
+   "texto": "PSC va treure el 43,8% el 29 de novembre, Vox el",
+   "motivo": "data"
+  },
+  {
+   "texto": "les seccions on menys del 20% dels habitatges són",
+   "motivo": "llindar de la definició"
+  },
+  {
+   "texto": "14,0%. On en són entre el 60% i el 80%, el PSC va",
+   "motivo": "llindar de la definició"
+  },
+  {
+   "texto": "en són entre el 60% i el 80%, el PSC va baixar al",
+   "motivo": "llindar de la definició"
+  },
+  {
+   "texto": "ajustat sense ell (mitjana de 20 repartiments a l'atzar",
+   "motivo": "nombre de repeticions del mètode"
+  },
+  {
+   "texto": "les 45 seccions on més del 40% dels habitatges es",
+   "motivo": "llindar de la definició"
+  },
+  {
+   "texto": "Cadastre és d'agost del 2026, tres mesos abans de les eleccions.",
+   "motivo": "el Cadastre és d'agost i les eleccions del 29 de novembre"
+  },
+  {
+   "texto": "canvien els llindars (més del 50% o del 70% d'habitatges",
+   "motivo": "llindar de la definició"
+  },
+  {
+   "texto": "llindars (més del 50% o del 70% d'habitatges de 1960-1979;",
+   "motivo": "llindar de la definició"
+  },
+  {
+   "texto": "d'habitatges de 1960-1979; més del 70% o del 90% de cases).",
+   "motivo": "llindar de la definició"
+  },
+  {
+   "texto": "1960-1979; més del 70% o del 90% de cases). Cada edifici",
+   "motivo": "llindar de la definició"
+  },
+  {
+   "texto": "diferències de límits, un 0,12% dels edificis queden",
+   "motivo": "nota del mètode sobre la geolocalització dels edificis"
+  },
+  {
+   "texto": "De cada 100 adults, quants van votarAdults",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "van fer, a les generals del 29 de novembre del 2026",
+   "motivo": "data"
+  },
+  {
+   "texto": "partit a les generals del 29 de novembre del 2026",
+   "motivo": "data"
+  }
+ ],
+ "permitir_espana": []
+}
