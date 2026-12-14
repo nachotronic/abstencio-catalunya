@@ -1,0 +1,338 @@
+{
+  "pieza": "salt-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "ERC ganó en 7 de las 15 secciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "ERC ganó en 7 de las 15 secciones de Salt; en",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "ERC sacó en mayo de 2023 el 25,2 % y 6 de 21 concejales;",
+      "cifra": "25,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 25,2 % y 6 de 21 concejales; el",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 25,2 % y 6 de 21 concejales; el PSC,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSC, 5, y Vox y Junts, 4 cada",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "el PSC, 5, y Vox y Junts, 4 cada uno. En el 29N,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 41,6 %.",
+      "cifra": "41,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la de ERC de Jordi Viñas: 1.926 votos, el 25,2 % de",
+      "cifra": "1.926",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Jordi Viñas: 1.926 votos, el 25,2 % de los válidos, y",
+      "cifra": "25,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "25,2 % de los válidos, y 6 de los 21 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSC (19,4 %, 5), Vox (16,8 %,",
+      "cifra": "19,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSC (19,4 %, 5), Vox (16,8 %, 4), Junts",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "el PSC (19,4 %, 5), Vox (16,8 %, 4), Junts (16,4 %,",
+      "cifra": "16,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(19,4 %, 5), Vox (16,8 %, 4), Junts (16,4 %, 4)",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "5), Vox (16,8 %, 4), Junts (16,4 %, 4) y IpS-CUP (8,2",
+      "cifra": "16,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(16,8 %, 4), Junts (16,4 %, 4) y IpS-CUP (8,2 %, 2).",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Junts (16,4 %, 4) y IpS-CUP (8,2 %, 2). La mayoría absoluta",
+      "cifra": "8,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_IPS-CUP-AMUNT_pct\"])"
+    },
+    {
+      "texto": "(16,4 %, 4) y IpS-CUP (8,2 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_IPS-CUP-AMUNT_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "gobernó en minoría: ERC tenía 6 de los 21 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "minoría: ERC tenía 6 de los 21 concejales. En diciembre",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 54,9 %.",
+      "cifra": "54,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 7 de las 15 secciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "lista más votada en 7 de las 15 secciones censales;",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "secciones censales; el PSC, en 5; Junts, en 2, y en 1",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "censales; el PSC, en 5; Junts, en 2, y en 1 hubo empate.",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "PSC, en 5; Junts, en 2, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "más votado en Salt, con el 41,6 %, por delante de ERC",
+      "cifra": "41,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "41,6 %, por delante de ERC (16,9 %), Vox (14,5 %) y el",
+      "cifra": "16,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (16,9 %), Vox (14,5 %) y el PP (10,3 %).",
+      "cifra": "14,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%), Vox (14,5 %) y el PP (10,3 %). El PSC ganó en las",
+      "cifra": "10,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "(10,3 %). El PSC ganó en las 15 secciones. Generales",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 14 generales desde 1986,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"gen_n\"])"
+    },
+    {
+      "texto": "el más votado en Salt en 11; CiU, en 1 (2011); En",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Salt en 11; CiU, en 1 (2011); En Comú Podem,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "(2011); En Comú Podem, en 1 (2015), y ERC, en 1",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "Podem, en 1 (2015), y ERC, en 1 (2016).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 10 elecciones desde 1983",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "que cuadra. En 2023 votó el 45,8 % del censo, 9,1 puntos",
+      "cifra": "45,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 45,8 % del censo, 9,1 puntos menos que en",
+      "cifra": "9,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 38,8 % del censo; en el de",
+      "cifra": "38,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 53,6 %. Son datos de barrios,",
+      "cifra": "53,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Salt tenía 21.519 habitantes en 1996 y",
+      "cifra": "21.519",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "21.519 habitantes en 1996 y 35.133 en el padrón oficial",
+      "cifra": "35.133",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 63,3 % más. Es la 225.ª ciudad",
+      "cifra": "63,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.031 euros, está por debajo",
+      "cifra": "18.031",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 44,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 44,7 % de sus vecinos nació",
+      "cifra": "44,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 16,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 16,5 % de los mayores de",
+      "cifra": "16,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 35.133 habitantes en el padrón",
+      "cifra": "35.133",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Salt elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Salt, de 21.519 a 35.133 habitantesPoblación",
+      "cifra": "21.519",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Salt, de 21.519 a 35.133 habitantesPoblación",
+      "cifra": "35.133",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/salt-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Alarcón (ERC) fue investida con 9 votos. Joan Martín (PSC)",
+      "fuente": "https://www.infosalt.cat/cristina-alarcon-investida-com-a-nova-alcaldessa-de-salt/"
+    },
+    {
+      "texto": "votos. Joan Martín (PSC) sacó 5; Sergi Fabri (Vox),",
+      "fuente": "https://www.infosalt.cat/cristina-alarcon-investida-com-a-nova-alcaldessa-de-salt/"
+    },
+    {
+      "texto": "sacó 5; Sergi Fabri (Vox), 4, y Àlex Sarrado (IpS-CUP),",
+      "fuente": "https://www.infosalt.cat/cristina-alarcon-investida-com-a-nova-alcaldessa-de-salt/"
+    },
+    {
+      "texto": "y Àlex Sarrado (IpS-CUP), 2.",
+      "fuente": "https://www.infosalt.cat/cristina-alarcon-investida-com-a-nova-alcaldessa-de-salt/"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "16,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

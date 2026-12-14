@@ -1,0 +1,301 @@
+{
+  "pieza": "arteixo-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 19 secciones de Arteixo,",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 59,6 % y 14 de 21 concejales;",
+      "cifra": "59,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 59,6 % y 14 de 21 concejales; el",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 59,6 % y 14 de 21 concejales; el PSdeG-PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSdeG-PSOE, 4, y el BNG, 2. En el",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "PSdeG-PSOE, 4, y el BNG, 2. En el 29N, el PP fue",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 37,5 %.",
+      "cifra": "37,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de Carlos Calvelo: 8.519 votos, el 59,6 % de",
+      "cifra": "8.519",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Calvelo: 8.519 votos, el 59,6 % de los válidos, y",
+      "cifra": "59,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "59,6 % de los válidos, y 14 de los 21 concejales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 14 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "en el pleno el PSdeG-PSOE (18,1 %, 4), el BNG (10,6",
+      "cifra": "18,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_pct\"])"
+    },
+    {
+      "texto": "pleno el PSdeG-PSOE (18,1 %, 4), el BNG (10,6 %, 2)",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_esc\"])"
+    },
+    {
+      "texto": "PSdeG-PSOE (18,1 %, 4), el BNG (10,6 %, 2) y Alternativa",
+      "cifra": "10,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_B.N.G._pct\"])"
+    },
+    {
+      "texto": "(18,1 %, 4), el BNG (10,6 %, 2) y Alternativa dos Veciños",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "Alternativa dos Veciños (6,8 %, 1). La mayoría absoluta",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_AV_pct\"])"
+    },
+    {
+      "texto": "Alternativa dos Veciños (6,8 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_AV_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta: 14 de los 21 concejales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 14 de los 21 concejales. Es su cuarta",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2023: el 59,6 %.",
+      "cifra": "59,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 19 secciones censales.",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Arteixo, con el 37,5 %, por delante del PSOE",
+      "cifra": "37,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (29,4 %), el BNG (17,6 %)",
+      "cifra": "29,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSOE (29,4 %), el BNG (17,6 %) y Vox (10,5 %). El",
+      "cifra": "17,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (17,6 %) y Vox (10,5 %). El PP ganó en 17",
+      "cifra": "10,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (10,5 %). El PP ganó en 17 de las 19 secciones;",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 17 de las 19 secciones; el PSOE,",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "19 secciones; el PSOE, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Arteixo en 8; el PP, en 6; la UCD,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Arteixo en 8; el PP, en 6; la UCD, en 2 (1977",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "8; el PP, en 6; la UCD, en 2 (1977 y 1979), y Podemos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 55,7 % del censo, 12,8 puntos",
+      "cifra": "55,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 55,7 % del censo, 12,8 puntos menos que en",
+      "cifra": "12,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 52,6 % del censo; en el de",
+      "cifra": "52,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 61,7 %. Son datos de barrios,",
+      "cifra": "61,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Arteixo tenía 20.898 habitantes en 1996 y",
+      "cifra": "20.898",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "20.898 habitantes en 1996 y 34.899 en el padrón oficial",
+      "cifra": "34.899",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 67,0 % más. Es la 228.ª ciudad",
+      "cifra": "67,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.574 euros, está por debajo",
+      "cifra": "21.574",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 16,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 16,7 % de sus vecinos nació",
+      "cifra": "16,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 28,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 28,7 % de los mayores de",
+      "cifra": "28,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 34.899 habitantes en el padrón",
+      "cifra": "34.899",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Arteixo elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Arteixo, de 20.898 a 34.899 habitantesPoblación",
+      "cifra": "20.898",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Arteixo, de 20.898 a 34.899 habitantesPoblación",
+      "cifra": "34.899",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arteixo-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "28,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

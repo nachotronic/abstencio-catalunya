@@ -1,0 +1,296 @@
+{
+  "pieza": "yecla-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 28 de las 31 secciones",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 28 de las 31 secciones de Yecla y",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 43,6 % y 9 de 21 concejales;",
+      "cifra": "43,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 43,6 % y 9 de 21 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 43,6 % y 9 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 7, y Vox, 3. En el 29N,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE, 7, y Vox, 3. En el 29N, el PP fue",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 41,6 %.",
+      "cifra": "41,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de Remedios Lajara: 7.472 votos, el 43,6 % de",
+      "cifra": "7.472",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Remedios Lajara: 7.472 votos, el 43,6 % de los válidos, y",
+      "cifra": "43,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "43,6 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (30,9 %, 7), Vox (14,9 %,",
+      "cifra": "30,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (30,9 %, 7), Vox (14,9 %, 3) y",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (30,9 %, 7), Vox (14,9 %, 3) y IU-Podemos (9,1",
+      "cifra": "14,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(30,9 %, 7), Vox (14,9 %, 3) y IU-Podemos (9,1 %,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(14,9 %, 3) y IU-Podemos (9,1 %, 2). La mayoría absoluta",
+      "cifra": "9,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_IU - PODEMOS - AV_pct\"])"
+    },
+    {
+      "texto": "%, 3) y IU-Podemos (9,1 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_IU - PODEMOS - AV_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "es el del PP en 2019: el 53,1 %.",
+      "cifra": "53,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"hist\"][\"2019\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 28 de las 31 secciones",
+      "cifra": "28",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 28 de las 31 secciones censales;",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votado en Yecla, con el 41,6 %, por delante del PSOE",
+      "cifra": "41,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (27,8 %), Vox (19,9 %) y Frente",
+      "cifra": "27,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (27,8 %), Vox (19,9 %) y Frente Amplio (5,4",
+      "cifra": "19,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(19,9 %) y Frente Amplio (5,4 %). El PP ganó en 27",
+      "cifra": "5,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (5,4 %). El PP ganó en 27 de las 31 secciones;",
+      "cifra": "27",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 27 de las 31 secciones; el PSOE,",
+      "cifra": "31",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "31 secciones; el PSOE, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Yecla en 13; la UCD, en 2 (1977",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en Yecla en 13; la UCD, en 2 (1977 y 1979), y el",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "(1977 y 1979), y el PSOE, en 2 (1982 y 1986).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 67,7 % del censo, 7,0 puntos",
+      "cifra": "67,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 67,7 % del censo, 7,0 puntos menos que en",
+      "cifra": "7,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 61,1 % del censo; en el de",
+      "cifra": "61,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 69,2 %. Son datos de barrios,",
+      "cifra": "69,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Yecla tenía 28.415 habitantes en 1996 y",
+      "cifra": "28.415",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "28.415 habitantes en 1996 y 37.189 en el padrón oficial",
+      "cifra": "37.189",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 30,9 % más. Es la 213.ª ciudad",
+      "cifra": "30,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.612 euros, está por debajo",
+      "cifra": "18.612",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 17,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,5 % de sus vecinos nació",
+      "cifra": "17,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 22,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 22,6 % de los mayores de",
+      "cifra": "22,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 37.189 habitantes en el padrón",
+      "cifra": "37.189",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Yecla elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Yecla, de 28.415 a 37.189 habitantesPoblación",
+      "cifra": "28.415",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Yecla, de 28.415 a 37.189 habitantesPoblación",
+      "cifra": "37.189",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/yecla-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "22,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
