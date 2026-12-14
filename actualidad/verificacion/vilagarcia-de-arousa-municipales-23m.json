@@ -183,13 +183,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vilagarcia-de-arousa-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 58,3 % del censo, 13,8 puntos",
-      "cifra": "58,3",
+      "texto": "desde 1979. En 2023 votó el 58,5 % del censo, 13,7 puntos",
+      "cifra": "58,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vilagarcia-de-arousa-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 58,3 % del censo, 13,8 puntos menos que en",
-      "cifra": "13,8",
+      "texto": "votó el 58,5 % del censo, 13,7 puntos menos que en",
+      "cifra": "13,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vilagarcia-de-arousa-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
@@ -198,8 +198,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vilagarcia-de-arousa-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 60,5 %. Son datos de barrios,",
-      "cifra": "60,5",
+      "texto": "censo; en el de más renta, el 60,6 %. Son datos de barrios,",
+      "cifra": "60,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vilagarcia-de-arousa-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

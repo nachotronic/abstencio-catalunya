@@ -163,24 +163,24 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 50,1 % del censo, 16,9 puntos",
-      "cifra": "50,1",
+      "texto": "desde 1979. En 2023 votó el 52,6 % del censo, 14,4 puntos",
+      "cifra": "52,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 50,1 % del censo, 16,9 puntos menos que en",
-      "cifra": "16,9",
+      "texto": "votó el 52,6 % del censo, 14,4 puntos menos que en",
+      "cifra": "14,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 50,8 % del censo; en el de",
-      "cifra": "50,8",
+      "texto": "las municipales de 2023 el 51,7 % del censo; en el de",
+      "cifra": "51,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 50,8 %. Son datos de barrios,",
-      "cifra": "50,8",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"part_q1\"])"
+      "texto": "censo; en el de más renta, el 54,2 %. Son datos de barrios,",
+      "cifra": "54,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuengirola-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
       "texto": "Fuengirola tenía 41.713 habitantes en 1996 y",

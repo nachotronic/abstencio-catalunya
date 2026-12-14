@@ -183,23 +183,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/burjassot-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 63,4 % del censo, 6,9 puntos",
-      "cifra": "63,4",
+      "texto": "desde 1979. En 2023 votó el 63,9 % del censo, 6,3 puntos",
+      "cifra": "63,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burjassot-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 63,4 % del censo, 6,9 puntos menos que en",
-      "cifra": "6,9",
+      "texto": "votó el 63,9 % del censo, 6,3 puntos menos que en",
+      "cifra": "6,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burjassot-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 57,6 % del censo; en el de",
-      "cifra": "57,6",
+      "texto": "las municipales de 2023 el 58,1 % del censo; en el de",
+      "cifra": "58,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burjassot-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 65,5 %. Son datos de barrios,",
-      "cifra": "65,5",
+      "texto": "censo; en el de más renta, el 66,1 %. Son datos de barrios,",
+      "cifra": "66,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/burjassot-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

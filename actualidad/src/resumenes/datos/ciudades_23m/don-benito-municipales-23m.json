@@ -18,6 +18,8 @@
    "elDiario.es, Don Benito pasa a manos del PP (julio de 2025)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 38441,
   "pob22": 37310,
@@ -25,8 +27,8 @@
   "crec96": 23.915285926116958,
   "crec22": 1131,
   "puesto": 202,
-  "m23_part": 69.08232256310943,
-  "m23_censo": 29433,
+  "m23_part": 69.1951676025183,
+  "m23_censo": 29385,
   "m23_votantes": 20333,
   "m23_esc": 21,
   "m23_may": 11,
@@ -77,9 +79,9 @@
    "2023": "PSOE"
   },
   "mun_cuenta": {
+   "PP": 5,
    "UCD": 1,
-   "PSOE": 6,
-   "PP": 5
+   "PSOE": 6
   },
   "g26_part": 79.52028289298106,
   "g26_g1": "PP",
@@ -125,14 +127,14 @@
   "gen_n_psoe": 10,
   "gen_n": 17,
   "gen_cuenta": {
+   "PP": 6,
    "UCD": 1,
-   "PSOE": 10,
-   "PP": 6
+   "PSOE": 10
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 3.4898067416560394,
-  "dif_part_23_26": 10.437960329871629,
+  "dif_part_23": 3.376961702247172,
+  "dif_part_23_26": 10.325115290462762,
   "secciones": 26,
   "secciones_mapa": 26,
   "sec_sin_m23": 0,
@@ -151,16 +153,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 67.74599748156143,
-  "part_q5": 72.50547388176416,
+  "part_q1": 67.92929292929293,
+  "part_q5": 72.60767423649177,
   "renta_q1_max": 17375.0,
   "renta_q5_min": 23102.0,
   "renta_min": 14067.0,
   "renta_max": 27247.0,
   "renta_min_sec": "Sección 03-004",
   "renta_max_sec": "Sección 01-001",
-  "part_sec_min": 56.984924623115575,
-  "part_sec_max": 86.33615477629988,
+  "part_sec_min": 57.18608169440242,
+  "part_sec_max": 86.96711327649209,
   "part_sec_min_nom": "Sección 01-005",
   "part_sec_max_nom": "Sección 05-005",
   "ciudad_renta_uc": 20199.189856337805,
@@ -240,7 +242,7 @@
     "l3_votos": 1829
    },
    "1999": {
-    "part": 68.96636085626912,
+    "part": 68.97479814044532,
     "n_esc": 21,
     "l1_pct": 48.839838172298904,
     "l1_esc": 11,
@@ -253,7 +255,7 @@
     "l3_votos": 1005
    },
    "2003": {
-    "part": 71.7486489684825,
+    "part": 71.77129779426272,
     "n_esc": 21,
     "l1_pct": 54.0462588052582,
     "l1_esc": 12,
@@ -266,7 +268,7 @@
     "l3_votos": 835
    },
    "2007": {
-    "part": 69.65400096008271,
+    "part": 69.7029044416525,
     "n_esc": 21,
     "l1_pct": 58.982562789953604,
     "l1_esc": 13,
@@ -279,7 +281,7 @@
     "l3_votos": 502
    },
    "2011": {
-    "part": 72.13485528501255,
+    "part": 72.37527922561429,
     "n_esc": 21,
     "l1_pct": 50.0840419220882,
     "l1_esc": 11,
@@ -292,7 +294,7 @@
     "l3_votos": 716
    },
    "2015": {
-    "part": 68.36421350446814,
+    "part": 68.51077072023789,
     "n_esc": 21,
     "l1_pct": 49.73588389148161,
     "l1_esc": 13,
@@ -305,7 +307,7 @@
     "l3_votos": 850
    },
    "2019": {
-    "part": 63.06641625405498,
+    "part": 63.17211656861404,
     "n_esc": 21,
     "l1_pct": 55.3795740032769,
     "l1_esc": 14,
@@ -318,7 +320,7 @@
     "l3_votos": 1779
    },
    "2023": {
-    "part": 69.08232256310943,
+    "part": 69.1951676025183,
     "n_esc": 21,
     "l1_pct": 39.26821953413976,
     "l1_esc": 9,

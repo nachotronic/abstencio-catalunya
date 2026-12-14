@@ -14,6 +14,8 @@
    "Wikipedia, Mairena del Aljarafe (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 48051,
   "pob22": 47161,
@@ -21,8 +23,8 @@
   "crec96": 56.727225284582005,
   "crec22": 890,
   "puesto": 160,
-  "m23_part": 58.927213470939705,
-  "m23_censo": 36820,
+  "m23_part": 59.231252218066665,
+  "m23_censo": 36631,
   "m23_votantes": 21697,
   "m23_esc": 21,
   "m23_may": 11,
@@ -121,8 +123,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 15.47098798763352,
-  "dif_part_23_26": 25.38940271369053,
+  "dif_part_23": 15.166949240506561,
+  "dif_part_23_26": 25.08536396656357,
   "secciones": 30,
   "secciones_mapa": 30,
   "sec_sin_m23": 0,
@@ -141,16 +143,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 51.56804733727811,
-  "part_q5": 61.90803964757709,
+  "part_q1": 51.75946547884187,
+  "part_q5": 62.52780867630701,
   "renta_q1_max": 20307.0,
   "renta_q5_min": 29954.0,
   "renta_min": 12781.0,
   "renta_max": 43463.0,
   "renta_min_sec": "Sección 01-015",
   "renta_max_sec": "Sección 01-016",
-  "part_sec_min": 42.32081911262799,
-  "part_sec_max": 67.157712305026,
+  "part_sec_min": 42.53859348198971,
+  "part_sec_max": 67.56756756756756,
   "part_sec_min_nom": "Sección 01-015",
   "part_sec_max_nom": "Sección 01-021",
   "ciudad_renta_uc": 24979.844208302264,
@@ -230,7 +232,7 @@
     "l3_votos": 2833
    },
    "1999": {
-    "part": 56.45789388284926,
+    "part": 56.51979695431472,
     "n_esc": 21,
     "l1_pct": 48.54122927676826,
     "l1_esc": 11,
@@ -243,7 +245,7 @@
     "l3_votos": 1701
    },
    "2003": {
-    "part": 57.14134238150779,
+    "part": 57.27697867214625,
     "n_esc": 21,
     "l1_pct": 47.78936910084451,
     "l1_esc": 11,
@@ -256,7 +258,7 @@
     "l3_votos": 2512
    },
    "2007": {
-    "part": 51.96396879081137,
+    "part": 52.122799946258226,
     "n_esc": 21,
     "l1_pct": 44.868642422673744,
     "l1_esc": 11,
@@ -269,7 +271,7 @@
     "l3_votos": 1649
    },
    "2011": {
-    "part": 62.3296550415784,
+    "part": 62.56307721603351,
     "n_esc": 21,
     "l1_pct": 40.22061501639003,
     "l1_esc": 10,
@@ -282,7 +284,7 @@
     "l3_votos": 1806
    },
    "2015": {
-    "part": 58.75514007632459,
+    "part": 58.960961852456585,
     "n_esc": 21,
     "l1_pct": 32.29352195817007,
     "l1_esc": 7,
@@ -295,7 +297,7 @@
     "l3_votos": 3246
    },
    "2019": {
-    "part": 60.05693669316196,
+    "part": 60.361483328139606,
     "n_esc": 21,
     "l1_pct": 40.88410878423197,
     "l1_esc": 9,
@@ -308,7 +310,7 @@
     "l3_votos": 3514
    },
    "2023": {
-    "part": 58.927213470939705,
+    "part": 59.231252218066665,
     "n_esc": 21,
     "l1_pct": 35.56886788037628,
     "l1_esc": 8,

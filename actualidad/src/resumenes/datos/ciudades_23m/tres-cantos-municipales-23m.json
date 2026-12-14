@@ -14,6 +14,8 @@
    "Wikipedia, Tres Cantos (alcaldes desde 1991 e investidura de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 56075,
   "pob22": 50187,
@@ -21,8 +23,8 @@
   "crec96": 102.32725960671117,
   "crec22": 5888,
   "puesto": 139,
-  "m23_part": 76.17431546471269,
-  "m23_censo": 38895,
+  "m23_part": 77.10203762979155,
+  "m23_censo": 38427,
   "m23_votantes": 29628,
   "m23_esc": 25,
   "m23_may": 13,
@@ -113,8 +115,8 @@
   },
   "part_m_menos": 8,
   "part_n": 8,
-  "dif_part_23": 4.777439843254513,
-  "dif_part_23_26": 11.577289497395725,
+  "dif_part_23": 3.849717678175651,
+  "dif_part_23_26": 10.649567332316863,
   "secciones": 27,
   "secciones_mapa": 27,
   "sec_sin_m23": 0,
@@ -131,16 +133,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 72.71210941843657,
-  "part_q5": 80.19767842776692,
+  "part_q1": 73.7619853355894,
+  "part_q5": 81.24345092560252,
   "renta_q1_max": 33271.0,
   "renta_q5_min": 47138.0,
   "renta_min": 30201.0,
   "renta_max": 55552.0,
   "renta_min_sec": "Sección 01-025",
   "renta_max_sec": "Sección 01-013",
-  "part_sec_min": 66.39386189258312,
-  "part_sec_max": 84.83325719506624,
+  "part_sec_min": 67.63939551849921,
+  "part_sec_max": 85.26170798898072,
   "part_sec_min_nom": "Sección 01-025",
   "part_sec_max_nom": "Sección 01-027",
   "ciudad_renta_uc": 38129.30179042383,
@@ -181,7 +183,7 @@
     "l3_votos": 2591
    },
    "1999": {
-    "part": 65.4045469742561,
+    "part": 65.67352077213596,
     "n_esc": 21,
     "l1_pct": 40.272336052411845,
     "l1_esc": 9,
@@ -194,7 +196,7 @@
     "l3_votos": 2922
    },
    "2003": {
-    "part": 74.3806491748088,
+    "part": 74.86004714201532,
     "n_esc": 21,
     "l1_pct": 29.827944230198753,
     "l1_esc": 7,
@@ -207,7 +209,7 @@
     "l3_votos": 3278
    },
    "2007": {
-    "part": 72.91557511614097,
+    "part": 73.87811438278595,
     "n_esc": 21,
     "l1_pct": 42.79871036042539,
     "l1_esc": 11,
@@ -220,7 +222,7 @@
     "l3_votos": 1594
    },
    "2011": {
-    "part": 74.05933308806314,
+    "part": 75.2267708510277,
     "n_esc": 21,
     "l1_pct": 53.21067157313708,
     "l1_esc": 13,
@@ -233,7 +235,7 @@
     "l3_votos": 2787
    },
    "2015": {
-    "part": 74.69971576148416,
+    "part": 75.67810255139955,
     "n_esc": 21,
     "l1_pct": 38.85118357887767,
     "l1_esc": 9,
@@ -246,7 +248,7 @@
     "l3_votos": 3532
    },
    "2019": {
-    "part": 75.75523491599304,
+    "part": 76.65615141955836,
     "n_esc": 21,
     "l1_pct": 46.00219458668617,
     "l1_esc": 11,
@@ -259,7 +261,7 @@
     "l3_votos": 3643
    },
    "2023": {
-    "part": 76.17431546471269,
+    "part": 77.10203762979155,
     "n_esc": 25,
     "l1_pct": 56.10386079390973,
     "l1_esc": 16,

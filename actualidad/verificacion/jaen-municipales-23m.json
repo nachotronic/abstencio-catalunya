@@ -183,8 +183,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/jaen-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 70,9 %. Son datos de barrios,",
-      "cifra": "70,9",
+      "texto": "censo; en el de más renta, el 71,0 %. Son datos de barrios,",
+      "cifra": "71,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/jaen-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

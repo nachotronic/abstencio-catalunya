@@ -173,13 +173,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-adria-de-besos-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 44,7 % del censo, 13,7 puntos",
-      "cifra": "44,7",
+      "texto": "desde 1979. En 2023 votó el 44,9 % del censo, 13,5 puntos",
+      "cifra": "44,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-adria-de-besos-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 44,7 % del censo, 13,7 puntos menos que en",
-      "cifra": "13,7",
+      "texto": "votó el 44,9 % del censo, 13,5 puntos menos que en",
+      "cifra": "13,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-adria-de-besos-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
@@ -188,8 +188,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-adria-de-besos-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 52,5 %. Son datos de barrios,",
-      "cifra": "52,5",
+      "texto": "censo; en el de más renta, el 53,0 %. Son datos de barrios,",
+      "cifra": "53,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-adria-de-besos-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

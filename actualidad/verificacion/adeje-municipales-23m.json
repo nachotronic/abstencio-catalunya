@@ -8,8 +8,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/adeje-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
     },
     {
-      "texto": "Adeje, donde solo votó el 35,7 %",
-      "cifra": "35,7",
+      "texto": "Adeje, donde solo votó el 41,6 %",
+      "cifra": "41,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/adeje-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
@@ -193,23 +193,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/adeje-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 35,7 % del censo, 18,1 puntos",
-      "cifra": "35,7",
+      "texto": "desde 1979. En 2023 votó el 41,6 % del censo, 12,2 puntos",
+      "cifra": "41,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/adeje-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 35,7 % del censo, 18,1 puntos menos que en",
-      "cifra": "18,1",
+      "texto": "votó el 41,6 % del censo, 12,2 puntos menos que en",
+      "cifra": "12,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/adeje-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 27,6 % del censo; en el de",
-      "cifra": "27,6",
+      "texto": "las municipales de 2023 el 34,0 % del censo; en el de",
+      "cifra": "34,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/adeje-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 41,0 %. Son datos de barrios,",
-      "cifra": "41,0",
+      "texto": "censo; en el de más renta, el 46,1 %. Son datos de barrios,",
+      "cifra": "46,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/adeje-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

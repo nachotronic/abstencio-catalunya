@@ -18,6 +18,8 @@
    "Diari de Tarragona, Oliver Klein, nuevo alcalde de Cambrils (5 de marzo de 2025)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 37647,
   "pob22": 35675,
@@ -25,8 +27,8 @@
   "crec96": 114.68407846715327,
   "crec22": 1972,
   "puesto": 208,
-  "m23_part": 48.207302515127815,
-  "m23_censo": 24293,
+  "m23_part": 49.14599857316715,
+  "m23_censo": 23829,
   "m23_votantes": 11711,
   "m23_esc": 21,
   "m23_may": 11,
@@ -147,8 +149,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 16.199259904764524,
-  "dif_part_23_26": 27.27267333514387,
+  "dif_part_23": 15.26056384672519,
+  "dif_part_23_26": 26.333977277104538,
   "secciones": 16,
   "secciones_mapa": 16,
   "sec_sin_m23": 0,
@@ -167,16 +169,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 49.09024076456534,
-  "part_q5": 48.32687566044382,
+  "part_q1": 49.96258885147774,
+  "part_q5": 49.40583363341736,
   "renta_q1_max": 19282.0,
   "renta_q5_min": 28873.0,
   "renta_min": 18110.0,
   "renta_max": 33348.0,
   "renta_min_sec": "Sección 02-002",
   "renta_max_sec": "Sección 02-009",
-  "part_sec_min": 38.7434554973822,
-  "part_sec_max": 56.88756515264333,
+  "part_sec_min": 39.65375103050289,
+  "part_sec_max": 57.314328582145535,
   "part_sec_min_nom": "Sección 02-006",
   "part_sec_max_nom": "Sección 01-005",
   "ciudad_renta_uc": 24588.147405692496,
@@ -256,7 +258,7 @@
     "l3_votos": 1366
    },
    "1999": {
-    "part": 53.974840281894224,
+    "part": 54.42289812724133,
     "n_esc": 17,
     "l1_pct": 28.418197509554926,
     "l1_esc": 6,
@@ -269,7 +271,7 @@
     "l3_votos": 1441
    },
    "2003": {
-    "part": 56.25923820352473,
+    "part": 57.22877631274578,
     "n_esc": 21,
     "l1_pct": 31.648530458659614,
     "l1_esc": 8,
@@ -282,7 +284,7 @@
     "l3_votos": 1437
    },
    "2007": {
-    "part": 49.440125177252945,
+    "part": 50.73765556001606,
     "n_esc": 21,
     "l1_pct": 34.51336258476267,
     "l1_esc": 8,
@@ -295,7 +297,7 @@
     "l3_votos": 1325
    },
    "2011": {
-    "part": 50.78948579846246,
+    "part": 52.32133541992697,
     "n_esc": 21,
     "l1_pct": 21.96430222879867,
     "l1_esc": 6,
@@ -308,7 +310,7 @@
     "l3_votos": 1863
    },
    "2015": {
-    "part": 51.08378584571198,
+    "part": 52.32600900983727,
     "n_esc": 21,
     "l1_pct": 17.702920623544166,
     "l1_esc": 4,
@@ -321,7 +323,7 @@
     "l3_votos": 1798
    },
    "2019": {
-    "part": 59.4206074418197,
+    "part": 60.68662996284858,
     "n_esc": 21,
     "l1_pct": 21.044444444444444,
     "l1_esc": 6,
@@ -334,7 +336,7 @@
     "l3_votos": 1883
    },
    "2023": {
-    "part": 48.207302515127815,
+    "part": 49.14599857316715,
     "n_esc": 21,
     "l1_pct": 23.679146256123165,
     "l1_esc": 6,

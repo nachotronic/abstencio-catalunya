@@ -14,6 +14,8 @@
    "Wikipedia, Ripollet (alcaldes desde 1979 e investidura de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 40159,
   "pob22": 39031,
@@ -21,8 +23,8 @@
   "crec96": 38.94405425042382,
   "crec22": 1128,
   "puesto": 188,
-  "m23_part": 52.682068048719145,
-  "m23_censo": 27833,
+  "m23_part": 52.83773557709632,
+  "m23_censo": 27751,
   "m23_votantes": 14663,
   "m23_esc": 21,
   "m23_may": 11,
@@ -133,8 +135,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 13.58599553509589,
-  "dif_part_23_26": 26.93480365602602,
+  "dif_part_23": 13.430328006718717,
+  "dif_part_23_26": 26.779136127648847,
   "secciones": 20,
   "secciones_mapa": 20,
   "sec_sin_m23": 0,
@@ -151,16 +153,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 44.90873103144931,
-  "part_q5": 59.8385989010989,
+  "part_q1": 45.047429958085154,
+  "part_q5": 59.95183210046448,
   "renta_q1_max": 19320.0,
   "renta_q5_min": 25943.0,
   "renta_min": 17149.0,
   "renta_max": 27722.0,
   "renta_min_sec": "Sección 02-007",
   "renta_max_sec": "Sección 01-009",
-  "part_sec_min": 40.42081949058693,
-  "part_sec_max": 60.17857142857143,
+  "part_sec_min": 40.465631929046566,
+  "part_sec_max": 60.25029797377831,
   "part_sec_min_nom": "Sección 02-005",
   "part_sec_max_nom": "Sección 01-011",
   "ciudad_renta_uc": 22416.999015126643,
@@ -240,7 +242,7 @@
     "l3_votos": 2023
    },
    "1999": {
-    "part": 47.83578390880555,
+    "part": 47.85357187125563,
     "n_esc": 21,
     "l1_pct": 46.69618824346618,
     "l1_esc": 12,
@@ -253,7 +255,7 @@
     "l3_votos": 1571
    },
    "2003": {
-    "part": 55.3460592575243,
+    "part": 55.40228986753156,
     "n_esc": 21,
     "l1_pct": 34.18706664779963,
     "l1_esc": 8,
@@ -266,7 +268,7 @@
     "l3_votos": 2222
    },
    "2007": {
-    "part": 45.80294039835217,
+    "part": 45.92965966800576,
     "n_esc": 21,
     "l1_pct": 34.98633992880205,
     "l1_esc": 9,
@@ -279,7 +281,7 @@
     "l3_votos": 1898
    },
    "2011": {
-    "part": 47.16973988111015,
+    "part": 47.34541861437312,
     "n_esc": 21,
     "l1_pct": 26.883561643835616,
     "l1_esc": 7,
@@ -292,7 +294,7 @@
     "l3_votos": 2263
    },
    "2015": {
-    "part": 53.20541591861161,
+    "part": 53.371102690128694,
     "n_esc": 21,
     "l1_pct": 33.742985011010866,
     "l1_esc": 9,
@@ -305,7 +307,7 @@
     "l3_votos": 1848
    },
    "2019": {
-    "part": 60.550693859617006,
+    "part": 60.777683854606934,
     "n_esc": 21,
     "l1_pct": 39.9781208216847,
     "l1_esc": 10,
@@ -318,7 +320,7 @@
     "l3_votos": 2013
    },
    "2023": {
-    "part": 52.682068048719145,
+    "part": 52.83773557709632,
     "n_esc": 21,
     "l1_pct": 38.466831819432976,
     "l1_esc": 10,

@@ -17,8 +17,8 @@
    "elDiario.es, CC regresa al Ayuntamiento de La Laguna de la mano del PSOE (21-12-2023)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 26,0 %, no el 30,3 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 26,0 %, no el 30,3 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 162146,
   "pob22": 157815,
@@ -26,8 +26,8 @@
   "crec96": 33.15868570818517,
   "crec22": 4331,
   "puesto": 41,
-  "m23_part": 56.36118078333012,
-  "m23_censo": 129575,
+  "m23_part": 56.572057137545315,
+  "m23_censo": 129092,
   "m23_votantes": 73030,
   "m23_esc": 27,
   "m23_may": 14,
@@ -143,8 +143,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 8.797492638483199,
-  "dif_part_23_26": 18.307127039092798,
+  "dif_part_23": 8.586616284268004,
+  "dif_part_23_26": 18.096250684877603,
   "secciones": 113,
   "secciones_mapa": 113,
   "sec_sin_m23": 0,
@@ -163,16 +163,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 47.729487429351,
-  "part_q5": 62.39896785944674,
+  "part_q1": 47.839506172839506,
+  "part_q5": 62.63187964197296,
   "renta_q1_max": 17434.0,
   "renta_q5_min": 26489.0,
   "renta_min": 15504.0,
   "renta_max": 41529.0,
   "renta_min_sec": "Sección 03-015",
   "renta_max_sec": "Sección 01-015",
-  "part_sec_min": 40.42042042042042,
-  "part_sec_max": 69.97840172786177,
+  "part_sec_min": 40.517760385310055,
+  "part_sec_max": 70.07930785868781,
   "part_sec_min_nom": "Sección 03-013",
   "part_sec_max_nom": "Sección 01-028",
   "ciudad_renta_uc": 22112.33709978806,
@@ -252,7 +252,7 @@
     "l3_votos": 13677
    },
    "1999": {
-    "part": 56.16201482986684,
+    "part": 56.21033899465157,
     "n_esc": 27,
     "l1_pct": 40.185016469269044,
     "l1_esc": 13,
@@ -265,7 +265,7 @@
     "l3_votos": 8557
    },
    "2003": {
-    "part": 59.54874299149937,
+    "part": 59.65880263825469,
     "n_esc": 27,
     "l1_pct": 40.41929425417233,
     "l1_esc": 12,
@@ -278,7 +278,7 @@
     "l3_votos": 8408
    },
    "2007": {
-    "part": 57.54542970351141,
+    "part": 57.70014556040757,
     "n_esc": 27,
     "l1_pct": 46.71146953405018,
     "l1_esc": 15,
@@ -291,7 +291,7 @@
     "l3_votos": 7272
    },
    "2011": {
-    "part": 58.49897218609724,
+    "part": 58.70387053860856,
     "n_esc": 27,
     "l1_pct": 39.773531493276714,
     "l1_esc": 13,
@@ -304,7 +304,7 @@
     "l3_votos": 10233
    },
    "2015": {
-    "part": 57.89740197159402,
+    "part": 58.09335715339354,
     "n_esc": 27,
     "l1_pct": 23.94530071677895,
     "l1_esc": 7,
@@ -317,7 +317,7 @@
     "l3_votos": 12592
    },
    "2019": {
-    "part": 55.38154132903695,
+    "part": 55.583034107752916,
     "n_esc": 27,
     "l1_pct": 27.648820666417073,
     "l1_esc": 9,
@@ -330,7 +330,7 @@
     "l3_votos": 11794
    },
    "2023": {
-    "part": 56.36118078333012,
+    "part": 56.572057137545315,
     "n_esc": 27,
     "l1_pct": 32.56023761936487,
     "l1_esc": 10,

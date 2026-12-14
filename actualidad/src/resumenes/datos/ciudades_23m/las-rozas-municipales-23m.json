@@ -17,6 +17,8 @@
    "The Objective, los alcaldes de la Comunidad de Madrid (19-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 99448,
   "pob22": 95725,
@@ -24,8 +26,8 @@
   "crec96": 119.62897526501766,
   "crec22": 3723,
   "puesto": 71,
-  "m23_part": 74.09095343618904,
-  "m23_censo": 71751,
+  "m23_part": 74.94008852801038,
+  "m23_censo": 70938,
   "m23_votantes": 53161,
   "m23_esc": 25,
   "m23_may": 13,
@@ -127,8 +129,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 6.237592165883584,
-  "dif_part_23_26": 13.0151724409683,
+  "dif_part_23": 5.388457074062245,
+  "dif_part_23_26": 12.166037349146961,
   "secciones": 50,
   "secciones_mapa": 50,
   "sec_sin_m23": 0,
@@ -144,16 +146,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 66.42576915135247,
-  "part_q5": 76.46431617856128,
+  "part_q1": 67.40466545606928,
+  "part_q5": 77.39405712641197,
   "renta_q1_max": 35809.0,
   "renta_q5_min": 48887.0,
   "renta_min": 22841.0,
   "renta_max": 60563.0,
   "renta_min_sec": "Sección 01-012",
   "renta_max_sec": "Sección 01-037",
-  "part_sec_min": 59.11431513903192,
-  "part_sec_max": 86.7588932806324,
+  "part_sec_min": 60.325801366263796,
+  "part_sec_max": 87.45019920318725,
   "part_sec_min_nom": "Sección 01-001",
   "part_sec_max_nom": "Sección 01-045",
   "ciudad_renta_uc": 41253.87409918163,
@@ -233,7 +235,7 @@
     "l3_votos": 2801
    },
    "1999": {
-    "part": 62.40067885520327,
+    "part": 62.71190820756667,
     "n_esc": 21,
     "l1_pct": 49.19568822553897,
     "l1_esc": 12,
@@ -246,7 +248,7 @@
     "l3_votos": 2362
    },
    "2003": {
-    "part": 72.95272800890778,
+    "part": 73.57985870053498,
     "n_esc": 25,
     "l1_pct": 50.72783045175683,
     "l1_esc": 15,
@@ -259,7 +261,7 @@
     "l3_votos": 1861
    },
    "2007": {
-    "part": 70.63960141546804,
+    "part": 71.59119294864932,
     "n_esc": 25,
     "l1_pct": 59.70482108850356,
     "l1_esc": 17,
@@ -272,7 +274,7 @@
     "l3_votos": 2002
    },
    "2011": {
-    "part": 69.93290124565327,
+    "part": 70.96517676684006,
     "n_esc": 25,
     "l1_pct": 57.71818440253956,
     "l1_esc": 16,
@@ -285,7 +287,7 @@
     "l3_votos": 5383
    },
    "2015": {
-    "part": 69.29637526652452,
+    "part": 70.17922694882314,
     "n_esc": 25,
     "l1_pct": 38.027732246489165,
     "l1_esc": 11,
@@ -298,7 +300,7 @@
     "l3_votos": 5286
    },
    "2019": {
-    "part": 71.85364422935915,
+    "part": 72.74009412253744,
     "n_esc": 25,
     "l1_pct": 42.138866719872304,
     "l1_esc": 12,
@@ -311,7 +313,7 @@
     "l3_votos": 7350
    },
    "2023": {
-    "part": 74.09095343618904,
+    "part": 74.94008852801038,
     "n_esc": 25,
     "l1_pct": 60.518693800283955,
     "l1_esc": 18,

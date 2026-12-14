@@ -13,6 +13,8 @@
    "Wikipedia, Ayuntamiento de Oviedo (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 225774,
   "pob22": 215167,
@@ -20,8 +22,8 @@
   "crec96": 12.859349459382452,
   "crec22": 10607,
   "puesto": 24,
-  "m23_part": 63.78661411458721,
-  "m23_censo": 174557,
+  "m23_part": 63.994114638113466,
+  "m23_censo": 173991,
   "m23_votantes": 111344,
   "m23_esc": 27,
   "m23_may": 14,
@@ -88,9 +90,9 @@
    "2023": "PP"
   },
   "mun_cuenta": {
+   "PP": 9,
    "UCD": 1,
-   "PSOE": 1,
-   "PP": 9
+   "PSOE": 1
   },
   "g26_part": 80.7834169371496,
   "g26_g1": "PP",
@@ -135,13 +137,13 @@
   "gen_n_psoe": 6,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 6,
-   "PP": 11
+   "PP": 11,
+   "PSOE": 6
   },
   "part_m_menos": 11,
   "part_n": 11,
-  "dif_part_23": 8.643693700965514,
-  "dif_part_23_26": 16.996802822562387,
+  "dif_part_23": 8.436193177439257,
+  "dif_part_23_26": 16.78930229903613,
   "secciones": 174,
   "secciones_mapa": 174,
   "sec_sin_m23": 0,
@@ -348,15 +350,15 @@
   },
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 54.74977790938703,
-  "part_q5": 72.038044407951,
+  "part_q1": 54.92217205323194,
+  "part_q5": 72.24814713148504,
   "renta_q1_max": 20499.0,
   "renta_q5_min": 31106.0,
   "renta_min": 12478.0,
   "renta_max": 45961.0,
   "renta_min_sec": "La Corredoria · secc. 06-024",
   "renta_max_sec": "Centro Oeste · secc. 11-007",
-  "part_sec_min": 39.576213260423785,
+  "part_sec_min": 39.657534246575345,
   "part_sec_max": 80.97014925373135,
   "part_sec_min_nom": "La Corredoria · secc. 06-024",
   "part_sec_max_nom": "Centro Oeste · secc. 11-005",
@@ -424,7 +426,7 @@
     "l3_votos": 13717
    },
    "1999": {
-    "part": 64.67684071396043,
+    "part": 64.72141023218593,
     "n_esc": 27,
     "l1_pct": 47.74531912871424,
     "l1_esc": 15,
@@ -437,7 +439,7 @@
     "l3_votos": 10941
    },
    "2003": {
-    "part": 62.65931108719053,
+    "part": 62.7335919818946,
     "n_esc": 27,
     "l1_pct": 56.05192294414141,
     "l1_esc": 17,
@@ -450,7 +452,7 @@
     "l3_votos": 11174
    },
    "2007": {
-    "part": 60.10528235999271,
+    "part": 60.25256536186754,
     "n_esc": 27,
     "l1_pct": 55.96776301459377,
     "l1_esc": 17,
@@ -463,7 +465,7 @@
     "l3_votos": 7198
    },
    "2011": {
-    "part": 65.5379691143473,
+    "part": 65.77672046453094,
     "n_esc": 27,
     "l1_pct": 33.786242666439925,
     "l1_esc": 11,
@@ -476,7 +478,7 @@
     "l3_votos": 23886
    },
    "2015": {
-    "part": 60.12622487958811,
+    "part": 60.31756610406705,
     "n_esc": 27,
     "l1_pct": 34.512022630834515,
     "l1_esc": 11,
@@ -489,7 +491,7 @@
     "l3_votos": 19385
    },
    "2019": {
-    "part": 62.69627119785034,
+    "part": 62.892788007022915,
     "n_esc": 27,
     "l1_pct": 31.865995986718378,
     "l1_esc": 9,
@@ -502,7 +504,7 @@
     "l3_votos": 17934
    },
    "2023": {
-    "part": 63.78661411458721,
+    "part": 63.994114638113466,
     "n_esc": 27,
     "l1_pct": 42.50517635947546,
     "l1_esc": 14,

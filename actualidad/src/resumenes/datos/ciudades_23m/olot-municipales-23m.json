@@ -22,6 +22,8 @@
    "NacióDigital, el nuevo gobierno de Agustí Arbós (marzo de 2025)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 40048,
   "pob22": 36716,
@@ -29,8 +31,8 @@
   "crec96": 45.72447420129539,
   "crec22": 3332,
   "puesto": 190,
-  "m23_part": 46.473366997882394,
-  "m23_censo": 24556,
+  "m23_part": 47.390058552385696,
+  "m23_censo": 24081,
   "m23_votantes": 11412,
   "m23_esc": 21,
   "m23_may": 11,
@@ -84,8 +86,8 @@
    "2023": "JUNTS"
   },
   "mun_cuenta": {
-   "PSOE": 3,
-   "JUNTS": 9
+   "JUNTS": 9,
+   "PSOE": 3
   },
   "g26_part": 71.96969696969697,
   "g26_g1": "PSOE",
@@ -132,13 +134,13 @@
   "gen_n": 17,
   "gen_cuenta": {
    "ERC": 2,
-   "PSOE": 4,
-   "JUNTS": 11
+   "JUNTS": 11,
+   "PSOE": 4
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 11.819005883473537,
-  "dif_part_23_26": 25.496329971814575,
+  "dif_part_23": 10.902314328970235,
+  "dif_part_23_26": 24.579638417311273,
   "secciones": 21,
   "secciones_mapa": 21,
   "sec_sin_m23": 0,
@@ -156,16 +158,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 39.07987001881307,
-  "part_q5": 53.19416498993964,
+  "part_q1": 40.17935642693863,
+  "part_q5": 53.89908256880734,
   "renta_q1_max": 20583.0,
   "renta_q5_min": 28851.0,
   "renta_min": 18577.0,
   "renta_max": 35766.0,
   "renta_min_sec": "Sección 01-001",
   "renta_max_sec": "Sección 01-004",
-  "part_sec_min": 35.14360313315927,
-  "part_sec_max": 60.47860768672951,
+  "part_sec_min": 36.2412493268713,
+  "part_sec_max": 61.0989010989011,
   "part_sec_min_nom": "Sección 04-002",
   "part_sec_max_nom": "Sección 05-004",
   "ciudad_renta_uc": 23884.97572082925,
@@ -245,7 +247,7 @@
     "l3_votos": 1508
    },
    "1999": {
-    "part": 62.01573591037373,
+    "part": 62.05288379257231,
     "n_esc": 21,
     "l1_pct": 42.51214434420541,
     "l1_esc": 10,
@@ -258,7 +260,7 @@
     "l3_votos": 1138
    },
    "2003": {
-    "part": 67.25503702428104,
+    "part": 67.35362593774252,
     "n_esc": 21,
     "l1_pct": 50.07394071883238,
     "l1_esc": 12,
@@ -271,7 +273,7 @@
     "l3_votos": 1474
    },
    "2007": {
-    "part": 56.54895527542739,
+    "part": 56.920001738148,
     "n_esc": 21,
     "l1_pct": 38.371110257395316,
     "l1_esc": 9,
@@ -284,7 +286,7 @@
     "l3_votos": 1366
    },
    "2011": {
-    "part": 54.250272034820455,
+    "part": 54.68825413540433,
     "n_esc": 21,
     "l1_pct": 37.556966145833336,
     "l1_esc": 10,
@@ -297,7 +299,7 @@
     "l3_votos": 939
    },
    "2015": {
-    "part": 55.308022618085964,
+    "part": 55.938252493980045,
     "n_esc": 21,
     "l1_pct": 37.95428128632313,
     "l1_esc": 9,
@@ -310,7 +312,7 @@
     "l3_votos": 1601
    },
    "2019": {
-    "part": 64.27893150571818,
+    "part": 65.55920498568301,
     "n_esc": 21,
     "l1_pct": 44.46237253130244,
     "l1_esc": 11,
@@ -323,7 +325,7 @@
     "l3_votos": 1761
    },
    "2023": {
-    "part": 46.473366997882394,
+    "part": 47.390058552385696,
     "n_esc": 21,
     "l1_pct": 32.81487440779476,
     "l1_esc": 8,

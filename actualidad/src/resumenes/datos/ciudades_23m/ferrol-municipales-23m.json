@@ -14,6 +14,8 @@
    "Wikipedia, Ferrol (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 65380,
   "pob22": 64158,
@@ -21,8 +23,8 @@
   "crec96": -21.27444369521241,
   "crec22": 1222,
   "puesto": 121,
-  "m23_part": 56.49871303446105,
-  "m23_censo": 54003,
+  "m23_part": 56.58778144589933,
+  "m23_censo": 53918,
   "m23_votantes": 30511,
   "m23_esc": 25,
   "m23_may": 13,
@@ -128,8 +130,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 12.609951540479074,
-  "dif_part_23_26": 19.58657209314785,
+  "dif_part_23": 12.52088312904079,
+  "dif_part_23_26": 19.497503681709567,
   "secciones": 60,
   "secciones_mapa": 62,
   "sec_sin_m23": 2,
@@ -147,16 +149,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 2,
   "renta_anyo": 2024,
-  "part_q1": 48.59450388084749,
-  "part_q5": 62.324766355140184,
+  "part_q1": 48.65574459147238,
+  "part_q5": 62.43417203042715,
   "renta_q1_max": 19750.0,
   "renta_q5_min": 24824.0,
   "renta_min": 13509.0,
   "renta_max": 29523.0,
   "renta_min_sec": "Sección 01-005",
   "renta_max_sec": "Sección 04-003",
-  "part_sec_min": 38.70192307692308,
-  "part_sec_max": 68.44396082698586,
+  "part_sec_min": 38.764044943820224,
+  "part_sec_max": 68.59323882224646,
   "part_sec_min_nom": "Sección 06-001",
   "part_sec_max_nom": "Sección 02-008",
   "ciudad_renta_uc": 22024.370511642155,
@@ -236,7 +238,7 @@
     "l3_votos": 8966
    },
    "1999": {
-    "part": 55.6387018098168,
+    "part": 55.64872694008233,
     "n_esc": 25,
     "l1_pct": 32.403411941796286,
     "l1_esc": 9,
@@ -249,7 +251,7 @@
     "l3_votos": 7072
    },
    "2003": {
-    "part": 61.79341523918564,
+    "part": 61.82971786097199,
     "n_esc": 25,
     "l1_pct": 24.45432594611394,
     "l1_esc": 7,
@@ -262,7 +264,7 @@
     "l3_votos": 9393
    },
    "2007": {
-    "part": 55.563910905235296,
+    "part": 55.62581869099779,
     "n_esc": 25,
     "l1_pct": 32.28990565523259,
     "l1_esc": 9,
@@ -275,7 +277,7 @@
     "l3_votos": 5203
    },
    "2011": {
-    "part": 57.01265244896628,
+    "part": 57.10669432150382,
     "n_esc": 25,
     "l1_pct": 43.72481457688489,
     "l1_esc": 13,
@@ -288,7 +290,7 @@
     "l3_votos": 3160
    },
    "2015": {
-    "part": 56.658989296843245,
+    "part": 56.74259256118451,
     "n_esc": 25,
     "l1_pct": 36.148648648648646,
     "l1_esc": 11,
@@ -301,7 +303,7 @@
     "l3_votos": 6010
    },
    "2019": {
-    "part": 61.050370948848105,
+    "part": 61.14587407117716,
     "n_esc": 25,
     "l1_pct": 41.343623925627085,
     "l1_esc": 12,
@@ -314,7 +316,7 @@
     "l3_votos": 3663
    },
    "2023": {
-    "part": 56.49871303446105,
+    "part": 56.58778144589933,
     "n_esc": 25,
     "l1_pct": 45.289267145742954,
     "l1_esc": 13,

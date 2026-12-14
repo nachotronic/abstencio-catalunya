@@ -173,23 +173,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/tudela-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 67,1 % del censo, 3,5 puntos",
-      "cifra": "67,1",
+      "texto": "desde 1979. En 2023 votó el 67,4 % del censo, 3,2 puntos",
+      "cifra": "67,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tudela-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 67,1 % del censo, 3,5 puntos menos que en",
-      "cifra": "3,5",
+      "texto": "votó el 67,4 % del censo, 3,2 puntos menos que en",
+      "cifra": "3,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tudela-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 62,2 % del censo; en el de",
-      "cifra": "62,2",
+      "texto": "las municipales de 2023 el 62,7 % del censo; en el de",
+      "cifra": "62,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tudela-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 72,5 %. Son datos de barrios,",
-      "cifra": "72,5",
+      "texto": "censo; en el de más renta, el 72,8 %. Son datos de barrios,",
+      "cifra": "72,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tudela-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

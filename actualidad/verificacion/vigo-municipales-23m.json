@@ -193,23 +193,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 57,3 % del censo, 15,8 puntos",
-      "cifra": "57,3",
+      "texto": "desde 1979. En 2023 votó el 57,5 % del censo, 15,5 puntos",
+      "cifra": "57,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 57,3 % del censo, 15,8 puntos menos que en",
-      "cifra": "15,8",
+      "texto": "votó el 57,5 % del censo, 15,5 puntos menos que en",
+      "cifra": "15,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 54,1 % del censo; en el de",
-      "cifra": "54,1",
+      "texto": "las municipales de 2023 el 54,3 % del censo; en el de",
+      "cifra": "54,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 57,9 %. Son datos de barrios,",
-      "cifra": "57,9",
+      "texto": "censo; en el de más renta, el 58,2 %. Son datos de barrios,",
+      "cifra": "58,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vigo-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

@@ -18,6 +18,8 @@
    "Ayuntamiento de Rubí, Ana María Martínez, investida alcaldesa (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 83754,
   "pob22": 79007,
@@ -25,8 +27,8 @@
   "crec96": 54.85624479985209,
   "crec22": 4747,
   "puesto": 95,
-  "m23_part": 47.742854129311254,
-  "m23_censo": 56886,
+  "m23_part": 47.97053836371344,
+  "m23_censo": 56616,
   "m23_votantes": 27159,
   "m23_esc": 25,
   "m23_may": 13,
@@ -137,13 +139,13 @@
   "gen_n_psoe": 15,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 15,
-   "SUMAR": 2
+   "SUMAR": 2,
+   "PSOE": 15
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 16.588525732169828,
-  "dif_part_23_26": 29.34129493182151,
+  "dif_part_23": 16.360841497767645,
+  "dif_part_23_26": 29.113610697419325,
   "secciones": 42,
   "secciones_mapa": 42,
   "sec_sin_m23": 0,
@@ -163,16 +165,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 44.4412414720861,
-  "part_q5": 50.26752640965839,
+  "part_q1": 44.65147711913497,
+  "part_q5": 50.523993381136236,
   "renta_q1_max": 21169.0,
   "renta_q5_min": 26100.0,
   "renta_min": 17114.0,
   "renta_max": 30760.0,
   "renta_min_sec": "Sección 03-003",
   "renta_max_sec": "Sección 01-004",
-  "part_sec_min": 37.37769080234834,
-  "part_sec_max": 58.96088733216579,
+  "part_sec_min": 37.450980392156865,
+  "part_sec_max": 59.446733372572105,
   "part_sec_min_nom": "Sección 02-005",
   "part_sec_max_nom": "Sección 03-009",
   "ciudad_renta_uc": 23493.60956498244,
@@ -252,7 +254,7 @@
     "l3_votos": 3869
    },
    "1999": {
-    "part": 45.624454520297164,
+    "part": 45.66333596096896,
     "n_esc": 25,
     "l1_pct": 33.0251114761793,
     "l1_esc": 10,
@@ -265,7 +267,7 @@
     "l3_votos": 3491
    },
    "2003": {
-    "part": 56.37758679407817,
+    "part": 56.47148533129992,
     "n_esc": 25,
     "l1_pct": 37.4234003135243,
     "l1_esc": 10,
@@ -278,7 +280,7 @@
     "l3_votos": 3489
    },
    "2007": {
-    "part": 45.50443717888837,
+    "part": 45.669752724715806,
     "n_esc": 25,
     "l1_pct": 40.43795620437956,
     "l1_esc": 12,
@@ -291,7 +293,7 @@
     "l3_votos": 2688
    },
    "2011": {
-    "part": 46.09126417071544,
+    "part": 46.42206060140853,
     "n_esc": 25,
     "l1_pct": 26.295844035538337,
     "l1_esc": 8,
@@ -304,7 +306,7 @@
     "l3_votos": 3440
    },
    "2015": {
-    "part": 50.92852915063628,
+    "part": 51.188904794660615,
     "n_esc": 25,
     "l1_pct": 20.596622066242595,
     "l1_esc": 6,
@@ -317,7 +319,7 @@
     "l3_votos": 3896
    },
    "2019": {
-    "part": 57.37203147224573,
+    "part": 57.71076700172055,
     "n_esc": 25,
     "l1_pct": 33.01966955153423,
     "l1_esc": 10,
@@ -330,7 +332,7 @@
     "l3_votos": 3388
    },
    "2023": {
-    "part": 47.742854129311254,
+    "part": 47.97053836371344,
     "n_esc": 25,
     "l1_pct": 31.341617679886895,
     "l1_esc": 9,

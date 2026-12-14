@@ -183,24 +183,24 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ronda-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 58,3 % del censo, 9,4 puntos",
-      "cifra": "58,3",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ronda-municipales-23m.json')['variables'][\"part_q5\"])"
+      "texto": "desde 1979. En 2023 votó el 58,9 % del censo, 8,8 puntos",
+      "cifra": "58,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ronda-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 58,3 % del censo, 9,4 puntos menos que en",
-      "cifra": "9,4",
+      "texto": "votó el 58,9 % del censo, 8,8 puntos menos que en",
+      "cifra": "8,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ronda-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 56,5 % del censo; en el de",
-      "cifra": "56,5",
+      "texto": "las municipales de 2023 el 56,9 % del censo; en el de",
+      "cifra": "56,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ronda-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 58,3 %. Son datos de barrios,",
-      "cifra": "58,3",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ronda-municipales-23m.json')['variables'][\"m23_part\"])"
+      "texto": "censo; en el de más renta, el 58,8 %. Son datos de barrios,",
+      "cifra": "58,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ronda-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
       "texto": "Ronda tenía 34.385 habitantes en 1996 y",

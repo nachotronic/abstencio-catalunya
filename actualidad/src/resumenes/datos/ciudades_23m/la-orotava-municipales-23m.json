@@ -14,6 +14,8 @@
    "Wikipedia, La Orotava (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 42627,
   "pob22": 42434,
@@ -21,8 +23,8 @@
   "crec96": 19.59766567532686,
   "crec22": 193,
   "puesto": 175,
-  "m23_part": 67.13706780099446,
-  "m23_censo": 34793,
+  "m23_part": 67.83702154846954,
+  "m23_censo": 34434,
   "m23_votantes": 23359,
   "m23_esc": 21,
   "m23_may": 11,
@@ -127,8 +129,8 @@
   },
   "part_m_menos": 10,
   "part_n": 12,
-  "dif_part_23": 5.713996028792778,
-  "dif_part_23_26": 13.961249804984817,
+  "dif_part_23": 5.0140422813177,
+  "dif_part_23_26": 13.261296057509739,
   "secciones": 28,
   "secciones_mapa": 28,
   "sec_sin_m23": 0,
@@ -148,16 +150,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 71.02589314978695,
-  "part_q5": 62.58254716981132,
+  "part_q1": 71.4003294892916,
+  "part_q5": 64.00144717800289,
   "renta_q1_max": 16960.0,
   "renta_q5_min": 24081.0,
   "renta_min": 14579.0,
   "renta_max": 26947.0,
   "renta_min_sec": "Sección 05-004",
   "renta_max_sec": "Sección 03-003",
-  "part_sec_min": 59.310344827586206,
-  "part_sec_max": 77.38731856378915,
+  "part_sec_min": 60.88495575221239,
+  "part_sec_max": 77.44648318042813,
   "part_sec_min_nom": "Sección 04-001",
   "part_sec_max_nom": "Sección 06-004",
   "ciudad_renta_uc": 20338.10610575104,
@@ -237,7 +239,7 @@
     "l3_votos": 2490
    },
    "1999": {
-    "part": 77.1527019650655,
+    "part": 77.69341761714992,
     "n_esc": 21,
     "l1_pct": 64.47848935601675,
     "l1_esc": 15,
@@ -250,7 +252,7 @@
     "l3_votos": 2286
    },
    "2003": {
-    "part": 77.02283798317201,
+    "part": 77.76819648047012,
     "n_esc": 21,
     "l1_pct": 51.04872006606111,
     "l1_esc": 12,
@@ -263,7 +265,7 @@
     "l3_votos": 3786
    },
    "2007": {
-    "part": 74.17880431470535,
+    "part": 74.95535439374346,
     "n_esc": 21,
     "l1_pct": 52.00115530615613,
     "l1_esc": 12,
@@ -276,7 +278,7 @@
     "l3_votos": 2943
    },
    "2011": {
-    "part": 74.39591362329479,
+    "part": 75.19399016910378,
     "n_esc": 21,
     "l1_pct": 52.044470353097935,
     "l1_esc": 13,
@@ -289,7 +291,7 @@
     "l3_votos": 3177
    },
    "2015": {
-    "part": 71.13564668769716,
+    "part": 71.86710763680097,
     "n_esc": 21,
     "l1_pct": 50.86393547017618,
     "l1_esc": 12,
@@ -302,7 +304,7 @@
     "l3_votos": 3166
    },
    "2019": {
-    "part": 68.2726821723524,
+    "part": 69.02605257722834,
     "n_esc": 21,
     "l1_pct": 54.76960213802319,
     "l1_esc": 13,
@@ -315,7 +317,7 @@
     "l3_votos": 2417
    },
    "2023": {
-    "part": 67.13706780099446,
+    "part": 67.83702154846954,
     "n_esc": 21,
     "l1_pct": 53.656952323214824,
     "l1_esc": 13,

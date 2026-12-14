@@ -233,23 +233,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/cambrils-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 48,2 % del censo, 16,2 puntos",
-      "cifra": "48,2",
+      "texto": "desde 1979. En 2023 votó el 49,1 % del censo, 15,3 puntos",
+      "cifra": "49,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cambrils-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 48,2 % del censo, 16,2 puntos menos que en",
-      "cifra": "16,2",
+      "texto": "votó el 49,1 % del censo, 15,3 puntos menos que en",
+      "cifra": "15,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cambrils-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 49,1 % del censo; en el de",
-      "cifra": "49,1",
+      "texto": "las municipales de 2023 el 50,0 % del censo; en el de",
+      "cifra": "50,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cambrils-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 48,3 %. Son datos de barrios,",
-      "cifra": "48,3",
+      "texto": "censo; en el de más renta, el 49,4 %. Son datos de barrios,",
+      "cifra": "49,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/cambrils-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

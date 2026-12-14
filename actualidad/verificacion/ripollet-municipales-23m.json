@@ -183,23 +183,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ripollet-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 52,7 % del censo, 13,6 puntos",
-      "cifra": "52,7",
+      "texto": "desde 1979. En 2023 votó el 52,8 % del censo, 13,4 puntos",
+      "cifra": "52,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ripollet-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 52,7 % del censo, 13,6 puntos menos que en",
-      "cifra": "13,6",
+      "texto": "votó el 52,8 % del censo, 13,4 puntos menos que en",
+      "cifra": "13,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ripollet-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 44,9 % del censo; en el de",
-      "cifra": "44,9",
+      "texto": "las municipales de 2023 el 45,0 % del censo; en el de",
+      "cifra": "45,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ripollet-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 59,8 %. Son datos de barrios,",
-      "cifra": "59,8",
+      "texto": "censo; en el de más renta, el 60,0 %. Son datos de barrios,",
+      "cifra": "60,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ripollet-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

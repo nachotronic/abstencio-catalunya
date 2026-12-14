@@ -188,23 +188,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/portugalete-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 58,2 % del censo, 8,9 puntos",
-      "cifra": "58,2",
+      "texto": "desde 1979. En 2023 votó el 58,3 % del censo, 8,9 puntos",
+      "cifra": "58,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/portugalete-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 58,2 % del censo, 8,9 puntos menos que en",
+      "texto": "votó el 58,3 % del censo, 8,9 puntos menos que en",
       "cifra": "8,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/portugalete-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 52,5 % del censo; en el de",
-      "cifra": "52,5",
+      "texto": "las municipales de 2023 el 52,6 % del censo; en el de",
+      "cifra": "52,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/portugalete-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 63,2 %. Son datos de barrios,",
-      "cifra": "63,2",
+      "texto": "censo; en el de más renta, el 63,3 %. Son datos de barrios,",
+      "cifra": "63,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/portugalete-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

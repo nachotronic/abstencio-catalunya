@@ -214,11 +214,15 @@ def main():
     t = {x['tamano']: x for x in C['pequenos']['tamanos']}
     pq = C['pequenos']
     control('Participación: en el conjunto se votó más en julio', pq['total_generales'] > pq['total_municipales'])
-    control('Participación: por debajo de 2.000 habitantes, más en municipales en todos los tramos; por encima, más en generales',
-            all(t[k]['part_municipales'] > t[k]['part_generales'] for k in ('<100', '100-249', '250-499', '500-999', '1.000-1.999'))
-            and all(t[k]['part_municipales'] < t[k]['part_generales'] for k in list(t)[5:]))
-    control('Participación: en 250-1.000 hab., en torno a dos de cada tres (60-70 %); en +100.000, ninguna',
-            all(60 <= t[k]['pct_mas_municipales'] <= 70 for k in ('250-499', '500-999')) and t['100.000+']['pct_mas_municipales'] == 0)
+    control('Participación: por debajo de 2.000 habitantes, más en municipales en todos los tramos con al menos 1,5 puntos; de 2.000 a 5.000, casi igual (<1 punto); por encima, más en generales',
+            all(t[k]['part_municipales'] - t[k]['part_generales'] >= 1.5 for k in ('<100', '100-249', '250-499', '500-999', '1.000-1.999'))
+            and abs(t['2.000-4.999']['part_municipales'] - t['2.000-4.999']['part_generales']) < 1
+            and all(t[k]['part_municipales'] < t[k]['part_generales'] for k in list(t)[6:]))
+    control('Participación: <100 hab., la distancia es menor que en 100-249 y algo más de la mitad (50-60 %) votó más en mayo',
+            t['<100']['part_municipales'] - t['<100']['part_generales'] < t['100-249']['part_municipales'] - t['100-249']['part_generales']
+            and 50 < t['<100']['pct_mas_municipales'] < 60)
+    control('Participación: en 250-1.000 hab., casi tres de cada cuatro (70-75 %); en +100.000, ninguna',
+            all(70 <= t[k]['pct_mas_municipales'] < 75 for k in ('250-499', '500-999')) and t['100.000+']['pct_mas_municipales'] == 0)
 
     # Tercera tanda (2026-10-07)
     jj = C['jodar']
@@ -295,14 +299,16 @@ def main():
     km_ = C['capitales_mun']
     kc = {x['capital']: x for x in km_['capitales']}
     control('Capitales: 50 capitales', len(km_['capitales']) == 50)
-    control('Capitales: las seis con más distancia a la baja son Zamora, Soria, Cuenca, Badajoz y, empatadas, Ávila y Salamanca',
-            [x['capital'] for x in km_['capitales'][:4]] == ['Zamora', 'Soria', 'Cuenca', 'Badajoz'] and {x['capital'] for x in km_['capitales'][4:6]} == {'Ávila', 'Salamanca'}
-            and kc['Ávila']['m23_dif'] == kc['Salamanca']['m23_dif'])
+    control('Capitales: las siete con más distancia a la baja son Zamora, Soria, Cuenca, Huelva, Salamanca y, empatadas, Ávila y Badajoz',
+            [x['capital'] for x in km_['capitales'][:5]] == ['Zamora', 'Soria', 'Cuenca', 'Huelva', 'Salamanca'] and {x['capital'] for x in km_['capitales'][5:7]} == {'Ávila', 'Badajoz'}
+            and kc['Ávila']['m23_dif'] == kc['Badajoz']['m23_dif'] and km_['capitales'][7]['m23_dif'] > kc['Badajoz']['m23_dif'])
     control('Capitales: Zamora y Soria más de 14 puntos por debajo en las municipales', kc['Zamora']['m23_dif'] < -14 and kc['Soria']['m23_dif'] < -14)
     control('Capitales: ninguna a más de 10 puntos de su provincia en las generales', km_['n_menos_10_g23'] == 0)
     control('Capitales: las 50 votaron menos en mayo que en julio', km_['n_mun_menor_gen'] == 50)
-    control('Capitales: cinco votaron más que su provincia (Barcelona, Cádiz, València, Murcia, Toledo)',
-            sorted(x['capital'] for x in km_['capitales'] if x['m23_dif'] >= 0) == sorted(['Barcelona', 'Cádiz', 'València', 'Murcia', 'Toledo']))
+    control('Capitales: cuatro votaron más que su provincia (Barcelona, Cádiz, València, Murcia); Toledo y Donostia, a menos de medio punto',
+            sorted(x['capital'] for x in km_['capitales'] if x['m23_dif'] >= 0) == sorted(['Barcelona', 'Cádiz', 'València', 'Murcia'])
+            and all(-0.5 <= kc[c]['m23_dif'] < 0 for c in ('Toledo', 'Donostia/San Sebastián'))
+            and km_['capitales'][-4]['capital'] in ('València', 'Murcia') and km_['capitales'][-5]['m23_dif'] < 0)
     eu = C['europeas']
     dr, dl = eu['deciles_renta'], eu['deciles_renta_pocos_extranjeros']
     control('Europeas: la participación sube tramo a tramo con la renta en las dos elecciones',

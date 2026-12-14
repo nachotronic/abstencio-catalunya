@@ -25,6 +25,8 @@
    "El Español, Rebeca Pérez será la primera alcaldesa de Murcia (11-5-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 486453,
   "pob22": 462979,
@@ -32,8 +34,8 @@
   "crec96": 40.691348598301126,
   "crec22": 23474,
   "puesto": 7,
-  "m23_part": 65.67610339370493,
-  "m23_censo": 335533,
+  "m23_part": 66.1234520483822,
+  "m23_censo": 333263,
   "m23_votantes": 220365,
   "m23_esc": 29,
   "m23_may": 15,
@@ -153,8 +155,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 7.196775816221631,
-  "dif_part_23_26": 16.559773055563056,
+  "dif_part_23": 6.749427161544361,
+  "dif_part_23_26": 16.112424400885786,
   "secciones": 387,
   "secciones_mapa": 387,
   "sec_sin_m23": 0,
@@ -652,16 +654,16 @@
   },
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 59.5669749494702,
-  "part_q5": 73.50516555490009,
+  "part_q1": 60.141611526807246,
+  "part_q5": 73.89076422467537,
   "renta_q1_max": 17980.0,
   "renta_q5_min": 27512.0,
   "renta_min": 10431.0,
   "renta_max": 57769.0,
   "renta_min_sec": "La Paz · secc. 02-039",
   "renta_max_sec": "San Miguel · secc. 02-011",
-  "part_sec_min": 30.89005235602094,
-  "part_sec_max": 85.60767590618337,
+  "part_sec_min": 30.944055944055943,
+  "part_sec_max": 86.43702906350914,
   "part_sec_min_nom": "La Paz · secc. 02-039",
   "part_sec_max_nom": "Sección 06-026",
   "ciudad_renta_uc": 22412.77653552222,
@@ -741,7 +743,7 @@
     "l3_votos": 26607
    },
    "1999": {
-    "part": 65.89933122140091,
+    "part": 65.94970463183776,
     "n_esc": 29,
     "l1_pct": 57.68350718129962,
     "l1_esc": 18,
@@ -754,7 +756,7 @@
     "l3_votos": 13446
    },
    "2003": {
-    "part": 69.3051217669994,
+    "part": 69.40406060585411,
     "n_esc": 29,
     "l1_pct": 60.05557228098056,
     "l1_esc": 19,
@@ -767,7 +769,7 @@
     "l3_votos": 10004
    },
    "2007": {
-    "part": 66.23766240639306,
+    "part": 66.47380615693069,
     "n_esc": 29,
     "l1_pct": 61.28238043183938,
     "l1_esc": 19,
@@ -780,7 +782,7 @@
     "l3_votos": 11525
    },
    "2011": {
-    "part": 66.43736691944568,
+    "part": 67.02468536187052,
     "n_esc": 29,
     "l1_pct": 60.710655891378785,
     "l1_esc": 19,
@@ -793,7 +795,7 @@
     "l3_votos": 15812
    },
    "2015": {
-    "part": 64.73278196866892,
+    "part": 65.29696231665991,
     "n_esc": 29,
     "l1_pct": 37.559431831689054,
     "l1_esc": 12,
@@ -806,7 +808,7 @@
     "l3_votos": 31174
    },
    "2019": {
-    "part": 63.930317043983386,
+    "part": 64.56303027493162,
     "n_esc": 29,
     "l1_pct": 34.929935202690025,
     "l1_esc": 11,
@@ -819,7 +821,7 @@
     "l3_votos": 28013
    },
    "2023": {
-    "part": 65.67610339370493,
+    "part": 66.1234520483822,
     "n_esc": 29,
     "l1_pct": 45.35813885219434,
     "l1_esc": 15,

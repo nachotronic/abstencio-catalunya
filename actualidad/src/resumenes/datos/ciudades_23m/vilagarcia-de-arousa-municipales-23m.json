@@ -18,6 +18,8 @@
    "El Español, Vilagarcía recurrirá su exclusión del plan de la Diputación (18-3-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 38168,
   "pob22": 37677,
@@ -25,8 +27,8 @@
   "crec96": 14.361048689138567,
   "crec22": 491,
   "puesto": 204,
-  "m23_part": 58.298302212663344,
-  "m23_censo": 30687,
+  "m23_part": 58.45450089854599,
+  "m23_censo": 30605,
   "m23_votantes": 17890,
   "m23_esc": 21,
   "m23_may": 11,
@@ -127,8 +129,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 13.830966639044192,
-  "dif_part_23_26": 21.013822714741963,
+  "dif_part_23": 13.674767953161549,
+  "dif_part_23_26": 20.85762402885932,
   "secciones": 26,
   "secciones_mapa": 26,
   "sec_sin_m23": 0,
@@ -146,15 +148,15 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 59.37147158449379,
-  "part_q5": 60.451104588289816,
+  "part_q1": 59.43858327053504,
+  "part_q5": 60.62906724511931,
   "renta_q1_max": 19447.0,
   "renta_q5_min": 21006.0,
   "renta_min": 17762.0,
   "renta_max": 23124.0,
   "renta_min_sec": "Sección 02-001",
   "renta_max_sec": "Sección 01-002",
-  "part_sec_min": 52.01262825572218,
+  "part_sec_min": 52.21870047543582,
   "part_sec_max": 63.7546468401487,
   "part_sec_min_nom": "Sección 01-008",
   "part_sec_max_nom": "Sección 04-006",
@@ -235,7 +237,7 @@
     "l3_votos": 1993
    },
    "1999": {
-    "part": 63.26586715233154,
+    "part": 63.30937725662804,
     "n_esc": 21,
     "l1_pct": 52.09774848984075,
     "l1_esc": 12,
@@ -248,7 +250,7 @@
     "l3_votos": 2461
    },
    "2003": {
-    "part": 63.44993570934028,
+    "part": 63.51694775405129,
     "n_esc": 21,
     "l1_pct": 41.16724192030122,
     "l1_esc": 9,
@@ -261,7 +263,7 @@
     "l3_votos": 3172
    },
    "2007": {
-    "part": 60.99102199142866,
+    "part": 61.11912225705329,
     "n_esc": 21,
     "l1_pct": 33.11261703998758,
     "l1_esc": 7,
@@ -274,7 +276,7 @@
     "l3_votos": 2752
    },
    "2011": {
-    "part": 64.0637870251392,
+    "part": 64.21612338584498,
     "n_esc": 21,
     "l1_pct": 42.112418300653594,
     "l1_esc": 10,
@@ -287,7 +289,7 @@
     "l3_votos": 2581
    },
    "2015": {
-    "part": 60.7208088714938,
+    "part": 60.86771725626103,
     "n_esc": 21,
     "l1_pct": 34.2245695109204,
     "l1_esc": 8,
@@ -300,7 +302,7 @@
     "l3_votos": 2820
    },
    "2019": {
-    "part": 59.95424836601307,
+    "part": 60.12322212754801,
     "n_esc": 21,
     "l1_pct": 47.462653778558874,
     "l1_esc": 12,
@@ -313,7 +315,7 @@
     "l3_votos": 1436
    },
    "2023": {
-    "part": 58.298302212663344,
+    "part": 58.45450089854599,
     "n_esc": 21,
     "l1_pct": 36.28812016385981,
     "l1_esc": 9,

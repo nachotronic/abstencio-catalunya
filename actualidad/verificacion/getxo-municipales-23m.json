@@ -218,23 +218,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/getxo-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 62,1 % del censo, 11,6 puntos",
-      "cifra": "62,1",
+      "texto": "desde 1979. En 2023 votó el 62,4 % del censo, 11,4 puntos",
+      "cifra": "62,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/getxo-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 62,1 % del censo, 11,6 puntos menos que en",
-      "cifra": "11,6",
+      "texto": "votó el 62,4 % del censo, 11,4 puntos menos que en",
+      "cifra": "11,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/getxo-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 57,0 % del censo; en el de",
-      "cifra": "57,0",
+      "texto": "las municipales de 2023 el 57,1 % del censo; en el de",
+      "cifra": "57,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/getxo-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 65,1 %. Son datos de barrios,",
-      "cifra": "65,1",
+      "texto": "censo; en el de más renta, el 65,4 %. Son datos de barrios,",
+      "cifra": "65,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/getxo-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

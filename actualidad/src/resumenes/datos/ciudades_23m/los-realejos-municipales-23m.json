@@ -18,6 +18,8 @@
    "RTVC, Adolfo González, proclamado alcalde de Los Realejos (junio de 2022)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 38134,
   "pob22": 37076,
@@ -25,8 +27,8 @@
   "crec96": 16.979048437068613,
   "crec22": 1058,
   "puesto": 206,
-  "m23_part": 68.83796522021778,
-  "m23_censo": 30765,
+  "m23_part": 69.86671945104248,
+  "m23_censo": 30312,
   "m23_votantes": 21178,
   "m23_esc": 21,
   "m23_may": 11,
@@ -132,8 +134,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 3.7444046254014154,
-  "dif_part_23_26": 12.208697125861278,
+  "dif_part_23": 2.7156503945767128,
+  "dif_part_23_26": 11.179942895036575,
   "secciones": 25,
   "secciones_mapa": 25,
   "sec_sin_m23": 0,
@@ -150,16 +152,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 71.24866974104292,
-  "part_q5": 66.01741884402217,
+  "part_q1": 71.6553692472351,
+  "part_q5": 68.00978792822185,
   "renta_q1_max": 17203.0,
   "renta_q5_min": 20103.0,
   "renta_min": 16950.0,
   "renta_max": 25691.0,
   "renta_min_sec": "Sección 05-001",
   "renta_max_sec": "Sección 04-003",
-  "part_sec_min": 55.53691275167785,
-  "part_sec_max": 76.39612807148175,
+  "part_sec_min": 59.90950226244344,
+  "part_sec_max": 76.73896783844428,
   "part_sec_min_nom": "Sección 04-004",
   "part_sec_max_nom": "Sección 06-002",
   "ciudad_renta_uc": 19051.2799024028,
@@ -239,7 +241,7 @@
     "l3_votos": 3788
    },
    "1999": {
-    "part": 76.8780599755202,
+    "part": 77.5274831243973,
     "n_esc": 21,
     "l1_pct": 43.0247130181964,
     "l1_esc": 10,
@@ -252,7 +254,7 @@
     "l3_votos": 3101
    },
    "2003": {
-    "part": 75.3201149221438,
+    "part": 76.34644423671533,
     "n_esc": 21,
     "l1_pct": 43.686281947934944,
     "l1_esc": 10,
@@ -265,7 +267,7 @@
     "l3_votos": 2328
    },
    "2007": {
-    "part": 73.02725492148856,
+    "part": 74.24733360334818,
     "n_esc": 21,
     "l1_pct": 38.552011349594984,
     "l1_esc": 9,
@@ -278,7 +280,7 @@
     "l3_votos": 5441
    },
    "2011": {
-    "part": 74.490039162268,
+    "part": 75.80661930341363,
     "n_esc": 21,
     "l1_pct": 48.807313903842584,
     "l1_esc": 11,
@@ -291,7 +293,7 @@
     "l3_votos": 3016
    },
    "2015": {
-    "part": 71.41219701311398,
+    "part": 72.64901570752453,
     "n_esc": 21,
     "l1_pct": 60.24448705656759,
     "l1_esc": 14,
@@ -304,7 +306,7 @@
     "l3_votos": 1818
    },
    "2019": {
-    "part": 70.47217985277538,
+    "part": 71.69894069226098,
     "n_esc": 21,
     "l1_pct": 63.98313115996967,
     "l1_esc": 15,
@@ -317,7 +319,7 @@
     "l3_votos": 1210
    },
    "2023": {
-    "part": 68.83796522021778,
+    "part": 69.86671945104248,
     "n_esc": 21,
     "l1_pct": 61.32931957186544,
     "l1_esc": 15,

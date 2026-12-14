@@ -203,12 +203,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alcala-de-guadaira-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 53,8 % del censo, 12,2 puntos",
-      "cifra": "53,8",
+      "texto": "desde 1979. En 2023 votó el 53,9 % del censo, 12,2 puntos",
+      "cifra": "53,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcala-de-guadaira-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 53,8 % del censo, 12,2 puntos menos que en",
+      "texto": "votó el 53,9 % del censo, 12,2 puntos menos que en",
       "cifra": "12,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcala-de-guadaira-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
@@ -218,8 +218,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcala-de-guadaira-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 58,9 %. Son datos de barrios,",
-      "cifra": "58,9",
+      "texto": "censo; en el de más renta, el 59,0 %. Son datos de barrios,",
+      "cifra": "59,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcala-de-guadaira-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

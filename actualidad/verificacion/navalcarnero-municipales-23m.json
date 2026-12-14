@@ -198,23 +198,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/navalcarnero-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 67,7 % del censo, 5,6 puntos",
-      "cifra": "67,7",
+      "texto": "desde 1979. En 2023 votó el 68,6 % del censo, 4,7 puntos",
+      "cifra": "68,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/navalcarnero-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 67,7 % del censo, 5,6 puntos menos que en",
-      "cifra": "5,6",
+      "texto": "votó el 68,6 % del censo, 4,7 puntos menos que en",
+      "cifra": "4,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/navalcarnero-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 64,2 % del censo; en el de",
-      "cifra": "64,2",
+      "texto": "las municipales de 2023 el 65,1 % del censo; en el de",
+      "cifra": "65,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/navalcarnero-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 70,1 %. Son datos de barrios,",
-      "cifra": "70,1",
+      "texto": "censo; en el de más renta, el 71,1 %. Son datos de barrios,",
+      "cifra": "71,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/navalcarnero-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

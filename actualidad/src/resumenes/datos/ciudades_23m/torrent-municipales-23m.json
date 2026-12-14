@@ -21,6 +21,8 @@
    "ESdiario, el líder de Vox en Torrent deja el partido y seguirá en el gobierno municipal (23-4-2025)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 93212,
   "pob22": 85142,
@@ -28,8 +30,8 @@
   "crec96": 52.809062443646624,
   "crec22": 8070,
   "puesto": 78,
-  "m23_part": 65.36969968911252,
-  "m23_censo": 62402,
+  "m23_part": 65.93498957440963,
+  "m23_censo": 61867,
   "m23_votantes": 40792,
   "m23_esc": 25,
   "m23_may": 13,
@@ -79,8 +81,8 @@
    "2023": "PSOE"
   },
   "mun_cuenta": {
-   "PSOE": 9,
-   "PP": 3
+   "PP": 3,
+   "PSOE": 9
   },
   "g26_part": 81.04296593437589,
   "g26_g1": "PP",
@@ -125,13 +127,13 @@
   "gen_n_psoe": 10,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 10,
-   "PP": 7
+   "PP": 7,
+   "PSOE": 10
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 6.579662424184022,
-  "dif_part_23_26": 15.673266245263363,
+  "dif_part_23": 6.014372538886917,
+  "dif_part_23_26": 15.107976359966258,
   "secciones": 54,
   "secciones_mapa": 54,
   "sec_sin_m23": 0,
@@ -151,16 +153,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 57.59064118592606,
-  "part_q5": 70.27047619047619,
+  "part_q1": 58.21447914786062,
+  "part_q5": 70.761086389443,
   "renta_q1_max": 16822.0,
   "renta_q5_min": 25228.0,
   "renta_min": 9904.0,
   "renta_max": 37851.0,
   "renta_min_sec": "Sección 01-008",
   "renta_max_sec": "Sección 04-007",
-  "part_sec_min": 41.13655640373197,
-  "part_sec_max": 78.37190742218675,
+  "part_sec_min": 41.666666666666664,
+  "part_sec_max": 78.81219903691814,
   "part_sec_min_nom": "Sección 01-008",
   "part_sec_max_nom": "Sección 04-001",
   "ciudad_renta_uc": 20933.174498592933,
@@ -240,7 +242,7 @@
     "l3_votos": 3159
    },
    "1999": {
-    "part": 60.139080989703395,
+    "part": 60.16450782180882,
     "n_esc": 25,
     "l1_pct": 46.67374380750177,
     "l1_esc": 13,
@@ -253,7 +255,7 @@
     "l3_votos": 2300
    },
    "2003": {
-    "part": 63.80015029050054,
+    "part": 63.91260442486,
     "n_esc": 25,
     "l1_pct": 55.761749704636486,
     "l1_esc": 15,
@@ -266,7 +268,7 @@
     "l3_votos": 1808
    },
    "2007": {
-    "part": 61.817345783814375,
+    "part": 62.189090132726044,
     "n_esc": 25,
     "l1_pct": 43.79666858127513,
     "l1_esc": 13,
@@ -279,7 +281,7 @@
     "l3_votos": 1852
    },
    "2011": {
-    "part": 66.95428116153312,
+    "part": 67.7687793829999,
     "n_esc": 25,
     "l1_pct": 47.932215519885496,
     "l1_esc": 14,
@@ -292,7 +294,7 @@
     "l3_votos": 2919
    },
    "2015": {
-    "part": 67.24074322511403,
+    "part": 68.01289118819439,
     "n_esc": 25,
     "l1_pct": 30.74852859801801,
     "l1_esc": 9,
@@ -305,7 +307,7 @@
     "l3_votos": 6241
    },
    "2019": {
-    "part": 57.99891406288563,
+    "part": 58.51690765118943,
     "n_esc": 25,
     "l1_pct": 40.0,
     "l1_esc": 11,
@@ -318,7 +320,7 @@
     "l3_votos": 3164
    },
    "2023": {
-    "part": 65.36969968911252,
+    "part": 65.93498957440963,
     "n_esc": 25,
     "l1_pct": 37.539322781204326,
     "l1_esc": 10,

@@ -21,8 +21,8 @@
    "Vigoé, Caballero, proclamado alcalde por quinta vez consecutiva (17-6-2023)"
   ]
  ],
- "actualizado": "2026-12-12 15:36",
- "correcciones": "12-12-2026: en el mapa de 2023, el cambio de Ciudadanos desde 2019 sumaba en 2019 la lista Ciudadanos de Galicia (ADCG), que es otro partido. Se corrige.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en el mapa de 2023, el cambio de Ciudadanos desde 2019 sumaba en 2019 la lista Ciudadanos de Galicia (ADCG), que es otro partido. Se corrige. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 295729,
   "pob22": 292374,
@@ -30,8 +30,8 @@
   "crec96": 3.122668024297881,
   "crec22": 3355,
   "puesto": 15,
-  "m23_part": 57.293564501910076,
-  "m23_censo": 238210,
+  "m23_part": 57.542858106569746,
+  "m23_censo": 237178,
   "m23_votantes": 136479,
   "m23_esc": 27,
   "m23_may": 14,
@@ -138,8 +138,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 15.77013192363625,
-  "dif_part_23_26": 22.753973526401644,
+  "dif_part_23": 15.52083831897658,
+  "dif_part_23_26": 22.504679921741975,
   "secciones": 241,
   "secciones_mapa": 241,
   "sec_sin_m23": 0,
@@ -159,16 +159,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 54.09843370541185,
-  "part_q5": 57.94314210386479,
+  "part_q1": 54.319910514541384,
+  "part_q5": 58.23473831238189,
   "renta_q1_max": 20534.0,
   "renta_q5_min": 26445.0,
   "renta_min": 15398.0,
   "renta_max": 43793.0,
   "renta_min_sec": "Sección 06-020",
   "renta_max_sec": "Sección 01-014",
-  "part_sec_min": 44.64993394980185,
-  "part_sec_max": 71.39107611548556,
+  "part_sec_min": 44.9468085106383,
+  "part_sec_max": 71.57894736842105,
   "part_sec_min_nom": "Sección 06-013",
   "part_sec_max_nom": "Sección 09-019",
   "ciudad_renta_uc": 23976.16987505596,
@@ -248,7 +248,7 @@
     "l3_votos": 19061
    },
    "1999": {
-    "part": 59.17004419555146,
+    "part": 59.25287331794068,
     "n_esc": 27,
     "l1_pct": 36.72674984386121,
     "l1_esc": 11,
@@ -261,7 +261,7 @@
     "l3_votos": 32304
    },
    "2003": {
-    "part": 63.720526313692844,
+    "part": 63.86554286330298,
     "n_esc": 27,
     "l1_pct": 33.11215753424658,
     "l1_esc": 10,
@@ -274,7 +274,7 @@
     "l3_votos": 39387
    },
    "2007": {
-    "part": 60.27599100098229,
+    "part": 60.53662708594387,
     "n_esc": 27,
     "l1_pct": 44.12380838736195,
     "l1_esc": 13,
@@ -287,7 +287,7 @@
     "l3_votos": 28030
    },
    "2011": {
-    "part": 62.056241145717976,
+    "part": 62.45189780254442,
     "n_esc": 27,
     "l1_pct": 42.387094555085476,
     "l1_esc": 13,
@@ -300,7 +300,7 @@
     "l3_votos": 16374
    },
    "2015": {
-    "part": 59.733333333333334,
+    "part": 60.12453362701048,
     "n_esc": 27,
     "l1_pct": 51.83600386304518,
     "l1_esc": 17,
@@ -313,7 +313,7 @@
     "l3_votos": 16324
    },
    "2019": {
-    "part": 62.47887581895224,
+    "part": 62.75471382582884,
     "n_esc": 27,
     "l1_pct": 67.62924544085662,
     "l1_esc": 20,
@@ -326,7 +326,7 @@
     "l3_votos": 10384
    },
    "2023": {
-    "part": 57.293564501910076,
+    "part": 57.542858106569746,
     "n_esc": 27,
     "l1_pct": 60.864839284525914,
     "l1_esc": 19,

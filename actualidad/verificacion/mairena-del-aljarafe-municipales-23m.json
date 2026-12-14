@@ -203,23 +203,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 58,9 % del censo, 15,5 puntos",
-      "cifra": "58,9",
+      "texto": "desde 1979. En 2023 votó el 59,2 % del censo, 15,2 puntos",
+      "cifra": "59,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 58,9 % del censo, 15,5 puntos menos que en",
-      "cifra": "15,5",
+      "texto": "votó el 59,2 % del censo, 15,2 puntos menos que en",
+      "cifra": "15,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 51,6 % del censo; en el de",
-      "cifra": "51,6",
+      "texto": "las municipales de 2023 el 51,8 % del censo; en el de",
+      "cifra": "51,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 61,9 %. Son datos de barrios,",
-      "cifra": "61,9",
+      "texto": "censo; en el de más renta, el 62,5 %. Son datos de barrios,",
+      "cifra": "62,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mairena-del-aljarafe-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

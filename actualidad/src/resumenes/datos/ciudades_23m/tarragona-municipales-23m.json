@@ -17,6 +17,8 @@
    "Diari de Tarragona, Rubén Viñuales es investido nuevo alcalde (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: las municipales que no ganó el PSC (1991-2003), y el resultado más alto, el 44,4 % de 1995, los ganó CiU; la versión anterior decía «CiU y Junts» y Junts, y el gráfico y la tabla también rotulaban esos años como Junts. Las cifras no cambian. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 145896,
   "pob22": 134883,
@@ -24,8 +26,8 @@
   "crec96": 30.059905862216517,
   "crec22": 11013,
   "puesto": 48,
-  "m23_part": 51.67023554603854,
-  "m23_censo": 93400,
+  "m23_part": 52.09244087518755,
+  "m23_censo": 92643,
   "m23_votantes": 48260,
   "m23_esc": 27,
   "m23_may": 14,
@@ -149,8 +151,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 14.264165342260085,
-  "dif_part_23_26": 24.882832464890654,
+  "dif_part_23": 13.841960013111077,
+  "dif_part_23_26": 24.460627135741646,
   "secciones": 84,
   "secciones_mapa": 84,
   "sec_sin_m23": 0,
@@ -172,8 +174,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 39.93489287606935,
-  "part_q5": 59.00554938956715,
+  "part_q1": 40.208857382422444,
+  "part_q5": 59.65707617038467,
   "renta_q1_max": 16555.0,
   "renta_q5_min": 29342.0,
   "renta_min": 11104.0,
@@ -181,7 +183,7 @@
   "renta_min_sec": "Sección 08-012",
   "renta_max_sec": "Sección 03-003",
   "part_sec_min": 21.553398058252426,
-  "part_sec_max": 63.25167037861915,
+  "part_sec_max": 63.86806596701649,
   "part_sec_min_nom": "Sección 08-012",
   "part_sec_max_nom": "Sección 04-016",
   "ciudad_renta_uc": 24204.77868147948,
@@ -261,7 +263,7 @@
     "l3_votos": 9424
    },
    "1999": {
-    "part": 54.92575289451459,
+    "part": 55.016919386618696,
     "n_esc": 27,
     "l1_pct": 36.49867893140229,
     "l1_esc": 11,
@@ -274,7 +276,7 @@
     "l3_votos": 8476
    },
    "2003": {
-    "part": 60.251891245645496,
+    "part": 60.44563924934085,
     "n_esc": 27,
     "l1_pct": 33.649150560561246,
     "l1_esc": 10,
@@ -287,7 +289,7 @@
     "l3_votos": 8553
    },
    "2007": {
-    "part": 52.7010275481247,
+    "part": 53.072931175007994,
     "n_esc": 27,
     "l1_pct": 39.759483044726004,
     "l1_esc": 13,
@@ -300,7 +302,7 @@
     "l3_votos": 6976
    },
    "2011": {
-    "part": 53.65294298380371,
+    "part": 54.22294674739947,
     "n_esc": 27,
     "l1_pct": 36.935891591728485,
     "l1_esc": 12,
@@ -313,7 +315,7 @@
     "l3_votos": 9917
    },
    "2015": {
-    "part": 55.79054031968097,
+    "part": 56.317641882974044,
     "n_esc": 27,
     "l1_pct": 28.487708947885938,
     "l1_esc": 9,
@@ -326,7 +328,7 @@
     "l3_votos": 5963
    },
    "2019": {
-    "part": 62.161141327808,
+    "part": 62.79749250476969,
     "n_esc": 27,
     "l1_pct": 23.380561509907462,
     "l1_esc": 7,
@@ -339,7 +341,7 @@
     "l3_votos": 8439
    },
    "2023": {
-    "part": 51.67023554603854,
+    "part": 52.09244087518755,
     "n_esc": 27,
     "l1_pct": 27.559485057857486,
     "l1_esc": 9,
@@ -362,7 +364,5 @@
   "espana_mayores65_pct": 20.707317152551976,
   "edad_dif": -1.1475992107475719,
   "crec96_abs": 33720
- },
- "actualizado": "2026-12-12 12:45",
- "correcciones": "12-12-2026: las municipales que no ganó el PSC (1991-2003), y el resultado más alto, el 44,4 % de 1995, los ganó CiU; la versión anterior decía «CiU y Junts» y Junts, y el gráfico y la tabla también rotulaban esos años como Junts. Las cifras no cambian."
+ }
 }

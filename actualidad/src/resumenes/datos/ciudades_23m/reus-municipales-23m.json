@@ -17,6 +17,8 @@
    "Diari de Tarragona, Guaita, primera alcaldesa de Reus (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 113051,
   "pob22": 106741,
@@ -24,8 +26,8 @@
   "crec96": 24.241425164573105,
   "crec22": 6310,
   "puesto": 58,
-  "m23_part": 49.64729502414673,
-  "m23_censo": 73716,
+  "m23_part": 50.07456866474202,
+  "m23_censo": 73087,
   "m23_votantes": 36598,
   "m23_esc": 27,
   "m23_may": 14,
@@ -146,8 +148,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 14.99641354862051,
-  "dif_part_23_26": 26.33459217036615,
+  "dif_part_23": 14.569139908025221,
+  "dif_part_23_26": 25.907318529770862,
   "secciones": 66,
   "secciones_mapa": 66,
   "sec_sin_m23": 0,
@@ -171,16 +173,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 42.3648015004689,
-  "part_q5": 57.41729617087783,
+  "part_q1": 42.79624220415252,
+  "part_q5": 57.88471638655462,
   "renta_q1_max": 17573.0,
   "renta_q5_min": 26550.0,
   "renta_min": 12669.0,
   "renta_max": 39294.0,
   "renta_min_sec": "Sección 07-001",
   "renta_max_sec": "Sección 06-002",
-  "part_sec_min": 25.565081839438815,
-  "part_sec_max": 62.82234957020057,
+  "part_sec_min": 25.645035183737296,
+  "part_sec_max": 63.229992790194665,
   "part_sec_min_nom": "Sección 07-001",
   "part_sec_max_nom": "Sección 06-004",
   "ciudad_renta_uc": 22341.49730820996,
@@ -260,7 +262,7 @@
     "l3_votos": 5920
    },
    "1999": {
-    "part": 50.812154165121996,
+    "part": 50.86033918803771,
     "n_esc": 25,
     "l1_pct": 36.431661723490514,
     "l1_esc": 10,
@@ -273,7 +275,7 @@
     "l3_votos": 5023
    },
    "2003": {
-    "part": 56.81073065883089,
+    "part": 56.909051265978036,
     "n_esc": 25,
     "l1_pct": 36.15072017697838,
     "l1_esc": 10,
@@ -286,7 +288,7 @@
     "l3_votos": 5743
    },
    "2007": {
-    "part": 49.44398430392809,
+    "part": 49.923226673247235,
     "n_esc": 27,
     "l1_pct": 33.359084011587804,
     "l1_esc": 10,
@@ -299,7 +301,7 @@
     "l3_votos": 4705
    },
    "2011": {
-    "part": 53.238313064822044,
+    "part": 53.90513577248401,
     "n_esc": 27,
     "l1_pct": 27.78616652096744,
     "l1_esc": 10,
@@ -312,7 +314,7 @@
     "l3_votos": 6186
    },
    "2015": {
-    "part": 54.76043968338321,
+    "part": 55.33228764819761,
     "n_esc": 27,
     "l1_pct": 21.32793146160198,
     "l1_esc": 7,
@@ -325,7 +327,7 @@
     "l3_votos": 5556
    },
    "2019": {
-    "part": 60.12929248280244,
+    "part": 60.69944501770923,
     "n_esc": 27,
     "l1_pct": 22.241442937540363,
     "l1_esc": 7,
@@ -338,7 +340,7 @@
     "l3_votos": 7329
    },
    "2023": {
-    "part": 49.64729502414673,
+    "part": 50.07456866474202,
     "n_esc": 27,
     "l1_pct": 23.984912358553363,
     "l1_esc": 8,
@@ -361,7 +363,5 @@
   "espana_mayores65_pct": 20.707317152551976,
   "edad_dif": -1.954913414784187,
   "crec96_abs": 22058
- },
- "actualizado": "2026-12-12 12:45",
- "correcciones": "12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian."
+ }
 }

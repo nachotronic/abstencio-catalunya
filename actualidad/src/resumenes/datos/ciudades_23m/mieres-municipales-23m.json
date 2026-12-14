@@ -18,6 +18,8 @@
    "elDiario.es, muere a los 68 años Aníbal Vázquez (12-11-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 37023,
   "pob22": 36574,
@@ -25,8 +27,8 @@
   "crec96": -28.003033661980048,
   "crec22": 449,
   "puesto": 215,
-  "m23_part": 58.9533855482567,
-  "m23_censo": 31664,
+  "m23_part": 59.057833459883575,
+  "m23_censo": 31608,
   "m23_votantes": 18667,
   "m23_esc": 21,
   "m23_may": 11,
@@ -126,14 +128,14 @@
   "gen_n_psoe": 14,
   "gen_n": 17,
   "gen_cuenta": {
+   "PP": 1,
    "SUMAR": 2,
-   "PSOE": 14,
-   "PP": 1
+   "PSOE": 14
   },
   "part_m_menos": 11,
   "part_n": 11,
-  "dif_part_23": 8.503135502207392,
-  "dif_part_23_26": 16.832415616841566,
+  "dif_part_23": 8.398687590580515,
+  "dif_part_23_26": 16.727967705214688,
   "secciones": 34,
   "secciones_mapa": 34,
   "sec_sin_m23": 0,
@@ -150,16 +152,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 52.42773743414495,
-  "part_q5": 65.66043762977161,
+  "part_q1": 52.569960022844086,
+  "part_q5": 65.7234212629896,
   "renta_q1_max": 20274.0,
   "renta_q5_min": 24121.0,
   "renta_min": 14135.0,
   "renta_max": 27168.0,
   "renta_min_sec": "Sección 01-024",
   "renta_max_sec": "Sección 01-016",
-  "part_sec_min": 40.60606060606061,
-  "part_sec_max": 69.18714555765595,
+  "part_sec_min": 40.704738760631834,
+  "part_sec_max": 69.31818181818181,
   "part_sec_min_nom": "Sección 01-024",
   "part_sec_max_nom": "Sección 01-041",
   "ciudad_renta_uc": 21551.860568992208,
@@ -226,7 +228,7 @@
     "l3_votos": 8008
    },
    "1999": {
-    "part": 59.38193727058927,
+    "part": 59.414584799437016,
     "n_esc": 25,
     "l1_pct": 41.97576887232059,
     "l1_esc": 11,
@@ -239,7 +241,7 @@
     "l3_votos": 6632
    },
    "2003": {
-    "part": 57.52722037253667,
+    "part": 57.5582965697308,
     "n_esc": 21,
     "l1_pct": 36.14995654578494,
     "l1_esc": 8,
@@ -252,7 +254,7 @@
     "l3_votos": 6388
    },
    "2007": {
-    "part": 55.99792197978653,
+    "part": 56.06014042221224,
     "n_esc": 21,
     "l1_pct": 40.03570821288896,
     "l1_esc": 9,
@@ -265,7 +267,7 @@
     "l3_votos": 5135
    },
    "2011": {
-    "part": 63.863119903756186,
+    "part": 63.950313219467795,
     "n_esc": 21,
     "l1_pct": 41.535724873999406,
     "l1_esc": 10,
@@ -278,7 +280,7 @@
     "l3_votos": 4433
    },
    "2015": {
-    "part": 59.55084745762712,
+    "part": 59.64182651502291,
     "n_esc": 21,
     "l1_pct": 48.93401992396169,
     "l1_esc": 12,
@@ -291,7 +293,7 @@
     "l3_votos": 2757
    },
    "2019": {
-    "part": 59.489336136978075,
+    "part": 59.585991093994465,
     "n_esc": 21,
     "l1_pct": 58.11086203382922,
     "l1_esc": 15,
@@ -304,7 +306,7 @@
     "l3_votos": 2033
    },
    "2023": {
-    "part": 58.9533855482567,
+    "part": 59.057833459883575,
     "n_esc": 21,
     "l1_pct": 55.93072650038122,
     "l1_esc": 14,

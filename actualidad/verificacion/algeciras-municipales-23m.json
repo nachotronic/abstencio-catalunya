@@ -173,13 +173,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 48,0 % del censo, 13,3 puntos",
-      "cifra": "48,0",
+      "texto": "desde 1979. En 2023 votó el 48,1 % del censo, 13,2 puntos",
+      "cifra": "48,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 48,0 % del censo, 13,3 puntos menos que en",
-      "cifra": "13,3",
+      "texto": "votó el 48,1 % del censo, 13,2 puntos menos que en",
+      "cifra": "13,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
@@ -188,8 +188,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 54,0 %. Son datos de barrios,",
-      "cifra": "54,0",
+      "texto": "censo; en el de más renta, el 54,2 %. Son datos de barrios,",
+      "cifra": "54,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algeciras-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

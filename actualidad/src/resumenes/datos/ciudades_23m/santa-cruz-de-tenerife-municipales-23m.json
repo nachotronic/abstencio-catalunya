@@ -17,8 +17,8 @@
    "RTVC, CC y PP firman un acuerdo de gobierno en Santa Cruz (3-6-2023)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista más votada fue el PP, no Podemos: la versión anterior sumaba los votos de Podemos y de IU, que fueron por separado. Se corrigen el recuento, el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 212301,
   "pob22": 208688,
@@ -26,8 +26,8 @@
   "crec96": 4.177891622134866,
   "crec22": 3613,
   "puesto": 28,
-  "m23_part": 54.06994352496838,
-  "m23_censo": 168393,
+  "m23_part": 54.349448148656634,
+  "m23_censo": 167527,
   "m23_votantes": 91050,
   "m23_esc": 27,
   "m23_may": 14,
@@ -152,8 +152,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.502055059000469,
-  "dif_part_23_26": 19.44067922847269,
+  "dif_part_23": 9.222550435312215,
+  "dif_part_23_26": 19.161174604784435,
   "secciones": 165,
   "secciones_mapa": 165,
   "sec_sin_m23": 0,
@@ -198,8 +198,8 @@
   },
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 46.24302275654787,
-  "part_q5": 60.25592882521159,
+  "part_q1": 46.36553299996688,
+  "part_q5": 60.78265683732044,
   "renta_q1_max": 17336.0,
   "renta_q5_min": 29945.0,
   "renta_min": 12785.0,
@@ -207,7 +207,7 @@
   "renta_min_sec": "Suroeste · secc. 11-011",
   "renta_max_sec": "Centro-Ifara · secc. 05-009",
   "part_sec_min": 32.036199095022624,
-  "part_sec_max": 66.80121089808274,
+  "part_sec_max": 67.13995943204868,
   "part_sec_min_nom": "Suroeste · secc. 11-011",
   "part_sec_max_nom": "Centro-Ifara · secc. 01-009",
   "ciudad_renta_uc": 23966.10903843581,
@@ -287,7 +287,7 @@
     "l3_votos": 13747
    },
    "1999": {
-    "part": 47.06876256667023,
+    "part": 47.137788857992135,
     "n_esc": 27,
     "l1_pct": 57.47461485648209,
     "l1_esc": 18,
@@ -300,7 +300,7 @@
     "l3_votos": 11144
    },
    "2003": {
-    "part": 51.20079051814971,
+    "part": 51.33559581805244,
     "n_esc": 27,
     "l1_pct": 46.10642335609903,
     "l1_esc": 14,
@@ -313,7 +313,7 @@
     "l3_votos": 16292
    },
    "2007": {
-    "part": 49.426137276965115,
+    "part": 49.59514823058808,
     "n_esc": 27,
     "l1_pct": 35.21855661117406,
     "l1_esc": 11,
@@ -326,7 +326,7 @@
     "l3_votos": 17329
    },
    "2011": {
-    "part": 56.313380432717935,
+    "part": 56.59531492474813,
     "n_esc": 27,
     "l1_pct": 28.35729273628287,
     "l1_esc": 9,
@@ -339,7 +339,7 @@
     "l3_votos": 13965
    },
    "2015": {
-    "part": 54.827501984490446,
+    "part": 55.073663808437296,
     "n_esc": 27,
     "l1_pct": 24.23348923382815,
     "l1_esc": 9,
@@ -352,7 +352,7 @@
     "l3_votos": 11719
    },
    "2019": {
-    "part": 53.13306735508097,
+    "part": 53.40300836463266,
     "n_esc": 27,
     "l1_pct": 30.83906684284868,
     "l1_esc": 10,
@@ -365,7 +365,7 @@
     "l3_votos": 9300
    },
    "2023": {
-    "part": 54.06994352496838,
+    "part": 54.349448148656634,
     "n_esc": 27,
     "l1_pct": 30.159453302961275,
     "l1_esc": 10,

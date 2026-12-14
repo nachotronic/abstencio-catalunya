@@ -18,6 +18,8 @@
    "BOE, anuncio del Ayuntamiento de Collado Villalba firmado por la alcaldesa (5-1-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 68238,
   "pob22": 64263,
@@ -25,8 +27,8 @@
   "crec96": 84.67658998646822,
   "crec22": 3975,
   "puesto": 117,
-  "m23_part": 64.11525850650338,
-  "m23_censo": 46053,
+  "m23_part": 65.16806815422984,
+  "m23_censo": 45309,
   "m23_votantes": 29527,
   "m23_esc": 25,
   "m23_may": 13,
@@ -137,8 +139,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 8.659059339278244,
-  "dif_part_23_26": 17.891699060924893,
+  "dif_part_23": 7.606249691551781,
+  "dif_part_23_26": 16.83888941319843,
   "secciones": 33,
   "secciones_mapa": 33,
   "sec_sin_m23": 0,
@@ -156,16 +158,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 55.780959957570936,
-  "part_q5": 71.06876077379812,
+  "part_q1": 57.32388608802289,
+  "part_q5": 71.81844575631472,
   "renta_q1_max": 18420.0,
   "renta_q5_min": 28068.0,
   "renta_min": 15388.0,
   "renta_max": 38276.0,
   "renta_min_sec": "Sección 01-002",
   "renta_max_sec": "Sección 01-031",
-  "part_sec_min": 50.97915350600126,
-  "part_sec_max": 74.17461482024945,
+  "part_sec_min": 52.91803278688525,
+  "part_sec_max": 75.05567928730513,
   "part_sec_min_nom": "Sección 01-032",
   "part_sec_max_nom": "Sección 01-027",
   "ciudad_renta_uc": 23345.92730879962,
@@ -245,7 +247,7 @@
     "l3_votos": 3362
    },
    "1999": {
-    "part": 57.37024670146206,
+    "part": 57.470853765466174,
     "n_esc": 21,
     "l1_pct": 42.18839418564725,
     "l1_esc": 10,
@@ -258,7 +260,7 @@
     "l3_votos": 2401
    },
    "2003": {
-    "part": 66.23425729327245,
+    "part": 66.42359186768952,
     "n_esc": 21,
     "l1_pct": 53.66768117859821,
     "l1_esc": 13,
@@ -271,7 +273,7 @@
     "l3_votos": 1600
    },
    "2007": {
-    "part": 65.33885438233264,
+    "part": 65.96159741381713,
     "n_esc": 25,
     "l1_pct": 48.76836830034826,
     "l1_esc": 14,
@@ -284,7 +286,7 @@
     "l3_votos": 1766
    },
    "2011": {
-    "part": 67.16111884571573,
+    "part": 68.41318137280182,
     "n_esc": 25,
     "l1_pct": 49.646670251171365,
     "l1_esc": 14,
@@ -297,7 +299,7 @@
     "l3_votos": 3378
    },
    "2015": {
-    "part": 64.98715386811304,
+    "part": 66.1388727484021,
     "n_esc": 25,
     "l1_pct": 30.27659179506219,
     "l1_esc": 9,
@@ -310,7 +312,7 @@
     "l3_votos": 4996
    },
    "2019": {
-    "part": 62.42820137402861,
+    "part": 63.51843787958655,
     "n_esc": 25,
     "l1_pct": 23.938392240909586,
     "l1_esc": 6,
@@ -323,7 +325,7 @@
     "l3_votos": 3957
    },
    "2023": {
-    "part": 64.11525850650338,
+    "part": 65.16806815422984,
     "n_esc": 25,
     "l1_pct": 32.14848838006444,
     "l1_esc": 10,

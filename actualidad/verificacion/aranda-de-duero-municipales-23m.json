@@ -218,23 +218,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/aranda-de-duero-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 61,0 % del censo, 9,3 puntos",
-      "cifra": "61,0",
+      "texto": "desde 1979. En 2023 votó el 61,4 % del censo, 8,9 puntos",
+      "cifra": "61,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranda-de-duero-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 61,0 % del censo, 9,3 puntos menos que en",
-      "cifra": "9,3",
+      "texto": "votó el 61,4 % del censo, 8,9 puntos menos que en",
+      "cifra": "8,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranda-de-duero-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 55,9 % del censo; en el de",
-      "cifra": "55,9",
+      "texto": "las municipales de 2023 el 56,4 % del censo; en el de",
+      "cifra": "56,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranda-de-duero-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 64,2 %. Son datos de barrios,",
-      "cifra": "64,2",
+      "texto": "censo; en el de más renta, el 64,5 %. Son datos de barrios,",
+      "cifra": "64,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aranda-de-duero-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

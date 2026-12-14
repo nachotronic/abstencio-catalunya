@@ -14,6 +14,8 @@
    "Wikipedia, Figueres (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 50549,
   "pob22": 47088,
@@ -21,8 +23,8 @@
   "crec96": 52.453478903398974,
   "crec22": 3461,
   "puesto": 153,
-  "m23_part": 46.88656534080701,
-  "m23_censo": 27831,
+  "m23_part": 47.2995505292156,
+  "m23_censo": 27588,
   "m23_votantes": 13049,
   "m23_esc": 21,
   "m23_may": 11,
@@ -135,8 +137,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 8.560025982561562,
-  "dif_part_23_26": 21.380129092068174,
+  "dif_part_23": 8.147040794152971,
+  "dif_part_23_26": 20.967143903659583,
   "secciones": 25,
   "secciones_mapa": 25,
   "sec_sin_m23": 0,
@@ -152,15 +154,15 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 38.79824910465579,
-  "part_q5": 52.58051998447807,
+  "part_q1": 38.96882494004796,
+  "part_q5": 53.09561128526646,
   "renta_q1_max": 17223.0,
   "renta_q5_min": 22952.0,
   "renta_min": 10187.0,
   "renta_max": 25715.0,
   "renta_min_sec": "Sección 01-005",
   "renta_max_sec": "Sección 01-002",
-  "part_sec_min": 30.451127819548873,
+  "part_sec_min": 30.489335006273524,
   "part_sec_max": 63.287250384024574,
   "part_sec_min_nom": "Sección 01-005",
   "part_sec_max_nom": "Sección 04-007",
@@ -241,7 +243,7 @@
     "l3_votos": 2176
    },
    "1999": {
-    "part": 51.670614856981224,
+    "part": 51.7437949226357,
     "n_esc": 21,
     "l1_pct": 39.471505450531254,
     "l1_esc": 10,
@@ -254,7 +256,7 @@
     "l3_votos": 1465
    },
    "2003": {
-    "part": 54.749770852428966,
+    "part": 54.957308994553216,
     "n_esc": 21,
     "l1_pct": 35.24457620266811,
     "l1_esc": 9,
@@ -267,7 +269,7 @@
     "l3_votos": 2881
    },
    "2007": {
-    "part": 53.12200516033911,
+    "part": 53.64001786511836,
     "n_esc": 21,
     "l1_pct": 33.32403598075448,
     "l1_esc": 7,
@@ -280,7 +282,7 @@
     "l3_votos": 3005
    },
    "2011": {
-    "part": 49.11080711354309,
+    "part": 49.7536187249769,
     "n_esc": 21,
     "l1_pct": 48.268823113763055,
     "l1_esc": 12,
@@ -293,7 +295,7 @@
     "l3_votos": 1591
    },
    "2015": {
-    "part": 48.04044578935715,
+    "part": 48.63451264616879,
     "n_esc": 21,
     "l1_pct": 31.078256831024074,
     "l1_esc": 7,
@@ -306,7 +308,7 @@
     "l3_votos": 1635
    },
    "2019": {
-    "part": 56.45975858734195,
+    "part": 57.064764869854834,
     "n_esc": 21,
     "l1_pct": 32.53088778499554,
     "l1_esc": 8,
@@ -319,7 +321,7 @@
     "l3_votos": 2489
    },
    "2023": {
-    "part": 46.88656534080701,
+    "part": 47.2995505292156,
     "n_esc": 21,
     "l1_pct": 49.810562127889895,
     "l1_esc": 13,

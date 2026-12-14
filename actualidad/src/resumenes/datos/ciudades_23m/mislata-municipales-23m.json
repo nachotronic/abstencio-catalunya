@@ -18,6 +18,8 @@
    "Ayuntamiento de Mislata, constitución de la corporación (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 47268,
   "pob22": 44282,
@@ -25,8 +27,8 @@
   "crec96": 17.284502009825808,
   "crec22": 2986,
   "puesto": 161,
-  "m23_part": 69.84865420052563,
-  "m23_censo": 33103,
+  "m23_part": 70.31810717109664,
+  "m23_censo": 32882,
   "m23_votantes": 23122,
   "m23_esc": 21,
   "m23_may": 11,
@@ -130,8 +132,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 4.504517247269348,
-  "dif_part_23_26": 12.948899982789541,
+  "dif_part_23": 4.035064276698336,
+  "dif_part_23_26": 12.479447012218529,
   "secciones": 32,
   "secciones_mapa": 32,
   "sec_sin_m23": 0,
@@ -149,16 +151,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 64.40964225395363,
-  "part_q5": 72.79980945575801,
+  "part_q1": 64.98838109992253,
+  "part_q5": 73.27978901941981,
   "renta_q1_max": 17328.0,
   "renta_q5_min": 23324.0,
   "renta_min": 15339.0,
   "renta_max": 28906.0,
   "renta_min_sec": "Sección 01-025",
   "renta_max_sec": "Sección 01-032",
-  "part_sec_min": 58.49731663685152,
-  "part_sec_max": 77.35077677841373,
+  "part_sec_min": 59.56284153005465,
+  "part_sec_max": 77.98845836768344,
   "part_sec_min_nom": "Sección 01-025",
   "part_sec_max_nom": "Sección 01-031",
   "ciudad_renta_uc": 20963.803799914127,
@@ -238,7 +240,7 @@
     "l3_votos": 3696
    },
    "1999": {
-    "part": 61.634595731012936,
+    "part": 61.663404516374044,
     "n_esc": 21,
     "l1_pct": 42.13035807943547,
     "l1_esc": 9,
@@ -251,7 +253,7 @@
     "l3_votos": 1856
    },
    "2003": {
-    "part": 67.3130688239843,
+    "part": 67.38522003215625,
     "n_esc": 21,
     "l1_pct": 43.495447479458136,
     "l1_esc": 11,
@@ -264,7 +266,7 @@
     "l3_votos": 1614
    },
    "2007": {
-    "part": 65.17518580312452,
+    "part": 65.41330491703455,
     "n_esc": 21,
     "l1_pct": 45.77596703193781,
     "l1_esc": 11,
@@ -277,7 +279,7 @@
     "l3_votos": 1552
    },
    "2011": {
-    "part": 69.92372070041074,
+    "part": 70.60621179992516,
     "n_esc": 21,
     "l1_pct": 44.35861945796312,
     "l1_esc": 11,
@@ -290,7 +292,7 @@
     "l3_votos": 1485
    },
    "2015": {
-    "part": 71.31095050773031,
+    "part": 71.80581570301226,
     "n_esc": 21,
     "l1_pct": 57.217406305257256,
     "l1_esc": 14,
@@ -303,7 +305,7 @@
     "l3_votos": 1724
    },
    "2019": {
-    "part": 64.81063609196805,
+    "part": 65.25236399361415,
     "n_esc": 21,
     "l1_pct": 62.62573789846517,
     "l1_esc": 15,
@@ -316,7 +318,7 @@
     "l3_votos": 1294
    },
    "2023": {
-    "part": 69.84865420052563,
+    "part": 70.31810717109664,
     "n_esc": 21,
     "l1_pct": 61.72769625985109,
     "l1_esc": 14,

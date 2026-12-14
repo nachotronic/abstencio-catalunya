@@ -18,6 +18,8 @@
    "BOCM, nombramiento de Miguel Gómez Herrero como alcalde (10-7-2024)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 63522,
   "pob22": 59762,
@@ -25,8 +27,8 @@
   "crec96": 63.29562982005142,
   "crec22": 3760,
   "puesto": 125,
-  "m23_part": 64.69099688907461,
-  "m23_censo": 43074,
+  "m23_part": 65.42615637473585,
+  "m23_censo": 42590,
   "m23_votantes": 27865,
   "m23_esc": 25,
   "m23_may": 13,
@@ -128,8 +130,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 6.5683325742591165,
-  "dif_part_23_26": 16.34608684766914,
+  "dif_part_23": 5.833173088597874,
+  "dif_part_23_26": 15.6109273620079,
   "secciones": 33,
   "secciones_mapa": 33,
   "sec_sin_m23": 0,
@@ -147,16 +149,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 57.931560870118304,
-  "part_q5": 71.36205952163593,
+  "part_q1": 58.95908855515277,
+  "part_q5": 71.97974217311234,
   "renta_q1_max": 18915.0,
   "renta_q5_min": 26376.0,
   "renta_min": 12948.0,
   "renta_max": 31533.0,
   "renta_min_sec": "Sección 01-005",
   "renta_max_sec": "Sección 01-008",
-  "part_sec_min": 46.46924829157175,
-  "part_sec_max": 78.3622828784119,
+  "part_sec_min": 47.386759581881535,
+  "part_sec_max": 78.79241516966069,
   "part_sec_min_nom": "Sección 01-005",
   "part_sec_max_nom": "Sección 01-008",
   "ciudad_renta_uc": 22911.922545767684,
@@ -236,7 +238,7 @@
     "l3_votos": 3119
    },
    "1999": {
-    "part": 66.46542261251372,
+    "part": 66.48569511376807,
     "n_esc": 21,
     "l1_pct": 47.84568905414827,
     "l1_esc": 11,
@@ -249,7 +251,7 @@
     "l3_votos": 2123
    },
    "2003": {
-    "part": 70.63408958696917,
+    "part": 70.72872371410264,
     "n_esc": 21,
     "l1_pct": 43.247742311373756,
     "l1_esc": 10,
@@ -262,7 +264,7 @@
     "l3_votos": 1855
    },
    "2007": {
-    "part": 65.37191210590964,
+    "part": 65.83555543337823,
     "n_esc": 21,
     "l1_pct": 44.10290959619353,
     "l1_esc": 11,
@@ -275,7 +277,7 @@
     "l3_votos": 1651
    },
    "2011": {
-    "part": 66.80352056657514,
+    "part": 67.66471734892788,
     "n_esc": 25,
     "l1_pct": 46.211825353432786,
     "l1_esc": 14,
@@ -288,7 +290,7 @@
     "l3_votos": 2126
    },
    "2015": {
-    "part": 63.63261943986821,
+    "part": 64.37815579195059,
     "n_esc": 25,
     "l1_pct": 29.31495178716648,
     "l1_esc": 8,
@@ -301,7 +303,7 @@
     "l3_votos": 3397
    },
    "2019": {
-    "part": 61.13603796189715,
+    "part": 61.86265421093917,
     "n_esc": 25,
     "l1_pct": 26.2666201496298,
     "l1_esc": 8,
@@ -314,7 +316,7 @@
     "l3_votos": 2974
    },
    "2023": {
-    "part": 64.69099688907461,
+    "part": 65.42615637473585,
     "n_esc": 25,
     "l1_pct": 33.78190594602501,
     "l1_esc": 9,

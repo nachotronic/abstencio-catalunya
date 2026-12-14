@@ -14,6 +14,8 @@
    "Wikipedia, Utrera (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 53078,
   "pob22": 51402,
@@ -21,8 +23,8 @@
   "crec96": 14.954627163060664,
   "crec22": 1676,
   "puesto": 149,
-  "m23_part": 59.14419552923473,
-  "m23_censo": 41201,
+  "m23_part": 59.21461897356143,
+  "m23_censo": 41152,
   "m23_votantes": 24368,
   "m23_esc": 25,
   "m23_may": 13,
@@ -70,9 +72,9 @@
    "2023": "PP"
   },
   "mun_cuenta": {
+   "PP": 1,
    "PA": 2,
-   "PSOE": 9,
-   "PP": 1
+   "PSOE": 9
   },
   "g26_part": 77.74401101640589,
   "g26_g1": "PP",
@@ -117,13 +119,13 @@
   "gen_n_psoe": 16,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 16,
-   "PP": 1
+   "PP": 1,
+   "PSOE": 16
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 6.799858715303152,
-  "dif_part_23_26": 18.599815487171163,
+  "dif_part_23": 6.729435270976452,
+  "dif_part_23_26": 18.529392042844464,
   "secciones": 36,
   "secciones_mapa": 36,
   "sec_sin_m23": 0,
@@ -142,16 +144,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 54.975856789541865,
-  "part_q5": 66.36138613861387,
+  "part_q1": 55.02121640735502,
+  "part_q5": 66.4765683114307,
   "renta_q1_max": 15924.0,
   "renta_q5_min": 21183.0,
   "renta_min": 10523.0,
   "renta_max": 24807.0,
   "renta_min_sec": "Sección 02-004",
   "renta_max_sec": "Sección 05-007",
-  "part_sec_min": 35.90909090909091,
-  "part_sec_max": 71.55797101449275,
+  "part_sec_min": 36.01823708206687,
+  "part_sec_max": 71.62284678150499,
   "part_sec_min_nom": "Sección 02-004",
   "part_sec_max_nom": "Sección 02-005",
   "ciudad_renta_uc": 17884.1402445742,
@@ -231,7 +233,7 @@
     "l3_votos": 3177
    },
    "1999": {
-    "part": 61.52056292226178,
+    "part": 61.529187461447876,
     "n_esc": 21,
     "l1_pct": 43.77349839523154,
     "l1_esc": 10,
@@ -244,7 +246,7 @@
     "l3_votos": 3929
    },
    "2003": {
-    "part": 65.1203693525338,
+    "part": 65.13647983726875,
     "n_esc": 21,
     "l1_pct": 39.32098503793498,
     "l1_esc": 10,
@@ -257,7 +259,7 @@
     "l3_votos": 3415
    },
    "2007": {
-    "part": 60.78973908096506,
+    "part": 60.82434215633005,
     "n_esc": 21,
     "l1_pct": 48.886803719184506,
     "l1_esc": 11,
@@ -270,7 +272,7 @@
     "l3_votos": 1992
    },
    "2011": {
-    "part": 60.72652673188061,
+    "part": 60.7767038910311,
     "n_esc": 25,
     "l1_pct": 34.87801836997631,
     "l1_esc": 10,
@@ -283,7 +285,7 @@
     "l3_votos": 3700
    },
    "2015": {
-    "part": 57.55968169761273,
+    "part": 57.60874859954211,
     "n_esc": 25,
     "l1_pct": 43.452279323885946,
     "l1_esc": 12,
@@ -296,7 +298,7 @@
     "l3_votos": 1835
    },
    "2019": {
-    "part": 58.01429745684609,
+    "part": 58.085191281360665,
     "n_esc": 25,
     "l1_pct": 44.854276571823924,
     "l1_esc": 14,
@@ -309,7 +311,7 @@
     "l3_votos": 1406
    },
    "2023": {
-    "part": 59.14419552923473,
+    "part": 59.21461897356143,
     "n_esc": 25,
     "l1_pct": 44.05588589962161,
     "l1_esc": 13,

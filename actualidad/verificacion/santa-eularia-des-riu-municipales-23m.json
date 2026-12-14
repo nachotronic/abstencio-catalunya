@@ -178,23 +178,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-eularia-des-riu-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 42,6 % del censo, 15,7 puntos",
-      "cifra": "42,6",
+      "texto": "desde 1979. En 2023 votó el 44,1 % del censo, 14,2 puntos",
+      "cifra": "44,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-eularia-des-riu-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 42,6 % del censo, 15,7 puntos menos que en",
-      "cifra": "15,7",
+      "texto": "votó el 44,1 % del censo, 14,2 puntos menos que en",
+      "cifra": "14,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-eularia-des-riu-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 33,4 % del censo; en el de",
-      "cifra": "33,4",
+      "texto": "las municipales de 2023 el 34,9 % del censo; en el de",
+      "cifra": "34,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-eularia-des-riu-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 47,0 %. Son datos de barrios,",
-      "cifra": "47,0",
+      "texto": "censo; en el de más renta, el 48,7 %. Son datos de barrios,",
+      "cifra": "48,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-eularia-des-riu-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

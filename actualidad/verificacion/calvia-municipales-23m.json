@@ -203,23 +203,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/calvia-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 52,2 % del censo, 11,8 puntos",
-      "cifra": "52,2",
+      "texto": "desde 1979. En 2023 votó el 55,4 % del censo, 8,5 puntos",
+      "cifra": "55,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/calvia-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 52,2 % del censo, 11,8 puntos menos que en",
-      "cifra": "11,8",
+      "texto": "votó el 55,4 % del censo, 8,5 puntos menos que en",
+      "cifra": "8,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/calvia-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 45,9 % del censo; en el de",
-      "cifra": "45,9",
+      "texto": "las municipales de 2023 el 48,2 % del censo; en el de",
+      "cifra": "48,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/calvia-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 55,1 %. Son datos de barrios,",
-      "cifra": "55,1",
+      "texto": "censo; en el de más renta, el 59,7 %. Son datos de barrios,",
+      "cifra": "59,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/calvia-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

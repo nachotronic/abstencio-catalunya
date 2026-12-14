@@ -233,23 +233,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arroyomolinos-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 69,8 % del censo, 7,4 puntos",
-      "cifra": "69,8",
+      "texto": "desde 1979. En 2023 votó el 70,8 % del censo, 6,5 puntos",
+      "cifra": "70,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arroyomolinos-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 69,8 % del censo, 7,4 puntos menos que en",
-      "cifra": "7,4",
+      "texto": "votó el 70,8 % del censo, 6,5 puntos menos que en",
+      "cifra": "6,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arroyomolinos-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 65,2 % del censo; en el de",
-      "cifra": "65,2",
+      "texto": "las municipales de 2023 el 66,5 % del censo; en el de",
+      "cifra": "66,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arroyomolinos-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 73,6 %. Son datos de barrios,",
-      "cifra": "73,6",
+      "texto": "censo; en el de más renta, el 74,3 %. Son datos de barrios,",
+      "cifra": "74,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arroyomolinos-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

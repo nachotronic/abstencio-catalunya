@@ -17,8 +17,8 @@
    "BORM, decreto de la alcaldía sobre el gobierno de PP y Vox (2024)"
   ]
  ],
- "actualizado": "2026-12-12 15:36",
- "correcciones": "12-12-2026: en el mapa de 2023, el cambio de Ciudadanos desde 2019 sumaba en 2019 la lista local Ciudadanos de Lorca, que es otro partido. Se corrige.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en el mapa de 2023, el cambio de Ciudadanos desde 2019 sumaba en 2019 la lista local Ciudadanos de Lorca, que es otro partido. Se corrige. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 99754,
   "pob22": 97151,
@@ -26,8 +26,8 @@
   "crec96": 44.47679049894997,
   "crec22": 2603,
   "puesto": 70,
-  "m23_part": 65.61489967678966,
-  "m23_censo": 62498,
+  "m23_part": 66.2455777587516,
+  "m23_censo": 61903,
   "m23_votantes": 41008,
   "m23_esc": 25,
   "m23_may": 13,
@@ -132,8 +132,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 5.686914005604265,
-  "dif_part_23_26": 13.669133246321294,
+  "dif_part_23": 5.056235923642333,
+  "dif_part_23_26": 13.038455164359362,
   "secciones": 69,
   "secciones_mapa": 69,
   "sec_sin_m23": 0,
@@ -154,16 +154,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 59.35212452671435,
-  "part_q5": 70.8055871365925,
+  "part_q1": 60.126150698943064,
+  "part_q5": 71.25112364141538,
   "renta_q1_max": 16912.0,
   "renta_q5_min": 21331.0,
   "renta_min": 11002.0,
   "renta_max": 29671.0,
   "renta_min_sec": "Sección 01-001",
   "renta_max_sec": "Sección 01-025",
-  "part_sec_min": 49.033149171270715,
-  "part_sec_max": 79.3103448275862,
+  "part_sec_min": 49.30555555555556,
+  "part_sec_max": 80.02577319587628,
   "part_sec_min_nom": "Sección 01-001",
   "part_sec_max_nom": "Sección 01-026",
   "ciudad_renta_uc": 18997.586662341742,
@@ -243,7 +243,7 @@
     "l3_votos": 3000
    },
    "1999": {
-    "part": 65.47284919581183,
+    "part": 65.50807983991659,
     "n_esc": 25,
     "l1_pct": 63.870217166494314,
     "l1_esc": 17,
@@ -256,7 +256,7 @@
     "l3_votos": 1809
    },
    "2003": {
-    "part": 63.396138559526385,
+    "part": 63.47742107366458,
     "n_esc": 25,
     "l1_pct": 54.844171649293614,
     "l1_esc": 14,
@@ -269,7 +269,7 @@
     "l3_votos": 3004
    },
    "2007": {
-    "part": 65.09959112629107,
+    "part": 65.34100273593302,
     "n_esc": 25,
     "l1_pct": 49.3348227886666,
     "l1_esc": 13,
@@ -282,7 +282,7 @@
     "l3_votos": 4134
    },
    "2011": {
-    "part": 63.65848812953214,
+    "part": 65.13806539047941,
     "n_esc": 25,
     "l1_pct": 59.67127891406517,
     "l1_esc": 16,
@@ -295,7 +295,7 @@
     "l3_votos": 3500
    },
    "2015": {
-    "part": 62.33672837957621,
+    "part": 63.06021283435126,
     "n_esc": 25,
     "l1_pct": 44.06529810002184,
     "l1_esc": 12,
@@ -308,7 +308,7 @@
     "l3_votos": 4711
    },
    "2019": {
-    "part": 63.01844624030317,
+    "part": 63.82155158274561,
     "n_esc": 25,
     "l1_pct": 37.404698524280874,
     "l1_esc": 10,
@@ -321,7 +321,7 @@
     "l3_votos": 2953
    },
    "2023": {
-    "part": 65.61489967678966,
+    "part": 66.2455777587516,
     "n_esc": 25,
     "l1_pct": 40.92957954629424,
     "l1_esc": 11,

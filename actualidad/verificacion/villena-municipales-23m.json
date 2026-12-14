@@ -203,23 +203,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/villena-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 66,7 % del censo, 6,3 puntos",
-      "cifra": "66,7",
+      "texto": "desde 1979. En 2023 votó el 66,9 % del censo, 6,1 puntos",
+      "cifra": "66,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villena-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 66,7 % del censo, 6,3 puntos menos que en",
-      "cifra": "6,3",
+      "texto": "votó el 66,9 % del censo, 6,1 puntos menos que en",
+      "cifra": "6,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villena-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 57,9 % del censo; en el de",
-      "cifra": "57,9",
+      "texto": "las municipales de 2023 el 58,1 % del censo; en el de",
+      "cifra": "58,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villena-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 67,2 %. Son datos de barrios,",
-      "cifra": "67,2",
+      "texto": "censo; en el de más renta, el 67,6 %. Son datos de barrios,",
+      "cifra": "67,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villena-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

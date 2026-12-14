@@ -22,6 +22,8 @@
    "Orain, Agirre no se presentará a la reelección (13-4-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 75513,
   "pob22": 76365,
@@ -29,8 +31,8 @@
   "crec96": -8.1305659642805,
   "crec22": -852,
   "puesto": 108,
-  "m23_part": 62.13335077335601,
-  "m23_censo": 61162,
+  "m23_part": 62.36583844815702,
+  "m23_censo": 60934,
   "m23_votantes": 38002,
   "m23_esc": 25,
   "m23_may": 13,
@@ -131,13 +133,13 @@
   "gen_n_psoe": 0,
   "gen_n": 17,
   "gen_cuenta": {
-   "PP": 2,
-   "PNV": 15
+   "PNV": 15,
+   "PP": 2
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 11.647669201284593,
-  "dif_part_23_26": 21.071221490678944,
+  "dif_part_23": 11.415181526483579,
+  "dif_part_23_26": 20.83873381587793,
   "secciones": 66,
   "secciones_mapa": 66,
   "sec_sin_m23": 0,
@@ -159,16 +161,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 56.95517774343122,
-  "part_q5": 65.05741346073255,
+  "part_q1": 57.142857142857146,
+  "part_q5": 65.39725334906058,
   "renta_q1_max": 27152.0,
   "renta_q5_min": 48905.0,
   "renta_min": 20829.0,
   "renta_max": 63712.0,
   "renta_min_sec": "Sección 03-019",
   "renta_max_sec": "Sección 02-010",
-  "part_sec_min": 48.47094801223242,
-  "part_sec_max": 69.86899563318778,
+  "part_sec_min": 48.99536321483771,
+  "part_sec_max": 70.07299270072993,
   "part_sec_min_nom": "Sección 03-019",
   "part_sec_max_nom": "Sección 03-025",
   "ciudad_renta_uc": 38533.449734957685,
@@ -248,7 +250,7 @@
     "l3_votos": 3939
    },
    "1999": {
-    "part": 67.75335827849698,
+    "part": 67.91400816232684,
     "n_esc": 25,
     "l1_pct": 37.0450726394827,
     "l1_esc": 11,
@@ -261,7 +263,7 @@
     "l3_votos": 6161
    },
    "2003": {
-    "part": 73.66879620989161,
+    "part": 73.95972960897076,
     "n_esc": 25,
     "l1_pct": 42.034830809961115,
     "l1_esc": 11,
@@ -274,7 +276,7 @@
     "l3_votos": 6355
    },
    "2007": {
-    "part": 62.38788739898766,
+    "part": 62.668926452879,
     "n_esc": 25,
     "l1_pct": 35.098754885972404,
     "l1_esc": 10,
@@ -287,7 +289,7 @@
     "l3_votos": 6113
    },
    "2011": {
-    "part": 67.37658958194575,
+    "part": 67.73856982683444,
     "n_esc": 25,
     "l1_pct": 32.92014856081708,
     "l1_esc": 10,
@@ -300,7 +302,7 @@
     "l3_votos": 7048
    },
    "2015": {
-    "part": 63.1434744488978,
+    "part": 63.468408214651035,
     "n_esc": 25,
     "l1_pct": 34.09233078944076,
     "l1_esc": 9,
@@ -313,7 +315,7 @@
     "l3_votos": 5809
    },
    "2019": {
-    "part": 67.22985933503837,
+    "part": 67.5277759938347,
     "n_esc": 25,
     "l1_pct": 39.06216390621639,
     "l1_esc": 11,
@@ -326,7 +328,7 @@
     "l3_votos": 6311
    },
    "2023": {
-    "part": 62.13335077335601,
+    "part": 62.36583844815702,
     "n_esc": 25,
     "l1_pct": 31.71483212919677,
     "l1_esc": 9,

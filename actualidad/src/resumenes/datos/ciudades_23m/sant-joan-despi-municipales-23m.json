@@ -14,6 +14,8 @@
    "Wikipedia, San Juan Despí (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 36334,
   "pob22": 34039,
@@ -21,8 +23,8 @@
   "crec96": 35.549337810110046,
   "crec22": 2295,
   "puesto": 220,
-  "m23_part": 57.57921564152307,
-  "m23_censo": 26289,
+  "m23_part": 58.181189222431485,
+  "m23_censo": 26017,
   "m23_votantes": 15137,
   "m23_esc": 21,
   "m23_may": 11,
@@ -82,8 +84,8 @@
    "2023": "PSOE"
   },
   "mun_cuenta": {
-   "PSOE": 11,
-   "PSUC": 1
+   "PSUC": 1,
+   "PSOE": 11
   },
   "g26_part": 83.04402890560978,
   "g26_g1": "PSOE",
@@ -129,13 +131,13 @@
   "gen_n_psoe": 13,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 13,
-   "SUMAR": 4
+   "SUMAR": 4,
+   "PSOE": 13
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 14.804910850493677,
-  "dif_part_23_26": 25.464813264086708,
+  "dif_part_23": 14.202937269585263,
+  "dif_part_23_26": 24.862839683178294,
   "secciones": 23,
   "secciones_mapa": 23,
   "sec_sin_m23": 0,
@@ -152,16 +154,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 53.50076103500761,
-  "part_q5": 57.734855136084285,
+  "part_q1": 53.95241749808135,
+  "part_q5": 58.3185526782547,
   "renta_q1_max": 20859.0,
   "renta_q5_min": 35559.0,
   "renta_min": 19989.0,
   "renta_max": 39003.0,
   "renta_min_sec": "Sección 02-004",
   "renta_max_sec": "Sección 05-002",
-  "part_sec_min": 47.979274611398964,
-  "part_sec_max": 65.28704939919893,
+  "part_sec_min": 48.634453781512605,
+  "part_sec_max": 65.9919028340081,
   "part_sec_min_nom": "Sección 02-004",
   "part_sec_max_nom": "Sección 01-001",
   "ciudad_renta_uc": 28923.04952413038,
@@ -241,7 +243,7 @@
     "l3_votos": 1420
    },
    "1999": {
-    "part": 56.26005653402914,
+    "part": 56.291880602210426,
     "n_esc": 21,
     "l1_pct": 60.364623739332814,
     "l1_esc": 15,
@@ -254,7 +256,7 @@
     "l3_votos": 1088
    },
    "2003": {
-    "part": 59.19986705994766,
+    "part": 59.34285595302544,
     "n_esc": 21,
     "l1_pct": 55.49063775869351,
     "l1_esc": 13,
@@ -267,7 +269,7 @@
     "l3_votos": 1490
    },
    "2007": {
-    "part": 53.495854473456255,
+    "part": 53.750828912466844,
     "n_esc": 21,
     "l1_pct": 53.83008356545961,
     "l1_esc": 13,
@@ -280,7 +282,7 @@
     "l3_votos": 1366
    },
    "2011": {
-    "part": 54.95692320375943,
+    "part": 55.28738492162229,
     "n_esc": 21,
     "l1_pct": 48.15575328922351,
     "l1_esc": 13,
@@ -293,7 +295,7 @@
     "l3_votos": 1611
    },
    "2015": {
-    "part": 60.11150935882119,
+    "part": 60.417083616859465,
     "n_esc": 21,
     "l1_pct": 42.62797044531718,
     "l1_esc": 11,
@@ -306,7 +308,7 @@
     "l3_votos": 1465
    },
    "2019": {
-    "part": 67.13284004183939,
+    "part": 67.68611827201,
     "n_esc": 21,
     "l1_pct": 45.8933842681021,
     "l1_esc": 11,
@@ -319,7 +321,7 @@
     "l3_votos": 1656
    },
    "2023": {
-    "part": 57.57921564152307,
+    "part": 58.181189222431485,
     "n_esc": 21,
     "l1_pct": 49.29643214404802,
     "l1_esc": 13,

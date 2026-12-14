@@ -14,6 +14,8 @@
    "Wikipedia, La Rinconada (municipales de 2007 a 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 41103,
   "pob22": 39509,
@@ -21,8 +23,8 @@
   "crec96": 57.73053455619939,
   "crec22": 1594,
   "puesto": 182,
-  "m23_part": 55.83503575076609,
-  "m23_censo": 31328,
+  "m23_part": 55.897485060556676,
+  "m23_censo": 31293,
   "m23_votantes": 17492,
   "m23_esc": 21,
   "m23_may": 11,
@@ -115,8 +117,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 13.585420975390115,
-  "dif_part_23_26": 25.236338469291745,
+  "dif_part_23": 13.522971665599528,
+  "dif_part_23_26": 25.173889159501158,
   "secciones": 25,
   "secciones_mapa": 25,
   "sec_sin_m23": 0,
@@ -134,16 +136,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 56.600277906438166,
-  "part_q5": 53.029875986471254,
+  "part_q1": 56.6396292004635,
+  "part_q5": 53.12720598616406,
   "renta_q1_max": 15836.0,
   "renta_q5_min": 20705.0,
   "renta_min": 15081.0,
   "renta_max": 22777.0,
   "renta_min_sec": "Sección 02-007",
   "renta_max_sec": "Sección 01-007",
-  "part_sec_min": 38.90122086570477,
-  "part_sec_max": 62.73917421953676,
+  "part_sec_min": 39.11830357142857,
+  "part_sec_max": 62.80241935483871,
   "part_sec_min_nom": "Sección 02-012",
   "part_sec_max_nom": "Sección 01-001",
   "ciudad_renta_uc": 19083.855448997383,
@@ -223,7 +225,7 @@
     "l3_votos": 2565
    },
    "1999": {
-    "part": 58.442759385981134,
+    "part": 58.464384828862165,
     "n_esc": 21,
     "l1_pct": 66.99260672549487,
     "l1_esc": 16,
@@ -236,7 +238,7 @@
     "l3_votos": 1447
    },
    "2003": {
-    "part": 60.05494505494506,
+    "part": 60.09812629530939,
     "n_esc": 21,
     "l1_pct": 66.96807007629273,
     "l1_esc": 16,
@@ -249,7 +251,7 @@
     "l3_votos": 1640
    },
    "2007": {
-    "part": 54.13191811978772,
+    "part": 54.1812111094248,
     "n_esc": 21,
     "l1_pct": 65.19476866826044,
     "l1_esc": 15,
@@ -262,7 +264,7 @@
     "l3_votos": 1952
    },
    "2011": {
-    "part": 58.818490094592185,
+    "part": 58.900486130969405,
     "n_esc": 21,
     "l1_pct": 59.658182712406244,
     "l1_esc": 14,
@@ -275,7 +277,7 @@
     "l3_votos": 2428
    },
    "2015": {
-    "part": 56.25493088189895,
+    "part": 56.326418464074735,
     "n_esc": 21,
     "l1_pct": 66.07978330460477,
     "l1_esc": 15,
@@ -288,7 +290,7 @@
     "l3_votos": 1610
    },
    "2019": {
-    "part": 58.43244687959375,
+    "part": 58.51063829787234,
     "n_esc": 21,
     "l1_pct": 70.28413347933837,
     "l1_esc": 16,
@@ -301,7 +303,7 @@
     "l3_votos": 1027
    },
    "2023": {
-    "part": 55.83503575076609,
+    "part": 55.897485060556676,
     "n_esc": 21,
     "l1_pct": 70.79558652729385,
     "l1_esc": 16,

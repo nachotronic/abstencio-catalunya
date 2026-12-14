@@ -17,6 +17,8 @@
    "El Debate, Sanmartín, alcaldesa (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 101694,
   "pob22": 98179,
@@ -24,8 +26,8 @@
   "crec96": 8.56392518575455,
   "crec22": 3515,
   "puesto": 67,
-  "m23_part": 61.68016296147269,
-  "m23_censo": 79528,
+  "m23_part": 61.862183771786015,
+  "m23_censo": 79294,
   "m23_votantes": 49053,
   "m23_esc": 25,
   "m23_may": 13,
@@ -135,8 +137,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 14.363057056219716,
-  "dif_part_23_26": 20.36648412245691,
+  "dif_part_23": 14.181036245906391,
+  "dif_part_23_26": 20.184463312143585,
   "secciones": 76,
   "secciones_mapa": 75,
   "sec_sin_m23": 0,
@@ -156,16 +158,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 60.55172413793103,
-  "part_q5": 62.86615319303778,
+  "part_q1": 60.70243362831859,
+  "part_q5": 63.05352798053528,
   "renta_q1_max": 22845.0,
   "renta_q5_min": 29976.0,
   "renta_min": 19006.0,
   "renta_max": 39759.0,
   "renta_min_sec": "Sección 02-009",
   "renta_max_sec": "Sección 05-003",
-  "part_sec_min": 53.752039151712886,
-  "part_sec_max": 71.69082125603865,
+  "part_sec_min": 54.14954806902219,
+  "part_sec_max": 71.76015473887814,
   "part_sec_min_nom": "Sección 04-005",
   "part_sec_max_nom": "Sección 04-016",
   "ciudad_renta_uc": 26887.906432215743,
@@ -245,7 +247,7 @@
     "l3_votos": 4566
    },
    "1999": {
-    "part": 59.05546973061698,
+    "part": 59.09041506152862,
     "n_esc": 25,
     "l1_pct": 42.75886218047746,
     "l1_esc": 11,
@@ -258,7 +260,7 @@
     "l3_votos": 8811
    },
    "2003": {
-    "part": 61.73117981255202,
+    "part": 61.80573167638854,
     "n_esc": 25,
     "l1_pct": 40.28262971954132,
     "l1_esc": 11,
@@ -271,7 +273,7 @@
     "l3_votos": 8497
    },
    "2007": {
-    "part": 56.83526999316473,
+    "part": 56.94801974352313,
     "n_esc": 25,
     "l1_pct": 39.01419344049834,
     "l1_esc": 11,
@@ -284,7 +286,7 @@
     "l3_votos": 7871
    },
    "2011": {
-    "part": 62.303844832194265,
+    "part": 62.48276918364221,
     "n_esc": 25,
     "l1_pct": 43.283426474268076,
     "l1_esc": 13,
@@ -297,7 +299,7 @@
     "l3_votos": 6370
    },
    "2015": {
-    "part": 62.11722533653663,
+    "part": 62.292219049561496,
     "n_esc": 25,
     "l1_pct": 34.72225108584966,
     "l1_esc": 10,
@@ -310,7 +312,7 @@
     "l3_votos": 7031
    },
    "2019": {
-    "part": 66.46786034698442,
+    "part": 66.66582175808577,
     "n_esc": 25,
     "l1_pct": 34.699652047566246,
     "l1_esc": 10,
@@ -323,7 +325,7 @@
     "l3_votos": 10651
    },
    "2023": {
-    "part": 61.68016296147269,
+    "part": 61.862183771786015,
     "n_esc": 25,
     "l1_pct": 37.69988460270359,
     "l1_esc": 11,

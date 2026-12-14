@@ -163,28 +163,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 68,1 % del censo, 5,1 puntos",
-      "cifra": "68,1",
+      "texto": "desde 1979. En 2023 votó el 68,4 % del censo, 4,9 puntos",
+      "cifra": "68,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 68,1 % del censo, 5,1 puntos menos que en",
-      "cifra": "5,1",
+      "texto": "votó el 68,4 % del censo, 4,9 puntos menos que en",
+      "cifra": "4,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 62,9 % del censo; en el de",
-      "cifra": "62,9",
+      "texto": "las municipales de 2023 el 63,3 % del censo; en el de",
+      "cifra": "63,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 73,2 %. La sección que menos",
-      "cifra": "73,2",
+      "texto": "censo; en el de más renta, el 73,3 %. La sección que menos",
+      "cifra": "73,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "La Fuente, se quedó en el 51,3 %. Son datos de barrios,",
-      "cifra": "51,3",
+      "texto": "La Fuente, se quedó en el 51,4 %. Son datos de barrios,",
+      "cifra": "51,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/fuenlabrada-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

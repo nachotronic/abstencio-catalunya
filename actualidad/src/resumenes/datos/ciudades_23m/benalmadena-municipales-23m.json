@@ -14,6 +14,8 @@
    "Wikipedia, Benalmádena (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 78590,
   "pob22": 73160,
@@ -21,8 +23,8 @@
   "crec96": 189.49791873871882,
   "crec22": 5430,
   "puesto": 102,
-  "m23_part": 50.61500487440625,
-  "m23_censo": 48211,
+  "m23_part": 52.57691976213049,
+  "m23_censo": 46412,
   "m23_votantes": 24402,
   "m23_esc": 25,
   "m23_may": 13,
@@ -131,8 +133,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 14.970093182348151,
-  "dif_part_23_26": 25.594491675992103,
+  "dif_part_23": 13.008178294623917,
+  "dif_part_23_26": 23.63257678826787,
   "secciones": 37,
   "secciones_mapa": 37,
   "sec_sin_m23": 0,
@@ -151,16 +153,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 47.4872136980209,
-  "part_q5": 51.04856512141281,
+  "part_q1": 49.26750490252624,
+  "part_q5": 53.9568345323741,
   "renta_q1_max": 17440.0,
   "renta_q5_min": 22699.0,
   "renta_min": 15404.0,
   "renta_max": 29016.0,
   "renta_min_sec": "Sección 02-005",
   "renta_max_sec": "Sección 01-005",
-  "part_sec_min": 38.54084060269627,
-  "part_sec_max": 64.9789029535865,
+  "part_sec_min": 39.036144578313255,
+  "part_sec_max": 67.46987951807229,
   "part_sec_min_nom": "Sección 02-018",
   "part_sec_max_nom": "Sección 01-001",
   "ciudad_renta_uc": 20884.5682794599,
@@ -240,7 +242,7 @@
     "l3_votos": 2018
    },
    "1999": {
-    "part": 56.825797467252706,
+    "part": 58.85958981293667,
     "n_esc": 21,
     "l1_pct": 40.451429011632385,
     "l1_esc": 11,
@@ -253,7 +255,7 @@
     "l3_votos": 2168
    },
    "2003": {
-    "part": 53.24976104698184,
+    "part": 56.08688918144505,
     "n_esc": 21,
     "l1_pct": 41.62327292925085,
     "l1_esc": 10,
@@ -266,7 +268,7 @@
     "l3_votos": 2809
    },
    "2007": {
-    "part": 50.24569671542286,
+    "part": 54.10130263931433,
     "n_esc": 25,
     "l1_pct": 25.797933409873707,
     "l1_esc": 7,
@@ -279,7 +281,7 @@
     "l3_votos": 2925
    },
    "2011": {
-    "part": 52.162906708361255,
+    "part": 56.47115720465354,
     "n_esc": 25,
     "l1_pct": 35.58025404157044,
     "l1_esc": 11,
@@ -292,7 +294,7 @@
     "l3_votos": 3174
    },
    "2015": {
-    "part": 46.344159720533284,
+    "part": 49.79924449407237,
     "n_esc": 25,
     "l1_pct": 29.650659224328745,
     "l1_esc": 9,
@@ -305,7 +307,7 @@
     "l3_votos": 2161
    },
    "2019": {
-    "part": 49.26260132404029,
+    "part": 51.69196203402265,
     "n_esc": 25,
     "l1_pct": 37.45256484664494,
     "l1_esc": 11,
@@ -318,7 +320,7 @@
     "l3_votos": 2457
    },
    "2023": {
-    "part": 50.61500487440625,
+    "part": 52.57691976213049,
     "n_esc": 25,
     "l1_pct": 43.67368900293862,
     "l1_esc": 13,

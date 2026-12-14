@@ -218,23 +218,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 61,1 % del censo, 11,6 puntos",
-      "cifra": "61,1",
+      "texto": "desde 1979. En 2023 votó el 65,3 % del censo, 7,4 puntos",
+      "cifra": "65,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 61,1 % del censo, 11,6 puntos menos que en",
-      "cifra": "11,6",
+      "texto": "votó el 65,3 % del censo, 7,4 puntos menos que en",
+      "cifra": "7,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 46,4 % del censo; en el de",
-      "cifra": "46,4",
+      "texto": "las municipales de 2023 el 56,1 % del censo; en el de",
+      "cifra": "56,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 70,6 %. Son datos de barrios,",
-      "cifra": "70,6",
+      "texto": "censo; en el de más renta, el 71,0 %. Son datos de barrios,",
+      "cifra": "71,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/orihuela-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

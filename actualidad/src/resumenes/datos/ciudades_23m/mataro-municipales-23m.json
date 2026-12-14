@@ -13,6 +13,8 @@
    "Viquipèdia, llista d'alcaldes de Mataró"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 132768,
   "pob22": 128956,
@@ -20,8 +22,8 @@
   "crec96": 30.141739692995362,
   "crec22": 3812,
   "puesto": 52,
-  "m23_part": 51.36981698438655,
-  "m23_censo": 89282,
+  "m23_part": 51.608547412483546,
+  "m23_censo": 88869,
   "m23_votantes": 45864,
   "m23_esc": 27,
   "m23_may": 14,
@@ -138,8 +140,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 14.613812707964563,
-  "dif_part_23_26": 27.3428033906768,
+  "dif_part_23": 14.37508227986757,
+  "dif_part_23_26": 27.104072962579806,
   "secciones": 75,
   "secciones_mapa": 75,
   "sec_sin_m23": 0,
@@ -160,8 +162,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 45.500617243843806,
-  "part_q5": 55.55372445616348,
+  "part_q1": 45.63106796116505,
+  "part_q5": 55.95330308730774,
   "renta_q1_max": 17520.0,
   "renta_q5_min": 28605.0,
   "renta_min": 13778.0,
@@ -169,7 +171,7 @@
   "renta_min_sec": "Sección 03-002",
   "renta_max_sec": "Sección 03-012",
   "part_sec_min": 40.524781341107875,
-  "part_sec_max": 59.82222222222222,
+  "part_sec_max": 60.196779964221825,
   "part_sec_min_nom": "Sección 05-006",
   "part_sec_max_nom": "Sección 01-004",
   "ciudad_renta_uc": 22852.575706704214,
@@ -249,7 +251,7 @@
     "l3_votos": 7618
    },
    "1999": {
-    "part": 56.474352918949556,
+    "part": 56.51506020537181,
     "n_esc": 27,
     "l1_pct": 45.14259313704901,
     "l1_esc": 14,
@@ -262,7 +264,7 @@
     "l3_votos": 6711
    },
    "2003": {
-    "part": 59.39391818595374,
+    "part": 59.51053609620981,
     "n_esc": 27,
     "l1_pct": 33.5540186400268,
     "l1_esc": 11,
@@ -275,7 +277,7 @@
     "l3_votos": 8681
    },
    "2007": {
-    "part": 46.03848199625356,
+    "part": 46.21965801051739,
     "n_esc": 27,
     "l1_pct": 34.494922770680574,
     "l1_esc": 11,
@@ -288,7 +290,7 @@
     "l3_votos": 5632
    },
    "2011": {
-    "part": 52.916676388921296,
+    "part": 53.21405525898985,
     "n_esc": 27,
     "l1_pct": 24.76343152316701,
     "l1_esc": 8,
@@ -301,7 +303,7 @@
     "l3_votos": 6886
    },
    "2015": {
-    "part": 53.55838368059544,
+    "part": 53.82049447124818,
     "n_esc": 27,
     "l1_pct": 18.463292693623366,
     "l1_esc": 6,
@@ -314,7 +316,7 @@
     "l3_votos": 6648
    },
    "2019": {
-    "part": 63.23677910525659,
+    "part": 63.555504874850335,
     "n_esc": 27,
     "l1_pct": 38.73903035534455,
     "l1_esc": 13,
@@ -327,7 +329,7 @@
     "l3_votos": 3746
    },
    "2023": {
-    "part": 51.36981698438655,
+    "part": 51.608547412483546,
     "n_esc": 27,
     "l1_pct": 33.247804640668896,
     "l1_esc": 11,
@@ -350,7 +352,5 @@
   "espana_mayores65_pct": 20.707317152551976,
   "edad_dif": -1.2199083738611307,
   "crec96_abs": 30750
- },
- "actualizado": "2026-12-12 12:45",
- "correcciones": "12-12-2026: el gráfico y la tabla de las municipales anteriores a 2019 rotulaban como «Junts» los resultados de CiU. Ahora dicen CiU. Las cifras no cambian."
+ }
 }

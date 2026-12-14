@@ -208,23 +208,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/tortosa-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 56,6 % del censo, 5,6 puntos",
-      "cifra": "56,6",
+      "texto": "desde 1979. En 2023 votó el 57,0 % del censo, 5,2 puntos",
+      "cifra": "57,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tortosa-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 56,6 % del censo, 5,6 puntos menos que en",
-      "cifra": "5,6",
+      "texto": "votó el 57,0 % del censo, 5,2 puntos menos que en",
+      "cifra": "5,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tortosa-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 47,9 % del censo; en el de",
-      "cifra": "47,9",
+      "texto": "las municipales de 2023 el 48,3 % del censo; en el de",
+      "cifra": "48,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tortosa-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 57,9 %. Son datos de barrios,",
-      "cifra": "57,9",
+      "texto": "censo; en el de más renta, el 58,3 %. Son datos de barrios,",
+      "cifra": "58,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tortosa-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

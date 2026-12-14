@@ -193,23 +193,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 51,4 % del censo, 16,2 puntos",
-      "cifra": "51,4",
+      "texto": "desde 1979. En 2023 votó el 51,6 % del censo, 16,0 puntos",
+      "cifra": "51,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 51,4 % del censo, 16,2 puntos menos que en",
-      "cifra": "16,2",
+      "texto": "votó el 51,6 % del censo, 16,0 puntos menos que en",
+      "cifra": "16,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 46,3 % del censo; en el de",
-      "cifra": "46,3",
+      "texto": "las municipales de 2023 el 46,5 % del censo; en el de",
+      "cifra": "46,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 54,5 %. Son datos de barrios,",
-      "cifra": "54,5",
+      "texto": "censo; en el de más renta, el 54,7 %. Son datos de barrios,",
+      "cifra": "54,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viladecans-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

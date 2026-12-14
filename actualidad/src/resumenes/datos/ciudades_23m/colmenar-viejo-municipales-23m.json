@@ -14,6 +14,8 @@
    "Wikipedia, Colmenar Viejo (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 60744,
   "pob22": 53389,
@@ -21,8 +23,8 @@
   "crec96": 114.43095170855688,
   "crec22": 7355,
   "puesto": 129,
-  "m23_part": 68.69587628865979,
-  "m23_censo": 38800,
+  "m23_part": 69.28875948840594,
+  "m23_censo": 38468,
   "m23_votantes": 26654,
   "m23_esc": 25,
   "m23_may": 13,
@@ -127,8 +129,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 5.959020638809633,
-  "dif_part_23_26": 14.66542852164632,
+  "dif_part_23": 5.366137439063479,
+  "dif_part_23_26": 14.072545321900165,
   "secciones": 26,
   "secciones_mapa": 26,
   "sec_sin_m23": 0,
@@ -145,16 +147,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 59.90733169801036,
-  "part_q5": 72.32142857142857,
+  "part_q1": 60.434423975804236,
+  "part_q5": 73.06347953546059,
   "renta_q1_max": 21902.0,
   "renta_q5_min": 35609.0,
   "renta_min": 18782.0,
   "renta_max": 42641.0,
   "renta_min_sec": "Sección 01-007",
   "renta_max_sec": "Sección 01-016",
-  "part_sec_min": 57.804232804232804,
-  "part_sec_max": 77.91275538376587,
+  "part_sec_min": 58.22784810126582,
+  "part_sec_max": 78.73883928571429,
   "part_sec_min_nom": "Sección 01-004",
   "part_sec_max_nom": "Sección 01-026",
   "ciudad_renta_uc": 29390.590334442306,
@@ -234,7 +236,7 @@
     "l3_votos": 2635
    },
    "1999": {
-    "part": 64.93182010671636,
+    "part": 65.05855397148676,
     "n_esc": 21,
     "l1_pct": 47.724713519242236,
     "l1_esc": 11,
@@ -247,7 +249,7 @@
     "l3_votos": 2879
    },
    "2003": {
-    "part": 69.35453764885952,
+    "part": 69.64312490628281,
     "n_esc": 21,
     "l1_pct": 44.08285636413191,
     "l1_esc": 11,
@@ -260,7 +262,7 @@
     "l3_votos": 2483
    },
    "2007": {
-    "part": 68.00453836335272,
+    "part": 68.57347157668931,
     "n_esc": 21,
     "l1_pct": 48.74533115892472,
     "l1_esc": 11,
@@ -273,7 +275,7 @@
     "l3_votos": 2534
    },
    "2011": {
-    "part": 67.53179340773423,
+    "part": 68.53004115226338,
     "n_esc": 21,
     "l1_pct": 49.84849965790245,
     "l1_esc": 12,
@@ -286,7 +288,7 @@
     "l3_votos": 2951
    },
    "2015": {
-    "part": 65.98809523809524,
+    "part": 66.76302318578742,
     "n_esc": 21,
     "l1_pct": 38.48094298949686,
     "l1_esc": 9,
@@ -299,7 +301,7 @@
     "l3_votos": 3484
    },
    "2019": {
-    "part": 65.13318534961154,
+    "part": 65.77376782762195,
     "n_esc": 21,
     "l1_pct": 37.501609234862464,
     "l1_esc": 9,
@@ -312,7 +314,7 @@
     "l3_votos": 3911
    },
    "2023": {
-    "part": 68.69587628865979,
+    "part": 69.28875948840594,
     "n_esc": 25,
     "l1_pct": 39.331355545413054,
     "l1_esc": 12,

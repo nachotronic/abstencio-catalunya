@@ -14,6 +14,8 @@
    "Wikipedia, Andújar (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 35551,
   "pob22": 36030,
@@ -21,8 +23,8 @@
   "crec96": -5.712770189630023,
   "crec22": -479,
   "puesto": 223,
-  "m23_part": 60.41476059774322,
-  "m23_censo": 29511,
+  "m23_part": 60.47213648543228,
+  "m23_censo": 29483,
   "m23_votantes": 17829,
   "m23_esc": 21,
   "m23_may": 11,
@@ -125,8 +127,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 8.917078880765636,
-  "dif_part_23_26": 18.29329195143655,
+  "dif_part_23": 8.859702993076574,
+  "dif_part_23_26": 18.23591606374749,
   "secciones": 26,
   "secciones_mapa": 26,
   "sec_sin_m23": 0,
@@ -143,8 +145,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 52.6465661641541,
-  "part_q5": 65.64056939501779,
+  "part_q1": 52.71720899027172,
+  "part_q5": 65.71072319201996,
   "renta_q1_max": 15711.0,
   "renta_q5_min": 19746.0,
   "renta_min": 14218.0,
@@ -232,7 +234,7 @@
     "l3_votos": 2658
    },
    "1999": {
-    "part": 64.53650992135312,
+    "part": 64.56412957598104,
     "n_esc": 21,
     "l1_pct": 37.7840616966581,
     "l1_esc": 8,
@@ -245,7 +247,7 @@
     "l3_votos": 2568
    },
    "2003": {
-    "part": 65.09340550531388,
+    "part": 65.12349755646547,
     "n_esc": 21,
     "l1_pct": 40.17629674921023,
     "l1_esc": 9,
@@ -258,7 +260,7 @@
     "l3_votos": 2855
    },
    "2007": {
-    "part": 64.0605706115552,
+    "part": 64.11265407005106,
     "n_esc": 21,
     "l1_pct": 44.96412031146623,
     "l1_esc": 10,
@@ -271,7 +273,7 @@
     "l3_votos": 1575
    },
    "2011": {
-    "part": 68.2880709418707,
+    "part": 68.37277623633099,
     "n_esc": 21,
     "l1_pct": 48.51145958986731,
     "l1_esc": 11,
@@ -284,7 +286,7 @@
     "l3_votos": 1647
    },
    "2015": {
-    "part": 62.894454033282315,
+    "part": 62.976489385984934,
     "n_esc": 21,
     "l1_pct": 43.69936758480113,
     "l1_esc": 10,
@@ -297,7 +299,7 @@
     "l3_votos": 1282
    },
    "2019": {
-    "part": 61.07702567522507,
+    "part": 61.14226583884104,
     "n_esc": 21,
     "l1_pct": 41.6514875531269,
     "l1_esc": 10,
@@ -310,7 +312,7 @@
     "l3_votos": 1023
    },
    "2023": {
-    "part": 60.41476059774322,
+    "part": 60.47213648543228,
     "n_esc": 21,
     "l1_pct": 50.93489909930452,
     "l1_esc": 12,

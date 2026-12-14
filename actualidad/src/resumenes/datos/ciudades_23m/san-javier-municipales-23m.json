@@ -14,6 +14,8 @@
    "Wikipedia, San Javier (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 37460,
   "pob22": 34468,
@@ -21,8 +23,8 @@
   "crec96": 123.33512192213676,
   "crec22": 2992,
   "puesto": 209,
-  "m23_part": 56.77678295770299,
-  "m23_censo": 22673,
+  "m23_part": 58.7432691430136,
+  "m23_censo": 21914,
   "m23_votantes": 12873,
   "m23_esc": 21,
   "m23_may": 11,
@@ -124,8 +126,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 12.956168654443246,
-  "dif_part_23_26": 21.5552961888598,
+  "dif_part_23": 10.989682469132639,
+  "dif_part_23_26": 19.58881000354919,
   "secciones": 23,
   "secciones_mapa": 23,
   "sec_sin_m23": 0,
@@ -142,16 +144,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 55.47846889952153,
-  "part_q5": 62.02876984126984,
+  "part_q1": 56.5609756097561,
+  "part_q5": 63.10875599293465,
   "renta_q1_max": 17417.0,
   "renta_q5_min": 24379.0,
   "renta_min": 14640.0,
   "renta_max": 29397.0,
   "renta_min_sec": "Sección 01-001",
   "renta_max_sec": "Sección 01-006",
-  "part_sec_min": 39.038686987104334,
-  "part_sec_max": 69.13183279742765,
+  "part_sec_min": 39.642857142857146,
+  "part_sec_max": 70.95709570957095,
   "part_sec_min_nom": "Sección 01-013",
   "part_sec_max_nom": "Sección 01-018",
   "ciudad_renta_uc": 19902.80619940113,
@@ -231,7 +233,7 @@
     "l3_votos": 632
    },
    "1999": {
-    "part": 63.74410867757139,
+    "part": 63.85475248212178,
     "n_esc": 17,
     "l1_pct": 56.58906093349671,
     "l1_esc": 10,
@@ -244,7 +246,7 @@
     "l3_votos": 475
    },
    "2003": {
-    "part": 65.31851660421243,
+    "part": 65.7560975609756,
     "n_esc": 21,
     "l1_pct": 53.34730120722339,
     "l1_esc": 12,
@@ -257,7 +259,7 @@
     "l3_votos": 1595
    },
    "2007": {
-    "part": 61.675926456268975,
+    "part": 63.02235748566078,
     "n_esc": 21,
     "l1_pct": 40.84731464992033,
     "l1_esc": 9,
@@ -270,7 +272,7 @@
     "l3_votos": 1940
    },
    "2011": {
-    "part": 62.04997662216219,
+    "part": 64.53774247581995,
     "n_esc": 21,
     "l1_pct": 53.810859036451696,
     "l1_esc": 14,
@@ -283,7 +285,7 @@
     "l3_votos": 770
    },
    "2015": {
-    "part": 56.34176282838203,
+    "part": 59.007456929802004,
     "n_esc": 21,
     "l1_pct": 42.46173015307939,
     "l1_esc": 10,
@@ -296,7 +298,7 @@
     "l3_votos": 1778
    },
    "2019": {
-    "part": 57.709106279058844,
+    "part": 60.57379473528542,
     "n_esc": 21,
     "l1_pct": 45.4031465093412,
     "l1_esc": 11,
@@ -309,7 +311,7 @@
     "l3_votos": 1155
    },
    "2023": {
-    "part": 56.77678295770299,
+    "part": 58.7432691430136,
     "n_esc": 21,
     "l1_pct": 49.54692301631077,
     "l1_esc": 11,

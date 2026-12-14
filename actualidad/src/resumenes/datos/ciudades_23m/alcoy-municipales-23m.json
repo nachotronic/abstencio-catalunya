@@ -14,6 +14,8 @@
    "Wikipedia, Alcoy (alcaldes desde 1979 y gobierno de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 62322,
   "pob22": 58960,
@@ -21,8 +23,8 @@
   "crec96": 2.299699610971584,
   "crec22": 3362,
   "puesto": 126,
-  "m23_part": 66.18303088050587,
-  "m23_censo": 46178,
+  "m23_part": 66.44346370415462,
+  "m23_censo": 45997,
   "m23_votantes": 30562,
   "m23_esc": 25,
   "m23_may": 13,
@@ -131,8 +133,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 8.08629384467298,
-  "dif_part_23_26": 14.888196169279283,
+  "dif_part_23": 7.825861021024224,
+  "dif_part_23_26": 14.627763345630527,
   "secciones": 48,
   "secciones_mapa": 48,
   "sec_sin_m23": 0,
@@ -150,16 +152,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 61.75438596491228,
-  "part_q5": 70.72776824467549,
+  "part_q1": 62.00822078684674,
+  "part_q5": 70.90669904877555,
   "renta_q1_max": 17441.0,
   "renta_q5_min": 21988.0,
   "renta_min": 14236.0,
   "renta_max": 30854.0,
   "renta_min_sec": "Sección 07-005",
   "renta_max_sec": "Sección 01-004",
-  "part_sec_min": 55.76158940397351,
-  "part_sec_max": 79.71014492753623,
+  "part_sec_min": 56.13333333333333,
+  "part_sec_max": 79.94186046511628,
   "part_sec_min_nom": "Sección 04-006",
   "part_sec_max_nom": "Sección 01-004",
   "ciudad_renta_uc": 20144.248619237263,
@@ -239,7 +241,7 @@
     "l3_votos": 6175
    },
    "1999": {
-    "part": 67.6848084596183,
+    "part": 67.71408907678695,
     "n_esc": 25,
     "l1_pct": 41.20930504412882,
     "l1_esc": 12,
@@ -252,7 +254,7 @@
     "l3_votos": 3210
    },
    "2003": {
-    "part": 69.86930200857957,
+    "part": 69.91695418438579,
     "n_esc": 25,
     "l1_pct": 46.85938718341179,
     "l1_esc": 13,
@@ -265,7 +267,7 @@
     "l3_votos": 4268
    },
    "2007": {
-    "part": 68.85613520070129,
+    "part": 68.9953834211709,
     "n_esc": 25,
     "l1_pct": 49.96726774980658,
     "l1_esc": 13,
@@ -278,7 +280,7 @@
     "l3_votos": 2420
    },
    "2011": {
-    "part": 67.30973561949207,
+    "part": 67.59278630905058,
     "n_esc": 25,
     "l1_pct": 38.4417539677561,
     "l1_esc": 11,
@@ -291,7 +293,7 @@
     "l3_votos": 6096
    },
    "2015": {
-    "part": 68.63238465767328,
+    "part": 68.88143793901068,
     "n_esc": 25,
     "l1_pct": 30.81891146225232,
     "l1_esc": 9,
@@ -304,7 +306,7 @@
     "l3_votos": 4926
    },
    "2019": {
-    "part": 63.158008005853745,
+    "part": 63.38718735150547,
     "n_esc": 25,
     "l1_pct": 43.27061731786033,
     "l1_esc": 12,
@@ -317,7 +319,7 @@
     "l3_votos": 2568
    },
    "2023": {
-    "part": 66.18303088050587,
+    "part": 66.44346370415462,
     "n_esc": 25,
     "l1_pct": 29.77455126710846,
     "l1_esc": 9,

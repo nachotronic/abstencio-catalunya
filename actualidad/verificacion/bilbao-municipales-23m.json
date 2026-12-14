@@ -248,28 +248,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 56,0 % del censo, 10,1 puntos",
-      "cifra": "56,0",
+      "texto": "desde 1979. En 2023 votó el 56,2 % del censo, 9,9 puntos",
+      "cifra": "56,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 56,0 % del censo, 10,1 puntos menos que en",
-      "cifra": "10,1",
+      "texto": "votó el 56,2 % del censo, 9,9 puntos menos que en",
+      "cifra": "9,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 46,2 % del censo; en el de",
-      "cifra": "46,2",
+      "texto": "las municipales de 2023 el 46,4 % del censo; en el de",
+      "cifra": "46,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 62,9 %. La sección que menos",
-      "cifra": "62,9",
+      "texto": "censo; en el de más renta, el 63,0 %. La sección que menos",
+      "cifra": "63,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "Otxarkoaga, se quedó en el 32,2 %. Son datos de barrios,",
-      "cifra": "32,2",
+      "texto": "Otxarkoaga, se quedó en el 32,3 %. Son datos de barrios,",
+      "cifra": "32,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bilbao-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

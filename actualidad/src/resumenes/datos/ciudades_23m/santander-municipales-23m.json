@@ -13,6 +13,8 @@
    "Wikipedia, Ayuntamiento de Santander (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 176509,
   "pob22": 171693,
@@ -20,8 +22,8 @@
   "crec96": -4.800711935710044,
   "crec22": 4816,
   "puesto": 39,
-  "m23_part": 64.75062032917823,
-  "m23_censo": 136218,
+  "m23_part": 65.03373271889402,
+  "m23_censo": 135625,
   "m23_votantes": 88202,
   "m23_esc": 27,
   "m23_may": 14,
@@ -139,8 +141,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.041359527895864,
-  "dif_part_23_26": 14.789516526093635,
+  "dif_part_23": 8.758247138180081,
+  "dif_part_23_26": 14.506404136377853,
   "secciones": 141,
   "secciones_mapa": 141,
   "sec_sin_m23": 0,
@@ -158,17 +160,17 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 58.4663443022808,
-  "part_q5": 70.68586770807909,
+  "part_q1": 58.745377934474156,
+  "part_q5": 71.01769136451217,
   "renta_q1_max": 19385.0,
   "renta_q5_min": 29351.0,
   "renta_min": 16761.0,
   "renta_max": 52142.0,
   "renta_min_sec": "Sección 08-015",
   "renta_max_sec": "Sección 04-013",
-  "part_sec_min": 52.275862068965516,
-  "part_sec_max": 75.76126674786845,
-  "part_sec_min_nom": "Sección 07-008",
+  "part_sec_min": 52.62321144674086,
+  "part_sec_max": 76.13219094247246,
+  "part_sec_min_nom": "Sección 03-007",
   "part_sec_max_nom": "Sección 04-011",
   "ciudad_renta_uc": 24976.551989325708,
   "espana_renta_uc": 23525.663528343353,
@@ -247,7 +249,7 @@
     "l3_votos": 13011
    },
    "1999": {
-    "part": 56.18761325826217,
+    "part": 56.22100533047101,
     "n_esc": 27,
     "l1_pct": 46.351623253031704,
     "l1_esc": 15,
@@ -260,7 +262,7 @@
     "l3_votos": 6817
    },
    "2003": {
-    "part": 63.54054488964809,
+    "part": 63.607863546526396,
     "n_esc": 27,
     "l1_pct": 47.67178380499289,
     "l1_esc": 15,
@@ -273,7 +275,7 @@
     "l3_votos": 12731
    },
    "2007": {
-    "part": 63.005512076342576,
+    "part": 63.256461156465626,
     "n_esc": 27,
     "l1_pct": 51.947379640062124,
     "l1_esc": 15,
@@ -286,7 +288,7 @@
     "l3_votos": 16977
    },
    "2011": {
-    "part": 66.35015581536402,
+    "part": 66.87841693252568,
     "n_esc": 27,
     "l1_pct": 56.23945316672007,
     "l1_esc": 18,
@@ -299,7 +301,7 @@
     "l3_votos": 13703
    },
    "2015": {
-    "part": 63.81483276781386,
+    "part": 64.2545433665413,
     "n_esc": 27,
     "l1_pct": 40.76554157994752,
     "l1_esc": 13,
@@ -312,7 +314,7 @@
     "l3_votos": 13616
    },
    "2019": {
-    "part": 64.32860813580852,
+    "part": 64.72335388481007,
     "n_esc": 27,
     "l1_pct": 35.349861636640874,
     "l1_esc": 11,
@@ -325,7 +327,7 @@
     "l3_votos": 16927
    },
    "2023": {
-    "part": 64.75062032917823,
+    "part": 65.03373271889402,
     "n_esc": 27,
     "l1_pct": 43.37170995993985,
     "l1_esc": 14,

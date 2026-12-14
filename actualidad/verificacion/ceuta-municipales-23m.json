@@ -203,13 +203,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 57,2 % del censo, 1,5 puntos",
+      "texto": "desde 1979. En 2023 votó el 57,2 % del censo, 1,6 puntos",
       "cifra": "57,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 57,2 % del censo, 1,5 puntos más que en las",
-      "cifra": "1,5",
+      "texto": "votó el 57,2 % del censo, 1,6 puntos más que en las",
+      "cifra": "1,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ceuta-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {

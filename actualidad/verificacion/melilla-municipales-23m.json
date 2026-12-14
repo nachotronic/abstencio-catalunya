@@ -193,13 +193,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/melilla-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 54,3 % del censo, 4,5 puntos",
-      "cifra": "54,3",
+      "texto": "desde 1979. En 2023 votó el 54,4 % del censo, 4,6 puntos",
+      "cifra": "54,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/melilla-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 54,3 % del censo, 4,5 puntos más que en las",
-      "cifra": "4,5",
+      "texto": "votó el 54,4 % del censo, 4,6 puntos más que en las",
+      "cifra": "4,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/melilla-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
@@ -208,8 +208,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/melilla-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 61,9 %. Son datos de barrios,",
-      "cifra": "61,9",
+      "texto": "censo; en el de más renta, el 62,1 %. Son datos de barrios,",
+      "cifra": "62,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/melilla-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

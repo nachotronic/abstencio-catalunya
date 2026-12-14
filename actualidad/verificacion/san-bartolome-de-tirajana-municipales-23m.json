@@ -218,23 +218,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/san-bartolome-de-tirajana-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 54,8 % del censo, 4,0 puntos",
-      "cifra": "54,8",
+      "texto": "desde 1979. En 2023 votó el 57,7 % del censo, 1,2 puntos",
+      "cifra": "57,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-bartolome-de-tirajana-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 54,8 % del censo, 4,0 puntos menos que en",
-      "cifra": "4,0",
+      "texto": "votó el 57,7 % del censo, 1,2 puntos menos que en",
+      "cifra": "1,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-bartolome-de-tirajana-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 53,1 % del censo; en el de",
-      "cifra": "53,1",
+      "texto": "las municipales de 2023 el 55,3 % del censo; en el de",
+      "cifra": "55,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-bartolome-de-tirajana-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 43,5 %. Son datos de barrios,",
-      "cifra": "43,5",
+      "texto": "censo; en el de más renta, el 48,2 %. Son datos de barrios,",
+      "cifra": "48,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-bartolome-de-tirajana-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

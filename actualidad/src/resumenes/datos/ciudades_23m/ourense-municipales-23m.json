@@ -17,6 +17,8 @@
    "EFE, Jácome, proclamado alcalde (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 106719,
   "pob22": 103756,
@@ -24,8 +26,8 @@
   "crec96": -0.31851298337380873,
   "crec22": 2963,
   "puesto": 62,
-  "m23_part": 65.5448013775904,
-  "m23_censo": 84205,
+  "m23_part": 65.79248521838642,
+  "m23_censo": 83888,
   "m23_votantes": 55192,
   "m23_esc": 27,
   "m23_may": 14,
@@ -141,8 +143,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 4.751529479340533,
-  "dif_part_23_26": 13.927405918367569,
+  "dif_part_23": 4.503845638544519,
+  "dif_part_23_26": 13.679722077571554,
   "secciones": 80,
   "secciones_mapa": 80,
   "sec_sin_m23": 0,
@@ -162,16 +164,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 62.25994822707844,
-  "part_q5": 67.97557929790482,
+  "part_q1": 62.56881844031702,
+  "part_q5": 68.14577827236054,
   "renta_q1_max": 18997.0,
   "renta_q5_min": 25644.0,
   "renta_min": 14566.0,
   "renta_max": 40401.0,
   "renta_min_sec": "Sección 05-006",
   "renta_max_sec": "Sección 01-004",
-  "part_sec_min": 45.86709886547812,
-  "part_sec_max": 75.56742323097463,
+  "part_sec_min": 46.016260162601625,
+  "part_sec_max": 75.66844919786097,
   "part_sec_min_nom": "Sección 04-011",
   "part_sec_max_nom": "Sección 04-008",
   "ciudad_renta_uc": 22810.025304439543,
@@ -251,7 +253,7 @@
     "l3_votos": 11921
    },
    "1999": {
-    "part": 63.30872967423275,
+    "part": 63.39105114583565,
     "n_esc": 27,
     "l1_pct": 47.573884626314296,
     "l1_esc": 14,
@@ -264,7 +266,7 @@
     "l3_votos": 11180
    },
    "2003": {
-    "part": 61.478763795172426,
+    "part": 61.596302428256074,
     "n_esc": 27,
     "l1_pct": 46.48400354581352,
     "l1_esc": 14,
@@ -277,7 +279,7 @@
     "l3_votos": 12187
    },
    "2007": {
-    "part": 62.01554239376714,
+    "part": 62.17805011707269,
     "n_esc": 27,
     "l1_pct": 42.248062015503876,
     "l1_esc": 13,
@@ -290,7 +292,7 @@
     "l3_votos": 12253
    },
    "2011": {
-    "part": 66.11212190129633,
+    "part": 66.385393591998,
     "n_esc": 27,
     "l1_pct": 37.84286541600127,
     "l1_esc": 11,
@@ -303,7 +305,7 @@
     "l3_votos": 6146
    },
    "2015": {
-    "part": 61.882710794829016,
+    "part": 62.11394524886362,
     "n_esc": 27,
     "l1_pct": 30.811436249626755,
     "l1_esc": 10,
@@ -316,7 +318,7 @@
     "l3_votos": 10191
    },
    "2019": {
-    "part": 64.61173817495657,
+    "part": 64.83553277221664,
     "n_esc": 27,
     "l1_pct": 26.35993762658398,
     "l1_esc": 9,
@@ -329,7 +331,7 @@
     "l3_votos": 12011
    },
    "2023": {
-    "part": 65.5448013775904,
+    "part": 65.79248521838642,
     "n_esc": 27,
     "l1_pct": 33.7215059876396,
     "l1_esc": 10,

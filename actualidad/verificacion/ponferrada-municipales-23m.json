@@ -203,23 +203,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 58,6 % del censo, 11,6 puntos",
-      "cifra": "58,6",
+      "texto": "desde 1979. En 2023 votó el 58,7 % del censo, 11,4 puntos",
+      "cifra": "58,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 58,6 % del censo, 11,6 puntos menos que en",
-      "cifra": "11,6",
+      "texto": "votó el 58,7 % del censo, 11,4 puntos menos que en",
+      "cifra": "11,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 54,0 % del censo; en el de",
-      "cifra": "54,0",
+      "texto": "las municipales de 2023 el 54,2 % del censo; en el de",
+      "cifra": "54,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 61,2 %. Son datos de barrios,",
-      "cifra": "61,2",
+      "texto": "censo; en el de más renta, el 61,3 %. Son datos de barrios,",
+      "cifra": "61,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ponferrada-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

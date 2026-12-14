@@ -183,23 +183,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/soria-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 58,9 % del censo, 12,3 puntos",
-      "cifra": "58,9",
+      "texto": "desde 1979. En 2023 votó el 59,6 % del censo, 11,6 puntos",
+      "cifra": "59,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/soria-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 58,9 % del censo, 12,3 puntos menos que en",
-      "cifra": "12,3",
+      "texto": "votó el 59,6 % del censo, 11,6 puntos menos que en",
+      "cifra": "11,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/soria-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 51,9 % del censo; en el de",
-      "cifra": "51,9",
+      "texto": "las municipales de 2023 el 52,9 % del censo; en el de",
+      "cifra": "52,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/soria-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 62,7 %. Son datos de barrios,",
-      "cifra": "62,7",
+      "texto": "censo; en el de más renta, el 63,1 %. Son datos de barrios,",
+      "cifra": "63,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/soria-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

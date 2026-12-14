@@ -18,6 +18,8 @@
    "La Voz de Lanzarote, Yonathan de León, nuevo alcalde de Arrecife (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 71537,
   "pob22": 63750,
@@ -25,8 +27,8 @@
   "crec96": 87.80551836391798,
   "crec22": 7787,
   "puesto": 113,
-  "m23_part": 42.25355352132113,
-  "m23_censo": 43478,
+  "m23_part": 42.58362114925477,
+  "m23_censo": 43141,
   "m23_votantes": 18371,
   "m23_esc": 25,
   "m23_may": 13,
@@ -138,8 +140,8 @@
   },
   "part_m_menos": 10,
   "part_n": 12,
-  "dif_part_23": 10.413891052774552,
-  "dif_part_23_26": 24.194144040291114,
+  "dif_part_23": 10.083823424840915,
+  "dif_part_23_26": 23.864076412357477,
   "secciones": 32,
   "secciones_mapa": 32,
   "sec_sin_m23": 0,
@@ -159,8 +161,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 40.362647325475976,
-  "part_q5": 45.57110928126103,
+  "part_q1": 40.53906392278274,
+  "part_q5": 46.05873261205564,
   "renta_q1_max": 17648.0,
   "renta_q5_min": 20365.0,
   "renta_min": 16889.0,
@@ -168,7 +170,7 @@
   "renta_min_sec": "Sección 02-009",
   "renta_max_sec": "Sección 01-009",
   "part_sec_min": 33.09659090909091,
-  "part_sec_max": 49.36061381074169,
+  "part_sec_max": 49.95685936151855,
   "part_sec_min_nom": "Sección 02-019",
   "part_sec_max_nom": "Sección 01-009",
   "ciudad_renta_uc": 19580.71679792701,
@@ -248,7 +250,7 @@
     "l3_votos": 2216
    },
    "1999": {
-    "part": 50.14489216972211,
+    "part": 50.201551334514136,
     "n_esc": 21,
     "l1_pct": 27.02421722113503,
     "l1_esc": 7,
@@ -261,7 +263,7 @@
     "l3_votos": 3764
    },
    "2003": {
-    "part": 55.46166710676877,
+    "part": 55.61505192856512,
     "n_esc": 21,
     "l1_pct": 31.921928327645052,
     "l1_esc": 8,
@@ -274,7 +276,7 @@
     "l3_votos": 3400
    },
    "2007": {
-    "part": 51.44552776600254,
+    "part": 51.8617703199339,
     "n_esc": 25,
     "l1_pct": 24.11885132518121,
     "l1_esc": 7,
@@ -287,7 +289,7 @@
     "l3_votos": 2301
    },
    "2011": {
-    "part": 49.12319583344876,
+    "part": 49.922576649117374,
     "n_esc": 25,
     "l1_pct": 25.623979472824818,
     "l1_esc": 8,
@@ -300,7 +302,7 @@
     "l3_votos": 3042
    },
    "2015": {
-    "part": 45.85337153381766,
+    "part": 46.28792769528728,
     "n_esc": 25,
     "l1_pct": 19.592253961042648,
     "l1_esc": 6,
@@ -313,7 +315,7 @@
     "l3_votos": 2687
    },
    "2019": {
-    "part": 44.333129036820516,
+    "part": 44.694503196368736,
     "n_esc": 25,
     "l1_pct": 28.51237451011972,
     "l1_esc": 9,
@@ -326,7 +328,7 @@
     "l3_votos": 3205
    },
    "2023": {
-    "part": 42.25355352132113,
+    "part": 42.58362114925477,
     "n_esc": 25,
     "l1_pct": 28.050800662617338,
     "l1_esc": 9,

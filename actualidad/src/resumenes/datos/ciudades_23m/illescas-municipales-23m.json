@@ -14,6 +14,8 @@
    "Wikipedia, Illescas (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 34369,
   "pob22": 30553,
@@ -21,8 +23,8 @@
   "crec96": 252.75582469465257,
   "crec22": 3816,
   "puesto": 231,
-  "m23_part": 62.25130639052687,
-  "m23_censo": 20859,
+  "m23_part": 62.6840453777456,
+  "m23_censo": 20715,
   "m23_votantes": 12985,
   "m23_esc": 21,
   "m23_may": 11,
@@ -118,8 +120,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.834167008058266,
-  "dif_part_23_26": 20.30065316527834,
+  "dif_part_23": 9.401428020839539,
+  "dif_part_23_26": 19.867914178059614,
   "secciones": 18,
   "secciones_mapa": 18,
   "sec_sin_m23": 0,
@@ -138,16 +140,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 61.32097334878331,
-  "part_q5": 63.14375279892521,
+  "part_q1": 61.89473684210526,
+  "part_q5": 63.59945872801082,
   "renta_q1_max": 19604.0,
   "renta_q5_min": 23951.0,
   "renta_min": 17483.0,
   "renta_max": 24888.0,
   "renta_min_sec": "Sección 01-003",
   "renta_max_sec": "Sección 02-012",
-  "part_sec_min": 55.23613963039014,
-  "part_sec_max": 67.49672346002622,
+  "part_sec_min": 55.6935817805383,
+  "part_sec_max": 67.76315789473684,
   "part_sec_min_nom": "Sección 02-010",
   "part_sec_max_nom": "Sección 01-004",
   "ciudad_renta_uc": 21810.302729074556,
@@ -227,7 +229,7 @@
     "l3_votos": 1182
    },
    "1999": {
-    "part": 68.37908496732027,
+    "part": 68.44171136988093,
     "n_esc": 13,
     "l1_pct": 57.9856394333398,
     "l1_esc": 8,
@@ -240,7 +242,7 @@
     "l3_votos": 345
    },
    "2003": {
-    "part": 68.22312754622375,
+    "part": 68.30161054172767,
     "n_esc": 17,
     "l1_pct": 63.960487729587896,
     "l1_esc": 12,
@@ -253,7 +255,7 @@
     "l3_votos": 495
    },
    "2007": {
-    "part": 62.64632275772988,
+    "part": 63.192182410423456,
     "n_esc": 17,
     "l1_pct": 57.28787090057262,
     "l1_esc": 10,
@@ -266,7 +268,7 @@
     "l3_votos": 498
    },
    "2011": {
-    "part": 68.04504338194573,
+    "part": 68.95304608093784,
     "n_esc": 21,
     "l1_pct": 44.10632447296059,
     "l1_esc": 10,
@@ -279,7 +281,7 @@
     "l3_votos": 599
    },
    "2015": {
-    "part": 64.42280632633535,
+    "part": 65.00085183712874,
     "n_esc": 21,
     "l1_pct": 39.46899501069137,
     "l1_esc": 9,
@@ -292,7 +294,7 @@
     "l3_votos": 1285
    },
    "2019": {
-    "part": 59.639082237690126,
+    "part": 60.05087737514277,
     "n_esc": 21,
     "l1_pct": 52.5,
     "l1_esc": 12,
@@ -305,7 +307,7 @@
     "l3_votos": 1537
    },
    "2023": {
-    "part": 62.25130639052687,
+    "part": 62.6840453777456,
     "n_esc": 21,
     "l1_pct": 50.26566651039225,
     "l1_esc": 11,

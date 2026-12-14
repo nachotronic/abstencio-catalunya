@@ -14,6 +14,8 @@
    "Wikipedia, Siero (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 53700,
   "pob22": 51792,
@@ -21,8 +23,8 @@
   "crec96": 15.945158156104933,
   "crec22": 1908,
   "puesto": 146,
-  "m23_part": 61.37772146066121,
-  "m23_censo": 43405,
+  "m23_part": 61.51235280535673,
+  "m23_censo": 43310,
   "m23_votantes": 26641,
   "m23_esc": 25,
   "m23_may": 13,
@@ -128,8 +130,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.310219341743682,
-  "dif_part_23_26": 18.00458426635047,
+  "dif_part_23": 9.175587997048169,
+  "dif_part_23_26": 17.869952921654956,
   "secciones": 40,
   "secciones_mapa": 40,
   "sec_sin_m23": 0,
@@ -148,16 +150,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 55.753311258278146,
-  "part_q5": 67.82427291692233,
+  "part_q1": 55.90758162700609,
+  "part_q5": 68.02461538461539,
   "renta_q1_max": 20919.0,
   "renta_q5_min": 26572.0,
   "renta_min": 18757.0,
   "renta_max": 37403.0,
   "renta_min_sec": "Sección 01-042",
   "renta_max_sec": "Sección 01-039",
-  "part_sec_min": 46.99853587115666,
-  "part_sec_max": 74.921875,
+  "part_sec_min": 47.34513274336283,
+  "part_sec_max": 75.09788566953797,
   "part_sec_min_nom": "Sección 01-026",
   "part_sec_max_nom": "Sección 01-039",
   "ciudad_renta_uc": 24406.133741558886,
@@ -237,7 +239,7 @@
     "l3_votos": 3759
    },
    "1999": {
-    "part": 61.79233560316119,
+    "part": 61.82767624020888,
     "n_esc": 21,
     "l1_pct": 41.160714285714285,
     "l1_esc": 10,
@@ -250,7 +252,7 @@
     "l3_votos": 2390
    },
    "2003": {
-    "part": 61.995510340545444,
+    "part": 62.05923836389281,
     "n_esc": 21,
     "l1_pct": 40.59186764534545,
     "l1_esc": 10,
@@ -263,7 +265,7 @@
     "l3_votos": 2588
    },
    "2007": {
-    "part": 59.48152492668622,
+    "part": 59.57796785412163,
     "n_esc": 21,
     "l1_pct": 33.19672131147541,
     "l1_esc": 8,
@@ -276,7 +278,7 @@
     "l3_votos": 2256
    },
    "2011": {
-    "part": 63.372865164612406,
+    "part": 63.53570510873882,
     "n_esc": 25,
     "l1_pct": 23.202993451824135,
     "l1_esc": 7,
@@ -289,7 +291,7 @@
     "l3_votos": 5386
    },
    "2015": {
-    "part": 59.04162052417866,
+    "part": 59.206903731809454,
     "n_esc": 25,
     "l1_pct": 24.621978807000833,
     "l1_esc": 7,
@@ -302,7 +304,7 @@
     "l3_votos": 3697
    },
    "2019": {
-    "part": 59.42278198633638,
+    "part": 59.55563836228981,
     "n_esc": 25,
     "l1_pct": 39.80525112355121,
     "l1_esc": 12,
@@ -315,7 +317,7 @@
     "l3_votos": 2378
    },
    "2023": {
-    "part": 61.37772146066121,
+    "part": 61.51235280535673,
     "n_esc": 25,
     "l1_pct": 43.916009298426125,
     "l1_esc": 13,

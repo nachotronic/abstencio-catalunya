@@ -17,6 +17,8 @@
    "Vozpópuli, Pilar Miranda, primera alcaldesa de Huelva (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 144562,
   "pob22": 141854,
@@ -24,8 +26,8 @@
   "crec96": 2.763106451039632,
   "crec22": 2708,
   "puesto": 50,
-  "m23_part": 54.24897919067914,
-  "m23_censo": 111921,
+  "m23_part": 54.416232736137374,
+  "m23_censo": 111577,
   "m23_votantes": 60716,
   "m23_esc": 27,
   "m23_may": 14,
@@ -143,8 +145,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 10.552680456017285,
-  "dif_part_23_26": 22.3501153006616,
+  "dif_part_23": 10.385426910559048,
+  "dif_part_23_26": 22.182861755203362,
   "secciones": 109,
   "secciones_mapa": 109,
   "sec_sin_m23": 0,
@@ -163,16 +165,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 36.93814212328767,
-  "part_q5": 66.43402578208392,
+  "part_q1": 37.08299758259468,
+  "part_q5": 66.64195700518903,
   "renta_q1_max": 15423.0,
   "renta_q5_min": 25589.0,
   "renta_min": 11078.0,
   "renta_max": 33080.0,
   "renta_min_sec": "Sección 07-012",
   "renta_max_sec": "Sección 01-006",
-  "part_sec_min": 27.18052738336714,
-  "part_sec_max": 71.2784588441331,
+  "part_sec_min": 27.263479145473042,
+  "part_sec_max": 71.65492957746478,
   "part_sec_min_nom": "Sección 02-007",
   "part_sec_max_nom": "Sección 01-003",
   "ciudad_renta_uc": 20569.68335237668,
@@ -252,7 +254,7 @@
     "l3_votos": 9743
    },
    "1999": {
-    "part": 57.076006319549386,
+    "part": 57.09169300535935,
     "n_esc": 27,
     "l1_pct": 60.81774039843289,
     "l1_esc": 18,
@@ -265,7 +267,7 @@
     "l3_votos": 4055
    },
    "2003": {
-    "part": 55.583582727661394,
+    "part": 55.613065498596946,
     "n_esc": 27,
     "l1_pct": 53.29993196016577,
     "l1_esc": 16,
@@ -278,7 +280,7 @@
     "l3_votos": 3951
    },
    "2007": {
-    "part": 52.17897168277868,
+    "part": 52.26168544621053,
     "n_esc": 27,
     "l1_pct": 51.10920940030281,
     "l1_esc": 15,
@@ -291,7 +293,7 @@
     "l3_votos": 4477
    },
    "2011": {
-    "part": 55.502534521936724,
+    "part": 55.677225344333294,
     "n_esc": 27,
     "l1_pct": 45.33248285759847,
     "l1_esc": 14,
@@ -304,7 +306,7 @@
     "l3_votos": 6314
    },
    "2015": {
-    "part": 51.94508609827803,
+    "part": 52.092309042249816,
     "n_esc": 27,
     "l1_pct": 35.27933435218203,
     "l1_esc": 11,
@@ -317,7 +319,7 @@
     "l3_votos": 5952
    },
    "2019": {
-    "part": 51.03125495795653,
+    "part": 51.17197857559527,
     "n_esc": 27,
     "l1_pct": 45.161907411916104,
     "l1_esc": 14,
@@ -330,7 +332,7 @@
     "l3_votos": 5576
    },
    "2023": {
-    "part": 54.24897919067914,
+    "part": 54.416232736137374,
     "n_esc": 27,
     "l1_pct": 41.088804244773044,
     "l1_esc": 13,

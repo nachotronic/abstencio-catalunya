@@ -223,28 +223,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 68,5 % del censo, 4,9 puntos",
-      "cifra": "68,5",
+      "texto": "desde 1979. En 2023 votó el 69,2 % del censo, 4,2 puntos",
+      "cifra": "69,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 68,5 % del censo, 4,9 puntos menos que en",
-      "cifra": "4,9",
+      "texto": "votó el 69,2 % del censo, 4,2 puntos menos que en",
+      "cifra": "4,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 54,6 % del censo; en el de",
-      "cifra": "54,6",
+      "texto": "las municipales de 2023 el 55,1 % del censo; en el de",
+      "cifra": "55,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 77,5 %. La sección que menos",
-      "cifra": "77,5",
+      "texto": "censo; en el de más renta, el 78,5 %. La sección que menos",
+      "cifra": "78,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "Vallecas, se quedó en el 7,5 %. Son datos de barrios,",
-      "cifra": "7,5",
+      "texto": "Vallecas, se quedó en el 7,6 %. Son datos de barrios,",
+      "cifra": "7,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/madrid-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

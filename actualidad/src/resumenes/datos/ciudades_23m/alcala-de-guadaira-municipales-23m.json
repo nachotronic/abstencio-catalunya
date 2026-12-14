@@ -18,6 +18,8 @@
    "Ayuntamiento de Alcalá de Guadaíra, Ana Isabel Jiménez, elegida alcaldesa (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 78237,
   "pob22": 75917,
@@ -25,8 +27,8 @@
   "crec96": 38.93239571679719,
   "crec22": 2320,
   "puesto": 104,
-  "m23_part": 53.78299120234604,
-  "m23_censo": 59675,
+  "m23_part": 53.85609289525791,
+  "m23_censo": 59594,
   "m23_votantes": 32095,
   "m23_esc": 25,
   "m23_may": 13,
@@ -132,8 +134,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 12.230640277643218,
-  "dif_part_23_26": 24.23122726244405,
+  "dif_part_23": 12.157538584731348,
+  "dif_part_23_26": 24.15812556953218,
   "secciones": 49,
   "secciones_mapa": 49,
   "sec_sin_m23": 0,
@@ -152,16 +154,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 44.351301296422655,
-  "part_q5": 58.87645546650537,
+  "part_q1": 44.411908247925815,
+  "part_q5": 59.005834659392285,
   "renta_q1_max": 16904.0,
   "renta_q5_min": 20799.0,
   "renta_min": 12293.0,
   "renta_max": 54763.0,
   "renta_min_sec": "Sección 04-015",
   "renta_max_sec": "Sección 04-031",
-  "part_sec_min": 27.205882352941178,
-  "part_sec_max": 67.77668952007835,
+  "part_sec_min": 27.272727272727273,
+  "part_sec_max": 68.24457593688363,
   "part_sec_min_nom": "Sección 04-006",
   "part_sec_max_nom": "Sección 04-018",
   "ciudad_renta_uc": 19997.353750995004,
@@ -241,7 +243,7 @@
     "l3_votos": 5493
    },
    "1999": {
-    "part": 56.2093635157762,
+    "part": 56.22158905539727,
     "n_esc": 25,
     "l1_pct": 56.57370517928287,
     "l1_esc": 15,
@@ -254,7 +256,7 @@
     "l3_votos": 2751
    },
    "2003": {
-    "part": 54.55023450480577,
+    "part": 54.57318997622404,
     "n_esc": 25,
     "l1_pct": 60.7853789142835,
     "l1_esc": 17,
@@ -267,7 +269,7 @@
     "l3_votos": 2688
    },
    "2007": {
-    "part": 47.42277918295394,
+    "part": 47.46916776953027,
     "n_esc": 25,
     "l1_pct": 62.27564362868513,
     "l1_esc": 18,
@@ -280,7 +282,7 @@
     "l3_votos": 1635
    },
    "2011": {
-    "part": 56.241364264417136,
+    "part": 56.32943661458902,
     "n_esc": 25,
     "l1_pct": 43.22858087992061,
     "l1_esc": 13,
@@ -293,7 +295,7 @@
     "l3_votos": 2891
    },
    "2015": {
-    "part": 55.75424522467443,
+    "part": 55.831195257896134,
     "n_esc": 25,
     "l1_pct": 31.690660168649202,
     "l1_esc": 9,
@@ -306,7 +308,7 @@
     "l3_votos": 4613
    },
    "2019": {
-    "part": 53.39635732870772,
+    "part": 53.46591402518454,
     "n_esc": 25,
     "l1_pct": 34.484119155652,
     "l1_esc": 10,
@@ -319,7 +321,7 @@
     "l3_votos": 3573
    },
    "2023": {
-    "part": 53.78299120234604,
+    "part": 53.85609289525791,
     "n_esc": 25,
     "l1_pct": 36.610191123448516,
     "l1_esc": 11,

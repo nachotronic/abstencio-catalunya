@@ -14,6 +14,8 @@
    "Wikipedia, Ronda"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 33822,
   "pob22": 33401,
@@ -21,8 +23,8 @@
   "crec96": -1.6373418641849602,
   "crec22": 421,
   "puesto": 236,
-  "m23_part": 58.323908205334014,
-  "m23_censo": 27409,
+  "m23_part": 58.86945313938501,
+  "m23_censo": 27155,
   "m23_votantes": 15986,
   "m23_esc": 21,
   "m23_may": 11,
@@ -129,8 +131,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.368285158467863,
-  "dif_part_23_26": 19.62214529897728,
+  "dif_part_23": 8.822740224416869,
+  "dif_part_23_26": 19.076600364926286,
   "secciones": 26,
   "secciones_mapa": 27,
   "sec_sin_m23": 1,
@@ -149,16 +151,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 56.46916565900847,
-  "part_q5": 58.25963919349133,
+  "part_q1": 56.87195546276966,
+  "part_q5": 58.842443729903536,
   "renta_q1_max": 17292.0,
   "renta_q5_min": 23980.0,
   "renta_min": 14641.0,
   "renta_max": 26594.0,
   "renta_min_sec": "Sección 05-005",
   "renta_max_sec": "Sección 01-001",
-  "part_sec_min": 48.93617021276596,
-  "part_sec_max": 65.02636203866432,
+  "part_sec_min": 50.480109739369,
+  "part_sec_max": 65.42882404951371,
   "part_sec_min_nom": "Sección 01-003",
   "part_sec_max_nom": "Sección 02-009",
   "ciudad_renta_uc": 20322.323165565158,
@@ -238,7 +240,7 @@
     "l3_votos": 1818
    },
    "1999": {
-    "part": 66.3707424044141,
+    "part": 66.43418537138002,
     "n_esc": 21,
     "l1_pct": 35.3973775755954,
     "l1_esc": 8,
@@ -251,7 +253,7 @@
     "l3_votos": 2471
    },
    "2003": {
-    "part": 65.13102578475336,
+    "part": 65.26822075551186,
     "n_esc": 21,
     "l1_pct": 32.5151384083045,
     "l1_esc": 8,
@@ -264,7 +266,7 @@
     "l3_votos": 3525
    },
    "2007": {
-    "part": 61.136100320316224,
+    "part": 61.523953225198035,
     "n_esc": 21,
     "l1_pct": 40.14258448411362,
     "l1_esc": 9,
@@ -277,7 +279,7 @@
     "l3_votos": 3197
    },
    "2011": {
-    "part": 65.05279867485679,
+    "part": 65.70811112272996,
     "n_esc": 21,
     "l1_pct": 30.079767166109733,
     "l1_esc": 7,
@@ -290,7 +292,7 @@
     "l3_votos": 4600
    },
    "2015": {
-    "part": 55.0039204504954,
+    "part": 55.610406457192276,
     "n_esc": 21,
     "l1_pct": 29.49512259425257,
     "l1_esc": 7,
@@ -303,7 +305,7 @@
     "l3_votos": 1945
    },
    "2019": {
-    "part": 57.35874793596094,
+    "part": 58.054788548176134,
     "n_esc": 21,
     "l1_pct": 34.627092846270926,
     "l1_esc": 9,
@@ -316,7 +318,7 @@
     "l3_votos": 1992
    },
    "2023": {
-    "part": 58.323908205334014,
+    "part": 58.86945313938501,
     "n_esc": 21,
     "l1_pct": 45.21528043950428,
     "l1_esc": 12,

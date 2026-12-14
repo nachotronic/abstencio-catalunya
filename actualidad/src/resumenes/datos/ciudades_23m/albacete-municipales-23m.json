@@ -17,6 +17,8 @@
    "elDiario.es, Manuel Serrano es proclamado alcalde de Albacete en minoría (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 175191,
   "pob22": 172357,
@@ -24,8 +26,8 @@
   "crec96": 21.830471700081368,
   "crec22": 2834,
   "puesto": 40,
-  "m23_part": 66.0300675625289,
-  "m23_censo": 134098,
+  "m23_part": 66.15488064552281,
+  "m23_censo": 133845,
   "m23_votantes": 88545,
   "m23_esc": 27,
   "m23_may": 14,
@@ -133,8 +135,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 7.145226889647873,
-  "dif_part_23_26": 16.745981625364692,
+  "dif_part_23": 7.020413806653963,
+  "dif_part_23_26": 16.621168542370782,
   "secciones": 117,
   "secciones_mapa": 115,
   "sec_sin_m23": 0,
@@ -153,15 +155,15 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 58.01675201460839,
-  "part_q5": 72.05398023937666,
+  "part_q1": 58.16452421697775,
+  "part_q5": 72.17573221757323,
   "renta_q1_max": 18588.0,
   "renta_q5_min": 27262.0,
   "renta_min": 9414.0,
   "renta_max": 39321.0,
   "renta_min_sec": "Sección 07-011",
   "renta_max_sec": "Sección 06-003",
-  "part_sec_min": 26.43776824034335,
+  "part_sec_min": 26.48323301805675,
   "part_sec_max": 78.07848443843031,
   "part_sec_min_nom": "Sección 07-011",
   "part_sec_max_nom": "Sección 06-009",
@@ -242,7 +244,7 @@
     "l3_votos": 11703
    },
    "1999": {
-    "part": 62.39036111842273,
+    "part": 62.40519767293728,
     "n_esc": 27,
     "l1_pct": 44.626681306615424,
     "l1_esc": 13,
@@ -255,7 +257,7 @@
     "l3_votos": 5920
    },
    "2003": {
-    "part": 65.24851588872076,
+    "part": 65.28759920799986,
     "n_esc": 27,
     "l1_pct": 47.642991829038344,
     "l1_esc": 14,
@@ -268,7 +270,7 @@
     "l3_votos": 4731
    },
    "2007": {
-    "part": 61.37489099912799,
+    "part": 61.46733861598737,
     "n_esc": 27,
     "l1_pct": 46.26446584617,
     "l1_esc": 13,
@@ -281,7 +283,7 @@
     "l3_votos": 4974
    },
    "2011": {
-    "part": 69.80097308921016,
+    "part": 70.03772061905279,
     "n_esc": 27,
     "l1_pct": 52.12861606239745,
     "l1_esc": 16,
@@ -294,7 +296,7 @@
     "l3_votos": 5561
    },
    "2015": {
-    "part": 67.1814584340261,
+    "part": 67.33451916890587,
     "n_esc": 27,
     "l1_pct": 33.478191440824894,
     "l1_esc": 10,
@@ -307,7 +309,7 @@
     "l3_votos": 13446
    },
    "2019": {
-    "part": 62.0611686302511,
+    "part": 62.18605136460523,
     "n_esc": 27,
     "l1_pct": 31.094830603599146,
     "l1_esc": 9,
@@ -320,7 +322,7 @@
     "l3_votos": 15202
    },
    "2023": {
-    "part": 66.0300675625289,
+    "part": 66.15488064552281,
     "n_esc": 27,
     "l1_pct": 38.18702399358644,
     "l1_esc": 12,

@@ -21,6 +21,8 @@
    "Mon Terrassa, Jordi Ballart, investido alcalde de Terrassa (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 235996,
   "pob22": 224114,
@@ -28,8 +30,8 @@
   "crec96": 44.02118856110631,
   "crec22": 11882,
   "puesto": 21,
-  "m23_part": 50.663577921751795,
-  "m23_censo": 159288,
+  "m23_part": 50.85481665395837,
+  "m23_censo": 158689,
   "m23_votantes": 80701,
   "m23_esc": 27,
   "m23_may": 14,
@@ -103,8 +105,8 @@
    "2023": "TXT"
   },
   "mun_cuenta": {
-   "TXT": 2,
-   "PSOE": 10
+   "PSOE": 10,
+   "TXT": 2
   },
   "g26_part": 79.09750881103714,
   "g26_g1": "PSOE",
@@ -149,13 +151,13 @@
   "gen_n_psoe": 14,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 14,
-   "SUMAR": 3
+   "SUMAR": 3,
+   "PSOE": 14
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 14.621782036341983,
-  "dif_part_23_26": 28.43393088928535,
+  "dif_part_23": 14.430543304135405,
+  "dif_part_23_26": 28.24269215707877,
   "secciones": 141,
   "secciones_mapa": 141,
   "sec_sin_m23": 0,
@@ -322,8 +324,8 @@
   },
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 42.91524635884723,
-  "part_q5": 57.21134004254103,
+  "part_q1": 43.040285925177734,
+  "part_q5": 57.529130087789305,
   "renta_q1_max": 19637.0,
   "renta_q5_min": 28599.0,
   "renta_min": 13221.0,
@@ -331,7 +333,7 @@
   "renta_min_sec": "Sección 02-012",
   "renta_max_sec": "Centre · secc. 01-008",
   "part_sec_min": 30.63063063063063,
-  "part_sec_max": 64.4578313253012,
+  "part_sec_max": 65.2439024390244,
   "part_sec_min_nom": "Sección 02-015",
   "part_sec_max_nom": "Sección 01-018",
   "ciudad_renta_uc": 23681.790901952267,
@@ -411,7 +413,7 @@
     "l3_votos": 10411
    },
    "1999": {
-    "part": 48.46904381763349,
+    "part": 48.50001775126922,
     "n_esc": 27,
     "l1_pct": 50.61470588235294,
     "l1_esc": 16,
@@ -424,7 +426,7 @@
     "l3_votos": 7938
    },
    "2003": {
-    "part": 54.29980669615525,
+    "part": 54.37199498532795,
     "n_esc": 27,
     "l1_pct": 43.588994090360295,
     "l1_esc": 13,
@@ -437,7 +439,7 @@
     "l3_votos": 10091
    },
    "2007": {
-    "part": 44.17156577512925,
+    "part": 44.285599334817476,
     "n_esc": 27,
     "l1_pct": 43.56622400705822,
     "l1_esc": 13,
@@ -450,7 +452,7 @@
     "l3_votos": 6736
    },
    "2011": {
-    "part": 48.281592013240086,
+    "part": 48.498438107495744,
     "n_esc": 27,
     "l1_pct": 32.320740169622205,
     "l1_esc": 11,
@@ -463,7 +465,7 @@
     "l3_votos": 8736
    },
    "2015": {
-    "part": 54.30708932668621,
+    "part": 54.49090861659666,
     "n_esc": 27,
     "l1_pct": 28.192550914905382,
     "l1_esc": 9,
@@ -476,7 +478,7 @@
     "l3_votos": 11217
    },
    "2019": {
-    "part": 61.085629349885494,
+    "part": 61.33565636249504,
     "n_esc": 27,
     "l1_pct": 29.280241175731692,
     "l1_esc": 10,
@@ -489,7 +491,7 @@
     "l3_votos": 14263
    },
    "2023": {
-    "part": 50.663577921751795,
+    "part": 50.85481665395837,
     "n_esc": 27,
     "l1_pct": 33.46561674532731,
     "l1_esc": 11,
@@ -512,7 +514,5 @@
   "espana_mayores65_pct": 20.707317152551976,
   "edad_dif": -2.092694703875047,
   "crec96_abs": 72134
- },
- "actualizado": "2026-12-12 12:45",
- "correcciones": "12-12-2026: la tabla de las municipales anteriores a 2019 rotulaba como «Junts» los resultados de CiU. Ahora dice CiU. Las cifras no cambian."
+ }
 }

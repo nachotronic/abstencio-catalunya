@@ -17,8 +17,8 @@
    "Deia, Amaia del Campo repite por tercera vez (17-6-2023)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 32,1 %, no el 36,3 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 32,1 %, no el 36,3 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 103340,
   "pob22": 100535,
@@ -26,8 +26,8 @@
   "crec96": 2.8524792483627603,
   "crec22": 2805,
   "puesto": 66,
-  "m23_part": 55.89517975214539,
-  "m23_censo": 78191,
+  "m23_part": 55.981811195081335,
+  "m23_censo": 78070,
   "m23_votantes": 43705,
   "m23_esc": 27,
   "m23_may": 14,
@@ -83,8 +83,8 @@
    "2023": "PNV"
   },
   "mun_cuenta": {
-   "PSOE": 8,
-   "PNV": 4
+   "PNV": 4,
+   "PSOE": 8
   },
   "g26_part": 79.04296060364767,
   "g26_g1": "PSOE",
@@ -129,13 +129,13 @@
   "gen_n_psoe": 15,
   "gen_n": 17,
   "gen_cuenta": {
-   "PSOE": 15,
-   "SUMAR": 2
+   "SUMAR": 2,
+   "PSOE": 15
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.408062443874677,
-  "dif_part_23_26": 23.147780851502283,
+  "dif_part_23": 9.32143100093873,
+  "dif_part_23_26": 23.061149408566337,
   "secciones": 86,
   "secciones_mapa": 86,
   "sec_sin_m23": 0,
@@ -152,16 +152,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 1,
   "renta_anyo": 2024,
-  "part_q1": 51.39365032046505,
-  "part_q5": 60.49141503848431,
+  "part_q1": 51.46652735278752,
+  "part_q5": 60.552361761393946,
   "renta_q1_max": 21740.0,
   "renta_q5_min": 27800.0,
   "renta_min": 18455.0,
   "renta_max": 34160.0,
   "renta_min_sec": "Sección 09-006",
   "renta_max_sec": "Sección 02-011",
-  "part_sec_min": 43.61233480176212,
-  "part_sec_max": 67.40878169449599,
+  "part_sec_min": 43.6764705882353,
+  "part_sec_max": 67.49226006191951,
   "part_sec_min_nom": "Sección 02-003",
   "part_sec_max_nom": "Sección 05-005",
   "ciudad_renta_uc": 24820.49934071474,
@@ -241,7 +241,7 @@
     "l3_votos": 8536
    },
    "1999": {
-    "part": 58.7547094983145,
+    "part": 58.77047650161012,
     "n_esc": 25,
     "l1_pct": 33.28070035177486,
     "l1_esc": 9,
@@ -254,7 +254,7 @@
     "l3_votos": 10260
    },
    "2003": {
-    "part": 64.48017888364238,
+    "part": 64.50396211598411,
     "n_esc": 25,
     "l1_pct": 33.840118661930596,
     "l1_esc": 9,
@@ -267,7 +267,7 @@
     "l3_votos": 11221
    },
    "2007": {
-    "part": 56.52921783171676,
+    "part": 56.581936440373994,
     "n_esc": 25,
     "l1_pct": 41.14899878446676,
     "l1_esc": 11,
@@ -280,7 +280,7 @@
     "l3_votos": 7714
    },
    "2011": {
-    "part": 56.36294673991509,
+    "part": 56.47765585729173,
     "n_esc": 25,
     "l1_pct": 29.07741906991123,
     "l1_esc": 8,
@@ -293,7 +293,7 @@
     "l3_votos": 7908
    },
    "2015": {
-    "part": 58.57192477546767,
+    "part": 58.676741064771086,
     "n_esc": 27,
     "l1_pct": 26.962501343075104,
     "l1_esc": 8,
@@ -306,7 +306,7 @@
     "l3_votos": 6585
    },
    "2019": {
-    "part": 62.425953815261046,
+    "part": 62.54133504331536,
     "n_esc": 27,
     "l1_pct": 38.62377158571602,
     "l1_esc": 11,
@@ -319,7 +319,7 @@
     "l3_votos": 6510
    },
    "2023": {
-    "part": 55.89517975214539,
+    "part": 55.981811195081335,
     "n_esc": 27,
     "l1_pct": 36.037937111585194,
     "l1_esc": 11,

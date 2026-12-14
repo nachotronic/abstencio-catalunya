@@ -223,23 +223,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/castro-urdiales-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 60,8 % del censo, 8,7 puntos",
-      "cifra": "60,8",
+      "texto": "desde 1979. En 2023 votó el 61,2 % del censo, 8,2 puntos",
+      "cifra": "61,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/castro-urdiales-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 60,8 % del censo, 8,7 puntos menos que en",
-      "cifra": "8,7",
+      "texto": "votó el 61,2 % del censo, 8,2 puntos menos que en",
+      "cifra": "8,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/castro-urdiales-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 65,2 % del censo; en el de",
-      "cifra": "65,2",
+      "texto": "las municipales de 2023 el 65,6 % del censo; en el de",
+      "cifra": "65,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/castro-urdiales-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 61,6 %. Son datos de barrios,",
-      "cifra": "61,6",
+      "texto": "censo; en el de más renta, el 62,1 %. Son datos de barrios,",
+      "cifra": "62,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/castro-urdiales-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

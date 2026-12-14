@@ -183,23 +183,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/don-benito-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 69,1 % del censo, 3,5 puntos",
-      "cifra": "69,1",
+      "texto": "desde 1979. En 2023 votó el 69,2 % del censo, 3,4 puntos",
+      "cifra": "69,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/don-benito-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 69,1 % del censo, 3,5 puntos menos que en",
-      "cifra": "3,5",
+      "texto": "votó el 69,2 % del censo, 3,4 puntos menos que en",
+      "cifra": "3,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/don-benito-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 67,7 % del censo; en el de",
-      "cifra": "67,7",
+      "texto": "las municipales de 2023 el 67,9 % del censo; en el de",
+      "cifra": "67,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/don-benito-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 72,5 %. Son datos de barrios,",
-      "cifra": "72,5",
+      "texto": "censo; en el de más renta, el 72,6 %. Son datos de barrios,",
+      "cifra": "72,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/don-benito-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

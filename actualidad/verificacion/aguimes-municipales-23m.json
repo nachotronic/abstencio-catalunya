@@ -208,23 +208,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/aguimes-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 56,6 % del censo, 10,3 puntos",
-      "cifra": "56,6",
+      "texto": "desde 1979. En 2023 votó el 57,7 % del censo, 9,2 puntos",
+      "cifra": "57,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aguimes-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 56,6 % del censo, 10,3 puntos menos que en",
-      "cifra": "10,3",
+      "texto": "votó el 57,7 % del censo, 9,2 puntos menos que en",
+      "cifra": "9,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aguimes-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "participación de 2023 fue del 70,8 % en la sección que",
-      "cifra": "70,8",
+      "texto": "participación de 2023 fue del 71,2 % en la sección que",
+      "cifra": "71,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aguimes-municipales-23m.json')['variables'][\"part_sec_max\"])"
     },
     {
-      "texto": "sección que más votó y del 48,0 % en la que menos. El",
-      "cifra": "48,0",
+      "texto": "sección que más votó y del 49,1 % en la que menos. El",
+      "cifra": "49,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/aguimes-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

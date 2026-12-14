@@ -193,23 +193,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/san-sebastian-de-los-reyes-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 70,2 % del censo, 5,3 puntos",
-      "cifra": "70,2",
+      "texto": "desde 1979. En 2023 votó el 71,2 % del censo, 4,3 puntos",
+      "cifra": "71,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-sebastian-de-los-reyes-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 70,2 % del censo, 5,3 puntos menos que en",
-      "cifra": "5,3",
+      "texto": "votó el 71,2 % del censo, 4,3 puntos menos que en",
+      "cifra": "4,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-sebastian-de-los-reyes-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 60,3 % del censo; en el de",
-      "cifra": "60,3",
+      "texto": "las municipales de 2023 el 61,3 % del censo; en el de",
+      "cifra": "61,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-sebastian-de-los-reyes-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 74,6 %. Son datos de barrios,",
-      "cifra": "74,6",
+      "texto": "censo; en el de más renta, el 76,0 %. Son datos de barrios,",
+      "cifra": "76,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-sebastian-de-los-reyes-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

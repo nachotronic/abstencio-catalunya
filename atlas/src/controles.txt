@@ -1,4 +1,4 @@
-Controles del Atlas: 398 de 398 superados
+Controles del Atlas: 399 de 399 superados
 
 OK   8.131 municipios en la base
 OK   D'Hondt con CERA reproduce los 350 escaños oficiales de 2023
@@ -107,8 +107,9 @@ OK   Galicia: el PP gana en las seis grandes ciudades salvo Vigo
 OK   Galicia: de los municipios de más de 20.000, el PSOE solo gana en dos
 OK   Vigo: PSOE por delante del PP desde abril de 2019 y PP por delante en 2011
 OK   Participación: en el conjunto se votó más en julio
-OK   Participación: por debajo de 2.000 habitantes, más en municipales en todos los tramos; por encima, más en generales
-OK   Participación: en 250-1.000 hab., en torno a dos de cada tres (60-70 %); en +100.000, ninguna
+OK   Participación: por debajo de 2.000 habitantes, más en municipales en todos los tramos con al menos 1,5 puntos; de 2.000 a 5.000, casi igual (<1 punto); por encima, más en generales
+OK   Participación: <100 hab., la distancia es menor que en 100-249 y algo más de la mitad (50-60 %) votó más en mayo
+OK   Participación: en 250-1.000 hab., casi tres de cada cuatro (70-75 %); en +100.000, ninguna
 OK   Jódar: mayor diferencia a la baja en participación (≥10.000 hab.)
 OK   Jódar: diferencia de participación = real − previsto
 OK   Jódar: votó más que su provincia en 2004 y menos en todas las generales desde 2008
@@ -152,11 +153,11 @@ OK   Alcoi: izquierda sube de 2004 a 2023 y en la provincia baja
 OK   Alcoi: Sumar y afines ganan en 2015 y 2016; el PP solo en 2011
 OK   Alcoi: en mayo el PSOE por delante del PP por menos de 1 punto
 OK   Capitales: 50 capitales
-OK   Capitales: las seis con más distancia a la baja son Zamora, Soria, Cuenca, Badajoz y, empatadas, Ávila y Salamanca
+OK   Capitales: las siete con más distancia a la baja son Zamora, Soria, Cuenca, Huelva, Salamanca y, empatadas, Ávila y Badajoz
 OK   Capitales: Zamora y Soria más de 14 puntos por debajo en las municipales
 OK   Capitales: ninguna a más de 10 puntos de su provincia en las generales
 OK   Capitales: las 50 votaron menos en mayo que en julio
-OK   Capitales: cinco votaron más que su provincia (Barcelona, Cádiz, València, Murcia, Toledo)
+OK   Capitales: cuatro votaron más que su provincia (Barcelona, Cádiz, València, Murcia); Toledo y Donostia, a menos de medio punto
 OK   Europeas: la participación sube tramo a tramo con la renta en las dos elecciones
 OK   Europeas: la brecha crece también en las secciones con pocos extranjeros
 OK   Europeas: la caída es mayor en el tramo más pobre que en el más rico

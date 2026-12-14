@@ -18,6 +18,8 @@
    "Ayuntamiento de Calvià, Amengual, elegido alcalde (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 54378,
   "pob22": 52458,
@@ -25,8 +27,8 @@
   "crec96": 89.15402810630304,
   "crec22": 1920,
   "puesto": 143,
-  "m23_part": 52.18542652265762,
-  "m23_censo": 33609,
+  "m23_part": 55.434748253737474,
+  "m23_censo": 31639,
   "m23_votantes": 17539,
   "m23_esc": 25,
   "m23_may": 13,
@@ -83,9 +85,9 @@
    "2023": "PSOE"
   },
   "mun_cuenta": {
+   "PP": 4,
    "UCD": 1,
-   "PSOE": 7,
-   "PP": 4
+   "PSOE": 7
   },
   "g26_part": 71.97298443668635,
   "g26_g1": "PP",
@@ -130,14 +132,14 @@
   "gen_n_psoe": 7,
   "gen_n": 17,
   "gen_cuenta": {
+   "PP": 8,
    "UCD": 2,
-   "PSOE": 7,
-   "PP": 8
+   "PSOE": 7
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 11.755294258750261,
-  "dif_part_23_26": 19.787557914028724,
+  "dif_part_23": 8.505972527670409,
+  "dif_part_23_26": 16.53823618294887,
   "secciones": 25,
   "secciones_mapa": 25,
   "sec_sin_m23": 0,
@@ -155,18 +157,18 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 45.92537127168352,
-  "part_q5": 55.08341202392194,
+  "part_q1": 48.249639438835715,
+  "part_q5": 59.747354045749404,
   "renta_q1_max": 22553.0,
   "renta_q5_min": 34810.0,
   "renta_min": 19905.0,
   "renta_max": 44562.0,
   "renta_min_sec": "Sección 03-004",
   "renta_max_sec": "Sección 02-001",
-  "part_sec_min": 36.715961244263134,
-  "part_sec_max": 66.38566912539515,
+  "part_sec_min": 40.089086859688194,
+  "part_sec_max": 68.14159292035399,
   "part_sec_min_nom": "Sección 05-002",
-  "part_sec_max_nom": "Sección 04-004",
+  "part_sec_max_nom": "Sección 01-001",
   "ciudad_renta_uc": 27304.374095365667,
   "espana_renta_uc": 23525.663528343353,
   "ciudad_edad_media": 42.69775259995163,
@@ -244,7 +246,7 @@
     "l3_votos": 834
    },
    "1999": {
-    "part": 54.557453416149066,
+    "part": 57.16028795705047,
     "n_esc": 21,
     "l1_pct": 48.06412366707221,
     "l1_esc": 12,
@@ -257,7 +259,7 @@
     "l3_votos": 719
    },
    "2003": {
-    "part": 56.57584490437517,
+    "part": 60.96407650504623,
     "n_esc": 21,
     "l1_pct": 39.840289111681045,
     "l1_esc": 10,
@@ -270,7 +272,7 @@
     "l3_votos": 1301
    },
    "2007": {
-    "part": 53.223365617433416,
+    "part": 59.37468345882432,
     "n_esc": 21,
     "l1_pct": 49.58611634412285,
     "l1_esc": 12,
@@ -283,7 +285,7 @@
     "l3_votos": 1400
    },
    "2011": {
-    "part": 49.61228925571286,
+    "part": 55.58078315235275,
     "n_esc": 25,
     "l1_pct": 43.62058647516457,
     "l1_esc": 14,
@@ -296,7 +298,7 @@
     "l3_votos": 661
    },
    "2015": {
-    "part": 48.12396647089012,
+    "part": 53.88175956074826,
     "n_esc": 25,
     "l1_pct": 34.363767074047445,
     "l1_esc": 10,
@@ -309,7 +311,7 @@
     "l3_votos": 1672
    },
    "2019": {
-    "part": 46.800238385787665,
+    "part": 51.60371749538442,
     "n_esc": 21,
     "l1_pct": 40.98730778618501,
     "l1_esc": 10,
@@ -322,7 +324,7 @@
     "l3_votos": 1705
    },
    "2023": {
-    "part": 52.18542652265762,
+    "part": 55.434748253737474,
     "n_esc": 25,
     "l1_pct": 38.034974689369534,
     "l1_esc": 12,

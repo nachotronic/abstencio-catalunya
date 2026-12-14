@@ -14,6 +14,8 @@
    "Wikipedia, Burjassot (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 42163,
   "pob22": 38880,
@@ -21,8 +23,8 @@
   "crec96": 23.786735562666973,
   "crec22": 3283,
   "puesto": 179,
-  "m23_part": 63.351787300936365,
-  "m23_censo": 29262,
+  "m23_part": 63.9439826152944,
+  "m23_censo": 28991,
   "m23_votantes": 18538,
   "m23_esc": 21,
   "m23_may": 11,
@@ -70,8 +72,8 @@
    "2023": "PSOE"
   },
   "mun_cuenta": {
-   "PSOE": 11,
-   "PP": 1
+   "PP": 1,
+   "PSOE": 11
   },
   "g26_part": 78.85518423307626,
   "g26_g1": "PSOE",
@@ -117,14 +119,14 @@
   "gen_n_psoe": 12,
   "gen_n": 17,
   "gen_cuenta": {
+   "PP": 3,
    "SUMAR": 2,
-   "PSOE": 12,
-   "PP": 3
+   "PSOE": 12
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 6.867495678527604,
-  "dif_part_23_26": 15.503396932139893,
+  "dif_part_23": 6.275300364169567,
+  "dif_part_23_26": 14.911201617781856,
   "secciones": 26,
   "secciones_mapa": 26,
   "sec_sin_m23": 0,
@@ -141,8 +143,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 57.62871101089816,
-  "part_q5": 65.51354660952089,
+  "part_q1": 58.07612194660102,
+  "part_q5": 66.0799752972055,
   "renta_q1_max": 17581.0,
   "renta_q5_min": 20636.0,
   "renta_min": 10972.0,
@@ -150,7 +152,7 @@
   "renta_min_sec": "Sección 02-013",
   "renta_max_sec": "Sección 02-015",
   "part_sec_min": 41.44021739130435,
-  "part_sec_max": 71.49460708782743,
+  "part_sec_max": 71.93798449612403,
   "part_sec_min_nom": "Sección 02-013",
   "part_sec_max_nom": "Sección 02-016",
   "ciudad_renta_uc": 18765.236300954137,
@@ -230,7 +232,7 @@
     "l3_votos": 2568
    },
    "1999": {
-    "part": 65.39126895288491,
+    "part": 65.42233685139308,
     "n_esc": 21,
     "l1_pct": 50.628422425032596,
     "l1_esc": 12,
@@ -243,7 +245,7 @@
     "l3_votos": 1205
    },
    "2003": {
-    "part": 66.98163785015413,
+    "part": 67.0580342167058,
     "n_esc": 21,
     "l1_pct": 46.62949568012859,
     "l1_esc": 11,
@@ -256,7 +258,7 @@
     "l3_votos": 1652
    },
    "2007": {
-    "part": 62.144167402676814,
+    "part": 62.57567983581324,
     "n_esc": 21,
     "l1_pct": 40.97775336446031,
     "l1_esc": 9,
@@ -269,7 +271,7 @@
     "l3_votos": 1610
    },
    "2011": {
-    "part": 67.38792298918115,
+    "part": 68.28243205379658,
     "n_esc": 21,
     "l1_pct": 43.45343162703769,
     "l1_esc": 10,
@@ -282,7 +284,7 @@
     "l3_votos": 1726
    },
    "2015": {
-    "part": 67.89475513537937,
+    "part": 68.59089153411286,
     "n_esc": 21,
     "l1_pct": 32.45723172628305,
     "l1_esc": 8,
@@ -295,7 +297,7 @@
     "l3_votos": 3218
    },
    "2019": {
-    "part": 59.07807766455522,
+    "part": 59.700817533484084,
     "n_esc": 21,
     "l1_pct": 47.22401360145395,
     "l1_esc": 12,
@@ -308,7 +310,7 @@
     "l3_votos": 1856
    },
    "2023": {
-    "part": 63.351787300936365,
+    "part": 63.9439826152944,
     "n_esc": 21,
     "l1_pct": 52.5759649603066,
     "l1_esc": 12,

@@ -17,6 +17,8 @@
    "Andalucía Información, Ibáñez toma posesión (31-7-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: la serie de municipales de El Ejido empieza en 1983 y la de generales en 1986, no en 1979 y en 1977, como decía el texto. Las cifras no cambian. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 93234,
   "pob22": 87500,
@@ -24,8 +26,8 @@
   "crec96": 95.82860743541272,
   "crec22": 5734,
   "puesto": 77,
-  "m23_part": 50.936741891423566,
-  "m23_censo": 49053,
+  "m23_part": 52.117141546034794,
+  "m23_censo": 47942,
   "m23_votantes": 24986,
   "m23_esc": 25,
   "m23_may": 13,
@@ -130,8 +132,8 @@
   },
   "part_m_menos": 10,
   "part_n": 10,
-  "dif_part_23": 15.160975198399342,
-  "dif_part_23_26": 27.298756972236063,
+  "dif_part_23": 13.980575543788113,
+  "dif_part_23_26": 26.118357317624834,
   "secciones": 50,
   "secciones_mapa": 49,
   "sec_sin_m23": 0,
@@ -152,18 +154,18 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 47.046368833368625,
-  "part_q5": 52.69767039057764,
+  "part_q1": 48.34638816362054,
+  "part_q5": 54.031255549635944,
   "renta_q1_max": 14010.0,
   "renta_q5_min": 18438.0,
   "renta_min": 12173.0,
   "renta_max": 30429.0,
   "renta_min_sec": "Sección 01-001",
   "renta_max_sec": "Sección 01-046",
-  "part_sec_min": 39.68926553672316,
-  "part_sec_max": 60.14943960149439,
+  "part_sec_min": 40.25787965616046,
+  "part_sec_max": 61.01083032490975,
   "part_sec_min_nom": "Sección 01-011",
-  "part_sec_max_nom": "Sección 01-050",
+  "part_sec_max_nom": "Sección 01-046",
   "ciudad_renta_uc": 16928.87397472099,
   "espana_renta_uc": 23525.663528343353,
   "ciudad_edad_media": 37.71108533907041,
@@ -228,7 +230,7 @@
     "l3_votos": 1682
    },
    "1999": {
-    "part": 52.93457739349331,
+    "part": 52.98096672600301,
     "n_esc": 25,
     "l1_pct": 53.187709030100336,
     "l1_esc": 14,
@@ -241,7 +243,7 @@
     "l3_votos": 982
    },
    "2003": {
-    "part": 58.88436146069734,
+    "part": 58.989330095331596,
     "n_esc": 25,
     "l1_pct": 66.87914889875589,
     "l1_esc": 18,
@@ -254,7 +256,7 @@
     "l3_votos": 753
    },
    "2007": {
-    "part": 57.37248986518337,
+    "part": 58.25814326400689,
     "n_esc": 25,
     "l1_pct": 51.885898017230716,
     "l1_esc": 15,
@@ -267,7 +269,7 @@
     "l3_votos": 3859
    },
    "2011": {
-    "part": 58.28812277099319,
+    "part": 60.65179254194593,
     "n_esc": 25,
     "l1_pct": 49.06367041198502,
     "l1_esc": 13,
@@ -280,7 +282,7 @@
     "l3_votos": 4074
    },
    "2015": {
-    "part": 43.486562506415915,
+    "part": 45.26918720212016,
     "n_esc": 25,
     "l1_pct": 47.955585207777354,
     "l1_esc": 14,
@@ -293,7 +295,7 @@
     "l3_votos": 1376
    },
    "2019": {
-    "part": 53.990921715339816,
+    "part": 55.651932403273015,
     "n_esc": 25,
     "l1_pct": 32.555083107846926,
     "l1_esc": 9,
@@ -306,7 +308,7 @@
     "l3_votos": 4882
    },
    "2023": {
-    "part": 50.936741891423566,
+    "part": 52.117141546034794,
     "n_esc": 25,
     "l1_pct": 47.2143607989003,
     "l1_esc": 14,
@@ -329,7 +331,5 @@
   "espana_mayores65_pct": 20.707317152551976,
   "edad_dif": -6.357610768231332,
   "crec96_abs": 45624
- },
- "actualizado": "2026-12-12 14:45",
- "correcciones": "12-12-2026: la serie de municipales de El Ejido empieza en 1983 y la de generales en 1986, no en 1979 y en 1977, como decía el texto. Las cifras no cambian."
+ }
 }

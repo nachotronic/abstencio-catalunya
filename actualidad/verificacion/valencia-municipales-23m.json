@@ -213,23 +213,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valencia-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 71,5 % del censo, 4,6 puntos",
-      "cifra": "71,5",
+      "texto": "desde 1979. En 2023 votó el 72,1 % del censo, 4,0 puntos",
+      "cifra": "72,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valencia-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 71,5 % del censo, 4,6 puntos menos que en",
-      "cifra": "4,6",
+      "texto": "votó el 72,1 % del censo, 4,0 puntos menos que en",
+      "cifra": "4,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valencia-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 60,6 % del censo; en el de",
-      "cifra": "60,6",
+      "texto": "las municipales de 2023 el 61,1 % del censo; en el de",
+      "cifra": "61,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valencia-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 79,4 %. La sección que menos",
-      "cifra": "79,4",
+      "texto": "censo; en el de más renta, el 80,1 %. La sección que menos",
+      "cifra": "80,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valencia-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

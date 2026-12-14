@@ -17,6 +17,8 @@
    "Vivir Ediciones (EFE), De la Torre, reelegido alcalde por séptima vez (17-6-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 603715,
   "pob22": 579076,
@@ -24,8 +26,8 @@
   "crec96": 9.939268121682288,
   "crec22": 24639,
   "puesto": 6,
-  "m23_part": 54.95261586394911,
-  "m23_censo": 439071,
+  "m23_part": 55.19624462120224,
+  "m23_censo": 437133,
   "m23_votantes": 241281,
   "m23_esc": 31,
   "m23_may": 16,
@@ -144,8 +146,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 12.472680038167987,
-  "dif_part_23_26": 22.77927019582392,
+  "dif_part_23": 12.22905128091486,
+  "dif_part_23_26": 22.535641438570792,
   "secciones": 435,
   "secciones_mapa": 435,
   "sec_sin_m23": 0,
@@ -521,15 +523,15 @@
   },
   "sec_sin_g26": 4,
   "renta_anyo": 2024,
-  "part_q1": 41.366125314752395,
-  "part_q5": 65.05165397057289,
+  "part_q1": 41.4954894754427,
+  "part_q5": 65.5179299617438,
   "renta_q1_max": 16868.0,
   "renta_q5_min": 25888.0,
   "renta_min": 9414.0,
   "renta_max": 56536.0,
   "renta_min_sec": "Sección 07-025",
   "renta_max_sec": "Sección 02-017",
-  "part_sec_min": 17.67241379310345,
+  "part_sec_min": 17.71058315334773,
   "part_sec_max": 75.83444592790387,
   "part_sec_min_nom": "Sección 08-050",
   "part_sec_max_nom": "Sección 02-008",
@@ -610,7 +612,7 @@
     "l3_votos": 56554
    },
    "1999": {
-    "part": 53.595221475895684,
+    "part": 53.63781698915274,
     "n_esc": 31,
     "l1_pct": 55.72196323863978,
     "l1_esc": 19,
@@ -623,7 +625,7 @@
     "l3_votos": 21513
    },
    "2003": {
-    "part": 56.19668577021767,
+    "part": 56.29814102887202,
     "n_esc": 31,
     "l1_pct": 49.133540537560194,
     "l1_esc": 17,
@@ -636,7 +638,7 @@
     "l3_votos": 20444
    },
    "2007": {
-    "part": 50.00796885316819,
+    "part": 50.17269421245957,
     "n_esc": 31,
     "l1_pct": 51.03102198113294,
     "l1_esc": 17,
@@ -649,7 +651,7 @@
     "l3_votos": 15799
    },
    "2011": {
-    "part": 55.37291839812848,
+    "part": 55.60001521614052,
     "n_esc": 31,
     "l1_pct": 53.46364705475425,
     "l1_esc": 19,
@@ -662,7 +664,7 @@
     "l3_votos": 25354
    },
    "2015": {
-    "part": 54.137948794785835,
+    "part": 54.37037698851213,
     "n_esc": 31,
     "l1_pct": 36.599908669841476,
     "l1_esc": 13,
@@ -675,7 +677,7 @@
     "l3_votos": 30601
    },
    "2019": {
-    "part": 55.22427938988267,
+    "part": 55.447399277056604,
     "n_esc": 31,
     "l1_pct": 39.745774092290134,
     "l1_esc": 14,
@@ -688,7 +690,7 @@
     "l3_votos": 25201
    },
    "2023": {
-    "part": 54.95261586394911,
+    "part": 55.19624462120224,
     "n_esc": 31,
     "l1_pct": 49.1795598944282,
     "l1_esc": 17,

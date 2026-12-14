@@ -21,6 +21,8 @@
    "elDiario.es, la alcaldesa de Burgos pierde la cuestión de confianza (noviembre de 2024)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 178733,
   "pob22": 173483,
@@ -28,8 +30,8 @@
   "crec96": 9.547304420309398,
   "crec22": 5250,
   "puesto": 37,
-  "m23_part": 63.509010440140976,
-  "m23_censo": 135343,
+  "m23_part": 63.76483679525222,
+  "m23_censo": 134800,
   "m23_votantes": 85955,
   "m23_esc": 27,
   "m23_may": 14,
@@ -154,8 +156,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 9.767377147768094,
-  "dif_part_23_26": 18.218777672180757,
+  "dif_part_23": 9.511550792656848,
+  "dif_part_23_26": 17.96295131706951,
   "secciones": 147,
   "secciones_mapa": 147,
   "sec_sin_m23": 0,
@@ -201,15 +203,15 @@
   },
   "sec_sin_g26": 4,
   "renta_anyo": 2024,
-  "part_q1": 56.79232350925291,
-  "part_q5": 68.65171137835338,
+  "part_q1": 57.09757442116869,
+  "part_q5": 68.89868863873738,
   "renta_q1_max": 21055.0,
   "renta_q5_min": 28741.0,
   "renta_min": 15465.0,
   "renta_max": 41227.0,
   "renta_min_sec": "Este · secc. 09-005",
   "renta_max_sec": "Oeste · secc. 08-004",
-  "part_sec_min": 45.95959595959596,
+  "part_sec_min": 46.36942675159236,
   "part_sec_max": 75.78947368421052,
   "part_sec_min_nom": "Este · secc. 09-005",
   "part_sec_max_nom": "Centro Norte · secc. 05-026",
@@ -290,7 +292,7 @@
     "l3_votos": 14127
    },
    "1999": {
-    "part": 63.54981818181818,
+    "part": 63.57478573403373,
     "n_esc": 27,
     "l1_pct": 34.697081640192096,
     "l1_esc": 10,
@@ -303,7 +305,7 @@
     "l3_votos": 9698
    },
    "2003": {
-    "part": 70.67098255345545,
+    "part": 70.72645151162708,
     "n_esc": 27,
     "l1_pct": 44.138470446026794,
     "l1_esc": 14,
@@ -316,7 +318,7 @@
     "l3_votos": 8690
    },
    "2007": {
-    "part": 66.3251123938109,
+    "part": 66.4769012082445,
     "n_esc": 27,
     "l1_pct": 47.74470465474026,
     "l1_esc": 15,
@@ -329,7 +331,7 @@
     "l3_votos": 6009
    },
    "2011": {
-    "part": 65.11226502668832,
+    "part": 65.42256292172493,
     "n_esc": 27,
     "l1_pct": 46.13709320659263,
     "l1_esc": 15,
@@ -342,7 +344,7 @@
     "l3_votos": 10424
    },
    "2015": {
-    "part": 66.21732233272729,
+    "part": 66.50685330151616,
     "n_esc": 27,
     "l1_pct": 31.41242811928855,
     "l1_esc": 10,
@@ -355,7 +357,7 @@
     "l3_votos": 18579
    },
    "2019": {
-    "part": 66.8654074912235,
+    "part": 67.15082822219956,
     "n_esc": 27,
     "l1_pct": 36.203916420522916,
     "l1_esc": 11,
@@ -368,7 +370,7 @@
     "l3_votos": 15430
    },
    "2023": {
-    "part": 63.509010440140976,
+    "part": 63.76483679525222,
     "n_esc": 27,
     "l1_pct": 35.01783310106999,
     "l1_esc": 12,

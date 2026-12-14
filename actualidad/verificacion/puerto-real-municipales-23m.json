@@ -218,23 +218,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/puerto-real-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 55,4 % del censo, 12,7 puntos",
-      "cifra": "55,4",
+      "texto": "desde 1979. En 2023 votó el 55,5 % del censo, 12,6 puntos",
+      "cifra": "55,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puerto-real-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 55,4 % del censo, 12,7 puntos menos que en",
-      "cifra": "12,7",
+      "texto": "votó el 55,5 % del censo, 12,6 puntos menos que en",
+      "cifra": "12,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puerto-real-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 51,0 % del censo; en el de",
-      "cifra": "51,0",
+      "texto": "las municipales de 2023 el 51,1 % del censo; en el de",
+      "cifra": "51,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puerto-real-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 60,1 %. Son datos de barrios,",
-      "cifra": "60,1",
+      "texto": "censo; en el de más renta, el 60,3 %. Son datos de barrios,",
+      "cifra": "60,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/puerto-real-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

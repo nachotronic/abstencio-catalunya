@@ -14,6 +14,8 @@
    "Wikipedia, Agüimes (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 34471,
   "pob22": 32067,
@@ -21,8 +23,8 @@
   "crec96": 88.53095602712754,
   "crec22": 2404,
   "puesto": 230,
-  "m23_part": 56.55372184319854,
-  "m23_censo": 26237,
+  "m23_part": 57.674816340809265,
+  "m23_censo": 25727,
   "m23_votantes": 14838,
   "m23_esc": 21,
   "m23_may": 11,
@@ -135,8 +137,8 @@
   },
   "part_m_menos": 8,
   "part_n": 12,
-  "dif_part_23": 10.326950292496782,
-  "dif_part_23_26": 19.59750150724546,
+  "dif_part_23": 9.205855794886055,
+  "dif_part_23_26": 18.476407009634734,
   "secciones": 23,
   "secciones_mapa": 23,
   "sec_sin_m23": 0,
@@ -156,9 +158,9 @@
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
   "sin_renta": true,
-  "part_sec_min": 48.04964539007092,
-  "part_sec_max": 70.77625570776256,
-  "part_sec_min_nom": "Sección 01-006",
+  "part_sec_min": 49.10233393177738,
+  "part_sec_max": 71.1825487944891,
+  "part_sec_min_nom": "Sección 01-005",
   "part_sec_max_nom": "Sección 01-021",
   "ciudad_renta_uc": NaN,
   "espana_renta_uc": 23525.663528343353,
@@ -237,7 +239,7 @@
     "l3_votos": 696
    },
    "1999": {
-    "part": 73.20039228506047,
+    "part": 73.34905660377359,
     "n_esc": 17,
     "l1_pct": 59.74469615246314,
     "l1_esc": 11,
@@ -250,7 +252,7 @@
     "l3_votos": 601
    },
    "2003": {
-    "part": 71.58745628618931,
+    "part": 72.07503607503608,
     "n_esc": 21,
     "l1_pct": 69.4448926900113,
     "l1_esc": 15,
@@ -263,7 +265,7 @@
     "l3_votos": 1248
    },
    "2007": {
-    "part": 66.81704506448291,
+    "part": 67.49219872207638,
     "n_esc": 21,
     "l1_pct": 66.52186717714622,
     "l1_esc": 15,
@@ -276,7 +278,7 @@
     "l3_votos": 1294
    },
    "2011": {
-    "part": 64.51349141455438,
+    "part": 65.32057768374574,
     "n_esc": 21,
     "l1_pct": 64.18541338300616,
     "l1_esc": 14,
@@ -289,7 +291,7 @@
     "l3_votos": 1887
    },
    "2015": {
-    "part": 63.731387857843764,
+    "part": 64.61352134607898,
     "n_esc": 21,
     "l1_pct": 72.57007767646066,
     "l1_esc": 17,
@@ -302,7 +304,7 @@
     "l3_votos": 1049
    },
    "2019": {
-    "part": 57.565592428417396,
+    "part": 58.619006953763574,
     "n_esc": 21,
     "l1_pct": 61.66947014297729,
     "l1_esc": 16,
@@ -315,7 +317,7 @@
     "l3_votos": 1073
    },
    "2023": {
-    "part": 56.55372184319854,
+    "part": 57.674816340809265,
     "n_esc": 21,
     "l1_pct": 53.58531759568807,
     "l1_esc": 14,

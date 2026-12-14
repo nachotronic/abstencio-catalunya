@@ -223,23 +223,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-llobregat-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 56,3 % del censo, 14,2 puntos",
-      "cifra": "56,3",
+      "texto": "desde 1979. En 2023 votó el 56,6 % del censo, 13,9 puntos",
+      "cifra": "56,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-llobregat-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 56,3 % del censo, 14,2 puntos menos que en",
-      "cifra": "14,2",
+      "texto": "votó el 56,6 % del censo, 13,9 puntos menos que en",
+      "cifra": "13,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-llobregat-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 50,2 % del censo; en el de",
-      "cifra": "50,2",
+      "texto": "las municipales de 2023 el 50,3 % del censo; en el de",
+      "cifra": "50,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-llobregat-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 60,4 %. Son datos de barrios,",
-      "cifra": "60,4",
+      "texto": "censo; en el de más renta, el 60,9 %. Son datos de barrios,",
+      "cifra": "60,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-llobregat-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

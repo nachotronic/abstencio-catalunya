@@ -173,28 +173,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/hospitalet-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 47,2 % del censo, 14,9 puntos",
-      "cifra": "47,2",
+      "texto": "desde 1979. En 2023 votó el 47,5 % del censo, 14,6 puntos",
+      "cifra": "47,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/hospitalet-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 47,2 % del censo, 14,9 puntos menos que en",
-      "cifra": "14,9",
+      "texto": "votó el 47,5 % del censo, 14,6 puntos menos que en",
+      "cifra": "14,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/hospitalet-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 37,8 % del censo; en el de",
-      "cifra": "37,8",
+      "texto": "las municipales de 2023 el 38,0 % del censo; en el de",
+      "cifra": "38,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/hospitalet-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 54,6 %. La sección que menos",
-      "cifra": "54,6",
+      "texto": "censo; en el de más renta, el 54,9 %. La sección que menos",
+      "cifra": "54,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/hospitalet-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
-      "texto": "Torrassa, se quedó en el 31,2 %. Son datos de barrios,",
-      "cifra": "31,2",
+      "texto": "Torrassa, se quedó en el 31,6 %. Son datos de barrios,",
+      "cifra": "31,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/hospitalet-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {

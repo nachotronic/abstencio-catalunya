@@ -178,23 +178,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/albacete-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 66,0 % del censo, 7,1 puntos",
-      "cifra": "66,0",
+      "texto": "desde 1979. En 2023 votó el 66,2 % del censo, 7,0 puntos",
+      "cifra": "66,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/albacete-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 66,0 % del censo, 7,1 puntos menos que en",
-      "cifra": "7,1",
+      "texto": "votó el 66,2 % del censo, 7,0 puntos menos que en",
+      "cifra": "7,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/albacete-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 58,0 % del censo; en el de",
-      "cifra": "58,0",
+      "texto": "las municipales de 2023 el 58,2 % del censo; en el de",
+      "cifra": "58,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/albacete-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 72,1 %. Son datos de barrios,",
-      "cifra": "72,1",
+      "texto": "censo; en el de más renta, el 72,2 %. Son datos de barrios,",
+      "cifra": "72,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/albacete-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

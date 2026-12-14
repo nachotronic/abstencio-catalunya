@@ -188,23 +188,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/san-javier-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 56,8 % del censo, 13,0 puntos",
-      "cifra": "56,8",
+      "texto": "desde 1979. En 2023 votó el 58,7 % del censo, 11,0 puntos",
+      "cifra": "58,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-javier-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 56,8 % del censo, 13,0 puntos menos que en",
-      "cifra": "13,0",
+      "texto": "votó el 58,7 % del censo, 11,0 puntos menos que en",
+      "cifra": "11,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-javier-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 55,5 % del censo; en el de",
-      "cifra": "55,5",
+      "texto": "las municipales de 2023 el 56,6 % del censo; en el de",
+      "cifra": "56,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-javier-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 62,0 %. Son datos de barrios,",
-      "cifra": "62,0",
+      "texto": "censo; en el de más renta, el 63,1 %. Son datos de barrios,",
+      "cifra": "63,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/san-javier-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

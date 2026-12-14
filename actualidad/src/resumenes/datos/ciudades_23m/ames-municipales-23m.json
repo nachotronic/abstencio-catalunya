@@ -18,6 +18,8 @@
    "Enfoques, el PSOE gobernará en solitario en Ames (15 de junio de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 33672,
   "pob22": 32095,
@@ -25,8 +27,8 @@
   "crec96": 153.4015653220951,
   "crec22": 1577,
   "puesto": 237,
-  "m23_part": 56.736825320896116,
-  "m23_censo": 25086,
+  "m23_part": 57.000400480576694,
+  "m23_censo": 24970,
   "m23_votantes": 14233,
   "m23_esc": 21,
   "m23_may": 11,
@@ -133,8 +135,8 @@
   },
   "part_m_menos": 9,
   "part_n": 12,
-  "dif_part_23": 17.895793325213248,
-  "dif_part_23_26": 25.596867318463296,
+  "dif_part_23": 17.63221816553267,
+  "dif_part_23_26": 25.33329215878272,
   "secciones": 20,
   "secciones_mapa": 20,
   "sec_sin_m23": 0,
@@ -151,16 +153,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 53.32100477731546,
-  "part_q5": 61.48548942449582,
+  "part_q1": 53.56037151702786,
+  "part_q5": 61.758893280632414,
   "renta_q1_max": 21265.0,
   "renta_q5_min": 27251.0,
   "renta_min": 20209.0,
   "renta_max": 36532.0,
   "renta_min_sec": "Sección 03-009",
   "renta_max_sec": "Sección 03-010",
-  "part_sec_min": 48.62104187946885,
-  "part_sec_max": 72.59158751696066,
+  "part_sec_min": 48.92086330935252,
+  "part_sec_max": 72.78911564625851,
   "part_sec_min_nom": "Sección 03-002",
   "part_sec_max_nom": "Sección 01-003",
   "ciudad_renta_uc": 23737.90119661211,
@@ -240,7 +242,7 @@
     "l3_votos": 648
    },
    "1999": {
-    "part": 63.74416647540357,
+    "part": 63.84674329501916,
     "n_esc": 17,
     "l1_pct": 52.8343023255814,
     "l1_esc": 10,
@@ -253,7 +255,7 @@
     "l3_votos": 1554
    },
    "2003": {
-    "part": 66.44081538105165,
+    "part": 66.59894351889476,
     "n_esc": 17,
     "l1_pct": 40.93191226988461,
     "l1_esc": 8,
@@ -266,7 +268,7 @@
     "l3_votos": 2779
    },
    "2007": {
-    "part": 58.877182713881574,
+    "part": 59.20639591916814,
     "n_esc": 21,
     "l1_pct": 38.55985297803024,
     "l1_esc": 9,
@@ -279,7 +281,7 @@
     "l3_votos": 2731
    },
    "2011": {
-    "part": 62.587767923133775,
+    "part": 62.98930729893073,
     "n_esc": 21,
     "l1_pct": 44.922377887163954,
     "l1_esc": 11,
@@ -292,7 +294,7 @@
     "l3_votos": 2148
    },
    "2015": {
-    "part": 61.14198871037777,
+    "part": 61.51325848586781,
     "n_esc": 21,
     "l1_pct": 18.259608411892675,
     "l1_esc": 4,
@@ -305,7 +307,7 @@
     "l3_votos": 2474
    },
    "2019": {
-    "part": 58.40576725025747,
+    "part": 58.70321298443193,
     "n_esc": 21,
     "l1_pct": 32.704941445301344,
     "l1_esc": 8,
@@ -318,7 +320,7 @@
     "l3_votos": 2158
    },
    "2023": {
-    "part": 56.736825320896116,
+    "part": 57.000400480576694,
     "n_esc": 21,
     "l1_pct": 32.60590500641849,
     "l1_esc": 8,

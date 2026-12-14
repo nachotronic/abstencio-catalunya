@@ -18,6 +18,8 @@
    "BOE, Real Decreto 605/2023 de nombramiento del presidente (8-7-2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 86675,
   "pob22": 85170,
@@ -25,8 +27,8 @@
   "crec96": 45.48643749160737,
   "crec22": 1505,
   "puesto": 87,
-  "m23_part": 54.300189993666876,
-  "m23_censo": 55265,
+  "m23_part": 54.376936597387065,
+  "m23_censo": 55187,
   "m23_votantes": 30009,
   "m23_esc": 25,
   "m23_may": 13,
@@ -134,8 +136,8 @@
   },
   "part_m_menos": 5,
   "part_n": 12,
-  "dif_part_23": -4.486953366287004,
-  "dif_part_23_26": 16.31430580465245,
+  "dif_part_23": -4.5636999700071925,
+  "dif_part_23_26": 16.23755920093226,
   "secciones": 44,
   "secciones_mapa": 44,
   "sec_sin_m23": 0,
@@ -153,8 +155,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 40.5009405009405,
-  "part_q5": 61.926894595872064,
+  "part_q1": 40.512972865914044,
+  "part_q5": 62.063792831201646,
   "renta_q1_max": 13750.0,
   "renta_q5_min": 30477.0,
   "renta_min": 9943.0,
@@ -242,7 +244,7 @@
     "l3_votos": 4072
    },
    "1999": {
-    "part": 60.396060484636315,
+    "part": 60.453432407329224,
     "n_esc": 25,
     "l1_pct": 25.931894618834082,
     "l1_esc": 7,
@@ -255,7 +257,7 @@
     "l3_votos": 5338
    },
    "2003": {
-    "part": 57.561292681440555,
+    "part": 57.64090881353864,
     "n_esc": 25,
     "l1_pct": 55.01933927114013,
     "l1_esc": 15,
@@ -268,7 +270,7 @@
     "l3_votos": 3379
    },
    "2007": {
-    "part": 57.59041420353894,
+    "part": 57.69721623992981,
     "n_esc": 25,
     "l1_pct": 55.9641317948005,
     "l1_esc": 15,
@@ -281,7 +283,7 @@
     "l3_votos": 5246
    },
    "2011": {
-    "part": 62.01109624616353,
+    "part": 62.152942104432874,
     "n_esc": 25,
     "l1_pct": 53.92581193292937,
     "l1_esc": 15,
@@ -294,7 +296,7 @@
     "l3_votos": 2661
    },
    "2015": {
-    "part": 60.40199503110231,
+    "part": 60.51503752362772,
     "n_esc": 25,
     "l1_pct": 42.752919810877664,
     "l1_esc": 12,
@@ -307,7 +309,7 @@
     "l3_votos": 4013
    },
    "2019": {
-    "part": 63.29223408170777,
+    "part": 63.40775428181634,
     "n_esc": 25,
     "l1_pct": 37.716708083613504,
     "l1_esc": 10,
@@ -320,7 +322,7 @@
     "l3_votos": 4928
    },
    "2023": {
-    "part": 54.300189993666876,
+    "part": 54.376936597387065,
     "n_esc": 25,
     "l1_pct": 52.69126607989167,
     "l1_esc": 14,

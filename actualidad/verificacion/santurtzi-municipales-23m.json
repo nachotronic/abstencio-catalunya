@@ -228,23 +228,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santurtzi-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 57,9 % del censo, 8,9 puntos",
-      "cifra": "57,9",
+      "texto": "desde 1979. En 2023 votó el 58,0 % del censo, 8,8 puntos",
+      "cifra": "58,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santurtzi-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 57,9 % del censo, 8,9 puntos menos que en",
-      "cifra": "8,9",
+      "texto": "votó el 58,0 % del censo, 8,8 puntos menos que en",
+      "cifra": "8,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santurtzi-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 52,5 % del censo; en el de",
-      "cifra": "52,5",
+      "texto": "las municipales de 2023 el 52,6 % del censo; en el de",
+      "cifra": "52,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santurtzi-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 60,2 %. Son datos de barrios,",
-      "cifra": "60,2",
+      "texto": "censo; en el de más renta, el 60,3 %. Son datos de barrios,",
+      "cifra": "60,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santurtzi-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

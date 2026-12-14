@@ -1769,7 +1769,8 @@ PIEZAS = [
         lugar='Comunidad de Madrid',
     ),
     dict(
-        slug='participacion-navarra-municipios-29n', fecha='2026-11-04', actualizado='2026-11-05 07:32',
+        slug='participacion-navarra-municipios-29n', fecha='2026-11-04', actualizado='2026-12-14 13:30',
+        correcciones='14-12-2026: el censo de las municipales de 2023 contaba dos veces a los extranjeros inscritos para votar (el censo del INE que da Interior ya los incluye). Corregido, en los municipios con más voto a EH Bildu la participación municipal pasa del 65,2 % al 65,4 %, y en los de menos, del 70,6 % al 71,1 %; la distancia, de 5,4 a 5,6 puntos. Las generales no cambian.',
         titulo='En la Navarra donde EH Bildu pasa del 40 % votó el 64 %; donde no llega al 15 %, el 71 %: el mapa de la participación, pueblo a pueblo', serie='29n', figura=0,
         descripcion='Fontellas votó un 80,9 % y Olazti un 59,9 %. En Navarra la participación apenas va ligada a la renta; al voto a EH Bildu, bastante más. Pamplona votó el 70,2 %, y a su alrededor la participación bajó respecto a 2019.',
         compara='La participación en las generales de julio de 2023 y de noviembre de 2019 y en las municipales de mayo de 2023 en los 86 municipios navarros de 1.000 habitantes o más, con su voto a EH Bildu y su renta.',
@@ -3454,8 +3455,8 @@ PIEZAS += [
     ),
     dict(
         slug='quien-vota-barrios-renta-edad-inmigracion', fecha='2026-10-28',
-        actualizado='2026-11-12 08:15',
-        correcciones='12-11-2026: el recuento de secciones y municipios ganados en 2023 sumaba UPN al PP y daba a la segunda fuerza las secciones donde ganaron listas sin código propio en el mapa (Teruel Existe, Nueva Canarias, la CUP…). Ahora cuenta cada lista por separado: el PP ganó en 18.008 secciones, no 18.243, y en 4.445 municipios, no 4.553; el PSOE, en 16.157 secciones, no 16.044, y en 2.667 municipios, no 2.624; UPN, en 48 secciones y 15 municipios. Vox había ganado en 1.883 secciones en 2019, no 1.868, y 1.724 pasaron al PP, no 1.711.',
+        actualizado='2026-12-14 13:30',
+        correcciones='12-11-2026: el recuento de secciones y municipios ganados en 2023 sumaba UPN al PP y daba a la segunda fuerza las secciones donde ganaron listas sin código propio en el mapa (Teruel Existe, Nueva Canarias, la CUP…). Ahora cuenta cada lista por separado: el PP ganó en 18.008 secciones, no 18.243, y en 4.445 municipios, no 4.553; el PSOE, en 16.157 secciones, no 16.044, y en 2.667 municipios, no 2.624; UPN, en 48 secciones y 15 municipios. Vox había ganado en 1.883 secciones en 2019, no 1.868, y 1.724 pasaron al PP, no 1.711. 14-12-2026: el censo de las municipales contaba dos veces a los extranjeros inscritos para votar (el censo del INE que da Interior ya los incluye). Corregido, la distancia entre barrios en las municipales de 2011 pasa de 3,8 a 3,4 puntos, y en las de 2023 sigue en 11,9 (58,9 % frente a 70,8 %, antes 58,1 % y 70,1 %).',
         titulo='En los barrios ricos se vota 15 puntos más que en los pobres, y en las europeas, 22: quién vota en España según la renta, la edad y la inmigración', serie='29n',
         descripcion='En el 10% de secciones censales con más renta votó el 77,8% en las generales de 2023; en el 10% más pobre, el 62,6%. La distancia era de 7,9 puntos en 2004. Vox saca más en los barrios jóvenes y la inmigración baja la participación, pero no sube el voto a Vox.',
         compara='La participación y el voto en las elecciones al Congreso de 2004 a 2023, y en las municipales y europeas recientes, en las 36.462 secciones censales de España, agrupadas en diez tramos con el mismo censo según la renta, la pobreza, la edad media, la población extranjera, los estudios y el paro que el INE mide en cada sección.',
@@ -6463,10 +6464,12 @@ ANTETITULOS['mesa-congreso-pp-vox-cuentas-23d'] = 'La Mesa del Congreso'
 PIEZAS += [dict(
     slug='participacion-municipales-pueblos-ciudades-23m', fecha='2026-12-11',
     titulo='En las ciudades se vota 8,4 puntos menos al alcalde que al Gobierno', serie='29n', figura=0,
-    descripcion='En los municipios de más de 20.000 habitantes, en mayo de 2023 votó el 61,5 % del censo para elegir alcalde; dos meses después, el 69,8 % para elegir Gobierno. En los pueblos de menos de 1.000 habitantes pasa lo contrario: se vota más al alcalde.',
+    descripcion='En los municipios de más de 20.000 habitantes, en mayo de 2023 votó el 61,4 % del censo para elegir alcalde; dos meses después, el 69,7 % para elegir Gobierno. En los pueblos de menos de 1.000 habitantes pasa lo contrario: se vota más al alcalde.',
+    actualizado='2026-12-14 13:30',
+    correcciones='14-12-2026: el censo de las municipales contaba dos veces a los extranjeros inscritos para votar (el censo del INE que da Interior ya los incluye), y la pieza lo compensaba ajustando cada provincia al censo oficial. Ahora se usa el censo de Interior tal cual, municipio a municipio. En las ciudades de más de 20.000 habitantes, la participación municipal pasa del 61,5 % al 61,4 % y la de las generales, del 69,8 % al 69,7 %; la diferencia sigue en 8,4 puntos. Cambian algo más los municipios con muchos extranjeros inscritos.',
     compara='La participación en las municipales de mayo de 2023 frente a las generales de julio de 2023 en cada municipio, por tamaño.',
-    limites='Generales y municipales tienen censos algo distintos: el de las municipales incluye a los extranjeros con derecho a voto que se inscribieron. El censo de las mesas de las municipales se ajusta, provincia a provincia, al oficial del INE; dentro de cada provincia puede haber pequeñas diferencias. Comparación descriptiva: no explica por qué se vota más o menos.',
-    calculo='Participación = votantes (blancos, nulos y votos a candidaturas) / censo. Municipales: censo de las mesas por el factor de su provincia (censo oficial del INE / suma de las mesas). Generales de 2023 sin voto exterior. Tamaño: padrón a 1-1-2022. Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).',
+    limites='Generales y municipales tienen censos algo distintos: el de las municipales incluye a los extranjeros con derecho a voto que se inscribieron. Comparación descriptiva: no explica por qué se vota más o menos.',
+    calculo='Participación = votantes (blancos, nulos y votos a candidaturas) / censo. Municipales: censo de las mesas de Interior (el censo del INE, que ya incluye a los extranjeros inscritos). Generales de 2023 sin voto exterior. Tamaño: padrón a 1-1-2022. Script: actualidad/src/resumenes/municipales_23m.py (datos de municipales_23m_datos.py).',
     fuentes=[INTERIOR, ('https://www.ine.es/prensa/elec_mayo_2023.pdf', 'INE, nota de prensa: electores de las elecciones de mayo de 2023'), ('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],
     enlaces=[], lugar='España')]
 ANTETITULOS['participacion-municipales-pueblos-ciudades-23m'] = 'Municipales y generales'

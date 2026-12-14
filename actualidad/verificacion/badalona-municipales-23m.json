@@ -153,13 +153,13 @@
       "calculo": "[c[2] for c in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['08']['c'] if c[0] == 'PP'][0]"
     },
     {
-      "texto": "de consumo votó en 2023 el 46,4 % del censo; en el de",
-      "cifra": "46,4",
+      "texto": "de consumo votó en 2023 el 46,5 % del censo; en el de",
+      "cifra": "46,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 64,4 %. La sección más pobre",
-      "cifra": "64,4",
+      "texto": "censo; en el de más renta, el 64,9 %. La sección más pobre",
+      "cifra": "64,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {
@@ -168,8 +168,8 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"part_sec_min\"])"
     },
     {
-      "texto": "censo. En una del Gorg, el 70,2 %.",
-      "cifra": "70,2",
+      "texto": "censo. En una del Gorg, el 71,6 %.",
+      "cifra": "71,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badalona-municipales-23m.json')['variables'][\"part_sec_max\"])"
     },
     {

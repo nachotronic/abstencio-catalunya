@@ -218,23 +218,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 61,2 % del censo, 10,4 puntos",
-      "cifra": "61,2",
+      "texto": "desde 1979. En 2023 votó el 61,4 % del censo, 10,3 puntos",
+      "cifra": "61,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 61,2 % del censo, 10,4 puntos menos que en",
-      "cifra": "10,4",
+      "texto": "votó el 61,4 % del censo, 10,3 puntos menos que en",
+      "cifra": "10,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 43,9 % del censo; en el de",
-      "cifra": "43,9",
+      "texto": "las municipales de 2023 el 44,0 % del censo; en el de",
+      "cifra": "44,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 73,5 %. La sección que menos",
-      "cifra": "73,5",
+      "texto": "censo; en el de más renta, el 73,8 %. La sección que menos",
+      "cifra": "73,8",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sevilla-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

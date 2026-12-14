@@ -198,23 +198,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/toledo-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 69,8 % del censo, 7,4 puntos",
-      "cifra": "69,8",
+      "texto": "desde 1979. En 2023 votó el 70,1 % del censo, 7,1 puntos",
+      "cifra": "70,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/toledo-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 69,8 % del censo, 7,4 puntos menos que en",
-      "cifra": "7,4",
+      "texto": "votó el 70,1 % del censo, 7,1 puntos menos que en",
+      "cifra": "7,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/toledo-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 62,1 % del censo; en el de",
-      "cifra": "62,1",
+      "texto": "las municipales de 2023 el 62,4 % del censo; en el de",
+      "cifra": "62,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/toledo-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 75,9 %. Son datos de barrios,",
-      "cifra": "75,9",
+      "texto": "censo; en el de más renta, el 76,1 %. Son datos de barrios,",
+      "cifra": "76,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/toledo-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

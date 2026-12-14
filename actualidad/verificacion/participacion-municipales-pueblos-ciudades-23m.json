@@ -10,38 +10,38 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['DIF20'])"
     },
     {
-      "texto": "habitantes, en mayo de 2023 votó el 61,5 % del censo para elegir",
-      "cifra": "61,5",
+      "texto": "habitantes, en mayo de 2023 votó el 61,4 % del censo para elegir",
+      "cifra": "61,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PM20'])"
     },
     {
-      "texto": "alcalde; dos meses después, el 69,8 % para elegir Gobierno.",
-      "cifra": "69,8",
+      "texto": "alcalde; dos meses después, el 69,7 % para elegir Gobierno.",
+      "cifra": "69,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PG20'])"
     },
     {
-      "texto": "casi el mismo censo. En los 415 municipios de más de",
-      "cifra": "415",
+      "texto": "casi el mismo censo. En los 417 municipios de más de",
+      "cifra": "417",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['N20'])"
     },
     {
-      "texto": "la participación fue del 61,5 % en las municipales",
-      "cifra": "61,5",
+      "texto": "la participación fue del 61,4 % en las municipales",
+      "cifra": "61,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PM20'])"
     },
     {
-      "texto": "en las municipales y del 69,8 % en las generales:",
-      "cifra": "69,8",
+      "texto": "en las municipales y del 69,7 % en las generales:",
+      "cifra": "69,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PG20'])"
     },
     {
-      "texto": "69,8 % en las generales: 8,4 puntos menos para elegir",
+      "texto": "69,7 % en las generales: 8,4 puntos menos para elegir",
       "cifra": "8,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['DIF20'])"
     },
     {
-      "texto": "1.000 habitantes votó el 78,8 % en las municipales",
-      "cifra": "78,8",
+      "texto": "1.000 habitantes votó el 79,3 % en las municipales",
+      "cifra": "79,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PMP'])"
     },
     {
@@ -50,19 +50,14 @@
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['PGP'])"
     },
     {
-      "texto": "las generales. En total, en 4.443 de los 8.084 municipios",
-      "cifra": "4.443",
+      "texto": "las generales. En total, en 4.503 de los 8.086 municipios",
+      "cifra": "4.503",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['N_MAS'])"
     },
     {
-      "texto": "En total, en 4.443 de los 8.084 municipios votó más",
-      "cifra": "8.084",
+      "texto": "En total, en 4.503 de los 8.086 municipios votó más",
+      "cifra": "8.086",
       "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['N_P'])"
-    },
-    {
-      "texto": "de las municipales es un 1,5 % mayor que el oficial,",
-      "cifra": "1,5",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/municipales_23m.json')['variables']['participacion']['SOBRE'])"
     }
   ],
   "externas": [
@@ -81,11 +76,11 @@
       "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
     },
     {
-      "texto": "415 municipios de más de 20.000 habitantes, donde vive",
+      "texto": "417 municipios de más de 20.000 habitantes, donde vive",
       "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
     },
     {
-      "texto": "los municipios de menos de 1.000 habitantes votó el 78,8",
+      "texto": "los municipios de menos de 1.000 habitantes votó el 79,3",
       "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
     },
     {

@@ -158,23 +158,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables']['n_mun']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 61,4 % del censo, 11,0 puntos",
-      "cifra": "61,4",
+      "texto": "desde 1979. En 2023 votó el 65,3 % del censo, 7,1 puntos",
+      "cifra": "65,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 61,4 % del censo, 11,0 puntos menos que en",
-      "cifra": "11,0",
+      "texto": "votó el 65,3 % del censo, 7,1 puntos menos que en",
+      "cifra": "7,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 48,1 % del censo; en el de",
-      "cifra": "48,1",
+      "texto": "las municipales de 2023 el 53,7 % del censo; en el de",
+      "cifra": "53,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 72,0 %. Son datos de barrios,",
-      "cifra": "72,0",
+      "texto": "censo; en el de más renta, el 73,9 %. Son datos de barrios,",
+      "cifra": "73,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/torrejon-de-ardoz-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

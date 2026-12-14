@@ -22,6 +22,8 @@
    "Última Hora, Ferran Montero releva a Miquel Oliver (8-10-2026)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 49785,
   "pob22": 45352,
@@ -29,8 +31,8 @@
   "crec96": 65.85048970617629,
   "crec22": 4433,
   "puesto": 154,
-  "m23_part": 54.52980132450331,
-  "m23_censo": 30200,
+  "m23_part": 55.337880977183374,
+  "m23_censo": 29759,
   "m23_votantes": 16468,
   "m23_esc": 21,
   "m23_may": 11,
@@ -137,10 +139,10 @@
    "UCD": 2,
    "PP": 12
   },
-  "part_m_menos": 9,
+  "part_m_menos": 8,
   "part_n": 12,
-  "dif_part_23": 4.792174825411507,
-  "dif_part_23_26": 15.082824213516773,
+  "dif_part_23": 3.9840951727314433,
+  "dif_part_23_26": 14.274744560836709,
   "secciones": 24,
   "secciones_mapa": 24,
   "sec_sin_m23": 0,
@@ -160,17 +162,17 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 51.28620255441626,
-  "part_q5": 59.053003533568905,
+  "part_q1": 52.3215268856671,
+  "part_q5": 59.848159289500074,
   "renta_q1_max": 20891.0,
   "renta_q5_min": 24569.0,
   "renta_min": 18952.0,
   "renta_max": 26620.0,
   "renta_min_sec": "Sección 04-003",
   "renta_max_sec": "Sección 04-004",
-  "part_sec_min": 41.06583072100314,
-  "part_sec_max": 63.13645621181263,
-  "part_sec_min_nom": "Sección 07-002",
+  "part_sec_min": 43.44205412907703,
+  "part_sec_max": 63.45957011258956,
+  "part_sec_min_nom": "Sección 06-001",
   "part_sec_max_nom": "Sección 02-002",
   "ciudad_renta_uc": 22525.83708200432,
   "espana_renta_uc": 23525.663528343353,
@@ -249,7 +251,7 @@
     "l3_votos": 1791
    },
    "1999": {
-    "part": 56.02209047348331,
+    "part": 56.37002533300645,
     "n_esc": 21,
     "l1_pct": 33.099927060539756,
     "l1_esc": 8,
@@ -262,7 +264,7 @@
     "l3_votos": 1534
    },
    "2003": {
-    "part": 60.78734079505982,
+    "part": 61.45861786397159,
     "n_esc": 21,
     "l1_pct": 35.84677162343043,
     "l1_esc": 9,
@@ -275,7 +277,7 @@
     "l3_votos": 1697
    },
    "2007": {
-    "part": 59.19378190962432,
+    "part": 60.09593068234566,
     "n_esc": 21,
     "l1_pct": 43.671172627902465,
     "l1_esc": 10,
@@ -288,7 +290,7 @@
     "l3_votos": 2072
    },
    "2011": {
-    "part": 57.556497175141246,
+    "part": 58.64641720951371,
     "n_esc": 21,
     "l1_pct": 40.38888163904476,
     "l1_esc": 11,
@@ -301,7 +303,7 @@
     "l3_votos": 1616
    },
    "2015": {
-    "part": 56.58070333633904,
+    "part": 57.554299970648664,
     "n_esc": 21,
     "l1_pct": 22.520834679242846,
     "l1_esc": 5,
@@ -314,7 +316,7 @@
     "l3_votos": 2670
    },
    "2019": {
-    "part": 52.75423728813559,
+    "part": 53.55581766460834,
     "n_esc": 21,
     "l1_pct": 25.619295958279007,
     "l1_esc": 6,
@@ -327,7 +329,7 @@
     "l3_votos": 2363
    },
    "2023": {
-    "part": 54.52980132450331,
+    "part": 55.337880977183374,
     "n_esc": 21,
     "l1_pct": 28.003679852805888,
     "l1_esc": 7,

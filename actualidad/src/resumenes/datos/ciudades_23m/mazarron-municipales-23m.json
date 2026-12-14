@@ -18,6 +18,8 @@
    "Camposol Today, UIDM y PSOE renuevan su pacto en Mazarrón (junio de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 36035,
   "pob22": 33700,
@@ -25,8 +27,8 @@
   "crec96": 123.23751703630279,
   "crec22": 2335,
   "puesto": 221,
-  "m23_part": 55.99390127692015,
-  "m23_censo": 20988,
+  "m23_part": 61.36814621409922,
+  "m23_censo": 19150,
   "m23_votantes": 11752,
   "m23_esc": 21,
   "m23_may": 11,
@@ -130,8 +132,8 @@
   },
   "part_m_menos": 8,
   "part_n": 12,
-  "dif_part_23": 7.770872433082737,
-  "dif_part_23_26": 18.645567934024633,
+  "dif_part_23": 2.3966274959036653,
+  "dif_part_23_26": 13.271322996845562,
   "secciones": 21,
   "secciones_mapa": 21,
   "sec_sin_m23": 0,
@@ -151,17 +153,17 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 55.835817473056636,
-  "part_q5": 57.62147770135345,
+  "part_q1": 58.91604161625938,
+  "part_q5": 64.6824408468244,
   "renta_q1_max": 15229.0,
   "renta_q5_min": 19531.0,
   "renta_min": 13973.0,
   "renta_max": 20427.0,
   "renta_min_sec": "Sección 01-014",
   "renta_max_sec": "Sección 01-005",
-  "part_sec_min": 36.66237113402062,
-  "part_sec_max": 69.63402571711177,
-  "part_sec_min_nom": "Sección 01-010",
+  "part_sec_min": 46.02272727272727,
+  "part_sec_max": 71.47208121827411,
+  "part_sec_min_nom": "Sección 01-016",
   "part_sec_max_nom": "Sección 01-001",
   "ciudad_renta_uc": 16893.70217835262,
   "espana_renta_uc": 23525.663528343353,
@@ -240,7 +242,7 @@
     "l3_votos": 1735
    },
    "1999": {
-    "part": 68.77577029762351,
+    "part": 69.44213155703581,
     "n_esc": 17,
     "l1_pct": 36.69866490124683,
     "l1_esc": 7,
@@ -253,7 +255,7 @@
     "l3_votos": 2289
    },
    "2003": {
-    "part": 64.35331230283911,
+    "part": 66.99965788573384,
     "n_esc": 21,
     "l1_pct": 40.089341367130686,
     "l1_esc": 9,
@@ -266,7 +268,7 @@
     "l3_votos": 1320
    },
    "2007": {
-    "part": 60.0330595071128,
+    "part": 68.61117471948707,
     "n_esc": 21,
     "l1_pct": 49.472885215484524,
     "l1_esc": 12,
@@ -279,7 +281,7 @@
     "l3_votos": 846
    },
    "2011": {
-    "part": 55.042727231184024,
+    "part": 65.1433207138994,
     "n_esc": 21,
     "l1_pct": 36.11537805086192,
     "l1_esc": 8,
@@ -292,7 +294,7 @@
     "l3_votos": 2107
    },
    "2015": {
-    "part": 49.71710859652086,
+    "part": 59.841439243787164,
     "n_esc": 21,
     "l1_pct": 29.87974904147787,
     "l1_esc": 7,
@@ -305,7 +307,7 @@
     "l3_votos": 1587
    },
    "2019": {
-    "part": 46.80379108691268,
+    "part": 56.52428035653402,
     "n_esc": 21,
     "l1_pct": 24.717427494961886,
     "l1_esc": 7,
@@ -318,7 +320,7 @@
     "l3_votos": 2207
    },
    "2023": {
-    "part": 55.99390127692015,
+    "part": 61.36814621409922,
     "n_esc": 21,
     "l1_pct": 31.645459299285342,
     "l1_esc": 8,

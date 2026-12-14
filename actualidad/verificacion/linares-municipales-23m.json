@@ -203,18 +203,18 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 57,5 % del censo, 11,1 puntos",
+      "texto": "desde 1979. En 2023 votó el 57,5 % del censo, 11,0 puntos",
       "cifra": "57,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 57,5 % del censo, 11,1 puntos menos que en",
-      "cifra": "11,1",
+      "texto": "votó el 57,5 % del censo, 11,0 puntos menos que en",
+      "cifra": "11,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 47,1 % del censo; en el de",
-      "cifra": "47,1",
+      "texto": "las municipales de 2023 el 47,2 % del censo; en el de",
+      "cifra": "47,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/linares-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {

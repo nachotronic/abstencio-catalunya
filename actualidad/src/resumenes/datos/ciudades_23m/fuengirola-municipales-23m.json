@@ -14,6 +14,8 @@
    "Wikipedia, Fuengirola (alcaldes desde 1979)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 86227,
   "pob22": 83226,
@@ -21,8 +23,8 @@
   "crec96": 106.71493299451012,
   "crec22": 3001,
   "puesto": 89,
-  "m23_part": 50.12779220779221,
-  "m23_censo": 48125,
+  "m23_part": 52.64145591027124,
+  "m23_censo": 45827,
   "m23_votantes": 24124,
   "m23_esc": 25,
   "m23_may": 13,
@@ -121,8 +123,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 16.86699910034666,
-  "dif_part_23_26": 25.618740171393227,
+  "dif_part_23": 14.353335397867632,
+  "dif_part_23_26": 23.1050764689142,
   "secciones": 39,
   "secciones_mapa": 39,
   "sec_sin_m23": 0,
@@ -139,16 +141,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 50.76148854456363,
-  "part_q5": 50.79763218621451,
+  "part_q1": 51.71343766864544,
+  "part_q5": 54.19030290056727,
   "renta_q1_max": 16897.0,
   "renta_q5_min": 20650.0,
   "renta_min": 12751.0,
   "renta_max": 24768.0,
   "renta_min_sec": "Sección 01-010",
   "renta_max_sec": "Sección 01-026",
-  "part_sec_min": 38.507718696397944,
-  "part_sec_max": 60.45548654244306,
+  "part_sec_min": 42.17942696101456,
+  "part_sec_max": 62.93103448275862,
   "part_sec_min_nom": "Sección 03-004",
   "part_sec_max_nom": "Sección 01-011",
   "ciudad_renta_uc": 19196.60984195317,
@@ -228,7 +230,7 @@
     "l3_votos": 1918
    },
    "1999": {
-    "part": 61.38052141023909,
+    "part": 64.1717271571812,
     "n_esc": 21,
     "l1_pct": 43.91445179038914,
     "l1_esc": 11,
@@ -241,7 +243,7 @@
     "l3_votos": 3093
    },
    "2003": {
-    "part": 59.236835038207076,
+    "part": 63.45520163188451,
     "n_esc": 25,
     "l1_pct": 54.89310573417302,
     "l1_esc": 16,
@@ -254,7 +256,7 @@
     "l3_votos": 1365
    },
    "2007": {
-    "part": 52.18115958132403,
+    "part": 56.542573685224426,
     "n_esc": 25,
     "l1_pct": 57.97572234570012,
     "l1_esc": 16,
@@ -267,7 +269,7 @@
     "l3_votos": 1549
    },
    "2011": {
-    "part": 53.742572564442355,
+    "part": 58.333333333333336,
     "n_esc": 25,
     "l1_pct": 64.48300853599613,
     "l1_esc": 18,
@@ -280,7 +282,7 @@
     "l3_votos": 2122
    },
    "2015": {
-    "part": 48.215738932291664,
+    "part": 52.10861917326297,
     "n_esc": 25,
     "l1_pct": 49.6595165134491,
     "l1_esc": 14,
@@ -293,7 +295,7 @@
     "l3_votos": 2341
    },
    "2019": {
-    "part": 49.747602732783264,
+    "part": 53.50733738906696,
     "n_esc": 25,
     "l1_pct": 51.1217751527829,
     "l1_esc": 15,
@@ -306,7 +308,7 @@
     "l3_votos": 2409
    },
    "2023": {
-    "part": 50.12779220779221,
+    "part": 52.64145591027124,
     "n_esc": 25,
     "l1_pct": 55.67526935605112,
     "l1_esc": 15,

@@ -18,6 +18,8 @@
    "EFE en Vivir Ediciones, acuerdo del PSOE y Cuenca Nos Une (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 53781,
   "pob22": 53389,
@@ -25,8 +27,8 @@
   "crec96": 22.975784876409122,
   "crec22": 392,
   "puesto": 145,
-  "m23_part": 65.7763671875,
-  "m23_censo": 40960,
+  "m23_part": 66.2258492699474,
+  "m23_censo": 40682,
   "m23_votantes": 26942,
   "m23_esc": 25,
   "m23_may": 13,
@@ -80,9 +82,9 @@
    "2023": "PSOE"
   },
   "mun_cuenta": {
+   "PP": 5,
    "UCD": 1,
-   "PSOE": 6,
-   "PP": 5
+   "PSOE": 6
   },
   "g26_part": 81.32107065203809,
   "g26_g1": "PP",
@@ -127,14 +129,14 @@
   "gen_n_psoe": 4,
   "gen_n": 17,
   "gen_cuenta": {
+   "PP": 11,
    "UCD": 2,
-   "PSOE": 4,
-   "PP": 11
+   "PSOE": 4
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 6.988061843959002,
-  "dif_part_23_26": 15.544703464538088,
+  "dif_part_23": 6.538579761511599,
+  "dif_part_23_26": 15.095221382090685,
   "secciones": 36,
   "secciones_mapa": 36,
   "sec_sin_m23": 0,
@@ -152,16 +154,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 60.239651416122,
-  "part_q5": 69.36482788419991,
+  "part_q1": 60.9478324761205,
+  "part_q5": 69.59537572254335,
   "renta_q1_max": 19756.0,
   "renta_q5_min": 25661.0,
   "renta_min": 14883.0,
   "renta_max": 30495.0,
   "renta_min_sec": "Sección 04-014",
   "renta_max_sec": "Sección 03-005",
-  "part_sec_min": 49.49832775919732,
-  "part_sec_max": 71.56521739130434,
+  "part_sec_min": 50.74285714285714,
+  "part_sec_max": 72.00349956255468,
   "part_sec_min_nom": "Sección 04-014",
   "part_sec_max_nom": "Sección 04-023",
   "ciudad_renta_uc": 22758.251900639818,
@@ -241,7 +243,7 @@
     "l3_votos": 1381
    },
    "1999": {
-    "part": 70.8293983667574,
+    "part": 70.87467689485533,
     "n_esc": 21,
     "l1_pct": 47.31182795698925,
     "l1_esc": 11,
@@ -254,7 +256,7 @@
     "l3_votos": 795
    },
    "2003": {
-    "part": 68.87095909505173,
+    "part": 68.93378407383558,
     "n_esc": 21,
     "l1_pct": 44.53554056174486,
     "l1_esc": 11,
@@ -267,7 +269,7 @@
     "l3_votos": 2040
    },
    "2007": {
-    "part": 65.3015600049134,
+    "part": 65.66614787914722,
     "n_esc": 25,
     "l1_pct": 46.966079211673296,
     "l1_esc": 13,
@@ -280,7 +282,7 @@
     "l3_votos": 1323
    },
    "2011": {
-    "part": 71.72932693467094,
+    "part": 72.35574584022575,
     "n_esc": 25,
     "l1_pct": 43.79203222612911,
     "l1_esc": 13,
@@ -293,7 +295,7 @@
     "l3_votos": 1323
    },
    "2015": {
-    "part": 67.61098061546492,
+    "part": 68.16246471798307,
     "n_esc": 25,
     "l1_pct": 37.32023096510419,
     "l1_esc": 10,
@@ -306,7 +308,7 @@
     "l3_votos": 3570
    },
    "2019": {
-    "part": 66.22285510857957,
+    "part": 66.70252438324728,
     "n_esc": 25,
     "l1_pct": 36.19346461804804,
     "l1_esc": 11,
@@ -319,7 +321,7 @@
     "l3_votos": 5815
    },
    "2023": {
-    "part": 65.7763671875,
+    "part": 66.2258492699474,
     "n_esc": 25,
     "l1_pct": 34.95017860500094,
     "l1_esc": 10,

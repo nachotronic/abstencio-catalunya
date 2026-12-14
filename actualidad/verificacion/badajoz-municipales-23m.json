@@ -163,23 +163,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 63,0 % del censo, 7,2 puntos",
-      "cifra": "63,0",
+      "texto": "desde 1979. En 2023 votó el 63,2 % del censo, 7,1 puntos",
+      "cifra": "63,2",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 63,0 % del censo, 7,2 puntos menos que en",
-      "cifra": "7,2",
+      "texto": "votó el 63,2 % del censo, 7,1 puntos menos que en",
+      "cifra": "7,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 47,3 % del censo; en el de",
-      "cifra": "47,3",
+      "texto": "las municipales de 2023 el 47,4 % del censo; en el de",
+      "cifra": "47,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 73,9 %. Son datos de barrios,",
-      "cifra": "73,9",
+      "texto": "censo; en el de más renta, el 74,1 %. Son datos de barrios,",
+      "cifra": "74,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/badajoz-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

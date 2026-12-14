@@ -18,6 +18,8 @@
    "El Debate, el PSOE deja el gobierno de Sanlúcar (4-3-2025)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 69999,
   "pob22": 69727,
@@ -25,8 +27,8 @@
   "crec96": 14.587152959664751,
   "crec22": 272,
   "puesto": 115,
-  "m23_part": 48.72558339760722,
-  "m23_censo": 55751,
+  "m23_part": 48.811384831006414,
+  "m23_censo": 55653,
   "m23_votantes": 27165,
   "m23_esc": 25,
   "m23_may": 13,
@@ -130,8 +132,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 11.13919398856843,
-  "dif_part_23_26": 22.843665800856648,
+  "dif_part_23": 11.053392555169232,
+  "dif_part_23_26": 22.75786436745745,
   "secciones": 46,
   "secciones_mapa": 46,
   "sec_sin_m23": 0,
@@ -153,8 +155,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 41.63793103448276,
-  "part_q5": 57.78247678587846,
+  "part_q1": 41.65229389444636,
+  "part_q5": 57.97970479704797,
   "renta_q1_max": 13426.0,
   "renta_q5_min": 19904.0,
   "renta_min": 12257.0,
@@ -162,7 +164,7 @@
   "renta_min_sec": "Sección 05-005",
   "renta_max_sec": "Sección 03-002",
   "part_sec_min": 37.77777777777778,
-  "part_sec_max": 63.582531458179126,
+  "part_sec_max": 63.724035608308604,
   "part_sec_min_nom": "Sección 05-005",
   "part_sec_max_nom": "Sección 05-015",
   "ciudad_renta_uc": 16502.31066258392,
@@ -242,7 +244,7 @@
     "l3_votos": 5033
    },
    "1999": {
-    "part": 55.32682421048084,
+    "part": 55.3447568011409,
     "n_esc": 25,
     "l1_pct": 26.856917929541428,
     "l1_esc": 7,
@@ -255,7 +257,7 @@
     "l3_votos": 5788
    },
    "2003": {
-    "part": 55.34542490319951,
+    "part": 55.37815297404213,
     "n_esc": 25,
     "l1_pct": 44.18879928978323,
     "l1_esc": 13,
@@ -268,7 +270,7 @@
     "l3_votos": 2252
    },
    "2007": {
-    "part": 59.11658863135085,
+    "part": 59.18758716875872,
     "n_esc": 25,
     "l1_pct": 37.83783783783784,
     "l1_esc": 11,
@@ -281,7 +283,7 @@
     "l3_votos": 4343
    },
    "2011": {
-    "part": 50.432656132430395,
+    "part": 50.50105485232068,
     "n_esc": 25,
     "l1_pct": 37.14802668777564,
     "l1_esc": 10,
@@ -294,7 +296,7 @@
     "l3_votos": 3491
    },
    "2015": {
-    "part": 42.930405643085926,
+    "part": 42.9980715027444,
     "n_esc": 25,
     "l1_pct": 32.0127127867996,
     "l1_esc": 9,
@@ -307,7 +309,7 @@
     "l3_votos": 3743
    },
    "2019": {
-    "part": 44.363111971085395,
+    "part": 44.45399670751783,
     "n_esc": 25,
     "l1_pct": 30.5250913924892,
     "l1_esc": 9,
@@ -320,7 +322,7 @@
     "l3_votos": 4516
    },
    "2023": {
-    "part": 48.72558339760722,
+    "part": 48.811384831006414,
     "n_esc": 25,
     "l1_pct": 32.21309342354734,
     "l1_esc": 9,

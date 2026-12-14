@@ -110,7 +110,7 @@
     {
       "texto": "es el del PP en 2007: el 58,0 %.",
       "cifra": "58,0",
-      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tomelloso-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"part\"])"
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tomelloso-municipales-23m.json')['variables'][\"max_g1_pct\"])"
     },
     {
       "texto": "fue la lista más votada en 13 de las 24 secciones",
@@ -188,23 +188,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/tomelloso-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 63,5 % del censo, 6,5 puntos",
-      "cifra": "63,5",
+      "texto": "desde 1979. En 2023 votó el 64,0 % del censo, 6,0 puntos",
+      "cifra": "64,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tomelloso-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 63,5 % del censo, 6,5 puntos menos que en",
-      "cifra": "6,5",
+      "texto": "votó el 64,0 % del censo, 6,0 puntos menos que en",
+      "cifra": "6,0",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tomelloso-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 54,6 % del censo; en el de",
-      "cifra": "54,6",
+      "texto": "las municipales de 2023 el 55,3 % del censo; en el de",
+      "cifra": "55,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tomelloso-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 68,8 %. Son datos de barrios,",
-      "cifra": "68,8",
+      "texto": "censo; en el de más renta, el 69,3 %. Son datos de barrios,",
+      "cifra": "69,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tomelloso-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

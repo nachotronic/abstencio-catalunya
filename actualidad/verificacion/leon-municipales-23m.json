@@ -208,23 +208,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/leon-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 60,4 % del censo, 12,6 puntos",
-      "cifra": "60,4",
+      "texto": "desde 1979. En 2023 votó el 60,6 % del censo, 12,4 puntos",
+      "cifra": "60,6",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leon-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 60,4 % del censo, 12,6 puntos menos que en",
-      "cifra": "12,6",
+      "texto": "votó el 60,6 % del censo, 12,4 puntos menos que en",
+      "cifra": "12,4",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leon-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 52,7 % del censo; en el de",
-      "cifra": "52,7",
+      "texto": "las municipales de 2023 el 52,9 % del censo; en el de",
+      "cifra": "52,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leon-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 64,4 %. Son datos de barrios,",
-      "cifra": "64,4",
+      "texto": "censo; en el de más renta, el 64,5 %. Son datos de barrios,",
+      "cifra": "64,5",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/leon-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

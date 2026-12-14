@@ -14,6 +14,8 @@
    "Wikipedia, La Línea de la Concepción (alcaldes desde 1979 y municipales de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 64977,
   "pob22": 63271,
@@ -21,8 +23,8 @@
   "crec96": 9.586291805103464,
   "crec22": 1706,
   "puesto": 122,
-  "m23_part": 46.39285211196748,
-  "m23_censo": 49693,
+  "m23_part": 46.64441072331816,
+  "m23_censo": 49425,
   "m23_votantes": 23054,
   "m23_esc": 25,
   "m23_may": 13,
@@ -126,8 +128,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 4.551904847501724,
-  "dif_part_23_26": 20.304344447446347,
+  "dif_part_23": 4.300346236151043,
+  "dif_part_23_26": 20.052785836095666,
   "secciones": 49,
   "secciones_mapa": 49,
   "sec_sin_m23": 0,
@@ -146,8 +148,8 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 31.45369284876905,
-  "part_q5": 53.47027972027972,
+  "part_q1": 31.490610328638496,
+  "part_q5": 53.998940677966104,
   "renta_q1_max": 12607.0,
   "renta_q5_min": 21217.0,
   "renta_min": 9757.0,
@@ -155,7 +157,7 @@
   "renta_min_sec": "Sección 05-005",
   "renta_max_sec": "Sección 07-004",
   "part_sec_min": 26.772616136919314,
-  "part_sec_max": 60.57553956834533,
+  "part_sec_max": 60.75036075036075,
   "part_sec_min_nom": "Sección 06-005",
   "part_sec_max_nom": "Sección 01-002",
   "ciudad_renta_uc": 18346.765685938037,
@@ -235,7 +237,7 @@
     "l3_votos": 2717
    },
    "1999": {
-    "part": 68.16202179647085,
+    "part": 68.38153846153845,
     "n_esc": 25,
     "l1_pct": 56.795499909272365,
     "l1_esc": 17,
@@ -248,7 +250,7 @@
     "l3_votos": 4541
    },
    "2003": {
-    "part": 61.85633797286951,
+    "part": 62.14547749595677,
     "n_esc": 25,
     "l1_pct": 69.13328663312743,
     "l1_esc": 20,
@@ -261,7 +263,7 @@
     "l3_votos": 962
    },
    "2007": {
-    "part": 52.70540312043656,
+    "part": 53.081761006289305,
     "n_esc": 25,
     "l1_pct": 51.729812755997656,
     "l1_esc": 15,
@@ -274,7 +276,7 @@
     "l3_votos": 1585
    },
    "2011": {
-    "part": 52.165713590461124,
+    "part": 52.58692941392915,
     "n_esc": 25,
     "l1_pct": 40.56307014784523,
     "l1_esc": 11,
@@ -287,7 +289,7 @@
     "l3_votos": 2320
    },
    "2015": {
-    "part": 45.01583076209491,
+    "part": 45.392984239959326,
     "n_esc": 25,
     "l1_pct": 34.129924105529454,
     "l1_esc": 9,
@@ -300,7 +302,7 @@
     "l3_votos": 4519
    },
    "2019": {
-    "part": 46.93189616890719,
+    "part": 47.337025123172765,
     "n_esc": 25,
     "l1_pct": 68.3085822828527,
     "l1_esc": 21,
@@ -313,7 +315,7 @@
     "l3_votos": 1431
    },
    "2023": {
-    "part": 46.39285211196748,
+    "part": 46.64441072331816,
     "n_esc": 25,
     "l1_pct": 75.18318213538032,
     "l1_esc": 22,

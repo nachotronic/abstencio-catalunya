@@ -18,6 +18,8 @@
    "Última Hora, Virgilio Moreno renueva mandato en Inca (17 de junio de 2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 36561,
   "pob22": 34093,
@@ -25,8 +27,8 @@
   "crec96": 73.03705807184437,
   "crec22": 2468,
   "puesto": 218,
-  "m23_part": 58.892267593397044,
-  "m23_censo": 23020,
+  "m23_part": 59.39800210304942,
+  "m23_censo": 22824,
   "m23_votantes": 13557,
   "m23_esc": 21,
   "m23_may": 11,
@@ -138,8 +140,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 5.265327929056788,
-  "dif_part_23_26": 15.95078924095467,
+  "dif_part_23": 4.7595934194044105,
+  "dif_part_23_26": 15.445054731302292,
   "secciones": 18,
   "secciones_mapa": 18,
   "sec_sin_m23": 0,
@@ -157,17 +159,17 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 57.46971736204576,
-  "part_q5": 59.079653322327694,
+  "part_q1": 57.881487219209916,
+  "part_q5": 59.72048393825615,
   "renta_q1_max": 20747.0,
   "renta_q5_min": 23147.0,
   "renta_min": 19919.0,
   "renta_max": 25154.0,
   "renta_min_sec": "Sección 02-001",
   "renta_max_sec": "Sección 02-002",
-  "part_sec_min": 54.186202277294036,
-  "part_sec_max": 62.10843373493976,
-  "part_sec_min_nom": "Sección 01-006",
+  "part_sec_min": 55.07593924860112,
+  "part_sec_max": 62.5986642380085,
+  "part_sec_min_nom": "Sección 02-006",
   "part_sec_max_nom": "Sección 01-001",
   "ciudad_renta_uc": 22085.06786326227,
   "espana_renta_uc": 23525.663528343353,
@@ -246,7 +248,7 @@
     "l3_votos": 958
    },
    "1999": {
-    "part": 66.34699725162271,
+    "part": 66.4480234260615,
     "n_esc": 21,
     "l1_pct": 56.39503985828166,
     "l1_esc": 13,
@@ -259,7 +261,7 @@
     "l3_votos": 1176
    },
    "2003": {
-    "part": 66.7682594971155,
+    "part": 66.96872100005459,
     "n_esc": 21,
     "l1_pct": 54.704918032786885,
     "l1_esc": 13,
@@ -272,7 +274,7 @@
     "l3_votos": 1203
    },
    "2007": {
-    "part": 62.387090226327004,
+    "part": 63.004151078768004,
     "n_esc": 21,
     "l1_pct": 51.662174303683734,
     "l1_esc": 12,
@@ -285,7 +287,7 @@
     "l3_votos": 1238
    },
    "2011": {
-    "part": 61.811081278984624,
+    "part": 62.54383798468758,
     "n_esc": 21,
     "l1_pct": 42.453958383161925,
     "l1_esc": 11,
@@ -298,7 +300,7 @@
     "l3_votos": 1401
    },
    "2015": {
-    "part": 60.96501694268124,
+    "part": 61.59409807608853,
     "n_esc": 21,
     "l1_pct": 30.327674694038688,
     "l1_esc": 7,
@@ -311,7 +313,7 @@
     "l3_votos": 1798
    },
    "2019": {
-    "part": 55.76529249398985,
+    "part": 56.24102011494253,
     "n_esc": 21,
     "l1_pct": 39.40831256531875,
     "l1_esc": 9,
@@ -324,7 +326,7 @@
     "l3_votos": 1118
    },
    "2023": {
-    "part": 58.892267593397044,
+    "part": 59.39800210304942,
     "n_esc": 21,
     "l1_pct": 38.846669646848454,
     "l1_esc": 10,

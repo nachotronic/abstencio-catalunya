@@ -3,7 +3,7 @@
  "cod": "38006",
  "nombre": "Arona",
  "titulo": "El PSOE ganó en 29 de las 34 secciones de Arona y gobierna el PP",
- "entradilla": "El PSOE sacó en mayo de 2023 el 29,3 % y 8 de 25 concejales; el PP, 5. Fátima Lemes es alcaldesa con un pacto, y la participación fue del 32,4 %.",
+ "entradilla": "El PSOE sacó en mayo de 2023 el 29,3 % y 8 de 25 concejales; el PP, 5. Fátima Lemes es alcaldesa con un pacto, y la participación fue del 38,8 %.",
  "tuit": "Arona, mayo de 2023: el PSOE gana en 29 de las 34 secciones, pero la alcaldesa es Fátima Lemes, del PP.\n\nEl mapa, sección a sección:",
  "lugar": "Arona",
  "antetitulo": "Arona, ante el 23-M",
@@ -26,6 +26,8 @@
    "Tenerife Weekly, Vox entra en el gobierno de Arona (30-1-2025)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 89534,
   "pob22": 82982,
@@ -33,8 +35,8 @@
   "crec96": 217.40640952921154,
   "crec22": 6552,
   "puesto": 83,
-  "m23_part": 32.35348125478194,
-  "m23_censo": 65350,
+  "m23_part": 38.804463531916454,
+  "m23_censo": 54486,
   "m23_votantes": 21143,
   "m23_esc": 25,
   "m23_may": 13,
@@ -150,8 +152,8 @@
   },
   "part_m_menos": 8,
   "part_n": 12,
-  "dif_part_23": 18.494674778457536,
-  "dif_part_23_26": 32.774691360869284,
+  "dif_part_23": 12.043692501323022,
+  "dif_part_23_26": 26.32370908373477,
   "secciones": 34,
   "secciones_mapa": 34,
   "sec_sin_m23": 0,
@@ -172,16 +174,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 31.46816479400749,
-  "part_q5": 28.21154867592382,
+  "part_q1": 36.28433235446536,
+  "part_q5": 36.31213985740795,
   "renta_q1_max": 16015.0,
   "renta_q5_min": 20239.0,
   "renta_min": 13769.0,
   "renta_max": 23091.0,
   "renta_min_sec": "Sección 01-031",
   "renta_max_sec": "Sección 01-033",
-  "part_sec_min": 16.02248770203795,
-  "part_sec_max": 55.257936507936506,
+  "part_sec_min": 22.83806343906511,
+  "part_sec_max": 58.08133472367049,
   "part_sec_min_nom": "Sección 01-016",
   "part_sec_max_nom": "Sección 01-025",
   "ciudad_renta_uc": 18108.49894977169,
@@ -261,7 +263,7 @@
     "l3_votos": 1801
    },
    "1999": {
-    "part": 48.131256952169075,
+    "part": 48.84849853240009,
     "n_esc": 21,
     "l1_pct": 33.14733007827637,
     "l1_esc": 8,
@@ -274,7 +276,7 @@
     "l3_votos": 2338
    },
    "2003": {
-    "part": 47.56439382763403,
+    "part": 49.9751999503999,
     "n_esc": 25,
     "l1_pct": 26.18424333084019,
     "l1_esc": 7,
@@ -287,7 +289,7 @@
     "l3_votos": 3513
    },
    "2007": {
-    "part": 45.00824371877845,
+    "part": 48.60354494964258,
     "n_esc": 25,
     "l1_pct": 44.42180616740088,
     "l1_esc": 13,
@@ -300,7 +302,7 @@
     "l3_votos": 2750
    },
    "2011": {
-    "part": 43.82988453183949,
+    "part": 48.50455465587044,
     "n_esc": 25,
     "l1_pct": 43.043662120731575,
     "l1_esc": 13,
@@ -313,7 +315,7 @@
     "l3_votos": 2978
    },
    "2015": {
-    "part": 35.427865756210956,
+    "part": 41.3629328074974,
     "n_esc": 25,
     "l1_pct": 35.28039805120763,
     "l1_esc": 12,
@@ -326,7 +328,7 @@
     "l3_votos": 2734
    },
    "2019": {
-    "part": 31.145297018152405,
+    "part": 37.90727172904716,
     "n_esc": 25,
     "l1_pct": 47.82696177062374,
     "l1_esc": 14,
@@ -339,7 +341,7 @@
     "l3_votos": 2644
    },
    "2023": {
-    "part": 32.35348125478194,
+    "part": 38.804463531916454,
     "n_esc": 25,
     "l1_pct": 29.303041971505582,
     "l1_esc": 8,

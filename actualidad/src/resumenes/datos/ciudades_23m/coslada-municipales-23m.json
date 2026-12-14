@@ -18,8 +18,8 @@
    "Ayuntamiento de Coslada, Viveros, reelegido alcalde (2023)"
   ]
  ],
- "actualizado": "2026-12-12 14:00",
- "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 25,4 %, no el 32,3 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales.",
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "12-12-2026: en las generales de 2015, la lista de Podemos sacó el 25,4 %, no el 32,3 %, que sumaba también los votos de IU, que fue por separado. Podemos sigue siendo la lista más votada en 2015. Se corrigen el gráfico y la tabla de las generales. 14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 79954,
   "pob22": 80596,
@@ -27,8 +27,8 @@
   "crec96": 5.201247352008531,
   "crec22": -642,
   "puesto": 100,
-  "m23_part": 69.86386138613861,
-  "m23_censo": 58176,
+  "m23_part": 70.94803358528112,
+  "m23_censo": 57287,
   "m23_votantes": 40644,
   "m23_esc": 25,
   "m23_may": 13,
@@ -141,8 +141,8 @@
   },
   "part_m_menos": 11,
   "part_n": 12,
-  "dif_part_23": 6.0432786840915895,
-  "dif_part_23_26": 15.562767027419994,
+  "dif_part_23": 4.959106484949075,
+  "dif_part_23_26": 14.47859482827748,
   "secciones": 50,
   "secciones_mapa": 50,
   "sec_sin_m23": 0,
@@ -161,16 +161,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 62.52528478654317,
-  "part_q5": 77.1544521365481,
+  "part_q1": 64.1647547252267,
+  "part_q5": 77.50599520383693,
   "renta_q1_max": 19730.0,
   "renta_q5_min": 26923.0,
   "renta_min": 18148.0,
   "renta_max": 40005.0,
   "renta_min_sec": "Sección 03-009",
   "renta_max_sec": "Sección 01-022",
-  "part_sec_min": 55.48920532843363,
-  "part_sec_max": 79.98204667863554,
+  "part_sec_min": 57.35992402659069,
+  "part_sec_max": 80.27027027027027,
   "part_sec_min_nom": "Sección 04-002",
   "part_sec_max_nom": "Sección 01-019",
   "ciudad_renta_uc": 23989.93948395858,
@@ -250,7 +250,7 @@
     "l3_votos": 6834
    },
    "1999": {
-    "part": 58.616072941734735,
+    "part": 58.641912512716175,
     "n_esc": 25,
     "l1_pct": 31.276484588146513,
     "l1_esc": 8,
@@ -263,7 +263,7 @@
     "l3_votos": 7600
    },
    "2003": {
-    "part": 69.1889226723642,
+    "part": 69.2663343040953,
     "n_esc": 25,
     "l1_pct": 28.312519401131834,
     "l1_esc": 8,
@@ -276,7 +276,7 @@
     "l3_votos": 10284
    },
    "2007": {
-    "part": 66.98982143145194,
+    "part": 67.77257372260391,
     "n_esc": 25,
     "l1_pct": 40.23876404494382,
     "l1_esc": 12,
@@ -289,7 +289,7 @@
     "l3_votos": 5053
    },
    "2011": {
-    "part": 66.84971656789487,
+    "part": 68.20624044954897,
     "n_esc": 25,
     "l1_pct": 39.39759332627901,
     "l1_esc": 11,
@@ -302,7 +302,7 @@
     "l3_votos": 5382
    },
    "2015": {
-    "part": 68.28191679968727,
+    "part": 69.6489391749323,
     "n_esc": 25,
     "l1_pct": 24.92797133380142,
     "l1_esc": 7,
@@ -315,7 +315,7 @@
     "l3_votos": 8009
    },
    "2019": {
-    "part": 66.58641789547598,
+    "part": 67.68059544241848,
     "n_esc": 25,
     "l1_pct": 26.22677284793326,
     "l1_esc": 8,
@@ -328,7 +328,7 @@
     "l3_votos": 6876
    },
    "2023": {
-    "part": 69.86386138613861,
+    "part": 70.94803358528112,
     "n_esc": 25,
     "l1_pct": 37.476938419346794,
     "l1_esc": 10,

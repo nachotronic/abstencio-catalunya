@@ -69,13 +69,8 @@ FUENTE_M23 = (f'Fuente: Ministerio del Interior (municipales de mayo de 2023, po
 
 # =============================================================== 1. participación: municipales frente a generales
 P = M[EXISTIA & M.censo_m23.notna() & M.censo_g23.notna() & (M.censo_m23 > 0) & (M.censo_g23 > 0)].copy()
-# El censo de las mesas es mayor que el oficial (un 1,1 % de media, hasta un 3,5 % en Santa Cruz de Tenerife y Alicante, donde viven
-# más extranjeros de la UE): se ajusta en cada provincia al censo oficial de las municipales (INE: españoles + extranjeros inscritos).
-CEN_OF = pd.read_csv(DATOS / 'censo_municipales_2023_provincias.csv', dtype={'p': str}).set_index('p')
-CENSO_MESAS = P.censo_m23.sum()
-_f = (CEN_OF.tot / P.groupby(P.index.str[:2]).censo_m23.sum()).dropna()
-P = P[P.index.str[:2].isin(_f.index)]
-P['censo_m23'] = P.censo_m23 * P.index.str[:2].map(_f).values
+# Censo de las mesas tal como lo da Interior: el «censo del INE», que ya incluye a los extranjeros inscritos (CERE). Hasta el
+# 14-12-2026 los datos sumaban el CERE otra vez y aquí se compensaba ajustando cada provincia al censo oficial; ya no hace falta.
 TRAMOS = [(0, 1000, 'Menos de 1.000'), (1000, 5000, 'De 1.000 a 5.000'), (5000, 20000, 'De 5.000 a 20.000'),
           (20000, 100000, 'De 20.000 a 100.000'), (100000, 10 ** 8, 'Más de 100.000')]
 TP = []
@@ -93,9 +88,6 @@ PM_ES, PG_ES = 100 * P.vot_m23.sum() / P.censo_m23.sum(), 100 * P.vot_g23.sum() 
 P['dif'] = 100 * (P.vot_m23 / P.censo_m23 - P.vot_g23 / P.censo_g23)
 N_MAS = int((P.dif > 0).sum())
 N_P = len(P)
-CENSO_INE = int(CEN_OF.tot.sum())
-assert CENSO_INE == 35414655              # INE, nota de prensa de las elecciones de mayo de 2023: españoles y extranjeros (CERE)
-SOBRE = 100 * (CENSO_MESAS / CENSO_INE - 1)
 GRANDES = P[P.pob22 >= 100000].sort_values('dif')
 BAJA_MAS = [nom(c) for c in GRANDES.index[:3]]
 print("DIF20", DIF20, PM20, PG20, PMP, PGP)
@@ -120,7 +112,7 @@ g1b = figura('En los pueblos se vota más al alcalde; en las ciudades, al Gobier
              barras([(f'{et}: municipales', pm, DIF_ES, f'{p1(pm)} %') for et, _, pm, pg, _ in TP for _ in [0]][:0]
                     + sum([[(f'{et}, municipales', pm, DIF_ES, f'{p1(pm)} %'), (f'{et}, generales', pg, DIF_MENOS, f'{p1(pg)} %')] for et, _, pm, pg, _ in TP], []),
                     100, 'Participación por tamaño de municipio', W=640, ml=230),
-             'Fuente: Ministerio del Interior (municipales de 2023 por mesa; generales de 2023 sin voto exterior) e INE (padrón a 1-1-2022 y censo oficial de las municipales por provincia). Participación: votantes sobre censo. Cálculo propio.',
+             'Fuente: Ministerio del Interior (municipales de 2023 por mesa; generales de 2023 sin voto exterior) e INE (padrón a 1-1-2022). Participación: votantes sobre censo. Cálculo propio.',
              tabla=(['Habitantes', 'Municipios', 'Municipales', 'Generales', 'Diferencia'],
                     [[et, n(k), p1(pm) + ' %', p1(pg) + ' %', ('+' if d > 0 else '') + p1(d)] for et, k, pm, pg, d in TP]))
 g1m = figura('Dónde se vota más al alcalde y dónde al Gobierno',
@@ -136,16 +128,16 @@ C1 = f'''
 {g1b}
 <p data-tipo="patron">La diferencia se abre a partir de los 5.000 habitantes. Entre las ciudades de más de 100.000 habitantes, las que más bajan en las municipales frente a las generales son {BAJA_MAS[0]}, {BAJA_MAS[1]} y {BAJA_MAS[2]}. Los datos no dicen por qué: en un pueblo el candidato es un vecino al que se conoce, y en una ciudad la elección del alcalde compite con la del Gobierno por la atención, pero eso es una explicación posible, no algo que muestren estos números.</p>
 {g1m}
-<p data-tipo="contexto">Un aviso sobre la comparación: el censo de las municipales incluye a los extranjeros de la Unión Europea y de los países con acuerdo que se inscribieron para votar (414.581 en 2023, según el <a href="{INE_NP23}">INE</a>), y el de las generales no. Además, el censo que traen los ficheros por mesa de las municipales es un {p1(SOBRE)} % mayor que el oficial, y más en las provincias con muchos extranjeros, como Alicante o Santa Cruz de Tenerife. Para no rebajar la participación municipal, hemos ajustado el censo de cada municipio al oficial de su provincia, que publica el <a href="{INE_NP23}">INE</a>.</p>
+<p data-tipo="contexto">Un aviso sobre la comparación: el censo de las municipales incluye a los extranjeros de la Unión Europea y de los países con acuerdo que se inscribieron para votar (414.581 en 2023, según el <a href="{INE_NP23}">INE</a>), y el de las generales no. En los municipios con muchos extranjeros inscritos, como los de la costa de Alicante o el sur de Tenerife, eso hace que el censo de las municipales sea bastante mayor que el de las generales.</p>
 <p data-tipo="contexto">Las encuestas de las municipales de 2027 en las capitales están en <a href="{ENC_MUN}">esta página</a>.</p>
 '''
 Q1 = [('¿Se vota más en las municipales o en las generales?',
        f'En conjunto, en las generales: en 2023 votó el {p1(PM_ES)} % en las municipales de mayo y el {p1(PG_ES)} % en las generales de julio, según los datos por mesa de Interior. En los pueblos de menos de 1.000 habitantes, en cambio, se votó más en las municipales.'),
       ('¿Cuándo son las próximas municipales?', 'El 23 de mayo de 2027, el mismo día que las autonómicas de doce comunidades y ciudades autónomas.')]
-F1 = ('Ministerio del Interior: municipales del 28-5-2023, por mesa (votantes = blancos + nulos + votos a candidaturas; censo de las mesas '
-      'ajustado en cada provincia al censo oficial de españoles y extranjeros inscritos que publicó el INE), y generales del 23-7-2023, por mesa, sin voto exterior. Tamaño: padrón del INE a 1-1-2022. '
+F1 = ('Ministerio del Interior: municipales del 28-5-2023, por mesa (votantes = blancos + nulos + votos a candidaturas; censo de las mesas, '
+      'que incluye a los extranjeros inscritos), y generales del 23-7-2023, por mesa, sin voto exterior. Tamaño: padrón del INE a 1-1-2022. '
       'Script: actualidad/src/resumenes/municipales_23m.py.')
-CIF['participacion'] = dict(DIF20=DIF20, PM20=PM20, PG20=PG20, N20=N20, PMP=PMP, PGP=PGP, N_MAS=N_MAS, N_P=N_P, PM_ES=PM_ES, PG_ES=PG_ES, SOBRE=SOBRE)
+CIF['participacion'] = dict(DIF20=DIF20, PM20=PM20, PG20=PG20, N20=N20, PMP=PMP, PGP=PGP, N_MAS=N_MAS, N_P=N_P, PM_ES=PM_ES, PG_ES=PG_ES)
 
 # =============================================================== 2. municipios con una sola lista o ninguna
 E = M[EXISTIA]

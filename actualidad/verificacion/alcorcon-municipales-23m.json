@@ -218,23 +218,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alcorcon-municipales-23m.json')['variables']['part_n']"
     },
     {
-      "texto": "desde 1979. En 2023 votó el 70,4 % del censo, 4,6 puntos",
-      "cifra": "70,4",
+      "texto": "desde 1979. En 2023 votó el 70,9 % del censo, 4,1 puntos",
+      "cifra": "70,9",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcorcon-municipales-23m.json')['variables'][\"m23_part\"])"
     },
     {
-      "texto": "votó el 70,4 % del censo, 4,6 puntos menos que en",
-      "cifra": "4,6",
+      "texto": "votó el 70,9 % del censo, 4,1 puntos menos que en",
+      "cifra": "4,1",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcorcon-municipales-23m.json')['variables'][\"dif_part_23\"])"
     },
     {
-      "texto": "las municipales de 2023 el 57,9 % del censo; en el de",
-      "cifra": "57,9",
+      "texto": "las municipales de 2023 el 58,7 % del censo; en el de",
+      "cifra": "58,7",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcorcon-municipales-23m.json')['variables'][\"part_q1\"])"
     },
     {
-      "texto": "censo; en el de más renta, el 77,0 %. Son datos de barrios,",
-      "cifra": "77,0",
+      "texto": "censo; en el de más renta, el 77,3 %. Son datos de barrios,",
+      "cifra": "77,3",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcorcon-municipales-23m.json')['variables'][\"part_q5\"])"
     },
     {

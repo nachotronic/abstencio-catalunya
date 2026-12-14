@@ -18,6 +18,8 @@
    "Diario Bahía de Cádiz, la investidura de Aurora Salvador (2023)"
   ]
  ],
+ "actualizado": "2026-12-14 13:30",
+ "correcciones": "14-12-2026: la participación en las municipales de 1999 a 2023 estaba calculada con un censo que contaba dos veces a los extranjeros inscritos para votar (el censo del INE ya los incluye), así que salía más baja de lo que fue. Está corregida en el texto, los gráficos, la tabla y el mapa. Los votos y los concejales no cambian.",
  "variables": {
   "pob26": 42856,
   "pob22": 41963,
@@ -25,8 +27,8 @@
   "crec96": 29.59569385224834,
   "crec22": 893,
   "puesto": 174,
-  "m23_part": 55.362104640851314,
-  "m23_censo": 33830,
+  "m23_part": 55.51307131424507,
+  "m23_censo": 33738,
   "m23_votantes": 18729,
   "m23_esc": 21,
   "m23_may": 11,
@@ -135,8 +137,8 @@
   },
   "part_m_menos": 12,
   "part_n": 12,
-  "dif_part_23": 12.72123363896111,
-  "dif_part_23_26": 22.96521010709033,
+  "dif_part_23": 12.570266965567356,
+  "dif_part_23_26": 22.814243433696575,
   "secciones": 30,
   "secciones_mapa": 30,
   "sec_sin_m23": 0,
@@ -156,16 +158,16 @@
   "barrios_g26": {},
   "sec_sin_g26": 0,
   "renta_anyo": 2024,
-  "part_q1": 51.028389339513325,
-  "part_q5": 60.06831006831007,
+  "part_q1": 51.13949775003629,
+  "part_q5": 60.292144880011925,
   "renta_q1_max": 17818.0,
   "renta_q5_min": 22103.0,
   "renta_min": 15767.0,
   "renta_max": 24804.0,
   "renta_min_sec": "Sección 01-005",
   "renta_max_sec": "Sección 01-008",
-  "part_sec_min": 41.7985012489592,
-  "part_sec_max": 63.68421052631579,
+  "part_sec_min": 41.97324414715719,
+  "part_sec_max": 63.75131717597471,
   "part_sec_min_nom": "Sección 04-002",
   "part_sec_max_nom": "Sección 03-007",
   "ciudad_renta_uc": 20292.15591551306,
@@ -245,7 +247,7 @@
     "l3_votos": 2735
    },
    "1999": {
-    "part": 56.93110489298949,
+    "part": 56.94833194644073,
     "n_esc": 21,
     "l1_pct": 43.5235931025264,
     "l1_esc": 10,
@@ -258,7 +260,7 @@
     "l3_votos": 2301
    },
    "2003": {
-    "part": 55.78657487091222,
+    "part": 55.83462532299742,
     "n_esc": 21,
     "l1_pct": 42.27526348419095,
     "l1_esc": 10,
@@ -271,7 +273,7 @@
     "l3_votos": 2259
    },
    "2007": {
-    "part": 54.165186214025,
+    "part": 54.247541407867494,
     "n_esc": 21,
     "l1_pct": 34.10550321070635,
     "l1_esc": 8,
@@ -284,7 +286,7 @@
     "l3_votos": 2929
    },
    "2011": {
-    "part": 58.516202915596274,
+    "part": 58.666914913423945,
     "n_esc": 21,
     "l1_pct": 45.87249038872277,
     "l1_esc": 12,
@@ -297,7 +299,7 @@
     "l3_votos": 1991
    },
    "2015": {
-    "part": 56.119302744451566,
+    "part": 56.268748086929904,
     "n_esc": 21,
     "l1_pct": 28.46891262667762,
     "l1_esc": 7,
@@ -310,7 +312,7 @@
     "l3_votos": 2880
    },
    "2019": {
-    "part": 56.430151850392505,
+    "part": 56.618921631238024,
     "n_esc": 21,
     "l1_pct": 33.844403510672876,
     "l1_esc": 8,
@@ -323,7 +325,7 @@
     "l3_votos": 3042
    },
    "2023": {
-    "part": 55.362104640851314,
+    "part": 55.51307131424507,
     "n_esc": 21,
     "l1_pct": 33.40739135146852,
     "l1_esc": 8,
