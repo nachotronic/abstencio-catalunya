@@ -1,266 +1,935 @@
 {
-  "cifras": [
-    {
-      "texto": "el 2019 Junts guanyava en 34 seccions i el PSC en 12; el 2023, el PSC en 42 i Junts en 19",
-      "cifra": "34",
-      "calculo": "len([e for e in P if e[3] == 'JUNTS'])"
-    },
-    {
-      "texto": "el 2019 Junts guanyava en 34 seccions i el PSC en 12; el 2023, el PSC en 42 i Junts en 19",
-      "cifra": "12",
-      "calculo": "len([e for e in P if e[3] == 'PSOE'])"
-    },
-    {
-      "texto": "el 2019 Junts guanyava en 34 seccions i el PSC en 12; el 2023, el PSC en 42 i Junts en 19",
-      "cifra": "42",
-      "calculo": "len([e for e in P if e[2] == 'PSOE'])"
-    },
-    {
-      "texto": "el 2019 Junts guanyava en 34 seccions i el PSC en 12; el 2023, el PSC en 42 i Junts en 19",
-      "cifra": "19",
-      "calculo": "len([e for e in P if e[2] == 'JUNTS'])"
-    },
-    {
-      "texto": "el PSC va guanyar en 42 seccions i Junts en 19, i en una van empatar el PSC i Sumar",
-      "cifra": "42",
-      "calculo": "len([e for e in P if e[2] == 'PSOE'])"
-    },
-    {
-      "texto": "el PSC va guanyar en 42 seccions i Junts en 19, i en una van empatar el PSC i Sumar",
-      "cifra": "19",
-      "calculo": "len([e for e in P if e[2] == 'JUNTS'])"
-    },
-    {
-      "texto": "Si s'ordenen les 62 seccions",
-      "cifra": "62",
-      "calculo": "len(P)"
-    },
-    {
-      "texto": "Les 42 seccions que va guanyar el PSC tenen una renda mediana de 22.220 euros i hi va votar, de mitjana, el 59,8%.",
-      "cifra": "42",
-      "calculo": "len([e for e in P if e[2] == 'PSOE'])"
-    },
-    {
-      "texto": "Les 42 seccions que va guanyar el PSC tenen una renda mediana de 22.220 euros i hi va votar, de mitjana, el 59,8%.",
-      "cifra": "22.220",
-      "calculo": "median([e[7] for e in P if e[2] == 'PSOE' and e[7]])"
-    },
-    {
-      "texto": "Les 42 seccions que va guanyar el PSC tenen una renda mediana de 22.220 euros i hi va votar, de mitjana, el 59,8%.",
-      "cifra": "59,8",
-      "calculo": "mean([e[6] for e in P if e[2] == 'PSOE'])"
-    },
-    {
-      "texto": "Les 19 de Junts, 32.741 euros i el 68,1%.",
-      "cifra": "19",
-      "calculo": "len([e for e in P if e[2] == 'JUNTS'])"
-    },
-    {
-      "texto": "Les 19 de Junts, 32.741 euros i el 68,1%.",
-      "cifra": "32.741",
-      "calculo": "median([e[7] for e in P if e[2] == 'JUNTS' and e[7]])"
-    },
-    {
-      "texto": "Les 19 de Junts, 32.741 euros i el 68,1%.",
-      "cifra": "68,1",
-      "calculo": "mean([e[6] for e in P if e[2] == 'JUNTS'])"
-    },
-    {
-      "texto": "del 49,0% en el grup més pobre al 70,7% en el més ric",
-      "cifra": "49,0",
-      "calculo": "DEC[0]['part']"
-    },
-    {
-      "texto": "del 49,0% en el grup més pobre al 70,7% en el més ric",
-      "cifra": "70,7",
-      "calculo": "DEC[-1]['part']"
-    },
-    {
-      "texto": "Al grup més pobre, el PSC va treure el 48,7% i Junts el 7,0%.",
-      "cifra": "48,7",
-      "calculo": "DEC[0]['PSOE']"
-    },
-    {
-      "texto": "Al grup més pobre, el PSC va treure el 48,7% i Junts el 7,0%.",
-      "cifra": "7,0",
-      "calculo": "DEC[0]['JUNTS']"
-    },
-    {
-      "texto": "Al més ric, Junts el 28,1% i el PSC el 21,1%.",
-      "cifra": "28,1",
-      "calculo": "DEC[-1]['JUNTS']"
-    },
-    {
-      "texto": "Al més ric, Junts el 28,1% i el PSC el 21,1%.",
-      "cifra": "21,1",
-      "calculo": "DEC[-1]['PSOE']"
-    },
-    {
-      "texto": "Junts va ser el partit més votat en 34 de les 61 seccions que es poden comparar, el PSC en 12, ERC en 11 i la CUP en 2, i en dues hi va haver empat a vots",
-      "cifra": "34",
-      "calculo": "len([e for e in P if e[3] == 'JUNTS'])"
-    },
-    {
-      "texto": "Junts va ser el partit més votat en 34 de les 61 seccions que es poden comparar, el PSC en 12, ERC en 11 i la CUP en 2, i en dues hi va haver empat a vots",
-      "cifra": "61",
-      "calculo": "len([e for e in P if e[3]])"
-    },
-    {
-      "texto": "Junts va ser el partit més votat en 34 de les 61 seccions que es poden comparar, el PSC en 12, ERC en 11 i la CUP en 2, i en dues hi va haver empat a vots",
-      "cifra": "12",
-      "calculo": "len([e for e in P if e[3] == 'PSOE'])"
-    },
-    {
-      "texto": "Junts va ser el partit més votat en 34 de les 61 seccions que es poden comparar, el PSC en 12, ERC en 11 i la CUP en 2, i en dues hi va haver empat a vots",
-      "cifra": "11",
-      "calculo": "len([e for e in P if e[3] == 'ERC'])"
-    },
-    {
-      "texto": "Junts va ser el partit més votat en 34 de les 61 seccions que es poden comparar, el PSC en 12, ERC en 11 i la CUP en 2, i en dues hi va haver empat a vots",
-      "cifra": "2",
-      "calculo": "len([e for e in P if e[3] == 'CUP'])"
-    },
-    {
-      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
-      "cifra": "16,0",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_PSOE'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
-      "cifra": "29,3",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_PSOE'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
-      "cifra": "25,8",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_JUNTS'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
-      "cifra": "19,1",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_JUNTS'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
-      "cifra": "21,3",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_ERC'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
-      "cifra": "11,9",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_ERC'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
-      "cifra": "11,0",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_CUP'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "En vots, sense comptar el vot exterior, el PSC va passar del 16,0% al 29,3%; Junts, del 25,8% al 19,1%, i ERC, del 21,3% a l'11,9%. La CUP va baixar de l'11,0% al 7,8%.",
-      "cifra": "7,8",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_CUP'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
-      "cifra": "9,1",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_SUMAR'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
-      "cifra": "11,5",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_SUMAR'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
-      "cifra": "5,6",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_PP'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
-      "cifra": "10,8",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_PP'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
-      "cifra": "5,2",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_VOX'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "Sumar va pujar del 9,1% que tenia Unides Podem a l'11,5%; el PP, del 5,6% al 10,8%, i Vox, del 5,2% al 6,3%.",
-      "cifra": "6,3",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_VOX'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "la participació va baixar del 72,8% al 62,5%",
-      "cifra": "72,8",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i] for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "la participació va baixar del 72,8% al 62,5%",
-      "cifra": "62,5",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i] for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('17079') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "té dues seccions i poc més de 1.400 electors. Hi va votar el 54,6%",
-      "cifra": "1.400",
-      "calculo": "round(sum(d for d,c in zip(json('generales-2026/data/sec/17.json')['2023_07_censo'],json('generales-2026/data/sec/17.json')['cod']) if c.startswith('1707904') and d),-2)"
-    },
-    {
-      "texto": "té dues seccions i poc més de 1.400 electors. Hi va votar el 54,6%",
-      "cifra": "54,6",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i] for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
-      "cifra": "24,9",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_PSOE'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
-      "cifra": "17,1",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_JUNTS'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
-      "cifra": "16,4",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_CUP'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "el PSC hi va guanyar amb el 24,9%, davant de Junts (17,1%), la CUP (16,4%) i Sumar (15,3%)",
-      "cifra": "15,3",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0)*(d['2023_07_SUMAR'][i] or 0) for i in ii)/sum(d['2023_07_censo'][i]*(d['2023_07_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2023_07_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "El 2019 hi havia quedat primera la CUP, amb el 23,1%, per davant de Junts (22,4%)",
-      "cifra": "23,1",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_CUP'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "El 2019 hi havia quedat primera la CUP, amb el 23,1%, per davant de Junts (22,4%)",
-      "cifra": "22,4",
-      "calculo": "(lambda d: (lambda ii: 100*sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0)*(d['2019_11_JUNTS'][i] or 0) for i in ii)/sum(d['2019_11_censo'][i]*(d['2019_11_part'][i] or 0) for i in ii))([i for i,c in enumerate(d['cod']) if c.startswith('1707904') and d['2019_11_censo'][i]]))(json('generales-2026/data/sec/17.json'))"
-    },
-    {
-      "texto": "el PSC i Sumar van empatar al 20,6% cadascun amb un decimal, i Junts en va quedar a menys de tres punts",
-      "cifra": "20,6",
-      "calculo": "[p for p in P if p[0]=='01-001'][0][5][1]"
-    },
-    {
-      "texto": "el PSC i Sumar van empatar al 20,6% cadascun amb un decimal, i Junts en va quedar a menys de tres punts",
-      "cifra": "tres",
-      "calculo": "[p for p in P if p[0]=='01-001'][0][5][1]-[p for p in P if p[0]=='01-001'][0][5][5]"
-    },
-    {
-      "texto": "el PSC va guanyar la CUP per quatre dècimes: 20,8% contra 20,4%",
-      "cifra": "20,8",
-      "calculo": "[p for p in P if p[0]=='05-004'][0][5][1]"
-    },
-    {
-      "texto": "el PSC va guanyar la CUP per quatre dècimes: 20,8% contra 20,4%",
-      "cifra": "20,4",
-      "calculo": "[p for p in P if p[0]=='05-004'][0][5][6]"
-    }
-  ],
-  "externas": [],
-  "ignorar": []
+ "pieza": "girona-barri-a-barri-29n",
+ "_datos_disponibles": {
+  "P": "lista de 62: [\"01-001\", \"M379,522L384,525L390,520L390,529L392,533L378,551L376,559L378,568L368,572L366,569L358,569L355,562L353,551L349",
+  "DEC": "lista de 10: {\"k\": 1, \"part\": 49.0, \"PP\": 11.5, \"PSOE\": 48.7, \"VOX\": 11.0, \"SUMAR\": 9.8, \"ERC\": 6.6, \"JUNTS\": 7.0, \"CUP\": 3.1, \"rmin\""
+ },
+ "cifras": [
+  {
+   "texto": "29N el PSC va guanyar en 33 seccions, Junts en 20",
+   "cifra": "33",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in B.values() if win(r)==['PSC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "en 33 seccions, Junts en 20 i ERC en 8",
+   "cifra": "20",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in B.values() if win(r)==['JUNTS']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "seccions, Junts en 20 i ERC en 8",
+   "cifra": "8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in B.values() if win(r)==['ERC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "de la Pólvora va votar el 49,8% dels electors; a Montjuïc,",
+   "cifra": "49,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "electors; a Montjuïc, el 84,5%. Les 62 seccions de",
+   "cifra": "84,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(B['1707905001']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "a Montjuïc, el 84,5%. Les 62 seccions de Girona a",
+   "cifra": "62",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len(B))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "secció censal, va votar el 49,8% dels electors: 508",
+   "cifra": "49,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "votar el 49,8% dels electors: 508 de 1.020. És la xifra",
+   "cifra": "508",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['votants'])(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "49,8% dels electors: 508 de 1.020. És la xifra més baixa",
+   "cifra": "1.020",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['censo'])(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "del 2023 hi havia votat el 33,4%, tres de cada deu.",
+   "cifra": "33,4",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(A['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "hi havia votat el 33,4%, tres de cada deu.",
+   "cifra": "tres",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:2.5<=pt(r)/10<3.5)(A['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "el mateix dia va votar el 84,5%, el màxim de Girona.",
+   "cifra": "84,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:max(pt(r) for r in B.values()) if max(B,key=lambda c:pt(B[c]))=='1707905001' else 0)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "la secció amb més renda: 43.994 euros per unitat de",
+   "cifra": "43.994",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:max(r['renta_uc_2023'] for r in B.values()) if max(B,key=lambda c:B[c]['renta_uc_2023'])=='1707905001' else 0)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "quatre vegades i mitja els 9.753 de la Font de la Pólvora.",
+   "cifra": "9.753",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['renta_uc_2023'])(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "quilòmetres en línia recta i 34,7 punts de participació.",
+   "cifra": "34,7",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:pt(B['1707905001'])-pt(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "participació. El 2023 n'hi havia 41,5. La distància s'ha escurçat,",
+   "cifra": "41,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:pt(A['1707905001'])-pt(A['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "un tros de barri d'entre 500 i 2.000 electors, la",
+   "cifra": "500",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:min(r['censo'] for r in B.values())>=500)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "tros de barri d'entre 500 i 2.000 electors, la peça més",
+   "cifra": "2.000",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:max(r['censo'] for r in B.values())<=2000)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "resultats propis. Girona en té 62. Aquesta peça les mira",
+   "cifra": "62",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len(B))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "ser el partit més votat en 33 de les 62 seccions de",
+   "cifra": "33",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in B.values() if win(r)==['PSC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "partit més votat en 33 de les 62 seccions de Girona;",
+   "cifra": "62",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len(B))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "seccions de Girona; Junts, en 20, i ERC, en 8. En una,",
+   "cifra": "20",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in B.values() if win(r)==['JUNTS']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Girona; Junts, en 20, i ERC, en 8. En una, al districte",
+   "cifra": "8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in B.values() if win(r)==['ERC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "ERC i Junts van empatar a 206 vots. El juliol del",
+   "cifra": "206",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:[r['ERC'] for r in B.values() if sorted(win(r))==['ERC','JUNTS']][0])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "colors: el PSC havia guanyat en 42 seccions i Junts en",
+   "cifra": "42",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in A.values() if win(r)==['PSC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "en 42 seccions i Junts en 19, i ERC en cap. ERC ha",
+   "cifra": "19",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in A.values() if win(r)==['JUNTS']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Sumar. Junts n'ha perdut tres i n'ha guanyat quatre",
+   "cifra": "tres",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([c for c in B if win(A[c])==['JUNTS'] and win(B[c])!=['JUNTS']])==3 and len([c for c in B if win(A[c])==['PSC'] and win(B[c])==['JUNTS']])==4)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "quatre al PSC. El PSC conserva 33 de les 42 que tenia.",
+   "cifra": "33",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([c for c in B if win(A[c])==['PSC'] and win(B[c])==['PSC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "El PSC conserva 33 de les 42 que tenia.",
+   "cifra": "42",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in A.values() if win(r)==['PSC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "exterior, el PSC va treure el 28,5%, gairebé el mateix",
+   "cifra": "28,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['PSC'] for r in B.values())/sum(val(r) for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "gairebé el mateix que el 2023 (29,3%). Junts va repetir",
+   "cifra": "29,3",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['PSC'] for r in A.values())/sum(val(r) for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "(29,3%). Junts va repetir el 19,0%. Qui va pujar va ser",
+   "cifra": "19,0",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['JUNTS'] for r in B.values())/sum(val(r) for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "va pujar va ser ERC, de l'11,9% al 19,1%: va passar",
+   "cifra": "11,9",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['ERC'] for r in A.values())/sum(val(r) for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "va ser ERC, de l'11,9% al 19,1%: va passar de 4.959",
+   "cifra": "19,1",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['ERC'] for r in B.values())/sum(val(r) for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "l'11,9% al 19,1%: va passar de 4.959 vots a 10.133, i va",
+   "cifra": "4.959",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['ERC'] for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "va passar de 4.959 vots a 10.133, i va quedar 70 vots",
+   "cifra": "10.133",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['ERC'] for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "vots a 10.133, i va quedar 70 vots per davant de Junts.",
+   "cifra": "70",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['ERC']-r['JUNTS'] for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "per davant de Junts. A les 61 seccions que es poden",
+   "cifra": "61",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len(O))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "amb el 2019, ERC va treure 9.978 vots, gairebé els mateixos",
+   "cifra": "9.978",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(B[c]['ERC'] for c in O))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "mateixos que aquell novembre (10.130). El PP va pujar del",
+   "cifra": "10.130",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['ERC'] for r in O.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "(10.130). El PP va pujar del 10,8% al 13,4%, i Vox, del",
+   "cifra": "10,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['PP'] for r in A.values())/sum(val(r) for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "PP va pujar del 10,8% al 13,4%, i Vox, del 6,3% al",
+   "cifra": "13,4",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['PP'] for r in B.values())/sum(val(r) for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "10,8% al 13,4%, i Vox, del 6,3% al 10,8%: de 2.617",
+   "cifra": "6,3",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['VOX'] for r in A.values())/sum(val(r) for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "13,4%, i Vox, del 6,3% al 10,8%: de 2.617 vots a 5.714.",
+   "cifra": "10,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['VOX'] for r in B.values())/sum(val(r) for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Vox, del 6,3% al 10,8%: de 2.617 vots a 5.714. Els Comuns",
+   "cifra": "2.617",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['VOX'] for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "al 10,8%: de 2.617 vots a 5.714. Els Comuns es van quedar",
+   "cifra": "5.714",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['VOX'] for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Comuns es van quedar en el 4,3%, lluny de l'11,5% de",
+   "cifra": "4,3",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['COMUNS'] for r in B.values())/sum(val(r) for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "quedar en el 4,3%, lluny de l'11,5% de Sumar el 2023. La",
+   "cifra": "11,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['COMUNS'] for r in A.values())/sum(val(r) for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "que el 2023 havia tret el 7,8% a la ciutat, no es",
+   "cifra": "7,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['CUP'] for r in A.values())/sum(val(r) for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "s'hi presentava, va fer el 2,4%.",
+   "cifra": "2,4",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['ALHORA'] for r in B.values())/sum(val(r) for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "participació va pujar del 62,5% al 75,6%, més que el",
+   "cifra": "62,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['votants'] for r in A.values())/sum(r['censo'] for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "participació va pujar del 62,5% al 75,6%, més que el 72,8% del",
+   "cifra": "75,6",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['votants'] for r in B.values())/sum(r['censo'] for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "62,5% al 75,6%, més que el 72,8% del 2019, i va pujar",
+   "cifra": "72,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['votants'] for r in O.values())/sum(r['censo'] for r in O.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "del 2019, i va pujar a les 62 seccions, de 6 a 19",
+   "cifra": "62",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:all(pt(B[c])>pt(A[c]) for c in B) and len(B)==62)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "pujar a les 62 seccions, de 6 a 19 punts. Van votar",
+   "cifra": "6",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:min(pt(B[c])-pt(A[c]) for c in B))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "a les 62 seccions, de 6 a 19 punts. Van votar 53.525",
+   "cifra": "19",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:max(pt(B[c])-pt(A[c]) for c in B))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "de 6 a 19 punts. Van votar 53.525 gironins, 11.341 més",
+   "cifra": "53.525",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['votants'] for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Van votar 53.525 gironins, 11.341 més que el 2023. Un",
+   "cifra": "11.341",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['votants'] for r in B.values())-sum(r['votants'] for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "seccions que el 2023 amb 2.854 vots més.",
+   "cifra": "2.854",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['PSC'] for r in B.values())-sum(r['PSC'] for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "i Palau, el més gran, amb 22 seccions i més d'una",
+   "cifra": "22",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in B.values() if r['districte']==2.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "va guanyar Junts, amb el 24,5%, davant del PSC (22,7%)",
+   "cifra": "24,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['JUNTS'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if r['districte']==2.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "el 24,5%, davant del PSC (22,7%) i ERC (19,2%). Al",
+   "cifra": "22,7",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['PSC'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if r['districte']==2.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "davant del PSC (22,7%) i ERC (19,2%). Al de Fontajau, Domeny,",
+   "cifra": "19,2",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['ERC'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if r['districte']==2.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Ponç, el PSC va treure el 31,8% i Junts va quedar cinquè,",
+   "cifra": "31,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['PSC'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if r['districte']==6.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "va quedar cinquè, amb el 10,4%, per darrere d'ERC",
+   "cifra": "10,4",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['JUNTS'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if r['districte']==6.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "10,4%, per darrere d'ERC (19,6%), Vox (16,5%) i el",
+   "cifra": "19,6",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['ERC'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if r['districte']==6.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "darrere d'ERC (19,6%), Vox (16,5%) i el PP (13,3%).",
+   "cifra": "16,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['VOX'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if r['districte']==6.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "(19,6%), Vox (16,5%) i el PP (13,3%).",
+   "cifra": "13,3",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['PP'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if r['districte']==6.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "l'Onyar, té dues seccions i uns 1.400 electors. El 29N el",
+   "cifra": "1.400",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:1350<=sum(r['censo'] for r in B.values() if r['districte']==4.0)<=1450)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "va guanyar ERC per un vot: 220 contra 219 del PSC.",
+   "cifra": "220",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['ERC'] for r in B.values() if r['districte']==4.0))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "ERC per un vot: 220 contra 219 del PSC. ERC es va endur",
+   "cifra": "219",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['PSC'] for r in B.values() if r['districte']==4.0))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "seccions per quatre vots (118 a 114), i el PSC l'altra",
+   "cifra": "118",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['ERC'])(B['1707904001']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "seccions per quatre vots (118 a 114), i el PSC l'altra per",
+   "cifra": "114",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['PSC'])(B['1707904001']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "114), i el PSC l'altra per tres (105 a 102). Hi va votar",
+   "cifra": "tres",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['PSC']-r['ERC']==3 and win(r)==['PSC'])(B['1707904002']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "el PSC l'altra per tres (105 a 102). Hi va votar",
+   "cifra": "105",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['PSC'])(B['1707904002']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "PSC l'altra per tres (105 a 102). Hi va votar el 66,4%,",
+   "cifra": "102",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['ERC'])(B['1707904002']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "(105 a 102). Hi va votar el 66,4%, la participació més",
+   "cifra": "66,4",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['votants'] for r in rs)/sum(r['censo'] for r in rs))([r for r in B.values() if r['districte']==4.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "PSC, amb la CUP tercera (16,4%), i el 2019 hi havia",
+   "cifra": "16,4",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['CUP'] for r in rs)/sum(val(r) for r in rs))([r for r in A.values() if r['districte']==4.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "papereta, ERC hi va passar del 10,9% al 24,1%.",
+   "cifra": "10,9",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['ERC'] for r in rs)/sum(val(r) for r in rs))([r for r in A.values() if r['districte']==4.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "hi va passar del 10,9% al 24,1%.",
+   "cifra": "24,1",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['ERC'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if r['districte']==4.0]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "i mig. A més de l'empat a 206 i de les dues del Barri",
+   "cifra": "206",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:[r['JUNTS'] for r in B.values() if sorted(win(r))==['ERC','JUNTS']][0])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Narcís i Can Gibert del Pla (237 a 235), i el PSC va",
+   "cifra": "237",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['ERC'])(B['1707903019']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Can Gibert del Pla (237 a 235), i el PSC va guanyar",
+   "cifra": "235",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['JUNTS'])(B['1707903019']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Migdia, Montilivi i Palau (282 a 274). És el tipus",
+   "cifra": "282",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['PSC'])(B['1707902006']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Montilivi i Palau (282 a 274). És el tipus de secció",
+   "cifra": "274",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['JUNTS'])(B['1707902006']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Si s'ordenen les 62 seccions per la renda",
+   "cifra": "62",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len(B))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "participació puja graó a graó: del 65,3% en el grup més pobre",
+   "cifra": "65,3",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['votants'] for r in rs)/sum(r['censo'] for r in rs))([r for r in B.values() if DEC[0]['rmin']<=r['renta_uc_2023']<=(DEC[0]['rmax'] if 1<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "65,3% en el grup més pobre al 82,2% en el més ric. La distància",
+   "cifra": "82,2",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['votants'] for r in rs)/sum(r['censo'] for r in rs))([r for r in B.values() if DEC[9]['rmin']<=r['renta_uc_2023']<=(DEC[9]['rmax'] if 10<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "més ric. La distància és de 17 punts, cinc menys que",
+   "cifra": "17",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda g:g(9)-g(0))(lambda k:(lambda rs:100*sum(r['votants'] for r in rs)/sum(r['censo'] for r in rs))([r for r in B.values() if DEC[k]['rmin']<=r['renta_uc_2023']<=(DEC[k]['rmax'] if k<9 else 1e9)])))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "cinc menys que el 2023 (del 49,0% al 70,8%), perquè la",
+   "cifra": "49,0",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['votants'] for r in rs)/sum(r['censo'] for r in rs))([r for r in A.values() if DEC[0]['rmin']<=r['renta_uc_2023']<=(DEC[0]['rmax'] if 1<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "que el 2023 (del 49,0% al 70,8%), perquè la participació",
+   "cifra": "70,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['votants'] for r in rs)/sum(r['censo'] for r in rs))([r for r in A.values() if DEC[9]['rmin']<=r['renta_uc_2023']<=(DEC[9]['rmax'] if 10<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "als barris de renda baixa: 14 punts de mitjana al",
+   "cifra": "14",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:mean([pt(B[c])-pt(A[c]) for c in sorted(B,key=lambda c:B[c]['renta_uc_2023'])[:21]]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "seccions amb menys renda i 13 al de més renda. I el",
+   "cifra": "13",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:mean([pt(B[c])-pt(A[c]) for c in sorted(B,key=lambda c:B[c]['renta_uc_2023'])[-21:]]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "pobre, el PSC va treure el 49,3%; Vox, el 17,1%, i Junts,",
+   "cifra": "49,3",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['PSC'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[0]['rmin']<=r['renta_uc_2023']<=(DEC[0]['rmax'] if 1<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "treure el 49,3%; Vox, el 17,1%, i Junts, el 5,0%.",
+   "cifra": "17,1",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['VOX'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[0]['rmin']<=r['renta_uc_2023']<=(DEC[0]['rmax'] if 1<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Vox, el 17,1%, i Junts, el 5,0%. Al més ric, Junts",
+   "cifra": "5,0",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['JUNTS'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[0]['rmin']<=r['renta_uc_2023']<=(DEC[0]['rmax'] if 1<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "5,0%. Al més ric, Junts el 29,7%, el PSC el 20,1% i",
+   "cifra": "29,7",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['JUNTS'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[9]['rmin']<=r['renta_uc_2023']<=(DEC[9]['rmax'] if 10<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Junts el 29,7%, el PSC el 20,1% i Vox el 7,6%. Les",
+   "cifra": "20,1",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['PSC'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[9]['rmin']<=r['renta_uc_2023']<=(DEC[9]['rmax'] if 10<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "el PSC el 20,1% i Vox el 7,6%. Les 33 seccions que",
+   "cifra": "7,6",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['VOX'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[9]['rmin']<=r['renta_uc_2023']<=(DEC[9]['rmax'] if 10<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "20,1% i Vox el 7,6%. Les 33 seccions que va guanyar",
+   "cifra": "33",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in B.values() if win(r)==['PSC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "tenen una renda mediana de 19.939 euros i hi va votar,",
+   "cifra": "19.939",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda cs:median([B[c]['renta_uc_2023'] for c in cs]))([c for c in B if win(B[c])==['PSC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "va votar, de mitjana, el 72,0%. Les 20 de Junts, 33.046",
+   "cifra": "72,0",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda cs:mean([pt(B[c]) for c in cs]))([c for c in B if win(B[c])==['PSC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "de mitjana, el 72,0%. Les 20 de Junts, 33.046 euros",
+   "cifra": "20",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in B.values() if win(r)==['JUNTS']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "el 72,0%. Les 20 de Junts, 33.046 euros i el 80,8%. Les",
+   "cifra": "33.046",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda cs:median([B[c]['renta_uc_2023'] for c in cs]))([c for c in B if win(B[c])==['JUNTS']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Junts, 33.046 euros i el 80,8%. Les 8 d'ERC són entremig:",
+   "cifra": "80,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda cs:mean([pt(B[c]) for c in cs]))([c for c in B if win(B[c])==['JUNTS']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "33.046 euros i el 80,8%. Les 8 d'ERC són entremig:",
+   "cifra": "8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len([r for r in B.values() if win(r)==['ERC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Les 8 d'ERC són entremig: 27.557 euros i el 75,8%.",
+   "cifra": "27.557",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda cs:median([B[c]['renta_uc_2023'] for c in cs]))([c for c in B if win(B[c])==['ERC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "entremig: 27.557 euros i el 75,8%.",
+   "cifra": "75,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda cs:mean([pt(B[c]) for c in cs]))([c for c in B if win(B[c])==['ERC']]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "entre les dues coses és de 0,91. Per saber amb quina",
+   "cifra": "0,91",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([r['renta_uc_2023'] for r in B.values()],[r['est_superior_2024'] for r in B.values()]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "relacions entre seccions, de 62 punts, no diuen qui",
+   "cifra": "62",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len(B))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Font de la Pólvora, amb el 49,8%, l'única per sota del",
+   "cifra": "49,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "49,8%, l'única per sota del 60%. Una del Barri Vell,",
+   "cifra": "60",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:[c for c in B if pt(B[c])<60]==['1707901005'])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Una del Barri Vell, amb el 60,6%. Una de Fontajau, amb",
+   "cifra": "60,6",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(B['1707904001']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "60,6%. Una de Fontajau, amb el 61,6%, i Vila-roja, amb el",
+   "cifra": "61,6",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(B['1707906005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "61,6%, i Vila-roja, amb el 63,8%. Les dues seccions",
+   "cifra": "63,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(B['1707901006']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "2023 eren a la cua, amb el 49,1% i el 50,1%, van pujar",
+   "cifra": "49,1",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(A['1707903013']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "la cua, amb el 49,1% i el 50,1%, van pujar fins al",
+   "cifra": "50,1",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(A['1707903009']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "50,1%, van pujar fins al 68,5% i el 64,9%. La primera",
+   "cifra": "68,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(B['1707903013']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "pujar fins al 68,5% i el 64,9%. La primera és la que",
+   "cifra": "64,9",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:pt(r))(B['1707903009']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "pujar de tota la ciutat, 19,4 punts. Són les dels",
+   "cifra": "19,4",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:max(pt(B[c])-pt(A[c]) for c in B) if max(B,key=lambda c:pt(B[c])-pt(A[c]))=='1707903013' else 0)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Pólvora, el PSC va treure el 64,0% dels vots vàlids, el",
+   "cifra": "64,0",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:max(sh(r,'PSC') for r in B.values()) if max(B,key=lambda c:sh(B[c],'PSC'))=='1707901005' else 0)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "resultat a la ciutat, i Vox el 28,1%. Junts hi va tenir",
+   "cifra": "28,1",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:sh(r,'VOX'))(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "percentatge de Girona: el 30,2%, amb el PSC al 42,5%.",
+   "cifra": "30,2",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:max(sh(r,'VOX') for r in B.values()) if max(B,key=lambda c:sh(B[c],'VOX'))=='1707901006' else 0)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Girona: el 30,2%, amb el PSC al 42,5%. No és un fenomen nou:",
+   "cifra": "42,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:sh(r,'PSC'))(B['1707901006']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "En vots, els 28,1 punts de Vox a la Font",
+   "cifra": "28,1",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:sh(r,'VOX'))(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "la Font de la Pólvora són 142 vots: 14 de cada cent",
+   "cifra": "142",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['VOX'])(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "la Pólvora són 142 vots: 14 de cada cent electors",
+   "cifra": "14",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:100*r['VOX']/r['censo'])(B['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "El 2023 n'hi havia tingut 46, i el 2019, 84. A Vila-roja,",
+   "cifra": "46",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['VOX'])(A['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "havia tingut 46, i el 2019, 84. A Vila-roja, els 196",
+   "cifra": "84",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['VOX'])(O['1707901005']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "2019, 84. A Vila-roja, els 196 vots de Vox són 19 de",
+   "cifra": "196",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['VOX'])(B['1707901006']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Vila-roja, els 196 vots de Vox són 19 de cada cent electors;",
+   "cifra": "19",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:100*r['VOX']/r['censo'])(B['1707901006']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "electors; el 2023 n'eren 106. Entre totes dues seccions",
+   "cifra": "106",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda r:r['VOX'])(A['1707901006']))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "totes dues seccions hi ha el 2,9% de l'electorat de la",
+   "cifra": "2,9",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*(B['1707901005']['censo']+B['1707901006']['censo'])/sum(r['censo'] for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "l'electorat de la ciutat i el 5,9% dels vots de Vox: 338",
+   "cifra": "5,9",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*(B['1707901005']['VOX']+B['1707901006']['VOX'])/sum(r['VOX'] for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "el 5,9% dels vots de Vox: 338 de 5.714. Els altres",
+   "cifra": "338",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:B['1707901005']['VOX']+B['1707901006']['VOX'])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "dels vots de Vox: 338 de 5.714. Els altres 5.376 són",
+   "cifra": "5.714",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['VOX'] for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "338 de 5.714. Els altres 5.376 són repartits per les",
+   "cifra": "5.376",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['VOX'] for r in B.values())-B['1707901005']['VOX']-B['1707901006']['VOX'])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "on Vox va treure més vots, 277 i 274, són al districte",
+   "cifra": "277",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sorted(r['VOX'] for r in B.values())[-1])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "va treure més vots, 277 i 274, són al districte de",
+   "cifra": "274",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sorted(r['VOX'] for r in B.values())[-2])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Sant Ponç, amb rendes de 22.782 i 23.053 euros per unitat",
+   "cifra": "22.782",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sorted(B.values(),key=lambda r:-r['VOX'])[1]['renta_uc_2023'])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Ponç, amb rendes de 22.782 i 23.053 euros per unitat de",
+   "cifra": "23.053",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sorted(B.values(),key=lambda r:-r['VOX'])[0]['renta_uc_2023'])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "El 2023 la CUP havia tret 3.269 vots a la ciutat, el",
+   "cifra": "3.269",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['CUP'] for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "3.269 vots a la ciutat, el 7,8%, i Girona ciutat li",
+   "cifra": "7,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['CUP'] for r in A.values())/sum(val(r) for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "ciutat li havia donat el 17,9% dels vots de tota la",
+   "cifra": "17,9",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['CUP'] for r in A.values())/json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['vots']['CUP'])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "a la resta (correlació de 0,58 i 0,74 entre el vot",
+   "cifra": "0,58",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([sh(A[c],'CUP') for c in B],[sh(B[c],'ERC')-sh(A[c],'ERC') for c in B]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "resta (correlació de 0,58 i 0,74 entre el vot de la CUP",
+   "cifra": "0,74",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda a,b:(lambda ma,mb:sum((x-ma)*(y-mb) for x,y in zip(a,b))/(sum((x-ma)**2 for x in a)*sum((y-mb)**2 for y in b))**.5)(mean(a),mean(b)))([sh(A[c],'CUP') for c in B],[sh(B[c],'ALHORA')-sh(A[c],'ALHORA') for c in B]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Daniel on la CUP havia tret el 20,4%, ERC va passar del",
+   "cifra": "20,4",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:max(sh(r,'CUP') for r in A.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "20,4%, ERC va passar del 14,8% al 33,5%. És una relació",
+   "cifra": "14,8",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda c:sh(A[c],'ERC'))(max(A,key=lambda c:sh(A[c],'CUP'))))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "ERC va passar del 14,8% al 33,5%. És una relació entre",
+   "cifra": "33,5",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda c:sh(B[c],'ERC'))(max(A,key=lambda c:sh(A[c],'CUP'))))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "ciutat hi pesa: hi viu el 13,0% dels electors residents",
+   "cifra": "13,0",
+   "calculo": "100*json('actualidad/src/resumenes/datos/worker_29n_final.json')['mun']['17079'][0]/json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['ct']"
+  },
+  {
+   "texto": "província i hi van sortir el 13,3% dels vots a candidatures.",
+   "cifra": "13,3",
+   "calculo": "100*sum(json('actualidad/src/resumenes/datos/worker_29n_final.json')['mun']['17079'][5:])/sum(x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'])"
+  },
+  {
+   "texto": "se n'havia quedat fora per 285 vots, l'escó més ajustat",
+   "cifra": "285",
+   "calculo": "json('actualidad/src/resumenes/datos/cifras_29n/girona-esco-285-vots-29n.json')['2023_07']['falta']['PP']"
+  },
+  {
+   "texto": "aspirant, ERC, li van faltar uns 16.900 vots per prendre-l'hi.",
+   "cifra": "16.900",
+   "condicion": "16850<=2*[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0]-[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='ERC'][0]+1<16950"
+  },
+  {
+   "texto": "diputats, va treure a la ciutat 10.063 vots, el 14,2% dels",
+   "cifra": "10.063",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['JUNTS'] for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "la ciutat 10.063 vots, el 14,2% dels que va tenir a",
+   "cifra": "14,2",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['JUNTS'] for r in B.values())/[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='JxCat'][0])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "tota la demarcació; el PP, 7.097, també el 14,2% dels",
+   "cifra": "7.097",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:sum(r['PP'] for r in B.values()))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "demarcació; el PP, 7.097, també el 14,2% dels seus. Vox, en",
+   "cifra": "14,2",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['PP'] for r in B.values())/[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='PP'][0])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "la capital: hi va treure l'11,6% dels seus vots de la",
+   "cifra": "11,6",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:100*sum(r['VOX'] for r in B.values())/[x[1] for x in json('actualidad/src/resumenes/datos/worker_29n_final.json')['ambitos']['PR']['17']['c'] if x[0]=='VOX'][0])(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "la renda dels barris, del 5,0% al tram més pobre al",
+   "cifra": "5,0",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['JUNTS'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[0]['rmin']<=r['renta_uc_2023']<=(DEC[0]['rmax'] if 1<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "5,0% al tram més pobre al 29,7% al més ric. El PP és",
+   "cifra": "29,7",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['JUNTS'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[9]['rmin']<=r['renta_uc_2023']<=(DEC[9]['rmax'] if 10<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "El PP és més pla, entre l'11,3% i el 16,0%. El PSC",
+   "cifra": "11,3",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:min((lambda rs:100*sum(r['PP'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[k]['rmin']<=r['renta_uc_2023']<=(DEC[k]['rmax'] if k<9 else 1e9)]) for k in range(10)))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "més pla, entre l'11,3% i el 16,0%. El PSC fa el camí",
+   "cifra": "16,0",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:max((lambda rs:100*sum(r['PP'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[k]['rmin']<=r['renta_uc_2023']<=(DEC[k]['rmax'] if k<9 else 1e9)]) for k in range(10)))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "camí contrari que Junts, del 49,3% al 20,1%. La relació",
+   "cifra": "49,3",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['PSC'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[0]['rmin']<=r['renta_uc_2023']<=(DEC[0]['rmax'] if 1<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "contrari que Junts, del 49,3% al 20,1%. La relació entre el",
+   "cifra": "20,1",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:(lambda rs:100*sum(r['PSC'] for r in rs)/sum(val(r) for r in rs))([r for r in B.values() if DEC[9]['rmin']<=r['renta_uc_2023']<=(DEC[9]['rmax'] if 10<10 else 1e9)]))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "el 2019 només inclou les 61 seccions que conserven",
+   "cifra": "61",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len(O))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "el 2026 un cens entre un 10% i un 18% més gran que",
+   "cifra": "10",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:min(x for x in [100*(B[c]['censo']/A[c]['censo']-1) for c in B] if x>=10)>=10 and len([c for c in B if B[c]['censo']/A[c]['censo']-1>=0.10])==7)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "un cens entre un 10% i un 18% més gran que el 2023;",
+   "cifra": "18",
+   "calculo": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:max(100*(B[c]['censo']/A[c]['censo']-1) for c in B))(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Tres colors on n'hi havia",
+   "cifra": "Tres",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len(set(tuple(win(r)) for r in B.values() if len(win(r))==1))==3)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  },
+  {
+   "texto": "Sis districtes, tres guanyadors",
+   "cifra": "tres",
+   "condicion": "(lambda S,PK:(lambda B,A,O,val,pt:(lambda win,sh:len(set(max(PK,key=lambda k:sum(r[k] for r in B.values() if r['districte']==dd)) for dd in set(r['districte'] for r in B.values())))==3)(lambda r:[k for k in PK[:-1] if r[k]==max(r[x] for x in PK[:-1])],lambda r,k:100*r[k]/val(r)))({str(int(r['tract_code'])):r for r in S if r['elec']=='C2026'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2023'},{str(int(r['tract_code'])):r for r in S if r['elec']=='C2019'},lambda r:sum(r[k] for k in PK)+r['blancs'],lambda r:100*r['votants']/r['censo']))(csv('actualidad/src/resumenes/datos/cifras_29n/girona-barri-a-barri-29n-seccions.csv'),['PP','PSC','VOX','COMUNS','ERC','JUNTS','ALHORA','CUP','CS','PDECAT','ALTRES'])"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "els nou barris ni amb els 31 sectors de l'Ajuntament.",
+   "cifra": "31",
+   "fuente": "https://www.girona.cat/opendata/dataset/sectors"
+  },
+  {
+   "texto": "Pólvora ja va ser Vox, «amb el 20,66% i el 20%, respectivament»",
+   "cifra": "20,66",
+   "fuente": "https://bibgirona.cat/assets/documents/000/412/252/article.pdf"
+  },
+  {
+   "texto": "Vox, «amb el 20,66% i el 20%, respectivament» (El",
+   "cifra": "20",
+   "fuente": "https://bibgirona.cat/assets/documents/000/412/252/article.pdf"
+  },
+  {
+   "texto": "«majoritàriament al frau elèctric»: dels 529 punts de subministrament,",
+   "cifra": "529",
+   "fuente": "https://www.ara.cat/comarquesgironines/l-xarxa-electrica-font-polvora-correcte-potencia-50-anys_1_4266052.html"
+  },
+  {
+   "texto": "de subministrament, «només 294 tenen contracte». L'alcalde,",
+   "cifra": "294",
+   "fuente": "https://www.ara.cat/comarquesgironines/l-xarxa-electrica-font-polvora-correcte-potencia-50-anys_1_4266052.html"
+  },
+  {
+   "texto": "municipals en vots i va treure 8 regidors, els mateixos",
+   "cifra": "8",
+   "fuente": "https://3cat.cat/3catinfo/junts-anunciara-aquest-mati-que-trenca-el-pacte-a-lajuntament-de-girona-amb-guanyem-i-erc/noticia/3420236/"
+  },
+  {
+   "texto": "Guanyem, i un pacte amb Junts (6) i ERC (3) va fer alcalde",
+   "cifra": "6",
+   "fuente": "https://3cat.cat/3catinfo/junts-anunciara-aquest-mati-que-trenca-el-pacte-a-lajuntament-de-girona-amb-guanyem-i-erc/noticia/3420236/"
+  },
+  {
+   "texto": "pacte amb Junts (6) i ERC (3) va fer alcalde Salellas",
+   "cifra": "3",
+   "fuente": "https://3cat.cat/3catinfo/junts-anunciara-aquest-mati-que-trenca-el-pacte-a-lajuntament-de-girona-amb-guanyem-i-erc/noticia/3420236/"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "la Font de la Pólvora. El 29 de novembre del 2026,",
+   "motivo": "data de les eleccions (29-11-2026)"
+  },
+  {
+   "texto": "per una a les generals del 29 de novembre i les compara",
+   "motivo": "data de les eleccions (29-11-2026)"
+  },
+  {
+   "texto": "El 29 de novembre, el PSC",
+   "motivo": "data de les eleccions (29-11-2026)"
+  },
+  {
+   "texto": "parlava de les municipals del 23 de maig del 2027, no",
+   "motivo": "data de les municipals (23-5-2027), fixada per la LOREG"
+  },
+  {
+   "texto": "El que es votava el 29 de novembre eren els",
+   "motivo": "data de les eleccions (29-11-2026)"
+  },
+  {
+   "texto": "primer va guanyar per menys de 5 punts. Els botons mostren",
+   "motivo": "llindar del mapa: color més clar quan el marge és inferior a 5 punts"
+  },
+  {
+   "texto": "de vot a les generals del 29 de novembre de 2026",
+   "motivo": "data de les eleccions (29-11-2026)"
+  },
+  {
+   "texto": "del cens que va votar el 29 de novembre de 2026",
+   "motivo": "data de les eleccions (29-11-2026)"
+  },
+  {
+   "texto": "2023 (barra clara) i del 29 de novembre de 2026",
+   "motivo": "data de les eleccions (29-11-2026)"
+  }
+ ],
+ "permitir_espana": []
 }

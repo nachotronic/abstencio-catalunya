@@ -1,0 +1,454 @@
+{
+ "pieza": "salaris-pensions-ajudes-girona",
+ "_datos_disponibles": {
+  "BV": "lista de 5: [\"0,3–1,0%\", 71.6, 18.1, 10.4, 79.3]",
+  "ly": "dict"
+ },
+ "cifras": [
+  {
+   "texto": "la Font de la Pólvora, el 32,7% de la renda són prestacions",
+   "cifra": "32,7",
+   "calculo": "(lambda S:[100*r['otras_prest'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "de novembre hi va votar el 49,8%. On més pesa l'atur,",
+   "cifra": "49,8",
+   "calculo": "(lambda S:[100*r['voters']/r['electorate'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "l'atur, el PSC va treure el 36,4% i Junts el 9,3%.",
+   "cifra": "36,4",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['q_desempleo']==4)/sum(r['g29_votantes'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "treure el 36,4% i Junts el 9,3%.",
+   "cifra": "9,3",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['q_desempleo']==4)/sum(r['g29_votantes'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "província de Girona, el 2024, el 60,8% de la renda bruta eren",
+   "cifra": "60,8",
+   "calculo": "(lambda S:100*sum(r['salario']*r['population'] for r in S if True)/sum(r['population'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "renda bruta eren salaris, el 18,8% pensions, l'1,9% prestacions",
+   "cifra": "18,8",
+   "calculo": "(lambda S:100*sum(r['pensiones']*r['population'] for r in S if True)/sum(r['population'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "salaris, el 18,8% pensions, l'1,9% prestacions d'atur,",
+   "cifra": "1,9",
+   "calculo": "(lambda S:100*sum(r['desempleo']*r['population'] for r in S if True)/sum(r['population'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "l'1,9% prestacions d'atur, el 3,9% altres prestacions",
+   "cifra": "3,9",
+   "calculo": "(lambda S:100*sum(r['otras_prest']*r['population'] for r in S if True)/sum(r['population'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "3,9% altres prestacions i el 14,6% altres ingressos, sobretot",
+   "cifra": "14,6",
+   "calculo": "(lambda S:100*sum(r['otros']*r['population'] for r in S if True)/sum(r['population'] for r in S if True))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "la Pólvora, a Girona, el 32,7% de la renda són «altres",
+   "cifra": "32,7",
+   "calculo": "(lambda S:[100*r['otras_prest'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "secció és a Figueres, amb un 28,3%. Són també les dues",
+   "cifra": "28,3",
+   "calculo": "(lambda S:[100*r['otras_prest'] for r in S if int(r['tract_code'])==1706601005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "votar el 29 de novembre: el 49,8% i el 38,4%.",
+   "cifra": "49,8",
+   "calculo": "(lambda S:[100*r['voters']/r['electorate'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "de novembre: el 49,8% i el 38,4%.",
+   "cifra": "38,4",
+   "calculo": "(lambda S:[100*r['voters']/r['electorate'] for r in S if int(r['tract_code'])==1706601005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "29 de novembre va ser del 69,4%. Al cinquè on pesen",
+   "cifra": "69,4",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==4)/sum(r['electorate'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "cinquè on pesen menys, del 79,3%: 9,9 punts de diferència.",
+   "cifra": "79,3",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==0)/sum(r['electorate'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "on pesen menys, del 79,3%: 9,9 punts de diferència.",
+   "cifra": "9,9",
+   "calculo": "round((lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==0)/sum(r['electorate'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv')),1)-round((lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==4)/sum(r['electorate'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv')),1)",
+   "nota": "Diferència entre les dues xifres arrodonides que mostra el text (com fa p_ingressos29.py)."
+  },
+  {
+   "texto": "prestacions passa el mateix: del 78,3% al 70,0%. Les pensions,",
+   "cifra": "78,3",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_otras_prest']==0)/sum(r['electorate'] for r in S if r['q_otras_prest']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "passa el mateix: del 78,3% al 70,0%. Les pensions, en canvi,",
+   "cifra": "70,0",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_otras_prest']==4)/sum(r['electorate'] for r in S if r['q_otras_prest']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "hi marquen diferència: el 74,1% on pesen menys i el",
+   "cifra": "74,1",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_pensiones']==0)/sum(r['electorate'] for r in S if r['q_pensiones']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "74,1% on pesen menys i el 73,1% on pesen més.",
+   "cifra": "73,1",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_pensiones']==4)/sum(r['electorate'] for r in S if r['q_pensiones']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Parlament del 2024 va ser el 67,6% on menys pesa l'atur",
+   "cifra": "67,6",
+   "calculo": "(lambda S:100*sum(r['vot_p2024'] for r in S if r['q_desempleo']==0)/sum(r['cens_p2024'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "on menys pesa l'atur i el 47,2% on més pesa, 20,4 punts.",
+   "cifra": "47,2",
+   "calculo": "(lambda S:100*sum(r['vot_p2024'] for r in S if r['q_desempleo']==4)/sum(r['cens_p2024'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "l'atur i el 47,2% on més pesa, 20,4 punts. I si en lloc",
+   "cifra": "20,4",
+   "calculo": "round((lambda S:100*sum(r['vot_p2024'] for r in S if r['q_desempleo']==0)/sum(r['cens_p2024'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv')),1)-round((lambda S:100*sum(r['vot_p2024'] for r in S if r['q_desempleo']==4)/sum(r['cens_p2024'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv')),1)",
+   "nota": "Diferència entre les dues xifres arrodonides que mostra el text (com fa p_ingressos29.py)."
+  },
+  {
+   "texto": "nacionalitat espanyola, van votar 72 de cada 100 als barris",
+   "cifra": "72",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==0)/sum(r['adults'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "als barris amb menys atur i 47 als que en tenen més.",
+   "cifra": "47",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==4)/sum(r['adults'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "més adults amb dret a vot (85 de cada 100, per 75",
+   "cifra": "85",
+   "calculo": "(lambda S:100*sum(r['electorate'] for r in S if r['q_pensiones']==4)/sum(r['adults'] for r in S if r['q_pensiones']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "vot (85 de cada 100, per 75 on pesen menys) i, per",
+   "cifra": "75",
+   "calculo": "(lambda S:100*sum(r['electorate'] for r in S if r['q_pensiones']==0)/sum(r['adults'] for r in S if r['q_pensiones']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "per això, voten més adults: 62 de cada 100, per 56.",
+   "cifra": "62",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_pensiones']==4)/sum(r['adults'] for r in S if r['q_pensiones']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "adults: 62 de cada 100, per 56. Però entre els que",
+   "cifra": "56",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_pensiones']==0)/sum(r['adults'] for r in S if r['q_pensiones']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Aquests 72 i 47 adults de cada",
+   "cifra": "72",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==0)/sum(r['adults'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Aquests 72 i 47 adults de cada 100 que",
+   "cifra": "47",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==4)/sum(r['adults'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "pesa l'atur en la renda, 90 de cada 100 adults són",
+   "cifra": "90",
+   "calculo": "(lambda S:100*sum(r['electorate'] for r in S if r['q_desempleo']==0)/sum(r['adults'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "electoral. Al cinquè on més pesa, 68.",
+   "cifra": "68",
+   "calculo": "(lambda S:100*sum(r['electorate'] for r in S if r['q_desempleo']==4)/sum(r['adults'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "separen les dues coses, dels 24,3 punts de diferència,",
+   "cifra": "24,3",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==0)/sum(r['adults'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))-(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==4)/sum(r['adults'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "24,3 punts de diferència, 16,5 corresponen al fet que",
+   "cifra": "16,5",
+   "calculo": "-100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['tot']['cens']"
+  },
+  {
+   "texto": "menys adults amb dret a vot i 7,8 al fet que els que sí",
+   "cifra": "7,8",
+   "calculo": "-100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['tot']['abst']"
+  },
+  {
+   "texto": "prestacions la diferència és de 17,9 punts: 11,3 per la barrera",
+   "cifra": "17,9",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_otras_prest']==0)/sum(r['adults'] for r in S if r['q_otras_prest']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))-(lambda S:100*sum(r['voters'] for r in S if r['q_otras_prest']==4)/sum(r['adults'] for r in S if r['q_otras_prest']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "diferència és de 17,9 punts: 11,3 per la barrera del cens",
+   "cifra": "11,3",
+   "calculo": "-100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['otras_prest']['tot']['cens']"
+  },
+  {
+   "texto": "per la barrera del cens i 6,6 per l'abstenció. La",
+   "cifra": "6,6",
+   "calculo": "-100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['otras_prest']['tot']['abst']"
+  },
+  {
+   "texto": "A la Font de la Pólvora, 85 de cada 100 adults són",
+   "cifra": "85",
+   "calculo": "(lambda S:[100*r['electorate']/r['adults'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "a la secció de Figueres, 95. El 49,8% i el 38,4%",
+   "cifra": "95",
+   "calculo": "(lambda S:[100*r['electorate']/r['adults'] for r in S if int(r['tract_code'])==1706601005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "secció de Figueres, 95. El 49,8% i el 38,4% ja són participació",
+   "cifra": "49,8",
+   "calculo": "(lambda S:[100*r['voters']/r['electorate'] for r in S if int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Figueres, 95. El 49,8% i el 38,4% ja són participació",
+   "cifra": "38,4",
+   "calculo": "(lambda S:[100*r['voters']/r['electorate'] for r in S if int(r['tract_code'])==1706601005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "segons on és el barri. De les 105 seccions on més pesa",
+   "cifra": "105",
+   "calculo": "(lambda S:len([r for r in S if r['q_desempleo']==4]))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "seccions on més pesa l'atur, 64 són en municipis de",
+   "cifra": "64",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['q5_zona']['costa']['n']"
+  },
+  {
+   "texto": "en municipis de la costa, 17 a Girona i Salt i 24",
+   "cifra": "17",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['q5_zona']['girona_salt']['n']"
+  },
+  {
+   "texto": "costa, 17 a Girona i Salt i 24 a la resta de l'interior.",
+   "cifra": "24",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['q5_zona']['interior']['n']"
+  },
+  {
+   "texto": "les de Girona i Salt, només 63 de cada 100 adults poden",
+   "cifra": "63",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['q5_zona']['girona_salt']['elig']"
+  },
+  {
+   "texto": "població estrangera hi arriba al 39%; a les de la costa,",
+   "cifra": "39",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['q5_zona']['girona_salt']['extr']"
+  },
+  {
+   "texto": "al 39%; a les de la costa, 70, i a les de la resta,",
+   "cifra": "70",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['q5_zona']['costa']['elig']"
+  },
+  {
+   "texto": "70, i a les de la resta, 67. Entre els que poden",
+   "cifra": "67",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['q5_zona']['interior']['elig']"
+  },
+  {
+   "texto": "la participació va ser del 66% a Girona i Salt, del",
+   "cifra": "66",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['q5_zona']['girona_salt']['part']"
+  },
+  {
+   "texto": "66% a Girona i Salt, del 66% a la resta de l'interior",
+   "cifra": "66",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['q5_zona']['interior']['part']"
+  },
+  {
+   "texto": "resta de l'interior i del 71% a la costa.",
+   "cifra": "71",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['barrera']['desempleo']['q5_zona']['costa']['part']"
+  },
+  {
+   "texto": "més, el PSC va treure el 36,4%, el PP el 14,5% i Vox",
+   "cifra": "36,4",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['q_desempleo']==4)/sum(r['g29_votantes'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "treure el 36,4%, el PP el 14,5% i Vox el 16,0%; Junts",
+   "cifra": "14,5",
+   "calculo": "(lambda S:100*sum(r['g29_PP']*r['g29_votantes'] for r in S if r['q_desempleo']==4)/sum(r['g29_votantes'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "36,4%, el PP el 14,5% i Vox el 16,0%; Junts es va quedar",
+   "cifra": "16,0",
+   "calculo": "(lambda S:100*sum(r['g29_VOX']*r['g29_votantes'] for r in S if r['q_desempleo']==4)/sum(r['g29_votantes'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Junts es va quedar en el 9,3%. Al cinquè on pesen",
+   "cifra": "9,3",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['q_desempleo']==4)/sum(r['g29_votantes'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "menys, el PSC va treure el 21,4% i Junts el 26,4%, i",
+   "cifra": "21,4",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['q_desempleo']==0)/sum(r['g29_votantes'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "treure el 21,4% i Junts el 26,4%, i Vox no va passar",
+   "cifra": "26,4",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['q_desempleo']==0)/sum(r['g29_votantes'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "26,4%, i Vox no va passar del 8,0%.",
+   "cifra": "8,0",
+   "calculo": "(lambda S:100*sum(r['g29_VOX']*r['g29_votantes'] for r in S if r['q_desempleo']==0)/sum(r['g29_votantes'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "l'atur, els salaris són el 61,9% de la renda i les prestacions",
+   "cifra": "61,9",
+   "calculo": "(lambda S:100*sum(r['salario']*r['population'] for r in S if r['q_desempleo']==4)/sum(r['population'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "les prestacions d'atur, el 3,0%. En aquests barris",
+   "cifra": "3,0",
+   "calculo": "(lambda S:100*sum(r['desempleo']*r['population'] for r in S if r['q_desempleo']==4)/sum(r['population'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "pesen més, Junts va treure el 23,8% i el PSC el 23,5%;",
+   "cifra": "23,8",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['q_otros']==4)/sum(r['g29_votantes'] for r in S if r['q_otros']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "treure el 23,8% i el PSC el 23,5%; on pesen menys, Junts",
+   "cifra": "23,5",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['q_otros']==4)/sum(r['g29_votantes'] for r in S if r['q_otros']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "on pesen menys, Junts el 10,9% i el PSC el 35,8%.",
+   "cifra": "10,9",
+   "calculo": "(lambda S:100*sum(r['g29_JUNTS']*r['g29_votantes'] for r in S if r['q_otros']==0)/sum(r['g29_votantes'] for r in S if r['q_otros']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "Junts el 10,9% i el PSC el 35,8%.",
+   "cifra": "35,8",
+   "calculo": "(lambda S:100*sum(r['g29_PSOE']*r['g29_votantes'] for r in S if r['q_otros']==0)/sum(r['g29_votantes'] for r in S if r['q_otros']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  },
+  {
+   "texto": "repartiments a l'atzar), el 68,2% de la variació de la",
+   "cifra": "68,2",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['model']['part']['fonts_cv']"
+  },
+  {
+   "texto": "de la participació, per un 65,5% sense aquestes dades.",
+   "cifra": "65,5",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['model']['part']['base_cv']"
+  },
+  {
+   "texto": "aquestes prestacions pesen 2,2 punts més en la renda",
+   "cifra": "2,2",
+   "calculo": "100*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['model']['part']['coef']['otras_prest']['sd']"
+  },
+  {
+   "texto": "punts més en la renda vota 1,7 punts menys. Comparant",
+   "cifra": "1,7",
+   "calculo": "-1*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['model']['part']['coef']['otras_prest']['b']"
+  },
+  {
+   "texto": "la diferència es redueix a 1,0 punts i queda dins del",
+   "cifra": "1,0",
+   "calculo": "-1*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['model']['part']['fe']['otras_prest']['b']"
+  },
+  {
+   "texto": "mateix (les dues dades donen 0,77 de correlació).",
+   "cifra": "0,77",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['corr_atur']"
+  },
+  {
+   "texto": "eleccions, del novembre del 2026. Tres seccions, a la Vajol,",
+   "cifra": "Tres",
+   "calculo": "1*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['n']-1*json('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona.json')['n_dades']"
+  },
+  {
+   "texto": "l'atur en la renda es vota 10 punts menys; on més",
+   "cifra": "10",
+   "calculo": "(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==0)/sum(r['electorate'] for r in S if r['q_desempleo']==0))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))-(lambda S:100*sum(r['voters'] for r in S if r['q_desempleo']==4)/sum(r['electorate'] for r in S if r['q_desempleo']==4))(csv('actualidad/src/resumenes/datos/cifras_29n/salaris-pensions-ajudes-girona-seccions.csv'))"
+  }
+ ],
+ "externas": [],
+ "ignorar": [
+  {
+   "texto": "renda són prestacions i el 29 de novembre hi va votar",
+   "motivo": "data"
+  },
+  {
+   "texto": "trossos de barri d'entre 500 i 2.000 electors, a",
+   "motivo": "definició de secció censal"
+  },
+  {
+   "texto": "trossos de barri d'entre 500 i 2.000 electors, a l'Atles",
+   "motivo": "definició de secció censal"
+  },
+  {
+   "texto": "seccions on menys es va votar el 29 de novembre: el 49,8%",
+   "motivo": "data"
+  },
+  {
+   "texto": "participació a les generals del 29 de novembre va ser del",
+   "motivo": "data"
+  },
+  {
+   "texto": "espanyola, van votar 72 de cada 100 als barris amb menys",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "amb dret a vot (85 de cada 100, per 75 on pesen menys)",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "voten més adults: 62 de cada 100, per 56. Però entre",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "Aquests 72 i 47 adults de cada 100 que voten barregen dues",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "l'atur en la renda, 90 de cada 100 adults són al cens electoral.",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "de la Pólvora, 85 de cada 100 adults són al cens;",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "i Salt, només 63 de cada 100 adults poden votar,",
+   "motivo": "base «de cada 100»"
+  },
+  {
+   "texto": "que no ha vist (mitjana de 20 repartiments a l'atzar),",
+   "motivo": "nombre de repeticions del mètode"
+  },
+  {
+   "texto": "barriParticipació a les generals del 29 de novembre del 2026",
+   "motivo": "data"
+  },
+  {
+   "texto": "província a les generals del 29 de novembre del 2026,",
+   "motivo": "data"
+  },
+  {
+   "texto": "partit a les generals del 29 de novembre del 2026",
+   "motivo": "data"
+  }
+ ],
+ "permitir_espana": []
+}

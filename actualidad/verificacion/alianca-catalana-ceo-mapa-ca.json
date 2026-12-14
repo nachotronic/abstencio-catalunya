@@ -1,0 +1,423 @@
+{
+ "pieza": "alianca-catalana-ceo-mapa-ca",
+ "_datos_disponibles": {
+  "MP": "dict"
+ },
+ "cifras": [
+  {
+   "texto": "amb un marge d'error de ±2,19 punts (Govern).",
+   "cifra": "2,19",
+   "calculo": "100*1.96*(0.25/2000)**.5"
+  },
+  {
+   "texto": "Junts va treure a Catalunya l'11,2% i 392.609 vots; deu",
+   "cifra": "11,2",
+   "calculo": "(lambda G,C:100*G['ccaa']['cataluna']['serie']['2023_07']['votos']['JUNTS']/(sum(sum(x[1] for x in C['PR'][p]['c'])+C['PR'][p]['bl'] for p in ('08','17','25','43'))-sum(r['validos_cera'] for r in csv('actualidad/src/resumenes/datos/voto_exterior_cera_provincias_2023.csv') if r['prov'] in (8,17,25,43,'08','17','25','43'))))(json('actualidad/src/comunidades/generales.json'),json('actualidad/src/resumenes/datos/congreso_2023_provincias.json'))"
+  },
+  {
+   "texto": "treure a Catalunya l'11,2% i 392.609 vots; deu mesos després,",
+   "cifra": "392.609",
+   "calculo": "json('actualidad/src/comunidades/generales.json')['ccaa']['cataluna']['serie']['2023_07']['votos']['JUNTS']"
+  },
+  {
+   "texto": "dels residents va passar del 65,4% al 57,9%, segons el",
+   "cifra": "65,4",
+   "calculo": "json('actualidad/src/comunidades/generales.json')['ccaa']['cataluna']['serie']['2023_07']['part']"
+  },
+  {
+   "texto": "on Aliança era forta. Als 128 municipis on va passar",
+   "cifra": "128",
+   "calculo": "len([x for x in MP['m'] if x[3]>12])"
+  },
+  {
+   "texto": "generals del 2023, Vox va pujar 4,6 punts, ERC 3,6, el PP",
+   "cifra": "4,6",
+   "calculo": "(lambda W,M:(lambda S,ix,sg:100*(sum(W['mun'][c][5+sg.index('VOX')]/(sum(W['mun'][c][5:])+W['mun'][c][3])*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)-sum(M['2023_07_VOX'][ix[c]]*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)))([x[0] for x in MP['m'] if x[3]>12],{c:k for k,c in enumerate(M['cod'])},W['siglas']))(json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "Vox va pujar 4,6 punts, ERC 3,6, el PP 3,3 i el PSC",
+   "cifra": "3,6",
+   "calculo": "(lambda W,M:(lambda S,ix,sg:100*(sum(W['mun'][c][5+sg.index('ERC')]/(sum(W['mun'][c][5:])+W['mun'][c][3])*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)-sum(M['2023_07_ERC'][ix[c]]*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)))([x[0] for x in MP['m'] if x[3]>12],{c:k for k,c in enumerate(M['cod'])},W['siglas']))(json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "4,6 punts, ERC 3,6, el PP 3,3 i el PSC es va quedar",
+   "cifra": "3,3",
+   "calculo": "(lambda W,M:(lambda S,ix,sg:100*(sum(W['mun'][c][5+sg.index('PP')]/(sum(W['mun'][c][5:])+W['mun'][c][3])*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)-sum(M['2023_07_PP'][ix[c]]*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)))([x[0] for x in MP['m'] if x[3]>12],{c:k for k,c in enumerate(M['cod'])},W['siglas']))(json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "PSC es va quedar igual (+0,2); Junts va baixar 1,8.",
+   "cifra": "0,2",
+   "calculo": "(lambda W,M:(lambda S,ix,sg:100*(sum(W['mun'][c][5+sg.index('PSC')]/(sum(W['mun'][c][5:])+W['mun'][c][3])*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)-sum(M['2023_07_PSOE'][ix[c]]*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)))([x[0] for x in MP['m'] if x[3]>12],{c:k for k,c in enumerate(M['cod'])},W['siglas']))(json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "igual (+0,2); Junts va baixar 1,8. Als 85 on no va arribar",
+   "cifra": "1,8",
+   "calculo": "-(lambda W,M:(lambda S,ix,sg:100*(sum(W['mun'][c][5+sg.index('JxCat')]/(sum(W['mun'][c][5:])+W['mun'][c][3])*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)-sum(M['2023_07_JUNTS'][ix[c]]*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)))([x[0] for x in MP['m'] if x[3]>12],{c:k for k,c in enumerate(M['cod'])},W['siglas']))(json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "Junts va baixar 1,8. Als 85 on no va arribar al",
+   "cifra": "85",
+   "calculo": "len([x for x in MP['m'] if x[3]<2])"
+  },
+  {
+   "texto": "Coloma), el PSC va caure 7,9 punts, ERC va pujar",
+   "cifra": "7,9",
+   "calculo": "-(lambda W,M:(lambda S,ix,sg:100*(sum(W['mun'][c][5+sg.index('PSC')]/(sum(W['mun'][c][5:])+W['mun'][c][3])*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)-sum(M['2023_07_PSOE'][ix[c]]*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)))([x[0] for x in MP['m'] if x[3]<2],{c:k for k,c in enumerate(M['cod'])},W['siglas']))(json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "caure 7,9 punts, ERC va pujar 8,3 i Vox, 3,0. La participació",
+   "cifra": "8,3",
+   "calculo": "(lambda W,M:(lambda S,ix,sg:100*(sum(W['mun'][c][5+sg.index('ERC')]/(sum(W['mun'][c][5:])+W['mun'][c][3])*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)-sum(M['2023_07_ERC'][ix[c]]*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)))([x[0] for x in MP['m'] if x[3]<2],{c:k for k,c in enumerate(M['cod'])},W['siglas']))(json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "punts, ERC va pujar 8,3 i Vox, 3,0. La participació va",
+   "cifra": "3,0",
+   "calculo": "(lambda W,M:(lambda S,ix,sg:100*(sum(W['mun'][c][5+sg.index('VOX')]/(sum(W['mun'][c][5:])+W['mun'][c][3])*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)-sum(M['2023_07_VOX'][ix[c]]*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)))([x[0] for x in MP['m'] if x[3]<2],{c:k for k,c in enumerate(M['cod'])},W['siglas']))(json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "gairebé igual als dos grups: 11,8 i 12,7 punts.",
+   "cifra": "11,8",
+   "calculo": "(lambda W,M:(lambda S,ix:100*(sum(W['mun'][c][2] for c in S)/sum(W['mun'][c][1] for c in S)-sum(M['2023_07_part'][ix[c]]*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)))([x[0] for x in MP['m'] if x[3]>12],{c:k for k,c in enumerate(M['cod'])}))(json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "igual als dos grups: 11,8 i 12,7 punts.",
+   "cifra": "12,7",
+   "calculo": "(lambda W,M:(lambda S,ix:100*(sum(W['mun'][c][2] for c in S)/sum(W['mun'][c][1] for c in S)-sum(M['2023_07_part'][ix[c]]*W['mun'][c][1] for c in S)/sum(W['mun'][c][1] for c in S)))([x[0] for x in MP['m'] if x[3]<2],{c:k for k,c in enumerate(M['cod'])}))(json('actualidad/src/resumenes/datos/worker_29n_final.json'),json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "Orriols, el 29N va votar el 71,0% (59,8% el 2023). El",
+   "cifra": "71,0",
+   "calculo": "(lambda W:100*W['mun']['17147'][2]/W['mun']['17147'][1])(json('actualidad/src/resumenes/datos/worker_29n_final.json'))"
+  },
+  {
+   "texto": "el 29N va votar el 71,0% (59,8% el 2023). El PSC va",
+   "cifra": "59,8",
+   "calculo": "(lambda M:100*M['2023_07_part'][M['cod'].index('17147')])(json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "2023). El PSC va treure el 32,8% (−1,8), ERC el 21,6%",
+   "cifra": "32,8",
+   "calculo": "(lambda W:100*W['mun']['17147'][5+W['siglas'].index('PSC')]/(sum(W['mun']['17147'][5:])+W['mun']['17147'][3]))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))"
+  },
+  {
+   "texto": "PSC va treure el 32,8% (−1,8), ERC el 21,6% (+4,4),",
+   "cifra": "1,8",
+   "calculo": "(lambda M:100*M['2023_07_PSOE'][M['cod'].index('17147')])(json('generales-2026/data/municipios.json'))-(lambda W:100*W['mun']['17147'][5+W['siglas'].index('PSC')]/(sum(W['mun']['17147'][5:])+W['mun']['17147'][3]))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))"
+  },
+  {
+   "texto": "treure el 32,8% (−1,8), ERC el 21,6% (+4,4), Junts el 17,0%",
+   "cifra": "21,6",
+   "calculo": "(lambda W:100*W['mun']['17147'][5+W['siglas'].index('ERC')]/(sum(W['mun']['17147'][5:])+W['mun']['17147'][3]))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))"
+  },
+  {
+   "texto": "32,8% (−1,8), ERC el 21,6% (+4,4), Junts el 17,0% (−0,2),",
+   "cifra": "4,4",
+   "calculo": "(lambda W:100*W['mun']['17147'][5+W['siglas'].index('ERC')]/(sum(W['mun']['17147'][5:])+W['mun']['17147'][3]))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))-(lambda M:100*M['2023_07_ERC'][M['cod'].index('17147')])(json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "el 21,6% (+4,4), Junts el 17,0% (−0,2), Vox el 10,4%",
+   "cifra": "17,0",
+   "calculo": "(lambda W:100*W['mun']['17147'][5+W['siglas'].index('JxCat')]/(sum(W['mun']['17147'][5:])+W['mun']['17147'][3]))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))"
+  },
+  {
+   "texto": "(+4,4), Junts el 17,0% (−0,2), Vox el 10,4% (+4,3)",
+   "cifra": "0,2",
+   "calculo": "(lambda M:100*M['2023_07_JUNTS'][M['cod'].index('17147')])(json('generales-2026/data/municipios.json'))-(lambda W:100*W['mun']['17147'][5+W['siglas'].index('JxCat')]/(sum(W['mun']['17147'][5:])+W['mun']['17147'][3]))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))"
+  },
+  {
+   "texto": "Junts el 17,0% (−0,2), Vox el 10,4% (+4,3) i el PP el 10,3%",
+   "cifra": "10,4",
+   "calculo": "(lambda W:100*W['mun']['17147'][5+W['siglas'].index('VOX')]/(sum(W['mun']['17147'][5:])+W['mun']['17147'][3]))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))"
+  },
+  {
+   "texto": "17,0% (−0,2), Vox el 10,4% (+4,3) i el PP el 10,3% (+2,6).",
+   "cifra": "4,3",
+   "calculo": "(lambda W:100*W['mun']['17147'][5+W['siglas'].index('VOX')]/(sum(W['mun']['17147'][5:])+W['mun']['17147'][3]))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))-(lambda M:100*M['2023_07_VOX'][M['cod'].index('17147')])(json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "el 10,4% (+4,3) i el PP el 10,3% (+2,6). Són dades de",
+   "cifra": "10,3",
+   "calculo": "(lambda W:100*W['mun']['17147'][5+W['siglas'].index('PP')]/(sum(W['mun']['17147'][5:])+W['mun']['17147'][3]))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))"
+  },
+  {
+   "texto": "(+4,3) i el PP el 10,3% (+2,6). Són dades de municipis,",
+   "cifra": "2,6",
+   "calculo": "(lambda W:100*W['mun']['17147'][5+W['siglas'].index('PP')]/(sum(W['mun']['17147'][5:])+W['mun']['17147'][3]))(json('actualidad/src/resumenes/datos/worker_29n_final.json'))-(lambda M:100*M['2023_07_PP'][M['cod'].index('17147')])(json('generales-2026/data/municipios.json'))"
+  },
+  {
+   "texto": "governa Orriols i va arribar al 33,1%, Campdevànol i les",
+   "cifra": "33,1",
+   "calculo": "[x[3] for x in MP['m'] if x[0]=='17147'][0]"
+  },
+  {
+   "texto": "Ripollès, on va superar el 25% del vot el 2024, i",
+   "cifra": "25",
+   "condicion": "[x[3] for x in MP['m'] if x[0]=='17147'][0]>25"
+  },
+  {
+   "texto": "Catalana a cadascun dels 947 municipis de Catalunya",
+   "cifra": "947",
+   "calculo": "len(MP['m'])"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "a Aliança Catalana fins a 25 escons: al Parlament",
+   "cifra": "25",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "Parlament del 2024 va treure el 3,8%, però el 24,9% al Ripollès",
+   "cifra": "3,8",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "va treure el 3,8%, però el 24,9% al Ripollès i el 7,8%",
+   "cifra": "24,9",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "el 24,9% al Ripollès i el 7,8% als pobles de menys",
+   "cifra": "7,8",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "eleccions al Parlament: entre 23 i 25 escons, davant",
+   "cifra": "23",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "al Parlament: entre 23 i 25 escons, davant dels",
+   "cifra": "25",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "i 25 escons, davant dels 2 que té. El PSC guanyaria",
+   "cifra": "2",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "té. El PSC guanyaria amb 33-35, per davant d'ERC",
+   "cifra": "33",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "té. El PSC guanyaria amb 33-35, per davant d'ERC (24-26),",
+   "cifra": "35",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "33-35, per davant d'ERC (24-26), i Junts cauria",
+   "cifra": "24",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "33-35, per davant d'ERC (24-26), i Junts cauria a la",
+   "cifra": "26",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "a la quarta posició, amb 18-20, segons EFE. Les",
+   "cifra": "18",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "la quarta posició, amb 18-20, segons EFE. Les entrevistes,",
+   "cifra": "20",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "segons EFE. Les entrevistes, 2.000, es van fer de l'1 de",
+   "cifra": "2.000",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "després, al Parlament, el 21,6% i 681.470, tot i que",
+   "cifra": "21,6",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "al Parlament, el 21,6% i 681.470, tot i que va votar",
+   "cifra": "681.470",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "residents va passar del 65,4% al 57,9%, segons el nostre càlcul",
+   "cifra": "57,9",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/irrv-2mfc"
+  },
+  {
+   "texto": "obertes. Aliança va treure 119.149 vots, el 3,8% dels vàlids,",
+   "cifra": "119.149",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "va treure 119.149 vots, el 3,8% dels vàlids, i dos",
+   "cifra": "3,8",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "demarcacions, va treure el 9,0% a Girona, el 7,8% a",
+   "cifra": "9,0",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "treure el 9,0% a Girona, el 7,8% a Lleida, el 3,5% a",
+   "cifra": "7,8",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "Girona, el 7,8% a Lleida, el 3,5% a Tarragona i el 2,9%",
+   "cifra": "3,5",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "el 3,5% a Tarragona i el 2,9% a Barcelona. Per comarques,",
+   "cifra": "2,9",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "molt per davant de totes (24,9%), seguit de la Garrotxa",
+   "cifra": "24,9",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "(24,9%), seguit de la Garrotxa (15,1%) i el Pla d'Urgell",
+   "cifra": "15,1",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "(15,1%) i el Pla d'Urgell (12,3%). Al Barcelonès, on",
+   "cifra": "12,3",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "Catalunya, es va quedar en l'1,9%.",
+   "cifra": "1,9",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "candidatura més votada en tres municipis: Ripoll, on",
+   "cifra": "tres",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "Gombrèn va empatar amb Junts, a 26 vots.",
+   "cifra": "26",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "Als 539 municipis de menys de",
+   "cifra": "539",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/irrv-2mfc"
+  },
+  {
+   "texto": "electors, Aliança va treure el 7,8%; als cinc de més de",
+   "cifra": "7,8",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "cinc de més de 100.000, el 2,1%. Vox dibuixa el patró",
+   "cifra": "2,1",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "ciutats mitjanes i grans (9,3% entre 20.000 i 100.000",
+   "cifra": "9,3",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "electors) que als pobles petits (4,1%). El mapa d'Aliança",
+   "cifra": "4,1",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "barris que en tenen més (3,56%) i als que en tenen",
+   "cifra": "3,56",
+   "fuente": "https://www.ara.cat/politica/eleccions-catalunya/barris-pobres-rics-vox-classe-mitjana-alianca-catalana_1_5032813.html"
+  },
+  {
+   "texto": "i als que en tenen menys (3,76%)» d'immigració.",
+   "cifra": "3,76",
+   "fuente": "https://www.ara.cat/politica/eleccions-catalunya/barris-pobres-rics-vox-classe-mitjana-alianca-catalana_1_5032813.html"
+  },
+  {
+   "texto": "Digital calculava que «el 28% dels votants de Junts",
+   "cifra": "28",
+   "fuente": "https://naciodigital.cat/politica/on-anira-vot-alianca-catalana-29-n.html"
+  },
+  {
+   "texto": "dels votants de Junts i el 23% dels de Vox a les eleccions",
+   "cifra": "23",
+   "fuente": "https://naciodigital.cat/politica/on-anira-vot-alianca-catalana-29-n.html"
+  },
+  {
+   "texto": "que aleshores va treure el 3,8%. Si Aliança multipliqués",
+   "cifra": "3,8",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "7,8% als pobles de menys de 1.000 electors",
+   "motivo": "llindar de la franja"
+  },
+  {
+   "texto": "Generalitat va publicar el 14 d'octubre el baròmetre",
+   "motivo": "data"
+  },
+  {
+   "texto": "entrevistes, 2.000, es van fer de l'1 de setembre al 5 d'octubre,",
+   "motivo": "data"
+  },
+  {
+   "texto": "fer de l'1 de setembre al 5 d'octubre, amb un marge",
+   "motivo": "data"
+  },
+  {
+   "texto": "Aliança en aquesta peça, els 23-25 escons i els vots",
+   "motivo": "repeteix la xifra del CEO citada abans"
+  },
+  {
+   "texto": "Aliança en aquesta peça, els 23-25 escons i els vots que",
+   "motivo": "repeteix la xifra del CEO citada abans"
+  },
+  {
+   "texto": "l'edició en castellà de l'Ara el 5 d'octubre.",
+   "motivo": "data"
+  },
+  {
+   "texto": "municipis on va passar del 12% el 2024, comparat amb",
+   "motivo": "llindar de la franja"
+  },
+  {
+   "texto": "Als 85 on no va arribar al 2%, amb la majoria dels",
+   "motivo": "llindar de la franja"
+  },
+  {
+   "texto": "eleccions al Parlament del 12 de maig del 2024, municipi",
+   "motivo": "data"
+  },
+  {
+   "texto": "539 municipis de menys de 1.000 electors, Aliança va",
+   "motivo": "llindar de la franja"
+  },
+  {
+   "texto": "7,8%; als cinc de més de 100.000, el 2,1%. Vox dibuixa",
+   "motivo": "llindar de la franja"
+  },
+  {
+   "texto": "mitjanes i grans (9,3% entre 20.000 i 100.000 electors)",
+   "motivo": "llindar de la franja"
+  },
+  {
+   "texto": "grans (9,3% entre 20.000 i 100.000 electors) que als pobles",
+   "motivo": "llindar de la franja"
+  },
+  {
+   "texto": "censal de l'Ara després del 12-M va arribar a una conclusió",
+   "motivo": "nom de les eleccions"
+  }
+ ],
+ "permitir_espana": []
+}

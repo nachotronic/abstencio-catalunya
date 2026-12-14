@@ -1,0 +1,42 @@
+{
+ "pieza": "alianca-catalana-ceo-mapa",
+ "_datos_disponibles": {
+  "MP": "dict"
+ },
+ "cifras": [
+  {
+   "texto": "Catalana en cada uno de los 947 municipios de Cataluña",
+   "cifra": "947",
+   "calculo": "len(MP['m'])"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "a Aliança Catalana hasta 25 escaños: en el Parlament",
+   "cifra": "25",
+   "fuente": "https://www.infobae.com/espana/agencias/2026/10/14/el-psc-vence-pero-retrocede-en-el-parlament-y-alianca-estabiliza-su-ascenso-segun-el-ceo/"
+  },
+  {
+   "texto": "Parlament de 2024 sacó el 3,8%, pero el 24,9% en el",
+   "cifra": "3,8",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "2024 sacó el 3,8%, pero el 24,9% en el Ripollès y el",
+   "cifra": "24,9",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  },
+  {
+   "texto": "24,9% en el Ripollès y el 7,8% en los pueblos de menos",
+   "cifra": "7,8",
+   "fuente": "https://analisi.transparenciacatalunya.cat/resource/ntc4-rnwr"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "en los pueblos de menos de 1.000 electores",
+   "motivo": "umbral de la franja"
+  }
+ ],
+ "permitir_espana": []
+}

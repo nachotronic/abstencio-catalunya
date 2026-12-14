@@ -1,0 +1,732 @@
+{
+ "pieza": "junts-girona-puigdemont-29n",
+ "_datos_disponibles": {
+  "JP": "lista de 62: [\"01-001\", \"M379,522L384,525L390,520L390,529L392,533L378,551L376,559L378,568L368,572L366,569L358,569L355,562L353,551L349"
+ },
+ "cifras": [
+  {
+   "texto": "Congrés al Parlament: el 19,2% el 2023 i el 36,3%",
+   "cifra": "19,2",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Parlament: el 19,2% el 2023 i el 36,3% el 2024, amb Puigdemont",
+   "cifra": "36,3",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Parlament, Junts va guanyar en 47 de les 62 seccions de",
+   "cifra": "47",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] if all(r['JUNTS']>r[x] for x in PK if x!='JUNTS')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Junts va guanyar en 47 de les 62 seccions de la ciutat,",
+   "cifra": "62",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "les generals del 29N, en 20. Però la distància ja",
+   "cifra": "20",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] if all(r['JUNTS']>r[x] for x in PK if x!='JUNTS')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Congrés, Junts va treure el 19,2% dels vots a candidatures",
+   "cifra": "19,2",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "candidatures a la ciutat de Girona: 10.063 paperetes. És el mateix",
+   "cifra": "10.063",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "president, en va treure el 36,3%, 14.376 vots. Al Congrés,",
+   "cifra": "36,3",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "president, en va treure el 36,3%, 14.376 vots. Al Congrés, Junts",
+   "cifra": "14.376",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "molta més gent votant: el 75,6% del cens, contra el",
+   "cifra": "75,6",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "75,6% del cens, contra el 58,9% del 2024. Més avall",
+   "cifra": "58,9",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])/sum(r['censo'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "2024, Junts va guanyar en 47 de les 62 seccions de",
+   "cifra": "47",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] if all(r['JUNTS']>r[x] for x in PK if x!='JUNTS')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Junts va guanyar en 47 de les 62 seccions de la ciutat",
+   "cifra": "62",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "de la ciutat i el PSC en 14, i en una van empatar.",
+   "cifra": "14",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] if all(r['PSC']>r[x] for x in PK if x!='PSC')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "29N, Junts va guanyar en 20, el PSC en 33 i ERC",
+   "cifra": "20",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] if all(r['JUNTS']>r[x] for x in PK if x!='JUNTS')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "guanyar en 20, el PSC en 33 i ERC en 8, i en una",
+   "cifra": "33",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] if all(r['PSC']>r[x] for x in PK if x!='PSC')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "20, el PSC en 33 i ERC en 8, i en una ERC i Junts",
+   "cifra": "8",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] if all(r['ERC']>r[x] for x in PK if x!='ERC')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "empatar. El 2023 havien estat 19 per a Junts i 42 per",
+   "cifra": "19",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] if all(r['JUNTS']>r[x] for x in PK if x!='JUNTS')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "havien estat 19 per a Junts i 42 per al PSC, amb un empat.",
+   "cifra": "42",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] if all(r['PSC']>r[x] for x in PK if x!='PSC')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "de l'Onze de Setembre: el 36,2%. Al Parlament del 2024,",
+   "cifra": "36,2",
+   "calculo": "(lambda S,PK,IND,NO:[100*r['JUNTS']/sum(r[x] for x in PK) for r in S if r['elec']=='C2026' and int(r['tract_code'])==1707905001][0])(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "mateixa secció, havia tret el 57,0%. Al Mercadal, a les",
+   "cifra": "57,0",
+   "calculo": "(lambda S,PK,IND,NO:[100*r['JUNTS']/sum(r[x] for x in PK) for r in S if r['elec']=='P2024' and int(r['tract_code'])==1707905001][0])(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Folch, Junts havia passat del 25,4% i el 23,6% del Congrés",
+   "cifra": "25,4",
+   "calculo": "(lambda S,PK,IND,NO:[100*r['JUNTS']/sum(r[x] for x in PK) for r in S if r['elec']=='C2023' and int(r['tract_code'])==1707903001][0])(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "havia passat del 25,4% i el 23,6% del Congrés del 2023",
+   "cifra": "23,6",
+   "calculo": "(lambda S,PK,IND,NO:[100*r['JUNTS']/sum(r[x] for x in PK) for r in S if r['elec']=='C2023' and int(r['tract_code'])==1707903002][0])(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "23,6% del Congrés del 2023 al 49,5% del Parlament, i el",
+   "cifra": "49,5",
+   "calculo": "(lambda S,PK,IND,NO:[100*r['JUNTS']/sum(r[x] for x in PK) for r in S if r['elec']=='P2024' and int(r['tract_code'])==1707903001][0])(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Parlament, i el 29N va tornar al 30,2% i el 25,6%. És el vaivé",
+   "cifra": "30,2",
+   "calculo": "(lambda S,PK,IND,NO:[100*r['JUNTS']/sum(r[x] for x in PK) for r in S if r['elec']=='C2026' and int(r['tract_code'])==1707903001][0])(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "29N va tornar al 30,2% i el 25,6%. És el vaivé de cada",
+   "cifra": "25,6",
+   "calculo": "(lambda S,PK,IND,NO:[100*r['JUNTS']/sum(r[x] for x in PK) for r in S if r['elec']=='C2026' and int(r['tract_code'])==1707903002][0])(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Pólvora, Junts va treure el 0,3% el 2023 i el 2024,",
+   "cifra": "0,3",
+   "calculo": "(lambda S,PK,IND,NO:[100*r['JUNTS']/sum(r[x] for x in PK) for r in S if r['elec']=='C2023' and int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "i el 29N, un sol vot, el 0,2%. És la secció on menys",
+   "cifra": "0,2",
+   "calculo": "(lambda S,PK,IND,NO:[100*r['JUNTS']/sum(r[x] for x in PK) for r in S if r['elec']=='C2026' and int(r['tract_code'])==1707901005][0])(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "a la ciutat va pujar del 58,9% al 75,6%: 13.188 votants",
+   "cifra": "58,9",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])/sum(r['censo'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "ciutat va pujar del 58,9% al 75,6%: 13.188 votants més.",
+   "cifra": "75,6",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "pujar del 58,9% al 75,6%: 13.188 votants més. Gairebé",
+   "cifra": "13.188",
+   "calculo": "(lambda S,PK,IND,NO:(sum(r['votants'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])-sum(r['votants'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentistes, que van passar de 15.500 vots a 30.197, gairebé",
+   "cifra": "15.500",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in ['PSC','PP','VOX','COMUNS','CS']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "van passar de 15.500 vots a 30.197, gairebé el doble. Els",
+   "cifra": "30.197",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in ['PSC','PP','VOX','COMUNS','CS']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentistes van passar de 23.491 a 21.445, 2.046 menys,",
+   "cifra": "23.491",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentistes van passar de 23.491 a 21.445, 2.046 menys, amb més",
+   "cifra": "21.445",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "passar de 23.491 a 21.445, 2.046 menys, amb més gent",
+   "cifra": "2.046",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'])-sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentista va pujar del 22,6% al 42,7% dels electors,",
+   "cifra": "22,6",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in ['PSC','PP','VOX','COMUNS','CS'])/sum(r['censo'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentista va pujar del 22,6% al 42,7% dels electors, i l'independentista",
+   "cifra": "42,7",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in ['PSC','PP','VOX','COMUNS','CS'])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "l'independentista va baixar del 34,3% al 30,3%. Junts va",
+   "cifra": "34,3",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'])/sum(r['censo'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "l'independentista va baixar del 34,3% al 30,3%. Junts va perdre 4.313",
+   "cifra": "30,3",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "al 30,3%. Junts va perdre 4.313 vots; ERC en va guanyar",
+   "cifra": "4.313",
+   "calculo": "(lambda S,PK,IND,NO:-(sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])-sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "4.313 vots; ERC en va guanyar 6.238, i el PSC, 6.588. Aliança",
+   "cifra": "6.238",
+   "calculo": "(lambda S,PK,IND,NO:(sum(r['ERC'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])-sum(r['ERC'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "guanyar 6.238, i el PSC, 6.588. Aliança Catalana, que",
+   "cifra": "6.588",
+   "calculo": "(lambda S,PK,IND,NO:(sum(r['PSC'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])-sum(r['PSC'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "que el 2024 n'havia tret 2.541, i la CUP, 2.404, no",
+   "cifra": "2.541",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['ALIANCA'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "n'havia tret 2.541, i la CUP, 2.404, no es presentaven.",
+   "cifra": "2.404",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['CUP'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "havia passat el contrari. Amb 1.847 votants menys, els independentistes",
+   "cifra": "1.847",
+   "calculo": "(lambda S,PK,IND,NO:-(sum(r['votants'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])-sum(r['votants'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentistes havien guanyat 6.764 vots i els no independentistes",
+   "cifra": "6.764",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'])-sum(r[k] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentistes n'havien perdut 8.657. El salt de Junts al",
+   "cifra": "8.657",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] for k in ['PSC','PP','VOX','COMUNS','CS'])-sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in ['PSC','PP','VOX','COMUNS','CS']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "de l'abstenció: va guanyar 6.409 paperetes amb menys",
+   "cifra": "6.409",
+   "calculo": "(lambda S,PK,IND,NO:(sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])-sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "pujar més del 2024 al 29N (23,2 punts de mitjana), el",
+   "cifra": "23,2",
+   "calculo": "(lambda S,PK,IND,NO:(lambda A,B:(lambda X:(lambda top,bot:100*mean([z[0] for z in top]))(X[-16:],X[:16]))(sorted([(B[c]['votants']/B[c]['censo']-A[c]['votants']/A[c]['censo'],A[c],B[c]) for c in A],key=lambda z:z[0])))({int(r['tract_code']):r for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]},{int(r['tract_code']):r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]}))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentista va guanyar 24,3 punts sobre el cens",
+   "cifra": "24,3",
+   "calculo": "(lambda S,PK,IND,NO:(lambda A,B:(lambda X:(lambda top,bot:100*mean([sum(z[2][k] for k in NO)/z[2]['censo']-sum(z[1][k] for k in NO)/z[1]['censo'] for z in top]))(X[-16:],X[:16]))(sorted([(B[c]['votants']/B[c]['censo']-A[c]['votants']/A[c]['censo'],A[c],B[c]) for c in A],key=lambda z:z[0])))({int(r['tract_code']):r for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]},{int(r['tract_code']):r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]}))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "cens i Junts en va perdre 5,0. En el quart on va pujar",
+   "cifra": "5,0",
+   "calculo": "(lambda S,PK,IND,NO:(lambda A,B:(lambda X:(lambda top,bot:-100*mean([z[2]['JUNTS']/z[2]['censo']-z[1]['JUNTS']/z[1]['censo'] for z in top]))(X[-16:],X[:16]))(sorted([(B[c]['votants']/B[c]['censo']-A[c]['votants']/A[c]['censo'],A[c],B[c]) for c in A],key=lambda z:z[0])))({int(r['tract_code']):r for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]},{int(r['tract_code']):r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]}))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "quart on va pujar menys (10,8 punts), el bloc no independentista",
+   "cifra": "10,8",
+   "calculo": "(lambda S,PK,IND,NO:(lambda A,B:(lambda X:(lambda top,bot:100*mean([z[0] for z in bot]))(X[-16:],X[:16]))(sorted([(B[c]['votants']/B[c]['censo']-A[c]['votants']/A[c]['censo'],A[c],B[c]) for c in A],key=lambda z:z[0])))({int(r['tract_code']):r for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]},{int(r['tract_code']):r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]}))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentista en va guanyar 16,8 i Junts en va perdre",
+   "cifra": "16,8",
+   "calculo": "(lambda S,PK,IND,NO:(lambda A,B:(lambda X:(lambda top,bot:100*mean([sum(z[2][k] for k in NO)/z[2]['censo']-sum(z[1][k] for k in NO)/z[1]['censo'] for z in bot]))(X[-16:],X[:16]))(sorted([(B[c]['votants']/B[c]['censo']-A[c]['votants']/A[c]['censo'],A[c],B[c]) for c in A],key=lambda z:z[0])))({int(r['tract_code']):r for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]},{int(r['tract_code']):r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]}))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "16,8 i Junts en va perdre 9,1. Junts va baixar a tot",
+   "cifra": "9,1",
+   "calculo": "(lambda S,PK,IND,NO:(lambda A,B:(lambda X:(lambda top,bot:-100*mean([z[2]['JUNTS']/z[2]['censo']-z[1]['JUNTS']/z[1]['censo'] for z in bot]))(X[-16:],X[:16]))(sorted([(B[c]['votants']/B[c]['censo']-A[c]['votants']/A[c]['censo'],A[c],B[c]) for c in A],key=lambda z:z[0])))({int(r['tract_code']):r for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]},{int(r['tract_code']):r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]}))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "participació que va baixar del 62,2% al 57,2%, els partits",
+   "cifra": "62,2",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='C2023'])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2023']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "que va baixar del 62,2% al 57,2%, els partits independentistes",
+   "cifra": "57,2",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='P2024'])/sum(r['censo'] for r in [r for r in S if r['elec']=='P2024']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentistes van passar de 131.626 vots a 183.144 i els",
+   "cifra": "131.626",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2023'] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "passar de 131.626 vots a 183.144 i els no independentistes,",
+   "cifra": "183.144",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='P2024'] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "els no independentistes, de 181.413 a 107.789. El 29N, amb",
+   "cifra": "181.413",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2023'] for k in ['PSC','PP','VOX','COMUNS','CS']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentistes, de 181.413 a 107.789. El 29N, amb el 74,0%",
+   "cifra": "107.789",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='P2024'] for k in ['PSC','PP','VOX','COMUNS','CS']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "a 107.789. El 29N, amb el 74,0% de participació, els",
+   "cifra": "74,0",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='C2026'])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2026']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentistes van treure 159.202 vots i els no independentistes,",
+   "cifra": "159.202",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2026'] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "els no independentistes, 228.892.",
+   "cifra": "228.892",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2026'] for k in ['PSC','PP','VOX','COMUNS','CS']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "el partit ja va treure el 33,0% a la ciutat i va guanyar",
+   "cifra": "33,0",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2021' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='P2021' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "la ciutat i va guanyar en 48 seccions, les mateixes",
+   "cifra": "48",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='P2021' and int(r['tract_code'])//100000==17079] if all(r['JUNTS']>r[x] for x in PK if x!='JUNTS')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "vota Junts per sobre del 30%, quan s'elegeix el",
+   "cifra": "30",
+   "condicion": "(lambda S,PK,IND,NO:min(100*sum(r['JUNTS'] for r in S if r['elec']==e and int(r['tract_code'])//100000==17079)/sum(r[k] for r in S if r['elec']==e and int(r['tract_code'])//100000==17079 for k in PK) for e in ('P2021','P2024'))>30)(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Congrés el baixa per sota del 26%. Va passar el 2019,",
+   "cifra": "26",
+   "condicion": "(lambda S,PK,IND,NO:max(100*sum(r['JUNTS'] for r in S if r['elec']==e and int(r['tract_code'])//100000==17079)/sum(r[k] for r in S if r['elec']==e and int(r['tract_code'])//100000==17079 for k in PK) for e in ('C2019','C2023','C2026'))<26)(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Va passar el 2019, amb un 25,9%; el 2023, amb un 19,2%,",
+   "cifra": "25,9",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "un 25,9%; el 2023, amb un 19,2%, i el 29N, també amb",
+   "cifra": "19,2",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "19,2%, i el 29N, també amb un 19,2%. En vots, però, aquell",
+   "cifra": "19,2",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "gairebé no es distingeixen: 12.241 paperetes i 12.240.",
+   "cifra": "12.241",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "distingeixen: 12.241 paperetes i 12.240. El 2019 al Congrés",
+   "cifra": "12.240",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2021' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "votar molta més gent, el 72,8% del cens, i per això",
+   "cifra": "72,8",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "més baix. El 29N, amb el 75,6%, Junts en va treure",
+   "cifra": "75,6",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "75,6%, Junts en va treure 10.063.",
+   "cifra": "10.063",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "del 2024 Junts va treure el 35,3% a les comarques gironines",
+   "cifra": "35,3",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2024'])/sum(r[k] for r in [r for r in S if r['elec']=='P2024'] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "va ser el primer partit en 425 de les 536 seccions,",
+   "cifra": "425",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='P2024'] if all(r['JUNTS']>r[x] for x in PK if x!='JUNTS')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "primer partit en 425 de les 536 seccions, i en dues",
+   "cifra": "536",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in S if r['elec']=='P2024']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "generals del 29N en va treure el 18,0% i va guanyar en 120",
+   "cifra": "18,0",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026'])/sum(r[k] for r in [r for r in S if r['elec']=='C2026'] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "el 18,0% i va guanyar en 120 de les 545 seccions;",
+   "cifra": "120",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2026'] if all(r['JUNTS']>r[x] for x in PK if x!='JUNTS')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "va guanyar en 120 de les 545 seccions; el PSC, en",
+   "cifra": "545",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in S if r['elec']=='C2026']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "545 seccions; el PSC, en 319, i ERC, en 94. El 2023",
+   "cifra": "319",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2026'] if all(r['PSC']>r[x] for x in PK if x!='PSC')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "el PSC, en 319, i ERC, en 94. El 2023 n'havia tret",
+   "cifra": "94",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2026'] if all(r['ERC']>r[x] for x in PK if x!='ERC')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "94. El 2023 n'havia tret el 19,8% i havia guanyat en",
+   "cifra": "19,8",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2023'])/sum(r[k] for r in [r for r in S if r['elec']=='C2023'] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "19,8% i havia guanyat en 178 de 536, i en tres més",
+   "cifra": "178",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2023'] if all(r['JUNTS']>r[x] for x in PK if x!='JUNTS')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "i havia guanyat en 178 de 536, i en tres més havia",
+   "cifra": "536",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in S if r['elec']=='C2023']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "guanyat en 178 de 536, i en tres més havia empatat.",
+   "cifra": "tres",
+   "condicion": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2023'] if r['JUNTS']==max(r[x] for x in PK) and sum(r[x]==r['JUNTS'] for x in PK)>1]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])==3"
+  },
+  {
+   "texto": "independentista va passar de 27.586 vots a 16.727, gairebé",
+   "cifra": "27.586",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "va passar de 27.586 vots a 16.727, gairebé 11.000 menys,",
+   "cifra": "16.727",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "27.586 vots a 16.727, gairebé 11.000 menys, mentre la participació",
+   "cifra": "11.000",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'])-sum(r[k] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "participació baixava del 72,8% al 62,5%. Junts en",
+   "cifra": "72,8",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "participació baixava del 72,8% al 62,5%. Junts en va perdre",
+   "cifra": "62,5",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "62,5%. Junts en va perdre 4.274; ERC, 5.171, i la CUP,",
+   "cifra": "4.274",
+   "calculo": "(lambda S,PK,IND,NO:-(sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079])-sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "en va perdre 4.274; ERC, 5.171, i la CUP, 1.946. El",
+   "cifra": "5.171",
+   "calculo": "(lambda S,PK,IND,NO:-(sum(r['ERC'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079])-sum(r['ERC'] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "4.274; ERC, 5.171, i la CUP, 1.946. El 29N, la participació",
+   "cifra": "1.946",
+   "calculo": "(lambda S,PK,IND,NO:-(sum(r['CUP'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079])-sum(r['CUP'] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "va tornar a pujar, fins al 75,6%, més que el 2019, però",
+   "cifra": "75,6",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['votants'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "part del que havia perdut: 21.445 vots, sense la CUP a",
+   "cifra": "21.445",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in ['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "independentista, en canvi, va passar de 18.934 vots el 2019 a 24.157",
+   "cifra": "18.934",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079] for k in ['PSC','PP','VOX','COMUNS','CS']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "de 18.934 vots el 2019 a 24.157 el 2023 i a 30.197 el",
+   "cifra": "24.157",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] for k in ['PSC','PP','VOX','COMUNS','CS']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "2019 a 24.157 el 2023 i a 30.197 el 29N.",
+   "cifra": "30.197",
+   "calculo": "(lambda S,PK,IND,NO:sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in ['PSC','PP','VOX','COMUNS','CS']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "va caure la participació, 8,3 punts, i la caiguda",
+   "cifra": "8,3",
+   "calculo": "(lambda S,PK,IND,NO:100*(sum(r['votants'] for r in [r for r in S if r['elec']=='C2019'])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2019'])-sum(r['votants'] for r in [r for r in S if r['elec']=='C2023'])/sum(r['censo'] for r in [r for r in S if r['elec']=='C2023'])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "més independentistes, del 67,0% al 77,7%; en el menys",
+   "cifra": "67,0",
+   "calculo": "100*json('src/girona/resumen_29n.json')['indep'][3]['t23']"
+  },
+  {
+   "texto": "independentistes, del 67,0% al 77,7%; en el menys independentista,",
+   "cifra": "77,7",
+   "calculo": "100*json('src/girona/resumen_29n.json')['indep'][3]['t29']"
+  },
+  {
+   "texto": "menys independentista, del 58,5% al 71,3%.",
+   "cifra": "58,5",
+   "calculo": "100*json('src/girona/resumen_29n.json')['indep'][0]['t23']"
+  },
+  {
+   "texto": "independentista, del 58,5% al 71,3%.",
+   "cifra": "71,3",
+   "calculo": "100*json('src/girona/resumen_29n.json')['indep'][0]['t29']"
+  },
+  {
+   "texto": "del Congrés del 29N és de 17 punts, del 36,3% al",
+   "cifra": "17",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in PK)-100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "del 29N és de 17 punts, del 36,3% al 19,2%; a tot Catalunya,",
+   "cifra": "36,3",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "de 17 punts, del 36,3% al 19,2%; a tot Catalunya, entre",
+   "cifra": "19,2",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "camí invers a la ciutat: el 21,5% al Parlament i el 28,9%",
+   "cifra": "21,5",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "el 21,5% al Parlament i el 28,9% al Congrés del 29N.",
+   "cifra": "28,9",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Congrés del 2019 va treure el 16,0% a la ciutat i al Parlament",
+   "cifra": "16,0",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2019' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "al Parlament del 2021, el 16,7%. Al Congrés del 2023",
+   "cifra": "16,7",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='P2021' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='P2021' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "del 2023 va pujar fins al 29,6%, 12.252 vots, i va",
+   "cifra": "29,6",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "2023 va pujar fins al 29,6%, 12.252 vots, i va ser el primer",
+   "cifra": "12.252",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['PSC'] for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "va ser el primer partit en 42 de les 62 seccions.",
+   "cifra": "42",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079] if all(r['PSC']>r[x] for x in PK if x!='PSC')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "primer partit en 42 de les 62 seccions. Al Parlament",
+   "cifra": "62",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in S if r['elec']=='C2023' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Parlament del 2024 va baixar al 21,5%, 8.518 vots. I al Congrés",
+   "cifra": "21,5",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "2024 va baixar al 21,5%, 8.518 vots. I al Congrés del",
+   "cifra": "8.518",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['PSC'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "Congrés del 29N va tornar al 28,9%, 15.106 vots i va guanyar",
+   "cifra": "28,9",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "del 29N va tornar al 28,9%, 15.106 vots i va guanyar en",
+   "cifra": "15.106",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['PSC'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "15.106 vots i va guanyar en 33 seccions. A la província,",
+   "cifra": "33",
+   "calculo": "(lambda S,PK,IND,NO:len([r for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] if all(r['PSC']>r[x] for x in PK if x!='PSC')]))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "província, el mateix: el 14,9% al Congrés del 2019,",
+   "cifra": "14,9",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='C2019'])/sum(r[k] for r in [r for r in S if r['elec']=='C2019'] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "14,9% al Congrés del 2019, el 29,2% el 2023, el 19,8% al",
+   "cifra": "29,2",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='C2023'])/sum(r[k] for r in [r for r in S if r['elec']=='C2023'] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "2019, el 29,2% el 2023, el 19,8% al Parlament del 2024",
+   "cifra": "19,8",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='P2024'])/sum(r[k] for r in [r for r in S if r['elec']=='P2024'] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "al Parlament del 2024 i el 28,8% el 29N.",
+   "cifra": "28,8",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['PSC'] for r in [r for r in S if r['elec']=='C2026'])/sum(r[k] for r in [r for r in S if r['elec']=='C2026'] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "la ciutat, Junts va perdre 4.313 vots i el PSC en va",
+   "cifra": "4.313",
+   "calculo": "(lambda S,PK,IND,NO:-(sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])-sum(r['JUNTS'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "vots i el PSC en va guanyar 6.588; ERC, 6.238; el PP,",
+   "cifra": "6.588",
+   "calculo": "(lambda S,PK,IND,NO:(sum(r['PSC'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])-sum(r['PSC'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "en va guanyar 6.588; ERC, 6.238; el PP, 4.138, i Vox,",
+   "cifra": "6.238",
+   "calculo": "(lambda S,PK,IND,NO:(sum(r['ERC'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])-sum(r['ERC'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "6.588; ERC, 6.238; el PP, 4.138, i Vox, 3.198. Hi va",
+   "cifra": "4.138",
+   "calculo": "(lambda S,PK,IND,NO:(sum(r['PP'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])-sum(r['PP'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "6.238; el PP, 4.138, i Vox, 3.198. Hi va haver 13.188",
+   "cifra": "3.198",
+   "calculo": "(lambda S,PK,IND,NO:(sum(r['VOX'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])-sum(r['VOX'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "i Vox, 3.198. Hi va haver 13.188 votants més, i la major",
+   "cifra": "13.188",
+   "calculo": "(lambda S,PK,IND,NO:(sum(r['votants'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])-sum(r['votants'] for r in [r for r in S if r['elec']=='P2024' and int(r['tract_code'])//100000==17079])))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "A la província va treure 70.905 vots i un diputat, un",
+   "cifra": "70.905",
+   "calculo": "(lambda S,PK,IND,NO:sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026']))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  },
+  {
+   "texto": "segona, i Junts va tornar al 19,2%.",
+   "cifra": "19,2",
+   "calculo": "(lambda S,PK,IND,NO:100*sum(r['JUNTS'] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079])/sum(r[k] for r in [r for r in S if r['elec']=='C2026' and int(r['tract_code'])//100000==17079] for k in PK))(csv('actualidad/src/resumenes/datos/cifras_29n/junts-girona-puigdemont-29n-seccions.csv'),['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT','ALTRES_INDEP','PSC','PP','VOX','COMUNS','CS','ALTRES'],['JUNTS','ERC','CUP','ALIANCA','ALHORA','PDECAT'],['PSC','PP','VOX','COMUNS','CS'])"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "rebutjar en una consulta, amb el 59,7% dels vots i una participació",
+   "cifra": "59,7",
+   "fuente": "https://www.3cat.cat/3catinfo/lanc-no-demanara-labstencio-ni-el-vot-nul-el-23j-perque-les-bases-ho-han-rebutjat/noticia/3238866/"
+  },
+  {
+   "texto": "participació de menys del 10% dels cridats a votar",
+   "cifra": "10",
+   "fuente": "https://www.3cat.cat/3catinfo/lanc-no-demanara-labstencio-ni-el-vot-nul-el-23j-perque-les-bases-ho-han-rebutjat/noticia/3238866/"
+  },
+  {
+   "texto": "el Congrés del 2023, d'uns 11, de l'11% al 22% (una",
+   "cifra": "11",
+   "fuente": "https://mapaelectoral.es/actualidad/puigdemont-junts-congreso-parlament/"
+  },
+  {
+   "texto": "del 2023, d'uns 11, de l'11% al 22% (una altra peça",
+   "cifra": "11",
+   "fuente": "https://mapaelectoral.es/actualidad/puigdemont-junts-congreso-parlament/"
+  },
+  {
+   "texto": "2023, d'uns 11, de l'11% al 22% (una altra peça d'aquest",
+   "cifra": "22",
+   "fuente": "https://mapaelectoral.es/actualidad/puigdemont-junts-congreso-parlament/"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "El 29 de novembre del 2026,",
+   "motivo": "data"
+  },
+  {
+   "texto": "nul amb la papereta de l'1-O, però els socis ho",
+   "motivo": "nom del referèndum de l'1 d'octubre"
+  },
+  {
+   "texto": "anunciar la candidatura el 21 de març a Elna, a la",
+   "motivo": "data"
+  },
+  {
+   "texto": "coalició Junts+ (Viquipèdia). El 29 de novembre la papereta",
+   "motivo": "data"
+  },
+  {
+   "texto": "El 29 de novembre, sense ell",
+   "motivo": "data"
+  },
+  {
+   "texto": "vots a candidatures a les tres últimes eleccions al",
+   "motivo": "Congrés 2023, Parlament 2024 i Congrés 2026"
+  }
+ ],
+ "permitir_espana": []
+}
