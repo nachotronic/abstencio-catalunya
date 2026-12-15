@@ -14,7 +14,7 @@ from territorios_rutas import slug
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = ROOT / 'data' / 'barrios'
 MINIMO = 3   # secciones para tener ficha propia; con menos, el barrio solo aparece en la lista de su ciudad
-ELEC = ['2004_03', '2008_03', '2011_11', '2015_12', '2016_06', '2019_04', '2019_11', '2023_07']
+ELEC = ['2004_03', '2008_03', '2011_11', '2015_12', '2016_06', '2019_04', '2019_11', '2023_07', '2026_11']
 DEMO = ['poblacion', 'renta_uc', 'renta_pc', 'edad_media', 'menores18', 'mayores65', 'pobreza', 'extranjeros',
         'nacidos_fuera_2021', 'estudios_sup_2021', 'paro_2021']
 
@@ -35,6 +35,12 @@ def _carga():
 
 
 SB, DEMOS, LARGO = _carga()
+# 14-12-2026: el 29N, llevado a las secciones de 2023 (territorios_datos.SEC), como una elección más del formato largo
+ACTUAL = T.Y29N
+if LARGO is not None:
+    _s29 = T.SEC[T.SEC.mun_code.isin(set(SB.mun_code))].drop(columns=['renta_uc', 'prov', 'gana'])
+    LARGO = pd.concat([LARGO[LARGO.eleccion != ACTUAL], _s29], ignore_index=True)
+    LARGO['sumar_b'] = LARGO.sumar_b.fillna(0) if 'sumar_b' in LARGO else 0
 # ciudades cuyos límites no salen de OSM sino del ayuntamiento (o de otra recopilación): {mun_code: {'fuente', 'web'}}
 FUENTES = json.loads((D / 'fuentes.json').read_text()) if (D / 'fuentes.json').exists() else {}
 
@@ -61,11 +67,12 @@ def demografia(cods):
 
 
 def barrios(cod):
-    """Barrios de una ciudad: [{'nombre', 'slug', 'distrito', 'secciones', ...}] con las cifras de 2023, de más a menos población."""
+    """Barrios de una ciudad: [{'nombre', 'slug', 'distrito', 'secciones', ...}] con las cifras del 29N (r) y de 2023 (r23), de más a menos población."""
     if SB is None or cod not in set(SB.mun_code):
         return []
     s = SB[SB.mun_code == cod]
-    lar = LARGO[LARGO.eleccion == T.ULTIMA]
+    lar = LARGO[LARGO.eleccion == ACTUAL]
+    lar23 = LARGO[LARGO.eleccion == T.ULTIMA]
     out = []
     # Un barrio = un nombre dentro de su distrito. OSM tiene a veces el mismo barrio partido en dos relaciones
     # (Gros y Amaraberri, en Donostia): se juntan, para no publicar dos fichas con medio barrio cada una.
@@ -76,7 +83,7 @@ def barrios(cod):
         cods = g.tract_code.tolist()
         r = resultado(lar[lar.tract_code.isin(cods)])
         out.append({'nombre': nombre, 'osm_id': osm, 'distrito': d or None,
-                    'nivel': int(g.nivel.iloc[0]), 'secciones': cods, 'r': r, 'demo': demografia(cods)})
+                    'nivel': int(g.nivel.iloc[0]), 'secciones': cods, 'r': r, 'r23': resultado(lar23[lar23.tract_code.isin(cods)]), 'demo': demografia(cods)})
     vistos = {}
     for b in sorted(out, key=lambda b: -len(b['secciones'])):   # dos barrios con el mismo nombre: el pequeño lleva el distrito
         sl = slug(b['nombre'])
@@ -102,8 +109,8 @@ def serie(cods):
 
 
 def secciones(cods):
-    """Una fila por sección de 2023: código, censo, participación, ganador y su voto, renta."""
-    lar = LARGO[(LARGO.eleccion == T.ULTIMA) & LARGO.tract_code.isin(cods)].copy()
+    """Una fila por sección de 2023 con el 29N: código, censo, participación, ganador y su voto, renta."""
+    lar = LARGO[(LARGO.eleccion == ACTUAL) & LARGO.tract_code.isin(cods)].copy()
     lar['val'] = lar.candidaturas + lar.blancos
     fams = [c for c in T.FAM if c != 'OTROS']
     lar[fams] = lar[fams].fillna(0)   # las listas propias solo tienen votos donde se presentaron

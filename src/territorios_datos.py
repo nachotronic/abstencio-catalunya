@@ -257,3 +257,106 @@ def _gana(row_df):
 MUN[f'{Y29N}_gana'] = [(_gana(MUN.iloc[[i]]) if pd.notna(MUN[f'{Y29N}_censo'].iat[i]) else None) for i in range(len(MUN))]
 ESPANA29 = resultado(MUN, Y29N)
 
+
+
+# ---------- el 29N por sección censal, llevado a las secciones de 2023 (14-12-2026) ----------
+# Interior dio el 29N con el seccionado de 2026 (generales-2026/data/directo/secciones/<prov>.json, todas las candidaturas).
+# Las fichas de barrio, la renta (Atlas del INE, 2023) y los mapas van con las secciones de 2023, así que cada sección de 2026
+# se lleva a las de 2023 con la correspondencia de generales-2026/data/sec26/<prov>.json (src/secciones_2026.py):
+# las que siguen igual, a sí mismas; las renumeradas o retocadas, a su sección de 2023 (c23); las que salen de unir varias
+# de 2023, repartidas entre ellas por su censo de 2023; las partes de una sección partida, a la sección de 2023 que las
+# contenía (madre); si no hay correspondencia limpia pero el código sigue, a esa misma sección. Las pocas que quedan
+# sin ninguna (SIN_SECCION, en torno al 0,5 % del censo) no entran en los cálculos por sección.
+SIN_SECCION = {'secciones': 0, 'censo': 0}
+
+
+def _secciones_29n():
+    import json
+    from resultados_29n import familia
+    base = ROOT / 'generales-2026' / 'data'
+    c23 = SEC.set_index('tract_code').censo
+    filas = {}
+    for f in sorted((base / 'directo' / 'secciones').glob('*.json')):
+        p = f.stem
+        d = json.load(open(f, encoding='utf-8'))
+        fam = [{'FA': 'SUMAR', 'PODEMOS': 'SUMAR'}.get(familia(x), familia(x)) for x in d['siglas']]
+        fam = [x if x in FAM else 'OTROS' for x in fam]
+        pod = [x.upper() == 'PODEMOS' for x in d['siglas']]
+        mapa = {}
+        if (base / 'sec26' / f'{p}.json').exists():
+            cod23 = json.load(open(base / 'sec' / f'{p}.json', encoding='utf-8'))['cod']
+            P = json.load(open(base / 'sec26' / f'{p}.json', encoding='utf-8'))
+            for j, c in enumerate(P['cod']):
+                lista = [cod23[k] for k in P['c23'][j]]
+                if c in c23.index:   # el mismo código que en los resultados de 2023: esa sección (como en las demás elecciones)
+                    mapa[c] = [(c, 1.0)]
+                elif lista:
+                    w = [c23.get(x, 0) or 0 for x in lista]
+                    t = sum(w) or len(lista)
+                    mapa[c] = [(x, (wi or (0 if sum(w) else 1)) / t) for x, wi in zip(lista, w)]
+                elif P['madre'][j] >= 0:
+                    mapa[c] = [(cod23[P['madre'][j]], 1.0)]
+                else:   # sin correspondencia limpia: si el código sigue existiendo en 2023, a esa misma sección
+                    mapa[c] = [(c, 1.0)] if c in c23.index else []
+        for c, a in d['s'].items():
+            destino = mapa.get(c, [(c, 1.0)])
+            destino = [(x, w) for x, w in destino if x in c23.index]
+            if not destino:
+                SIN_SECCION['secciones'] += 1
+                SIN_SECCION['censo'] += a[0]
+                continue
+            v = {'censo': a[0], 'votantes': a[1], 'blancos': a[2], 'nulos': a[3]}
+            for fa, po, n in zip(fam, pod, a[4:]):
+                if n:
+                    v[fa] = v.get(fa, 0) + n
+                    if po:
+                        v['sumar_b'] = v.get('sumar_b', 0) + n
+            for x, w in destino:
+                r = filas.setdefault(x, {})
+                for k, n in v.items():
+                    r[k] = r.get(k, 0) + n * w
+    s = pd.DataFrame.from_dict(filas, orient='index').fillna(0)
+    s.index.name = 'tract_code'
+    for c in FAM + ['sumar_b']:
+        if c not in s:
+            s[c] = 0.0
+    s['candidaturas'] = s[FAM].sum(axis=1)
+    s = s.reset_index()
+    info = SEC[['tract_code', 'mun_code', 'renta_uc', 'prov']]
+    s = s.merge(info, on='tract_code', how='left')
+    s['eleccion'] = Y29N
+    fams = [c for c in FAM if c != 'OTROS']
+    m = s[fams].max(axis=1)
+    s['gana'] = s[fams].idxmax(axis=1).where(m > 0)
+    s.loc[(s[fams].eq(m, axis=0).sum(axis=1) > 1) & (m > 0), 'gana'] = 'EMPATE'
+    return s
+
+
+def _ganadores_29n():
+    """Lista más votada en cada sección del 29N, con las secciones de 2026 tal como votaron (sin llevarlas a las de 2023)."""
+    import json
+    from resultados_29n import familia
+    cuenta, n, filas = {}, 0, []
+    for f in sorted((ROOT / 'generales-2026' / 'data' / 'directo' / 'secciones').glob('*.json')):
+        d = json.load(open(f, encoding='utf-8'))
+        fam = [{'FA': 'SUMAR', 'PODEMOS': 'SUMAR'}.get(familia(x), familia(x)) for x in d['siglas']]
+        fam = [x if x in FAM else 'OTROS' for x in fam]
+        for c, a in d['s'].items():
+            filas.append((c, c[:5], a[0], a[1]))
+            v = {}
+            for fa, k in zip(fam, a[4:]):
+                if fa != 'OTROS':   # lista a lista: Frente Amplio y Podemos no se suman para ver quién gana
+                    v[(fa, len(v))] = k
+            if not v or max(v.values()) <= 0:
+                continue
+            n += 1
+            m = max(v.values())
+            top = [fa for (fa, _), k in v.items() if k == m]
+            g = 'EMPATE' if len(top) > 1 else top[0]
+            cuenta[g] = cuenta.get(g, 0) + 1
+    return pd.Series(cuenta).sort_values(ascending=False), n, pd.DataFrame(filas, columns=['tract_code', 'mun_code', 'censo', 'votantes'])
+
+
+SEC23 = SEC
+SEC = _secciones_29n()
+GANA26, NSEC26, SEC26 = _ganadores_29n()   # SEC26: las secciones de 2026 tal como votaron (censo y votantes)   # desde el 14-12-2026, los bloques por sección van con el 29N (en las secciones de 2023)
