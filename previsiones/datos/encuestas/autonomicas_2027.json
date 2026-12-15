@@ -4539,6 +4539,57 @@
      "fuente_original": "https://www.cemopmurcia.es/wp-content/uploads/2026/10/BAROMETRO-VERANO-2026-1.pdf",
      "proxima": "2027",
      "ultima": "28/05/2023"
+    },
+    {
+     "publicado": "2026-12-14",
+     "encuestadora": "CEMOP",
+     "cliente": "Asamblea Regional de Murcia",
+     "campo": "09-19/11/2026",
+     "muestra": "820 entrevistas",
+     "interna": false,
+     "voto": {
+      "PP": 43.7,
+      "PSOE": 26.3,
+      "VOX": 22.1,
+      "PODEMOS-IU-AV": 3.6
+     },
+     "escanos": {
+      "PP": [
+       21,
+       21
+      ],
+      "PSOE": [
+       13,
+       13
+      ],
+      "VOX": [
+       10,
+       10
+      ],
+      "PODEMOS-IU-AV": [
+       1,
+       1
+      ]
+     },
+     "ref_voto": {
+      "PP": 42.8,
+      "PSOE": 25.6,
+      "VOX": 17.7,
+      "PODEMOS-IU-AV": 4.7,
+      "Participación": 63.3
+     },
+     "ref_escanos": {},
+     "color": {
+      "PP": "#005497",
+      "PSOE": "#E30613",
+      "VOX": "#5AC035",
+      "PODEMOS-IU-AV": "#583261",
+      "Participación": "#7F7F7F"
+     },
+     "url": "https://www.electografica.com/2026/12/region-de-murcia-encuesta-cemop-261214.html",
+     "fuente_original": "https://www.cemopmurcia.es/wp-content/uploads/2026/12/BAROMETRO-OTONO-2026.pdf",
+     "proxima": "2027",
+     "ultima": "28/05/2023"
     }
    ]
   },
