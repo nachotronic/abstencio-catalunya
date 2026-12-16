@@ -1,0 +1,311 @@
+{
+  "pieza": "amorebieta-etxano-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PNV ganó en 9 de las 12 secciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PNV\"])"
+    },
+    {
+      "texto": "El PNV ganó en 9 de las 12 secciones de Amorebieta-Etxano;",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "el 29N, EH Bildu ganó en 11",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"BILDU\"])"
+    },
+    {
+      "texto": "PNV sacó en mayo de 2023 el 43,6 % y 8 de 17 concejales;",
+      "cifra": "43,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 43,6 % y 8 de 17 concejales; EH",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 43,6 % y 8 de 17 concejales; EH Bildu,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "17 concejales; EH Bildu, 7. En el 29N, EH Bildu",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 39,7 %.",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PNV de Ainhoa Salterain: 4.104 votos, el 43,6 % de",
+      "cifra": "4.104",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Salterain: 4.104 votos, el 43,6 % de los válidos, y",
+      "cifra": "43,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "43,6 % de los válidos, y 8 de los 17 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno EH Bildu (38,8 %, 7), el PSE-EE (8,6",
+      "cifra": "38,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_EH BILDU_pct\"])"
+    },
+    {
+      "texto": "el pleno EH Bildu (38,8 %, 7), el PSE-EE (8,6 %,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_EH BILDU_esc\"])"
+    },
+    {
+      "texto": "Bildu (38,8 %, 7), el PSE-EE (8,6 %, 1) y Podemos-IU (5,2",
+      "cifra": "8,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_PSE-EE (PSOE)_pct\"])"
+    },
+    {
+      "texto": "%, 7), el PSE-EE (8,6 %, 1) y Podemos-IU (5,2 %,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_PSE-EE (PSOE)_esc\"])"
+    },
+    {
+      "texto": "(8,6 %, 1) y Podemos-IU (5,2 %, 1). La mayoría absoluta",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_PODEMOS, EZKER ANITZA / IU, EQUO BERDEAK, ALIANZA_pct\"])"
+    },
+    {
+      "texto": "%, 1) y Podemos-IU (5,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables']['m23_PODEMOS, EZKER ANITZA / IU, EQUO BERDEAK, ALIANZA_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "mayoría absoluta, se quedó en 8 de los 17 concejales,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "absoluta, se quedó en 8 de los 17 concejales, a uno de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de ella, y EH Bildu sacó 7. Ainhoa Salterain (PNV)",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "es el del PNV en 1983: el 52,9 %.",
+      "cifra": "52,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 9 de las 12 secciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PNV\"])"
+    },
+    {
+      "texto": "lista más votada en 9 de las 12 secciones censales;",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; EH Bildu, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "votado en Amorebieta, con el 39,7 %, por delante del PNV",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "39,7 %, por delante del PNV (24,6 %), el PSE-EE (22,5",
+      "cifra": "24,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"g26_PNV_pct\"])"
+    },
+    {
+      "texto": "PNV (24,6 %), el PSE-EE (22,5 %) y el PP (6,7 %).",
+      "cifra": "22,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "PSE-EE (22,5 %) y el PP (6,7 %). EH Bildu ganó en",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "(6,7 %). EH Bildu ganó en 11 de las 12 secciones;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"BILDU\"])"
+    },
+    {
+      "texto": "EH Bildu ganó en 11 de las 12 secciones; el PSE-EE,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones; el PSE-EE, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Amorebieta en 15; HB, Amaiur y EH Bildu,",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PNV\"])"
+    },
+    {
+      "texto": "HB, Amaiur y EH Bildu, en 2 (2023 y 29N).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"gen_cuenta\"][\"BILDU\"])"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 12 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 63,6 % del censo, 6,8 puntos",
+      "cifra": "63,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 63,6 % del censo, 6,8 puntos menos que en",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 59,2 % del censo; en el de",
+      "cifra": "59,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 66,8 %. Son datos de barrios,",
+      "cifra": "66,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Amorebieta tenía 16.060 habitantes en 1996 y",
+      "cifra": "16.060",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "16.060 habitantes en 1996 y 19.790 en el padrón oficial",
+      "cifra": "19.790",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 23,2 % más. Es la 439.ª ciudad",
+      "cifra": "23,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 29.017 euros, está por encima",
+      "cifra": "29.017",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 12,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 12,7 % de sus vecinos nació",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 45,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 45,9 % de los mayores de",
+      "cifra": "45,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 19.790 habitantes en el padrón",
+      "cifra": "19.790",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Amorebieta elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Amorebieta-Etxano, de 16.060 a 19.790 habitantesPoblación",
+      "cifra": "16.060",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Amorebieta-Etxano, de 16.060 a 19.790 habitantesPoblación",
+      "cifra": "19.790",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/amorebieta-etxano-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "45,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

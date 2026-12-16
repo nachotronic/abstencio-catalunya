@@ -1,0 +1,306 @@
+{
+  "pieza": "los-llanos-de-aridane-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "CC ganó en 10 de las 13 secciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CC\"])"
+    },
+    {
+      "texto": "CC ganó en 10 de las 13 secciones de Los Llanos",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "CC sacó en mayo de 2023 el 39,3 % y 9 de 21 concejales;",
+      "cifra": "39,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 39,3 % y 9 de 21 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 39,3 % y 9 de 21 concejales; el PP, otros",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; el PP, otros 9, y el PSOE, 3. En el",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "el PP, otros 9, y el PSOE, 3. En el 29N, el PP fue",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 33,6 %.",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la de CC de Javier Llamas: 3.899 votos, el 39,3 % de",
+      "cifra": "3.899",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Javier Llamas: 3.899 votos, el 39,3 % de los válidos, y",
+      "cifra": "39,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "39,3 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (35,8 %, 9) y el PSOE (13,1",
+      "cifra": "35,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (35,8 %, 9) y el PSOE (13,1 %,",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "PP (35,8 %, 9) y el PSOE (13,1 %, 3). La mayoría absoluta",
+      "cifra": "13,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "%, 9) y el PSOE (13,1 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "CC y el PP empataron a 9 concejales. Javier Llamas",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "fue elegido alcalde con los 9 votos de su grupo, como",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Independiente en 1983: el 72,5 %.",
+      "cifra": "72,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 10 de las 13 secciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CC\"])"
+    },
+    {
+      "texto": "lista más votada en 10 de las 13 secciones censales;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Los Llanos, con el 33,6 %, por delante del PSOE",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (26,7 %), Vox (17,1 %) y Coalición",
+      "cifra": "26,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (26,7 %), Vox (17,1 %) y Coalición Canaria",
+      "cifra": "17,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(17,1 %) y Coalición Canaria (15,7 %). El PP ganó en 12",
+      "cifra": "15,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"g26_CC_pct\"])"
+    },
+    {
+      "texto": "Canaria (15,7 %). El PP ganó en 12 de las 13 secciones;",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 12 de las 13 secciones; el PSOE,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "13 secciones; el PSOE, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Los Llanos en 13; la UCD, en 3 (1977,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Llanos en 13; la UCD, en 3 (1977, 1979 y 1982),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "1979 y 1982), y el PSOE, en 1 (abr. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en 7 de las 12 elecciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 7 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 63,9 % del censo, 0,7 puntos",
+      "cifra": "63,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 63,9 % del censo, 0,7 puntos más que en las",
+      "cifra": "0,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 61,7 % del censo; en el de",
+      "cifra": "61,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 65,7 %. Son datos de barrios,",
+      "cifra": "65,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Los Llanos tenía 17.944 habitantes en 1996 y",
+      "cifra": "17.944",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "17.944 habitantes en 1996 y 20.856 en el padrón oficial",
+      "cifra": "20.856",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 16,2 % más. Es la 417.ª ciudad",
+      "cifra": "16,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.649 euros, está por debajo",
+      "cifra": "21.649",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 26,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 26,1 % de sus vecinos nació",
+      "cifra": "26,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 29,3 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 29,3 % de los mayores de",
+      "cifra": "29,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 20.856 habitantes en el padrón",
+      "cifra": "20.856",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Los Llanos elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Los Llanos de Aridane, de 17.944 a 20.856 habitantesPoblación",
+      "cifra": "17.944",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Llanos de Aridane, de 17.944 a 20.856 habitantesPoblación",
+      "cifra": "20.856",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-llanos-de-aridane-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "29,3 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

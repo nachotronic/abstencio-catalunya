@@ -1,0 +1,281 @@
+{
+  "pieza": "mogan-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Juntos por Mogán ganó en las 11 secciones de Mogán en",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JPM\"])"
+    },
+    {
+      "texto": "Mogán sacó en mayo de 2023 el 71,7 % y 17 de 21 concejales;",
+      "cifra": "71,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 71,7 % y 17 de 21 concejales; NC-FAC",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 71,7 % y 17 de 21 concejales; NC-FAC y",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; NC-FAC y el PSOE, 2 cada uno. En el 29N,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 34,0 %.",
+      "cifra": "34,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "por Mogán de Onalia Bueno: 5.188 votos, el 71,7 % de",
+      "cifra": "5.188",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Onalia Bueno: 5.188 votos, el 71,7 % de los válidos, y",
+      "cifra": "71,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "71,7 % de los válidos, y 17 de los 21 concejales.",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 17 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno NC-FAC (10,2 %, 2) y el PSOE (9,6",
+      "cifra": "10,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_NC-FAC_pct\"])"
+    },
+    {
+      "texto": "el pleno NC-FAC (10,2 %, 2) y el PSOE (9,6 %, 2).",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables']['m23_PSOE_esc']"
+    },
+    {
+      "texto": "NC-FAC (10,2 %, 2) y el PSOE (9,6 %, 2). La mayoría absoluta",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "(10,2 %, 2) y el PSOE (9,6 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables']['m23_PSOE_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "sacó la mayoría absoluta: 17 de los 21 concejales.",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 17 de los 21 concejales. Es su tercer",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Juntos por Mogán en 2023: el 71,7 %.",
+      "cifra": "71,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 11 secciones censales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JPM\"])"
+    },
+    {
+      "texto": "más votado en Mogán, con el 34,0 %, por delante de Vox",
+      "cifra": "34,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "34,0 %, por delante de Vox (24,5 %), el PSOE (24,2 %)",
+      "cifra": "24,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (24,5 %), el PSOE (24,2 %) y Coalición Canaria",
+      "cifra": "24,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(24,2 %) y Coalición Canaria (7,1 %). El PP ganó en las",
+      "cifra": "7,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"g26_CC_pct\"])"
+    },
+    {
+      "texto": "(7,1 %). El PP ganó en las 11 secciones. Generales",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Mogán en 9; la UCD, en 3 (1977,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en Mogán en 9; la UCD, en 3 (1977, 1979 y 1982);",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "(1977, 1979 y 1982); CDS, en 2 (1986 y 1989); el PSOE,",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables']['gen_cuenta']['CDS']"
+    },
+    {
+      "texto": "(1986 y 1989); el PSOE, en 2 (abr. 2019 y nov. 2019),",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "2019), y Coalición Canaria, en 1 (1996).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"gen_cuenta\"][\"CC\"])"
+    },
+    {
+      "texto": "generales más cercanas en 3 de las 12 elecciones",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 3 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 57,7 % del censo, 3,0 puntos",
+      "cifra": "57,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 57,7 % del censo, 3,0 puntos más que en las",
+      "cifra": "3,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 43,0 % del censo; en el de",
+      "cifra": "43,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 58,0 %. Son datos de barrios,",
+      "cifra": "58,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Mogán tenía 10.398 habitantes en 1996 y",
+      "cifra": "10.398",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "10.398 habitantes en 1996 y 21.337 en el padrón oficial",
+      "cifra": "21.337",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 105,2 % más. Es la 401.ª ciudad",
+      "cifra": "105,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 19.429 euros, está por debajo",
+      "cifra": "19.429",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 41,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 41,6 % de sus vecinos nació",
+      "cifra": "41,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 15,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 15,0 % de los mayores de",
+      "cifra": "15,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 21.337 habitantes en el padrón",
+      "cifra": "21.337",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Mogán elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Mogán, de 10.398 a 21.337 habitantesPoblación",
+      "cifra": "10.398",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Mogán, de 10.398 a 21.337 habitantesPoblación",
+      "cifra": "21.337",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/mogan-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "15,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

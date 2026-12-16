@@ -1,0 +1,321 @@
+{
+  "pieza": "tias-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en las 8 secciones de Tías en",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 6 de 9",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "el 29N, el PP ganó en 6 de 9",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 42,3 % y 10 de 21 concejales;",
+      "cifra": "42,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 42,3 % y 10 de 21 concejales; el",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 42,3 % y 10 de 21 concejales; el PP, 7.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PP, 7. En el 29N, el PP fue",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 34,4 %.",
+      "cifra": "34,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PSOE de José Juan Cruz: 2.458 votos, el 42,3 % de",
+      "cifra": "2.458",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Juan Cruz: 2.458 votos, el 42,3 % de los válidos, y",
+      "cifra": "42,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "42,3 % de los válidos, y 10 de los 21 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (28,3 %, 7), Coalición Canaria",
+      "cifra": "28,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (28,3 %, 7), Coalición Canaria",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "%, 7), Coalición Canaria (9,5 %, 2), Unidas Sí Podemos",
+      "cifra": "9,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_CCA_pct\"])"
+    },
+    {
+      "texto": "Coalición Canaria (9,5 %, 2), Unidas Sí Podemos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_CCA_esc\"])"
+    },
+    {
+      "texto": "%, 2), Unidas Sí Podemos (5,6 %, 1) y Vox (5,2 %,",
+      "cifra": "5,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_USP_pct\"])"
+    },
+    {
+      "texto": "Unidas Sí Podemos (5,6 %, 1) y Vox (5,2 %, 1). La",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "Podemos (5,6 %, 1) y Vox (5,2 %, 1). La mayoría absoluta",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(5,6 %, 1) y Vox (5,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "PSOE y Unidas Sí Podemos: 10 + 1, 11 de los 21 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "y Unidas Sí Podemos: 10 + 1, 11 de los 21 concejales.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_USP_esc\"])"
+    },
+    {
+      "texto": "Unidas Sí Podemos: 10 + 1, 11 de los 21 concejales.",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables']['m23_USP_esc']"
+    },
+    {
+      "texto": "Podemos: 10 + 1, 11 de los 21 concejales.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1999: el 71,6 %.",
+      "cifra": "71,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"hist\"][\"1999\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 8 secciones censales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votado en Tías, con el 34,4 %, por delante del PSOE",
+      "cifra": "34,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (29,2 %), Vox (19,5 %) y Frente",
+      "cifra": "29,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (29,2 %), Vox (19,5 %) y Frente Amplio (6,7",
+      "cifra": "19,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(19,5 %) y Frente Amplio (6,7 %). El PP ganó en 6",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (6,7 %). El PP ganó en 6 de las 9 secciones;",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 6 de las 9 secciones; el PSOE,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "9 secciones; el PSOE, en 3. Generales y municipales",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Tías en 8; el PSOE, en 7, y la",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en Tías en 8; el PSOE, en 7, y la UCD, en 2 (1977",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 7, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 8 de las 12 elecciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 8 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 48,3 % del censo, 10,5 puntos",
+      "cifra": "48,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 48,3 % del censo, 10,5 puntos menos que en",
+      "cifra": "10,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 40,5 % del censo; en el de",
+      "cifra": "40,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 58,9 %. Son datos de barrios,",
+      "cifra": "58,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Tías tenía 10.096 habitantes en 1996 y",
+      "cifra": "10.096",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "10.096 habitantes en 1996 y 21.754 en el padrón oficial",
+      "cifra": "21.754",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 115,5 % más. Es la 392.ª ciudad",
+      "cifra": "115,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.652 euros, está por debajo",
+      "cifra": "22.652",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 44,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 44,2 % de sus vecinos nació",
+      "cifra": "44,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 21,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 21,6 % de los mayores de",
+      "cifra": "21,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 21.754 habitantes en el padrón",
+      "cifra": "21.754",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Tías elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Tías, de 10.096 a 21.754 habitantesPoblación",
+      "cifra": "10.096",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Tías, de 10.096 a 21.754 habitantesPoblación",
+      "cifra": "21.754",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/tias-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "21,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
