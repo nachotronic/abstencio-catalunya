@@ -1,0 +1,205 @@
+{
+  "pieza": "provincia-soria-municipales-23m",
+  "cifras": [
+    {
+      "texto": "de los 27 municipios de más de 250 habitantes de la provincia de Soria",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "de más de 250 habitantes",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "ganó en 15 de los",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "y 104 concejales;",
+      "cifra": "104",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "fue la del PP en 15",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "el PSOE, en 11",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "Ciudadanos, en 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['gan_CS']"
+    },
+    {
+      "texto": "se votó en los 183 municipios",
+      "cifra": "183",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "En los 156 municipios de hasta 250",
+      "cifra": "156",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "el PSOE sacó el 45,1 %",
+      "cifra": "45,1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "45,1 % de los votos válidos y 104 concejales",
+      "cifra": "104",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, el 39,1 %",
+      "cifra": "39,1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "39,1 % y 120",
+      "cifra": "120",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Vox, el 7,2 %",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['pct_VOX']"
+    },
+    {
+      "texto": "7,2 % y 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Ciudadanos, el 1,5 %",
+      "cifra": "1,5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['pct_CS']"
+    },
+    {
+      "texto": "1,5 % y 3",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['esc_CS']"
+    },
+    {
+      "texto": "locales se llevaron el 5,4 %",
+      "cifra": "5,4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 6 concejales. Votó",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 65,9 % del censo",
+      "cifra": "65,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 183 municipios",
+      "cifra": "183",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "13 de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PSOE, 11",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['dip_PSOE']"
+    },
+    {
+      "texto": "Vox, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['dip_VOX']"
+    },
+    {
+      "texto": "absoluta es de 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['mayoria']"
+    },
+    {
+      "texto": "hay 3 partidos judiciales y 25 diputados",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 5 votos más",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "En 3 municipios de Soria la diferencia",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['menos20']"
+    },
+    {
+      "texto": "fue de menos de 20 votos",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['umbral20']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "1 municipios de Soria tienen su propia pieza",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 183 ayuntamientos",
+      "cifra": "183",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "por mayoría simple, con 12 votos a fav",
+      "fuente": "https://www.dipsoria.es/actualidad/notas-de-prensa/constituido-el-pleno-de-la-diputacion-provincial-de-soria-con-la-toma-de-posesion-de-los-diputados-y"
+    },
+    {
+      "texto": "con 12 votos a favor y 11 abstencione",
+      "fuente": "https://www.dipsoria.es/actualidad/notas-de-prensa/constituido-el-pleno-de-la-diputacion-provincial-de-soria-con-la-toma-de-posesion-de-los-diputados-y"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}

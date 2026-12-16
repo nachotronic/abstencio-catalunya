@@ -1,0 +1,221 @@
+{
+  "pieza": "provincia-palencia-municipales-23m",
+  "cifras": [
+    {
+      "texto": "de los 56 municipios de más de 250 habitantes de la provincia de Palencia",
+      "cifra": "56",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "de más de 250 habitantes",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "ganó en 32 de los",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "y 234 concejales;",
+      "cifra": "234",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "fue la del PP en 32",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "el PSOE, en 17",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "una lista local, en 4",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Palencia Tierra Viva, en 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['gan_GITV']"
+    },
+    {
+      "texto": "Vox, en 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['gan_VOX']"
+    },
+    {
+      "texto": "se votó en los 191 municipios",
+      "cifra": "191",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "En los 135 municipios de hasta 250",
+      "cifra": "135",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "el PP sacó el 40,1 %",
+      "cifra": "40,1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "40,1 % de los votos válidos y 234 concejales",
+      "cifra": "234",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, el 35,2 %",
+      "cifra": "35,2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "35,2 % y 168",
+      "cifra": "168",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Vox, el 7,7 %",
+      "cifra": "7,7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['pct_VOX']"
+    },
+    {
+      "texto": "7,7 % y 14",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Podemos-IU, el 3,5 %",
+      "cifra": "3,5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['pct_PODEMOS_IU']"
+    },
+    {
+      "texto": "3,5 % y 5",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['esc_PODEMOS_IU']"
+    },
+    {
+      "texto": "locales se llevaron el 8,5 %",
+      "cifra": "8,5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 30 concejales. Votó",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 68,6 % del censo",
+      "cifra": "68,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 191 municipios",
+      "cifra": "191",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó 14",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "14 de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PSOE, 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['dip_PSOE']"
+    },
+    {
+      "texto": "Vox, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['dip_VOX']"
+    },
+    {
+      "texto": "Vamos Palencia, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['dip_VP']"
+    },
+    {
+      "texto": "Podemos-IU, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['dip_IU_PODEMOS']"
+    },
+    {
+      "texto": "absoluta es de 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['mayoria']"
+    },
+    {
+      "texto": "hay 7 partidos judiciales y 25 diputados",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 3 votos más",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "En 5 municipios de Palencia la diferencia",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['menos20']"
+    },
+    {
+      "texto": "fue de menos de 20 votos",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['umbral20']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "1 municipios de Palencia tienen su propia pieza",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 191 ayuntamientos",
+      "cifra": "191",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-palencia-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "tercera vez seguida, con 15 votos",
+      "fuente": "https://www.elespanol.com/castilla-y-leon/region/palencia/20230629/angeles-armisen-reelegida-presidenta-diputacion-palencia-demografia-reto-transversal/775172733_0.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}

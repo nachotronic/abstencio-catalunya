@@ -1,0 +1,216 @@
+{
+  "pieza": "provincia-alicante-municipales-23m",
+  "cifras": [
+    {
+      "texto": "de los 125 municipios de más de 250 habitantes de la provincia de Alicante",
+      "cifra": "125",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "de más de 250 habitantes",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "ganó en 58 de los",
+      "cifra": "58",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "y 682 concejales;",
+      "cifra": "682",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "fue la del PP en 58",
+      "cifra": "58",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "el PSPV-PSOE, en 37",
+      "cifra": "37",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "Compromís, en 14",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['gan_ACORD_PER_GUANYAR']"
+    },
+    {
+      "texto": "una lista local, en 7",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Fepal, en 5",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['gan_FEPAL']"
+    },
+    {
+      "texto": "se votó en los 141 municipios",
+      "cifra": "141",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "En 1 hubo empate",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "En los 16 municipios de hasta 250",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "el PP sacó el 39,0 %",
+      "cifra": "39,0",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "39,0 % de los votos válidos y 682 concejales",
+      "cifra": "682",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSPV-PSOE, el 30,4 %",
+      "cifra": "30,4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "30,4 % y 510",
+      "cifra": "510",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Vox, el 9,8 %",
+      "cifra": "9,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['pct_VOX']"
+    },
+    {
+      "texto": "9,8 % y 76",
+      "cifra": "76",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Compromís, el 9,0 %",
+      "cifra": "9,0",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['pct_ACORD_PER_GUANYAR']"
+    },
+    {
+      "texto": "9,0 % y 170",
+      "cifra": "170",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['esc_ACORD_PER_GUANYAR']"
+    },
+    {
+      "texto": "locales se llevaron el 2,9 %",
+      "cifra": "2,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 93 concejales. Votó",
+      "cifra": "93",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 64,5 % del censo",
+      "cifra": "64,5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 141 municipios",
+      "cifra": "141",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó 16",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "16 de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PSPV-PSOE, 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['dip_P_S_V_P_S_O_E']"
+    },
+    {
+      "texto": "Vox, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['dip_VOX']"
+    },
+    {
+      "texto": "Compromís, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['dip_ACORD_PER_GUANYAR']"
+    },
+    {
+      "texto": "absoluta es de 16",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['mayoria']"
+    },
+    {
+      "texto": "hay 8 partidos judiciales y 31 diputados",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (31 en total)",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "En 7 municipios de Alicante la diferencia",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['menos20']"
+    },
+    {
+      "texto": "fue de menos de 20 votos",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['umbral20']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "30 municipios de Alicante tienen su propia pieza",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 141 ayuntamientos",
+      "cifra": "141",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "elegido presidente con los 16 votos del P",
+      "fuente": "https://alicanteplaza.es/toni-perez-nuevo-presidente-de-la-diputacion-de-alicante-con-los-votos-del-pp"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}

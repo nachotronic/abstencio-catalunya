@@ -1,0 +1,177 @@
+"""Quién gobierna cada diputación de régimen común tras las municipales de 2023, con sus fuentes (comprobado el 16-12-2026).
+
+Cada entrada: gob (párrafo, con {f[clave]} donde va el enlace a la fuente), fuentes {clave: (url, texto del enlace)},
+externas [(frase con cifras que no salen del fichero de Interior, clave de la fuente)] y faq (respuesta a «¿Quién gobierna…?»).
+El reparto de diputados por partido lo escribe provincias_23m.py con el fichero oficial de Interior; aquí solo va lo que no está en él.
+"""
+
+# Nombre con que se escribe cada candidatura (clave = familia de ciudades_23m_datos.familia o siglas de la cabecera provincial)
+NOMBRES = {'AM': 'ERC', 'C': 'Comuns', 'TXT': 'Tot per Terrassa', 'XAV': 'Por Ávila', 'SA': 'Sentir Aranda', 'I.U.': 'IU',
+           'LL100X100': 'La Línea 100x100', 'CON ANDALUCÍA': 'Con Andalucía', 'AV': 'Alternativa dos Veciños',
+           'AMUNT': 'CUP', 'IDSELVA': 'Independents de la Selva', 'TE': "Tots per l'Empordà",
+           'PARA LA GENTE': 'Para la Gente', 'U.P.L.': 'UPL', 'ARA PL': 'Ara Pacte Local', 'D.O.': 'Democracia Ourensana',
+           'PODEMOS-IU': 'Podemos-IU', 'VP': 'Vamos Palencia', 'PAR': 'PAR', 'EXISTE': 'Teruel Existe', 'TLP': 'Toma la Palabra',
+           'ZSI': 'Zamora Sí', 'CHA': 'CHA', 'ZGZ': 'IU', 'ACORD PER GUANYAR': 'Compromís', 'B.N.G.': 'BNG', 'JUNTS': 'Junts',
+           'CS': 'Ciudadanos', 'VOX': 'Vox', 'ADELANTE ANDALUCÍA': 'Adelante Andalucía', 'UA': 'Unión Andalucista'}
+COLORES = {'AM': '#f5b324', 'C': '#c3113b', 'TXT': '#6d6d9e', 'XAV': '#2e6d4f', 'SA': '#3f8f4f', 'I.U.': '#b3001b',
+           'LL100X100': '#2c7fb8', 'CON ANDALUCÍA': '#a2275f', 'AV': '#2e6d4f', 'AMUNT': '#d9c400', 'IDSELVA': '#3f9a5a',
+           'TE': '#4a90a4', 'PARA LA GENTE': '#b3001b', 'U.P.L.': '#b0124a', 'ARA PL': '#7cad2d', 'D.O.': '#2f9e62',
+           'PODEMOS-IU': '#5a3c8f', 'VP': '#3f9a5a', 'PAR': '#e2b80c', 'EXISTE': '#0d7f8a', 'TLP': '#6a3d9a', 'ZSI': '#2f9e62',
+           'CHA': '#1b6f3a', 'ZGZ': '#b3001b', 'ACORD PER GUANYAR': '#e5761f', 'ADELANTE ANDALUCÍA': '#00843d', 'UA': '#3f8f4f'}
+NOMBRES.update({'UNIDAS-PODEMOS-IZQUIERDA UNIDA': 'Unidas Podemos-IU', 'IU-PODEMOS': 'IU-Podemos', 'PODEMOS-AV': 'Podemos-Alianza Verde',
+                'FEPAL': 'Fepal', 'EUPV: ENDAVANT': 'EUPV', 'UCIN': 'UCIN', 'ALMERÍA AVANZA': 'Almería Avanza', 'PNTAV': 'Partido Nuestra Tierra',
+                'J.U.E.X.': 'Juntos por Extremadura', 'LEVANTA': 'Levanta Extremadura', 'F.I.C.': "Federació d'Independents de Catalunya",
+                'SOMMESCAT': "Som Moviment d'Esquerres", 'IDC': 'Independents de Catalunya', 'VALENTS': 'Valents', 'FNC': 'Front Nacional de Catalunya',
+                '3E': 'Tercera Edad en Acción', 'VB': 'Vía Burgalesa', 'EV-PCAS-TC': 'España Vaciada-Tierra Comunera', 'CACERES VIVA': 'Cáceres Viva',
+                'SOMOS CC': 'Somos Cáceres', 'UED': 'Una Extremadura Digna', '(PEX)-(EXT)': 'Extremeñistas', '+CU-EV': '+Cuenca Ahora',
+                'IAG': 'Independientes del Altiplano', 'PMAS': 'Más Costa Tropical', 'CIHGU': 'Hablamos Guadalajara', 'CONTIGO': 'Contigo',
+                'AHORA INDEPENDIENTES': 'Ahora Independientes', 'XH': 'Por Huelva', 'ETXSBC': 'Entre Todos Bajo Cinca', 'C: IU': 'Cambiar: IU',
+                'F.I.A.': 'Federación de Independientes de Aragón', 'JM+': 'Jaén Merece Más', 'C. BIERZO': 'Coalición por El Bierzo',
+                'ESPAÑA VACIADA': 'España Vaciada', 'EL BIERZO-ASTORGA CONTIGO': 'El Bierzo-Astorga Contigo', 'C.R.A.': 'Ciudadanos Rurales Agrupados',
+                'XTU': 'Per Tu', 'CDA-PNA': 'Convergéncia Democratica Aranesa', 'CONTAMOS': 'Contamos', 'CONCELLOS DO INTERIOR CON FUTURO': 'Concellos do Interior con Futuro',
+                'POR MI PUEBLO': 'Por mi Pueblo', 'ESCO': 'Espazo Común', 'CXG': 'Compromiso por Galicia', 'GITV': 'Palencia Tierra Viva',
+                'EU': 'Esquerda Unida', 'SALAMANCA SÍ': 'Salamanca Sí', 'G:IU': 'Ganar: IU', 'AQUI AHORA': 'Aquí Ahora', 'CCD': 'Centro Democrático',
+                'UD.CA': 'Unidad Castellana', 'AHORA DECIDE': 'Ahora Decide', 'F': 'Futuro', 'ALMERÍA VIVA': 'Almería Viva', 'LB': 'Libres',
+                'TÚPATRIA': 'TúPatria', 'PODEMOS': 'Podemos', 'EQUO': 'Verdes Equo', 'PACMA': 'PACMA', 'PCAS-TC': 'Tierra Comunera',
+                'ARAGONESES-PLATAFORMA ARAGONESISTA': 'Aragoneses', 'PREPAL': 'Prepal', 'TXT': 'Tot per Terrassa', 'IU-PODEMOS ': 'IU-Podemos'})
+CON_ART = ('PP', 'PSOE', 'PSC', 'PSdeG-PSOE', 'PSPV-PSOE', 'BNG', 'PAR', 'PNV', 'PACMA')
+SIN_ART_GOB = tuple(sorted({v for v in NOMBRES.values() if v not in CON_ART}, key=len, reverse=True))
+PALETA = ['#2e6d4f', '#7e57c2', '#0d7f8a', '#b5651d', '#3f9a5a', '#6d6d9e', '#a2275f', '#4a90a4', '#8c6d1f', '#5a3c8f', '#2c7fb8', '#9e4a6d']
+PSOE_REG = {'03': 'PSPV-PSOE', '12': 'PSPV-PSOE', '46': 'PSPV-PSOE', '08': 'PSC', '17': 'PSC', '25': 'PSC', '43': 'PSC',
+            '15': 'PSdeG-PSOE', '27': 'PSdeG-PSOE', '32': 'PSdeG-PSOE', '36': 'PSdeG-PSOE'}
+PROV = {'02': ('Albacete', 'albacete'), '03': ('Alicante', 'alicante'), '04': ('Almería', 'almeria'), '05': ('Ávila', 'avila'),
+        '06': ('Badajoz', 'badajoz'), '08': ('Barcelona', 'barcelona'), '09': ('Burgos', 'burgos'), '10': ('Cáceres', 'caceres'),
+        '11': ('Cádiz', 'cadiz'), '12': ('Castellón', 'castellon'), '13': ('Ciudad Real', 'ciudad-real'), '14': ('Córdoba', 'cordoba'),
+        '16': ('Cuenca', 'cuenca'), '17': ('Girona', 'girona'), '18': ('Granada', 'granada'), '19': ('Guadalajara', 'guadalajara'),
+        '21': ('Huelva', 'huelva'), '22': ('Huesca', 'huesca'), '23': ('Jaén', 'jaen'), '24': ('León', 'leon'), '25': ('Lleida', 'lleida'),
+        '27': ('Lugo', 'lugo'), '29': ('Málaga', 'malaga'), '32': ('Ourense', 'ourense'), '34': ('Palencia', 'palencia'),
+        '36': ('Pontevedra', 'pontevedra'), '37': ('Salamanca', 'salamanca'), '40': ('Segovia', 'segovia'), '42': ('Soria', 'soria'),
+        '43': ('Tarragona', 'tarragona'), '44': ('Teruel', 'teruel'), '45': ('Toledo', 'toledo'), '47': ('Valladolid', 'valladolid'),
+        '49': ('Zamora', 'zamora'), '50': ('Zaragoza', 'zaragoza')}
+
+
+def g(texto, faq, **fuentes):
+    return dict(gob=texto, faq=faq, fuentes=fuentes)
+
+
+GOB = {
+    '02': g('Santiago Cabañero (PSOE) siguió de presidente: el 30 de junio de 2023 fue proclamado por mayoría absoluta, con los 13 votos del PSOE ({f[a]}).',
+            'Santiago Cabañero (PSOE), reelegido en junio de 2023 con la mayoría absoluta del PSOE.',
+            a=('https://www.eldigitaldealbacete.com/2023/06/30/santiago-cabanero-proclamado-presidente-de-la-diputacion-de-albacete-por-mayoria-absoluta/', 'El Digital de Albacete')),
+    '03': g('Toni Pérez (PP), alcalde de Benidorm, fue elegido presidente con los 16 votos del PP y relevó a Carlos Mazón ({f[a]}).',
+            'Toni Pérez (PP), alcalde de Benidorm, elegido en 2023 con la mayoría absoluta del PP.',
+            a=('https://alicanteplaza.es/toni-perez-nuevo-presidente-de-la-diputacion-de-alicante-con-los-votos-del-pp', 'Alicante Plaza')),
+    '04': g('Javier Aureliano García (PP), que presidía la Diputación, dimitió en noviembre de 2025, y el pleno eligió a José Antonio García Alcaina (PP), '
+            'alcalde de María, a finales de ese mes ({f[a]}).',
+            'José Antonio García Alcaina (PP), alcalde de María, desde finales de noviembre de 2025, con la mayoría absoluta del PP.',
+            a=('https://www.canalsur.es/noticias/andalucia/garcia-alcaina-alcalde-de-maria-nuevo-presidente-de-la-diputacion-de-almeria/2222201.html', 'Canal Sur')),
+    '05': g('Carlos García (PP) fue elegido presidente en el pleno del 3 de julio de 2023 ({f[a]}).',
+            'Carlos García (PP), elegido en julio de 2023 con la mayoría absoluta del PP.',
+            a=('https://www.diputacionavila.es/bops/2023/03-08-2023/03-08-2023_192823.pdf', 'Boletín Oficial de la Provincia de Ávila')),
+    '06': g('Miguel Ángel Gallardo (PSOE) renunció a la presidencia, y el 7 de junio de 2025 el pleno eligió a Raquel del Puerto (PSOE), la única candidata ({f[a]}).',
+            'Raquel del Puerto (PSOE), desde junio de 2025, con la mayoría absoluta del PSOE.',
+            a=('https://www.dip-badajoz.es/documentos/secregral/20251103143228_f.pdf', 'acta del pleno de la Diputación de Badajoz')),
+    '08': g('Lluïsa Moret (PSC) fue elegida presidenta en la segunda votación, en la que basta la mayoría simple, con 25 votos: los del PSC, los Comuns, '
+            'Tot per Terrassa y dos diputados de Junts, los alcaldes de Igualada y Torrelles de Foix. Los candidatos de ERC y de Junts sacaron 10 votos cada uno ({f[a]}). '
+            'Dos días después de las generales de julio de 2023, ERC entró en el gobierno de la Diputación ({f[b]}).',
+            'Lluïsa Moret (PSC), elegida en julio de 2023 con el PSC, los Comuns, Tot per Terrassa y dos diputados de Junts. ERC entró después en su gobierno.',
+            a=('https://www.3cat.cat/3catinfo/dos-diputats-es-desmarquen-de-junts-i-voten-perque-el-psc-presideixi-la-diputacio-de-barcelona/noticia/3240601/', '3Cat'),
+            b=('https://www.3cat.cat/3catinfo/erc-sincorpora-al-govern-de-la-diputacio-de-barcelona-dos-dies-despres-de-les-generals/noticia/3242867/', '3Cat')),
+    '09': g('Borja Suárez (PP) fue elegido presidente el 11 de julio de 2023 con los 13 votos del PP. Los 2 diputados de Vox no tomaron posesión ese día: '
+            'el Tribunal Superior de Justicia de Castilla y León había anulado su elección ({f[a]}).',
+            'Borja Suárez (PP), elegido en julio de 2023 con la mayoría absoluta del PP.',
+            a=('https://www.burgosconecta.es/provincia/diputacion/borja-suarez-elegido-presidente-diputacion-burgos-gobernar-20230711131746-nt.html', 'Burgosconecta')),
+    '10': g('Preside la Diputación Miguel Ángel Morales (PSOE) ({f[a]}).',
+            'Miguel Ángel Morales (PSOE), con la mayoría absoluta del PSOE.',
+            a=('https://www.esdiario.com/nacional/251222/175380/presidente-socialista-diputacion-caceres-solicita-dimision-gallardo.html', 'ESdiario')),
+    '11': g('Almudena Martínez del Junco (PP) fue elegida presidenta en julio de 2023 con 16 votos, los 14 del PP y los 2 de La Línea 100x100, '
+            'que entró en el gobierno; los diputados del PSOE votaron a Juan Carlos Ruiz Boix ({f[a]}).',
+            'Almudena Martínez del Junco (PP), elegida en julio de 2023 con los votos del PP y de La Línea 100x100.',
+            a=('https://www.diariobahiadecadiz.com/noticias/el-resto-del-mundo/tenemos-que-hacer-ver-que-diputacion-de-cadiz-es-una-institucion-util-almudena-martinez-su-nueva-presidenta/', 'Diario Bahía de Cádiz')),
+    '12': g('Marta Barrachina (PP), alcaldesa de Vall d\'Alba, fue elegida en julio de 2023 con los votos del PP: es la primera mujer que preside la Diputación en sus 201 años de historia ({f[a]}).',
+            'Marta Barrachina (PP), alcaldesa de Vall d\'Alba, elegida en julio de 2023 con la mayoría absoluta del PP.',
+            a=('https://okdiario.com/comunidad-valenciana/popular-marta-barrachina-primera-presidenta-diputacion-castellon-201-anos-historia-11207859', 'OKDiario')),
+    '13': g('El PP y Vox firmaron un pacto: Miguel Ángel Valverde (PP) es el presidente y Vox tiene la vicepresidencia primera ({f[a]}).',
+            'Miguel Ángel Valverde (PP), con un pacto con Vox, que tiene la vicepresidencia primera.',
+            a=('https://www.eldiario.es/castilla-la-mancha/politica/vox-amaga-romper-pacto-pp-diputacion-ciudad-real-no-cumpliendo_1_10708386.html', 'elDiario.es')),
+    '14': g('Salvador Fuentes (PP) fue elegido presidente en el pleno de constitución, el 30 de junio de 2023 ({f[a]}).',
+            'Salvador Fuentes (PP), elegido en junio de 2023.',
+            a=('https://www.priegodigital.es/noticia/imprimirnoticia/14046', 'Priego Digital')),
+    '16': g('La preside Álvaro Martínez Chana (PSOE) ({f[a]}).',
+            'Álvaro Martínez Chana (PSOE), con la mayoría absoluta del PSOE.',
+            a=('https://theobjective.com/espana/politica/2024-07-30/presidente-diputacion-cuenca-psoe-erc/', 'The Objective')),
+    '17': g('Miquel Noguer (Junts) fue reelegido el 19 de julio de 2023 con 20 votos: los de Junts, ERC, Tots per l\'Empordà e Independents de la Selva; '
+            'Pau Presas (ERC) sigue de vicepresidente primero ({f[a]}).',
+            'Miquel Noguer (Junts), reelegido en julio de 2023 con Junts, ERC, Tots per l\'Empordà e Independents de la Selva.',
+            a=('https://www.ddgi.cat/web/noticia/13822/', 'Diputación de Girona')),
+    '18': g('Francis Rodríguez (PP) fue elegido presidente en julio de 2023 con los 14 votos del PP y relevó a José Entrena (PSOE) ({f[a]}).',
+            'Francis Rodríguez (PP), elegido en julio de 2023 con la mayoría absoluta del PP.',
+            a=('https://www.elindependientedegranada.es/politica/francisco-rodriguez-proclamado-presidente-diputacion-granada-con-mayoria-absoluta', 'El Independiente de Granada')),
+    '19': g('La preside José Luis Vega (PSOE) ({f[a]}).',
+            'José Luis Vega (PSOE), con la mayoría absoluta del PSOE.',
+            a=('https://www.eldiario.es/castilla-la-mancha/politica/gobierno-diputacion-guadalajara-tendra-cuatro-vicepresidencias-anterior-legislatura_1_10403425.html', 'Europa Press en elDiario.es')),
+    '21': g('David Toscano (PP), alcalde de Aljaraque, fue elegido en julio de 2023 y relevó a María Eugenia Limón (PSOE): es el primer mandato del PP en la Diputación ({f[a]}).',
+            'David Toscano (PP), alcalde de Aljaraque, elegido en julio de 2023 con la mayoría absoluta del PP.',
+            a=('https://www.ultimahora.es/noticias/comunidades/2023/07/18/1978921/diputacion-huelva-constituye-este-miercoles-primer-mandato-del-presidido-por-david-toscano.html', 'Europa Press en Última Hora')),
+    '22': g('Isaac Claver (PP) preside la Diputación desde el verano de 2023 ({f[a]}).',
+            'Isaac Claver (PP), desde 2023, con la mayoría absoluta del PP.',
+            a=('https://www.ultimahora.es/noticias/comunidades/2024/07/01/2195541/isaac-claver-destaca-cercania-planificacion-gestion-coordinada-primer-ano-frente-dph.html', 'Europa Press en Última Hora')),
+    '23': g('Francisco Reyes (PSOE) presidió la Diputación 15 años; en junio de 2026 pasó al Parlamento andaluz y le relevó Juan Latorre (PSOE), alcalde de Arjona ({f[a]}).',
+            'Juan Latorre (PSOE), alcalde de Arjona, desde junio de 2026, con la mayoría absoluta del PSOE.',
+            a=('https://www.elespanol.com/espana/andalucia/20260609/diputacion-jaen-cambia-presidente-uco-investiga-enchufe-cloaca-leire-institucion/1003744279427_0.html', 'El Español')),
+    '24': g('Gerardo Álvarez Courel (PSOE) es presidente desde 2023 gracias a un pacto de investidura entre el PSOE y la UPL ({f[a]}).',
+            'Gerardo Álvarez Courel (PSOE), con un pacto con la UPL desde 2023.',
+            a=('https://theobjective.com/espana/castilla-y-leon/2025-07-18/tension-psoe-upl-pacto-diputacion-leon-peligro/', 'The Objective')),
+    '25': g('Joan Talarn (ERC) fue reelegido el 11 de julio de 2023 en la primera votación, con 13 votos, gracias a un acuerdo de gobierno con el PSC, Unitat d\'Aran y Ara Pacte Local ({f[a]}).',
+            'Joan Talarn (ERC), reelegido en julio de 2023 con un acuerdo con el PSC, Unitat d\'Aran y Ara Pacte Local.',
+            a=('https://www.pirineusdigital.cat/joan-talarn-es-reelegit-president-de-la-diputacio-de-lleida-entre-2023-2027/', 'Pirineus Digital')),
+    '27': g('Juntos, el PSdeG y el BNG sí la tienen. José Tomé (PSdeG), su presidente, dimitió en diciembre de 2025, y en enero de 2026 el pleno eligió a Carmela López (PSdeG), '
+            'alcaldesa de Burela, con los votos del PSdeG, del BNG y del propio Tomé, ya como diputado no adscrito ({f[a]}).',
+            'Carmela López (PSdeG), alcaldesa de Burela, desde enero de 2026, con el BNG.',
+            a=('https://www.eldiario.es/galicia/carmela-lopez-psdeg-nueva-presidenta-deputacion-lugo-dimision-jose-tome-acusado-acoso-sexual_1_12906367.html', 'elDiario.es')),
+    '29': g('Francisco Salado (PP) fue reelegido el 30 de junio de 2023 con los 18 votos del PP ({f[a]}). En diciembre de 2026 anunció que deja la presidencia para ocupar su escaño en el Senado ({f[b]}).',
+            'Francisco Salado (PP), reelegido en 2023 con la mayoría absoluta del PP. En diciembre de 2026 anunció que la deja para ir al Senado.',
+            a=('https://www.cope.es/emisoras/andalucia/malaga-provincia/malaga/noticias/diputacion-malaga-constituido-gobierno-para-los-proximos-cuatro-anos-con-francisco-salado-como-presidente-20230630_2791323', 'COPE'),
+            b=('https://www.elespanol.com/malaga/20261214/francisco-salado-cateto-benagalbon-rumbo-madrid-quiero-senador-util-provincia-malaga/1003744493445_0.html', 'El Español')),
+    '32': g('En la primera votación del pleno ningún candidato la consiguió. En la segunda, Luis Menor (PP), alcalde de Pereiro de Aguiar, sacó los 12 votos del PP; Álvaro Vila (PSdeG), 10, los del PSdeG y el BNG, '
+            'y los 3 diputados de Democracia Ourensana votaron a su candidato. Menor relevó a Manuel Baltar ({f[a]}).',
+            'Luis Menor (PP), alcalde de Pereiro de Aguiar, elegido en julio de 2023 en la segunda votación.',
+            a=('https://www.atlantico.net/articulo/galicia/luis-menor-nuevo-presidente-diputacion-ourense-33-anos-baltarismo/20230717165906992157.html', 'Atlántico')),
+    '34': g('Ángeles Armisén (PP) fue reelegida el 29 de junio de 2023, por tercera vez seguida, con 15 votos ({f[a]}).',
+            'Ángeles Armisén (PP), reelegida en junio de 2023 con la mayoría absoluta del PP.',
+            a=('https://www.elespanol.com/castilla-y-leon/region/palencia/20230629/angeles-armisen-reelegida-presidenta-diputacion-palencia-demografia-reto-transversal/775172733_0.html', 'El Español')),
+    '36': g('Luis López (PP) tomó posesión como presidente en julio de 2023 ({f[a]}).',
+            'Luis López (PP), desde julio de 2023, con la mayoría absoluta del PP.',
+            a=('https://www.vigoe.es/vigo/local/luis-lopez-pp-nuevo-presidente-de-la-diputacion-de-pontevedra-promete-soluciones-diferentes-y-politicas-distintas/', 'Europa Press en Vigo É')),
+    '37': g('Javier Iglesias (PP) dejó la presidencia al entrar en el Senado, y el 9 de octubre de 2026 el pleno eligió a David Mingo (PP), alcalde de Santa Marta de Tormes, con 16 votos ({f[a]}).',
+            'David Mingo (PP), alcalde de Santa Marta de Tormes, desde octubre de 2026, con la mayoría absoluta del PP.',
+            a=('https://www.eldiariodesalamanca.com/local/2026/10/09/david-mingo-nuevo-presidente-de-la-diputacion-de-salamanca/', 'El Diario de Salamanca')),
+    '40': g('Miguel Ángel de Vicente (PP) siguió de presidente en el mandato que empezó en 2023 ({f[a]}).',
+            'Miguel Ángel de Vicente (PP), con la mayoría absoluta del PP.',
+            a=('https://www.elespanol.com/castilla-y-leon/region/segovia/20230719/nuevo-organigrama-diputacion-segovia-experiencia-continuidad/780172018_0.html', 'El Español')),
+    '42': g('Benito Serrano (PP) fue reelegido el 26 de julio de 2023: faltó una diputada del PP, y salió en la segunda votación, por mayoría simple, con 12 votos a favor y 11 abstenciones; '
+            'el diputado de Vox se votó a sí mismo ({f[a]}).',
+            'Benito Serrano (PP), reelegido en julio de 2023.',
+            a=('https://www.dipsoria.es/actualidad/notas-de-prensa/constituido-el-pleno-de-la-diputacion-provincial-de-soria-con-la-toma-de-posesion-de-los-diputados-y', 'Diputación de Soria')),
+    '43': g('ERC y el PSC firmaron un pacto de gobierno, con 17 de los 27 diputados, 9 y 8: Noemí Llauradó (ERC) sigue de presidenta, como desde 2019, y Rubén Viñuales (PSC), alcalde de Tarragona, es el vicepresidente primero ({f[a]}).',
+            'Noemí Llauradó (ERC), presidenta desde 2019, con un pacto con el PSC.',
+            a=('https://www.diaridetarragona.com/tarragona/189212/erc-y-psc-un-pacto-robusto-seguro-y-estable-en-la-diputacio-co15934305.html', 'Diari de Tarragona')),
+    '44': g('Joaquín Juste (PP) fue elegido el 3 de julio de 2023 con 17 votos: los 11 del PP, los 4 de Teruel Existe y los 2 del PAR ({f[a]}). '
+            'Teruel Existe tiene la vicepresidencia primera ({f[b]}).',
+            'Joaquín Juste (PP), elegido en julio de 2023 con el PP, Teruel Existe y el PAR.',
+            a=('https://www.ultimahora.es/noticias/comunidades/2023/07/03/1968895/juste-elegido-presidente-dpt-apoyo-par-estaremos-lado-vecinos-provincia.html', 'Europa Press en Última Hora'),
+            b=('https://www.ultimahora.es/noticias/comunidades/2023/07/02/1968407/joaquin-juste-presidira-dpt-gracias-acuerdo-teruel-existe-ostentara-vicepresidencias.html', 'Europa Press en Última Hora')),
+    '45': g('El PP y el PSOE empataron a 13, y decidió Vox: Conchi Cedillo (PP) fue elegida con los votos del PP y de Daniel Arias, el diputado de Vox, que entró en el gobierno. '
+            'Es la primera mujer que preside la Diputación, y el PP volvió a ella tras ocho años del PSOE ({f[a]}).',
+            'Conchi Cedillo (PP), elegida en 2023 con el PP y Vox, que está en el gobierno.',
+            a=('https://www.eldiario.es/castilla-la-mancha/politica/popular-conchi-cedillo-primera-presidenta-diputacion-toledo-acuerdo-ultima-hora-vox_1_10412589.html', 'elDiario.es')),
+    '47': g('Conrado Íscar (PP) fue reelegido el 29 de junio de 2023 en la primera votación, con los 14 votos del PP ({f[a]}).',
+            'Conrado Íscar (PP), reelegido en junio de 2023 con la mayoría absoluta del PP.',
+            a=('https://www.valladolidplural.com/articulo/provincia/conrado-iscar-reelegido-presidente-diputacion-valladolid/20230629140050040835.html', 'Valladolid Plural')),
+    '49': g('Javier Faúndez (PP) fue elegido el 27 de junio de 2023 con 13 votos; el candidato del PSOE sacó 7, la de IU, 3, y hubo 2 votos en blanco ({f[a]}).',
+            'Javier Faúndez (PP), elegido en junio de 2023 con la mayoría absoluta del PP.',
+            a=('https://gobiernoabierto.diputaciondezamora.es/storage/uploads/169952616220230824_Acta_Acta%20pleno_ACTA%20DE%20PLENO%20SESION%20DE%20INVESTIDURA%20-%2027%20DE%20JUNIO%20DE%202023.pdf', 'acta del pleno de investidura')),
+    '50': g('Juan Antonio Sánchez Quero (PSOE) empezó su tercer mandato con los votos del PSOE, IU y CHA; el PP votó en blanco y Vox, en contra ({f[a]}).',
+            'Juan Antonio Sánchez Quero (PSOE), reelegido en 2023 con los votos del PSOE, IU y CHA.',
+            a=('https://www.zaragozala.com/actualidad/la-diputacion-de-zaragoza-inicia-una-nueva-legislatura-con-sanchez-quero-como-presidente/', 'Zaragozala')),
+}
