@@ -1,0 +1,311 @@
+{
+  "pieza": "santa-perpetua-de-mogoda-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Perpètua en Comú ganó en 15 de las 16 secciones",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"SPEC\"])"
+    },
+    {
+      "texto": "en Comú ganó en 15 de las 16 secciones de Santa Perpètua",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables']['secciones']"
+    },
+    {
+      "texto": "el 29N, el PSC ganó en las 16",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "Comú sacó en mayo de 2023 el 36,4 % y 10 de 21 concejales;",
+      "cifra": "36,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 36,4 % y 10 de 21 concejales; ERC",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 36,4 % y 10 de 21 concejales; ERC y el",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; ERC y el PSC, 4 cada uno. En el 29N,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 30,9 %.",
+      "cifra": "30,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "de Isabel Garcia Ripoll: 3.521 votos, el 36,4 % de",
+      "cifra": "3.521",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Garcia Ripoll: 3.521 votos, el 36,4 % de los válidos, y",
+      "cifra": "36,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "36,4 % de los válidos, y 10 de los 21 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (17,2 %, 4), el PSC (16,9",
+      "cifra": "17,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (17,2 %, 4), el PSC (16,9 %, 4),",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables']['m23_PSC-CP_esc']"
+    },
+    {
+      "texto": "ERC (17,2 %, 4), el PSC (16,9 %, 4), el PP (6,7 %,",
+      "cifra": "16,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "(17,2 %, 4), el PSC (16,9 %, 4), el PP (6,7 %, 1),",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables']['m23_PSC-CP_esc']"
+    },
+    {
+      "texto": "el PSC (16,9 %, 4), el PP (6,7 %, 1), Vox (6,6 %, 1)",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(16,9 %, 4), el PP (6,7 %, 1), Vox (6,6 %, 1) y Ciudadanos",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "4), el PP (6,7 %, 1), Vox (6,6 %, 1) y Ciudadanos (6,2",
+      "cifra": "6,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "PP (6,7 %, 1), Vox (6,6 %, 1) y Ciudadanos (6,2 %,",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "(6,6 %, 1) y Ciudadanos (6,2 %, 1). La mayoría absoluta",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_CS_pct\"])"
+    },
+    {
+      "texto": "%, 1) y Ciudadanos (6,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables']['m23_CS_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "de alcaldesa en 2023, con 10 de los 21 concejales,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "alcaldesa en 2023, con 10 de los 21 concejales, a uno de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "per Catalunya en 1995: el 51,9 %.",
+      "cifra": "51,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 15 de las 16 secciones",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"SPEC\"])"
+    },
+    {
+      "texto": "lista más votada en 15 de las 16 secciones censales;",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables']['secciones']"
+    },
+    {
+      "texto": "secciones censales; ERC, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "en Santa Perpètua, con el 30,9 %, por delante de ERC",
+      "cifra": "30,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "30,9 %, por delante de ERC (19,1 %), el PP (18,0 %) y",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (19,1 %), el PP (18,0 %) y Vox (13,3 %). El",
+      "cifra": "18,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (18,0 %) y Vox (13,3 %). El PSC ganó en las",
+      "cifra": "13,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,3 %). El PSC ganó en las 16 secciones. Generales",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Santa Perpètua en 15; Podemos y sus aliados,",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 51,7 % del censo, 15,4 puntos",
+      "cifra": "51,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 51,7 % del censo, 15,4 puntos menos que en",
+      "cifra": "15,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 46,8 % del censo; en el de",
+      "cifra": "46,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 54,0 %. Son datos de barrios,",
+      "cifra": "54,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Santa Perpètua tenía 18.124 habitantes en 1996 y",
+      "cifra": "18.124",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "18.124 habitantes en 1996 y 26.383 en el padrón oficial",
+      "cifra": "26.383",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 45,6 % más. Es la 322.ª ciudad",
+      "cifra": "45,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.986 euros, está por encima",
+      "cifra": "24.986",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 15,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 15,3 % de sus vecinos nació",
+      "cifra": "15,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 29,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 29,9 % de los mayores de",
+      "cifra": "29,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 26.383 habitantes en el padrón",
+      "cifra": "26.383",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Santa Perpètua elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Santa Perpètua de Mogoda, de 18.124 a 26.383 habitantesPoblación",
+      "cifra": "18.124",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Perpètua de Mogoda, de 18.124 a 26.383 habitantesPoblación",
+      "cifra": "26.383",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/santa-perpetua-de-mogoda-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "29,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,326 @@
+{
+  "pieza": "redondela-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 16 de las 20 secciones",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 16 de las 20 secciones de Redondela",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PSOE ganó en 15",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 44,6 % y 10 de 21 concejales,",
+      "cifra": "44,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 44,6 % y 10 de 21 concejales, uno",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 44,6 % y 10 de 21 concejales, uno menos",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "absoluta; el PSdeG-PSOE, 7, y el BNG, 3. En el",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "PSdeG-PSOE, 7, y el BNG, 3. En el 29N, el PSOE",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 37,2 %.",
+      "cifra": "37,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la del PP de Javier Bas: 6.920 votos, el 44,6 % de",
+      "cifra": "6.920",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Javier Bas: 6.920 votos, el 44,6 % de los válidos, y",
+      "cifra": "44,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "44,6 % de los válidos, y 10 de los 21 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "en el pleno el PSdeG-PSOE (32,3 %, 7), el BNG (16,1",
+      "cifra": "32,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_pct\"])"
+    },
+    {
+      "texto": "pleno el PSdeG-PSOE (32,3 %, 7), el BNG (16,1 %, 3)",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_esc\"])"
+    },
+    {
+      "texto": "PSdeG-PSOE (32,3 %, 7), el BNG (16,1 %, 3) y Agrupación de",
+      "cifra": "16,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_B.N.G._pct\"])"
+    },
+    {
+      "texto": "(32,3 %, 7), el BNG (16,1 %, 3) y Agrupación de Electores",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "de Electores de Redondela (5,5 %, 1). La mayoría absoluta",
+      "cifra": "5,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_AER_pct\"])"
+    },
+    {
+      "texto": "Electores de Redondela (5,5 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_AER_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "la lista más votada, con 10 concejales. Gobierna",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "concejales. Gobierna con AER: 8 de los 21. En mayo de",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables']['m23_PSDEG-PSOE_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables']['m23_AER_esc']"
+    },
+    {
+      "texto": "Gobierna con AER: 8 de los 21. En mayo de 2025 perdió",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "del PSdeG-PSOE en 1991: el 55,9 %.",
+      "cifra": "55,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 16 de las 20 secciones",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 16 de las 20 secciones censales;",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "censales; el PSdeG-PSOE, en 3, y en 1 hubo empate.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSdeG-PSOE, en 3, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "votado en Redondela, con el 37,2 %, por delante del PP",
+      "cifra": "37,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "37,2 %, por delante del PP (31,8 %), el BNG (19,2 %)",
+      "cifra": "31,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "del PP (31,8 %), el BNG (19,2 %) y Vox (6,2 %). El",
+      "cifra": "19,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (19,2 %) y Vox (6,2 %). El PSOE ganó en",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(6,2 %). El PSOE ganó en 15 de las 20 secciones;",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 15 de las 20 secciones; el PP, en",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 20 secciones; el PP, en 5. Generales y municipales",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Redondela en 10; el PP, en 4; la UCD,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Redondela en 10; el PP, en 4; la UCD, en 2 (1977",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "10; el PP, en 4; la UCD, en 2 (1977 y 1979), y Podemos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 64,5 % del censo, 9,4 puntos",
+      "cifra": "64,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 64,5 % del censo, 9,4 puntos menos que en",
+      "cifra": "9,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 63,5 % del censo; en el de",
+      "cifra": "63,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 64,7 %. Son datos de barrios,",
+      "cifra": "64,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Redondela tenía 28.893 habitantes en 1996 y",
+      "cifra": "28.893",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "28.893 habitantes en 1996 y 28.909 en el padrón oficial",
+      "cifra": "28.909",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 0,1 % más. Es la 293.ª ciudad",
+      "cifra": "0,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 22.269 euros, está por debajo",
+      "cifra": "22.269",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 6,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 6,7 % de sus vecinos nació",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 25,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 25,4 % de los mayores de",
+      "cifra": "25,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 28.909 habitantes en el padrón",
+      "cifra": "28.909",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Redondela elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Redondela, de 28.893 a 28.909 habitantesPoblación",
+      "cifra": "28.893",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Redondela, de 28.893 a 28.909 habitantesPoblación",
+      "cifra": "28.909",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/redondela-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "25,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

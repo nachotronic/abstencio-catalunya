@@ -1,0 +1,306 @@
+{
+  "pieza": "moron-de-la-frontera-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 19 de las 21 secciones",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 19 de las 21 secciones de Morón de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "la Frontera; en el 29N, en 15",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 39,7 % y 9 de 21 concejales;",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 39,7 % y 9 de 21 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 39,7 % y 9 de 21 concejales; el PP y",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; el PP y AMA-Morón, 5 cada uno. En el 29N,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 38,5 %.",
+      "cifra": "38,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "de Juan Manuel Rodríguez: 4.725 votos, el 39,7 % de",
+      "cifra": "4.725",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Rodríguez: 4.725 votos, el 39,7 % de los válidos, y",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "39,7 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (24,1 %, 5), AMA-Morón (20,5",
+      "cifra": "24,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (24,1 %, 5), AMA-Morón (20,5 %,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "PP (24,1 %, 5), AMA-Morón (20,5 %, 5) y Con Andalucía",
+      "cifra": "20,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_AMA-MORON_pct\"])"
+    },
+    {
+      "texto": "%, 5), AMA-Morón (20,5 %, 5) y Con Andalucía (9,2",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables']['m23_AMA-MORON_esc']"
+    },
+    {
+      "texto": "(20,5 %, 5) y Con Andalucía (9,2 %, 2). La mayoría absoluta",
+      "cifra": "9,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "5) y Con Andalucía (9,2 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "de octubre de 2023), con 9 de los 21 concejales,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "octubre de 2023), con 9 de los 21 concejales, a dos de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 58,7 %.",
+      "cifra": "58,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 19 de las 21 secciones",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 19 de las 21 secciones censales;",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado en Morón, con el 38,5 %, por delante del PP",
+      "cifra": "38,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "38,5 %, por delante del PP (24,8 %), Vox (15,5 %) y Adelante",
+      "cifra": "24,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (24,8 %), Vox (15,5 %) y Adelante Andalucía",
+      "cifra": "15,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (12,9 %). El PSOE ganó en",
+      "cifra": "12,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "(12,9 %). El PSOE ganó en 15 de las 21 secciones;",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 15 de las 21 secciones; el PP, en",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "las 21 secciones; el PP, en 6. Generales y municipales",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Morón en 15; la UCD, en 2 (1977",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Morón en 15; la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 54,5 % del censo, 11,6 puntos",
+      "cifra": "54,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 54,5 % del censo, 11,6 puntos menos que en",
+      "cifra": "11,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 45,6 % del censo; en el de",
+      "cifra": "45,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 63,2 %. Son datos de barrios,",
+      "cifra": "63,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Morón tenía 28.303 habitantes en 1996 y",
+      "cifra": "28.303",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "28.303 habitantes en 1996 y 27.185 en el padrón oficial",
+      "cifra": "27.185",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 4,0 % menos. Es la 312.ª",
+      "cifra": "4,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.081 euros, está por debajo",
+      "cifra": "18.081",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 3,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 3,6 % de sus vecinos nació",
+      "cifra": "3,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 20,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 20,0 % de los mayores de",
+      "cifra": "20,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 27.185 habitantes en el padrón",
+      "cifra": "27.185",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Morón elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Morón de la Frontera, de 28.303 a 27.185 habitantesPoblación",
+      "cifra": "28.303",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "la Frontera, de 28.303 a 27.185 habitantesPoblación",
+      "cifra": "27.185",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moron-de-la-frontera-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "20,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

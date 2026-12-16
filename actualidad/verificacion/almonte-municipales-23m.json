@@ -1,0 +1,340 @@
+{
+  "pieza": "almonte-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Ilusiona ganó en 13 de las 14 secciones",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ILU\"])"
+    },
+    {
+      "texto": "Ilusiona ganó en 13 de las 14 secciones de Almonte;",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "Ilusiona sacó en mayo de 2023 el 47,3 % y 11 de 21 concejales;",
+      "cifra": "47,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 47,3 % y 11 de 21 concejales; el",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 47,3 % y 11 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 4. En el 29N, Vox fue",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 29,9 %, pero el PP ganó en",
+      "cifra": "29,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "29,9 %, pero el PP ganó en 8 de las 14 secciones.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "pero el PP ganó en 8 de las 14 secciones.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Ilusiona de Francisco Bella: 4.695 votos, el 47,3 % de",
+      "cifra": "4.695",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Francisco Bella: 4.695 votos, el 47,3 % de los válidos, y",
+      "cifra": "47,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "47,3 % de los válidos, y 11 de los 21 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (17,8 %, 4), el PP (14,7 %,",
+      "cifra": "17,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (17,8 %, 4), el PP (14,7 %, 3),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "PSOE (17,8 %, 4), el PP (14,7 %, 3), Mesa de Convergencia",
+      "cifra": "14,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(17,8 %, 4), el PP (14,7 %, 3), Mesa de Convergencia",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "3), Mesa de Convergencia (8,0 %, 2) y Vox (7,1 %,",
+      "cifra": "8,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_MESA_pct\"])"
+    },
+    {
+      "texto": "Mesa de Convergencia (8,0 %, 2) y Vox (7,1 %, 1). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_MESA_esc\"])"
+    },
+    {
+      "texto": "Convergencia (8,0 %, 2) y Vox (7,1 %, 1). La mayoría absoluta",
+      "cifra": "7,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(8,0 %, 2) y Vox (7,1 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta: 11 de los 21 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 11 de los 21 concejales. Ya lo había",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 72,9 %.",
+      "cifra": "72,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 13 de las 14 secciones",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ILU\"])"
+    },
+    {
+      "texto": "lista más votada en 13 de las 14 secciones censales;",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Almonte, con el 29,9 %, por delante del PP",
+      "cifra": "29,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "29,9 %, por delante del PP (28,9 %), el PSOE (27,8 %)",
+      "cifra": "28,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "del PP (28,9 %), el PSOE (27,8 %) y Adelante Andalucía",
+      "cifra": "27,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (6,4 %). El PP ganó en 8",
+      "cifra": "6,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (6,4 %). El PP ganó en 8 de las 14 secciones;",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 8 de las 14 secciones; Vox, en 4,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 14 secciones; Vox, en 4, y el PSOE, en 2. Generales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "Vox, en 4, y el PSOE, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Almonte en 15; el PP, en 1 (2023),",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Almonte en 15; el PP, en 1 (2023), y Vox, en 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables']['gen_cuenta']['PP']"
+    },
+    {
+      "texto": "PP, en 1 (2023), y Vox, en 1 (29N).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 55,6 % del censo, 3,2 puntos",
+      "cifra": "55,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 55,6 % del censo, 3,2 puntos menos que en",
+      "cifra": "3,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 55,7 % del censo; en el de",
+      "cifra": "55,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 58,9 %. Son datos de barrios,",
+      "cifra": "58,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Almonte tenía 16.264 habitantes en 1996 y",
+      "cifra": "16.264",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "16.264 habitantes en 1996 y 25.201 en el padrón oficial",
+      "cifra": "25.201",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 54,9 % más. Es la 336.ª ciudad",
+      "cifra": "54,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 16.729 euros, está por debajo",
+      "cifra": "16.729",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 21,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 21,6 % de sus vecinos nació",
+      "cifra": "21,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 15,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 15,9 % de los mayores de",
+      "cifra": "15,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 25.201 habitantes en el padrón",
+      "cifra": "25.201",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Almonte elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Almonte, de 16.264 a 25.201 habitantesPoblación",
+      "cifra": "16.264",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Almonte, de 16.264 a 25.201 habitantesPoblación",
+      "cifra": "25.201",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/almonte-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Tras Bella, Almonte tuvo tres alcaldes en tres mandatos:",
+      "fuente": "https://es.wikipedia.org/wiki/Almonte"
+    },
+    {
+      "texto": "Almonte tuvo tres alcaldes en tres mandatos: José Antonio",
+      "fuente": "https://es.wikipedia.org/wiki/Almonte"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "15,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

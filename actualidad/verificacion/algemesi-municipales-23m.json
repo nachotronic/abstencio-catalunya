@@ -1,0 +1,341 @@
+{
+  "pieza": "algemesi-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 17 de las 24 secciones",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 17 de las 24 secciones de Algemesí;",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Algemesí; en el 29N, Vox ganó en 7",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables']['sec_gana_g26']['VOX']"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 35,9 % y 8 de 21 concejales;",
+      "cifra": "35,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 35,9 % y 8 de 21 concejales; el",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 35,9 % y 8 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 7, y Vox, 3. En el 29N,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE, 7, y Vox, 3. En el 29N, el PP fue",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 30,7 %, y Vox ganó en 7 secciones.",
+      "cifra": "30,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "el 30,7 %, y Vox ganó en 7 secciones.",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables']['sec_gana_g26']['VOX']"
+    },
+    {
+      "texto": "PP de José Javier Sanchis: 5.034 votos, el 35,9 % de",
+      "cifra": "5.034",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Sanchis: 5.034 votos, el 35,9 % de los válidos, y",
+      "cifra": "35,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "35,9 % de los válidos, y 8 de los 21 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (31,3 %, 7), Vox (14,7 %,",
+      "cifra": "31,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (31,3 %, 7), Vox (14,7 %, 3), Compromís",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (31,3 %, 7), Vox (14,7 %, 3), Compromís (11,5",
+      "cifra": "14,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(31,3 %, 7), Vox (14,7 %, 3), Compromís (11,5 %,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Vox (14,7 %, 3), Compromís (11,5 %, 2) y EUPV (5,5 %,",
+      "cifra": "11,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "%, 3), Compromís (11,5 %, 2) y EUPV (5,5 %, 1).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "Compromís (11,5 %, 2) y EUPV (5,5 %, 1). La mayoría absoluta",
+      "cifra": "5,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_EUPV: ENDAVANT_pct\"])"
+    },
+    {
+      "texto": "(11,5 %, 2) y EUPV (5,5 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_EUPV: ENDAVANT_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "los votos del PP y de Vox, 11 de los 21 concejales,",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "del PP y de Vox, 11 de los 21 concejales, que firmaron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "independientes en 1983: el 58,5 %.",
+      "cifra": "58,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 17 de las 24 secciones",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 17 de las 24 secciones censales;",
+      "cifra": "24",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 7. Toca una sección para",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Algemesí, con el 30,7 %, por delante de Vox",
+      "cifra": "30,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "30,7 %, por delante de Vox (26,4 %), el PSOE (23,0 %)",
+      "cifra": "26,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (26,4 %), el PSOE (23,0 %) y Frente Amplio (14,9",
+      "cifra": "23,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(23,0 %) y Frente Amplio (14,9 %). El PP ganó en 13",
+      "cifra": "14,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (14,9 %). El PP ganó en 13 de las 22 secciones;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 13 de las 22 secciones; Vox, en 7,",
+      "cifra": "22",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 22 secciones; Vox, en 7, y el PSOE, en 2. Generales",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables']['sec_gana_g26']['VOX']"
+    },
+    {
+      "texto": "Vox, en 7, y el PSOE, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Algemesí en 8; el PSOE, en 7; la UCD,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Algemesí en 8; el PSOE, en 7; la UCD, en 1 (1979),",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 7; la UCD, en 1 (1979), y Vox, en 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables']['gen_cuenta']['UCD']"
+    },
+    {
+      "texto": "UCD, en 1 (1979), y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 69,7 % del censo, 3,8 puntos",
+      "cifra": "69,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 69,7 % del censo, 3,8 puntos menos que en",
+      "cifra": "3,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 62,4 % del censo; en el de",
+      "cifra": "62,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 76,7 %. Son datos de barrios,",
+      "cifra": "76,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Algemesí tenía 25.029 habitantes en 1996 y",
+      "cifra": "25.029",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "25.029 habitantes en 1996 y 28.695 en el padrón oficial",
+      "cifra": "28.695",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 14,6 % más. Es la 296.ª ciudad",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.419 euros, está por debajo",
+      "cifra": "20.419",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 16,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 16,1 % de sus vecinos nació",
+      "cifra": "16,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 29,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 29,1 % de los mayores de",
+      "cifra": "29,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 28.695 habitantes en el padrón",
+      "cifra": "28.695",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Algemesí elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Algemesí, de 25.029 a 28.695 habitantesPoblación",
+      "cifra": "25.029",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Algemesí, de 25.029 a 28.695 habitantesPoblación",
+      "cifra": "28.695",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/algemesi-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "29,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

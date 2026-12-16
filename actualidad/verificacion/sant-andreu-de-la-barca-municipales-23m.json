@@ -1,0 +1,336 @@
+{
+  "pieza": "sant-andreu-de-la-barca-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Sant Andreu (ERC) ganó en 12 de las 14 secciones",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "Andreu (ERC) ganó en 12 de las 14 secciones de Sant Andreu",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PSC ganó en 13",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "ERC, sacó en mayo de 2023 el 40,2 % y 10 de 21 concejales;",
+      "cifra": "40,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 40,2 % y 10 de 21 concejales; el",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 40,2 % y 10 de 21 concejales; el PSC,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "municipales salvo una desde 1979, 6. En el 29N, el PSC fue",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 32,2 %.",
+      "cifra": "32,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Andreu (ERC) de Marc Giribet: 4.405 votos, el 40,2 % de",
+      "cifra": "4.405",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Giribet: 4.405 votos, el 40,2 % de los válidos, y",
+      "cifra": "40,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "40,2 % de los válidos, y 10 de los 21 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSC (27,8 %, 6), Vox (9,4 %, 2),",
+      "cifra": "27,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSC (27,8 %, 6), Vox (9,4 %, 2), Som",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "el PSC (27,8 %, 6), Vox (9,4 %, 2), Som Sant Andreu",
+      "cifra": "9,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(27,8 %, 6), Vox (9,4 %, 2), Som Sant Andreu (6,5",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "(9,4 %, 2), Som Sant Andreu (6,5 %, 1), el PP (6,0 %,",
+      "cifra": "6,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_SSAB_pct\"])"
+    },
+    {
+      "texto": "2), Som Sant Andreu (6,5 %, 1), el PP (6,0 %, 1) y",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "Andreu (6,5 %, 1), el PP (6,0 %, 1) y En Comú Podem",
+      "cifra": "6,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(6,5 %, 1), el PP (6,0 %, 1) y En Comú Podem (5,1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "(6,0 %, 1) y En Comú Podem (5,1 %, 1). La mayoría absoluta",
+      "cifra": "5,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_ECPSAB-C_pct\"])"
+    },
+    {
+      "texto": "1) y En Comú Podem (5,1 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables']['m23_ECPSAB-C_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "concejal de En Comú Podem: 10 + 1, 11 de 21. Relevó",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "concejal de En Comú Podem: 10 + 1, 11 de 21. Relevó a",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables']['m23_ECPSAB-C_esc']"
+    },
+    {
+      "texto": "de En Comú Podem: 10 + 1, 11 de 21. Relevó a Ana",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables']['m23_FEM SANT ANDREU - AM_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables']['m23_ECPSAB-C_esc']"
+    },
+    {
+      "texto": "Comú Podem: 10 + 1, 11 de 21. Relevó a Ana Alba (PSC).",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 2003: el 58,2 %.",
+      "cifra": "58,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"hist\"][\"2003\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 12 de las 14 secciones",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "lista más votada en 12 de las 14 secciones censales;",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSC, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Sant Andreu, con el 32,2 %, por delante de ERC",
+      "cifra": "32,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "32,2 %, por delante de ERC (20,7 %), el PP (17,7 %) y",
+      "cifra": "20,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (20,7 %), el PP (17,7 %) y Vox (14,6 %). El",
+      "cifra": "17,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (17,7 %) y Vox (14,6 %). El PSC ganó en 13",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(14,6 %). El PSC ganó en 13 de las 14 secciones;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 13 de las 14 secciones; el PP, en",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "las 14 secciones; el PP, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Sant Andreu en 15; Podemos y sus aliados,",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 56,1 % del censo, 10,4 puntos",
+      "cifra": "56,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 56,1 % del censo, 10,4 puntos menos que en",
+      "cifra": "10,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 52,4 % del censo; en el de",
+      "cifra": "52,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 59,4 %. Son datos de barrios,",
+      "cifra": "59,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Sant Andreu tenía 18.332 habitantes en 1996 y",
+      "cifra": "18.332",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "18.332 habitantes en 1996 y 27.194 en el padrón oficial",
+      "cifra": "27.194",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 48,3 % más. Es la 311.ª ciudad",
+      "cifra": "48,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.876 euros, está por encima",
+      "cifra": "24.876",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 16,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 16,7 % de sus vecinos nació",
+      "cifra": "16,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 28,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 28,4 % de los mayores de",
+      "cifra": "28,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 27.194 habitantes en el padrón",
+      "cifra": "27.194",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Sant Andreu elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sant Andreu de la Barca, de 18.332 a 27.194 habitantesPoblación",
+      "cifra": "18.332",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de la Barca, de 18.332 a 27.194 habitantesPoblación",
+      "cifra": "27.194",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-andreu-de-la-barca-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "28,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

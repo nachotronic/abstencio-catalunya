@@ -1,0 +1,286 @@
+{
+  "pieza": "galdar-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Nueva Canarias ganó en las 16 secciones de Gáldar,",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"NC\"])"
+    },
+    {
+      "texto": "secciones de Gáldar, con el 78,8 %",
+      "cifra": "78,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "Canarias sacó en mayo de 2023 el 78,8 % y 19 de 21 concejales;",
+      "cifra": "78,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 78,8 % y 19 de 21 concejales; el",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 78,8 % y 19 de 21 concejales; el PSOE",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Unidos por Gran Canaria, 1 cada uno. En el 29N,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue la más votada, con el 41,2 %.",
+      "cifra": "41,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Canarias de Teodoro Sosa: 11.245 votos, el 78,8 % de",
+      "cifra": "11.245",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Teodoro Sosa: 11.245 votos, el 78,8 % de los válidos, y",
+      "cifra": "78,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "78,8 % de los válidos, y 19 de los 21 concejales.",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 19 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (7,0 %, 1) y Unidos por Gran",
+      "cifra": "7,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (7,0 %, 1) y Unidos por Gran Canaria",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "Unidos por Gran Canaria (6,0 %, 1). La mayoría absoluta",
+      "cifra": "6,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_UXGC_pct\"])"
+    },
+    {
+      "texto": "por Gran Canaria (6,0 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables']['m23_UXGC_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Canarias, siguió de alcalde con 19 de los 21 concejales",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de alcalde con 19 de los 21 concejales (Wikipedia).",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "BNR-Nueva Canarias en 2023: el 78,8 %.",
+      "cifra": "78,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 16 secciones censales.",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"NC\"])"
+    },
+    {
+      "texto": "votado en Gáldar, con el 41,2 %, por delante del PSOE",
+      "cifra": "41,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (20,5 %), el PP (17,3 %) y",
+      "cifra": "20,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSOE (20,5 %), el PP (17,3 %) y Vox (13,6 %). Coalición",
+      "cifra": "17,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (17,3 %) y Vox (13,6 %). Coalición Canaria",
+      "cifra": "13,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Coalición Canaria ganó en las 16 secciones. Generales",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables']['sec_gana_g26']['CC']"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Gáldar en 8; el PP, en 5; la UCD,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Gáldar en 8; el PP, en 5; la UCD, en 2 (1977",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "8; el PP, en 5; la UCD, en 2 (1977 y 1979); NC, en",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "en 2 (1977 y 1979); NC, en 1 (2023), y Coalición",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"gen_cuenta\"][\"NC\"])"
+    },
+    {
+      "texto": "(2023), y Coalición Canaria, en 1 (29N).",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables']['gen_cuenta']['CC']"
+    },
+    {
+      "texto": "generales más cercanas en 5 de las 12 elecciones",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 5 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 69,1 % del censo, 1,7 puntos",
+      "cifra": "69,1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables']['m23_part']"
+    },
+    {
+      "texto": "votó el 69,1 % del censo, 1,7 puntos menos que en",
+      "cifra": "1,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 66,2 % del censo; en el de",
+      "cifra": "66,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 69,1 %. Son datos de barrios,",
+      "cifra": "69,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "Gáldar tenía 21.704 habitantes en 1996 y",
+      "cifra": "21.704",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "21.704 habitantes en 1996 y 25.062 en el padrón oficial",
+      "cifra": "25.062",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 15,5 % más. Es la 339.ª ciudad",
+      "cifra": "15,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.023 euros, está por debajo",
+      "cifra": "21.023",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 6,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 6,5 % de sus vecinos nació",
+      "cifra": "6,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 29,2 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 29,2 % de los mayores de",
+      "cifra": "29,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 25.062 habitantes en el padrón",
+      "cifra": "25.062",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Gáldar elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Gáldar, de 21.704 a 25.062 habitantesPoblación",
+      "cifra": "21.704",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Gáldar, de 21.704 a 25.062 habitantesPoblación",
+      "cifra": "25.062",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/galdar-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "29,2 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
