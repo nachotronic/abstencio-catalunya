@@ -1,0 +1,341 @@
+{
+  "pieza": "ingenio-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Drago-Nueva Canarias ganó en las 19 secciones de Ingenio",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"FD-NC\"])"
+    },
+    {
+      "texto": "secciones de Ingenio y cortó 10 victorias seguidas del",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Canarias sacó en mayo de 2023 el 35,1 % y 9 de 21 concejales;",
+      "cifra": "35,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 35,1 % y 9 de 21 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 35,1 % y 9 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 5, y PP-Somos, 4. En el",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE, 5, y PP-Somos, 4. En el 29N, el PSOE",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_PP-SOMOS_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 27,7 %.",
+      "cifra": "27,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Canarias de José López Fabelo: 5.173 votos, el 35,1 % de",
+      "cifra": "5.173",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "López Fabelo: 5.173 votos, el 35,1 % de los válidos, y",
+      "cifra": "35,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "35,1 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (19,5 %, 5), PP-Somos (16,9",
+      "cifra": "19,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (19,5 %, 5), PP-Somos (16,9 %,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "PSOE (19,5 %, 5), PP-Somos (16,9 %, 4), Agrupa Sureste",
+      "cifra": "16,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_PP-SOMOS_pct\"])"
+    },
+    {
+      "texto": "%, 5), PP-Somos (16,9 %, 4), Agrupa Sureste (7,6",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_PP-SOMOS_esc\"])"
+    },
+    {
+      "texto": "(16,9 %, 4), Agrupa Sureste (7,6 %, 1), Vox (7,0 %, 1)",
+      "cifra": "7,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_AGS_pct\"])"
+    },
+    {
+      "texto": "4), Agrupa Sureste (7,6 %, 1), Vox (7,0 %, 1) y Coalición",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_AGS_esc\"])"
+    },
+    {
+      "texto": "Sureste (7,6 %, 1), Vox (7,0 %, 1) y Coalición Canaria",
+      "cifra": "7,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "Sureste (7,6 %, 1), Vox (7,0 %, 1) y Coalición Canaria",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_AGS_esc\"])"
+    },
+    {
+      "texto": "%, 1) y Coalición Canaria (5,0 %, 1). La mayoría absoluta",
+      "cifra": "5,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_CCA_pct\"])"
+    },
+    {
+      "texto": "Coalición Canaria (5,0 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_AGS_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "PP-Somos firmaron un pacto (9 y 4 de los 21 concejales)",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "PP-Somos firmaron un pacto (9 y 4 de los 21 concejales)",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_PP-SOMOS_esc\"])"
+    },
+    {
+      "texto": "firmaron un pacto (9 y 4 de los 21 concejales) y José López",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1991: el 66,0 %.",
+      "cifra": "66,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 19 secciones censales.",
+      "cifra": "19",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"FD-NC\"])"
+    },
+    {
+      "texto": "votado en Ingenio, con el 27,7 %, por delante del PP",
+      "cifra": "27,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "27,7 %, por delante del PP (25,6 %), Vox (23,0 %) y Coalición",
+      "cifra": "25,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (25,6 %), Vox (23,0 %) y Coalición Canaria",
+      "cifra": "23,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(23,0 %) y Coalición Canaria (10,8 %). El PSOE ganó en",
+      "cifra": "10,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"g26_CC_pct\"])"
+    },
+    {
+      "texto": "(10,8 %). El PSOE ganó en 13 de las 20 secciones;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 13 de las 20 secciones; el PP, en",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 20 secciones; el PP, en 6, y Vox, en 1. Generales",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "secciones; el PP, en 6, y Vox, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Ingenio en 8; el PSOE, en 7, y la",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Ingenio en 8; el PSOE, en 7, y la UCD, en 2 (1977",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 7, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 7 de las 12 elecciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 7 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 58,1 % del censo, 7,5 puntos",
+      "cifra": "58,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 58,1 % del censo, 7,5 puntos menos que en",
+      "cifra": "7,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 54,1 % del censo; en el de",
+      "cifra": "54,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 63,3 %. Son datos de barrios,",
+      "cifra": "63,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Ingenio tenía 24.394 habitantes en 1996 y",
+      "cifra": "24.394",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "24.394 habitantes en 1996 y 33.039 en el padrón oficial",
+      "cifra": "33.039",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 35,4 % más. Es la 244.ª ciudad",
+      "cifra": "35,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.693 euros, está por debajo",
+      "cifra": "20.693",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 10,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 10,7 % de sus vecinos nació",
+      "cifra": "10,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 24,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 24,9 % de los mayores de",
+      "cifra": "24,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 33.039 habitantes en el padrón",
+      "cifra": "33.039",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Ingenio elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Diez victorias seguidas del",
+      "cifra": "Diez",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables']['mun_cuenta']['PSOE']"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Ingenio, de 24.394 a 33.039 habitantesPoblación",
+      "cifra": "24.394",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Ingenio, de 24.394 a 33.039 habitantesPoblación",
+      "cifra": "33.039",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ingenio-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Martín, de Fórum Drago, con 14 votos.",
+      "fuente": "https://rtvc.es/vanesa-martin-nueva-alcaldesa-de-ingenio/"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "24,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

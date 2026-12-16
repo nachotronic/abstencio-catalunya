@@ -1,0 +1,345 @@
+{
+  "pieza": "vinaros-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSPV ganó en 15 de las 17 secciones",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSPV ganó en 15 de las 17 secciones de Vinaròs;",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "alcaldía a un partido local de 2 concejales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_P.V.I_esc\"])"
+    },
+    {
+      "texto": "PSPV-PSOE sacó en mayo de 2023 el 35,5 % y 9 de 21 concejales;",
+      "cifra": "35,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 35,5 % y 9 de 21 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 35,5 % y 9 de 21 concejales; el PP, 7.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PP, 7. En el 29N, el PSOE",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 36,0 %.",
+      "cifra": "36,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PSPV-PSOE de Guillem Alsina: 4.359 votos, el 35,5 % de",
+      "cifra": "4.359",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Guillem Alsina: 4.359 votos, el 35,5 % de los válidos, y",
+      "cifra": "35,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "35,5 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (29,6 %, 7), Partit de Vinaròs",
+      "cifra": "29,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (29,6 %, 7), Partit de Vinaròs",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "Partit de Vinaròs Independent (9,9 %, 2), Vox (7,6 %, 2)",
+      "cifra": "9,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_P.V.I_pct\"])"
+    },
+    {
+      "texto": "Vinaròs Independent (9,9 %, 2), Vox (7,6 %, 2) y Compromís",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_P.V.I_esc\"])"
+    },
+    {
+      "texto": "Independent (9,9 %, 2), Vox (7,6 %, 2) y Compromís (6,1",
+      "cifra": "7,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "Independent (9,9 %, 2), Vox (7,6 %, 2) y Compromís (6,1 %,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_P.V.I_esc\"])"
+    },
+    {
+      "texto": "Vox (7,6 %, 2) y Compromís (6,1 %, 1). La mayoría absoluta",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "%, 2) y Compromís (6,1 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "y gobernó con Compromís: 9 y 1 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "gobernó con Compromís: 9 y 1 de los 21 concejales.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "con Compromís: 9 y 1 de los 21 concejales. En diciembre",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Vinaròs. Los tres partidos suman 11 de los 21 concejales.",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables']['m23_VOX_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables']['m23_P.V.I_esc']"
+    },
+    {
+      "texto": "partidos suman 11 de los 21 concejales.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "del PSPV-PSOE en 1983: el 50,8 %.",
+      "cifra": "50,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 15 de las 17 secciones",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 15 de las 17 secciones censales;",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Vinaròs, con el 36,0 %, por delante del PP",
+      "cifra": "36,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "36,0 %, por delante del PP (27,3 %), Vox (18,2 %) y Frente",
+      "cifra": "27,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (27,3 %), Vox (18,2 %) y Frente Amplio (13,0",
+      "cifra": "18,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(18,2 %) y Frente Amplio (13,0 %). El PSOE ganó en",
+      "cifra": "13,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(13,0 %). El PSOE ganó en 14 de las 17 secciones;",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 14 de las 17 secciones; el PP, en",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 17 secciones; el PP, en 3. Generales y municipales",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Vinaròs en 12; el PP, en 3 (1993,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Vinaròs en 12; el PP, en 3 (1993, 2000 y 2011),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 60,3 % del censo, 8,6 puntos",
+      "cifra": "60,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 60,3 % del censo, 8,6 puntos menos que en",
+      "cifra": "8,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 56,5 % del censo; en el de",
+      "cifra": "56,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 61,7 %. Son datos de barrios,",
+      "cifra": "61,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Vinaròs tenía 20.940 habitantes en 1996 y",
+      "cifra": "20.940",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "20.940 habitantes en 1996 y 31.294 en el padrón oficial",
+      "cifra": "31.294",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 49,4 % más. Es la 262.ª ciudad",
+      "cifra": "49,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.236 euros, está por debajo",
+      "cifra": "20.236",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 25,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 25,5 % de sus vecinos nació",
+      "cifra": "25,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 24,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 24,5 % de los mayores de",
+      "cifra": "24,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 31.294 habitantes en el padrón",
+      "cifra": "31.294",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Vinaròs elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Vinaròs, de 20.940 a 31.294 habitantesPoblación",
+      "cifra": "20.940",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Vinaròs, de 20.940 a 31.294 habitantesPoblación",
+      "cifra": "31.294",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vinaros-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Cuatro partidos en la alcaldía",
+      "fuente": "https://es.wikipedia.org/wiki/Vinaroz"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "alcaldesa de Vinaròs. Los tres partidos suman 11 de",
+      "motivo": "los tres partidos de la moción, no una cifra"
+    },
+    {
+      "texto": "24,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
