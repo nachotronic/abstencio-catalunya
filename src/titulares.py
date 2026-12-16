@@ -1,9 +1,9 @@
 """Tipografía de los titulares (H1) en todas las páginas del sitio.
 
-Nacho, 16-12-2026: los titulares dejan de ir en IBM Plex Sans y pasan a Gloock (serif de alto
-contraste, licencia SIL OFL), elegida por ser poco vista en otras webs.
+Nacho, 16-12-2026: los titulares dejan de ir en IBM Plex Sans y pasan a una fuente poco vista en otras
+webs. Primero Gloock (#941); el mismo día, Petrona 800 (serif compacta, licencia SIL OFL), que es la actual.
 La fuente se sirve desde el propio dominio (/fuentes/), sin pedir nada a Google Fonts:
-una sola descarga pequeña (subconjunto latin, 26 KB) que el navegador precarga. El subconjunto latin
+una sola descarga pequeña (subconjunto latin, 24 KB) que el navegador precarga. El subconjunto latin
 cubre castellano y catalán (ñ, ç, à, ·); un carácter fuera de él saldría en la fuente de respaldo.
 
 El script deja en el <head> de cada página, justo antes de </head>, el bloque
@@ -24,9 +24,9 @@ import pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 NOMBRE = 'Titulares'          # nombre interno de la familia; la fuente real son los .woff2 de /fuentes/
-PESO = 400            # Gloock solo tiene un peso; es una fuente de titular, ya «negra» a 400
+PESO = 800            # Petrona ExtraBold; solo se sirve este peso
 RESPALDO = 'Georgia,"Times New Roman",serif'
-LATIN = '/fuentes/titulares-latin.woff2'
+LATIN = '/fuentes/titulares-latin.woff2?v=petrona'   # cambiar ?v= al cambiar de fuente (caché)
 
 BLOQUE = (
     f'<link rel="preload" href="{LATIN}" as="font" type="font/woff2" crossorigin data-tipo-titulares>\n'
