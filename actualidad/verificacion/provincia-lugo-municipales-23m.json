@@ -42,9 +42,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "En los 1 municipios de hasta 250",
-      "cifra": "1",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['abiertas']"
+      "texto": "de hasta 250 habitantes, se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['umbral250']"
     },
     {
       "texto": "el PP sacó el 44,7 %",

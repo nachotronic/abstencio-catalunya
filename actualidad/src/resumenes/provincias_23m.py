@@ -303,8 +303,13 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
         p1 += f' En {gan["EMPATE"]} hubo empate a votos entre las dos primeras.'
         C(f'En {gan["EMPATE"]} hubo empate', str(gan['EMPATE']), 'gan_EMPATE')
     if abiertas:
-        p1 += (f' En los {len(abiertas)} municipios de hasta 250 habitantes se vota con listas abiertas, a personas, y no entran en estas cuentas.')
-        C(f'En los {len(abiertas)} municipios de hasta 250', str(len(abiertas)), 'abiertas')
+        if len(abiertas) == 1:
+            p1 += (f' En {abiertas[0]["nombre"]}, de hasta 250 habitantes, se vota con listas abiertas, a personas, y no entra en estas cuentas.')
+            C('de hasta 250 habitantes, se vota', '250', 'umbral250')
+            V['umbral250'] = 250
+        else:
+            p1 += (f' En los {len(abiertas)} municipios de hasta 250 habitantes se vota con listas abiertas, a personas, y no entran en estas cuentas.')
+            C(f'En los {len(abiertas)} municipios de hasta 250', str(len(abiertas)), 'abiertas')
     P.append(('dato', p1))
     tv = [k for k in orden if k != 'LOCAL' and esc[k]][:4]
     p2 = ('Sumando todos los municipios, ' + '; '.join(

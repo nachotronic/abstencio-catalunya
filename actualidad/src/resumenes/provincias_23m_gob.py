@@ -84,7 +84,7 @@ GOB = {
     '10': g('Preside la Diputación Miguel Ángel Morales (PSOE) ({f[a]}).',
             'Miguel Ángel Morales (PSOE), con la mayoría absoluta del PSOE.',
             a=('https://www.esdiario.com/nacional/251222/175380/presidente-socialista-diputacion-caceres-solicita-dimision-gallardo.html', 'ESdiario')),
-    '11': g('El PP y el PSOE empataron a 14. Almudena Martínez del Junco (PP) fue elegida presidenta en julio de 2023 con 16 votos, los 14 del PP y los 2 de La Línea 100x100, '
+    '11': g('Almudena Martínez del Junco (PP) fue elegida presidenta en julio de 2023 con 16 votos, los 14 del PP y los 2 de La Línea 100x100, '
             'que entró en el gobierno; los diputados del PSOE votaron a Juan Carlos Ruiz Boix ({f[a]}).',
             'Almudena Martínez del Junco (PP), elegida en julio de 2023 con los votos del PP y de La Línea 100x100.',
             a=('https://www.diariobahiadecadiz.com/noticias/el-resto-del-mundo/tenemos-que-hacer-ver-que-diputacion-de-cadiz-es-una-institucion-util-almudena-martinez-su-nueva-presidenta/', 'Diario Bahía de Cádiz')),
@@ -125,7 +125,7 @@ GOB = {
     '25': g('Joan Talarn (ERC) fue reelegido el 11 de julio de 2023 en la primera votación, con 13 votos, gracias a un acuerdo de gobierno con el PSC, Unitat d\'Aran y Ara Pacte Local ({f[a]}).',
             'Joan Talarn (ERC), reelegido en julio de 2023 con un acuerdo con el PSC, Unitat d\'Aran y Ara Pacte Local.',
             a=('https://www.pirineusdigital.cat/joan-talarn-es-reelegit-president-de-la-diputacio-de-lleida-entre-2023-2027/', 'Pirineus Digital')),
-    '27': g('El PSdeG y el BNG tienen la mayoría absoluta. José Tomé (PSdeG), su presidente, dimitió en diciembre de 2025, y en enero de 2026 el pleno eligió a Carmela López (PSdeG), '
+    '27': g('Juntos, el PSdeG y el BNG sí la tienen. José Tomé (PSdeG), su presidente, dimitió en diciembre de 2025, y en enero de 2026 el pleno eligió a Carmela López (PSdeG), '
             'alcaldesa de Burela, con los votos del PSdeG, del BNG y del propio Tomé, ya como diputado no adscrito ({f[a]}).',
             'Carmela López (PSdeG), alcaldesa de Burela, desde enero de 2026, con el BNG.',
             a=('https://www.eldiario.es/galicia/carmela-lopez-psdeg-nueva-presidenta-deputacion-lugo-dimision-jose-tome-acusado-acoso-sexual_1_12906367.html', 'elDiario.es')),
@@ -133,7 +133,7 @@ GOB = {
             'Francisco Salado (PP), reelegido en 2023 con la mayoría absoluta del PP. En diciembre de 2026 anunció que la deja para ir al Senado.',
             a=('https://www.cope.es/emisoras/andalucia/malaga-provincia/malaga/noticias/diputacion-malaga-constituido-gobierno-para-los-proximos-cuatro-anos-con-francisco-salado-como-presidente-20230630_2791323', 'COPE'),
             b=('https://www.elespanol.com/malaga/20261214/francisco-salado-cateto-benagalbon-rumbo-madrid-quiero-senador-util-provincia-malaga/1003744493445_0.html', 'El Español')),
-    '32': g('En la primera votación nadie tuvo mayoría absoluta. En la segunda, Luis Menor (PP), alcalde de Pereiro de Aguiar, sacó los 12 votos del PP; Álvaro Vila (PSdeG), 10, los del PSdeG y el BNG, '
+    '32': g('En la primera votación del pleno ningún candidato la consiguió. En la segunda, Luis Menor (PP), alcalde de Pereiro de Aguiar, sacó los 12 votos del PP; Álvaro Vila (PSdeG), 10, los del PSdeG y el BNG, '
             'y los 3 diputados de Democracia Ourensana votaron a su candidato. Menor relevó a Manuel Baltar ({f[a]}).',
             'Luis Menor (PP), alcalde de Pereiro de Aguiar, elegido en julio de 2023 en la segunda votación.',
             a=('https://www.atlantico.net/articulo/galicia/luis-menor-nuevo-presidente-diputacion-ourense-33-anos-baltarismo/20230717165906992157.html', 'Atlántico')),

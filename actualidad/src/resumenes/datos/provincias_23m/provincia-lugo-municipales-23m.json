@@ -73,6 +73,7 @@
   "dip_PSDEG_PSOE": 10,
   "dip_B_N_G": 3,
   "cerradas": 66,
+  "umbral250": 250,
   "mayoria": 13,
   "n_pj": 6,
   "ajuste_1": 3,
