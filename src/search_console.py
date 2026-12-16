@@ -165,6 +165,30 @@ def municipales(s, sitio, host):
         p = filtro(s, sitio, ini, fn, ["page"], rx, 25)
         p.sort(key=lambda f: -f["impressions"])
         tabla(p[:25], "Página", lambda u: u.replace(host, "") or "/")
+    print("## Búsquedas que llevaron a fichas de municipio, 28-11 a 2-12\n")
+    q = filtro(s, sitio, "2026-11-28", "2026-12-02", ["query"], r".", 25000, pagina="/municipio/")
+    tot = [0, 0]
+    pat = {"mesa": r"mesa", "resultado": r"resultado", "elecciones/votos + lugar": r"elecci|vot",
+           "quien gano/gana": r"qui[eé]n", "participacion": r"participaci", "censo/colegio/donde votar": r"censo|colegio|d[oó]nde vot"}
+    import re
+    agg = {k: [0, 0] for k in pat}
+    for f in q:
+        tot[0] += f["clicks"]; tot[1] += f["impressions"]
+        for k, rx in pat.items():
+            if re.search(rx, f["keys"][0]):
+                agg[k][0] += f["clicks"]; agg[k][1] += f["impressions"]
+                break
+    print(f"Con búsqueda visible: {num(tot[0])} clics, {num(tot[1])} impr. ({len(q)} búsquedas)\n")
+    print("| Patrón (primero que casa) | Clics | Impr. |")
+    print("|---|---:|---:|")
+    for k, a in agg.items():
+        print(f"| {k} | {num(a[0])} | {num(a[1])} |")
+    print()
+    q.sort(key=lambda f: -f["clicks"])
+    tabla(q[:80], "Búsqueda")
+    t = filtro(s, sitio, "2026-11-28", "2026-12-02", [], r".*", 1, pagina="/municipio/")
+    if t:
+        print(f"Total fichas (con y sin búsqueda visible) en esos días: {num(t[0]['clicks'])} clics\n")
     print("## «resultados ... <lugar>» por semana (fichas)\n")
     d = filtro(s, sitio, ini, fn, ["date"], r"resultado", 500, pagina="/municipio/")
     sem = {}
