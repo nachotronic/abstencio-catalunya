@@ -1,0 +1,350 @@
+{
+  "pieza": "bormujos-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 8 de las 13 secciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 8 de las 13 secciones de Bormujos;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "de Bormujos; en el 29N, en 11",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 37,0 % y 9 de 21 concejales;",
+      "cifra": "37,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 37,0 % y 9 de 21 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 37,0 % y 9 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 8, y Vox, 2. En el 29N,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE, 8, y Vox, 2. En el 29N, el PP fue",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 38,0 %.",
+      "cifra": "38,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la del PP de Lola Romero: 3.610 votos, el 37,0 % de",
+      "cifra": "3.610",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Lola Romero: 3.610 votos, el 37,0 % de los válidos, y",
+      "cifra": "37,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "37,0 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (30,9 %, 8), Vox (9,3 %, 2),",
+      "cifra": "30,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (30,9 %, 8), Vox (9,3 %, 2), Ciudadanos",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "el PSOE (30,9 %, 8), Vox (9,3 %, 2), Ciudadanos (6,2",
+      "cifra": "9,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(30,9 %, 8), Vox (9,3 %, 2), Ciudadanos (6,2 %,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Vox (9,3 %, 2), Ciudadanos (6,2 %, 1) y Bormujos por",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_CS_pct\"])"
+    },
+    {
+      "texto": "%, 2), Ciudadanos (6,2 %, 1) y Bormujos por Derecho",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_CS_esc\"])"
+    },
+    {
+      "texto": "1) y Bormujos por Derecho (5,9 %, 1). La mayoría absoluta",
+      "cifra": "5,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_BXD_pct\"])"
+    },
+    {
+      "texto": "Bormujos por Derecho (5,9 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables']['m23_BXD_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "por Derecho (Europa Press): 9 + 2 + 1, 12 de los 21",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Derecho (Europa Press): 9 + 2 + 1, 12 de los 21 concejales.",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Derecho (Europa Press): 9 + 2 + 1, 12 de los 21 concejales.",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables']['m23_BXD_esc']"
+    },
+    {
+      "texto": "(Europa Press): 9 + 2 + 1, 12 de los 21 concejales.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables']['m23_VOX_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables']['m23_BXD_esc']"
+    },
+    {
+      "texto": "Press): 9 + 2 + 1, 12 de los 21 concejales.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Independiente de Bormujos en 1995: el 57,6 %.",
+      "cifra": "57,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 8 de las 13 secciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 8 de las 13 secciones censales;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 5. Toca una sección para",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Bormujos, con el 38,0 %, por delante del PSOE",
+      "cifra": "38,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (22,1 %), Vox (18,3 %) y Adelante",
+      "cifra": "22,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (22,1 %), Vox (18,3 %) y Adelante Andalucía",
+      "cifra": "18,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (14,3 %). El PP ganó en 11",
+      "cifra": "14,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (14,3 %). El PP ganó en 11 de las 13 secciones;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 11 de las 13 secciones; el PSOE,",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "13 secciones; el PSOE, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Bormujos en 10; el PP, en 5, y la UCD,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Bormujos en 10; el PP, en 5, y la UCD, en 2 (1977",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "el PP, en 5, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 8 de las 12 elecciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 8 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 58,5 % del censo, 13,8 puntos",
+      "cifra": "58,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 58,5 % del censo, 13,8 puntos menos que en",
+      "cifra": "13,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 54,5 % del censo; en el de",
+      "cifra": "54,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 64,1 %. Son datos de barrios,",
+      "cifra": "64,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Bormujos tenía 6.839 habitantes en 1996 y",
+      "cifra": "6.839",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "6.839 habitantes en 1996 y 23.202 en el padrón oficial",
+      "cifra": "23.202",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 239,3 % más. Es la 367.ª ciudad",
+      "cifra": "239,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.229 euros, está por encima",
+      "cifra": "24.229",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 7,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 7,2 % de sus vecinos nació",
+      "cifra": "7,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 42,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 42,7 % de los mayores de",
+      "cifra": "42,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 23.202 habitantes en el padrón",
+      "cifra": "23.202",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Bormujos elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Bormujos, de 6.839 a 23.202 habitantesPoblación",
+      "cifra": "6.839",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Bormujos, de 6.839 a 23.202 habitantesPoblación",
+      "cifra": "23.202",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bormujos-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "un acuerdo programático de ocho puntos», y Romero agradeció",
+      "fuente": "https://www.ultimahora.es/noticias/elecciones-28m/2023/06/16/1958117/incluye-vox-gobierno-bormujos-sevilla-pese-necesitarlo.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "la lista más votada cambió seis veces entre 1991 y 2023:",
+      "motivo": "cambios de lista más votada en la serie 1987-2023 que da la propia pieza: 1991, 2003, 2007, 2011, 2015 y 2023"
+    },
+    {
+      "texto": "42,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

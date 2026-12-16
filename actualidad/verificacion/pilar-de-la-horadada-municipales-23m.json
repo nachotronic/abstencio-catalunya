@@ -1,0 +1,281 @@
+{
+  "pieza": "pilar-de-la-horadada-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 8 secciones de Pilar de",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Pilar de la Horadada, con el 60,1 %",
+      "cifra": "60,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 60,1 % y 14 de 21 concejales;",
+      "cifra": "60,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 60,1 % y 14 de 21 concejales; el",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 60,1 % y 14 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 6. En el 29N, el PP fue",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 40,0 %.",
+      "cifra": "40,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de José María Pérez: 4.521 votos, el 60,1 % de",
+      "cifra": "4.521",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "María Pérez: 4.521 votos, el 60,1 % de los válidos, y",
+      "cifra": "60,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "60,1 % de los válidos, y 14 de los 21 concejales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 14 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (26,8 %, 6) y Vox (7,7 %,",
+      "cifra": "26,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (26,8 %, 6) y Vox (7,7 %, 1). La",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (26,8 %, 6) y Vox (7,7 %, 1). La mayoría absoluta",
+      "cifra": "7,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(26,8 %, 6) y Vox (7,7 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "2023 con mayoría absoluta: 14 de los 21 concejales",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 14 de los 21 concejales (Wikipedia).",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2023: el 60,1 %.",
+      "cifra": "60,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 8 secciones censales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Pilar de la Horadada, con el 40,0 %, por delante de Vox",
+      "cifra": "40,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "40,0 %, por delante de Vox (29,8 %), el PSOE (20,5 %)",
+      "cifra": "29,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (29,8 %), el PSOE (20,5 %) y Frente Amplio (4,0",
+      "cifra": "20,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(20,5 %) y Frente Amplio (4,0 %). El PP ganó en las",
+      "cifra": "4,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(4,0 %). El PP ganó en las 8 secciones. Generales",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "En las 13 generales desde 1989,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"gen_n\"])"
+    },
+    {
+      "texto": "en Pilar de la Horadada en 9; el PSOE, en 3 (1989,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Horadada en 9; el PSOE, en 3 (1989, 1993 y 1996),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "(1989, 1993 y 1996), y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en 7 de las 9 elecciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 7 de las 9 elecciones desde 1987",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "que cuadra. En 2023 votó el 58,2 % del censo, 10,9 puntos",
+      "cifra": "58,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 58,2 % del censo, 10,9 puntos menos que en",
+      "cifra": "10,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 52,0 % del censo; en el de",
+      "cifra": "52,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 51,8 %. Son datos de barrios,",
+      "cifra": "51,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Pilar de la Horadada tenía 9.528 habitantes en 1996 y",
+      "cifra": "9.528",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "9.528 habitantes en 1996 y 24.797 en el padrón oficial",
+      "cifra": "24.797",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 160,3 % más. Es la 343.ª ciudad",
+      "cifra": "160,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.418 euros, está por debajo",
+      "cifra": "18.418",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 43,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 43,4 % de sus vecinos nació",
+      "cifra": "43,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 15,9 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 15,9 % de los mayores de",
+      "cifra": "15,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 24.797 habitantes en el padrón",
+      "cifra": "24.797",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "Pilar de la Horadada elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Pilar de la Horadada, de 9.528 a 24.797 habitantesPoblación",
+      "cifra": "9.528",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de la Horadada, de 9.528 a 24.797 habitantesPoblación",
+      "cifra": "24.797",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pilar-de-la-horadada-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Ignacio Ramos, tres veces",
+      "fuente": "https://es.wikipedia.org/wiki/Pilar_de_la_Horadada"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "15,9 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,321 @@
+{
+  "pieza": "las-torres-de-cotillas-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 18 de las 20 secciones",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 18 de las 20 secciones de Las Torres",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 18",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 43,0 % y 10 de 21 concejales;",
+      "cifra": "43,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 43,0 % y 10 de 21 concejales; el",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 43,0 % y 10 de 21 concejales; el PP, 7,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PP, 7, y Vox, 4. En el 29N,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PP, 7, y Vox, 4. En el 29N, el PP fue",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 38,8 %.",
+      "cifra": "38,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "de Francisco Jesús López: 4.454 votos, el 43,0 % de",
+      "cifra": "4.454",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Jesús López: 4.454 votos, el 43,0 % de los válidos, y",
+      "cifra": "43,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "43,0 % de los válidos, y 10 de los 21 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (29,6 %, 7) y Vox (17,7 %,",
+      "cifra": "29,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (29,6 %, 7) y Vox (17,7 %, 4).",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "el PP (29,6 %, 7) y Vox (17,7 %, 4). La mayoría absoluta",
+      "cifra": "17,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(29,6 %, 7) y Vox (17,7 %, 4). La mayoría absoluta",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "votada fue la del PSOE, con 10 concejales, pero el",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "alcaldía con un acuerdo con Vox: 7 + 4, 11 de los 21. María",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "con un acuerdo con Vox: 7 + 4, 11 de los 21. María",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "un acuerdo con Vox: 7 + 4, 11 de los 21. María Eugenia",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "con Vox: 7 + 4, 11 de los 21. María Eugenia Sánchez",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2007: el 68,9 %.",
+      "cifra": "68,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"part\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 18 de las 20 secciones",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 18 de las 20 secciones censales;",
+      "cifra": "20",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Las Torres, con el 38,8 %, por delante de Vox",
+      "cifra": "38,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "38,8 %, por delante de Vox (28,5 %), el PSOE (25,2 %)",
+      "cifra": "28,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (28,5 %), el PSOE (25,2 %) y Frente Amplio (2,7",
+      "cifra": "25,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(25,2 %) y Frente Amplio (2,7 %). El PP ganó en 18",
+      "cifra": "2,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (2,7 %). El PP ganó en 18 de las 20 secciones;",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "%). El PP ganó en 18 de las 20 secciones; el PSOE,",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "20 secciones; el PSOE, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Las Torres en 10; el PSOE, en 6, y Vox,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Torres en 10; el PSOE, en 6, y Vox, en 1 (nov. 2019).",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 6, y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 63,0 % del censo, 7,9 puntos",
+      "cifra": "63,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 63,0 % del censo, 7,9 puntos menos que en",
+      "cifra": "7,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 57,7 % del censo; en el de",
+      "cifra": "57,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 66,8 %. Son datos de barrios,",
+      "cifra": "66,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Las Torres tenía 15.093 habitantes en 1996 y",
+      "cifra": "15.093",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "15.093 habitantes en 1996 y 22.877 en el padrón oficial",
+      "cifra": "22.877",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 51,6 % más. Es la 373.ª ciudad",
+      "cifra": "51,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.145 euros, está por debajo",
+      "cifra": "20.145",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 12,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 12,1 % de sus vecinos nació",
+      "cifra": "12,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 23,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 23,0 % de los mayores de",
+      "cifra": "23,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 22.877 habitantes en el padrón",
+      "cifra": "22.877",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Las Torres elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Las Torres de Cotillas, de 15.093 a 22.877 habitantesPoblación",
+      "cifra": "15.093",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de Cotillas, de 15.093 a 22.877 habitantesPoblación",
+      "cifra": "22.877",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/las-torres-de-cotillas-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Domingo Coronado durante 14 años; el PSOE otra vez",
+      "fuente": "https://es.wikipedia.org/wiki/Las_Torres_de_Cotillas"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "23,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

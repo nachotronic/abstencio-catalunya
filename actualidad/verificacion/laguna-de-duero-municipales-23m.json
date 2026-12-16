@@ -1,0 +1,341 @@
+{
+  "pieza": "laguna-de-duero-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 10 de las 18 secciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 10 de las 18 secciones de Laguna",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Laguna de Duero; en el 29N, en 11",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 27,0 % y 6 de 21 concejales,",
+      "cifra": "27,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 27,0 % y 6 de 21 concejales, los",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 27,0 % y 6 de 21 concejales, los mismos",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 40,1 %.",
+      "cifra": "40,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de Avelino Álvarez: 3.047 votos, el 27,0 % de",
+      "cifra": "3.047",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Álvarez: 3.047 votos, el 27,0 % de los válidos, y",
+      "cifra": "27,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "27,0 % de los válidos, y 6 de los 21 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (25,1 %, 6), Independientes",
+      "cifra": "25,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (25,1 %, 6), Independientes por",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['m23_PSOE_esc']"
+    },
+    {
+      "texto": "Independientes por Laguna (14,4 %, 3), IU-Podemos-Toma",
+      "cifra": "14,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_IL_pct\"])"
+    },
+    {
+      "texto": "Independientes por Laguna (14,4 %, 3), IU-Podemos-Toma la",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_IL_esc\"])"
+    },
+    {
+      "texto": "IU-Podemos-Toma la Palabra (10,7 %, 2), Vox (10,1 %,",
+      "cifra": "10,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_TLP_pct\"])"
+    },
+    {
+      "texto": "IU-Podemos-Toma la Palabra (10,7 %, 2), Vox (10,1 %, 2) y",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "Palabra (10,7 %, 2), Vox (10,1 %, 2) y Por Laguna de",
+      "cifra": "10,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,7 %, 2), Vox (10,1 %, 2) y Por Laguna de Duero",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "2) y Por Laguna de Duero (10,0 %, 2). La mayoría absoluta",
+      "cifra": "10,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_XLD_pct\"])"
+    },
+    {
+      "texto": "Laguna de Duero (10,0 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['m23_XLD_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Independientes por Laguna y Vox: 6 + 3 + 2, 11 de los 21",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Independientes por Laguna y Vox: 6 + 3 + 2, 11 de los 21 concejales.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_IL_esc\"])"
+    },
+    {
+      "texto": "por Laguna y Vox: 6 + 3 + 2, 11 de los 21 concejales.",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "Laguna y Vox: 6 + 3 + 2, 11 de los 21 concejales.",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['m23_IL_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "Vox: 6 + 3 + 2, 11 de los 21 concejales.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1979: el 57,4 %.",
+      "cifra": "57,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"hist\"][\"1979\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 10 de las 18 secciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 10 de las 18 secciones censales;",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 8. Toca una sección para",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Laguna, con el 40,1 %, por delante del PSOE",
+      "cifra": "40,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (34,7 %), Vox (16,4 %) y Frente",
+      "cifra": "34,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (34,7 %), Vox (16,4 %) y Frente Amplio (3,3",
+      "cifra": "16,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(16,4 %) y Frente Amplio (3,3 %). El PP ganó en 11",
+      "cifra": "3,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (3,3 %). El PP ganó en 11 de las 18 secciones;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 11 de las 18 secciones; el PSOE,",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "18 secciones; el PSOE, en 7. Generales y municipales",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Laguna en 9; el PP, en 8.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Laguna en 9; el PP, en 8.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 62,4 % del censo, 13,2 puntos",
+      "cifra": "62,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 62,4 % del censo, 13,2 puntos menos que en",
+      "cifra": "13,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 60,9 % del censo; en el de",
+      "cifra": "60,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 65,6 %. Son datos de barrios,",
+      "cifra": "65,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Laguna tenía 14.234 habitantes en 1996 y",
+      "cifra": "14.234",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "14.234 habitantes en 1996 y 23.163 en el padrón oficial",
+      "cifra": "23.163",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 62,7 % más. Es la 368.ª ciudad",
+      "cifra": "62,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.295 euros, está por encima",
+      "cifra": "24.295",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 6,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 6,7 % de sus vecinos nació",
+      "cifra": "6,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 37,2 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 37,2 % de los mayores de",
+      "cifra": "37,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 23.163 habitantes en el padrón",
+      "cifra": "23.163",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Laguna elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Laguna de Duero, de 14.234 a 23.163 habitantesPoblación",
+      "cifra": "14.234",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Laguna de Duero, de 14.234 a 23.163 habitantesPoblación",
+      "cifra": "23.163",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/laguna-de-duero-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "2023 gracias a un acuerdo a tres bandas entre el PP,",
+      "fuente": "https://www.diariodevalladolid.es/valladolid/230617/28797/acuerdo-tres-bandas-pp-independientes-vox-entrega-avelino-alvarez-alcaldia-laguna.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "37,2 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
