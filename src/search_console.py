@@ -102,8 +102,82 @@ def main():
     tabla(consulta(s, sitio, ini, fn, ["device"], 5), "Dispositivo")
 
     corte = os.environ.get("GSC_CORTE")
-    if corte:
+    if corte == "municipales":
+        municipales(s, sitio, host)
+    elif corte:
         comparar(s, sitio, date.fromisoformat(corte), fin, host)
+
+
+def filtro(s, sitio, ini, fn, dims, regex, filas=1000, pagina=None):
+    f = [{"dimension": "query", "operator": "includingRegex", "expression": regex}]
+    if pagina:
+        f.append({"dimension": "page", "operator": "includingRegex", "expression": pagina})
+    url = f"{API}/sites/{requests_quote(sitio)}/searchAnalytics/query"
+    r = s.post(url, json={"startDate": ini, "endDate": fn, "dimensions": dims,
+                          "rowLimit": filas, "dataState": "all",
+                          "dimensionFilterGroups": [{"filters": f}]})
+    r.raise_for_status()
+    return r.json().get("rows", [])
+
+
+def tipo(u):
+    u = u.replace("https://mapaelectoral.es", "")
+    for pre, t in (("/municipio/", "ficha municipio"), ("/actualidad/", "actualidad"),
+                   ("/encuestas/", "encuestas"), ("/elecciones/resultados-elecciones-generales-2026", "resultados generales"),
+                   ("/elecciones/", "elecciones/"), ("/listas-electorales", "listas")):
+        if u.startswith(pre):
+            return t
+    return "portada" if u in ("", "/") else "otras"
+
+
+def municipales(s, sitio, host):
+    """Demanda de búsquedas de resultados y de municipales/autonómicas."""
+    fn = date.today().isoformat()
+    ini = (date.today() - timedelta(days=480)).isoformat()
+    grupos = {
+        "municipales/alcalde/concejales": r"municipal|alcald|concejal|ayuntamiento|23m|23-m|23 de mayo",
+        "autonomicas/2027": r"auton[oó]mic|2027|asamblea|parlamento|cortes|les corts",
+        "resultados (todas)": r"resultado",
+        "resultados + elecciones generales": r"resultado.*(generales|29n|2026)|(generales|2026).*resultado",
+        "quien gano / quien ha ganado": r"qui[eé]n (gan|ha gan)",
+        "escrutinio": r"escrutinio",
+    }
+    for nombre, rx in grupos.items():
+        print(f"## Grupo «{nombre}» ({ini} a {fn})\n")
+        tot = filtro(s, sitio, ini, fn, [], rx, 1)
+        if tot:
+            t = tot[0]
+            print(f"Total: {num(t['clicks'])} clics, {num(t['impressions'])} impr., CTR {pct(t['ctr'])}, pos {pos(t['position'])}\n")
+        filas = filtro(s, sitio, ini, fn, ["query", "page"], rx, 5000)
+        agg = {}
+        for f in filas:
+            k = tipo(f["keys"][1])
+            a = agg.setdefault(k, [0, 0, 0.0])
+            a[0] += f["clicks"]; a[1] += f["impressions"]; a[2] += f["position"] * f["impressions"]
+        print("| Tipo de página | Clics | Impr. | Pos. media |")
+        print("|---|---:|---:|---:|")
+        for k, a in sorted(agg.items(), key=lambda x: -x[1][1]):
+            print(f"| {k} | {num(a[0])} | {num(a[1])} | {pos(a[2] / max(a[1], 1))} |")
+        print()
+        q = filtro(s, sitio, ini, fn, ["query"], rx, 60)
+        q.sort(key=lambda f: -f["impressions"])
+        tabla(q[:60], "Búsqueda")
+        p = filtro(s, sitio, ini, fn, ["page"], rx, 25)
+        p.sort(key=lambda f: -f["impressions"])
+        tabla(p[:25], "Página", lambda u: u.replace(host, "") or "/")
+    print("## «resultados ... <lugar>» por semana (fichas)\n")
+    d = filtro(s, sitio, ini, fn, ["date"], r"resultado", 500, pagina="/municipio/")
+    sem = {}
+    for f in d:
+        k = date.fromisoformat(f["keys"][0])
+        k = (k - timedelta(days=k.weekday())).isoformat()
+        a = sem.setdefault(k, [0, 0])
+        a[0] += f["clicks"]; a[1] += f["impressions"]
+    print("| Semana (lunes) | Clics | Impr. |")
+    print("|---|---:|---:|")
+    for k in sorted(sem):
+        print(f"| {k} | {num(sem[k][0])} | {num(sem[k][1])} |")
+    print()
 
 
 def comparar(s, sitio, corte, fin, host):
