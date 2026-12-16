@@ -1,0 +1,233 @@
+{
+  "pieza": "provincia-zamora-municipales-23m",
+  "cifras": [
+    {
+      "texto": "de los 119 municipios de más de 250 habitantes de la provincia de Zamora",
+      "cifra": "119",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "de más de 250 habitantes",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "ganó en 76 de los",
+      "cifra": "76",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "y 465 concejales; el",
+      "cifra": "465",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "fue la del PP en 76",
+      "cifra": "76",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "el PSOE, en 22",
+      "cifra": "22",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "Ahora Decide, en 5",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['gan_AHORA_DECIDE']"
+    },
+    {
+      "texto": "una lista local, en 5",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Zamora Sí, en 5",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['gan_ZSI']"
+    },
+    {
+      "texto": "se votó en los 248 municipios",
+      "cifra": "248",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "En los 129 municipios de hasta 250",
+      "cifra": "129",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "el PP sacó el 39,9 %",
+      "cifra": "39,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "39,9 % de los votos válidos y 465 concejales",
+      "cifra": "465",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, el 23,6 %",
+      "cifra": "23,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "23,6 % y 239",
+      "cifra": "239",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "IU, el 14,2 %",
+      "cifra": "14,2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['pct_I_U']"
+    },
+    {
+      "texto": "14,2 % y 19",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['esc_I_U']"
+    },
+    {
+      "texto": "Zamora Sí, el 8,0 %",
+      "cifra": "8,0",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['pct_ZSI']"
+    },
+    {
+      "texto": "8,0 % y 66",
+      "cifra": "66",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['esc_ZSI']"
+    },
+    {
+      "texto": "locales se llevaron el 2,1 %",
+      "cifra": "2,1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 25 concejales. Votó",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 68,2 % del censo",
+      "cifra": "68,2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 248 municipios",
+      "cifra": "248",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "13 de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PSOE, 7",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['dip_PSOE']"
+    },
+    {
+      "texto": "IU, 3",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['dip_I_U']"
+    },
+    {
+      "texto": "Zamora Sí, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['dip_ZSI']"
+    },
+    {
+      "texto": "Vox, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['dip_VOX']"
+    },
+    {
+      "texto": "absoluta es de 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['mayoria']"
+    },
+    {
+      "texto": "hay 5 partidos judiciales y 25 diputados",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 1 voto más",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "En 12 municipios de Zamora la diferencia",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['menos20']"
+    },
+    {
+      "texto": "fue de menos de 20 votos",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['umbral20']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "2 municipios de Zamora tienen su propia pieza",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 248 ayuntamientos",
+      "cifra": "248",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zamora-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "el 27 de junio de 2023 con 13 votos",
+      "fuente": "https://gobiernoabierto.diputaciondezamora.es/storage/uploads/169952616220230824_Acta_Acta%20pleno_ACTA%20DE%20PLENO%20SESION%20DE%20INVESTIDURA%20-%2027%20DE%20JUNIO%20DE%202023.pdf"
+    },
+    {
+      "texto": "el candidato del PSOE sacó 7",
+      "fuente": "https://gobiernoabierto.diputaciondezamora.es/storage/uploads/169952616220230824_Acta_Acta%20pleno_ACTA%20DE%20PLENO%20SESION%20DE%20INVESTIDURA%20-%2027%20DE%20JUNIO%20DE%202023.pdf"
+    },
+    {
+      "texto": "del PSOE sacó 7, la de IU, 3",
+      "fuente": "https://gobiernoabierto.diputaciondezamora.es/storage/uploads/169952616220230824_Acta_Acta%20pleno_ACTA%20DE%20PLENO%20SESION%20DE%20INVESTIDURA%20-%2027%20DE%20JUNIO%20DE%202023.pdf"
+    },
+    {
+      "texto": "sacó 7, la de IU, 3, y hubo 2 votos en bl",
+      "fuente": "https://gobiernoabierto.diputaciondezamora.es/storage/uploads/169952616220230824_Acta_Acta%20pleno_ACTA%20DE%20PLENO%20SESION%20DE%20INVESTIDURA%20-%2027%20DE%20JUNIO%20DE%202023.pdf"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}

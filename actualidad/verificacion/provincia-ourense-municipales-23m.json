@@ -1,0 +1,204 @@
+{
+  "pieza": "provincia-ourense-municipales-23m",
+  "cifras": [
+    {
+      "texto": "de los 92 municipios de la provincia de Ourense",
+      "cifra": "92",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "ganó en 60 de los",
+      "cifra": "60",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "y 477 concejales; el",
+      "cifra": "477",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "fue la del PP en 60",
+      "cifra": "60",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "el PSdeG-PSOE, en 22",
+      "cifra": "22",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "el BNG, en 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['gan_BNG']"
+    },
+    {
+      "texto": "Democracia Ourensana, en 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['gan_D_O']"
+    },
+    {
+      "texto": "una lista local, en 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "se votó en los 92 municipios",
+      "cifra": "92",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó el 40,3 %",
+      "cifra": "40,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "40,3 % de los votos válidos y 477 concejales",
+      "cifra": "477",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSdeG-PSOE, el 24,6 %",
+      "cifra": "24,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "24,6 % y 217",
+      "cifra": "217",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el BNG, el 15,3 %",
+      "cifra": "15,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['pct_BNG']"
+    },
+    {
+      "texto": "15,3 % y 112",
+      "cifra": "112",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['esc_BNG']"
+    },
+    {
+      "texto": "Democracia Ourensana, el 10,9 %",
+      "cifra": "10,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['pct_D_O']"
+    },
+    {
+      "texto": "10,9 % y 11",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['esc_D_O']"
+    },
+    {
+      "texto": "locales se llevaron el 4,5 %",
+      "cifra": "4,5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 41 concejales. Votó",
+      "cifra": "41",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 70,6 % del censo",
+      "cifra": "70,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 92 municipios",
+      "cifra": "92",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "12 de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PSdeG-PSOE, 7",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['dip_PSDEG_PSOE']"
+    },
+    {
+      "texto": "el BNG, 3",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['dip_B_N_G']"
+    },
+    {
+      "texto": "Democracia Ourensana, 3",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['dip_D_O']"
+    },
+    {
+      "texto": "absoluta, que es de 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['mayoria']"
+    },
+    {
+      "texto": "hay 7 partidos judiciales y 25 diputados",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 24 votos más",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "2 municipios de Ourense tienen su propia pieza",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 92 ayuntamientos",
+      "cifra": "92",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Pereiro de Aguiar, sacó los 12 votos del P",
+      "fuente": "https://www.atlantico.net/articulo/galicia/luis-menor-nuevo-presidente-diputacion-ourense-33-anos-baltarismo/20230717165906992157.html"
+    },
+    {
+      "texto": "PP; Álvaro Vila (PSdeG), 10",
+      "fuente": "https://www.atlantico.net/articulo/galicia/luis-menor-nuevo-presidente-diputacion-ourense-33-anos-baltarismo/20230717165906992157.html"
+    },
+    {
+      "texto": "del PSdeG y el BNG, y los 3 diputados d",
+      "fuente": "https://www.atlantico.net/articulo/galicia/luis-menor-nuevo-presidente-diputacion-ourense-33-anos-baltarismo/20230717165906992157.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}

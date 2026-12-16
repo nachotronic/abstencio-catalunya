@@ -1,0 +1,211 @@
+{
+  "pieza": "provincia-malaga-municipales-23m",
+  "cifras": [
+    {
+      "texto": "de los 103 municipios de la provincia de Málaga",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "ganó en 45 de los",
+      "cifra": "45",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "y 501 concejales; el",
+      "cifra": "501",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "fue la del PP en 45",
+      "cifra": "45",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "el PSOE, en 36",
+      "cifra": "36",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "Con Andalucía, en 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "Por mi Pueblo, en 4",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_POR_MI_PUEBLO']"
+    },
+    {
+      "texto": "una lista local, en 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "se votó en los 103 municipios",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "En los 4 municipios de hasta 250",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "el PP sacó el 44,9 %",
+      "cifra": "44,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "44,9 % de los votos válidos y 501 concejales",
+      "cifra": "501",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, el 28,3 %",
+      "cifra": "28,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "28,3 % y 430",
+      "cifra": "430",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Con Andalucía, el 8,3 %",
+      "cifra": "8,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "8,3 % y 135",
+      "cifra": "135",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "Vox, el 6,9 %",
+      "cifra": "6,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_VOX']"
+    },
+    {
+      "texto": "6,9 % y 29",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "locales se llevaron el 5,0 %",
+      "cifra": "5,0",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 48 concejales. Votó",
+      "cifra": "48",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 57,8 % del censo",
+      "cifra": "57,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 103 municipios",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó 18",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "18 de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PSOE, 10",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['dip_PSOE_A']"
+    },
+    {
+      "texto": "Vox, 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['dip_VOX']"
+    },
+    {
+      "texto": "Con Andalucía, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['dip_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "absoluta es de 16",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['mayoria']"
+    },
+    {
+      "texto": "hay 5 partidos judiciales y 31 diputados",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (31 en total)",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 9 votos más",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "En 5 municipios de Málaga la diferencia",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['menos20']"
+    },
+    {
+      "texto": "fue de menos de 20 votos",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['umbral20']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "18 municipios de Málaga tienen su propia pieza",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 103 ayuntamientos",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "30 de junio de 2023 con los 18 votos del P",
+      "fuente": "https://www.cope.es/emisoras/andalucia/malaga-provincia/malaga/noticias/diputacion-malaga-constituido-gobierno-para-los-proximos-cuatro-anos-con-francisco-salado-como-presidente-20230630_2791323"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}

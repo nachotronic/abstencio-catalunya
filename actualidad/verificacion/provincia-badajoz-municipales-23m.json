@@ -1,0 +1,196 @@
+{
+  "pieza": "provincia-badajoz-municipales-23m",
+  "cifras": [
+    {
+      "texto": "de los 165 municipios de la provincia de Badajoz",
+      "cifra": "165",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "ganó en 91 de los",
+      "cifra": "91",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "y 772 concejales; el",
+      "cifra": "772",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "fue la del PSOE en 91",
+      "cifra": "91",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "el PP, en 52",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "una lista local, en 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Ciudadanos, en 3",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['gan_CS']"
+    },
+    {
+      "texto": "Unidas Podemos-IU, en 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['gan_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
+    },
+    {
+      "texto": "se votó en los 165 municipios",
+      "cifra": "165",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "En los 9 municipios de hasta 250",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "el PSOE sacó el 43,4 %",
+      "cifra": "43,4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "43,4 % de los votos válidos y 772 concejales",
+      "cifra": "772",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, el 37,0 %",
+      "cifra": "37,0",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "37,0 % y 562",
+      "cifra": "562",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Unidas Podemos-IU, el 4,1 %",
+      "cifra": "4,1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
+    },
+    {
+      "texto": "4,1 % y 39",
+      "cifra": "39",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
+    },
+    {
+      "texto": "Vox, el 3,8 %",
+      "cifra": "3,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_VOX']"
+    },
+    {
+      "texto": "3,8 % y 9",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "locales se llevaron el 6,6 %",
+      "cifra": "6,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 91 concejales. Votó",
+      "cifra": "91",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 72,2 % del censo",
+      "cifra": "72,2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 165 municipios",
+      "cifra": "165",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PSOE sacó 16",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['dip_PSOE']"
+    },
+    {
+      "texto": "16 de los 27 diputados",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PP, 11",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "absoluta es de 14",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['mayoria']"
+    },
+    {
+      "texto": "hay 12 partidos judiciales y 27 diputados",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 27 diputados",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 27 diputados",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 5 votos más",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "En 4 municipios de Badajoz la diferencia",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['menos20']"
+    },
+    {
+      "texto": "fue de menos de 20 votos",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['umbral20']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "7 municipios de Badajoz tienen su propia pieza",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 165 ayuntamientos",
+      "cifra": "165",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}

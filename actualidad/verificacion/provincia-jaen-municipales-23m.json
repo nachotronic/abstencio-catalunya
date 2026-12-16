@@ -1,0 +1,196 @@
+{
+  "pieza": "provincia-jaen-municipales-23m",
+  "cifras": [
+    {
+      "texto": "de los 97 municipios de la provincia de Jaén",
+      "cifra": "97",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "ganó en 50 de los",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "y 514 concejales; el",
+      "cifra": "514",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "fue la del PSOE en 50",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "el PP, en 33",
+      "cifra": "33",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "una lista local, en 4",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Para la Gente, en 4",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['gan_PARA_LA_GENTE']"
+    },
+    {
+      "texto": "Ciudadanos, en 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['gan_CS']"
+    },
+    {
+      "texto": "se votó en los 97 municipios",
+      "cifra": "97",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PSOE sacó el 40,7 %",
+      "cifra": "40,7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "40,7 % de los votos válidos y 514 concejales",
+      "cifra": "514",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, el 37,9 %",
+      "cifra": "37,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "37,9 % y 414",
+      "cifra": "414",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Vox, el 5,6 %",
+      "cifra": "5,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['pct_VOX']"
+    },
+    {
+      "texto": "5,6 % y 27",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Para la Gente, el 3,9 %",
+      "cifra": "3,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['pct_PARA_LA_GENTE']"
+    },
+    {
+      "texto": "3,9 % y 42",
+      "cifra": "42",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['esc_PARA_LA_GENTE']"
+    },
+    {
+      "texto": "locales se llevaron el 3,5 %",
+      "cifra": "3,5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 42 concejales. Votó",
+      "cifra": "42",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 69,5 % del censo",
+      "cifra": "69,5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 97 municipios",
+      "cifra": "97",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PSOE sacó 15",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['dip_PSOE']"
+    },
+    {
+      "texto": "15 de los 27 diputados",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PP, 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "absoluta es de 14",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['mayoria']"
+    },
+    {
+      "texto": "hay 10 partidos judiciales y 27 diputados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 27 diputados",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (27 en total)",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 27 diputados",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 15 votos más",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "En 2 municipios de Jaén la diferencia",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['menos20']"
+    },
+    {
+      "texto": "fue de menos de 20 votos",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['umbral20']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "9 municipios de Jaén tienen su propia pieza",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 97 ayuntamientos",
+      "cifra": "97",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "presidió la Diputación 15 años",
+      "fuente": "https://www.elespanol.com/espana/andalucia/20260609/diputacion-jaen-cambia-presidente-uco-investiga-enchufe-cloaca-leire-institucion/1003744279427_0.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "pieza": "provincia-guadalajara-municipales-23m",
+  "cifras": [
+    {
+      "texto": "de los 60 municipios de más de 250 habitantes de la provincia de Guadalajara",
+      "cifra": "60",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "de más de 250 habitantes",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "ganó en 31 de los",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "y 261 concejales; el",
+      "cifra": "261",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "fue la del PSOE en 31",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "el PP, en 22",
+      "cifra": "22",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "una lista local, en 6",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Unidas Podemos-IU, en 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['gan_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
+    },
+    {
+      "texto": "se votó en los 288 municipios",
+      "cifra": "288",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "En los 228 municipios de hasta 250",
+      "cifra": "228",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "el PSOE sacó el 40,0 %",
+      "cifra": "40,0",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "40,0 % de los votos válidos y 261 concejales",
+      "cifra": "261",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, el 30,3 %",
+      "cifra": "30,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "30,3 % y 200",
+      "cifra": "200",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Vox, el 12,5 %",
+      "cifra": "12,5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['pct_VOX']"
+    },
+    {
+      "texto": "12,5 % y 41",
+      "cifra": "41",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Unidas Podemos-IU, el 4,6 %",
+      "cifra": "4,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['pct_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
+    },
+    {
+      "texto": "4,6 % y 15",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['esc_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
+    },
+    {
+      "texto": "locales se llevaron el 7,8 %",
+      "cifra": "7,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 49 concejales. Votó",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 67,7 % del censo",
+      "cifra": "67,7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 288 municipios",
+      "cifra": "288",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PSOE sacó 14",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['dip_PSOE']"
+    },
+    {
+      "texto": "14 de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PP, 9",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "Vox, 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['dip_VOX']"
+    },
+    {
+      "texto": "absoluta es de 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['mayoria']"
+    },
+    {
+      "texto": "hay 3 partidos judiciales y 25 diputados",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 6 votos más",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "En 4 municipios de Guadalajara la diferencia",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['menos20']"
+    },
+    {
+      "texto": "fue de menos de 20 votos",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['umbral20']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "3 municipios de Guadalajara tienen su propia pieza",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 288 ayuntamientos",
+      "cifra": "288",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}

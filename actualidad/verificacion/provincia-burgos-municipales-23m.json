@@ -1,0 +1,220 @@
+{
+  "pieza": "provincia-burgos-municipales-23m",
+  "cifras": [
+    {
+      "texto": "de los 104 municipios de más de 250 habitantes de la provincia de Burgos",
+      "cifra": "104",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "de más de 250 habitantes",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "ganó en 55 de los",
+      "cifra": "55",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "y 395 concejales; el",
+      "cifra": "395",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "fue la del PP en 55",
+      "cifra": "55",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "el PSOE, en 20",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "una lista local, en 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Ciudadanos, en 7",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['gan_CS']"
+    },
+    {
+      "texto": "Vía Burgalesa, en 7",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['gan_VB']"
+    },
+    {
+      "texto": "se votó en los 367 municipios",
+      "cifra": "367",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "En los 263 municipios de hasta 250",
+      "cifra": "263",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "el PP sacó el 34,3 %",
+      "cifra": "34,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "34,3 % de los votos válidos y 395 concejales",
+      "cifra": "395",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, el 31,8 %",
+      "cifra": "31,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "31,8 % y 214",
+      "cifra": "214",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Vox, el 9,6 %",
+      "cifra": "9,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['pct_VOX']"
+    },
+    {
+      "texto": "9,6 % y 32",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Podemos-IU, el 5,1 %",
+      "cifra": "5,1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['pct_PODEMOS_IU']"
+    },
+    {
+      "texto": "5,1 % y 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['esc_PODEMOS_IU']"
+    },
+    {
+      "texto": "locales se llevaron el 9,4 %",
+      "cifra": "9,4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 70 concejales. Votó",
+      "cifra": "70",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 64,3 % del censo",
+      "cifra": "64,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 367 municipios",
+      "cifra": "367",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "13 de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PSOE, 9",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['dip_PSOE']"
+    },
+    {
+      "texto": "Vox, 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['dip_VOX']"
+    },
+    {
+      "texto": "Sentir Aranda, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['dip_SA']"
+    },
+    {
+      "texto": "absoluta es de 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['mayoria']"
+    },
+    {
+      "texto": "hay 7 partidos judiciales y 25 diputados",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (25 en total)",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 25 diputados",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 4 votos más",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "En 12 municipios de Burgos la diferencia",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['menos20']"
+    },
+    {
+      "texto": "fue de menos de 20 votos",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['umbral20']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "3 municipios de Burgos tienen su propia pieza",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 367 ayuntamientos",
+      "cifra": "367",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-burgos-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "11 de julio de 2023 con los 13 votos del P",
+      "fuente": "https://www.burgosconecta.es/provincia/diputacion/borja-suarez-elegido-presidente-diputacion-burgos-gobernar-20230711131746-nt.html"
+    },
+    {
+      "texto": "Los 2 diputados d",
+      "fuente": "https://www.burgosconecta.es/provincia/diputacion/borja-suarez-elegido-presidente-diputacion-burgos-gobernar-20230711131746-nt.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}
