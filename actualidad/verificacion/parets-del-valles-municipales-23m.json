@@ -1,0 +1,321 @@
+{
+  "pieza": "parets-del-valles-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Vallès en mayo de 2023 por 34 votos, pero el PSC ganó",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "votos, pero el PSC ganó en 7 de las 11 secciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "pero el PSC ganó en 7 de las 11 secciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "ERC sacó en mayo de 2023 el 31,3 % y 7 de 17 concejales,",
+      "cifra": "31,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 31,3 % y 7 de 17 concejales, los",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 31,3 % y 7 de 17 concejales, los mismos",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "el PSC; Sumem Esquerres, 2, y Junts, 1. En el 29N,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_SEAP_esc\"])"
+    },
+    {
+      "texto": "Sumem Esquerres, 2, y Junts, 1. En el 29N, el PSC fue",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 29,5 %, y ganó en 10 secciones.",
+      "cifra": "29,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "con el 29,5 %, y ganó en 10 secciones.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "fue la de Ara Parets-ERC: 2.423 votos, el 31,3 % de",
+      "cifra": "2.423",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Parets-ERC: 2.423 votos, el 31,3 % de los válidos, y",
+      "cifra": "31,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "31,3 % de los válidos, y 7 de los 17 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 7 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSC (30,9 %, 7), Sumem Esquerres",
+      "cifra": "30,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSC (30,9 %, 7), Sumem Esquerres (11,3",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables']['m23_PSC-CP_esc']"
+    },
+    {
+      "texto": "(30,9 %, 7), Sumem Esquerres (11,3 %, 2) y Junts (8,2 %,",
+      "cifra": "11,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_SEAP_pct\"])"
+    },
+    {
+      "texto": "Sumem Esquerres (11,3 %, 2) y Junts (8,2 %, 1).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_SEAP_esc\"])"
+    },
+    {
+      "texto": "Esquerres (11,3 %, 2) y Junts (8,2 %, 1). La mayoría absoluta",
+      "cifra": "8,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(11,3 %, 2) y Junts (8,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "ERC y el PSC empataron a 7 concejales, y ERC sacó",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "7 concejales, y ERC sacó 34 votos más. Francesc",
+      "cifra": "34",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 63,1 %.",
+      "cifra": "63,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 7 de las 11 secciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 7 de las 11 secciones censales;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; ERC, en 4. Toca una sección para",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "votado en Parets, con el 29,5 %, por delante de ERC",
+      "cifra": "29,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "29,5 %, por delante de ERC (23,6 %), el PP (17,3 %) y",
+      "cifra": "23,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (23,6 %), el PP (17,3 %) y Vox (10,6 %). El",
+      "cifra": "17,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (17,3 %) y Vox (10,6 %). El PSC ganó en 10",
+      "cifra": "10,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,6 %). El PSC ganó en 10 de las 11 secciones;",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 10 de las 11 secciones; ERC, en 1.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "las 11 secciones; ERC, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Parets en 14; Podemos y sus aliados,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016), y ERC,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "(2015 y 2016), y ERC, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 54,3 % del censo, 12,6 puntos",
+      "cifra": "54,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 54,3 % del censo, 12,6 puntos menos que en",
+      "cifra": "12,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 53,4 % del censo; en el de",
+      "cifra": "53,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 54,4 %. Son datos de barrios,",
+      "cifra": "54,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Parets tenía 12.601 habitantes en 1996 y",
+      "cifra": "12.601",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "12.601 habitantes en 1996 y 18.928 en el padrón oficial",
+      "cifra": "18.928",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 50,2 % más. Es la 464.ª ciudad",
+      "cifra": "50,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 27.008 euros, está por encima",
+      "cifra": "27.008",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 11,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 11,5 % de sus vecinos nació",
+      "cifra": "11,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 34,3 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 34,3 % de los mayores de",
+      "cifra": "34,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 18.928 habitantes en el padrón",
+      "cifra": "18.928",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Parets elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Parets del Vallès, de 12.601 a 18.928 habitantesPoblación",
+      "cifra": "12.601",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Parets del Vallès, de 12.601 a 18.928 habitantesPoblación",
+      "cifra": "18.928",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/parets-del-valles-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "34,3 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

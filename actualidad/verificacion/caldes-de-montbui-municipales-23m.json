@@ -1,0 +1,356 @@
+{
+  "pieza": "caldes-de-montbui-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "ERC ganó en las 10 secciones de Caldes",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "votado, pero ERC ganó en 5",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables']['sec_gana_g26']['ERC']"
+    },
+    {
+      "texto": "ERC sacó en mayo de 2023 el 34,9 % y 7 de 17 concejales;",
+      "cifra": "34,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 34,9 % y 7 de 17 concejales; Ara",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 34,9 % y 7 de 17 concejales; Ara Caldes,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "17 concejales; Ara Caldes, 4; el PSC, 3, y Junts,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; Ara Caldes, 4; el PSC, 3, y Junts, 2. En el 29N,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "Caldes, 4; el PSC, 3, y Junts, 2. En el 29N, el PSC fue",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 25,4 %, pero ERC ganó en",
+      "cifra": "25,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "ERC ganó en más secciones: 5, frente a 4.",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "más secciones: 5, frente a 4.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "de ERC de Isidre Pineda: 2.437 votos, el 34,9 % de",
+      "cifra": "2.437",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Isidre Pineda: 2.437 votos, el 34,9 % de los válidos, y",
+      "cifra": "34,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "34,9 % de los válidos, y 7 de los 17 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 7 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno Ara Caldes (22,4 %, 4), el PSC (14,6",
+      "cifra": "22,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_AC - ARA PL_pct\"])"
+    },
+    {
+      "texto": "pleno Ara Caldes (22,4 %, 4), el PSC (14,6 %, 3),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_AC - ARA PL_esc\"])"
+    },
+    {
+      "texto": "Caldes (22,4 %, 4), el PSC (14,6 %, 3), Junts (13,5 %,",
+      "cifra": "14,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "(22,4 %, 4), el PSC (14,6 %, 3), Junts (13,5 %, 2)",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "el PSC (14,6 %, 3), Junts (13,5 %, 2) y el PP (8,3 %,",
+      "cifra": "13,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(14,6 %, 3), Junts (13,5 %, 2) y el PP (8,3 %, 1).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "Junts (13,5 %, 2) y el PP (8,3 %, 1). La mayoría absoluta",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(13,5 %, 2) y el PP (8,3 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "absoluta en 2023 (de 9 a 7 concejales) y siguió",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "acuerdo de gobierno con Junts: 7 + 2 = 9 de los 17 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de gobierno con Junts: 7 + 2 = 9 de los 17 concejales.",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "gobierno con Junts: 7 + 2 = 9 de los 17 concejales.",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables']['m23_ERC - AM_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables']['m23_CM_esc']"
+    },
+    {
+      "texto": "con Junts: 7 + 2 = 9 de los 17 concejales.",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 51,3 %.",
+      "cifra": "51,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 10 secciones censales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "votado en Caldes, con el 25,4 %, por delante de ERC",
+      "cifra": "25,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "25,4 %, por delante de ERC (24,7 %), el PP (14,3 %) y",
+      "cifra": "24,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (24,7 %), el PP (14,3 %) y Junts (12,5 %).",
+      "cifra": "14,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (14,3 %) y Junts (12,5 %). ERC ganó en 5 de",
+      "cifra": "12,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"g26_JUNTS_pct\"])"
+    },
+    {
+      "texto": "Junts (12,5 %). ERC ganó en 5 de las 10 secciones;",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "%). ERC ganó en 5 de las 10 secciones; el PSC, en",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "10 secciones; el PSC, en 4, y en 1 hubo empate.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "secciones; el PSC, en 4, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Caldes en 8; el espacio de CiU y",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "espacio de CiU y Junts, en 5; ERC, en 3 (2016, abr.",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "CiU y Junts, en 5; ERC, en 3 (2016, abr. 2019 y nov.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (2015).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 51,9 % del censo, 14,1 puntos",
+      "cifra": "51,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 51,9 % del censo, 14,1 puntos menos que en",
+      "cifra": "14,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 50,5 % del censo; en el de",
+      "cifra": "50,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 50,3 %. Son datos de barrios,",
+      "cifra": "50,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Caldes tenía 12.788 habitantes en 1996 y",
+      "cifra": "12.788",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "12.788 habitantes en 1996 y 18.952 en el padrón oficial",
+      "cifra": "18.952",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 48,2 % más. Es la 463.ª ciudad",
+      "cifra": "48,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 27.128 euros, está por encima",
+      "cifra": "27.128",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 16,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 16,0 % de sus vecinos nació",
+      "cifra": "16,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 36,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 36,8 % de los mayores de",
+      "cifra": "36,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 18.952 habitantes en el padrón",
+      "cifra": "18.952",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Caldes elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Caldes de Montbui, de 12.788 a 18.952 habitantesPoblación",
+      "cifra": "12.788",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Caldes de Montbui, de 12.788 a 18.952 habitantesPoblación",
+      "cifra": "18.952",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caldes-de-montbui-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "mayoría absoluta en 2023 (de 9 a 7 concejales) y siguió",
+      "fuente": "https://naciodigital.cat/granollers/politica/erc-i-junts-signen-un-acord-de-govern-a-caldes-de-montbui-pel-proxim-mandat.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "36,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,291 @@
+{
+  "pieza": "villalbilla-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Independiente ganó en las 8 secciones de Villalbilla",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PIM-VILLALBILLA\"])"
+    },
+    {
+      "texto": "Municipal sacó en mayo de 2023 el 49,8 % y 9 de 17 concejales;",
+      "cifra": "49,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 49,8 % y 9 de 17 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 49,8 % y 9 de 17 concejales; el PP, 5.",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 17 concejales; el PP, 5. En el 29N, el PP fue",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 40,3 %, y ganó en todas las",
+      "cifra": "40,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Municipal, de Antonio Barahona: 4.385 votos, el 49,8 % de",
+      "cifra": "4.385",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Barahona: 4.385 votos, el 49,8 % de los válidos, y",
+      "cifra": "49,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "49,8 % de los válidos, y 9 de los 17 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (26,1 %, 5), Vox (10,7 %,",
+      "cifra": "26,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (26,1 %, 5), Vox (10,7 %, 2) y",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "pleno el PP (26,1 %, 5), Vox (10,7 %, 2) y el PSOE (6,6",
+      "cifra": "10,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(26,1 %, 5), Vox (10,7 %, 2) y el PSOE (6,6 %, 1).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Vox (10,7 %, 2) y el PSOE (6,6 %, 1). La mayoría absoluta",
+      "cifra": "6,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "(10,7 %, 2) y el PSOE (6,6 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Municipal sacó mayoría absoluta: 9 de los 17 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 9 de los 17 concejales. Antonio",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Independiente Municipal en 2019: el 51,9 %.",
+      "cifra": "51,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"hist\"][\"2019\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 8 secciones censales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PIM-VILLALBILLA\"])"
+    },
+    {
+      "texto": "votado en Villalbilla, con el 40,3 %, por delante de Vox",
+      "cifra": "40,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "40,3 %, por delante de Vox (25,1 %), el PSOE (17,0 %)",
+      "cifra": "25,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (25,1 %), el PSOE (17,0 %) y Frente Amplio (9,9",
+      "cifra": "17,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(17,0 %) y Frente Amplio (9,9 %). El PP ganó en las",
+      "cifra": "9,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(9,9 %). El PP ganó en las 10 secciones. Generales",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Villalbilla en 13; la UCD, en 1 (1977);",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Villalbilla en 13; la UCD, en 1 (1977); el PSOE, en",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en 1 (1977); el PSOE, en 1 (1979); Ciudadanos,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "1 (1979); Ciudadanos, en 1 (abr. 2019), y Vox,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "1 (abr. 2019), y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 72,6 % del censo, 5,6 puntos",
+      "cifra": "72,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 72,6 % del censo, 5,6 puntos menos que en",
+      "cifra": "5,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 70,6 % del censo; en el de",
+      "cifra": "70,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 78,1 %. Son datos de barrios,",
+      "cifra": "78,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Villalbilla tenía 3.586 habitantes en 1996 y",
+      "cifra": "3.586",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "3.586 habitantes en 1996 y 19.693 en el padrón oficial",
+      "cifra": "19.693",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 449,2 % más. Es la 441.ª ciudad",
+      "cifra": "449,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 30.748 euros, está por encima",
+      "cifra": "30.748",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 12,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 12,7 % de sus vecinos nació",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 48,2 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 48,2 % de los mayores de",
+      "cifra": "48,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 19.693 habitantes en el padrón",
+      "cifra": "19.693",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Villalbilla elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Villalbilla, de 3.586 a 19.693 habitantesPoblación",
+      "cifra": "3.586",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Villalbilla, de 3.586 a 19.693 habitantesPoblación",
+      "cifra": "19.693",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/villalbilla-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "48,2 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

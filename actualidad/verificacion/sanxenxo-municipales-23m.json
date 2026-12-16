@@ -1,0 +1,301 @@
+{
+  "pieza": "sanxenxo-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 14 secciones de Sanxenxo",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "Sanxenxo en mayo de 2023, con el 56,0 %, y también en todas",
+      "cifra": "56,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "El PP sacó en mayo de 2023 10 de 17 concejales; el",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "sacó en mayo de 2023 10 de 17 concejales; el PSdeG,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "17 concejales; el PSdeG, 4, y el BNG, 3. En el",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSdeG, 4, y el BNG, 3. En el 29N, el PP fue",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 49,1 %, y ganó en las 14",
+      "cifra": "49,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "el 49,1 %, y ganó en las 14 secciones.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "la del PP de Telmo Martín: 4.857 votos, el 56,0 % de",
+      "cifra": "4.857",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Telmo Martín: 4.857 votos, el 56,0 % de los válidos, y",
+      "cifra": "56,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "56,0 % de los válidos, y 10 de los 17 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSdeG (23,5 %, 4) y el BNG (17,1",
+      "cifra": "23,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSdeG (23,5 %, 4) y el BNG (17,1 %, 3).",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_esc\"])"
+    },
+    {
+      "texto": "PSdeG (23,5 %, 4) y el BNG (17,1 %, 3). La mayoría absoluta",
+      "cifra": "17,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_B.N.G._pct\"])"
+    },
+    {
+      "texto": "(23,5 %, 4) y el BNG (17,1 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "PP sacó mayoría absoluta: 10 de los 17 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 10 de los 17 concejales. El alcalde",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El PP ha ganado 10 de las 12 municipales",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables']['mun_cuenta']['PP']"
+    },
+    {
+      "texto": "El PP ha ganado 10 de las 12 municipales de Sanxenxo",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "es el del PP en 2023: el 56,0 %.",
+      "cifra": "56,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 14 secciones censales.",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Sanxenxo, con el 49,1 %, por delante del PSdeG",
+      "cifra": "49,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSdeG (26,7 %), el BNG (12,8 %)",
+      "cifra": "26,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSdeG (26,7 %), el BNG (12,8 %) y Vox (7,5 %). El",
+      "cifra": "12,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (12,8 %) y Vox (7,5 %). El PP ganó en las",
+      "cifra": "7,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(7,5 %). El PP ganó en las 14 secciones. Generales",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Sanxenxo en 14; la UCD, en 2 (1977",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Sanxenxo en 14; la UCD, en 2 (1977 y 1979), y el",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "(1977 y 1979), y el PSdeG, en 1 (1989).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 60,0 % del censo, 13,1 puntos",
+      "cifra": "60,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 60,0 % del censo, 13,1 puntos menos que en",
+      "cifra": "13,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 59,9 % del censo; en el de",
+      "cifra": "59,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 58,9 %. Son datos de barrios,",
+      "cifra": "58,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Sanxenxo tenía 16.034 habitantes en 1996 y",
+      "cifra": "16.034",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "16.034 habitantes en 1996 y 18.188 en el padrón oficial",
+      "cifra": "18.188",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 13,4 % más. Es la 478.ª ciudad",
+      "cifra": "13,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.354 euros, está por debajo",
+      "cifra": "21.354",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 9,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 9,5 % de sus vecinos nació",
+      "cifra": "9,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 27,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 27,5 % de los mayores de",
+      "cifra": "27,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 18.188 habitantes en el padrón",
+      "cifra": "18.188",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Sanxenxo elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "El PP, en 10 de 12",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables']['mun_cuenta']['PP']"
+    },
+    {
+      "texto": "El PP, en 10 de 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sanxenxo, de 16.034 a 18.188 habitantesPoblación",
+      "cifra": "16.034",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Sanxenxo, de 16.034 a 18.188 habitantesPoblación",
+      "cifra": "18.188",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanxenxo-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "27,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

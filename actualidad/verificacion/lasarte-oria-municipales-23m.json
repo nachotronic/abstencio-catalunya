@@ -1,0 +1,331 @@
+{
+  "pieza": "lasarte-oria-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSE-EE ganó en 10 de las 13 secciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSE-EE ganó en 10 de las 13 secciones de Lasarte-Oria;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Lasarte-Oria; en el 29N, en 9",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSE-EE sacó en mayo de 2023 el 40,5 % y 7 de 17 concejales;",
+      "cifra": "40,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 40,5 % y 7 de 17 concejales; EH",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 40,5 % y 7 de 17 concejales; EH Bildu,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "17 concejales; EH Bildu, 5, y el PNV, 3. En el",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; EH Bildu, 5, y el PNV, 3. En el 29N, el PSE-EE",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_EAJ-PNV_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 34,9 %.",
+      "cifra": "34,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PSE-EE de Agustín Valdivia: 3.370 votos, el 40,5 % de",
+      "cifra": "3.370",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Valdivia: 3.370 votos, el 40,5 % de los válidos, y",
+      "cifra": "40,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "40,5 % de los válidos, y 7 de los 17 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 7 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno EH Bildu (29,2 %, 5), el PNV (16,1",
+      "cifra": "29,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_EH BILDU_pct\"])"
+    },
+    {
+      "texto": "el pleno EH Bildu (29,2 %, 5), el PNV (16,1 %, 3),",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_EH BILDU_esc\"])"
+    },
+    {
+      "texto": "Bildu (29,2 %, 5), el PNV (16,1 %, 3), Elkarrekin Podemos",
+      "cifra": "16,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_EAJ-PNV_pct\"])"
+    },
+    {
+      "texto": "(29,2 %, 5), el PNV (16,1 %, 3), Elkarrekin Podemos",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_EAJ-PNV_esc\"])"
+    },
+    {
+      "texto": "%, 3), Elkarrekin Podemos (7,0 %, 1) y el PP (5,7 %,",
+      "cifra": "7,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_ELKARREKIN PODEMOS-EZKER ANITZA/IU-ALIANZA VERDE_pct\"])"
+    },
+    {
+      "texto": "Elkarrekin Podemos (7,0 %, 1) y el PP (5,7 %, 1).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_ELKARREKIN PODEMOS-EZKER ANITZA/IU-ALIANZA VERDE_esc\"])"
+    },
+    {
+      "texto": "Podemos (7,0 %, 1) y el PP (5,7 %, 1). La mayoría absoluta",
+      "cifra": "5,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(7,0 %, 1) y el PP (5,7 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_ELKARREKIN PODEMOS-EZKER ANITZA/IU-ALIANZA VERDE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "es municipio (Txintxarri): 7 + 3, 10 de los 17 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "municipio (Txintxarri): 7 + 3, 10 de los 17 concejales.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_EAJ-PNV_esc\"])"
+    },
+    {
+      "texto": "municipio (Txintxarri): 7 + 3, 10 de los 17 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "(Txintxarri): 7 + 3, 10 de los 17 concejales.",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "el del PSE-EE en 2003: el 53,0 %.",
+      "cifra": "53,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"hist\"][\"2003\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 10 de las 13 secciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 10 de las 13 secciones censales;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; EH Bildu, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "votado en Lasarte, con el 34,9 %, por delante de EH",
+      "cifra": "34,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "por delante de EH Bildu (30,0 %), el PP (13,3 %) y",
+      "cifra": "30,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"g26_BILDU_pct\"])"
+    },
+    {
+      "texto": "EH Bildu (30,0 %), el PP (13,3 %) y el PNV (12,2 %).",
+      "cifra": "13,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "el PP (13,3 %) y el PNV (12,2 %). El PSE-EE ganó en",
+      "cifra": "12,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"g26_PNV_pct\"])"
+    },
+    {
+      "texto": "(12,2 %). El PSE-EE ganó en 9 de las 13 secciones;",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSE-EE ganó en 9 de las 13 secciones; EH Bildu,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "13 secciones; EH Bildu, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"BILDU\"])"
+    },
+    {
+      "texto": "En las 14 generales desde 1986,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"gen_n\"])"
+    },
+    {
+      "texto": "más votado en Lasarte en 12; Podemos y sus aliados,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 8 de las 10 elecciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 8 de las 10 elecciones desde 1987.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "desde 1987. En 2023 votó el 57,2 % del censo, 7,5 puntos",
+      "cifra": "57,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 57,2 % del censo, 7,5 puntos menos que en",
+      "cifra": "7,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 57,7 % del censo; en el de",
+      "cifra": "57,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 56,2 %. Son datos de barrios,",
+      "cifra": "56,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Lasarte tenía 17.861 habitantes en 1996 y",
+      "cifra": "17.861",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "17.861 habitantes en 1996 y 19.528 en el padrón oficial",
+      "cifra": "19.528",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 9,3 % más. Es la 444.ª ciudad",
+      "cifra": "9,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 26.963 euros, está por encima",
+      "cifra": "26.963",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 14,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 14,8 % de sus vecinos nació",
+      "cifra": "14,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 39,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 39,7 % de los mayores de",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 19.528 habitantes en el padrón",
+      "cifra": "19.528",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Lasarte elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Lasarte-Oria, de 17.861 a 19.528 habitantesPoblación",
+      "cifra": "17.861",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Lasarte-Oria, de 17.861 a 19.528 habitantesPoblación",
+      "cifra": "19.528",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/lasarte-oria-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "39,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
