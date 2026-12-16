@@ -1,0 +1,366 @@
+{
+  "pieza": "valle-de-egues-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "EH Bildu ganó en 5 de las 9 secciones del",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "EH Bildu ganó en 5 de las 9 secciones del Valle",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Valle de Egüés y UPN, en 4; en el 29N, el PSN ganó",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"UPN\"])"
+    },
+    {
+      "texto": "en el 29N, el PSN ganó en 8",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "UPN sacó en mayo de 2023 el 23,3 % y 6 de 21 concejales;",
+      "cifra": "23,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 23,3 % y 6 de 21 concejales; EH",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 23,3 % y 6 de 21 concejales; EH Bildu,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "21 concejales; EH Bildu, 4. En el 29N, UPN-PP fue",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "lista más votada, con el 33,0 %, aunque el PSN ganó",
+      "cifra": "33,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la de UPN de Xuriñe Peñas: 2.237 votos, el 23,3 % de",
+      "cifra": "2.237",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Xuriñe Peñas: 2.237 votos, el 23,3 % de los válidos, y",
+      "cifra": "23,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "23,3 % de los válidos, y 6 de los 21 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno EH Bildu (16,8 %, 4), V!VEgüés (12,9",
+      "cifra": "16,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_EH BILDU_pct\"])"
+    },
+    {
+      "texto": "el pleno EH Bildu (16,8 %, 4), V!VEgüés (12,9 %,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_EH BILDU_esc\"])"
+    },
+    {
+      "texto": "Bildu (16,8 %, 4), V!VEgüés (12,9 %, 3), el PSN (11,0",
+      "cifra": "12,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_V!VEGÜESB!Z!_pct\"])"
+    },
+    {
+      "texto": "%, 4), V!VEgüés (12,9 %, 3), el PSN (11,0 %, 3),",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables']['m23_PSN-PSOE_esc']"
+    },
+    {
+      "texto": "V!VEgüés (12,9 %, 3), el PSN (11,0 %, 3), Geroa Bai (9,9",
+      "cifra": "11,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_PSN-PSOE_pct\"])"
+    },
+    {
+      "texto": "(12,9 %, 3), el PSN (11,0 %, 3), Geroa Bai (9,9 %,",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables']['m23_PSN-PSOE_esc']"
+    },
+    {
+      "texto": "PSN (11,0 %, 3), Geroa Bai (9,9 %, 2), Vecinos por el",
+      "cifra": "9,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_GBAI_pct\"])"
+    },
+    {
+      "texto": "%, 3), Geroa Bai (9,9 %, 2), Vecinos por el Valle",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_GBAI_esc\"])"
+    },
+    {
+      "texto": "2), Vecinos por el Valle (7,1 %, 1), el PP (6,8 %,",
+      "cifra": "7,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_VXV_pct\"])"
+    },
+    {
+      "texto": "Vecinos por el Valle (7,1 %, 1), el PP (6,8 %, 1) y",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "Valle (7,1 %, 1), el PP (6,8 %, 1) y Contigo-Zurekin",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(7,1 %, 1), el PP (6,8 %, 1) y Contigo-Zurekin (6,2",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "%, 1) y Contigo-Zurekin (6,2 %, 1). La mayoría absoluta",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_CONTIGO-ZUREKIN_pct\"])"
+    },
+    {
+      "texto": "y Contigo-Zurekin (6,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables']['m23_CONTIGO-ZUREKIN_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "2023 (Wikipedia); UPN tiene 6 de los 21 concejales,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "(Wikipedia); UPN tiene 6 de los 21 concejales, cinco menos",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "tiene 6 de los 21 concejales, cinco menos que la mayoría",
+      "cifra": "cinco",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables']['m23_may'] - json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables']['m23_g1_esc']"
+    },
+    {
+      "texto": "independientes en 1979: el 70,2 %. En 1983 y 1987 solo",
+      "cifra": "70,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"hist\"][\"1979\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 5 de las 9 secciones censales;",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "lista más votada en 5 de las 9 secciones censales;",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; UPN, en 4. Toca una sección para",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"UPN\"])"
+    },
+    {
+      "texto": "más votado en Egüés, con el 33,0 %, por delante del PSN",
+      "cifra": "33,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "33,0 %, por delante del PSN (25,8 %), EH Bildu (19,9 %)",
+      "cifra": "25,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSN (25,8 %), EH Bildu (19,9 %) y Vox (10,6 %). El",
+      "cifra": "19,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"g26_BILDU_pct\"])"
+    },
+    {
+      "texto": "EH Bildu (19,9 %) y Vox (10,6 %). El PSN ganó en 8",
+      "cifra": "10,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,6 %). El PSN ganó en 8 de las 11 secciones;",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "%). El PSN ganó en 8 de las 11 secciones; UPN-PP, en",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "11 secciones; UPN-PP, en 3. Generales y municipales",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 16 generales desde 1977,",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"gen_n\"])"
+    },
+    {
+      "texto": "el más votado en Egüés en 11; la UCD, en 2 (1977",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en Egüés en 11; la UCD, en 2 (1977 y 1979); Podemos",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables']['gen_cuenta']['UCD']"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016), y el",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "(2015 y 2016), y el PSN, en 1 (2023).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 11 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 11 elecciones desde 1979",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "que cuadra. En 2023 votó el 66,7 % del censo, 3,9 puntos",
+      "cifra": "66,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 66,7 % del censo, 3,9 puntos menos que en",
+      "cifra": "3,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 61,0 % del censo; en el de",
+      "cifra": "61,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 73,2 %. Son datos de barrios,",
+      "cifra": "73,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Egüés tenía 8.467 habitantes en 1996 y",
+      "cifra": "8.467",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "8.467 habitantes en 1996 y 22.786 en el padrón oficial",
+      "cifra": "22.786",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 169,1 % más. Es la 376.ª ciudad",
+      "cifra": "169,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 29.318 euros, está por encima",
+      "cifra": "29.318",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 16,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 16,4 % de sus vecinos nació",
+      "cifra": "16,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 56,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 56,6 % de los mayores de",
+      "cifra": "56,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 22.786 habitantes en el padrón",
+      "cifra": "22.786",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Egüés elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Valle de Egüés, de 8.467 a 22.786 habitantesPoblación",
+      "cifra": "8.467",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Valle de Egüés, de 8.467 a 22.786 habitantesPoblación",
+      "cifra": "22.786",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valle-de-egues-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "56,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

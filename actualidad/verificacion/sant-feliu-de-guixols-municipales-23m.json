@@ -1,0 +1,326 @@
+{
+  "pieza": "sant-feliu-de-guixols-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "per Sant Feliu ganó en las 12 secciones de Sant Feliu",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"TSF-TE\"])"
+    },
+    {
+      "texto": "en el 29N, el PSC ganó en 11",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "Feliu sacó en mayo de 2023 el 40,9 % y 10 de 21 concejales;",
+      "cifra": "40,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 40,9 % y 10 de 21 concejales; Junts,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 40,9 % y 10 de 21 concejales; Junts, 4;",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; Junts, 4; ERC, 3, y el PSC, 2.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; Junts, 4; ERC, 3, y el PSC, 2. En el",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "Junts, 4; ERC, 3, y el PSC, 2. En el 29N, el PSC fue",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 33,4 %.",
+      "cifra": "33,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Sant Feliu de Carles Motas: 3.133 votos, el 40,9 % de",
+      "cifra": "3.133",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Carles Motas: 3.133 votos, el 40,9 % de los válidos, y",
+      "cifra": "40,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "40,9 % de los válidos, y 10 de los 21 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno Junts (17,4 %, 4), ERC (11,5 %,",
+      "cifra": "17,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "en el pleno Junts (17,4 %, 4), ERC (11,5 %, 3), el",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "pleno Junts (17,4 %, 4), ERC (11,5 %, 3), el PSC (10,9",
+      "cifra": "11,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "(17,4 %, 4), ERC (11,5 %, 3), el PSC (10,9 %, 2),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "ERC (11,5 %, 3), el PSC (10,9 %, 2), Guíxols des del",
+      "cifra": "10,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "(11,5 %, 3), el PSC (10,9 %, 2), Guíxols des del Carrer-En",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "del Carrer-En Comú Podem (7,3 %, 1) y Més Sant Feliu",
+      "cifra": "7,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_GDC-ECP-C_pct\"])"
+    },
+    {
+      "texto": "Carrer-En Comú Podem (7,3 %, 1) y Més Sant Feliu de",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_GDC-ECP-C_esc\"])"
+    },
+    {
+      "texto": "Més Sant Feliu de Guíxols (6,1 %, 1). La mayoría absoluta",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_MÉSSFG - SOMMESCAT_pct\"])"
+    },
+    {
+      "texto": "Feliu de Guíxols (6,1 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables']['m23_MÉSSFG - SOMMESCAT_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "consecutiva (Viquipèdia), con 10 de los 21 concejales,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "(Viquipèdia), con 10 de los 21 concejales, uno menos",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSC en 1983: el 61,8 %.",
+      "cifra": "61,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 12 secciones censales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"TSF-TE\"])"
+    },
+    {
+      "texto": "votado en Sant Feliu, con el 33,4 %, por delante de ERC",
+      "cifra": "33,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "33,4 %, por delante de ERC (19,2 %), el PP (13,4 %) y",
+      "cifra": "19,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (19,2 %), el PP (13,4 %) y Vox (13,0 %). El",
+      "cifra": "13,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (13,4 %) y Vox (13,0 %). El PSC ganó en 11",
+      "cifra": "13,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(13,0 %). El PSC ganó en 11 de las 12 secciones;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 11 de las 12 secciones; Junts, en",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "las 12 secciones; Junts, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Sant Feliu en 11; CiU, en 2 (2000 y 2011);",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Sant Feliu en 11; CiU, en 2 (2000 y 2011); Podemos",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables']['gen_cuenta']['JUNTS']"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016), y ERC,",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables']['gen_cuenta']['SUMAR']"
+    },
+    {
+      "texto": "(2015 y 2016), y ERC, en 2 (abr. 2019 y nov. 2019).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 50,1 % del censo, 11,3 puntos",
+      "cifra": "50,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 50,1 % del censo, 11,3 puntos menos que en",
+      "cifra": "11,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 47,0 % del censo; en el de",
+      "cifra": "47,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 51,2 %. Son datos de barrios,",
+      "cifra": "51,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Sant Feliu tenía 17.779 habitantes en 1996 y",
+      "cifra": "17.779",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "17.779 habitantes en 1996 y 23.441 en el padrón oficial",
+      "cifra": "23.441",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 31,8 % más. Es la 365.ª ciudad",
+      "cifra": "31,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.485 euros, está por debajo",
+      "cifra": "21.485",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 26,9 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 26,9 % de sus vecinos nació",
+      "cifra": "26,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 27,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 27,4 % de los mayores de",
+      "cifra": "27,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 23.441 habitantes en el padrón",
+      "cifra": "23.441",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Sant Feliu elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sant Feliu de Guíxols, de 17.779 a 23.441 habitantesPoblación",
+      "cifra": "17.779",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Feliu de Guíxols, de 17.779 a 23.441 habitantesPoblación",
+      "cifra": "23.441",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sant-feliu-de-guixols-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "27,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

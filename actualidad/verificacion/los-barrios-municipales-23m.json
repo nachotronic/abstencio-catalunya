@@ -1,0 +1,331 @@
+{
+  "pieza": "los-barrios-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Los Barrios 100x100 ganó en 12 de las 13 secciones;",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"LB100\"])"
+    },
+    {
+      "texto": "100x100 ganó en 12 de las 13 secciones; en el 29N,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "100x100 sacó en mayo de 2023 el 36,2 % y 8 de 21 concejales;",
+      "cifra": "36,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 36,2 % y 8 de 21 concejales; el",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 36,2 % y 8 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 6, y el PP, 4. En el 29N,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE, 6, y el PP, 4. En el 29N, el PP fue",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 30,3 %.",
+      "cifra": "30,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Miguel Fermín Alconchel: 3.737 votos, el 36,2 % de",
+      "cifra": "3.737",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Alconchel: 3.737 votos, el 36,2 % de los válidos, y",
+      "cifra": "36,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "36,2 % de los válidos, y 8 de los 21 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (24,9 %, 6), el PP (17,1 %,",
+      "cifra": "24,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (24,9 %, 6), el PP (17,1 %, 4),",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "PSOE (24,9 %, 6), el PP (17,1 %, 4), Movimiento Barreño",
+      "cifra": "17,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(24,9 %, 6), el PP (17,1 %, 4), Movimiento Barreño",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "%, 4), Movimiento Barreño (8,3 %, 2) y Vox (7,6 %,",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_MB_pct\"])"
+    },
+    {
+      "texto": "Movimiento Barreño (8,3 %, 2) y Vox (7,6 %, 1). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_MB_esc\"])"
+    },
+    {
+      "texto": "Barreño (8,3 %, 2) y Vox (7,6 %, 1). La mayoría absoluta",
+      "cifra": "7,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(8,3 %, 2) y Vox (7,6 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "(BOE, julio de 2023), con 8 de los 21 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "julio de 2023), con 8 de los 21 concejales.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PSOE en 1983: el 84,8 %.",
+      "cifra": "84,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 12 de las 13 secciones",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"LB100\"])"
+    },
+    {
+      "texto": "lista más votada en 12 de las 13 secciones censales;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Los Barrios, con el 30,3 %, por delante de Vox",
+      "cifra": "30,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "30,3 %, por delante de Vox (27,1 %), el PSOE (21,6 %)",
+      "cifra": "27,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (27,1 %), el PSOE (21,6 %) y Adelante Andalucía",
+      "cifra": "21,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (13,9 %). El PP ganó en 8",
+      "cifra": "13,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (13,9 %). El PP ganó en 8 de las 14 secciones;",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 8 de las 14 secciones; Vox, en 4;",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "las 14 secciones; Vox, en 4; el PSOE, en 1, y en",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "secciones; Vox, en 4; el PSOE, en 1, y en 1 hubo empate.",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "en 4; el PSOE, en 1, y en 1 hubo empate. Generales",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables']['sec_gana_g26']['EMPATE']"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Los Barrios en 14; el PP, en 3 (2011,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Barrios en 14; el PP, en 3 (2011, 2023 y 29N).",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 11 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 11 elecciones desde 1979",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "que cuadra. En 2023 votó el 56,3 % del censo, 9,3 puntos",
+      "cifra": "56,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 56,3 % del censo, 9,3 puntos menos que en",
+      "cifra": "9,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 54,1 % del censo; en el de",
+      "cifra": "54,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 52,4 %. Son datos de barrios,",
+      "cifra": "52,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Los Barrios tenía 15.507 habitantes en 1996 y",
+      "cifra": "15.507",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "15.507 habitantes en 1996 y 24.659 en el padrón oficial",
+      "cifra": "24.659",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 59,0 % más. Es la 348.ª ciudad",
+      "cifra": "59,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.177 euros, está por debajo",
+      "cifra": "21.177",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 7,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 7,6 % de sus vecinos nació",
+      "cifra": "7,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 25,3 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 25,3 % de los mayores de",
+      "cifra": "25,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 24.659 habitantes en el padrón",
+      "cifra": "24.659",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Los Barrios elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Los Barrios, de 15.507 a 24.659 habitantesPoblación",
+      "cifra": "15.507",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Los Barrios, de 15.507 a 24.659 habitantesPoblación",
+      "cifra": "24.659",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/los-barrios-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "25,3 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
