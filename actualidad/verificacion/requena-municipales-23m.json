@@ -123,7 +123,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/requena-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/requena-municipales-23m.json')['variables']['m23_PRYA_esc']"
     },
     {
-      "texto": "Aldeas: 8 + 3, 11 de los 21 (Wikipedia). El PP rompió",
+      "texto": "Aldeas: 8 + 3, 11 de los 21 (Wikipedia). El pacto se rompió",
       "cifra": "21",
       "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/requena-municipales-23m.json')['variables'][\"m23_esc\"])"
     },
