@@ -1,0 +1,316 @@
+{
+  "pieza": "o-carballino-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSdeG ganó en 8 de las 10 secciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSdeG ganó en 8 de las 10 secciones de O Carballiño",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables']['secciones']"
+    },
+    {
+      "texto": "más votado y ganó en las 10",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "PSdeG sacó en mayo de 2023 el 34,5 % y 6 de 17 concejales;",
+      "cifra": "34,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 34,5 % y 6 de 17 concejales; el",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 34,5 % y 6 de 17 concejales; el PP y",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; el PP y Espazo Común, 5 cada uno, y el BNG,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Común, 5 cada uno, y el BNG, 1. En el 29N, el PP fue",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 57,6 %.",
+      "cifra": "57,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PSdeG de Francisco Fumega: 2.625 votos, el 34,5 % de",
+      "cifra": "2.625",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Francisco Fumega: 2.625 votos, el 34,5 % de los válidos, y",
+      "cifra": "34,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "34,5 % de los válidos, y 6 de los 17 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (29,5 %, 5), Espazo Común",
+      "cifra": "29,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (29,5 %, 5), Espazo Común (26,0",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "(29,5 %, 5), Espazo Común (26,0 %, 5) y el BNG (8,1",
+      "cifra": "26,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_ESCO_pct\"])"
+    },
+    {
+      "texto": "5), Espazo Común (26,0 %, 5) y el BNG (8,1 %, 1).",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "Común (26,0 %, 5) y el BNG (8,1 %, 1). La mayoría absoluta",
+      "cifra": "8,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_B.N.G._pct\"])"
+    },
+    {
+      "texto": "(26,0 %, 5) y el BNG (8,1 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "en minoría. Su lista sacó 6 de los 17 concejales;",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "minoría. Su lista sacó 6 de los 17 concejales; no hemos",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El PSdeG ha ganado 7 de las 12 municipales",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSdeG ha ganado 7 de las 12 municipales de O Carballiño,",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "el del PSdeG en 1999: el 53,3 %.",
+      "cifra": "53,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"hist\"][\"1999\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 8 de las 10 secciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 8 de las 10 secciones censales;",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables']['secciones']"
+    },
+    {
+      "texto": "secciones censales; el PP, en 1, y Espazo Común, en",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "en 1, y Espazo Común, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables']['sec_gana_m23']['ESCO']"
+    },
+    {
+      "texto": "votado en O Carballiño, con el 57,6 %, por delante del PSOE",
+      "cifra": "57,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (23,0 %), el BNG (9,6 %) y",
+      "cifra": "23,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSOE (23,0 %), el BNG (9,6 %) y Vox (7,2 %). El",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (9,6 %) y Vox (7,2 %). El PP ganó en las",
+      "cifra": "7,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(7,2 %). El PP ganó en las 10 secciones. Generales",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en O Carballiño en 15; la UCD, en 2 (1977",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Carballiño en 15; la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 12 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 68,0 % del censo, 3,2 puntos",
+      "cifra": "68,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 68,0 % del censo, 3,2 puntos menos que en",
+      "cifra": "3,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 67,4 % del censo; en el de",
+      "cifra": "67,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 68,2 %. Son datos de barrios,",
+      "cifra": "68,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "O Carballiño tenía 12.146 habitantes en 1996 y",
+      "cifra": "12.146",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "12.146 habitantes en 1996 y 14.666 en el padrón oficial",
+      "cifra": "14.666",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 20,7 % más. Es la 577.ª ciudad",
+      "cifra": "20,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.972 euros, está por debajo",
+      "cifra": "18.972",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 23,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 23,4 % de sus vecinos nació",
+      "cifra": "23,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 25,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 25,4 % de los mayores de",
+      "cifra": "25,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 14.666 habitantes en el padrón",
+      "cifra": "14.666",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, O Carballiño elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "O Carballiño, de 12.146 a 14.666 habitantesPoblación",
+      "cifra": "12.146",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "O Carballiño, de 12.146 a 14.666 habitantesPoblación",
+      "cifra": "14.666",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/o-carballino-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "25,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

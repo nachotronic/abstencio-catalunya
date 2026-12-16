@@ -1,0 +1,326 @@
+{
+  "pieza": "moralzarzal-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 6 secciones de Moralzarzal",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado y ganó en las 7",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 43,6 % y 8 de 17 concejales;",
+      "cifra": "43,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 43,6 % y 8 de 17 concejales; Vecinos",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 43,6 % y 8 de 17 concejales; Vecinos",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "por Moralzarzal Participa, 4; el PSOE, 2, y Vox,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Moralzarzal Participa, 4; el PSOE, 2, y Vox, Moralzarzal",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "Común-Podemos-IU y Contigo, 1 cada uno. En el 29N,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 39,7 %.",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PP de José María Moreno: 3.339 votos, el 43,6 % de",
+      "cifra": "3.339",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "María Moreno: 3.339 votos, el 43,6 % de los válidos, y",
+      "cifra": "43,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "43,6 % de los válidos, y 8 de los 17 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "por Moralzarzal Participa (21,6 %, 4), el PSOE (10,4",
+      "cifra": "21,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_VMP!_pct\"])"
+    },
+    {
+      "texto": "Moralzarzal Participa (21,6 %, 4), el PSOE (10,4 %, 2),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_VMP!_esc\"])"
+    },
+    {
+      "texto": "Participa (21,6 %, 4), el PSOE (10,4 %, 2), Vox (7,6 %, 1),",
+      "cifra": "10,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "(21,6 %, 4), el PSOE (10,4 %, 2), Vox (7,6 %, 1), Moralzarzal",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (10,4 %, 2), Vox (7,6 %, 1), Moralzarzal en",
+      "cifra": "7,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,4 %, 2), Vox (7,6 %, 1), Moralzarzal en Común-Podemos-IU",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Moralzarzal en Común-Podemos-IU (7,5 %, 1) y Contigo Somos",
+      "cifra": "7,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_MEC-PODEMOS-IU-AV_pct\"])"
+    },
+    {
+      "texto": "Común-Podemos-IU (7,5 %, 1) y Contigo Somos Democracia",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Contigo Somos Democracia (5,2 %, 1). La mayoría absoluta",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_CONTIGO_pct\"])"
+    },
+    {
+      "texto": "Somos Democracia (5,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Participa. Su lista sacó 8 de los 17 concejales;",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Participa. Su lista sacó 8 de los 17 concejales; no hemos",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El PP ha ganado 7 de las 12 municipales",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables']['mun_cuenta']['PP'] - 1"
+    },
+    {
+      "texto": "El PP ha ganado 7 de las 12 municipales de Moralzarzal,",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "es el del PP en 2011: el 53,2 %.",
+      "cifra": "53,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 6 secciones censales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Moralzarzal, con el 39,7 %, por delante del PSOE",
+      "cifra": "39,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (20,6 %), Vox (16,8 %) y Frente",
+      "cifra": "20,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (20,6 %), Vox (16,8 %) y Frente Amplio (16,0",
+      "cifra": "16,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(16,8 %) y Frente Amplio (16,0 %). El PP ganó en las",
+      "cifra": "16,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(16,0 %). El PP ganó en las 7 secciones. Generales",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Moralzarzal en 13; la UCD, en 2 (1977",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Moralzarzal en 13; la UCD, en 2 (1977 y 1979), y el",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "(1977 y 1979), y el PSOE, en 2 (1986 y abr. 2019).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 12 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 74,0 % del censo, 5,2 puntos",
+      "cifra": "74,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 74,0 % del censo, 5,2 puntos menos que en",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 72,0 % del censo; en el de",
+      "cifra": "72,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 78,1 %. Son datos de barrios,",
+      "cifra": "78,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Moralzarzal tenía 3.672 habitantes en 1996 y",
+      "cifra": "3.672",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "3.672 habitantes en 1996 y 14.874 en el padrón oficial",
+      "cifra": "14.874",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 305,1 % más. Es la 572.ª ciudad",
+      "cifra": "305,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 29.933 euros, está por encima",
+      "cifra": "29.933",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 14,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 14,2 % de sus vecinos nació",
+      "cifra": "14,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 48,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 48,7 % de los mayores de",
+      "cifra": "48,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 14.874 habitantes en el padrón",
+      "cifra": "14.874",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Moralzarzal elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Moralzarzal, de 3.672 a 14.874 habitantesPoblación",
+      "cifra": "3.672",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Moralzarzal, de 3.672 a 14.874 habitantesPoblación",
+      "cifra": "14.874",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/moralzarzal-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "48,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

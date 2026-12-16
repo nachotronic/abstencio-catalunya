@@ -1,0 +1,311 @@
+{
+  "pieza": "ermua-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSE-EE ganó en 6 de las 11 secciones",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSE-EE ganó en 6 de las 11 secciones de Ermua en",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables']['secciones']"
+    },
+    {
+      "texto": "PSE-EE sacó en mayo de 2023 el 29,6 % y 6 de 17 concejales;",
+      "cifra": "29,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 29,6 % y 6 de 17 concejales; EH",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 29,6 % y 6 de 17 concejales; EH Bildu,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "17 concejales; EH Bildu, 4; el PNV, 3, y Elkarrekin",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; EH Bildu, 4; el PNV, 3, y Elkarrekin Podemos-IU",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_EAJ-PNV_esc\"])"
+    },
+    {
+      "texto": "Elkarrekin Podemos-IU y el PP, 2 cada uno. En el 29N,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_PODEMOS, EZKER ANITZA / IU, ALIANZA VERDE_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 38,9 %.",
+      "cifra": "38,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PSE-EE de Juan Carlos Abascal: 2.256 votos, el 29,6 % de",
+      "cifra": "2.256",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Abascal: 2.256 votos, el 29,6 % de los válidos, y",
+      "cifra": "29,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "29,6 % de los válidos, y 6 de los 17 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno EH Bildu (23,5 %, 4), el PNV (18,3",
+      "cifra": "23,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_EH BILDU_pct\"])"
+    },
+    {
+      "texto": "el pleno EH Bildu (23,5 %, 4), el PNV (18,3 %, 3),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_EH BILDU_esc\"])"
+    },
+    {
+      "texto": "Bildu (23,5 %, 4), el PNV (18,3 %, 3), Elkarrekin Podemos-IU",
+      "cifra": "18,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_EAJ-PNV_pct\"])"
+    },
+    {
+      "texto": "(23,5 %, 4), el PNV (18,3 %, 3), Elkarrekin Podemos-IU",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_EAJ-PNV_esc\"])"
+    },
+    {
+      "texto": "3), Elkarrekin Podemos-IU (13,6 %, 2) y el PP (10,5",
+      "cifra": "13,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_PODEMOS, EZKER ANITZA / IU, ALIANZA VERDE_pct\"])"
+    },
+    {
+      "texto": "Elkarrekin Podemos-IU (13,6 %, 2) y el PP (10,5 %, 2).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_PODEMOS, EZKER ANITZA / IU, ALIANZA VERDE_esc\"])"
+    },
+    {
+      "texto": "Podemos-IU (13,6 %, 2) y el PP (10,5 %, 2). La mayoría absoluta",
+      "cifra": "10,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(13,6 %, 2) y el PP (10,5 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_PODEMOS, EZKER ANITZA / IU, ALIANZA VERDE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "El PSE-EE ha ganado las 12 municipales de Ermua",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "el del PSE-EE en 1999: el 52,6 %.",
+      "cifra": "52,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"hist\"][\"1999\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 6 de las 11 secciones",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 6 de las 11 secciones censales;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "secciones censales; EH Bildu, en 5. Toca una sección para",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "más votado en Ermua, con el 38,9 %, por delante de EH",
+      "cifra": "38,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "por delante de EH Bildu (23,3 %), el PP (17,4 %) y",
+      "cifra": "23,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"g26_BILDU_pct\"])"
+    },
+    {
+      "texto": "EH Bildu (23,3 %), el PP (17,4 %) y el PNV (10,4 %).",
+      "cifra": "17,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "el PP (17,4 %) y el PNV (10,4 %). El PSE-EE ganó en",
+      "cifra": "10,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"g26_PNV_pct\"])"
+    },
+    {
+      "texto": "%). El PSE-EE ganó en las 11 secciones. Generales",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Ermua en 14; Podemos y sus aliados,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016), y el",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "(2015 y 2016), y el PP, en 1 (2000).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 62,3 % del censo, 6,8 puntos",
+      "cifra": "62,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 62,3 % del censo, 6,8 puntos menos que en",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 59,7 % del censo; en el de",
+      "cifra": "59,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 62,9 %. Son datos de barrios,",
+      "cifra": "62,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Ermua tenía 17.346 habitantes en 1996 y",
+      "cifra": "17.346",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "17.346 habitantes en 1996 y 15.501 en el padrón oficial",
+      "cifra": "15.501",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 10,6 % menos. Es la 553.ª",
+      "cifra": "10,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 26.153 euros, está por encima",
+      "cifra": "26.153",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 11,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 11,5 % de sus vecinos nació",
+      "cifra": "11,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 32,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 32,6 % de los mayores de",
+      "cifra": "32,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 15.501 habitantes en el padrón",
+      "cifra": "15.501",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Ermua elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Ermua, de 17.346 a 15.501 habitantesPoblación",
+      "cifra": "17.346",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Ermua, de 17.346 a 15.501 habitantesPoblación",
+      "cifra": "15.501",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/ermua-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "32,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

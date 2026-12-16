@@ -1,0 +1,306 @@
+{
+  "pieza": "viveiro-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 10 secciones de Viveiro",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "ser el más votado y ganó en 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 39,3 % y 7 de 17 concejales;",
+      "cifra": "39,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 39,3 % y 7 de 17 concejales; el",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 39,3 % y 7 de 17 concejales; el PSdeG,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "17 concejales; el PSdeG, 5; el BNG, 3, y Por Viveiro,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSdeG, 5; el BNG, 3, y Por Viveiro, 2. En",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "el BNG, 3, y Por Viveiro, 2. En el 29N, el PP fue",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_XV_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 42,5 %.",
+      "cifra": "42,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de Mariña Gueimunde: 3.183 votos, el 39,3 % de",
+      "cifra": "3.183",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Gueimunde: 3.183 votos, el 39,3 % de los válidos, y",
+      "cifra": "39,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "39,3 % de los válidos, y 7 de los 17 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 7 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "en el pleno el PSdeG-PSOE (25,0 %, 5), el BNG (18,1",
+      "cifra": "25,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_pct\"])"
+    },
+    {
+      "texto": "pleno el PSdeG-PSOE (25,0 %, 5), el BNG (18,1 %, 3)",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_esc\"])"
+    },
+    {
+      "texto": "PSdeG-PSOE (25,0 %, 5), el BNG (18,1 %, 3) y Por Viveiro",
+      "cifra": "18,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_B.N.G._pct\"])"
+    },
+    {
+      "texto": "(25,0 %, 5), el BNG (18,1 %, 3) y Por Viveiro (12,7",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_B.N.G._esc\"])"
+    },
+    {
+      "texto": "(18,1 %, 3) y Por Viveiro (12,7 %, 2). La mayoría absoluta",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_XV_pct\"])"
+    },
+    {
+      "texto": "3) y Por Viveiro (12,7 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_XV_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "El PP ha ganado 8 de las 12 municipales",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ha ganado 8 de las 12 municipales de Viveiro;",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "es el del PP en 1995: el 60,1 %.",
+      "cifra": "60,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 10 secciones censales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Viveiro, con el 42,5 %, por delante del PSOE",
+      "cifra": "42,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (34,7 %), el BNG (14,1 %)",
+      "cifra": "34,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSOE (34,7 %), el BNG (14,1 %) y Vox (5,2 %). El",
+      "cifra": "14,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (14,1 %) y Vox (5,2 %). El PP ganó en 8",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (5,2 %). El PP ganó en 8 de las 9 secciones;",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 8 de las 9 secciones; el PSOE,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "9 secciones; el PSOE, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Viveiro en 11; el PSOE, en 4, y la",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Viveiro en 11; el PSOE, en 4, y la UCD, en 2 (1977",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 4, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 12 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 66,5 % del censo, 4,2 puntos",
+      "cifra": "66,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 66,5 % del censo, 4,2 puntos menos que en",
+      "cifra": "4,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 61,1 % del censo; en el de",
+      "cifra": "61,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 69,9 %. Son datos de barrios,",
+      "cifra": "69,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Viveiro tenía 15.209 habitantes en 1996 y",
+      "cifra": "15.209",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "15.209 habitantes en 1996 y 15.187 en el padrón oficial",
+      "cifra": "15.187",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 0,1 % menos. Es la 562.ª",
+      "cifra": "0,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.622 euros, está por debajo",
+      "cifra": "21.622",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 15,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 15,1 % de sus vecinos nació",
+      "cifra": "15,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 29,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 29,7 % de los mayores de",
+      "cifra": "29,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 15.187 habitantes en el padrón",
+      "cifra": "15.187",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Viveiro elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Viveiro, de 15.209 a 15.187 habitantesPoblación",
+      "cifra": "15.209",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Viveiro, de 15.209 a 15.187 habitantesPoblación",
+      "cifra": "15.187",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/viveiro-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "29,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

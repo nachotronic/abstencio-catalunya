@@ -1,0 +1,341 @@
+{
+  "pieza": "pasaia-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "EH Bildu ganó en 12 de las 14 secciones",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "EH Bildu ganó en 12 de las 14 secciones de Pasaia",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "ser el más votado y ganó en 9",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables']['sec_gana_g26']['BILDU']"
+    },
+    {
+      "texto": "Bildu sacó en mayo de 2023 el 39,9 % y 8 de 17 concejales;",
+      "cifra": "39,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 39,9 % y 8 de 17 concejales; el",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 39,9 % y 8 de 17 concejales; el PNV y",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; el PNV y el PSE-EE, 4 cada uno, y Podemos,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "PSE-EE, 4 cada uno, y Podemos, 1. En el 29N, EH Bildu",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_PODEMOS-AV_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 41,0 %.",
+      "cifra": "41,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Bildu de Teodoro Alberro: 2.587 votos, el 39,9 % de",
+      "cifra": "2.587",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Alberro: 2.587 votos, el 39,9 % de los válidos, y",
+      "cifra": "39,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "39,9 % de los válidos, y 8 de los 17 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PNV (24,7 %, 4), el PSE-EE (20,3",
+      "cifra": "24,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_EAJ-PNV_pct\"])"
+    },
+    {
+      "texto": "el pleno el PNV (24,7 %, 4), el PSE-EE (20,3 %,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_EAJ-PNV_esc\"])"
+    },
+    {
+      "texto": "PNV (24,7 %, 4), el PSE-EE (20,3 %, 4) y Podemos-Alianza",
+      "cifra": "20,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_PSE-EE (PSOE)_pct\"])"
+    },
+    {
+      "texto": "%, 4), el PSE-EE (20,3 %, 4) y Podemos-Alianza Verde",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_EAJ-PNV_esc\"])"
+    },
+    {
+      "texto": "y Podemos-Alianza Verde (5,0 %, 1). La mayoría absoluta",
+      "cifra": "5,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_PODEMOS-AV_pct\"])"
+    },
+    {
+      "texto": "Podemos-Alianza Verde (5,0 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_PODEMOS-AV_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "de Podemos-Alianza Verde: 8 + 1 = 9 de los 17 concejales",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Podemos-Alianza Verde: 8 + 1 = 9 de los 17 concejales",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables']['m23_PODEMOS-AV_esc']"
+    },
+    {
+      "texto": "Podemos-Alianza Verde: 8 + 1 = 9 de los 17 concejales",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables']['m23_PODEMOS-AV_esc']"
+    },
+    {
+      "texto": "Podemos-Alianza Verde: 8 + 1 = 9 de los 17 concejales (Wikipedia).",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Bildu y EH Bildu) ha ganado 9 de las 12 municipales",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables']['mun_cuenta']['BILDU'] + json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables']['mun_cuenta']['EAE-ANV']"
+    },
+    {
+      "texto": "Bildu) ha ganado 9 de las 12 municipales de Pasaia;",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "el de EH Bildu en 2011: el 40,2 %.",
+      "cifra": "40,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"hist\"][\"2011\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 12 de las 14 secciones",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "lista más votada en 12 de las 14 secciones censales;",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSE-EE, en 1, y en 1 hubo empate.",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "censales; el PSE-EE, en 1, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Pasaia, con el 41,0 %, por delante del PSE-EE",
+      "cifra": "41,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSE-EE (29,8 %), el PNV (12,1 %)",
+      "cifra": "29,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "PSE-EE (29,8 %), el PNV (12,1 %) y el PP (8,5 %).",
+      "cifra": "12,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"g26_PNV_pct\"])"
+    },
+    {
+      "texto": "el PNV (12,1 %) y el PP (8,5 %). EH Bildu ganó en",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "(8,5 %). EH Bildu ganó en 9 de las 13 secciones;",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"BILDU\"])"
+    },
+    {
+      "texto": "EH Bildu ganó en 9 de las 13 secciones; el PSE-EE,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "secciones; el PSE-EE, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Pasaia en 7; EH Bildu, en 7, y Podemos",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"BILDU\"])"
+    },
+    {
+      "texto": "Pasaia en 7; EH Bildu, en 7, y Podemos y sus aliados,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"BILDU\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 3 (2015, 2016 y abr. 2019).",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 53,3 % del censo, 10,0 puntos",
+      "cifra": "53,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 53,3 % del censo, 10,0 puntos menos que en",
+      "cifra": "10,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 49,1 % del censo; en el de",
+      "cifra": "49,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 58,8 %. Son datos de barrios,",
+      "cifra": "58,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Pasaia tenía 17.300 habitantes en 1996 y",
+      "cifra": "17.300",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "17.300 habitantes en 1996 y 15.797 en el padrón oficial",
+      "cifra": "15.797",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 8,7 % menos. Es la 544.ª",
+      "cifra": "8,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 24.411 euros, está por encima",
+      "cifra": "24.411",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 17,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,2 % de sus vecinos nació",
+      "cifra": "17,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 34,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 34,5 % de los mayores de",
+      "cifra": "34,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 15.797 habitantes en el padrón",
+      "cifra": "15.797",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Pasaia elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Pasaia, de 17.300 a 15.797 habitantesPoblación",
+      "cifra": "17.300",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Pasaia, de 17.300 a 15.797 habitantesPoblación",
+      "cifra": "15.797",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/pasaia-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "34,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

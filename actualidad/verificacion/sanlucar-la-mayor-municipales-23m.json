@@ -1,0 +1,351 @@
+{
+  "pieza": "sanlucar-la-mayor-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 8 de las 9 secciones de",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 8 de las 9 secciones de Sanlúcar",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "fue el más votado y ganó en 7",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 28,3 % y 5 de 17 concejales;",
+      "cifra": "28,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 28,3 % y 5 de 17 concejales; Sanlúcar",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 28,3 % y 5 de 17 concejales; Sanlúcar",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sanlúcar en Positivo y el GIS, 3 cada uno, y Con Andalucía,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Con Andalucía, Vox y el PP, 2 cada uno. En el 29N,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 34,2 %.",
+      "cifra": "34,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PSOE de Raúl Castilla: 1.717 votos, el 28,3 % de",
+      "cifra": "1.717",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Castilla: 1.717 votos, el 28,3 % de los válidos, y",
+      "cifra": "28,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "28,3 % de los válidos, y 5 de los 17 concejales.",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 5 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "pleno Sanlúcar en Positivo (16,9 %, 3), Grupo Independiente",
+      "cifra": "16,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_SANLÚCAR EN POSITIVO_pct\"])"
+    },
+    {
+      "texto": "Sanlúcar en Positivo (16,9 %, 3), Grupo Independiente",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_SANLÚCAR EN POSITIVO_esc\"])"
+    },
+    {
+      "texto": "Independiente Sanluqueño (16,0 %, 3), Con Andalucía",
+      "cifra": "16,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_GISAN_pct\"])"
+    },
+    {
+      "texto": "Independiente Sanluqueño (16,0 %, 3), Con Andalucía (12,3",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_SANLÚCAR EN POSITIVO_esc\"])"
+    },
+    {
+      "texto": "(16,0 %, 3), Con Andalucía (12,3 %, 2), Vox (10,1 %,",
+      "cifra": "12,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "3), Con Andalucía (12,3 %, 2), Vox (10,1 %, 2) y",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "Andalucía (12,3 %, 2), Vox (10,1 %, 2) y el PP (10,1",
+      "cifra": "10,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(12,3 %, 2), Vox (10,1 %, 2) y el PP (10,1 %, 2).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "Vox (10,1 %, 2) y el PP (10,1 %, 2). La mayoría absoluta",
+      "cifra": "10,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,1 %, 2) y el PP (10,1 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "(Wikipedia). Su lista sacó 5 de los 17 concejales;",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "(Wikipedia). Su lista sacó 5 de los 17 concejales; no hemos",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El PSOE ha ganado 5 de las 12 municipales",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables']['mun_cuenta']['PSOE']"
+    },
+    {
+      "texto": "El PSOE ha ganado 5 de las 12 municipales de Sanlúcar",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "Independiente Sanluqueño, 4; la UCD, una lista de",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"mun_cuenta\"][\"GIS\"])"
+    },
+    {
+      "texto": "independientes en 1983: el 73,0 %.",
+      "cifra": "73,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 8 de las 9 secciones censales;",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 8 de las 9 secciones censales;",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Sanlúcar en Positivo, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"SANLÚCAR EN POSITIVO\"])"
+    },
+    {
+      "texto": "Sanlúcar la Mayor, con el 34,2 %, por delante del PSOE",
+      "cifra": "34,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (26,8 %), Vox (20,7 %) y Adelante",
+      "cifra": "26,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (26,8 %), Vox (20,7 %) y Adelante Andalucía",
+      "cifra": "20,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (10,8 %). El PP ganó en 7",
+      "cifra": "10,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (10,8 %). El PP ganó en 7 de las 9 secciones;",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 7 de las 9 secciones; el PSOE,",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "9 secciones; el PSOE, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Sanlúcar la Mayor en 11; el PP, en 4, y la UCD,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "la Mayor en 11; el PP, en 4, y la UCD, en 2 (1977",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "el PP, en 4, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 56,7 % del censo, 9,9 puntos",
+      "cifra": "56,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 56,7 % del censo, 9,9 puntos menos que en",
+      "cifra": "9,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 56,4 % del censo; en el de",
+      "cifra": "56,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 51,7 %. Son datos de barrios,",
+      "cifra": "51,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Sanlúcar la Mayor tenía 10.412 habitantes en 1996 y",
+      "cifra": "10.412",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "10.412 habitantes en 1996 y 14.897 en el padrón oficial",
+      "cifra": "14.897",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 43,1 % más. Es la 571.ª ciudad",
+      "cifra": "43,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 18.507 euros, está por debajo",
+      "cifra": "18.507",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 7,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 7,8 % de sus vecinos nació",
+      "cifra": "7,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 27,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 27,7 % de los mayores de",
+      "cifra": "27,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 14.897 habitantes en el padrón",
+      "cifra": "14.897",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "Sanlúcar la Mayor elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sanlúcar la Mayor, de 10.412 a 14.897 habitantesPoblación",
+      "cifra": "10.412",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Sanlúcar la Mayor, de 10.412 a 14.897 habitantesPoblación",
+      "cifra": "14.897",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sanlucar-la-mayor-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "27,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
