@@ -1,0 +1,326 @@
+{
+  "pieza": "bermeo-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PNV ganó en 11 de las 13 secciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PNV\"])"
+    },
+    {
+      "texto": "El PNV ganó en 11 de las 13 secciones de Bermeo",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "el 29N, EH Bildu ganó en 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['sec_gana_g26']['BILDU']"
+    },
+    {
+      "texto": "PNV sacó en mayo de 2023 el 42,0 % y 8 de 17 concejales;",
+      "cifra": "42,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 42,0 % y 8 de 17 concejales; EH",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 42,0 % y 8 de 17 concejales; EH Bildu,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "17 concejales; EH Bildu, 5, y Guzan, 4. En el 29N,",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['m23_EH BILDU_esc']"
+    },
+    {
+      "texto": "concejales; EH Bildu, 5, y Guzan, 4. En el 29N, EH Bildu",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_GUZAN_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 43,4 %.",
+      "cifra": "43,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PNV de Aritz Abaroa: 3.465 votos, el 42,0 % de",
+      "cifra": "3.465",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Aritz Abaroa: 3.465 votos, el 42,0 % de los válidos, y",
+      "cifra": "42,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "42,0 % de los válidos, y 8 de los 17 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno EH Bildu (29,0 %, 5) y Guzan (25,0",
+      "cifra": "29,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_EH BILDU_pct\"])"
+    },
+    {
+      "texto": "el pleno EH Bildu (29,0 %, 5) y Guzan (25,0 %, 4).",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_EH BILDU_esc\"])"
+    },
+    {
+      "texto": "Bildu (29,0 %, 5) y Guzan (25,0 %, 4). La mayoría absoluta",
+      "cifra": "25,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_GUZAN_pct\"])"
+    },
+    {
+      "texto": "(29,0 %, 5) y Guzan (25,0 %, 4). La mayoría absoluta",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_GUZAN_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "de junio de 2023 con los 5 votos de EH Bildu y",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['m23_EH BILDU_esc']"
+    },
+    {
+      "texto": "5 votos de EH Bildu y los 4 de Guzan, 9, la mayoría",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_GUZAN_esc\"])"
+    },
+    {
+      "texto": "EH Bildu y los 4 de Guzan, 9, la mayoría absoluta.",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['m23_EH BILDU_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['m23_GUZAN_esc']"
+    },
+    {
+      "texto": "El PNV ha ganado 6 de las 12 municipales",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PNV\"])"
+    },
+    {
+      "texto": "El PNV ha ganado 6 de las 12 municipales de Bermeo;",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "municipales de Bermeo; EA, 4, y Bildu, 2 (2011 y",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['mun_cuenta']['EA']"
+    },
+    {
+      "texto": "de Bermeo; EA, 4, y Bildu, 2 (2011 y 2015) (Wikipedia,",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['mun_cuenta']['BILDU']"
+    },
+    {
+      "texto": "es el del PNV en 1979: el 57,4 %.",
+      "cifra": "57,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"hist\"][\"1979\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 11 de las 13 secciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PNV\"])"
+    },
+    {
+      "texto": "lista más votada en 11 de las 13 secciones censales;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; EH Bildu, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"BILDU\"])"
+    },
+    {
+      "texto": "votado en Bermeo, con el 43,4 %, por delante del PNV",
+      "cifra": "43,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "43,4 %, por delante del PNV (32,1 %), el PSOE (16,2 %)",
+      "cifra": "32,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"g26_PNV_pct\"])"
+    },
+    {
+      "texto": "del PNV (32,1 %), el PSOE (16,2 %) y el PP (3,7 %).",
+      "cifra": "16,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "el PSOE (16,2 %) y el PP (3,7 %). EH Bildu ganó en",
+      "cifra": "3,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "(3,7 %). EH Bildu ganó en 12 de las 13 secciones;",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"BILDU\"])"
+    },
+    {
+      "texto": "EH Bildu ganó en 12 de las 13 secciones; el PNV, en",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "13 secciones; el PNV, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PNV\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Bermeo en 16; EH Bildu, en 1 (29N).",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PNV\"])"
+    },
+    {
+      "texto": "Bermeo en 16; EH Bildu, en 1 (29N).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"BILDU\"])"
+    },
+    {
+      "texto": "generales más cercanas en 8 de las 12 elecciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 8 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 62,9 % del censo, 2,8 puntos",
+      "cifra": "62,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 62,9 % del censo, 2,8 puntos menos que en",
+      "cifra": "2,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 57,6 % del censo; en el de",
+      "cifra": "57,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 68,8 %. Son datos de barrios,",
+      "cifra": "68,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Bermeo tenía 17.176 habitantes en 1996 y",
+      "cifra": "17.176",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "17.176 habitantes en 1996 y 16.979 en el padrón oficial",
+      "cifra": "16.979",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 1,1 % menos. Es la 517.ª",
+      "cifra": "1,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 26.345 euros, está por encima",
+      "cifra": "26.345",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 14,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 14,5 % de sus vecinos nació",
+      "cifra": "14,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 37,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 37,7 % de los mayores de",
+      "cifra": "37,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 16.979 habitantes en el padrón",
+      "cifra": "16.979",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Bermeo elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Bermeo, de 17.176 a 16.979 habitantesPoblación",
+      "cifra": "17.176",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Bermeo, de 17.176 a 16.979 habitantesPoblación",
+      "cifra": "16.979",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/bermeo-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "37,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

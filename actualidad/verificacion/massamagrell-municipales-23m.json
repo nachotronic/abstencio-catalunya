@@ -1,0 +1,336 @@
+{
+  "pieza": "massamagrell-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Massamagrell en mayo de 2023 por 61 votos y recuperó la",
+      "cifra": "61",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_dif_votos\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 5 de las 8 secciones",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "29N, el PP ganó en 5 de las 8 secciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PSPV sacó en mayo de 2023 el 30,0 % y 6 de 17 concejales,",
+      "cifra": "30,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 30,0 % y 6 de 17 concejales, los",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 30,0 % y 6 de 17 concejales, los mismos",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Massamagrell y Compromís, 2 cada uno, y Vox, 1.",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_VPM_esc\"])"
+    },
+    {
+      "texto": "Compromís, 2 cada uno, y Vox, 1. En el 29N, el PP fue",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 31,1 %.",
+      "cifra": "31,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la del PSPV de Paco Gómez: 2.505 votos, el 30,0 % de",
+      "cifra": "2.505",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Paco Gómez: 2.505 votos, el 30,0 % de los válidos, y",
+      "cifra": "30,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "30,0 % de los válidos, y 6 de los 17 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (29,3 %, 6), Veïns per Massamagrell",
+      "cifra": "29,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (29,3 %, 6), Veïns per Massamagrell",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "6), Veïns per Massamagrell (12,5 %, 2), Compromís (12,4",
+      "cifra": "12,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_VPM_pct\"])"
+    },
+    {
+      "texto": "per Massamagrell (12,5 %, 2), Compromís (12,4 %,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_VPM_esc\"])"
+    },
+    {
+      "texto": "Massamagrell (12,5 %, 2), Compromís (12,4 %, 2) y Vox (8,2 %,",
+      "cifra": "12,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "%, 2), Compromís (12,4 %, 2) y Vox (8,2 %, 1). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_VPM_esc\"])"
+    },
+    {
+      "texto": "Compromís (12,4 %, 2) y Vox (8,2 %, 1). La mayoría absoluta",
+      "cifra": "8,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(12,4 %, 2) y Vox (8,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "PSPV y el PP empataron a 6 concejales. Pilar Peris",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Veïns per Massamagrell y Vox, 6 + 2 + 1 = 9, que daba",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "per Massamagrell y Vox, 6 + 2 + 1 = 9, que daba los",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_VPM_esc\"])"
+    },
+    {
+      "texto": "Massamagrell y Vox, 6 + 2 + 1 = 9, que daba los dos",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Massamagrell y Vox, 6 + 2 + 1 = 9, que daba los dos primeros",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_may\"])"
+    },
+    {
+      "texto": "es el del PP en 2007: el 49,6 %.",
+      "cifra": "49,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 5 de las 8 secciones censales;",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 5 de las 8 secciones censales;",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; PSPV, en 3. Toca una sección para",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Massamagrell, con el 31,1 %, por delante del PSPV",
+      "cifra": "31,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSPV (27,7 %), Vox (21,3 %) y Frente",
+      "cifra": "27,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSPV (27,7 %), Vox (21,3 %) y Frente Amplio (14,4",
+      "cifra": "21,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(21,3 %) y Frente Amplio (14,4 %). El PP ganó en 5",
+      "cifra": "14,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (14,4 %). El PP ganó en 5 de las 8 secciones;",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "%). El PP ganó en 5 de las 8 secciones; el PSPV,",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "8 secciones; el PSPV, en 3. Generales y municipales",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Massamagrell en 10; el PP, en 6, y Podemos",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Massamagrell en 10; el PP, en 6, y Podemos y sus aliados,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 1 (1979).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 66,7 % del censo, 4,9 puntos",
+      "cifra": "66,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 66,7 % del censo, 4,9 puntos menos que en",
+      "cifra": "4,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 63,4 % del censo; en el de",
+      "cifra": "63,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 70,7 %. Son datos de barrios,",
+      "cifra": "70,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Massamagrell tenía 12.283 habitantes en 1996 y",
+      "cifra": "12.283",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "12.283 habitantes en 1996 y 17.851 en el padrón oficial",
+      "cifra": "17.851",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 45,3 % más. Es la 492.ª ciudad",
+      "cifra": "45,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.821 euros, está por debajo",
+      "cifra": "20.821",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 17,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,4 % de sus vecinos nació",
+      "cifra": "17,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 27,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 27,0 % de los mayores de",
+      "cifra": "27,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 17.851 habitantes en el padrón",
+      "cifra": "17.851",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Massamagrell elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Massamagrell, de 12.283 a 17.851 habitantesPoblación",
+      "cifra": "12.283",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Massamagrell, de 12.283 a 17.851 habitantesPoblación",
+      "cifra": "17.851",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/massamagrell-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "27,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

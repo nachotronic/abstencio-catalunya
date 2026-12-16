@@ -1,0 +1,331 @@
+{
+  "pieza": "zizur-mayor-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Geroa Bai ganó en 6 de las 8 secciones de",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"GBAI\"])"
+    },
+    {
+      "texto": "Geroa Bai ganó en 6 de las 8 secciones de Zizur Mayor",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "el PP y el PSOE ganaron en 5 cada uno",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "Bai sacó en mayo de 2023 el 29,6 % y 6 de 17 concejales;",
+      "cifra": "29,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 29,6 % y 6 de 17 concejales; UPN",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 29,6 % y 6 de 17 concejales; UPN y EH",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; UPN y EH Bildu, 4 cada uno, y el PSN,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "el PSN, el PP y AS Zizur, 1 cada uno. En el 29N,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_PSN-PSOE_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 29,8 %.",
+      "cifra": "29,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Geroa Bai de Jon Gondán: 2.400 votos, el 29,6 % de",
+      "cifra": "2.400",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Jon Gondán: 2.400 votos, el 29,6 % de los válidos, y",
+      "cifra": "29,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "29,6 % de los válidos, y 6 de los 17 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno UPN (24,4 %, 4), EH Bildu (21,3",
+      "cifra": "24,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_UPN_pct\"])"
+    },
+    {
+      "texto": "en el pleno UPN (24,4 %, 4), EH Bildu (21,3 %,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_UPN_esc\"])"
+    },
+    {
+      "texto": "UPN (24,4 %, 4), EH Bildu (21,3 %, 4), el PSOE (7,9",
+      "cifra": "21,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_EH BILDU_pct\"])"
+    },
+    {
+      "texto": "%, 4), EH Bildu (21,3 %, 4), el PSOE (7,9 %, 1),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_UPN_esc\"])"
+    },
+    {
+      "texto": "Bildu (21,3 %, 4), el PSOE (7,9 %, 1), el PP (5,9 %,",
+      "cifra": "7,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_PSN-PSOE_pct\"])"
+    },
+    {
+      "texto": "(21,3 %, 4), el PSOE (7,9 %, 1), el PP (5,9 %, 1) y",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_PSN-PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (7,9 %, 1), el PP (5,9 %, 1) y AS Zizur (5,2",
+      "cifra": "5,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(7,9 %, 1), el PP (5,9 %, 1) y AS Zizur (5,2 %,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_PSN-PSOE_esc\"])"
+    },
+    {
+      "texto": "PP (5,9 %, 1) y AS Zizur (5,2 %, 1). La mayoría absoluta",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_AS ZIZUR_pct\"])"
+    },
+    {
+      "texto": "%, 1) y AS Zizur (5,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_PSN-PSOE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipio desde 1992. UPN ganó 4 de sus 8 municipales,",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables']['mun_cuenta']['UPN']"
+    },
+    {
+      "texto": "desde 1992. UPN ganó 4 de sus 8 municipales, de 2003",
+      "cifra": "8",
+      "calculo": "len(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables']['gana_mun'])"
+    },
+    {
+      "texto": "es el de UPN en 2007: el 37,3 %.",
+      "cifra": "37,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 6 de las 8 secciones censales;",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"GBAI\"])"
+    },
+    {
+      "texto": "lista más votada en 6 de las 8 secciones censales;",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; UPN, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"UPN\"])"
+    },
+    {
+      "texto": "votado en Zizur Mayor, con el 29,8 %, por delante del PSOE",
+      "cifra": "29,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (28,7 %), EH Bildu (22,7 %)",
+      "cifra": "28,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "PSOE (28,7 %), EH Bildu (22,7 %) y Vox (8,5 %). El",
+      "cifra": "22,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"g26_BILDU_pct\"])"
+    },
+    {
+      "texto": "EH Bildu (22,7 %) y Vox (8,5 %). El PP ganó en 5",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (8,5 %). El PP ganó en 5 de las 10 secciones;",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 5 de las 10 secciones; el PSOE,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "10 secciones; el PSOE, en 5. Generales y municipales",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 12 generales desde 1993,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"gen_n\"])"
+    },
+    {
+      "texto": "votado en Zizur Mayor en 7; el PSOE, en 3 (1993,",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Zizur Mayor en 7; el PSOE, en 3 (1993, 2004 y 2023),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Podemos y sus aliados, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 8 elecciones desde 1995.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "desde 1995. En 2023 votó el 68,9 % del censo, 4,3 puntos",
+      "cifra": "68,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 68,9 % del censo, 4,3 puntos menos que en",
+      "cifra": "4,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 67,4 % del censo; en el de",
+      "cifra": "67,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 68,2 %. Son datos de barrios,",
+      "cifra": "68,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Zizur Mayor tenía 8.248 habitantes en 1996 y",
+      "cifra": "8.248",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "8.248 habitantes en 1996 y 16.631 en el padrón oficial",
+      "cifra": "16.631",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 101,6 % más. Es la 524.ª ciudad",
+      "cifra": "101,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 29.654 euros, está por encima",
+      "cifra": "29.654",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 14,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 14,8 % de sus vecinos nació",
+      "cifra": "14,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 53,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 53,0 % de los mayores de",
+      "cifra": "53,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 16.631 habitantes en el padrón",
+      "cifra": "16.631",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Zizur Mayor elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Zizur Mayor, de 8.248 a 16.631 habitantesPoblación",
+      "cifra": "8.248",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Zizur Mayor, de 8.248 a 16.631 habitantesPoblación",
+      "cifra": "16.631",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zizur-mayor-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "53,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

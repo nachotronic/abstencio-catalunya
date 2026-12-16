@@ -1,0 +1,286 @@
+{
+  "pieza": "poio-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 11 secciones de Poio en",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 53,4 % y 10 de 17 concejales,",
+      "cifra": "53,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 53,4 % y 10 de 17 concejales, la",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 53,4 % y 10 de 17 concejales, la mayoría",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta; el PSdeG, 4, y el BNG, 3. En el",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "absoluta; el PSdeG, 4, y el BNG, 3. En el 29N, el PP fue",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_BNG_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 45,6 %.",
+      "cifra": "45,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la del PP de Ángel Moldes: 4.903 votos, el 53,4 % de",
+      "cifra": "4.903",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Ángel Moldes: 4.903 votos, el 53,4 % de los válidos, y",
+      "cifra": "53,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "53,4 % de los válidos, y 10 de los 17 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSdeG (23,2 %, 4) y el BNG (17,9",
+      "cifra": "23,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSdeG (23,2 %, 4) y el BNG (17,9 %, 3).",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_esc\"])"
+    },
+    {
+      "texto": "PSdeG (23,2 %, 4) y el BNG (17,9 %, 3). La mayoría absoluta",
+      "cifra": "17,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_BNG_pct\"])"
+    },
+    {
+      "texto": "(23,2 %, 4) y el BNG (17,9 %, 3). La mayoría absoluta",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_BNG_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Con 10 de los 17 concejales,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Con 10 de los 17 concejales, el PP sacó",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El PP ha ganado 6 de las 12 municipales",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ha ganado 6 de las 12 municipales de Poio",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "Poio desde 1979, y el BNG, 4: las de 1999, 2003,",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables']['mun_cuenta']['BNG']"
+    },
+    {
+      "texto": "es el del PP en 2023: el 53,4 %.",
+      "cifra": "53,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 11 secciones censales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado en Poio, con el 45,6 %, por delante del PSdeG",
+      "cifra": "45,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSdeG (27,9 %), el BNG (14,2 %)",
+      "cifra": "27,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSdeG (27,9 %), el BNG (14,2 %) y Vox (7,8 %). El",
+      "cifra": "14,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (14,2 %) y Vox (7,8 %). El PP ganó en las",
+      "cifra": "7,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(7,8 %). El PP ganó en las 11 secciones. Generales",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Poio en 15; la UCD, en 2 (1977",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en Poio en 15; la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 66,2 % del censo, 7,4 puntos",
+      "cifra": "66,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 66,2 % del censo, 7,4 puntos menos que en",
+      "cifra": "7,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 70,8 % del censo; en el de",
+      "cifra": "70,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 64,1 %. Son datos de barrios,",
+      "cifra": "64,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Poio tenía 13.683 habitantes en 1996 y",
+      "cifra": "13.683",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "13.683 habitantes en 1996 y 17.336 en el padrón oficial",
+      "cifra": "17.336",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 26,7 % más. Es la 505.ª ciudad",
+      "cifra": "26,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.468 euros, está por debajo",
+      "cifra": "23.468",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 9,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 9,5 % de sus vecinos nació",
+      "cifra": "9,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 30,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 30,8 % de los mayores de",
+      "cifra": "30,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 17.336 habitantes en el padrón",
+      "cifra": "17.336",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Poio elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Poio, de 13.683 a 17.336 habitantesPoblación",
+      "cifra": "13.683",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Poio, de 13.683 a 17.336 habitantesPoblación",
+      "cifra": "17.336",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/poio-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "30,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

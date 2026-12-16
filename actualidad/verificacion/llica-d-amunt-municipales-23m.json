@@ -1,0 +1,371 @@
+{
+  "pieza": "llica-d-amunt-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSC ganó en las 10 secciones de Lliçà d'Amunt",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "de 2023; en el 29N ganó en 7, y ERC, en 3",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "29N ganó en 7, y ERC, en 3",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "PSC sacó en mayo de 2023 el 39,0 % y 8 de 17 concejales;",
+      "cifra": "39,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 39,0 % y 8 de 17 concejales; ERC,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 39,0 % y 8 de 17 concejales; ERC, 4;",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "8 de 17 concejales; ERC, 4; En Comú Podem, 2, y",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; ERC, 4; En Comú Podem, 2, y Junts, el PP y Vox,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_LLECP - C_esc\"])"
+    },
+    {
+      "texto": "2, y Junts, el PP y Vox, 1 cada uno. En el 29N,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 23,9 %.",
+      "cifra": "23,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PSC de Ignasi Simón: 2.319 votos, el 39,0 % de",
+      "cifra": "2.319",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Ignasi Simón: 2.319 votos, el 39,0 % de los válidos, y",
+      "cifra": "39,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "39,0 % de los válidos, y 8 de los 17 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (22,4 %, 4), En Comú Podem",
+      "cifra": "22,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (22,4 %, 4), En Comú Podem (12,6",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "(22,4 %, 4), En Comú Podem (12,6 %, 2), Junts (8,0 %,",
+      "cifra": "12,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_LLECP - C_pct\"])"
+    },
+    {
+      "texto": "4), En Comú Podem (12,6 %, 2), Junts (8,0 %, 1),",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_LLECP - C_esc\"])"
+    },
+    {
+      "texto": "Podem (12,6 %, 2), Junts (8,0 %, 1), el PP (6,2 %,",
+      "cifra": "8,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(12,6 %, 2), Junts (8,0 %, 1), el PP (6,2 %, 1) y",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "Junts (8,0 %, 1), el PP (6,2 %, 1) y Vox (5,6 %,",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(8,0 %, 1), el PP (6,2 %, 1) y Vox (5,6 %, 1). La",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "1), el PP (6,2 %, 1) y Vox (5,6 %, 1). La mayoría absoluta",
+      "cifra": "5,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(6,2 %, 1) y Vox (5,6 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "para 2023-2027 con el PP: 8 + 1 = 9 de los 17 concejales",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "2023-2027 con el PP: 8 + 1 = 9 de los 17 concejales",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "2023-2027 con el PP: 8 + 1 = 9 de los 17 concejales",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables']['m23_PP_esc']"
+    },
+    {
+      "texto": "con el PP: 8 + 1 = 9 de los 17 concejales (Ayuntamiento).",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "CiU ganó 5 de las 12 municipales",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"mun_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "CiU ganó 5 de las 12 municipales de Lliçà",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "2003 y 2007, y el PSC, las 4 últimas, desde 2011.",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables']['mun_cuenta']['PSOE']"
+    },
+    {
+      "texto": "es el de CiU en 1983: el 82,6 %.",
+      "cifra": "82,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 10 secciones censales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Lliçà d'Amunt, con el 23,9 %, por delante de ERC",
+      "cifra": "23,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "23,9 %, por delante de ERC (22,7 %), el PP (18,1 %) y",
+      "cifra": "22,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (22,7 %), el PP (18,1 %) y Vox (15,2 %). El",
+      "cifra": "18,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (18,1 %) y Vox (15,2 %). El PSC ganó en 7",
+      "cifra": "15,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(15,2 %). El PSC ganó en 7 de las 10 secciones;",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "%). El PSC ganó en 7 de las 10 secciones; ERC, en 3.",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "las 10 secciones; ERC, en 3. Generales y municipales",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Lliçà d'Amunt en 7; el espacio de CiU y",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "espacio de CiU y Junts, en 5; En Comú Podem, en 2",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"mun_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "Junts, en 5; En Comú Podem, en 2 (2015 y 2016); la UCD,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "(2015 y 2016); la UCD, en 1 (1979); el PP, en 1",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "UCD, en 1 (1979); el PP, en 1 (2011), y ERC, en 1",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "PP, en 1 (2011), y ERC, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 47,1 % del censo, 18,5 puntos",
+      "cifra": "47,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 47,1 % del censo, 18,5 puntos menos que en",
+      "cifra": "18,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 44,6 % del censo; en el de",
+      "cifra": "44,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 48,4 %. Son datos de barrios,",
+      "cifra": "48,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Lliçà d'Amunt tenía 7.668 habitantes en 1996 y",
+      "cifra": "7.668",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "7.668 habitantes en 1996 y 16.623 en el padrón oficial",
+      "cifra": "16.623",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 116,8 % más. Es la 525.ª ciudad",
+      "cifra": "116,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 27.635 euros, está por encima",
+      "cifra": "27.635",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 7,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 7,1 % de sus vecinos nació",
+      "cifra": "7,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 33,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 33,4 % de los mayores de",
+      "cifra": "33,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 16.623 habitantes en el padrón",
+      "cifra": "16.623",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Lliçà d'Amunt elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Lliçà d'Amunt, de 7.668 a 16.623 habitantesPoblación",
+      "cifra": "7.668",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Lliçà d'Amunt, de 7.668 a 16.623 habitantesPoblación",
+      "cifra": "16.623",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/llica-d-amunt-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "33,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

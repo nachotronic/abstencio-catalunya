@@ -1,0 +1,326 @@
+{
+  "pieza": "sada-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "SadaMaioría ganó en 9 de las 10 secciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"SADAMAIORÍA\"])"
+    },
+    {
+      "texto": "SadaMaioría ganó en 9 de las 10 secciones de Sada en",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "SadaMaioría sacó en mayo de 2023 el 33,1 % y 7 de 17 concejales;",
+      "cifra": "33,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 33,1 % y 7 de 17 concejales; Unidos",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 33,1 % y 7 de 17 concejales; Unidos por",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Unidos por Sada y el PP, 4 cada uno, y el PSdeG",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "uno, y el PSdeG y el BNG, 1 cada uno. En el 29N,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 42,4 %, y ganó en las 11",
+      "cifra": "42,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "el 42,4 %, y ganó en las 11 secciones.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "SadaMaioría de Benito Portela: 2.722 votos, el 33,1 % de",
+      "cifra": "2.722",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Portela: 2.722 votos, el 33,1 % de los válidos, y",
+      "cifra": "33,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "33,1 % de los válidos, y 7 de los 17 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 7 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "el pleno Unidos por Sada (20,3 %, 4), el PP (18,9 %,",
+      "cifra": "20,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_UPSA_pct\"])"
+    },
+    {
+      "texto": "Unidos por Sada (20,3 %, 4), el PP (18,9 %, 4),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_UPSA_esc\"])"
+    },
+    {
+      "texto": "Sada (20,3 %, 4), el PP (18,9 %, 4), el PSdeG (7,5",
+      "cifra": "18,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(20,3 %, 4), el PP (18,9 %, 4), el PSdeG (7,5 %, 1)",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_UPSA_esc\"])"
+    },
+    {
+      "texto": "PP (18,9 %, 4), el PSdeG (7,5 %, 1) y el BNG (6,8",
+      "cifra": "7,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_pct\"])"
+    },
+    {
+      "texto": "(18,9 %, 4), el PSdeG (7,5 %, 1) y el BNG (6,8 %, 1).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_esc\"])"
+    },
+    {
+      "texto": "PSdeG (7,5 %, 1) y el BNG (6,8 %, 1). La mayoría absoluta",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_B.N.G._pct\"])"
+    },
+    {
+      "texto": "(7,5 %, 1) y el BNG (6,8 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_PSDEG-PSOE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "(SadaMaioría) sacó en la votación 7 + 1 = 8 votos, los de",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "(SadaMaioría) sacó en la votación 7 + 1 = 8 votos, los de su",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables']['m23_B.N.G._esc']"
+    },
+    {
+      "texto": "sacó en la votación 7 + 1 = 8 votos, los de su grupo",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables']['m23_B.N.G._esc']"
+    },
+    {
+      "texto": "su grupo y el del BNG, a 1 de la mayoría absoluta,",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables']['m23_may'] - json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables']['m23_g1_esc'] - json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables']['m23_B.N.G._esc']"
+    },
+    {
+      "texto": "es el del PP en 1987: el 60,5 %.",
+      "cifra": "60,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"hist\"][\"1987\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 9 de las 10 secciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"SADAMAIORÍA\"])"
+    },
+    {
+      "texto": "lista más votada en 9 de las 10 secciones censales;",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado en Sada, con el 42,4 %, por delante del PSdeG",
+      "cifra": "42,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSdeG (26,4 %), el BNG (16,9 %)",
+      "cifra": "26,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSdeG (26,4 %), el BNG (16,9 %) y Vox (9,6 %). El",
+      "cifra": "16,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"g26_BNG_pct\"])"
+    },
+    {
+      "texto": "%), el BNG (16,9 %) y Vox (9,6 %). El PP ganó en las",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(9,6 %). El PP ganó en las 11 secciones. Generales",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Sada en 12; el PSdeG, en 3 (1982,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Sada en 12; el PSdeG, en 3 (1982, 1986 y abr. 2019),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "abr. 2019), y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 12 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 61,4 % del censo, 12,7 puntos",
+      "cifra": "61,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 61,4 % del censo, 12,7 puntos menos que en",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 62,9 % del censo; en el de",
+      "cifra": "62,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 60,9 %. Son datos de barrios,",
+      "cifra": "60,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Sada tenía 9.997 habitantes en 1996 y",
+      "cifra": "9.997",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "9.997 habitantes en 1996 y 17.668 en el padrón oficial",
+      "cifra": "17.668",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 76,7 % más. Es la 497.ª ciudad",
+      "cifra": "76,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.250 euros, está por debajo",
+      "cifra": "23.250",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 18,1 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 18,1 % de sus vecinos nació",
+      "cifra": "18,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 39,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 39,0 % de los mayores de",
+      "cifra": "39,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 17.668 habitantes en el padrón",
+      "cifra": "17.668",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Sada elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Sada, de 9.997 a 17.668 habitantesPoblación",
+      "cifra": "9.997",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Sada, de 9.997 a 17.668 habitantesPoblación",
+      "cifra": "17.668",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/sada-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "39,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

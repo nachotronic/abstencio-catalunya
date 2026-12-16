@@ -1,0 +1,326 @@
+{
+  "pieza": "manzanares-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSOE ganó en 15 de las 16 secciones",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 15 de las 16 secciones de Manzanares",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "PSOE sacó en mayo de 2023 el 53,3 % y 10 de 17 concejales;",
+      "cifra": "53,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 53,3 % y 10 de 17 concejales; el",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 53,3 % y 10 de 17 concejales; el PP, 6,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 17 concejales; el PP, 6, y Vox, 1. En el 29N,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PP, 6, y Vox, 1. En el 29N, el PP fue",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 42,1 %.",
+      "cifra": "42,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PSOE de Julián Nieva: 5.112 votos, el 53,3 % de",
+      "cifra": "5.112",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Julián Nieva: 5.112 votos, el 53,3 % de los válidos, y",
+      "cifra": "53,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "53,3 % de los válidos, y 10 de los 17 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (31,6 %, 6) y Vox (6,1 %,",
+      "cifra": "31,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (31,6 %, 6) y Vox (6,1 %, 1). La",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "el PP (31,6 %, 6) y Vox (6,1 %, 1). La mayoría absoluta",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(31,6 %, 6) y Vox (6,1 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "tercer mandato seguido con los 10 votos de su grupo, la",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "la mayoría absoluta. Los 6 concejales del PP votaron",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "El PSOE ha ganado 11 de las 12 municipales",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE ha ganado 11 de las 12 municipales de Manzanares",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "es el del PSOE en 1991: el 63,6 %.",
+      "cifra": "63,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 15 de las 16 secciones",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 15 de las 16 secciones censales;",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Manzanares, con el 42,1 %, por delante del PSOE",
+      "cifra": "42,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (34,7 %), Vox (17,9 %) y Frente",
+      "cifra": "34,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (34,7 %), Vox (17,9 %) y Frente Amplio (2,7",
+      "cifra": "17,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(17,9 %) y Frente Amplio (2,7 %). El PP ganó en 12",
+      "cifra": "2,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (2,7 %). El PP ganó en 12 de las 16 secciones;",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 12 de las 16 secciones; el PSOE,",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "16 secciones; el PSOE, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Manzanares en 11; el PP, en 5, y la UCD,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Manzanares en 11; el PP, en 5, y la UCD, en 1 (1977).",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "el PP, en 5, y la UCD, en 1 (1977).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 69,4 % del censo, 5,8 puntos",
+      "cifra": "69,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 69,4 % del censo, 5,8 puntos menos que en",
+      "cifra": "5,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 66,8 % del censo; en el de",
+      "cifra": "66,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 71,1 %. Son datos de barrios,",
+      "cifra": "71,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Manzanares tenía 18.097 habitantes en 1996 y",
+      "cifra": "18.097",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "18.097 habitantes en 1996 y 17.822 en el padrón oficial",
+      "cifra": "17.822",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 1,5 % menos. Es la 494.ª",
+      "cifra": "1,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.643 euros, está por debajo",
+      "cifra": "20.643",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 9,5 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 9,5 % de sus vecinos nació",
+      "cifra": "9,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 27,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 27,7 % de los mayores de",
+      "cifra": "27,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 17.822 habitantes en el padrón",
+      "cifra": "17.822",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Manzanares elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "El PSOE, en 11 de 12",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE, en 11 de 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Manzanares, de 18.097 a 17.822 habitantesPoblación",
+      "cifra": "18.097",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Manzanares, de 18.097 a 17.822 habitantesPoblación",
+      "cifra": "17.822",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/manzanares-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "27,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
