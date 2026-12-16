@@ -1,0 +1,282 @@
+{
+  "pieza": "rojales-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSPV ganó en las 4 secciones de Rojales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 3",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "PSPV sacó en mayo de 2023 el 49,6 % y 9 de 17 concejales;",
+      "cifra": "49,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 49,6 % y 9 de 17 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 49,6 % y 9 de 17 concejales; el PP, 4,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 17 concejales; el PP, 4, y Ciudadanos y PADER,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "4, y Ciudadanos y PADER, 2 cada uno. En el 29N,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_CS_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 34,7 %.",
+      "cifra": "34,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PSPV de Antonio Pérez: 1.773 votos, el 49,6 % de",
+      "cifra": "1.773",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Antonio Pérez: 1.773 votos, el 49,6 % de los válidos, y",
+      "cifra": "49,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "49,6 % de los válidos, y 9 de los 17 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (22,1 %, 4), Ciudadanos (14,1",
+      "cifra": "22,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (22,1 %, 4), Ciudadanos (14,1 %,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "(22,1 %, 4), Ciudadanos (14,1 %, 2) y PADER (13,3",
+      "cifra": "14,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_CS_pct\"])"
+    },
+    {
+      "texto": "%, 4), Ciudadanos (14,1 %, 2) y PADER (13,3 %, 2).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_CS_esc\"])"
+    },
+    {
+      "texto": "Ciudadanos (14,1 %, 2) y PADER (13,3 %, 2). La mayoría absoluta",
+      "cifra": "13,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_PADER_pct\"])"
+    },
+    {
+      "texto": "(14,1 %, 2) y PADER (13,3 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_CS_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "PSPV sacó mayoría absoluta: 9 de los 17 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 9 de los 17 concejales. El alcalde",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 1991: el 57,1 %.",
+      "cifra": "57,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 4 secciones censales.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Rojales, con el 34,7 %, por delante del PSPV",
+      "cifra": "34,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSPV (31,1 %), Vox (23,7 %) y Frente",
+      "cifra": "31,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSPV (31,1 %), Vox (23,7 %) y Frente Amplio (6,2",
+      "cifra": "23,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(23,7 %) y Frente Amplio (6,2 %). El PP ganó en 3",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (6,2 %). El PP ganó en 3 de las 4 secciones;",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 3 de las 4 secciones; el PSPV,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "4 secciones; el PSPV, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Rojales en 10; el PP, en 7.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Rojales en 10; el PP, en 7.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "generales más cercanas en 8 de las 12 elecciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 8 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 53,7 % del censo, 16,1 puntos",
+      "cifra": "53,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 53,7 % del censo, 16,1 puntos menos que en",
+      "cifra": "16,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "participación de 2023 fue del 81,6 % en la sección que",
+      "cifra": "81,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"part_sec_max\"])"
+    },
+    {
+      "texto": "sección que más votó y del 31,0 % en la que menos. El",
+      "cifra": "31,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"part_sec_min\"])"
+    },
+    {
+      "texto": "Rojales tenía 7.195 habitantes en 1996 y",
+      "cifra": "7.195",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "7.195 habitantes en 1996 y 18.112 en el padrón oficial",
+      "cifra": "18.112",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 151,7 % más. Es la 483.ª ciudad",
+      "cifra": "151,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "España por población. El 69,9 % de sus vecinos nació",
+      "cifra": "69,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 8,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 8,5 % de los mayores de",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 18.112 habitantes en el padrón",
+      "cifra": "18.112",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Rojales elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Rojales, de 7.195 a 18.112 habitantesPoblación",
+      "cifra": "7.195",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Rojales, de 7.195 a 18.112 habitantesPoblación",
+      "cifra": "18.112",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/rojales-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "el 8,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    }
+  ],
+  "permitir_espana": []
+}
