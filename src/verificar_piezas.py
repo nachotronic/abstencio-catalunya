@@ -125,6 +125,23 @@ def git(*args):
     return r.stdout if r.returncode == 0 else None
 
 
+# Bloque de tipografía de los titulares que src/titulares.py deja en el <head> de todas las páginas (16-12-2026).
+# Un PR que solo cambia ese bloque toca las ~1.200 piezas sin cambiar su contenido: no hay nada que verificar
+# y comprobarlas todas pasa del límite de 25 minutos del flujo.
+_TIPO_TITULARES = re.compile(r'<link rel="preload"[^>]*data-tipo-titulares>\n?|<style id="tipo-titulares">.*?</style>\n?', re.S)
+
+
+def solo_tipo_titulares(base, ruta):
+    antes = git('show', f'{base}:{ruta}')
+    if antes is None:
+        return False
+    try:
+        ahora = open(os.path.join(RAIZ, ruta), encoding='utf-8').read()
+    except OSError:
+        return False
+    return _TIPO_TITULARES.sub('', antes) == _TIPO_TITULARES.sub('', ahora)
+
+
 def slugs_cambiados(base, piezas):
     nombres = (git('diff', '--name-only', f'{base}...HEAD') or '').split()
     slugs = set()
@@ -133,6 +150,8 @@ def slugs_cambiados(base, piezas):
              or re.match(r'actualidad/verificacion/([^/]+)\.json$', n) or re.match(r'img/compartir/actualidad-([^/]+)\.jpg$', n)
              or re.match(r'img/actualidad/fotos/([^/]+)\.jpg$', n))
         if m and m.group(1) in piezas:
+            if n.endswith('/index.html') and solo_tipo_titulares(base, n):
+                continue
             slugs.add(m.group(1))
     # líneas de construir.py cambiadas: la pieza es la del dict que las contiene
     diff = git('diff', '-U0', f'{base}...HEAD', '--', 'actualidad/src/construir.py') or ''
