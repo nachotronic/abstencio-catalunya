@@ -1,0 +1,326 @@
+{
+  "pieza": "arenys-de-mar-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Junts ganó en las 9 secciones de Arenys",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "Junts sacó en mayo de 2023 el 43,0 % y 9 de 17 concejales,",
+      "cifra": "43,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 43,0 % y 9 de 17 concejales, la",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 43,0 % y 9 de 17 concejales, la mayoría",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "absoluta; ERC, el PSC y la CUP, 2 cada uno, y Arenys en",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "y Arenys en Comú y el PP, 1 cada uno. En el 29N,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_AEC - C_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 26,7 %.",
+      "cifra": "26,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Junts de Estanislau Fors: 2.840 votos, el 43,0 % de",
+      "cifra": "2.840",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Estanislau Fors: 2.840 votos, el 43,0 % de los válidos, y",
+      "cifra": "43,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "43,0 % de los válidos, y 9 de los 17 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (13,4 %, 2), el PSC (12,8",
+      "cifra": "13,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (13,4 %, 2), el PSC (12,8 %, 2),",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "ERC (13,4 %, 2), el PSC (12,8 %, 2), la CUP (12,2",
+      "cifra": "12,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "(13,4 %, 2), el PSC (12,8 %, 2), la CUP (12,2 %, 2),",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "PSC (12,8 %, 2), la CUP (12,2 %, 2), Arenys en Comú",
+      "cifra": "12,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_CUP-AMUNT_pct\"])"
+    },
+    {
+      "texto": "(12,8 %, 2), la CUP (12,2 %, 2), Arenys en Comú (9,1",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "(12,2 %, 2), Arenys en Comú (9,1 %, 1) y el PP (7,4 %,",
+      "cifra": "9,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_AEC - C_pct\"])"
+    },
+    {
+      "texto": "2), Arenys en Comú (9,1 %, 1) y el PP (7,4 %, 1).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_AEC - C_esc\"])"
+    },
+    {
+      "texto": "Comú (9,1 %, 1) y el PP (7,4 %, 1). La mayoría absoluta",
+      "cifra": "7,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(9,1 %, 1) y el PP (7,4 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_AEC - C_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "alcaldía con mayoría absoluta: 9 de los 17 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 9 de los 17 concejales. Ya había",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "CiU y Junts han ganado 11 de las 12 municipales",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"mun_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "Junts han ganado 11 de las 12 municipales de Arenys",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "es el de Junts en 2023: el 43,0 %.",
+      "cifra": "43,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 9 secciones censales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "en Arenys de Mar, con el 26,7 %, por delante de ERC",
+      "cifra": "26,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "26,7 %, por delante de ERC (21,0 %), Junts (16,6 %) y",
+      "cifra": "21,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (21,0 %), Junts (16,6 %) y el PP (14,4 %).",
+      "cifra": "16,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"g26_JUNTS_pct\"])"
+    },
+    {
+      "texto": "%), Junts (16,6 %) y el PP (14,4 %). El PSC ganó en las",
+      "cifra": "14,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "(14,4 %). El PSC ganó en las 9 secciones. Generales",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Arenys de Mar en 9; el PSC, en 4, y ERC,",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "Arenys de Mar en 9; el PSC, en 4, y ERC, en 4.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "9; el PSC, en 4, y ERC, en 4.",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"gen_n_psoe\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 54,7 % del censo, 10,1 puntos",
+      "cifra": "54,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 54,7 % del censo, 10,1 puntos menos que en",
+      "cifra": "10,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 52,9 % del censo; en el de",
+      "cifra": "52,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 49,4 %. Son datos de barrios,",
+      "cifra": "49,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Arenys de Mar tenía 11.827 habitantes en 1996 y",
+      "cifra": "11.827",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "11.827 habitantes en 1996 y 17.276 en el padrón oficial",
+      "cifra": "17.276",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 46,1 % más. Es la 507.ª ciudad",
+      "cifra": "46,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 25.764 euros, está por encima",
+      "cifra": "25.764",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 20,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 20,0 % de sus vecinos nació",
+      "cifra": "20,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 36,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 36,1 % de los mayores de",
+      "cifra": "36,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 17.276 habitantes en el padrón",
+      "cifra": "17.276",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Arenys de Mar elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "CiU y Junts, en 11 de 12",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"mun_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "CiU y Junts, en 11 de 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Arenys de Mar, de 11.827 a 17.276 habitantesPoblación",
+      "cifra": "11.827",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Arenys de Mar, de 11.827 a 17.276 habitantesPoblación",
+      "cifra": "17.276",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/arenys-de-mar-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "36,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

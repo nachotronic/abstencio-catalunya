@@ -1,0 +1,361 @@
+{
+  "pieza": "berga-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "La CUP ganó en 8 de las 13 secciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CUP\"])"
+    },
+    {
+      "texto": "La CUP ganó en 8 de las 13 secciones de Berga en",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PSC ganó en 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "CUP sacó en mayo de 2023 el 30,1 % y 6 de 17 concejales;",
+      "cifra": "30,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 30,1 % y 6 de 17 concejales; Junts,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 30,1 % y 6 de 17 concejales; Junts, 4;",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 17 concejales; Junts, 4; el PSC, 3, y Berga",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; Junts, 4; el PSC, 3, y Berga Grup Independent",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "Berga Grup Independent y ERC, 2 cada uno. En el 29N,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_BEGI_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 27,8 %.",
+      "cifra": "27,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "de la CUP de Ivan Sànchez: 1.886 votos, el 30,1 % de",
+      "cifra": "1.886",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Sànchez: 1.886 votos, el 30,1 % de los válidos, y",
+      "cifra": "30,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "30,1 % de los válidos, y 6 de los 17 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno Junts (23,7 %, 4), el PSC (16,1",
+      "cifra": "23,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "en el pleno Junts (23,7 %, 4), el PSC (16,1 %, 3),",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "Junts (23,7 %, 4), el PSC (16,1 %, 3), Berga Grup Independent",
+      "cifra": "16,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "(23,7 %, 4), el PSC (16,1 %, 3), Berga Grup Independent",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "3), Berga Grup Independent (13,4 %, 2) y ERC (11,9 %,",
+      "cifra": "13,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_BEGI_pct\"])"
+    },
+    {
+      "texto": "Grup Independent (13,4 %, 2) y ERC (11,9 %, 2).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_BEGI_esc\"])"
+    },
+    {
+      "texto": "Independent (13,4 %, 2) y ERC (11,9 %, 2). La mayoría absoluta",
+      "cifra": "11,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "(13,4 %, 2) y ERC (11,9 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_BEGI_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "La CUP sacó 6 de los 17 concejales,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "La CUP sacó 6 de los 17 concejales, 3 menos",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "sacó 6 de los 17 concejales, 3 menos de la mayoría",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables']['m23_may'] - json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables']['m23_g1_esc']"
+    },
+    {
+      "texto": "Gobierna en minoría con ERC: 6 + 2 = 8 (Nació Digital,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Gobierna en minoría con ERC: 6 + 2 = 8 (Nació Digital,",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables']['m23_ERC - AM_esc']"
+    },
+    {
+      "texto": "minoría con ERC: 6 + 2 = 8 (Nació Digital, marzo",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables']['m23_ERC - AM_esc']"
+    },
+    {
+      "texto": "es el de CiU en 1983: el 57,7 %.",
+      "cifra": "57,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 8 de las 13 secciones",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"CUP\"])"
+    },
+    {
+      "texto": "lista más votada en 8 de las 13 secciones censales;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; Junts, en 4, y el PSC, en 1. Toca",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "Junts, en 4, y el PSC, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votado en Berga, con el 27,8 %, por delante de ERC",
+      "cifra": "27,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "27,8 %, por delante de ERC (25,0 %), Junts (20,2 %) y",
+      "cifra": "25,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (25,0 %), Junts (20,2 %) y el PP (9,0 %).",
+      "cifra": "20,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"g26_JUNTS_pct\"])"
+    },
+    {
+      "texto": "%), Junts (20,2 %) y el PP (9,0 %). El PSC ganó en 8",
+      "cifra": "9,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "PP (9,0 %). El PSC ganó en 8 de las 13 secciones;",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "%). El PSC ganó en 8 de las 13 secciones; ERC, en 3,",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "las 13 secciones; ERC, en 3, y Junts, en 2. Generales",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "secciones; ERC, en 3, y Junts, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Berga en 10; el PSC, en 4, y ERC,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "en Berga en 10; el PSC, en 4, y ERC, en 3 (2016,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "10; el PSC, en 4, y ERC, en 3 (2016, abr. 2019 y nov.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 51,7 % del censo, 6,2 puntos",
+      "cifra": "51,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 51,7 % del censo, 6,2 puntos menos que en",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 41,2 % del censo; en el de",
+      "cifra": "41,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 62,3 %. Son datos de barrios,",
+      "cifra": "62,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Berga tenía 14.207 habitantes en 1996 y",
+      "cifra": "14.207",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "14.207 habitantes en 1996 y 17.772 en el padrón oficial",
+      "cifra": "17.772",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 25,1 % más. Es la 495.ª ciudad",
+      "cifra": "25,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 23.522 euros, está por debajo",
+      "cifra": "23.522",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 23,3 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 23,3 % de sus vecinos nació",
+      "cifra": "23,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 30,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 30,7 % de los mayores de",
+      "cifra": "30,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 17.772 habitantes en el padrón",
+      "cifra": "17.772",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Berga elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Berga, de 14.207 a 17.772 habitantesPoblación",
+      "cifra": "14.207",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Berga, de 14.207 a 17.772 habitantesPoblación",
+      "cifra": "17.772",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/berga-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "30,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

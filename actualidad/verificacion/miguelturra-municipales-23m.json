@@ -1,0 +1,371 @@
+{
+  "pieza": "miguelturra-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 7 de las 9 secciones de",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 7 de las 9 secciones de Miguelturra",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "fue el más votado y ganó en 6",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 34,4 % y 6 de 17 concejales;",
+      "cifra": "34,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 34,4 % y 6 de 17 concejales; el",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 34,4 % y 6 de 17 concejales; el PSOE,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 17 concejales; el PSOE, 5; IU-Podemos, 3; Vox,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE, 5; IU-Podemos, 3; Vox, 2, y Dignidad",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_UNIDAS - IU - PODEMOS_esc\"])"
+    },
+    {
+      "texto": "PSOE, 5; IU-Podemos, 3; Vox, 2, y Dignidad Ciudadana,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "2, y Dignidad Ciudadana, 1. En el 29N, el PSOE",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_DCM_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 37,4 %.",
+      "cifra": "37,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PP de Luis Ramón Mohíno: 2.789 votos, el 34,4 % de",
+      "cifra": "2.789",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Ramón Mohíno: 2.789 votos, el 34,4 % de los válidos, y",
+      "cifra": "34,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "34,4 % de los válidos, y 6 de los 17 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (31,1 %, 5), Unidas IU-Podemos",
+      "cifra": "31,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (31,1 %, 5), Unidas IU-Podemos",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "%, 5), Unidas IU-Podemos (16,3 %, 3), Vox (10,9 %,",
+      "cifra": "16,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_UNIDAS - IU - PODEMOS_pct\"])"
+    },
+    {
+      "texto": "Unidas IU-Podemos (16,3 %, 3), Vox (10,9 %, 2) y",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_UNIDAS - IU - PODEMOS_esc\"])"
+    },
+    {
+      "texto": "IU-Podemos (16,3 %, 3), Vox (10,9 %, 2) y Dignidad Ciudadana",
+      "cifra": "10,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(16,3 %, 3), Vox (10,9 %, 2) y Dignidad Ciudadana",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Dignidad Ciudadana Miguelturra (5,5 %, 1). La mayoría absoluta",
+      "cifra": "5,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_DCM_pct\"])"
+    },
+    {
+      "texto": "Ciudadana Miguelturra (5,5 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_DCM_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Dignidad Ciudadana Miguelturra: 6 + 2 + 1 = 9 de los 17",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Ciudadana Miguelturra: 6 + 2 + 1 = 9 de los 17 concejales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Ciudadana Miguelturra: 6 + 2 + 1 = 9 de los 17 concejales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_DCM_esc\"])"
+    },
+    {
+      "texto": "Miguelturra: 6 + 2 + 1 = 9 de los 17 concejales",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables']['m23_PP_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables']['m23_VOX_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables']['m23_DCM_esc']"
+    },
+    {
+      "texto": "Miguelturra: 6 + 2 + 1 = 9 de los 17 concejales (EFE).",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El PSOE ganó 10 de las 12 municipales",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó 10 de las 12 municipales de Miguelturra,",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "es el del PSOE en 2003: el 65,8 %.",
+      "cifra": "65,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"hist\"][\"2003\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 7 de las 9 secciones censales;",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 7 de las 9 secciones censales;",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 1, y Unidas IU-Podemos,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "1, y Unidas IU-Podemos, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Miguelturra, con el 37,4 %, por delante del PP",
+      "cifra": "37,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "37,4 %, por delante del PP (37,4 %), Vox (18,6 %) y Frente",
+      "cifra": "37,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PP (37,4 %), Vox (18,6 %) y Frente Amplio (3,9",
+      "cifra": "18,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(18,6 %) y Frente Amplio (3,9 %). Le sacó 1 votos",
+      "cifra": "3,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Frente Amplio (3,9 %). Le sacó 1 votos al PP. El PSOE",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_DCM_esc\"])"
+    },
+    {
+      "texto": "votos al PP. El PSOE ganó en 6 de las 9 secciones;",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSOE ganó en 6 de las 9 secciones; el PP, en",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "las 9 secciones; el PP, en 3. Generales y municipales",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Miguelturra en 12; el PP, en 3 (2011,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Miguelturra en 12; el PP, en 3 (2011, 2015 y 2016),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "2015 y 2016), y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 68,3 % del censo, 7,2 puntos",
+      "cifra": "68,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 68,3 % del censo, 7,2 puntos menos que en",
+      "cifra": "7,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 70,0 % del censo; en el de",
+      "cifra": "70,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 68,9 %. Son datos de barrios,",
+      "cifra": "68,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Miguelturra tenía 8.866 habitantes en 1996 y",
+      "cifra": "8.866",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "8.866 habitantes en 1996 y 16.026 en el padrón oficial",
+      "cifra": "16.026",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 80,8 % más. Es la 537.ª ciudad",
+      "cifra": "80,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.017 euros, está por debajo",
+      "cifra": "20.017",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 6,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 6,8 % de sus vecinos nació",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 31,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 31,7 % de los mayores de",
+      "cifra": "31,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 16.026 habitantes en el padrón",
+      "cifra": "16.026",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Miguelturra elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Miguelturra, de 8.866 a 16.026 habitantesPoblación",
+      "cifra": "8.866",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Miguelturra, de 8.866 a 16.026 habitantesPoblación",
+      "cifra": "16.026",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/miguelturra-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Después de 44 años de alcaldes socialistas,",
+      "fuente": "https://vivirediciones.es/?p=345701"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "31,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

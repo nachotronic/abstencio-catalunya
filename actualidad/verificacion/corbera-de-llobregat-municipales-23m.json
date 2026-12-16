@@ -1,0 +1,346 @@
+{
+  "pieza": "corbera-de-llobregat-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSC ganó en 10 de las 11 secciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ganó en 10 de las 11 secciones de Corbera",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "fue la más votada y ganó en 7",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "PSC sacó en mayo de 2023 el 36,3 % y 8 de 17 concejales;",
+      "cifra": "36,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 36,3 % y 8 de 17 concejales; ERC,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 36,3 % y 8 de 17 concejales; ERC, el",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "ERC, el GIU, Junts y la CUP, 2 cada uno, y el PP, 1.",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "CUP, 2 cada uno, y el PP, 1. En el 29N, ERC fue",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "fue la más votada, con el 24,9 %.",
+      "cifra": "24,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Corbera-PSC de Rosa Boladeras: 2.026 votos, el 36,3 % de",
+      "cifra": "2.026",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Boladeras: 2.026 votos, el 36,3 % de los válidos, y",
+      "cifra": "36,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "36,3 % de los válidos, y 8 de los 17 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (12,7 %, 2), Grup Independent",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (12,7 %, 2), Grup Independent Urbanitzacions",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "Independent Urbanitzacions (11,9 %, 2), Junts (9,6 %,",
+      "cifra": "11,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_GIU_pct\"])"
+    },
+    {
+      "texto": "Independent Urbanitzacions (11,9 %, 2), Junts (9,6 %, 2),",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "Urbanitzacions (11,9 %, 2), Junts (9,6 %, 2), la CUP (9,2 %,",
+      "cifra": "9,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(11,9 %, 2), Junts (9,6 %, 2), la CUP (9,2 %, 2)",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "Junts (9,6 %, 2), la CUP (9,2 %, 2) y el PP (5,2 %,",
+      "cifra": "9,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_CUP-AMUNT_pct\"])"
+    },
+    {
+      "texto": "(9,6 %, 2), la CUP (9,2 %, 2) y el PP (5,2 %, 1).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "la CUP (9,2 %, 2) y el PP (5,2 %, 1). La mayoría absoluta",
+      "cifra": "5,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(9,2 %, 2) y el PP (5,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "El PSC ha ganado 6 de las 12 municipales",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSC ha ganado 6 de las 12 municipales de Corbera",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "2015 y la de 2023. CiU ganó 5, de 1979 a 1995, y ERC,",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables']['mun_cuenta']['JUNTS']"
+    },
+    {
+      "texto": "es el de CiU en 1979: el 60,5 %.",
+      "cifra": "60,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"hist\"][\"1979\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 10 de las 11 secciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 10 de las 11 secciones censales;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "Independent Urbanitzacions, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"GIU\"])"
+    },
+    {
+      "texto": "Corbera de Llobregat, con el 24,9 %, por delante del PSC",
+      "cifra": "24,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "24,9 %, por delante del PSC (24,2 %), el PP (16,8 %) y",
+      "cifra": "24,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "del PSC (24,2 %), el PP (16,8 %) y Vox (12,1 %). ERC",
+      "cifra": "16,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (16,8 %) y Vox (12,1 %). ERC ganó en 7 de",
+      "cifra": "12,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "Vox (12,1 %). ERC ganó en 7 de las 11 secciones;",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "%). ERC ganó en 7 de las 11 secciones; el PSC, en",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "11 secciones; el PSC, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "en Corbera de Llobregat en 8; el PSC, en 4; ERC,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "Llobregat en 8; el PSC, en 4; ERC, en 3 (abr. 2019,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "8; el PSC, en 4; ERC, en 3 (abr. 2019, nov. 2019",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "29N), y En Comú Podem, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 49,0 % del censo, 16,3 puntos",
+      "cifra": "49,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 49,0 % del censo, 16,3 puntos menos que en",
+      "cifra": "16,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 50,8 % del censo; en el de",
+      "cifra": "50,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 48,6 %. Son datos de barrios,",
+      "cifra": "48,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Corbera de Llobregat tenía 7.600 habitantes en 1996 y",
+      "cifra": "7.600",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "7.600 habitantes en 1996 y 16.121 en el padrón oficial",
+      "cifra": "16.121",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 112,1 % más. Es la 535.ª ciudad",
+      "cifra": "112,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 28.744 euros, está por encima",
+      "cifra": "28.744",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 17,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 17,2 % de sus vecinos nació",
+      "cifra": "17,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 40,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 40,0 % de los mayores de",
+      "cifra": "40,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 16.121 habitantes en el padrón",
+      "cifra": "16.121",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "Corbera de Llobregat elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Corbera de Llobregat, de 7.600 a 16.121 habitantesPoblación",
+      "cifra": "7.600",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "de Llobregat, de 7.600 a 16.121 habitantesPoblación",
+      "cifra": "16.121",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/corbera-de-llobregat-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "40,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

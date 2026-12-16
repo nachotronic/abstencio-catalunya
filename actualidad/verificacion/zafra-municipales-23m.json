@@ -1,0 +1,341 @@
+{
+  "pieza": "zafra-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 7 de las 11 secciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 7 de las 11 secciones de Zafra en",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "votado, aunque el PP ganó en 6",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 35,1 % y 7 de 17 concejales;",
+      "cifra": "35,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 35,1 % y 7 de 17 concejales; el",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 35,1 % y 7 de 17 concejales; el PSOE,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 17 concejales; el PSOE, 6; Ahora Zafra, 3, y Unidas",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "el PSOE, 6; Ahora Zafra, 3, y Unidas por Zafra,",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_A.Z.P.I._esc\"])"
+    },
+    {
+      "texto": "Zafra, 3, y Unidas por Zafra, 1. En el 29N, el PSOE",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_IU-PODEMOS-AV -UNIDAS_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 40,3 %.",
+      "cifra": "40,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "de Juan Carlos Fernández: 3.195 votos, el 35,1 % de",
+      "cifra": "3.195",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Fernández: 3.195 votos, el 35,1 % de los válidos, y",
+      "cifra": "35,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "35,1 % de los válidos, y 7 de los 17 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 7 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (34,1 %, 6), Ahora Zafra (16,8",
+      "cifra": "34,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (34,1 %, 6), Ahora Zafra (16,8",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "(34,1 %, 6), Ahora Zafra (16,8 %, 3) y Unidas por Zafra",
+      "cifra": "16,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_A.Z.P.I._pct\"])"
+    },
+    {
+      "texto": "6), Ahora Zafra (16,8 %, 3) y Unidas por Zafra",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_A.Z.P.I._esc\"])"
+    },
+    {
+      "texto": "%, 3) y Unidas por Zafra (8,3 %, 1). La mayoría absoluta",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_IU-PODEMOS-AV -UNIDAS_pct\"])"
+    },
+    {
+      "texto": "Unidas por Zafra (8,3 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_IU-PODEMOS-AV -UNIDAS_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "partido independiente nuevo: 7 + 3 = 10 de los 17 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "independiente nuevo: 7 + 3 = 10 de los 17 concejales.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_A.Z.P.I._esc\"])"
+    },
+    {
+      "texto": "independiente nuevo: 7 + 3 = 10 de los 17 concejales.",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables']['m23_A.Z.P.I._esc']"
+    },
+    {
+      "texto": "nuevo: 7 + 3 = 10 de los 17 concejales. Relevó al",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El PSOE ha ganado 6 de las 12 municipales",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables']['mun_cuenta']['PSOE']"
+    },
+    {
+      "texto": "El PSOE ha ganado 6 de las 12 municipales de Zafra,",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "municipales de Zafra, y el PP, 5: las de 1987, 1999,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "es el del PSOE en 2019: el 54,7 %.",
+      "cifra": "54,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"hist\"][\"2019\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 7 de las 11 secciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 7 de las 11 secciones censales;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 4. Toca una sección para",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votado en Zafra, con el 40,3 %, por delante del PP",
+      "cifra": "40,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "40,3 %, por delante del PP (37,4 %), Vox (14,3 %) y Frente",
+      "cifra": "37,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "delante del PP (37,4 %), Vox (14,3 %) y Frente Amplio (3,1",
+      "cifra": "14,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(14,3 %) y Frente Amplio (3,1 %). El PP ganó en 6",
+      "cifra": "3,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_CS_pct\"])"
+    },
+    {
+      "texto": "Amplio (3,1 %). El PP ganó en 6 de las 11 secciones;",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 6 de las 11 secciones; el PSOE,",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "11 secciones; el PSOE, en 5. Generales y municipales",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Zafra en 13; el PP, en 3 (2000,",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Zafra en 13; el PP, en 3 (2000, 2011 y 2016),",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "2011 y 2016), y la UCD, en 1 (1979).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 70,0 % del censo, 4,8 puntos",
+      "cifra": "70,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 70,0 % del censo, 4,8 puntos menos que en",
+      "cifra": "4,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 69,6 % del censo; en el de",
+      "cifra": "69,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 71,3 %. Son datos de barrios,",
+      "cifra": "71,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Zafra tenía 14.884 habitantes en 1996 y",
+      "cifra": "14.884",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "14.884 habitantes en 1996 y 16.782 en el padrón oficial",
+      "cifra": "16.782",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 12,8 % más. Es la 521.ª ciudad",
+      "cifra": "12,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.309 euros, está por debajo",
+      "cifra": "20.309",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 7,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 7,2 % de sus vecinos nació",
+      "cifra": "7,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 34,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 34,4 % de los mayores de",
+      "cifra": "34,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 16.782 habitantes en el padrón",
+      "cifra": "16.782",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Zafra elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Zafra, de 14.884 a 16.782 habitantesPoblación",
+      "cifra": "14.884",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Zafra, de 14.884 a 16.782 habitantesPoblación",
+      "cifra": "16.782",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/zafra-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "34,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

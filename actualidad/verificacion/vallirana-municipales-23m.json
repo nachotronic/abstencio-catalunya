@@ -1,0 +1,356 @@
+{
+  "pieza": "vallirana-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSC ganó en las 10 secciones de Vallirana",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "de 2023; en el 29N ganó en 8, y ERC, en 2",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "29N ganó en 8, y ERC, en 2",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "PSC sacó en mayo de 2023 el 37,8 % y 8 de 17 concejales;",
+      "cifra": "37,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 37,8 % y 8 de 17 concejales; ERC,",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 37,8 % y 8 de 17 concejales; ERC, 4;",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "8 de 17 concejales; ERC, 4; Vallirana Ets Tu, 2,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "ERC, 4; Vallirana Ets Tu, 2, y Junts, Vox y En Comú",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_VET_esc\"])"
+    },
+    {
+      "texto": "Junts, Vox y En Comú Podem, 1 cada uno. En el 29N,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 26,1 %.",
+      "cifra": "26,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la del PSC d'Eva Martínez: 2.238 votos, el 37,8 % de",
+      "cifra": "2.238",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Martínez: 2.238 votos, el 37,8 % de los válidos, y",
+      "cifra": "37,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "37,8 % de los válidos, y 8 de los 17 concejales.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 8 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno ERC (17,6 %, 4), Vallirana Ets",
+      "cifra": "17,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_ERC - AM_pct\"])"
+    },
+    {
+      "texto": "en el pleno ERC (17,6 %, 4), Vallirana Ets Tu (12,4",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_ERC - AM_esc\"])"
+    },
+    {
+      "texto": "%, 4), Vallirana Ets Tu (12,4 %, 2), Junts (8,7 %,",
+      "cifra": "12,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_VET_pct\"])"
+    },
+    {
+      "texto": "Vallirana Ets Tu (12,4 %, 2), Junts (8,7 %, 1),",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_VET_esc\"])"
+    },
+    {
+      "texto": "Ets Tu (12,4 %, 2), Junts (8,7 %, 1), Vox (8,5 %, 1)",
+      "cifra": "8,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(12,4 %, 2), Junts (8,7 %, 1), Vox (8,5 %, 1) y En",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "2), Junts (8,7 %, 1), Vox (8,5 %, 1) y En Comú Podem",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "Junts (8,7 %, 1), Vox (8,5 %, 1) y En Comú Podem (6,1",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "(8,5 %, 1) y En Comú Podem (6,1 %, 1). La mayoría absoluta",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_VECP - C_pct\"])"
+    },
+    {
+      "texto": "1) y En Comú Podem (6,1 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "gracias a un pacto con Junts: 8 + 1 = 9 de los 17 concejales",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "a un pacto con Junts: 8 + 1 = 9 de los 17 concejales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "pacto con Junts: 8 + 1 = 9 de los 17 concejales",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables']['m23_g1_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables']['m23_CM_esc']"
+    },
+    {
+      "texto": "con Junts: 8 + 1 = 9 de los 17 concejales (Viquipèdia).",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "CiU ganó 6 de las 12 municipales",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables']['mun_cuenta']['JUNTS']"
+    },
+    {
+      "texto": "CiU ganó 6 de las 12 municipales de Vallirana,",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "1987 a 2007, y el PSC, las 4 últimas, desde 2011.",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables']['mun_cuenta']['PSOE']"
+    },
+    {
+      "texto": "es el de CiU en 1991: el 69,3 %.",
+      "cifra": "69,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"hist\"][\"1991\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 10 secciones censales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Vallirana, con el 26,1 %, por delante de ERC",
+      "cifra": "26,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "26,1 %, por delante de ERC (22,4 %), el PP (17,9 %) y",
+      "cifra": "22,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (22,4 %), el PP (17,9 %) y Vox (15,9 %). El",
+      "cifra": "17,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (17,9 %) y Vox (15,9 %). El PSC ganó en 8",
+      "cifra": "15,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(15,9 %). El PSC ganó en 8 de las 10 secciones;",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "%). El PSC ganó en 8 de las 10 secciones; ERC, en 2.",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "las 10 secciones; ERC, en 2. Generales y municipales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Vallirana en 10; CiU, en 5, y En Comú",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Vallirana en 10; CiU, en 5, y En Comú Podem, en",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"gen_cuenta\"][\"JUNTS\"])"
+    },
+    {
+      "texto": "en 5, y En Comú Podem, en 2 (2015 y 2016).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"gen_cuenta\"][\"SUMAR\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 49,5 % del censo, 15,6 puntos",
+      "cifra": "49,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 49,5 % del censo, 15,6 puntos menos que en",
+      "cifra": "15,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 52,0 % del censo; en el de",
+      "cifra": "52,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 53,0 %. Son datos de barrios,",
+      "cifra": "53,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Vallirana tenía 8.407 habitantes en 1996 y",
+      "cifra": "8.407",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "8.407 habitantes en 1996 y 16.335 en el padrón oficial",
+      "cifra": "16.335",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 94,3 % más. Es la 533.ª ciudad",
+      "cifra": "94,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 26.916 euros, está por encima",
+      "cifra": "26.916",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 12,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 12,6 % de sus vecinos nació",
+      "cifra": "12,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 33,8 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 33,8 % de los mayores de",
+      "cifra": "33,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 16.335 habitantes en el padrón",
+      "cifra": "16.335",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Vallirana elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Vallirana, de 8.407 a 16.335 habitantesPoblación",
+      "cifra": "8.407",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Vallirana, de 8.407 a 16.335 habitantesPoblación",
+      "cifra": "16.335",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/vallirana-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "33,8 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

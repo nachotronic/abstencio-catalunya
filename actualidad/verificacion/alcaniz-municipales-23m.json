@@ -1,0 +1,336 @@
+{
+  "pieza": "alcaniz-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 9 de las 11 secciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 9 de las 11 secciones de Alcañiz",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "de 2023; en el 29N ganó en 7",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 37,3 % y 7 de 17 concejales;",
+      "cifra": "37,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 37,3 % y 7 de 17 concejales; el",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 37,3 % y 7 de 17 concejales; el PSOE,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 17 concejales; el PSOE, 6, y Teruel Existe, Vox,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Existe, Vox, IU y el PAR, 1 cada uno. En el 29N,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_EXISTE_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 35,0 %.",
+      "cifra": "35,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "de Miguel Ángel Estevan: 2.809 votos, el 37,3 % de",
+      "cifra": "2.809",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Estevan: 2.809 votos, el 37,3 % de los válidos, y",
+      "cifra": "37,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "37,3 % de los válidos, y 7 de los 17 concejales.",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 7 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (33,1 %, 6), Teruel Existe",
+      "cifra": "33,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (33,1 %, 6), Teruel Existe (8,1",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "(33,1 %, 6), Teruel Existe (8,1 %, 1), Vox (6,3 %, 1),",
+      "cifra": "8,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_EXISTE_pct\"])"
+    },
+    {
+      "texto": "6), Teruel Existe (8,1 %, 1), Vox (6,3 %, 1), IU",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_EXISTE_esc\"])"
+    },
+    {
+      "texto": "Teruel Existe (8,1 %, 1), Vox (6,3 %, 1), IU (6,2 %, 1)",
+      "cifra": "6,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "Existe (8,1 %, 1), Vox (6,3 %, 1), IU (6,2 %, 1) y el",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_EXISTE_esc\"])"
+    },
+    {
+      "texto": "%, 1), Vox (6,3 %, 1), IU (6,2 %, 1) y el PAR (5,0",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_I.U._pct\"])"
+    },
+    {
+      "texto": "Vox (6,3 %, 1), IU (6,2 %, 1) y el PAR (5,0 %, 1).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_EXISTE_esc\"])"
+    },
+    {
+      "texto": "1), IU (6,2 %, 1) y el PAR (5,0 %, 1). La mayoría absoluta",
+      "cifra": "5,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_PAR_pct\"])"
+    },
+    {
+      "texto": "(6,2 %, 1) y el PAR (5,0 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_EXISTE_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "El PP ha ganado 7 de las 12 municipales",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables']['mun_cuenta']['PP']"
+    },
+    {
+      "texto": "El PP ha ganado 7 de las 12 municipales de Alcañiz;",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "municipales de Alcañiz; el PSOE, 4: las de 1979, 1987,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "es el del PP en 1983: el 47,2 %.",
+      "cifra": "47,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 9 de las 11 secciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 9 de las 11 secciones censales;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 2. Toca una sección para",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "votado en Alcañiz, con el 35,0 %, por delante del PSOE",
+      "cifra": "35,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (32,9 %), Vox (21,4 %) y Teruel",
+      "cifra": "32,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (32,9 %), Vox (21,4 %) y Teruel Existe (6,2",
+      "cifra": "21,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(21,4 %) y Teruel Existe (6,2 %). El PP ganó en 7",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_I.U._pct\"])"
+    },
+    {
+      "texto": "Existe (6,2 %). El PP ganó en 7 de las 11 secciones;",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 7 de las 11 secciones; el PSOE,",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "11 secciones; el PSOE, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Alcañiz en 8; el PSOE, en 7, y la",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Alcañiz en 8; el PSOE, en 7, y la UCD, en 2 (1977",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 7, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 65,5 % del censo, 6,5 puntos",
+      "cifra": "65,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 65,5 % del censo, 6,5 puntos menos que en",
+      "cifra": "6,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 58,0 % del censo; en el de",
+      "cifra": "58,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 68,5 %. Son datos de barrios,",
+      "cifra": "68,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Alcañiz tenía 12.679 habitantes en 1996 y",
+      "cifra": "12.679",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "12.679 habitantes en 1996 y 16.745 en el padrón oficial",
+      "cifra": "16.745",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 32,1 % más. Es la 523.ª ciudad",
+      "cifra": "32,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 21.717 euros, está por debajo",
+      "cifra": "21.717",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 18,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 18,0 % de sus vecinos nació",
+      "cifra": "18,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 28,1 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 28,1 % de los mayores de",
+      "cifra": "28,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 16.745 habitantes en el padrón",
+      "cifra": "16.745",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Alcañiz elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Alcañiz, de 12.679 a 16.745 habitantesPoblación",
+      "cifra": "12.679",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Alcañiz, de 12.679 a 16.745 habitantesPoblación",
+      "cifra": "16.745",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alcaniz-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "28,1 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
