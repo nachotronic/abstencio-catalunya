@@ -1,0 +1,146 @@
+{
+  "pieza": "provincia-sevilla-municipales-23m",
+  "cifras": [
+    {
+      "texto": "fue la del PSOE en 57",
+      "cifra": "57",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "el PP, en 24",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "una lista local, en 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Con Andalucía, en 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "se votó en los 106 municipios",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PSOE sacó el 37,9 %",
+      "cifra": "37,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "37,9 % de los votos válidos y 665 concejales",
+      "cifra": "665",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, el 32,1 %",
+      "cifra": "32,1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "32,1 % y 400",
+      "cifra": "400",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Con Andalucía, el 11,0 %",
+      "cifra": "11,0",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['pct_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "11,0 % y 195",
+      "cifra": "195",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "Vox, el 6,8 %",
+      "cifra": "6,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['pct_VOX']"
+    },
+    {
+      "texto": "6,8 % y 36",
+      "cifra": "36",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "locales se llevaron el 7,9 %",
+      "cifra": "7,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 197 concejales. Votó",
+      "cifra": "197",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 61,8 % del censo",
+      "cifra": "61,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "el PSOE en 57 municipios",
+      "cifra": "57",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "Los partidos en los 106 municipios",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "hay 9 partidos judiciales y 31 diputados",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (31 en total)",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 1 voto más",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "27 municipios de Sevilla tienen su propia pieza",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 106 ayuntamientos",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "los otros 16 diputados",
+      "fuente": "https://www.canalsur.es/noticias/andalucia/sevilla/javier-fernandez-elegido-presidente-de-la-diputacion-de-sevilla/1949672.html"
+    },
+    {
+      "texto": "con los 15 votos del PSOE",
+      "fuente": "https://www.canalsur.es/noticias/andalucia/sevilla/javier-fernandez-elegido-presidente-de-la-diputacion-de-sevilla/1949672.html"
+    }
+  ],
+  "ignorar": []
+}

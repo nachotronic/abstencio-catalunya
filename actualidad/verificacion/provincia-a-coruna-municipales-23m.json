@@ -1,0 +1,152 @@
+{
+  "pieza": "provincia-a-coruna-municipales-23m",
+  "cifras": [
+    {
+      "texto": "fue la del PP en 52",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "el PSdeG-PSOE, en 26",
+      "cifra": "26",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "el BNG, en 9",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_BNG']"
+    },
+    {
+      "texto": "una lista local, en 6",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "se votó en los 93 municipios",
+      "cifra": "93",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó el 37,2 %",
+      "cifra": "37,2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "37,2 % de los votos válidos y 519 concejales",
+      "cifra": "519",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSdeG-PSOE, el 26,6 %",
+      "cifra": "26,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "26,6 % y 343",
+      "cifra": "343",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el BNG, el 17,6 %",
+      "cifra": "17,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['pct_BNG']"
+    },
+    {
+      "texto": "17,6 % y 227",
+      "cifra": "227",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_BNG']"
+    },
+    {
+      "texto": "Podemos-IU, el 0,9 %",
+      "cifra": "0,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['pct_PODEMOS_IU']"
+    },
+    {
+      "texto": "0,9 % y 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_PODEMOS_IU']"
+    },
+    {
+      "texto": "locales se llevaron el 13,8 %",
+      "cifra": "13,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 138 concejales. Votó",
+      "cifra": "138",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 63,4 % del censo",
+      "cifra": "63,4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "el PP en 52 municipios",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "Los partidos en los 93 municipios",
+      "cifra": "93",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "hay 7 partidos judiciales y 31 diputados",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (31 en total)",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 13 votos más",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "En 2 municipios de A Coruña la diferencia",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['menos20']"
+    },
+    {
+      "texto": "fue de menos de 20 votos",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['umbral20']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "14 municipios de A Coruña tienen su propia pieza",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 93 ayuntamientos",
+      "cifra": "93",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "como desde 2015",
+      "fuente": "https://www.dacoruna.gal/files/3316/9529/4497/AC2707.pdf"
+    }
+  ],
+  "ignorar": []
+}

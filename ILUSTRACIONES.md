@@ -20,10 +20,13 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (804)
+## Pendientes (807)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
+| 2026-12-16 | [`provincia-a-coruna-municipales-23m`](https://mapaelectoral.es/actualidad/provincia-a-coruna-municipales-23m/) | El PP ganó en 52 de los 93 municipios de la provincia de A Coruña en mayo de 2023; el PSdeG-PSOE, en 26 | primer gráfico de la pieza |
+| 2026-12-16 | [`provincia-sevilla-municipales-23m`](https://mapaelectoral.es/actualidad/provincia-sevilla-municipales-23m/) | El PSOE ganó en 57 de los 106 municipios de la provincia de Sevilla en mayo de 2023; el PP, en 24 | primer gráfico de la pieza |
+| 2026-12-16 | [`provincia-valencia-municipales-23m`](https://mapaelectoral.es/actualidad/provincia-valencia-municipales-23m/) | El PP ganó en 101 de los 266 municipios de la provincia de Valencia en mayo de 2023; el PSPV-PSOE, en 94 | primer gráfico de la pieza |
 | 2026-12-14 | [`rarezas-municipales-autonomicas-2023-23m`](https://mapaelectoral.es/actualidad/rarezas-municipales-autonomicas-2023-23m/) | Un pueblo donde no votó nadie, 23 listas sin un solo voto y 1.012 ayuntamientos sin concejalas: las rarezas de las municipales | primer gráfico de la pieza |
 | 2026-12-14 | [`sorteos-empates-concejales-alcaldes-23m`](https://mapaelectoral.es/actualidad/sorteos-empates-concejales-alcaldes-23m/) | Monedas, dados y bolsas: cómo resuelve la ley un empate en unas municipales, y los sorteos de 2023 | primer gráfico de la pieza |
 | 2026-12-12 | [`a-estrada-municipales-23m`](https://mapaelectoral.es/actualidad/a-estrada-municipales-23m/) | El PP ganó en las 18 secciones de A Estrada en mayo de 2023, y en el 29N, en las 18 | primer gráfico de la pieza |
