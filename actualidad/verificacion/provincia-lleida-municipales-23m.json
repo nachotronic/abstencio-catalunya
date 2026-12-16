@@ -17,7 +17,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lleida-municipales-23m.json')['variables']['gan_JUNTS']"
     },
     {
-      "texto": "y 566 concejales; el",
+      "texto": "y 566 concejales;",
       "cifra": "566",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lleida-municipales-23m.json')['variables']['esc_AM']"
     },

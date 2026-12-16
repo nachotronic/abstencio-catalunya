@@ -12,7 +12,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 501 concejales; el",
+      "texto": "y 501 concejales;",
       "cifra": "501",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PP']"
     },

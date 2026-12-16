@@ -17,7 +17,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-caceres-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 746 concejales; el",
+      "texto": "y 746 concejales;",
       "cifra": "746",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-caceres-municipales-23m.json')['variables']['esc_PSOE']"
     },

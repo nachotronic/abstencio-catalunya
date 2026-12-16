@@ -17,7 +17,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 454 concejales; el",
+      "texto": "y 454 concejales;",
       "cifra": "454",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_PP']"
     },

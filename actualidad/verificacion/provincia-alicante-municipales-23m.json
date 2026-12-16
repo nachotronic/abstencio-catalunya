@@ -17,7 +17,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 682 concejales; el",
+      "texto": "y 682 concejales;",
       "cifra": "682",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['esc_PP']"
     },

@@ -287,7 +287,7 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
     v1, v2 = ([k for k in orden if k != 'LOCAL'] + [None, None])[:2] if T.get('auto') else (g1, g2)
     entr = (f'Sumando todos los votos, el {nom(v1)} sacó el {n(V["pct_" + sv(v1)], 1)} % de los votos y {n(esc[v1])} concejales; '
             f'el {nom(v2)}, el {n(V["pct_" + sv(v2)], 1)} % y {n(esc[v2])}. Así quedó la diputación, y así se juega el 23-M.')
-    C(f'y {n(esc[v1])} concejales; el', n(esc[v1]), f'esc_{sv(v1)}')
+    C(f'y {n(esc[v1])} concejales;', n(esc[v1]), f'esc_{sv(v1)}')
     if orden[0] != g1:   # el que más municipios gana no es el más votado
         pass
     P = []

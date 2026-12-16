@@ -17,7 +17,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 341 concejales; el",
+      "texto": "y 341 concejales;",
       "cifra": "341",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_PP']"
     },

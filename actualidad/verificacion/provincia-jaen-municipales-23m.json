@@ -12,7 +12,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 514 concejales; el",
+      "texto": "y 514 concejales;",
       "cifra": "514",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-jaen-municipales-23m.json')['variables']['esc_PSOE']"
     },

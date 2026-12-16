@@ -12,7 +12,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 477 concejales; el",
+      "texto": "y 477 concejales;",
       "cifra": "477",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ourense-municipales-23m.json')['variables']['esc_PP']"
     },

@@ -17,7 +17,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 210 concejales; el",
+      "texto": "y 210 concejales;",
       "cifra": "210",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PP']"
     },
