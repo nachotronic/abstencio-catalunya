@@ -9034,7 +9034,7 @@ ciudad_generica(
     h2_alcaldes='Del PSE-EE al PNV',
     alcaldes_txt=[
         f'Los socialistas tuvieron la alcaldía de Sestao de 1979 a 2003 y de 2007 a 2011. El PNV la tuvo de 2003 a 2007 y la tiene desde 2011: Josu Bergara '
-        f'hasta 2021, Ainhoa Basabe hasta 2025 y Gorka Álvarez desde entonces ({lk(SES_WIKI, "Wikipedia, Sestao")}).'],
+        f'hasta 2021, Ainhoa Basabe hasta 2025 y Gorka Álvarez desde entonces ({lk(SES_WIKI, "Wikipedia, Sestao")}; {lk(SES_25, "Deia")}).'],
     alcaldes=[('Santiago Llanos', 'PSOE', 'PSOE', '1979', '1987'), ('Juan José Azpitarte', 'PSOE', 'PSOE', '1987', '1989'),
               ('José Pedro Milla', 'PSE-EE', 'PSOE', '1989', '1995'), ('Segundo Calleja', 'PSE-EE', 'PSOE', '1995', '2003'),
               ('Alberto Lozano', 'PNV', 'PNV', '2003', '2007'), ('José Luis Marcos', 'PSE-EE', 'PSOE', '2007', '2011'), ('Josu Bergara', 'PNV', 'PNV', '2011', '2021'),
