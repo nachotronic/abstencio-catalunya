@@ -1,0 +1,341 @@
+{
+  "pieza": "xabia-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PSPV ganó en 7 de las 12 secciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "El PSPV ganó en 7 de las 12 secciones de Xàbia,",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 11",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "PSPV-PSOE sacó en mayo de 2023 el 34,9 % y 9 de 21 concejales;",
+      "cifra": "34,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 34,9 % y 9 de 21 concejales; el",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 34,9 % y 9 de 21 concejales; el PP, 8.",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PP, 8. El PP gobierna con",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 35,7 %.",
+      "cifra": "35,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "PSPV-PSOE de José Chulvi: 3.054 votos, el 34,9 % de",
+      "cifra": "3.054",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "José Chulvi: 3.054 votos, el 34,9 % de los válidos, y",
+      "cifra": "34,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "34,9 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PP (34,5 %, 8), Ciudadanos por",
+      "cifra": "34,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "en el pleno el PP (34,5 %, 8), Ciudadanos por Jávea",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "8), Ciudadanos por Jávea (10,8 %, 2), Vox (7,7 %, 1)",
+      "cifra": "10,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_CPJ_pct\"])"
+    },
+    {
+      "texto": "Ciudadanos por Jávea (10,8 %, 2), Vox (7,7 %, 1) y Compromís",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_CPJ_esc\"])"
+    },
+    {
+      "texto": "por Jávea (10,8 %, 2), Vox (7,7 %, 1) y Compromís (6,8",
+      "cifra": "7,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(10,8 %, 2), Vox (7,7 %, 1) y Compromís (6,8 %,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "Vox (7,7 %, 1) y Compromís (6,8 %, 1). La mayoría absoluta",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "%, 1) y Compromís (6,8 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "la lista más votada, con 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "más votada, con 9 de los 21 concejales. Pero el",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales. Pero el PP, con 8, pactó con Ciudadanos",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "Jávea, un partido local (2), y con Vox (1), y Rosa",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_CPJ_esc\"])"
+    },
+    {
+      "texto": "partido local (2), y con Vox (1), y Rosa Cardona es",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "del PSPV-PSOE en 2015: el 60,0 %.",
+      "cifra": "60,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"hist\"][\"2015\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 7 de las 12 secciones",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "lista más votada en 7 de las 12 secciones censales;",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PP, en 5. Toca una sección para",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "más votado en Xàbia, con el 35,7 %, por delante del PSOE",
+      "cifra": "35,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (26,8 %), Vox (20,5 %) y Frente",
+      "cifra": "26,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (26,8 %), Vox (20,5 %) y Frente Amplio (12,2",
+      "cifra": "20,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(20,5 %) y Frente Amplio (12,2 %). El PP ganó en 11",
+      "cifra": "12,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (12,2 %). El PP ganó en 11 de las 12 secciones;",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 11 de las 12 secciones; el PSOE,",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "12 secciones; el PSOE, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Xàbia en 13; la UCD, en 2 (1977",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en Xàbia en 13; la UCD, en 2 (1977 y 1979), y el",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables']['gen_cuenta']['UCD']"
+    },
+    {
+      "texto": "(1977 y 1979), y el PSOE, en 2 (abr. 2019 y nov. 2019).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 55,4 % del censo, 11,7 puntos",
+      "cifra": "55,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 55,4 % del censo, 11,7 puntos menos que en",
+      "cifra": "11,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 57,6 % del censo; en el de",
+      "cifra": "57,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 50,9 %. Son datos de barrios,",
+      "cifra": "50,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Xàbia tenía 21.393 habitantes en 1996 y",
+      "cifra": "21.393",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "21.393 habitantes en 1996 y 31.481 en el padrón oficial",
+      "cifra": "31.481",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 47,2 % más. Es la 258.ª ciudad",
+      "cifra": "47,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 20.113 euros, está por debajo",
+      "cifra": "20.113",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 53,0 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 53,0 % de sus vecinos nació",
+      "cifra": "53,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 18,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 18,6 % de los mayores de",
+      "cifra": "18,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 31.481 habitantes en el padrón",
+      "cifra": "31.481",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Xàbia elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Xàbia, de 21.393 a 31.481 habitantesPoblación",
+      "cifra": "21.393",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Xàbia, de 21.393 a 31.481 habitantesPoblación",
+      "cifra": "31.481",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/xabia-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Cuatro partidos en la alcaldía",
+      "fuente": "https://es.wikipedia.org/wiki/J%C3%A1vea"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "18,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

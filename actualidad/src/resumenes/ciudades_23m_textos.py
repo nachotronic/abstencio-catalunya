@@ -8787,6 +8787,7 @@ ciudad_generica(
 # --------------------------------------------------------------------------------------------------------------- SUECA
 SUE_WIKI = 'https://es.wikipedia.org/wiki/Sueca'
 SUE_24 = 'https://valenciaplaza.com/la-mocion-de-censura-de-sueca-sale-adelante'
+SUE_23 = 'https://www.ultimahora.es/noticias/comunidades/2024/07/31/2214473/registrada-mocion-censura-contra-alcalde-socialista-sueca-valencia.html'
 ciudad_generica(
     '46235', slug='sueca-municipales-23m', fecha='2026-12-12', encuestas='sueca', lugar='Sueca',
     alias={'PCPV': 'PCE', 'PCE-PCPV': 'PCE', 'Compromís': 'COMP', 'COMPROMIS PER SUECA:COMPROMIS': 'COMP', 'ACORD PER GUANYAR': 'COMP', 'G.I.S.P.M.': 'GISPM',
@@ -8795,8 +8796,8 @@ ciudad_generica(
     nombres={'PSOE': 'PSPV-PSOE', 'PCE': 'PCE', 'COMP': 'Compromís', 'SXD': 'Sueca per Davant', 'GISPM': 'GISPM'},
     cortos={'PSOE': 'PSPV', 'SXD': 'SxD'},
     lista_g1='la del PSPV-PSOE de Dimas Vázquez',
-    investidura=(f'Dimas Vázquez (PSPV-PSOE), alcalde desde 2019, siguió en el cargo con un gobierno del PSPV y Sueca per Davant. Desde junio de 2024 gobernó en '
-                 f'minoría, y el 14 de agosto una {lk(SUE_24, "moción de censura")} hizo alcalde a Julián Sáez (Sueca per Davant), con los 7 votos de Compromís, los 3 '
+    investidura=(f'Dimas Vázquez (PSPV-PSOE), alcalde desde 2019, siguió en el cargo con un gobierno del PSPV y Sueca per Davant. Un año después, en el verano de 2024, el '
+                 f'{lk(SUE_23, "pacto se rompió")}, y el 14 de agosto una {lk(SUE_24, "moción de censura")} hizo alcalde a Julián Sáez (Sueca per Davant), con los 7 votos de Compromís, los 3 '
                  f'de su grupo y el de una concejala del PP: 11 de 21.'),
     h2_alcaldes='Del PCE a Sueca per Davant',
     alcaldes_txt=[
