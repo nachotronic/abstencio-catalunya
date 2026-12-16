@@ -100,8 +100,8 @@ TX = {
     ),
     '41': dict(
         nombre='Sevilla', de='de Sevilla', slug='provincia-sevilla-municipales-23m', cap='41091',
-        nombres={'PSOE': 'PSOE', 'CON ANDALUCÍA': 'Con Andalucía', 'ADELANTE ANDALUCÍA': 'Adelante Andalucía'},
-        colores={'CON ANDALUCÍA': '#a2275f', 'ADELANTE ANDALUCÍA': '#00843d'},
+        nombres={'PSOE': 'PSOE', 'CON ANDALUCÍA': 'Con Andalucía', 'ADELANTE ANDALUCÍA': 'Adelante Andalucía', 'UA': 'Unión Andalucista'},
+        colores={'CON ANDALUCÍA': '#a2275f', 'ADELANTE ANDALUCÍA': '#00843d', 'UA': '#3f8f4f'},
         gobierno=lambda f: (
             f'Con esos votos, el PSOE sacó 15 de los 31 diputados de la Diputación de Sevilla; el PP, 11; Con Andalucía, 4, y Vox, 1. '
             f'Por primera vez, el PSOE no tuvo mayoría absoluta en la Diputación ({f["ed"]}). Javier Fernández, alcalde de La Rinconada, '
@@ -132,7 +132,7 @@ TX = {
 }
 
 
-SIN_ART = ('Vox', 'Podemos-IU', 'Compromís', 'Con Andalucía', 'Contigo', 'Listas locales', 'Alternativa dos Veciños')
+SIN_ART = ('Vox', 'Podemos-IU', 'Unión Andalucista', 'Compromís', 'Con Andalucía', 'Contigo', 'Listas locales', 'Alternativa dos Veciños')
 
 
 def fix(s):
@@ -147,16 +147,19 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
     ms = [m for c, m in sorted(mun.items()) if c[:2] == p]
     V = {}   # las variables que verifican las cifras del texto
 
-    ncab = collections.Counter(x['cab'] for m in ms for x in m['listas'])
+    sig_cab = lambda x: cand.get(x['cab'], x)['siglas']
+    ncab = collections.Counter(sig_cab(x) for m in ms for x in m['listas'])   # municipios con listas de esa cabecera provincial
+    # Interior acumula en la cabecera de un partido las listas que se presentan con su marca aunque lleven nombre local
+    # («Con Andalucía, con Bollullos»): cuentan con ese partido si la cabecera agrupa listas de 3 o más municipios.
 
     def clave(x):
         if x['fam'] == 'JUNTS' and p not in ('08', '17', '25', '43'):
             return 'LOCAL'   # fuera de Cataluña, «Junts per…» son listas de pueblo
         if x['fam'] in PARTIDOS:
             return x['fam']
-        if x['fam'] == 'LOCAL' or ncab[x['cab']] <= 1:
-            return 'LOCAL'   # una lista que solo se presenta en un municipio es una lista local
-        return cand.get(x['cab'], x)['siglas']
+        if ncab[sig_cab(x)] <= 1 or (x['fam'] == 'LOCAL' and ncab[sig_cab(x)] < 3):
+            return 'LOCAL'   # unas siglas que solo se presentan en un municipio son una lista local
+        return sig_cab(x)   # mismas siglas en varios municipios = mismo partido (p. ej. «Con Andalucía, con X»)
 
     def nom(k):
         return {'LOCAL': 'Listas locales', 'EMPATE': 'Empate', 'ABIERTA': 'Listas abiertas'}.get(k) or T['nombres'].get(k) or \

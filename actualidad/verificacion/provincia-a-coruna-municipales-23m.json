@@ -32,9 +32,14 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_BNG']"
     },
     {
-      "texto": "una lista local, en 6",
-      "cifra": "6",
+      "texto": "una lista local, en 4",
+      "cifra": "4",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Alternativa dos Veciños, en 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_AV']"
     },
     {
       "texto": "se votó en los 93 municipios",
@@ -72,23 +77,23 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_BNG']"
     },
     {
-      "texto": "Podemos-IU, el 0,9 %",
-      "cifra": "0,9",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['pct_PODEMOS_IU']"
+      "texto": "Alternativa dos Veciños, el 3,3 %",
+      "cifra": "3,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['pct_AV']"
     },
     {
-      "texto": "0,9 % y 1",
-      "cifra": "1",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_PODEMOS_IU']"
+      "texto": "3,3 % y 31",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_AV']"
     },
     {
-      "texto": "locales se llevaron el 13,8 %",
-      "cifra": "13,8",
+      "texto": "locales se llevaron el 9,4 %",
+      "cifra": "9,4",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 138 concejales. Votó",
-      "cifra": "138",
+      "texto": "% y 99 concejales. Votó",
+      "cifra": "99",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_LOCAL']"
     },
     {
