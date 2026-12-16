@@ -56,6 +56,9 @@ def procesa(f):
 def main():
     n = sum(procesa(f) for f in paginas())
     print(f'iconos: {n} páginas actualizadas (favicon, apple-touch-icon y manifiesto)')
+    # tipografía de los titulares (H1): mismo momento, todas las páginas (src/titulares.py)
+    import titulares
+    titulares.main()
 
 
 if __name__ == '__main__':
