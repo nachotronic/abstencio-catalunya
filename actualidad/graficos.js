@@ -51,7 +51,7 @@
     fig.insertAdjacentHTML('beforeend', '<div class="mm-caja"><canvas role="img" aria-label="' + (fig.dataset.alt || '').replace(/"/g, '&quot;') + '"></canvas><div class="mm-ficha" hidden></div></div>'
       + '<p class="mm-aviso">Toca o pasa el ratón por un municipio para ver su dato.</p>');
     const cv = fig.querySelector('canvas'), fi = fig.querySelector('.mm-ficha'), caja = fig.querySelector('.mm-caja');
-    const todos = G.cod.map((c, i) => i);
+    const todos = G.cod.map((c, i) => i).filter(i => !D.prov || String(G.cod[i]).slice(0, 2) === D.prov);   // data-prov: solo esa provincia
     let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
     todos.forEach(i => G.P[i].forEach(r => r.forEach(([x, y]) => { x *= K; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; })));
     const osc = document.documentElement.dataset.theme === 'dark' || (document.documentElement.dataset.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);

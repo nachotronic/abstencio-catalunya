@@ -1,0 +1,195 @@
+{
+  "pieza": "provincia-sevilla-municipales-23m",
+  "cifras": [
+    {
+      "texto": "ganó en 57 de los",
+      "cifra": "57",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "de los 106 municipios de la provincia de Sevilla",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "y 665 concejales; el",
+      "cifra": "665",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "fue la del PSOE en 57",
+      "cifra": "57",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "el PP, en 24",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "Con Andalucía, en 14",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "una lista local, en 9",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Unión Andalucista, en 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_UA']"
+    },
+    {
+      "texto": "se votó en los 106 municipios",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PSOE sacó el 37,9 %",
+      "cifra": "37,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "37,9 % de los votos válidos y 665 concejales",
+      "cifra": "665",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, el 32,1 %",
+      "cifra": "32,1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "32,1 % y 400",
+      "cifra": "400",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Con Andalucía, el 11,9 %",
+      "cifra": "11,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['pct_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "11,9 % y 233",
+      "cifra": "233",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "Vox, el 6,8 %",
+      "cifra": "6,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['pct_VOX']"
+    },
+    {
+      "texto": "6,8 % y 36",
+      "cifra": "36",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "locales se llevaron el 5,6 %",
+      "cifra": "5,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['pct_LOCAL']"
+    },
+    {
+      "texto": "% y 133 concejales. Votó",
+      "cifra": "133",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "Votó el 61,8 % del censo",
+      "cifra": "61,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['participacion']"
+    },
+    {
+      "texto": "Los partidos en los 106 municipios",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PSOE sacó 15",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['dip_PSOE']"
+    },
+    {
+      "texto": "15 de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PP, 11",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "Con Andalucía, 4",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['dip_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "y Vox, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['dip_VOX']"
+    },
+    {
+      "texto": "hay 9 partidos judiciales y 31 diputados",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['n_pj']"
+    },
+    {
+      "texto": "partidos judiciales y 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "municipales de 2023 (31 en total)",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "Reparto de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "sacó 1 voto más",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['ajuste_1']"
+    },
+    {
+      "texto": "Los 10 municipios más ajustados",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['diez']"
+    },
+    {
+      "texto": "27 municipios de Sevilla tienen su propia pieza",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['ciudades']"
+    },
+    {
+      "texto": "se vuelven a elegir los 106 ayuntamientos",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['municipios']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "los otros 16 diputados",
+      "fuente": "https://www.canalsur.es/noticias/andalucia/sevilla/javier-fernandez-elegido-presidente-de-la-diputacion-de-sevilla/1949672.html"
+    },
+    {
+      "texto": "con los 15 votos del PSOE",
+      "fuente": "https://www.canalsur.es/noticias/andalucia/sevilla/javier-fernandez-elegido-presidente-de-la-diputacion-de-sevilla/1949672.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
+}
