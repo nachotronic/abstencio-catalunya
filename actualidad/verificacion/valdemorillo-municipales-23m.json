@@ -1,0 +1,331 @@
+{
+  "pieza": "valdemorillo-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 5 secciones de Valdemorillo",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 28,0 % y 6 de 17 concejales;",
+      "cifra": "28,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 28,0 % y 6 de 17 concejales; el",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 28,0 % y 6 de 17 concejales; el PSOE",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE y Vox, 3 cada uno; Vecinos de",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "y Objetivo Valdemorillo, 2 cada uno, y Más Madrid,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_VVAL_esc\"])"
+    },
+    {
+      "texto": "2 cada uno, y Más Madrid, 1. En el 29N, el PP fue",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_MM-VQ VALDEMORILLO_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 40,6 %.",
+      "cifra": "40,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de Santiago Villena: 1.850 votos, el 28,0 % de",
+      "cifra": "1.850",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Villena: 1.850 votos, el 28,0 % de los válidos, y",
+      "cifra": "28,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "28,0 % de los válidos, y 6 de los 17 concejales.",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 6 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (14,1 %, 3), Vox (13,7 %,",
+      "cifra": "14,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (14,1 %, 3), Vox (13,7 %, 3), Vecinos",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (14,1 %, 3), Vox (13,7 %, 3), Vecinos de Valdemorillo",
+      "cifra": "13,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(14,1 %, 3), Vox (13,7 %, 3), Vecinos de Valdemorillo",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "Vecinos de Valdemorillo (12,7 %, 2), Objetivo Valdemorillo",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_VVAL_pct\"])"
+    },
+    {
+      "texto": "de Valdemorillo (12,7 %, 2), Objetivo Valdemorillo",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_VVAL_esc\"])"
+    },
+    {
+      "texto": "2), Objetivo Valdemorillo (12,4 %, 2) y Más Madrid-Verdes",
+      "cifra": "12,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_OVAL_pct\"])"
+    },
+    {
+      "texto": "Objetivo Valdemorillo (12,4 %, 2) y Más Madrid-Verdes",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_VVAL_esc\"])"
+    },
+    {
+      "texto": "y Más Madrid-Verdes Equo (7,2 %, 1). La mayoría absoluta",
+      "cifra": "7,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_MM-VQ VALDEMORILLO_pct\"])"
+    },
+    {
+      "texto": "Madrid-Verdes Equo (7,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_MM-VQ VALDEMORILLO_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "(Wikipedia). Su lista sacó 6 de los 17 concejales",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "(Wikipedia). Su lista sacó 6 de los 17 concejales en 2023;",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "El PP ha ganado 8 de las 12 municipales",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"mun_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ha ganado 8 de las 12 municipales de Valdemorillo,",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "es el del PP en 2007: el 45,6 %.",
+      "cifra": "45,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"hist\"][\"2007\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 5 secciones censales.",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Valdemorillo, con el 40,6 %, por delante de Vox",
+      "cifra": "40,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "40,6 %, por delante de Vox (22,4 %), el PSOE (20,2 %)",
+      "cifra": "22,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (22,4 %), el PSOE (20,2 %) y Frente Amplio (10,4",
+      "cifra": "20,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "(20,2 %) y Frente Amplio (10,4 %). El PP ganó en las",
+      "cifra": "10,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "(10,4 %). El PP ganó en las 7 secciones. Generales",
+      "cifra": "7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "votado en Valdemorillo en 11; la UCD, en 2 (1977",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Valdemorillo en 11; la UCD, en 2 (1977 y 1979); el PSOE,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "(1977 y 1979); el PSOE, en 2 (1982 y 1989); Ciudadanos,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "(1982 y 1989); Ciudadanos, en 1 (abr. 2019), y Vox,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "1 (abr. 2019), y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en 10 de las 12 elecciones",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 10 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 64,9 % del censo, 11,4 puntos",
+      "cifra": "64,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 64,9 % del censo, 11,4 puntos menos que en",
+      "cifra": "11,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 62,5 % del censo; en el de",
+      "cifra": "62,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 64,1 %. Son datos de barrios,",
+      "cifra": "64,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Valdemorillo tenía 3.997 habitantes en 1996 y",
+      "cifra": "3.997",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "3.997 habitantes en 1996 y 14.904 en el padrón oficial",
+      "cifra": "14.904",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 272,9 % más. Es la 569.ª ciudad",
+      "cifra": "272,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 27.574 euros, está por encima",
+      "cifra": "27.574",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 20,7 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 20,7 % de sus vecinos nació",
+      "cifra": "20,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 46,0 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 46,0 % de los mayores de",
+      "cifra": "46,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 14.904 habitantes en el padrón",
+      "cifra": "14.904",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "2026, Valdemorillo elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Valdemorillo, de 3.997 a 14.904 habitantesPoblación",
+      "cifra": "3.997",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Valdemorillo, de 3.997 a 14.904 habitantesPoblación",
+      "cifra": "14.904",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/valdemorillo-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "46,0 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

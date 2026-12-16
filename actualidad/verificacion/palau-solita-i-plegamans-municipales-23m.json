@@ -1,0 +1,316 @@
+{
+  "pieza": "palau-solita-i-plegamans-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "ERC ganó en las 9 secciones de Palau-solità",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "fue el más votado y ganó en 5",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "ERC sacó en mayo de 2023 el 57,9 % y 12 de 17 concejales;",
+      "cifra": "57,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 57,9 % y 12 de 17 concejales; el",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 57,9 % y 12 de 17 concejales; el PSC,",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 17 concejales; el PSC, 3, y Junts y Cs, 1 cada",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "el PSC, 3, y Junts y Cs, 1 cada uno. En el 29N,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 23,6 %.",
+      "cifra": "23,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "la d'ERC d'Oriol Lozano: 3.705 votos, el 57,9 % de",
+      "cifra": "3.705",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "d'Oriol Lozano: 3.705 votos, el 57,9 % de los válidos, y",
+      "cifra": "57,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "57,9 % de los válidos, y 12 de los 17 concejales.",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 12 de los 17 concejales. Entraron",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSC (18,2 %, 3), Junts (7,9 %,",
+      "cifra": "18,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_PSC-CP_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSC (18,2 %, 3), Junts (7,9 %, 1) y",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_PSC-CP_esc\"])"
+    },
+    {
+      "texto": "el PSC (18,2 %, 3), Junts (7,9 %, 1) y Ciudadanos (6,1",
+      "cifra": "7,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_CM_pct\"])"
+    },
+    {
+      "texto": "(18,2 %, 3), Junts (7,9 %, 1) y Ciudadanos (6,1 %,",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "(7,9 %, 1) y Ciudadanos (6,1 %, 1). La mayoría absoluta",
+      "cifra": "6,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_CS_pct\"])"
+    },
+    {
+      "texto": "%, 1) y Ciudadanos (6,1 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_CM_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 9.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "2019, sacó mayoría absoluta: 12 de los 17 concejales",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 12 de los 17 concejales (Viquipèdia).",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "CiU ganó las 5 primeras municipales",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables']['mun_cuenta']['JUNTS']"
+    },
+    {
+      "texto": "1979 a 1995; el PSC, las 5 siguientes, de 1999",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables']['mun_cuenta']['PSOE']"
+    },
+    {
+      "texto": "es el de CiU en 1983: el 64,4 %.",
+      "cifra": "64,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"hist\"][\"1983\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 9 secciones censales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"ERC\"])"
+    },
+    {
+      "texto": "Palau-solità i Plegamans, con el 23,6 %, por delante de ERC",
+      "cifra": "23,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "23,6 %, por delante de ERC (23,2 %), el PP (17,3 %) y",
+      "cifra": "23,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"g26_ERC_pct\"])"
+    },
+    {
+      "texto": "delante de ERC (23,2 %), el PP (17,3 %) y Vox (12,7 %). El",
+      "cifra": "17,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"g26_PP_pct\"])"
+    },
+    {
+      "texto": "%), el PP (17,3 %) y Vox (12,7 %). El PSC ganó en 5",
+      "cifra": "12,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(12,7 %). El PSC ganó en 5 de las 9 secciones;",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "%). El PSC ganó en 5 de las 9 secciones; ERC, en 4.",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "las 9 secciones; ERC, en 4. Generales y municipales",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"ERC\"])"
+    },
+    {
+      "texto": "En las 16 generales desde 1977,",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"gen_n\"])"
+    },
+    {
+      "texto": "Palau-solità i Plegamans en 7; el PSC, en 5; En Comú",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables']['gen_cuenta']['JUNTS']"
+    },
+    {
+      "texto": "Plegamans en 7; el PSC, en 5; En Comú Podem, en 2",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSC, en 5; En Comú Podem, en 2 (2015 y 2016), y ERC,",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "(2015 y 2016), y ERC, en 2 (abr. 2019 y nov. 2019).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"gen_cuenta\"][\"ERC\"])"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 11 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 11 elecciones desde 1979",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"part_n\"])"
+    },
+    {
+      "texto": "que cuadra. En 2023 votó el 55,8 % del censo, 11,7 puntos",
+      "cifra": "55,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 55,8 % del censo, 11,7 puntos menos que en",
+      "cifra": "11,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 53,6 % del censo; en el de",
+      "cifra": "53,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 58,5 %. Son datos de barrios,",
+      "cifra": "58,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Palau-solità i Plegamans tenía 9.689 habitantes en 1996 y",
+      "cifra": "9.689",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "9.689 habitantes en 1996 y 15.759 en el padrón oficial",
+      "cifra": "15.759",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 62,6 % más. Es la 545.ª ciudad",
+      "cifra": "62,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 28.391 euros, está por encima",
+      "cifra": "28.391",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por encima de la de España (23.526); el 11,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 11,2 % de sus vecinos nació",
+      "cifra": "11,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 36,7 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 36,7 % de los mayores de",
+      "cifra": "36,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 15.759 habitantes en el padrón",
+      "cifra": "15.759",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "Palau-solità i Plegamans elegirá 17 concejales en mayo de",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 9. Es la escala del artículo",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (17 en total)",
+      "cifra": "17",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Palau-solità i Plegamans, de 9.689 a 15.759 habitantesPoblación",
+      "cifra": "9.689",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Palau-solità i Plegamans, de 9.689 a 15.759 habitantesPoblación",
+      "cifra": "15.759",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/palau-solita-i-plegamans-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "36,7 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}
