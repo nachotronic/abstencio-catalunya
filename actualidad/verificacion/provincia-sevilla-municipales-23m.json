@@ -2,6 +2,21 @@
   "pieza": "provincia-sevilla-municipales-23m",
   "cifras": [
     {
+      "texto": "ganó en 57 de los",
+      "cifra": "57",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "de los 106 municipios de la provincia de Sevilla",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "y 665 concejales; el",
+      "cifra": "665",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
       "texto": "fue la del PSOE en 57",
       "cifra": "57",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PSOE']"
@@ -82,14 +97,34 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['participacion']"
     },
     {
-      "texto": "el PSOE en 57 municipios",
-      "cifra": "57",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PSOE']"
-    },
-    {
       "texto": "Los partidos en los 106 municipios",
       "cifra": "106",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PSOE sacó 15",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['dip_PSOE']"
+    },
+    {
+      "texto": "15 de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PP, 11",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "Con Andalucía, 4",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['dip_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "y Vox, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['dip_VOX']"
     },
     {
       "texto": "hay 9 partidos judiciales y 31 diputados",
@@ -142,5 +177,14 @@
       "fuente": "https://www.canalsur.es/noticias/andalucia/sevilla/javier-fernandez-elegido-presidente-de-la-diputacion-de-sevilla/1949672.html"
     }
   ],
-  "ignorar": []
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
 }

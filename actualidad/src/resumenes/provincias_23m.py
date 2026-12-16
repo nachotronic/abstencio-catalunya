@@ -93,7 +93,9 @@ TX = {
         fuentes=dict(vp=('https://valenciaplaza.com/izquierda-consuma-fracaso-diputacion-valencia-sera-gobernada-pp', 'Valencia Plaza'),
                      uh=('https://www.ultimahora.es/noticias/comunidades/2024/03/04/2118179/ens-uneix-esta-contento-gobierno-diputacion-dice-pspv-les-contactado-para-negociar.html', 'Europa Press en Última Hora'),
                      deb=('https://www.eldebate.com/espana/comunidad-valenciana/20260616/abstencion-vox-permite-psoe-compromis-reprobar-vicepresidenta-diputacion-valencia_429434.html', 'El Debate')),
-        externas=[('el PP sacó 13 de los 31 diputados', None), ('La izquierda y la derecha empataron a 15', 'vp')],
+        externas=[('La izquierda y la derecha empataron a 15', 'vp')],
+        cifras=[('el PP sacó 13', '13', 'dip_PP'), ('13 de los 31 diputados', '31', 'diputados'), ('el PSPV-PSOE, 12', '12', 'dip_P_S_V_P_S_O_E'),
+                ('Compromís, 3', '3', 'dip_ACORD_PER_GUANYAR'), ('Vox, 2', '2', 'dip_VOX'), ('Ens Uneix, 1', '1', 'dip_ENS_UNEIX')],
         faq_gob='Vicent Mompó (PP), elegido en julio de 2023 con los votos del PP y de Vox. Gobierna con Ens Uneix, que tiene la vicepresidencia.',
     ),
     '41': dict(
@@ -109,6 +111,8 @@ TX = {
                      cs=('https://www.canalsur.es/noticias/andalucia/sevilla/javier-fernandez-elegido-presidente-de-la-diputacion-de-sevilla/1949672.html', 'Canal Sur'),
                      dip=('https://www.dipusevilla.es/comunicacion/noticias/La-Diputacion-de-Sevilla-arranca-hoy-el-Mandato-2023-2027-presidida-por-Javier-Fernandez-y-con-31-diputados-y-diputadas-de-los-que-21-son-nuevos/', 'Diputación de Sevilla')),
         externas=[('los otros 16 diputados', 'cs'), ('con los 15 votos del PSOE', 'cs')],
+        cifras=[('el PSOE sacó 15', '15', 'dip_PSOE'), ('15 de los 31 diputados', '31', 'diputados'), ('el PP, 11', '11', 'dip_PP'),
+                ('Con Andalucía, 4', '4', 'dip_CON_ANDALUCÍA'), ('y Vox, 1', '1', 'dip_VOX')],
         faq_gob='Javier Fernández (PSOE), alcalde de La Rinconada. En julio de 2023 salió elegido con los 15 votos del PSOE, en minoría.',
     ),
     '15': dict(
@@ -121,6 +125,8 @@ TX = {
             f'y Xosé Regueira (BNG) es el vicepresidente ({f["acta"]}).'),
         fuentes=dict(acta=('https://www.dacoruna.gal/files/3316/9529/4497/AC2707.pdf', 'acta del pleno de la Diputación del 27 de julio de 2023')),
         externas=[('como desde 2015', 'acta')],
+        cifras=[('el PP sacó 14', '14', 'dip_PP'), ('14 de los 31 diputados', '31', 'diputados'), ('el PSdeG-PSOE, 10', '10', 'dip_PSDEG_PSOE'),
+                ('el BNG, 6', '6', 'dip_B_N_G'), ('Veciños, 1', '1', 'dip_AV'), ('suman 16', '16', 'dip_PSDEG_PSOE+dip_B_N_G')],
         faq_gob='Valentín González Formoso (PSdeG), presidente desde 2015, con el BNG en el gobierno (Xosé Regueira es el vicepresidente).',
     ),
 }
@@ -215,10 +221,12 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
     t_g1, t_g2 = nom(g1), nom(g2)
     titulo = (f'El {t_g1} ganó en {gan[g1]} de los {nm} municipios de {pv} en mayo de 2023; el {t_g2}, en {gan[g2]}'
               if not T.get('titulo') else T['titulo'])
-    titulo = titulo.replace('el Compromís', 'Compromís')
+    C(f'ganó en {gan[g1]} de los', str(gan[g1]), f'gan_{sv(g1)}')
+    C(f'de los {nm} municipios de {pv}', str(nm), 'municipios')
     k_dip = D[0]
     entr = (f'Sumando todos los votos, el {t_g1} sacó el {n(V["pct_" + sv(g1)], 1)} % de los votos y {n(esc[g1])} concejales; '
             f'el {t_g2}, el {n(V["pct_" + sv(g2)], 1)} % y {n(esc[g2])}. Así quedó la diputación, y así se juega el 23-M.')
+    C(f'y {n(esc[g1])} concejales; el', n(esc[g1]), f'esc_{sv(g1)}')
     if orden[0] != g1:   # el que más municipios gana no es el más votado
         pass
     P = []
@@ -267,7 +275,6 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
              '<div class="legend">' + ''.join(f'<span><i class="sw" style="background:{col(k)}"></i>{esc_(nom(k))}</span>' for k in leyenda_k) + '</div>'
              '<div class="src">Fuente: Ministerio del Interior (municipales de 2023, datos oficiales por municipio). Cálculo propio. '
              'Empates en gris.</div></figure>')
-    C(f'el {t_g1} en {gan[g1]} municipios', str(gan[g1]), f'gan_{sv(g1)}')
     # tabla por partido
     filas = ''.join(f'<tr><td><i class="sw" style="background:{col(k)};display:inline-block;width:.7em;height:.7em;margin-right:.35em"></i>{esc_(nom(k))}</td>'
                     f'<td class="n">{gan[k]}</td><td class="n">{may[k]}</td><td class="n">{n(esc[k])}</td><td class="n">{n(vot[k])}</td>'
@@ -281,6 +288,10 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
     # diputación
     h.append(f'<h2>La Diputación {de}</h2>')
     g = T['gobierno'](fu)
+    for fr, ci, va in T['cifras']:
+        if '+' in va:
+            V[va] = sum(V[x] for x in va.split('+'))
+        C(fr, ci, va)
     h.append(f'<p data-tipo="contexto">La diputación no se vota en una urna propia: sus diputados salen de los votos de las municipales, partido '
              f'judicial a partido judicial. Cada partido judicial tiene un número fijo de diputados, según su población, y se los reparten, con la ley '
              f'D\'Hondt, los partidos que sacaron algún concejal en él (<a href="https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672">artículos 204 '
@@ -382,7 +393,8 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
     ruta = f'actualidad/src/resumenes/datos/provincias_23m/{slug}.json'
     decl = dict(pieza=slug, cifras=[dict(texto=fix(f), cifra=c, calculo=f"json('{ruta}')['variables']['{v}']") for f, c, v in cifras],
                 externas=[dict(texto=fix(t), fuente=T['fuentes'][k][0] if k else INTERIOR[0]) for t, k in T['externas']],
-                ignorar=[])
+                ignorar=[dict(texto='el 23-M', motivo='nombre de la elección del 23 de mayo de 2027'),
+                         dict(texto='artículos 204 a 206', motivo='artículos de la Ley Electoral')])
     (RAIZ / f'actualidad/verificacion/{slug}.json').write_text(json.dumps(decl, ensure_ascii=False, indent=2), encoding='utf-8')
     print(slug, '|', titulo, '|', entr)
 

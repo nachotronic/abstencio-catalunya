@@ -2,6 +2,21 @@
   "pieza": "provincia-valencia-municipales-23m",
   "cifras": [
     {
+      "texto": "ganó en 101 de los",
+      "cifra": "101",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "de los 266 municipios de la provincia de Valencia",
+      "cifra": "266",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "y 1031 concejales; el",
+      "cifra": "1031",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
       "texto": "fue la del PP en 101",
       "cifra": "101",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_PP']"
@@ -97,14 +112,39 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['participacion']"
     },
     {
-      "texto": "el PP en 101 municipios",
-      "cifra": "101",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_PP']"
-    },
-    {
       "texto": "Los partidos en los 266 municipios",
       "cifra": "266",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "13 de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PSPV-PSOE, 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['dip_P_S_V_P_S_O_E']"
+    },
+    {
+      "texto": "Compromís, 3",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['dip_ACORD_PER_GUANYAR']"
+    },
+    {
+      "texto": "Vox, 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['dip_VOX']"
+    },
+    {
+      "texto": "Ens Uneix, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['dip_ENS_UNEIX']"
     },
     {
       "texto": "hay 9 partidos judiciales y 31 diputados",
@@ -154,13 +194,18 @@
   ],
   "externas": [
     {
-      "texto": "el PP sacó 13 de los 31 diputados",
-      "fuente": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/"
-    },
-    {
       "texto": "La izquierda y la derecha empataron a 15",
       "fuente": "https://valenciaplaza.com/izquierda-consuma-fracaso-diputacion-valencia-sera-gobernada-pp"
     }
   ],
-  "ignorar": []
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
 }

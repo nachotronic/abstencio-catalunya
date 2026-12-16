@@ -2,6 +2,21 @@
   "pieza": "provincia-a-coruna-municipales-23m",
   "cifras": [
     {
+      "texto": "ganó en 52 de los",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "de los 93 municipios de la provincia de A Coruña",
+      "cifra": "93",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "y 519 concejales; el",
+      "cifra": "519",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
       "texto": "fue la del PP en 52",
       "cifra": "52",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_PP']"
@@ -82,14 +97,39 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['participacion']"
     },
     {
-      "texto": "el PP en 52 municipios",
-      "cifra": "52",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_PP']"
-    },
-    {
       "texto": "Los partidos en los 93 municipios",
       "cifra": "93",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['municipios']"
+    },
+    {
+      "texto": "el PP sacó 14",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['dip_PP']"
+    },
+    {
+      "texto": "14 de los 31 diputados",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['diputados']"
+    },
+    {
+      "texto": "el PSdeG-PSOE, 10",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['dip_PSDEG_PSOE']"
+    },
+    {
+      "texto": "el BNG, 6",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['dip_B_N_G']"
+    },
+    {
+      "texto": "Veciños, 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['dip_AV']"
+    },
+    {
+      "texto": "suman 16",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['dip_PSDEG_PSOE+dip_B_N_G']"
     },
     {
       "texto": "hay 7 partidos judiciales y 31 diputados",
@@ -148,5 +188,14 @@
       "fuente": "https://www.dacoruna.gal/files/3316/9529/4497/AC2707.pdf"
     }
   ],
-  "ignorar": []
+  "ignorar": [
+    {
+      "texto": "el 23-M",
+      "motivo": "nombre de la elección del 23 de mayo de 2027"
+    },
+    {
+      "texto": "artículos 204 a 206",
+      "motivo": "artículos de la Ley Electoral"
+    }
+  ]
 }
