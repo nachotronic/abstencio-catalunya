@@ -1238,6 +1238,10 @@
     [...selV.options].forEach(o => { if (!E.includes(o.value)) o.remove(); });
     if (!E.includes(st.v)) { st.v = 'gana'; selV.value = 'gana'; sync(); }
   }
+  // El recuadro del 29N de España (titular, barra de escaños), fuera de la portada (Nacho, 16-12-2026: «Todo esto tiene
+  // que ir fuera de portada»). La portada lo marca con data-sin-espana; el recuadro sigue para el resumen de un municipio
+  // (?t=, resumenMun) y en el mapa insertable.
+  function muestraDirecto() { const b = $('#directo'); if (b && (!('sinEspana' in b.dataset) || TMUN)) b.hidden = false; }
   function jornada() {
     if (jornadaHecha) return; jornadaHecha = true;
     const mapa = document.getElementById('mapa'); if (!mapa || !mapa.parentNode || !document.querySelector('section.votar-29n')) return;
@@ -1377,7 +1381,7 @@
     if (!nat.ce) {   // antes del escrutinio, el recuadro solo enseña los avances de participación, si los hay
       const av = F.avances && F.avances.es ? F.avances.es.filter(x => x != null) : [], me = F.avances && F.avances.mesas;
       if ((!av.length && !(me && me.constituidas)) || !$('#directo')) return;
-      $('#directo').hidden = false; jornada(); soloElectorales();
+      muestraDirecto(); jornada(); soloElectorales();
       $('#d-nombre').textContent = META.directo.nombre || y;
       verEsc(false);   // antes de las 21:00 (sin escrutinio) no se enseña «Escrutado 0,0 %», solo la participación
       $('#d-estado').textContent = av.length ? `${av.length > 1 ? '2.º' : '1.er'} avance de Interior, sin voto por correo`
@@ -1444,7 +1448,7 @@
     selE.value = st.y;
     // Si el mapa sigue en la vista inicial, se reencaja después de mostrar el recuadro, que le quita alto
     const h0 = HOME(), enCasa = Math.abs(view.zoom - h0.zoom) < .01 && Math.abs(view.longitude - h0.longitude) < 1e-6;
-    const box = $('#directo'); box.hidden = false; jornada(); soloElectorales();
+    muestraDirecto(); jornada(); soloElectorales();
     const h1 = HOME(); if (enCasa && h1.zoom !== view.zoom) { view = { ...view, ...h1 }; dk.setProps({ initialViewState: view }); }
     $('#d-nombre').textContent = (F.simulacro ? 'Simulacro con datos del 23J · ' : '') + (META.directo.nombre || y);
     verEsc(true); titularAvance(null); try { PAGP[y] = partFinal(F); barrasFinal(PAGP[y], F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0)); } catch (x) { delete PAGP[y]; barrasCCAA(null); } $('#d-esc').textContent = pctEsc(F.escrutado ?? (nat.ct ? nat.ce / nat.ct : 0));
