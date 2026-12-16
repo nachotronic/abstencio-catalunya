@@ -1408,6 +1408,10 @@
   "figura": 0
  },
  {
+  "slug": "adra-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "aguilas-municipales-23m",
   "figura": 0
  },
@@ -1421,6 +1425,10 @@
  },
  {
   "slug": "albacete-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "alboraia-municipales-23m",
   "figura": 0
  },
  {
@@ -1460,7 +1468,15 @@
   "figura": 0
  },
  {
+  "slug": "algemesi-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "alhaurin-de-la-torre-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "alhaurin-el-grande-municipales-23m",
   "figura": 0
  },
  {
@@ -1477,6 +1493,18 @@
  },
  {
   "slug": "almeria-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "almonte-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "almunecar-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "altea-municipales-23m",
   "figura": 0
  },
  {
@@ -1509,6 +1537,10 @@
  },
  {
   "slug": "arganda-del-rey-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "armilla-municipales-23m",
   "figura": 0
  },
  {
@@ -1616,6 +1648,14 @@
   "figura": 0
  },
  {
+  "slug": "calahorra-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "calp-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "calvia-municipales-23m",
   "figura": 0
  },
@@ -1632,6 +1672,18 @@
   "figura": 0
  },
  {
+  "slug": "candelaria-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "cangas-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "caravaca-de-la-cruz-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "carballo-municipales-23m",
   "figura": 0
  },
@@ -1645,6 +1697,10 @@
  },
  {
   "slug": "cartama-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "castellar-del-valles-municipales-23m",
   "figura": 0
  },
  {
@@ -1676,6 +1732,10 @@
   "figura": 0
  },
  {
+  "slug": "ciempozuelos-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "cieza-municipales-23m",
   "figura": 0
  },
@@ -1685,6 +1745,10 @@
  },
  {
   "slug": "ciutadella-de-menorca-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "coin-municipales-23m",
   "figura": 0
  },
  {
@@ -1720,6 +1784,10 @@
   "figura": 0
  },
  {
+  "slug": "cullera-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "culleredo-municipales-23m",
   "figura": 0
  },
@@ -1748,6 +1816,10 @@
   "figura": 0
  },
  {
+  "slug": "eibar-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "eivissa-municipales-23m",
   "figura": 0
  },
@@ -1757,6 +1829,10 @@
  },
  {
   "slug": "el-ejido-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "el-masnou-municipales-23m",
   "figura": 0
  },
  {
@@ -1809,6 +1885,10 @@
  },
  {
   "slug": "galapagar-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "galdar-municipales-23m",
   "figura": 0
  },
  {
@@ -1868,6 +1948,10 @@
   "figura": 0
  },
  {
+  "slug": "ibi-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "igualada-municipales-23m",
   "figura": 0
  },
@@ -1896,6 +1980,10 @@
   "figura": 0
  },
  {
+  "slug": "jumilla-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "la-laguna-municipales-23m",
   "figura": 0
  },
@@ -1909,6 +1997,10 @@
  },
  {
   "slug": "la-orotava-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "la-pobla-de-vallbona-municipales-23m",
   "figura": 0
  },
  {
@@ -1936,6 +2028,10 @@
   "figura": 0
  },
  {
+  "slug": "lebrija-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "leganes-municipales-23m",
   "figura": 0
  },
@@ -1957,6 +2053,10 @@
  },
  {
   "slug": "lleida-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "lliria-municipales-23m",
   "figura": 0
  },
  {
@@ -2044,6 +2144,10 @@
   "figura": 0
  },
  {
+  "slug": "mejorada-del-campo-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "melilla-municipales-23m",
   "figura": 0
  },
@@ -2072,11 +2176,19 @@
   "figura": 0
  },
  {
+  "slug": "molins-de-rei-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "mollet-del-valles-municipales-23m",
   "figura": 0
  },
  {
   "slug": "montcada-i-reixac-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "moron-de-la-frontera-municipales-23m",
   "figura": 0
  },
  {
@@ -2108,11 +2220,27 @@
   "figura": 0
  },
  {
+  "slug": "novelda-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "oleiros-municipales-23m",
   "figura": 0
  },
  {
+  "slug": "olesa-de-montserrat-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "oliva-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "olot-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "onda-municipales-23m",
   "figura": 0
  },
  {
@@ -2132,6 +2260,10 @@
   "figura": 0
  },
  {
+  "slug": "paiporta-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "palencia-municipales-23m",
   "figura": 0
  },
@@ -2144,6 +2276,10 @@
   "figura": 0
  },
  {
+  "slug": "paracuellos-de-jarama-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "parla-municipales-23m",
   "figura": 0
  },
@@ -2153,6 +2289,10 @@
  },
  {
   "slug": "petrer-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "pielagos-municipales-23m",
   "figura": 0
  },
  {
@@ -2208,7 +2348,23 @@
   "figura": 0
  },
  {
+  "slug": "quart-de-poblet-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "redondela-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "reus-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "riba-roja-de-turia-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "ribeira-municipales-23m",
   "figura": 0
  },
  {
@@ -2304,6 +2460,10 @@
   "figura": 0
  },
  {
+  "slug": "sant-andreu-de-la-barca-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "sant-antoni-de-portmany-municipales-23m",
   "figura": 0
  },
@@ -2320,6 +2480,10 @@
   "figura": 0
  },
  {
+  "slug": "sant-joan-d-alacant-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "sant-joan-despi-municipales-23m",
   "figura": 0
  },
@@ -2329,6 +2493,10 @@
  },
  {
   "slug": "sant-pere-de-ribes-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "sant-vicenc-dels-horts-municipales-23m",
   "figura": 0
  },
  {
@@ -2345,6 +2513,10 @@
  },
  {
   "slug": "santa-lucia-de-tirajana-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "santa-perpetua-de-mogoda-municipales-23m",
   "figura": 0
  },
  {
@@ -2369,6 +2541,10 @@
  },
  {
   "slug": "sesena-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "sestao-municipales-23m",
   "figura": 0
  },
  {
@@ -2416,6 +2592,10 @@
   "figura": 0
  },
  {
+  "slug": "tomares-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "tomelloso-municipales-23m",
   "figura": 0
  },
@@ -2429,6 +2609,10 @@
  },
  {
   "slug": "torrelavega-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "torrelodones-municipales-23m",
   "figura": 0
  },
  {
@@ -2484,6 +2668,10 @@
   "figura": 0
  },
  {
+  "slug": "valls-municipales-23m",
+  "figura": 0
+ },
+ {
   "slug": "velez-malaga-municipales-23m",
   "figura": 0
  },
@@ -2517,6 +2705,14 @@
  },
  {
   "slug": "vilanova-i-la-geltru-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "villanueva-de-la-serena-municipales-23m",
+  "figura": 0
+ },
+ {
+  "slug": "villarrobledo-municipales-23m",
   "figura": 0
  },
  {

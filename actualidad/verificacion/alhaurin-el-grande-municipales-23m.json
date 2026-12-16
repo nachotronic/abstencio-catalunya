@@ -1,0 +1,365 @@
+{
+  "pieza": "alhaurin-el-grande-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 9 de las 13 secciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 9 de las 13 secciones de Alhaurín",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 40,1 % y 9 de 21 concejales;",
+      "cifra": "40,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 40,1 % y 9 de 21 concejales; 100%",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 40,1 % y 9 de 21 concejales; 100% Alhaurín,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "concejales; 100% Alhaurín, 6, y el PSOE, 3. En el",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "100% Alhaurín, 6, y el PSOE, 3. En el 29N, el PP fue",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 36,7 %.",
+      "cifra": "36,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "del PP de Antonia Ledesma: 3.880 votos, el 40,1 % de",
+      "cifra": "3.880",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Ledesma: 3.880 votos, el 40,1 % de los válidos, y",
+      "cifra": "40,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "40,1 % de los válidos, y 9 de los 21 concejales.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de los válidos, y 9 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "en el pleno 100% Alhaurín (26,8 %, 6), el PSOE (15,5",
+      "cifra": "26,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_100% ALHAURÍN_pct\"])"
+    },
+    {
+      "texto": "pleno 100% Alhaurín (26,8 %, 6), el PSOE (15,5 %, 3),",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_100% ALHAURÍN_esc\"])"
+    },
+    {
+      "texto": "Alhaurín (26,8 %, 6), el PSOE (15,5 %, 3), Con Andalucía",
+      "cifra": "15,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "(26,8 %, 6), el PSOE (15,5 %, 3), Con Andalucía (8,6",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "(15,5 %, 3), Con Andalucía (8,6 %, 2) y Vox (7,9 %,",
+      "cifra": "8,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "3), Con Andalucía (8,6 %, 2) y Vox (7,9 %, 1). La",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "Andalucía (8,6 %, 2) y Vox (7,9 %, 1). La mayoría absoluta",
+      "cifra": "7,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(8,6 %, 2) y Vox (7,9 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "el PSOE y Con Andalucía: 6 + 3 + 2, los 11 de la",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "PSOE y Con Andalucía: 6 + 3 + 2, los 11 de la mayoría",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "y Con Andalucía: 6 + 3 + 2, los 11 de la mayoría",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_esc\"])"
+    },
+    {
+      "texto": "Andalucía: 6 + 3 + 2, los 11 de la mayoría absoluta.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "es el del PP en 2003: el 61,0 %.",
+      "cifra": "61,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"hist\"][\"2003\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 9 de las 13 secciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 9 de las 13 secciones censales;",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "censales; 100% Alhaurín, en 3, y en 1 hubo empate.",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"100% ALHAURÍN\"])"
+    },
+    {
+      "texto": "100% Alhaurín, en 3, y en 1 hubo empate. Toca una",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"EMPATE\"])"
+    },
+    {
+      "texto": "Alhaurín el Grande, con el 36,7 %, por delante de Vox",
+      "cifra": "36,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "36,7 %, por delante de Vox (30,7 %), el PSOE (18,8 %)",
+      "cifra": "30,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (30,7 %), el PSOE (18,8 %) y Adelante Andalucía",
+      "cifra": "18,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (6,8 %). El PP ganó en 12",
+      "cifra": "6,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (6,8 %). El PP ganó en 12 de las 14 secciones;",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 12 de las 14 secciones; el PSOE,",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"secciones_g26\"])"
+    },
+    {
+      "texto": "14 secciones; el PSOE, en 1, y Vox, en 1. Generales",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables']['sec_gana_g26']['PSOE']"
+    },
+    {
+      "texto": "el PSOE, en 1, y Vox, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables']['sec_gana_g26']['VOX']"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "en Alhaurín el Grande en 10; el PP, en 6, y Vox,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el Grande en 10; el PP, en 6, y Vox, en 1 (nov. 2019).",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "10; el PP, en 6, y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables']['gen_cuenta']['VOX']"
+    },
+    {
+      "texto": "generales más cercanas en 9 de las 12 elecciones",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 9 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 58,7 % del censo, 9,4 puntos",
+      "cifra": "58,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 58,7 % del censo, 9,4 puntos menos que en",
+      "cifra": "9,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 58,2 % del censo; en el de",
+      "cifra": "58,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 53,8 %. Son datos de barrios,",
+      "cifra": "53,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Alhaurín el Grande tenía 16.859 habitantes en 1996 y",
+      "cifra": "16.859",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "16.859 habitantes en 1996 y 28.126 en el padrón oficial",
+      "cifra": "28.126",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 66,8 % más. Es la 300.ª ciudad",
+      "cifra": "66,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 17.331 euros, está por debajo",
+      "cifra": "17.331",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 25,8 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 25,8 % de sus vecinos nació",
+      "cifra": "25,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 18,2 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 18,2 % de los mayores de",
+      "cifra": "18,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 28.126 habitantes en el padrón",
+      "cifra": "28.126",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "Alhaurín el Grande elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Alhaurín el Grande, de 16.859 a 28.126 habitantesPoblación",
+      "cifra": "16.859",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Alhaurín el Grande, de 16.859 a 28.126 habitantesPoblación",
+      "cifra": "28.126",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/alhaurin-el-grande-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "el Grande, pero gobierna 100% Alhaurín",
+      "motivo": "nombre de la lista"
+    },
+    {
+      "texto": "40,1 % y 9 de 21 concejales; 100% Alhaurín, 6, y el PSOE,",
+      "motivo": "nombre de la lista"
+    },
+    {
+      "texto": "Entraron también en el pleno 100% Alhaurín (26,8 %, 6),",
+      "motivo": "nombre de la lista"
+    },
+    {
+      "texto": "Anthony Bermúdez, de 100% Alhaurín, es alcalde",
+      "motivo": "nombre de la lista"
+    },
+    {
+      "texto": "alcalde Anthony Bermúdez, de 100% Alhaurín (Wikipedia,",
+      "motivo": "nombre de la lista"
+    },
+    {
+      "texto": "las 13 secciones censales; 100% Alhaurín, en 3, y en",
+      "motivo": "nombre de la lista"
+    },
+    {
+      "texto": "18,2 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

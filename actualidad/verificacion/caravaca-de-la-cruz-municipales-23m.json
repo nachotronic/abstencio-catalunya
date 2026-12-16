@@ -1,0 +1,291 @@
+{
+  "pieza": "caravaca-de-la-cruz-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en las 26 secciones de Caravaca",
+      "cifra": "26",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "de la Cruz; en el 29N, en 23",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 67,2 % y 15 de 21 concejales;",
+      "cifra": "67,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 67,2 % y 15 de 21 concejales; el",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 67,2 % y 15 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 5, y Vox, 1. En el 29N,",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "concejales; el PSOE, 5, y Vox, 1. En el 29N, el PP fue",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 46,5 %.",
+      "cifra": "46,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "de José Francisco García: 8.908 votos, el 67,2 % de",
+      "cifra": "8.908",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Francisco García: 8.908 votos, el 67,2 % de los válidos, y",
+      "cifra": "67,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "67,2 % de los válidos, y 15 de los 21 concejales.",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 15 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (25,9 %, 5) y Vox (5,8 %,",
+      "cifra": "25,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (25,9 %, 5) y Vox (5,8 %, 1). La",
+      "cifra": "5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "el PSOE (25,9 %, 5) y Vox (5,8 %, 1). La mayoría absoluta",
+      "cifra": "5,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(25,9 %, 5) y Vox (5,8 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_VOX_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta: 15 de los 21 concejales",
+      "cifra": "15",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 15 de los 21 concejales (Wikipedia).",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 2023: el 67,2 %.",
+      "cifra": "67,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"hist\"][\"2023\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "la lista más votada en las 26 secciones censales.",
+      "cifra": "26",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "votado en Caravaca, con el 46,5 %, por delante del PSOE",
+      "cifra": "46,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (25,5 %), Vox (21,8 %) y Frente",
+      "cifra": "25,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (25,5 %), Vox (21,8 %) y Frente Amplio (2,7",
+      "cifra": "21,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(21,8 %) y Frente Amplio (2,7 %). El PP ganó en 23",
+      "cifra": "2,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (2,7 %). El PP ganó en 23 de las 26 secciones;",
+      "cifra": "23",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 23 de las 26 secciones; el PSOE,",
+      "cifra": "26",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "26 secciones; el PSOE, en 2, y Vox, en 1. Generales",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "el PSOE, en 2, y Vox, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"VOX\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "más votado en Caravaca en 9; el PSOE, en 6, y la",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "Caravaca en 9; el PSOE, en 6, y la UCD, en 2 (1977",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "PSOE, en 6, y la UCD, en 2 (1977 y 1979).",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"gen_cuenta\"][\"UCD\"])"
+    },
+    {
+      "texto": "generales más cercanas en las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables']['part_n']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 68,0 % del censo, 3,8 puntos",
+      "cifra": "68,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 68,0 % del censo, 3,8 puntos menos que en",
+      "cifra": "3,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 64,4 % del censo; en el de",
+      "cifra": "64,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 69,3 %. Son datos de barrios,",
+      "cifra": "69,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Caravaca tenía 21.824 habitantes en 1996 y",
+      "cifra": "21.824",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "21.824 habitantes en 1996 y 26.482 en el padrón oficial",
+      "cifra": "26.482",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 21,3 % más. Es la 321.ª ciudad",
+      "cifra": "21,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 19.002 euros, está por debajo",
+      "cifra": "19.002",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 14,2 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 14,2 % de sus vecinos nació",
+      "cifra": "14,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 25,4 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 25,4 % de los mayores de",
+      "cifra": "25,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 26.482 habitantes en el padrón",
+      "cifra": "26.482",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "de 2026, Caravaca elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Caravaca de la Cruz, de 21.824 a 26.482 habitantesPoblación",
+      "cifra": "21.824",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Caravaca de la Cruz, de 21.824 a 26.482 habitantesPoblación",
+      "cifra": "26.482",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/caravaca-de-la-cruz-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "25,4 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

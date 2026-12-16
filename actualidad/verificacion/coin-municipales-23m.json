@@ -1,0 +1,326 @@
+{
+  "pieza": "coin-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó en 13 de las 14 secciones",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "El PP ganó en 13 de las 14 secciones de Coín y",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "PP sacó en mayo de 2023 el 49,4 % y 11 de 21 concejales;",
+      "cifra": "49,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 49,4 % y 11 de 21 concejales; el",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 49,4 % y 11 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 6, y Unión Andalucista,",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "PSOE, 6, y Unión Andalucista, 2. En el 29N, el PP fue",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_UA_esc\"])"
+    },
+    {
+      "texto": "también el más votado, con el 36,6 %.",
+      "cifra": "36,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Francisco Javier Santos: 4.662 votos, el 49,4 % de",
+      "cifra": "4.662",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Javier Santos: 4.662 votos, el 49,4 % de los válidos, y",
+      "cifra": "49,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "49,4 % de los válidos, y 11 de los 21 concejales.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 11 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (27,4 %, 6), Unión Andalucista",
+      "cifra": "27,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_PSOE-A_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (27,4 %, 6), Unión Andalucista",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_PSOE-A_esc\"])"
+    },
+    {
+      "texto": "%, 6), Unión Andalucista (8,5 %, 2), Con Andalucía",
+      "cifra": "8,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_UA_pct\"])"
+    },
+    {
+      "texto": "Unión Andalucista (8,5 %, 2), Con Andalucía (7,1",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_UA_esc\"])"
+    },
+    {
+      "texto": "(8,5 %, 2), Con Andalucía (7,1 %, 1) y Vox (6,2 %,",
+      "cifra": "7,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_CON ANDALUCÍA_pct\"])"
+    },
+    {
+      "texto": "2), Con Andalucía (7,1 %, 1) y Vox (6,2 %, 1). La",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "Andalucía (7,1 %, 1) y Vox (6,2 %, 1). La mayoría absoluta",
+      "cifra": "6,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_VOX_pct\"])"
+    },
+    {
+      "texto": "(7,1 %, 1) y Vox (6,2 %, 1). La mayoría absoluta",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables']['m23_VOX_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta: 11 de los 21 concejales",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "mayoría absoluta: 11 de los 21 concejales (Wikipedia).",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Partido Andalucista en 1995: el 55,8 %.",
+      "cifra": "55,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"hist\"][\"1995\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 13 de las 14 secciones",
+      "cifra": "13",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PP\"])"
+    },
+    {
+      "texto": "lista más votada en 13 de las 14 secciones censales;",
+      "cifra": "14",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "más votado en Coín, con el 36,6 %, por delante de Vox",
+      "cifra": "36,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "36,6 %, por delante de Vox (28,5 %), el PSOE (17,0 %)",
+      "cifra": "28,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "de Vox (28,5 %), el PSOE (17,0 %) y Adelante Andalucía",
+      "cifra": "17,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "%) y Adelante Andalucía (10,3 %). El PP ganó en 12",
+      "cifra": "10,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"g26_AA_pct\"])"
+    },
+    {
+      "texto": "Andalucía (10,3 %). El PP ganó en 12 de las 14 secciones;",
+      "cifra": "12",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 12 de las 14 secciones; el PSOE,",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "14 secciones; el PSOE, en 1, y Vox, en 1. Generales",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables']['sec_gana_g26']['VOX']"
+    },
+    {
+      "texto": "el PSOE, en 1, y Vox, en 1. Generales y municipales",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables']['sec_gana_g26']['VOX']"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Coín en 10; el PP, en 6, y Vox,",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "en Coín en 10; el PP, en 6, y Vox, en 1 (nov. 2019).",
+      "cifra": "6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "10; el PP, en 6, y Vox, en 1 (nov. 2019).",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"gen_cuenta\"][\"VOX\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 60,2 % del censo, 6,5 puntos",
+      "cifra": "60,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 60,2 % del censo, 6,5 puntos menos que en",
+      "cifra": "6,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 54,7 % del censo; en el de",
+      "cifra": "54,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 60,6 %. Son datos de barrios,",
+      "cifra": "60,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Coín tenía 17.572 habitantes en 1996 y",
+      "cifra": "17.572",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "17.572 habitantes en 1996 y 27.266 en el padrón oficial",
+      "cifra": "27.266",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 55,2 % más. Es la 310.ª ciudad",
+      "cifra": "55,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 17.729 euros, está por debajo",
+      "cifra": "17.729",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 25,6 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 25,6 % de sus vecinos nació",
+      "cifra": "25,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 19,6 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 19,6 % de los mayores de",
+      "cifra": "19,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 27.266 habitantes en el padrón",
+      "cifra": "27.266",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Coín elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Coín, de 17.572 a 27.266 habitantesPoblación",
+      "cifra": "17.572",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Coín, de 17.572 a 27.266 habitantesPoblación",
+      "cifra": "27.266",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/coin-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "19,6 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

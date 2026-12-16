@@ -1,0 +1,336 @@
+{
+  "pieza": "oliva-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Projecte Oliva ganó en 16 de las 18 secciones",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PRO OLIVA\"])"
+    },
+    {
+      "texto": "Projecte Oliva ganó en 16 de las 18 secciones de Oliva;",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "en el 29N, el PP ganó en 10",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables']['sec_gana_g26']['PP']"
+    },
+    {
+      "texto": "Oliva sacó en mayo de 2023 el 42,3 % y 10 de 21 concejales;",
+      "cifra": "42,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "mayo de 2023 el 42,3 % y 10 de 21 concejales; el",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "de 2023 el 42,3 % y 10 de 21 concejales; el PSOE,",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "de 21 concejales; el PSOE, 4, y Compromís, 3. En",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_g2_esc\"])"
+    },
+    {
+      "texto": "el PSOE, 4, y Compromís, 3. En el 29N, el PP fue",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "fue el más votado, con el 30,1 %.",
+      "cifra": "30,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "Oliva de Yolanda Pastor: 5.126 votos, el 42,3 % de",
+      "cifra": "5.126",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_g1_votos\"])"
+    },
+    {
+      "texto": "Yolanda Pastor: 5.126 votos, el 42,3 % de los válidos, y",
+      "cifra": "42,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_g1_pct\"])"
+    },
+    {
+      "texto": "42,3 % de los válidos, y 10 de los 21 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "los válidos, y 10 de los 21 concejales. Entraron",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "también en el pleno el PSOE (18,7 %, 4), Compromís (15,9",
+      "cifra": "18,7",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_PSOE_pct\"])"
+    },
+    {
+      "texto": "el pleno el PSOE (18,7 %, 4), Compromís (15,9 %,",
+      "cifra": "4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_PSOE_esc\"])"
+    },
+    {
+      "texto": "PSOE (18,7 %, 4), Compromís (15,9 %, 3), el PP (10,4 %,",
+      "cifra": "15,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_pct\"])"
+    },
+    {
+      "texto": "%, 4), Compromís (15,9 %, 3), el PP (10,4 %, 2)",
+      "cifra": "3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_ACORD PER GUANYAR_esc\"])"
+    },
+    {
+      "texto": "Compromís (15,9 %, 3), el PP (10,4 %, 2) y Unión de Ciudadanos",
+      "cifra": "10,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_PP_pct\"])"
+    },
+    {
+      "texto": "(15,9 %, 3), el PP (10,4 %, 2) y Unión de Ciudadanos",
+      "cifra": "2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_PP_esc\"])"
+    },
+    {
+      "texto": "Ciudadanos Independientes (8,3 %, 2). La mayoría absoluta",
+      "cifra": "8,3",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_UCIN_pct\"])"
+    },
+    {
+      "texto": "Ciudadanos Independientes (8,3 %, 2). La mayoría absoluta",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables']['m23_UCIN_esc']"
+    },
+    {
+      "texto": "mayoría absoluta estaba en 11.",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "Ciudadanos Independientes: 10 + 2, 12 de los 21 concejales.",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_g1_esc\"])"
+    },
+    {
+      "texto": "Ciudadanos Independientes: 10 + 2, 12 de los 21 concejales.",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables']['m23_UCIN_esc']"
+    },
+    {
+      "texto": "Ciudadanos Independientes: 10 + 2, 12 de los 21 concejales.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables']['m23_PRO OLIVA_esc'] + json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables']['m23_UCIN_esc']"
+    },
+    {
+      "texto": "Independientes: 10 + 2, 12 de los 21 concejales. Relevó a",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "es el del PP en 1999: el 47,0 %.",
+      "cifra": "47,0",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"hist\"][\"1999\"][\"l1_pct\"])"
+    },
+    {
+      "texto": "fue la lista más votada en 16 de las 18 secciones",
+      "cifra": "16",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PRO OLIVA\"])"
+    },
+    {
+      "texto": "lista más votada en 16 de las 18 secciones censales;",
+      "cifra": "18",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"secciones\"])"
+    },
+    {
+      "texto": "secciones censales; el PSOE, en 1, y Unión de Ciudadanos",
+      "cifra": "1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"sec_gana_m23\"][\"PSOE\"])"
+    },
+    {
+      "texto": "Ciudadanos Independientes, en 1. Toca una sección para",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables']['sec_gana_m23']['UCIN']"
+    },
+    {
+      "texto": "más votado en Oliva, con el 30,1 %, por delante del PSOE",
+      "cifra": "30,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"g26_g1_pct\"])"
+    },
+    {
+      "texto": "%, por delante del PSOE (29,2 %), Vox (18,9 %) y Frente",
+      "cifra": "29,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"g26_PSOE_pct\"])"
+    },
+    {
+      "texto": "delante del PSOE (29,2 %), Vox (18,9 %) y Frente Amplio (16,4",
+      "cifra": "18,9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"g26_VOX_pct\"])"
+    },
+    {
+      "texto": "(18,9 %) y Frente Amplio (16,4 %). El PP ganó en 10",
+      "cifra": "16,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"g26_FA_pct\"])"
+    },
+    {
+      "texto": "Amplio (16,4 %). El PP ganó en 10 de las 18 secciones;",
+      "cifra": "10",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PP\"])"
+    },
+    {
+      "texto": "%). El PP ganó en 10 de las 18 secciones; el PSOE,",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables']['secciones_g26']"
+    },
+    {
+      "texto": "18 secciones; el PSOE, en 8. Generales y municipales",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"sec_gana_g26\"][\"PSOE\"])"
+    },
+    {
+      "texto": "En las 17 generales desde 1977,",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables']['gen_n']"
+    },
+    {
+      "texto": "el más votado en Oliva en 9; el PSOE, en 8.",
+      "cifra": "9",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PP\"])"
+    },
+    {
+      "texto": "en Oliva en 9; el PSOE, en 8.",
+      "cifra": "8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"gen_cuenta\"][\"PSOE\"])"
+    },
+    {
+      "texto": "generales más cercanas en 11 de las 12 elecciones",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"part_m_menos\"])"
+    },
+    {
+      "texto": "más cercanas en 11 de las 12 elecciones desde 1979.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables']['n_mun']"
+    },
+    {
+      "texto": "desde 1979. En 2023 votó el 68,1 % del censo, 4,2 puntos",
+      "cifra": "68,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_part\"])"
+    },
+    {
+      "texto": "votó el 68,1 % del censo, 4,2 puntos menos que en",
+      "cifra": "4,2",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"dif_part_23\"])"
+    },
+    {
+      "texto": "las municipales de 2023 el 59,6 % del censo; en el de",
+      "cifra": "59,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"part_q1\"])"
+    },
+    {
+      "texto": "censo; en el de más renta, el 69,8 %. Son datos de barrios,",
+      "cifra": "69,8",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"part_q5\"])"
+    },
+    {
+      "texto": "Oliva tenía 20.654 habitantes en 1996 y",
+      "cifra": "20.654",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "20.654 habitantes en 1996 y 27.293 en el padrón oficial",
+      "cifra": "27.293",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "padrón oficial de 2026, un 32,1 % más. Es la 309.ª ciudad",
+      "cifra": "32,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"crec96\"])"
+    },
+    {
+      "texto": "media por unidad de consumo, 19.682 euros, está por debajo",
+      "cifra": "19.682",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"ciudad_renta_uc\"])"
+    },
+    {
+      "texto": "por debajo de la de España (23.526); el 26,4 % de sus vecinos",
+      "cifra": "23.526",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"espana_renta_uc\"])"
+    },
+    {
+      "texto": "la de España (23.526); el 26,4 % de sus vecinos nació",
+      "cifra": "26,4",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"ciudad_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "el conjunto de España, el 19,1 %), y el 25,5 % de los",
+      "cifra": "19,1",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"espana_nacidos_fuera_pct\"])"
+    },
+    {
+      "texto": "España, el 19,1 %), y el 25,5 % de los mayores de",
+      "cifra": "25,5",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"ciudad_est_superior_pct\"])"
+    },
+    {
+      "texto": "superiores (en España, el 33,6 %).",
+      "cifra": "33,6",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"espana_est_superior_pct\"])"
+    },
+    {
+      "texto": "Con 27.293 habitantes en el padrón",
+      "cifra": "27.293",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"pob26\"])"
+    },
+    {
+      "texto": "oficial de 2026, Oliva elegirá 21 concejales en mayo de",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"n_esc27\"])"
+    },
+    {
+      "texto": "con la mayoría absoluta en 11. Es la escala del artículo",
+      "cifra": "11",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"may27\"])"
+    },
+    {
+      "texto": "municipales del 28 de mayo de 2023 (21 en total)",
+      "cifra": "21",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"m23_esc\"])"
+    },
+    {
+      "texto": "Oliva, de 20.654 a 27.293 habitantesPoblación",
+      "cifra": "20.654",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"pob96\"])"
+    },
+    {
+      "texto": "Oliva, de 20.654 a 27.293 habitantesPoblación",
+      "cifra": "27.293",
+      "calculo": "abs(json('actualidad/src/resumenes/datos/ciudades_23m/oliva-municipales-23m.json')['variables'][\"pob26\"])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "25,5 % de los mayores de 15 años tiene estudios",
+      "motivo": "definición del INE (población de 15 años o más)"
+    },
+    {
+      "texto": "Es la escala del artículo 179 de la Ley Electoral;",
+      "motivo": "artículo de la Ley Electoral, no un dato calculado"
+    },
+    {
+      "texto": "Lo que se juega el 23-M",
+      "motivo": "fecha: 23-M (23 de mayo)"
+    },
+    {
+      "texto": "las municipales de 2023 en cinco grupos de secciones",
+      "motivo": "método: quintiles de secciones por renta"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -10227,6 +10227,7 @@ ciudad_generica(
 
 # ------------------------------------------------------------------------------------------- OLESA DE MONTSERRAT
 OLS_WIKI = 'https://es.wikipedia.org/wiki/Olesa_de_Montserrat'
+OLS_25 = 'https://bop.diba.cat/anuncio/descargar-pdf/3786515'
 ciudad_generica(
     '08147', slug='olesa-de-montserrat-municipales-23m', fecha='2026-12-12', encuestas='olesa-de-montserrat', lugar='Olesa de Montserrat',
     corto_nombre='Olesa',
@@ -10237,7 +10238,7 @@ ciudad_generica(
     cortos={'BO': 'Bloc'},
     lista_g1='la del PSC',
     investidura=(f'El PSC fue la lista más votada, pero la alcaldía fue para Jordi Parent (ERC), de 2023 a 2025. Desde 2025 es alcalde Marc Serradó, del Bloc '
-                 f'Olesà-CUP ({lk(OLS_WIKI, "Wikipedia")}).'),
+                 f'Olesà-CUP ({lk(OLS_WIKI, "Wikipedia")}; {lk(OLS_25, "BOP de Barcelona")}).'),
     h2_alcaldes='Muchos alcaldes',
     alcaldes_txt=[
         f'Enric Termens fue alcalde de Olesa en tres etapas, con el PSC y como independiente. Desde 2011 la alcaldía la han tenido el Bloc Olesà, ICV y, desde 2023, '
@@ -10369,6 +10370,7 @@ ciudad_generica(
 PFG_WIKI = 'https://es.wikipedia.org/wiki/Palafrugell'
 PFG_23 = 'https://www.palafrugell.cat/images/business_directory/documents/pla-govern/acord-pacte-investidura-govern-2023-2027.pdf'
 PFG_24 = 'https://ca.wikipedia.org/wiki/Laura_Mill%C3%A1n_Morales'
+PFG_24B = 'https://boe.es/boe/dias/2024/11/02/pdfs/BOE-A-2024-22674.pdf'
 ciudad_generica(
     '17117', slug='palafrugell-municipales-23m', fecha='2026-12-12', encuestas='palafrugell', lugar='Palafrugell',
     alias={'SGDP - TE': 'SGDP', 'SGP -TE': 'SGDP', 'PECP - C': 'ECP', 'PeCP-ECG': 'ECP', 'EJP-EPM': 'EJP', 'EJP-E': 'EJP', 'E-E': 'EJP'},
@@ -10378,8 +10380,8 @@ ciudad_generica(
     cortos={'PSOE': 'PSC', 'SGDP': 'SGdP'},
     lista_g1='la del PSC de Juli Fernández',
     investidura=(f'Juli Fernández (PSC) volvió a la alcaldía en 2023 con {lk(PFG_23, "un pacto con Som Gent del Poble-Tots per l’Empordà")}: 9 + 2, 11 de los 21 '
-                 f'concejales. Cuando pasó a la Generalitat, le relevó Laura Millán (PSC), alcaldesa desde el 8 de octubre de 2024 '
-                 f'({lk(PFG_24, "Viquipèdia")}).'),
+                 f'concejales. Cuando pasó a la Generalitat, le relevó Laura Millán (PSC), que firmaba como alcaldesa '
+                 f'en octubre de 2024 ({lk(PFG_24B, "BOE")}).'),
     h2_alcaldes='Del PSC a ERC y otra vez al PSC',
     alcaldes_txt=[
         f'Lluís Medir fue alcalde de Palafrugell con el PSC de 1983 a 1991 y con la Entesa-Junts per Palafrugell de 2003 a 2011. Josep Piferrer (ERC) '
@@ -10391,7 +10393,7 @@ ciudad_generica(
     fuente_alcaldes=_fa([(PFG_WIKI, 'Wikipedia, Palafrugell'), (PFG_24, 'Viquipèdia, Laura Millán')]),
     fuentes=[(PFG_WIKI, 'Wikipedia, Palafrugell (alcaldes desde 1979)'), (PFG_23, 'Ayuntamiento de Palafrugell, acuerdo de investidura y gobierno 2023-2027'),
              (PFG_24, 'Viquipèdia, Laura Millán')],
-    faq_alcalde='Laura Millán (PSC), alcaldesa desde el 8 de octubre de 2024, tras Juli Fernández. El PSC gobierna con Som Gent del Poble: 9 + 2, 11 de 21 concejales.',
+    faq_alcalde='Laura Millán (PSC), alcaldesa desde octubre de 2024, tras Juli Fernández. El PSC gobierna con Som Gent del Poble: 9 + 2, 11 de 21 concejales.',
     titulo=lambda x: f'El PSC ganó en las {x["C"]["secciones"]} secciones de Palafrugell en mayo de 2023 y otra vez en el 29N',
     entradilla=lambda x: (f'El PSC sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 9 de 21 concejales; ERC, 4, y Junts, 3. Gobierna con Som Gent del '
                           f'Poble. En el 29N, el PSC fue también el más votado, con el {x["p1"](x["C"]["g26_g1_pct"])} %.'),
@@ -11209,6 +11211,7 @@ ciudad_generica(
 )
 # ----------------------------------------------------------------------------------------------- LAS TORRES DE COTILLAS
 TCO_WIKI = 'https://es.wikipedia.org/wiki/Las_Torres_de_Cotillas'
+TCO_23B = 'https://murciaplaza.com/pedro-jose-noguera-pp-toma-las-riendas-de-las-torres-tras-la-dimision-de-la-alcaldesa'
 TCO_23 = 'https://murciaplaza.com/pedro-jose-noguera-pp-toma-las-riendas-de-las-torres-tras-la-dimision-de-la-alcaldesa'
 ciudad_generica(
     '30038', slug='las-torres-de-cotillas-municipales-23m', fecha='2026-12-12', encuestas='las-torres-de-cotillas', lugar='Las Torres de Cotillas',
@@ -11216,7 +11219,7 @@ ciudad_generica(
     nombres={'DLT': 'Defiende Las Torres'},
     lista_g1='la del PSOE de Francisco Jesús López',
     investidura=(f'La lista más votada fue la del PSOE, con 10 concejales, pero el PP se quedó la alcaldía {lk(TCO_23, "con un acuerdo con Vox")}: 7 + 4, 11 de los 21. '
-                 f'María Eugenia Sánchez (PP) dimitió por motivos de salud algo más de un mes después, y desde agosto de 2023 el alcalde es Pedro José Noguera (PP).'),
+                 f'María Eugenia Sánchez (PP) dimitió por motivos de salud algo más de un mes después, y {lk(TCO_23B, "la relevó Pedro José Noguera (PP)")}.'),
     h2_alcaldes='Un vaivén entre el PSOE y el PP',
     alcaldes_txt=[
         f'El PSOE tuvo la alcaldía de Las Torres de Cotillas de 1979 a 1995 y de 1999 a 2003; el PP, de 1995 a 1999 y de 2003 a 2019, con Domingo Coronado durante '
@@ -11231,7 +11234,7 @@ ciudad_generica(
     fuente_alcaldes=_fa([(TCO_WIKI, 'Wikipedia, Las Torres de Cotillas')]),
     fuentes=[(TCO_WIKI, 'Wikipedia, Las Torres de Cotillas (alcaldes desde 1979)'),
              (TCO_23, 'Murcia Plaza, Pedro José Noguera (PP) toma las riendas de Las Torres tras la dimisión de la alcaldesa (27 de julio de 2023)')],
-    faq_alcalde='Pedro José Noguera (PP), alcalde desde agosto de 2023, con el PP y Vox: 11 de los 21 concejales. La lista más votada en 2023 fue la del PSOE.',
+    faq_alcalde='Pedro José Noguera (PP), alcalde desde 2023, con el PP y Vox: 11 de los 21 concejales. La lista más votada en 2023 fue la del PSOE.',
     titulo=lambda x: f'El PSOE ganó en {_sec(x, "PSOE")} de las {x["C"]["secciones"]} secciones de Las Torres de Cotillas; en el 29N, el PP ganó en {_sec(x, "PP", "g26")}',
     entradilla=lambda x: (f'El PSOE sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 10 de 21 concejales; el PP, 7, y Vox, 4. En el 29N, el PP fue '
                           f'el más votado, con el {x["p1"](x["C"]["g26_g1_pct"])} %.'),
@@ -11240,6 +11243,7 @@ ciudad_generica(
 )
 # --------------------------------------------------------------------------------------------------------- ESPARREGUERA
 ESG_WIKI = 'https://es.wikipedia.org/wiki/Esparreguera'
+ESG_24 = 'https://www.boe.es/boe/dias/2024/12/21/pdfs/BOE-A-2024-26723.pdf'
 ESG_23 = ('https://esparreguera.cat/recursos/adjunts/document_module_document_link/document/'
           'nota-de-premsa-el-psc-i-erc-presenten-un-acord-sense-linies-vermelles-per-garantir-un-govern-estable-els-propers-4-anys/original/pdf')
 ciudad_generica(
@@ -11250,7 +11254,8 @@ ciudad_generica(
     cortos={'PSOE': 'PSC', 'JUNTS': 'Junts'},
     lista_g1='la del PSC de Eduard Rivas',
     investidura=(f'Eduard Rivas (PSC) empezó en 2023 su tercer mandato, en coalición con ERC ({lk(ESG_23, "Ayuntamiento de Esparreguera, 5 de julio de 2023")}): '
-                 f'8 + 3, 11 de los 21 concejales. Desde 2024 el alcalde es Juan Jurado (PSC) ({lk(ESG_WIKI, "Wikipedia")}).'),
+                 f'8 + 3, 11 de los 21 concejales. Desde 2024 el alcalde es Juan Jurado (PSC) ({lk(ESG_WIKI, "Wikipedia")}; '
+                 f'{lk(ESG_24, "BOE")}).'),
     h2_alcaldes='El PSC, casi siempre',
     alcaldes_txt=[
         f'Joan Serra (PSC) fue alcalde de Esparreguera de 1979 a 1999. Después la alcaldía fue de ICV (1999-2007), del PSC (2007-2011) y de CiU (2011-2015), '
@@ -12079,7 +12084,7 @@ ciudad_generica(
     cortos={'PRYA': 'PRyA'},
     lista_g1='la del PSPV-PSOE de Mario Sánchez',
     investidura=(f'El PSPV-PSOE y el PP empataron a 8 concejales, y Rocío Cortés (PP) fue alcaldesa con el Partido de Requena y Aldeas: 8 + 3, 11 de los 21 '
-                 f'({lk(RQN_WIKI, "Wikipedia")}). El PP rompió el pacto en agosto de 2024, y el 5 de noviembre {lk(RQN_24, "una moción de censura")} del PSPV y '
+                 f'({lk(RQN_WIKI, "Wikipedia")}). El pacto se rompió y el PP quedó en minoría, y el 5 de noviembre de 2024 {lk(RQN_24, "una moción de censura")} del PSPV y '
                  f'el PRyA, con 11 votos, devolvió la alcaldía a Mario Sánchez (PSPV-PSOE).'),
     h2_alcaldes='PSOE y PP, a turnos',
     alcaldes_txt=[
@@ -12098,12 +12103,12 @@ ciudad_generica(
 )
 # ---------------------------------------------------------------------------------------------------------------- LOJA
 LOJ_WIKI = 'https://es.wikipedia.org/wiki/Loja_(Granada)'
-LOJ_25 = 'https://www.ahoragranada.com/etiquetas/joaquin-camacho/'
+LOJ_25 = 'https://www.ahoragranada.com/noticias/joaquin-camacho-dimite-como-alcalde-loja-tras-14-anos-en-el-cargo/'
 ciudad_generica(
     '18122', slug='loja-municipales-23m', fecha='2026-12-12', encuestas='loja', lugar='Loja',
     lista_g1='la del PP de Joaquín Camacho',
     investidura=(f'Joaquín Camacho (PP), alcalde desde 2011, revalidó en 2023 la mayoría absoluta: 13 de los 21 concejales. {lk(LOJ_25, "Dimitió en octubre de 2025")}, '
-                 f'y desde entonces el alcalde es Joaquín Ordóñez (PP) ({lk(LOJ_WIKI, "Wikipedia")}).'),
+                 f'y le relevó Joaquín Ordóñez (PP) ({lk(LOJ_WIKI, "Wikipedia")}).'),
     h2_alcaldes='Del PSOE al PP',
     alcaldes_txt=[
         f'El PSOE tuvo la alcaldía de Loja de 1979 a 1995 y de 1999 a 2011; el PP, de 1995 a 1999 y desde 2011, con Joaquín Camacho hasta 2025 '
@@ -12114,7 +12119,7 @@ ciudad_generica(
               ('Joaquín Ordóñez', 'PP', 'PP', '2025', 'en el cargo')],
     fuente_alcaldes=_fa([(LOJ_WIKI, 'Wikipedia, Loja')]),
     fuentes=[(LOJ_WIKI, 'Wikipedia, Loja (alcaldes desde 1979)'), (LOJ_25, 'Ahora Granada, Joaquín Camacho dimite como alcalde de Loja tras 14 años (octubre de 2025)')],
-    faq_alcalde='Joaquín Ordóñez (PP), alcalde desde octubre de 2025, tras la dimisión de Joaquín Camacho; el PP tiene mayoría absoluta: 13 de los 21 concejales.',
+    faq_alcalde='Joaquín Ordóñez (PP), alcalde desde 2025, tras la dimisión de Joaquín Camacho; el PP tiene mayoría absoluta: 13 de los 21 concejales.',
     titulo=lambda x: f'El PP ganó en {_sec(x, "PP")} de las {x["C"]["secciones"]} secciones de Loja en mayo de 2023; en el 29N, en {_sec(x, "PP", "g26")}',
     entradilla=lambda x: (f'El PP sacó en mayo de 2023 el {x["p1"](x["C"]["m23_g1_pct"])} % y 13 de 21 concejales; el PSOE, 7. En el 29N, el PP fue también el más '
                           f'votado, con el {x["p1"](x["C"]["g26_g1_pct"])} %.'),
@@ -16374,6 +16379,7 @@ ciudad_generica(
 
 # ------------------------------------------------------------------------------------------------------------- ERMUA
 ERM_WIKI = 'https://es.wikipedia.org/wiki/Ermua'
+ERM_24 = 'https://www.ermua.eus/sites/default/files/repositorio-archivos/12-10-2024-1.pdf'
 ciudad_generica(
     '48034', slug='ermua-municipales-23m', fecha='2026-12-12', encuestas='ermua', lugar='Ermua',
     hist_nombres={'PSOE': 'el PSE-EE'}, gen_nombres={'PSOE': 'el PSE-EE'}, nom26={'PSOE': 'el PSE-EE'},
@@ -16382,7 +16388,7 @@ ciudad_generica(
     cortos={'PODEMOS, EZKER ANITZA / IU, ALIANZA VERDE': 'Elkarrekin', 'PODEMOS, EZKER ANITZA-IU, EQUO BERDEAK': 'Elkarrekin'},
     lista_g1='la del PSE-EE de Juan Carlos Abascal',
     investidura=(f'Juan Carlos Abascal (PSE-EE), alcalde desde 2018, siguió en el cargo tras las municipales de 2023. En 2024 le relevó Beatriz Gámiz, '
-                 f'también del PSE-EE ({lk(ERM_WIKI, "Wikipedia")}).'),
+                 f'también del PSE-EE ({lk(ERM_WIKI, "Wikipedia")}; {lk(ERM_24, "El Correo, 12 de octubre de 2024")}).'),
     h2_alcaldes='Siempre el PSE-EE',
     alcaldes_txt=[
         f'El PSE-EE ha ganado las 12 municipales de Ermua desde 1979, y todos los alcaldes han sido socialistas. Carlos Totorika lo fue de 1991 a 2018 '
@@ -16751,13 +16757,14 @@ ciudad_generica(
 
 # ------------------------------------------------------------------------------------------------------------- ARNEDO
 ARD_WIKI = 'https://es.wikipedia.org/wiki/Arnedo'
+ARD_25 = 'https://nuevecuatrouno.com/2025/02/21/javier-garcia-renuncia-como-alcalde-de-arnedo/'
 ciudad_generica(
     '26018', slug='arnedo-municipales-23m', fecha='2026-12-12', encuestas='arnedo', lugar='Arnedo',
     nombres={'PR+E': 'Partido Riojano', 'PR+': 'Partido Riojano', 'I.U.-PODEMOS': 'IU-Podemos', 'I.U.': 'IU', 'PLRI': 'Por La Rioja', 'VINEA': 'Vinea'},
     cortos={'PR+E': 'PR+', 'I.U.-PODEMOS': 'IU-Podemos'},
     lista_g1='la del PSOE de Javier García',
     investidura=(f'Javier García (PSOE), alcalde desde 2015, siguió en el cargo tras las municipales de 2023, con 8 de los 17 concejales. Dejó la alcaldía en '
-                 f'2025, y desde entonces la alcaldesa es Rosa Herce, también del PSOE ({lk(ARD_WIKI, "Wikipedia")}).'),
+                 f'2025, y desde entonces la alcaldesa es Rosa Herce, también del PSOE ({lk(ARD_WIKI, "Wikipedia")}; {lk(ARD_25, "NueveCuatroUno")}).'),
     h2_alcaldes='Del PSOE al PP, y otra vez al PSOE',
     alcaldes_txt=[
         f'El PSOE ha ganado 9 de las 12 municipales de Arnedo; el PP, las de 2007 y 2011, y la UCD, la de 1979 ({lk(ARD_WIKI, "Wikipedia, Arnedo")}).'],
