@@ -571,15 +571,14 @@ def franja_portada(pre, titular, n_cong, n_listas, n_sen, n_dip, avance, fecha_b
 
 
 def portada(*args):
-    """Pone la franja en la portada (y en la plantilla de generales-2026/) entre <!--listas:portada-->, debajo del mapa
-    y encima de la de encuestas."""
+    """Quita de la portada (y de la plantilla de generales-2026/) la franja de las listas, entre <!--listas:portada-->.
+    Desde el 16-12-2026 ya no se pone (Nacho: «Todo esto tiene que ir fuera de portada»); franja_portada() se queda por
+    si vuelve. La página /listas-electorales-29n/ sigue igual."""
     for f, pre in ((RAIZ / 'index.html', ''), (RAIZ / 'generales-2026/src/plantilla.html', '../')):
         if not f.exists():
             continue
         t = f.read_text(encoding='utf-8')
         t = re.sub(r'\n?<!--listas:portada-->.*?<!--/listas:portada-->', '', t, flags=re.S)
-        bloque = '<!--listas:portada-->' + franja_portada(pre, *args) + '<!--/listas:portada-->\n'
-        t = t.replace('<!--encuestas:portada-->', bloque + '<!--encuestas:portada-->', 1)
         f.write_text(t, encoding='utf-8')
 
 MI_DIPUTADO = CARPETA / 'mi-diputado'

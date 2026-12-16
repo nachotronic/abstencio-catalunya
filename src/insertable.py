@@ -45,6 +45,7 @@ body{margin:0;font-size:16px}
 
 def main():
     s = (ROOT / 'index.html').read_text(encoding='utf-8')
+    s = s.replace(' data-sin-espana', '')   # el recuadro del 29N de España sale de la portada, no del insertable
     estilos = re.search(r'<style>.*?</style>', s, re.S).group(0)
     m0 = s.index('<section class="wide" id="mapa"')
     mapa = s[m0:s.index('</section>', m0) + len('</section>')]
