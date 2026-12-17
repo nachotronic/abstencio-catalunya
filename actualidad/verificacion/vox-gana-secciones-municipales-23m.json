@@ -3,16 +3,6 @@
   "_datos_disponibles": {},
   "cifras": [
     {
-      "texto": "Vox solo ganó 29 de las 26.843 secciones",
-      "cifra": "29",
-      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana']"
-    },
-    {
-      "texto": "Vox solo ganó 29 de las 26.843 secciones donde se presentó",
-      "cifra": "26.843",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['26.843']"
-    },
-    {
       "texto": "Fue la lista más votada en 6 secciones de Palma,",
       "cifra": "6",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][0][2]"
@@ -21,11 +11,6 @@
       "texto": "en 6 secciones de Palma, 5 de Murcia y 3 de Náquera,",
       "cifra": "5",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][1][2]"
-    },
-    {
-      "texto": "2023 en municipios que suman 26.843 secciones censales,",
-      "cifra": "26.843",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['26.843']"
     },
     {
       "texto": "secciones censales, de las 33.601 de los municipios con",
@@ -111,6 +96,21 @@
       "texto": "(Ávila), donde le bastó el 22,9 %.",
       "cifra": "22,9",
       "calculo": "[x[3] for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['lista'] if x[0][:5] == '05100'][0]"
+    },
+    {
+      "texto": "Vox solo ganó 29 de las 26.867 secciones",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana']"
+    },
+    {
+      "texto": "Vox solo ganó 29 de las 26.867 secciones donde se presentó",
+      "cifra": "26.867",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['26.867']"
+    },
+    {
+      "texto": "2023 en municipios que suman 26.867 secciones censales,",
+      "cifra": "26.867",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['26.867']"
     }
   ],
   "externas": [],

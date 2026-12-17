@@ -8,16 +8,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['secciones']"
     },
     {
-      "texto": "de Lugo y no gobernó: con 12 de 25 concejales, PSOE",
-      "cifra": "12",
-      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][0][4]"
-    },
-    {
-      "texto": "Lugo y no gobernó: con 12 de 25 concejales, PSOE y BNG",
-      "cifra": "25",
-      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['esc']"
-    },
-    {
       "texto": "concejales, PSOE y BNG sumaron 13",
       "cifra": "13",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][1][4] + json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][2][4]"
@@ -101,6 +91,16 @@
       "texto": "total; la mayoría absoluta, 13)",
       "cifra": "13",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][1][4] + json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][2][4]"
+    },
+    {
+      "texto": "la alcaldía en 2023: con 12 de 25 concejales, PSOE",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][0][4]"
+    },
+    {
+      "texto": "alcaldía en 2023: con 12 de 25 concejales, PSOE y BNG",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['esc']"
     }
   ],
   "externas": [

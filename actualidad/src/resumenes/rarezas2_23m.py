@@ -191,7 +191,7 @@ alta('badalona-albiol-municipales-generales-23m', 'Rarezas del 23-M',
 
 # ================================================================================ 3. Vox gana 29 secciones
 VX = D['vox']
-assert VX['gana'] == 29 and VX['con_lista'] == 26843
+assert VX['gana'] == 29 and VX['con_lista'] == 26867
 PM = VX['por_municipio']
 UNA = [x for x in VX['municipios_gana'] if x[3] == 1]   # pueblos de una sola sección donde Vox fue la más votada
 PROV = {'49': 'Zamora', '23': 'Jaén', '05': 'Ávila'}
@@ -266,7 +266,7 @@ C5 = f'''
 Q5 = [('¿Quién gobierna en Lugo?', f'El PP, desde la moción de censura del 7 de mayo de 2026: la alcaldesa es Elena Candia. En 2023 el PP ganó con {lp[0][4]} concejales, pero gobernaron PSOE y BNG.'),
       ('¿Cuántos concejales tiene cada partido en Lugo?', f'PP {lp[0][4]}, PSdeG-PSOE {lp[1][4]} y BNG {lp[2][4]}, de 25.')]
 alta('lugo-pp-gana-todas-secciones-no-gobierna-23m', 'Rarezas del 23-M',
-     f'El PP ganó las {LU["secciones"]} secciones de Lugo y no gobernó: con {lp[0][4]} de 25 concejales, PSOE y BNG sumaron {lp[1][4] + lp[2][4]}',
+     f'El PP ganó las {LU["secciones"]} secciones de Lugo y no logró la alcaldía en 2023: con {lp[0][4]} de 25 concejales, PSOE y BNG sumaron {lp[1][4] + lp[2][4]}',
      'Llegó a la alcaldía en mayo de 2026, con una moción de censura y el voto de una concejala que había entrado en la lista socialista.',
      C5, Q5, F_MUN, [F_INT, [ESP_LUGO, 'El Español (con Europa Press), el PP se hace con la alcaldía de Lugo con una moción de censura, 7-5-2026']],
      'El voto de cada sección de Lugo en las municipales de 2023, los concejales de cada lista y la moción de censura de 2026.',
@@ -400,7 +400,7 @@ alta('almonte-tres-elecciones-tres-ganadores-23m', 'Rarezas del 23-M',
 
 # ================================================================================ 11. Tres ganadores distintos
 TR = D['tres']
-assert TR['lista'][0][1].startswith('Donostia') and TR['n'] == 258
+assert TR['lista'][0][1].startswith('Donostia') and TR['n'] == 226
 nomw = lambda w, sig=None: (sg(sig) if sig else 'Lista local') if w.startswith('LOCAL') else ('Ciudadanos' if w == 'CS' else NOMG.get(w, w))
 colw = lambda w: COLF['OTRO'] if w.startswith('LOCAL') else COLF.get(w, '#999')
 M11 = {'colores': {i: colw(m) for i, _, _, s, m, g, x in TR['lista']},
@@ -414,7 +414,7 @@ g11a = figura('Las combinaciones más repetidas', 'Ganador en las municipales de
                             [[c, n(pb), nomw(m, s), nomw(g), nomw(x)] for i, c, pb, s, m, g, x in TR['lista'][:40]]))
 DO = TR['gen']['20069']
 C11 = f'''
-<p data-tipo="dato">De los {n(TR['comparables'])} municipios con listas cerradas donde las tres últimas elecciones tuvieron un ganador claro, {TR['n']} eligieron a uno distinto en cada una: un partido en las municipales de mayo de 2023, otro en las generales de julio de 2023 y un tercero el 29N.</p>
+<p data-tipo="dato">De los {n(TR['comparables'])} municipios con listas cerradas y más de una lista en las municipales donde las tres últimas elecciones tuvieron un ganador claro, {TR['n']} eligieron a uno distinto en cada una: un partido en las municipales de mayo de 2023, otro en las generales de julio de 2023 y un tercero el 29N.</p>
 <p data-tipo="dato">El mayor es Donostia/San Sebastián: el PNV ganó las municipales, el PSOE las generales de 2023 ({p1(DO['g23']['partidos'][0][2])} %, por delante de EH Bildu y el PNV) y EH Bildu el 29N ({p1(DO['g26']['partidos'][0][2])} %). Le siguen Telde (una lista local, el PSOE y el PP), Sant Cugat del Vallès (Junts, el PSOE y el PP), Puerto del Rosario (Coalición Canaria, el PSOE y el PP), Ontinyent, San Andrés del Rabanedo, Vícar y Almonte.</p>
 {g11a}
 <p data-tipo="patrón">Casi siempre, la primera es una lista local o de un partido que no se presenta igual a las generales: en {sum(k for p, k in PAT if p.startswith('LOCAL'))} de los {TR['n']}, la ganadora de las municipales fue una lista local. Cataluña aporta muchos: Junts o una lista local en las municipales, el PSC en 2023 y ERC el 29N.</p>

@@ -86,8 +86,8 @@
       "condicion": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][0][1] - json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][2][1] < 250"
     },
     {
-      "texto": "de El Rocío, es uno de los 258 municipios de España",
-      "cifra": "258",
+      "texto": "de El Rocío, es uno de los 226 municipios de España",
+      "cifra": "226",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['tres']['n']"
     }
   ],

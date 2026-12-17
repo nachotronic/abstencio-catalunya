@@ -54,7 +54,7 @@ def familia(ine, a, nm):
         return 'PSOE'
     if 'PSOE' in a or re.match(r'^PSC\b|^PSC[ -]', a) or 'PSC-CP' in a or 'PARTIT DELS SOCIALISTES' in nm:
         return 'PSOE'
-    if a == 'VOX':
+    if a == 'VOX' or nm.strip() == 'VOX':   # también «VOX ALMANSA», «VOX CAUDETE» (siglas locales, nombre VOX)
         return 'VOX'
     if 'BILDU' in a:
         return 'BILDU'

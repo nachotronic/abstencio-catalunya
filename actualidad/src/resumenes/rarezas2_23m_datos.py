@@ -265,6 +265,7 @@ def main():
     # en las municipales, la lista más votada (no la familia): la familia de esa lista
     lm = Lc.sort_values('votos').groupby('ine').tail(1).set_index('ine')
     seg_m = Lc.sort_values('votos').groupby('ine').nth(-2).set_index('ine').votos
+    lm = lm[lm.index.isin(seg_m.index)]   # sin los municipios de una sola lista: ahí no hay competición (editor, 17-12)
     lm = lm[lm.votos != lm.index.map(seg_m)]
     # ganador por partido: una lista local (OTRO) o Ciudadanos nunca coinciden con el ganador de unas generales
     w1 = lm.fam.where(~lm.fam.isin(['OTRO', 'CS']), 'LOCAL:' + lm.siglas)
