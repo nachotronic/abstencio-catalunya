@@ -129,6 +129,25 @@ def gana_gen(g, nivel):
     return d.idxmax(axis=1)
 
 
+def abiertas_vox(T):
+    """Municipios de listas abiertas (hasta 250 habitantes, fichero 12): dónde fueron de Vox la mayoría de los concejales elegidos."""
+    z = zipfile.ZipFile(ZIP)
+    c03 = campos(lee(z, '03'), [(9, 14), (15, 64), (65, 214)], ['cand', 'siglas', 'nom']).set_index('cand')
+    m12 = campos(lee(z, '12'), [(10, 11), (12, 14), (15, 20), (120, 122), (123, 123)], ['prov', 'mun', 'cand', 'votos', 'eleg'])
+    m12['ine'] = m12.prov + m12.mun
+    m12['fam'] = [familia(i, c03.siglas.get(c, ''), c03.nom.get(c, '')) for i, c in zip(m12.ine, m12.cand)]
+    m11 = campos(lee(z, '11'), [(12, 13), (14, 16), (17, 116), (126, 128)], ['prov', 'mun', 'nombre', 'pob'])
+    nom11 = dict(zip(m11.prov + m11.mun, m11.nombre.str.strip()))
+    pob11 = dict(zip(m11.prov + m11.mun, pd.to_numeric(m11.pob)))
+    e = m12[m12.eleg == 'S']
+    cnt = e.groupby(['ine', 'fam']).size().unstack(fill_value=0)
+    mx = cnt.max(axis=1)
+    solo = cnt[(cnt.VOX == mx) & (cnt.eq(mx, axis=0).sum(axis=1) == 1)]
+    empate = cnt[(cnt.VOX == mx) & (cnt.eq(mx, axis=0).sum(axis=1) > 1)]
+    fila = lambda i: [i, nom11.get(i, i), int(pob11.get(i, 0)), int(cnt.loc[i, 'VOX']), int(cnt.loc[i].sum())]
+    return {'con_electos': int((cnt.VOX > 0).sum()), 'mayoria': [fila(i) for i in solo.index], 'empate': [fila(i) for i in empate.index]}
+
+
 def main():
     T, L, AB = oficial()
     S, V = secciones()
@@ -200,6 +219,7 @@ def main():
         'municipios_gana': sorted([[i, T.at[i, 'nombre'], int(T.at[i, 'pob']), int((S.mun == i).sum())] for i, x in L[~L.ine.isin(AB)].sort_values('votos').groupby('ine').tail(1).set_index('ine').iterrows()
                                    if x.fam == 'VOX'], key=lambda t: -t[2]),
         # generales de julio de 2023: secciones donde Vox fue el más votado, sin empates en cabeza
+        'abiertas': abiertas_vox(T),
         'gana_g23': int(((G['g23'][PARTIDOS].max(axis=1) == G['g23'].VOX) & (G['g23'][PARTIDOS].eq(G['g23'][PARTIDOS].max(axis=1), axis=0).sum(axis=1) == 1)).sum()),
         'palma_sec': int((S.mun == '07040').sum()), 'murcia_sec': int((S.mun == '30030').sum()),
         'palma': filas_mun(L, T, '07040', 6), 'murcia': filas_mun(L, T, '30030', 6),

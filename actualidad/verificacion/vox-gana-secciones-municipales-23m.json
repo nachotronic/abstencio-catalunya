@@ -111,6 +111,26 @@
       "texto": "2023 en municipios que suman 26.867 secciones censales,",
       "cifra": "26.867",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['26.867']"
+    },
+    {
+      "texto": "fue la lista más votada en 9: Náquera, Puente de",
+      "cifra": "9",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana'])"
+    },
+    {
+      "texto": "recuento de secciones: en 22 de ellos, la mayoría",
+      "cifra": "22",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['mayoria'])"
+    },
+    {
+      "texto": "(Valladolid), y en otros 4 Vox empató en cabeza.",
+      "cifra": "4",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['empate'])"
+    },
+    {
+      "texto": "cabeza. En total, Vox ganó en 31 municipios. Los alcaldes",
+      "cifra": "31",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana']) + len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['mayoria'])"
     }
   ],
   "externas": [],
@@ -126,6 +146,10 @@
     {
       "texto": "votos: la sección de los tres empates.",
       "motivo": "nombre de la pieza enlazada (la sección de los tres empates)"
+    },
+    {
+      "texto": "Hornillo. Los municipios de hasta 250 habitantes votan con",
+      "motivo": "umbral legal de las listas abiertas (municipios de hasta 250 habitantes)"
     }
   ],
   "permitir_espana": []
