@@ -286,6 +286,35 @@ def barras(r, encs):
     return out + '</div>'
 
 
+# Piezas del 23-M (resultados de las municipales de 2023) que se enlazan desde cada comunidad:
+# las de provincia donde hay diputación de régimen común; si no, la de la capital (o las dos de Canarias).
+PIEZAS_23M = {'asturias': ['oviedo'], 'illes-balears': ['palma'], 'canarias': ['las-palmas-de-gran-canaria', 'santa-cruz-de-tenerife'],
+              'cantabria': ['santander'], 'castilla-la-mancha': ['provincia-albacete', 'provincia-ciudad-real', 'provincia-cuenca',
+              'provincia-guadalajara', 'provincia-toledo'], 'comunitat-valenciana': ['provincia-alicante', 'provincia-castellon',
+              'provincia-valencia'], 'comunidad-de-madrid': ['madrid'], 'region-de-murcia': ['murcia'], 'navarra': ['pamplona'],
+              'la-rioja': ['logrono'], 'ceuta': ['ceuta'], 'melilla': ['melilla']}
+
+
+def titular_pieza(ruta):
+    """Titular (H1) de una pieza de Actualidad ya publicada, o None si no existe."""
+    f = RAIZ / 'actualidad' / ruta / 'index.html'
+    if not f.exists():
+        return None
+    m = re.search(r'<h1[^>]*>(.*?)</h1>', f.read_text(encoding='utf-8'), re.S)
+    return html.unescape(re.sub(r'<[^>]+>', '', m.group(1))).strip() if m else None
+
+
+def enlaces_23m(slug, prefijo):
+    """<li> de «Sigue leyendo» con las piezas del 23-M de la comunidad."""
+    out = []
+    for s in PIEZAS_23M.get(slug, []):
+        ruta = f'{s}-municipales-23m'
+        tit = titular_pieza(ruta)
+        if tit:
+            out.append(f'<li><a href="{prefijo}actualidad/{ruta}/"><span class="kicker">Municipales 2023</span><b>{e(tit)}</b></a></li>')
+    return ''.join(out)
+
+
 def pagina_ccaa(slug, cc, r, hoy, actual, momento, vecinas):
     nombre = cc['nombre']
     url = f'{URL}{slug}/'
@@ -341,7 +370,7 @@ def pagina_ccaa(slug, cc, r, hoy, actual, momento, vecinas):
 <div class="faq">{''.join(f'<details><summary><h3>{e(q)}</h3></summary><p>{e(a)}</p></details>' for q, a in faq)}</div>
 <h2>Las otras comunidades que votan en mayo de 2027</h2>
 <ul class="casas">{''.join(f'<li><a href="../{s}/">{e(n)}</a></li>' for s, n in vecinas)}</ul>
-<h2>Sigue leyendo</h2><ul class="sigue"><li><a href="../../../actualidad/{hist}-historia-electoral/"><span class="kicker">Las comunidades en las urnas</span><b>Toda la historia electoral {e(de(slug, nombre))}</b></a></li><li><a href="../../../actualidad/mapa-electoral-{mapa}-29n/"><span class="kicker">29N</span><b>El mapa electoral {e(de(slug, nombre) if mapa != "ceuta-melilla" else "de Ceuta y Melilla")} en las generales de 2026</b></a></li><li><a href="../"><span class="kicker">Autonómicas 2027</span><b>Las encuestas de las doce elecciones del 23 de mayo</b></a></li></ul>
+<h2>Sigue leyendo</h2><ul class="sigue">{enlaces_23m(slug, "../../../")}<li><a href="../../../actualidad/{hist}-historia-electoral/"><span class="kicker">Las comunidades en las urnas</span><b>Toda la historia electoral {e(de(slug, nombre))}</b></a></li><li><a href="../../../actualidad/mapa-electoral-{mapa}-29n/"><span class="kicker">29N</span><b>El mapa electoral {e(de(slug, nombre) if mapa != "ceuta-melilla" else "de Ceuta y Melilla")} en las generales de 2026</b></a></li><li><a href="../"><span class="kicker">Autonómicas 2027</span><b>Las encuestas de las doce elecciones del 23 de mayo</b></a></li></ul>
 <footer>Mapa Electoral · Datos con licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="../../../atlas/politica-editorial/">Política editorial</a></footer>
 </main>"""
     estilos = c.ESTILOS + CSS + '<style>.casas{columns:2;font-family:var(--ui);font-size:.95rem;padding-left:1.1rem}@media (max-width:520px){.casas{columns:1}}</style>'
