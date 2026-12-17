@@ -1,0 +1,18 @@
+{
+ "slug": "una-sola-lista-nulos-blancos-23m",
+ "fecha": "2026-12-17",
+ "titulo": "En Villafranca del Campo solo se presentó una lista y el 34,9 % de los votos fueron nulos; en Luzaide, el 29,6 % fue en blanco",
+ "entradilla": "En los 184 municipios con una sola lista en las municipales de 2023, los votos nulos y en blanco fueron el 19,1 %, siete veces más que en el resto.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "Los votos nulos y en blanco en los municipios donde solo se presentó una candidatura en las municipales de 2023.",
+ "limites": "Solo municipios de más de 250 habitantes (listas cerradas). En los de listas abiertas cada elector vota a varias personas.",
+ "calculo": "Nulos y blancos: porcentaje de los votantes. Participación: votantes / censo. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2023, generales de 2023 y 29N"
+  ]
+ ]
+}

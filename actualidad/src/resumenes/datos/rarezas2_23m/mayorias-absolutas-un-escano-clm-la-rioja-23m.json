@@ -1,0 +1,26 @@
+{
+ "slug": "mayorias-absolutas-un-escano-clm-la-rioja-23m",
+ "fecha": "2026-12-17",
+ "titulo": "Dos mayorías absolutas por un escaño: el PSOE en Castilla-La Mancha y el PP en La Rioja, cada uno con 17 de 33",
+ "entradilla": "La de Page dependió de 1.476 votos en Ciudad Real. En La Rioja, el último escaño fue para Podemos-IU por 28 votos.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "Los votos y escaños de las autonómicas de 2023 en Castilla-La Mancha, por provincia, y en La Rioja.",
+ "limites": "Votos y escaños de las actas oficiales de la Junta Electoral publicadas en el boletín enlazado; los márgenes son cálculo propio con D'Hondt y la barrera de su ley electoral, suponiendo que los votos van o vienen de la abstención. En Castilla-La Mancha, barrera del 3 % por provincia; en La Rioja, del 5 %.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos). Márgenes: el menor número de votos que cambia el reparto, con la ley D'Hondt y la barrera de la comunidad. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm",
+   "DOCM núm. 114, 16-6-2023: resultados de las elecciones a las Cortes de Castilla-La Mancha"
+  ],
+  [
+   "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=25595069-1-PDF-554640-X",
+   "BOR núm. 125, 20-6-2023: escrutinio general de las elecciones al Parlamento de La Rioja"
+  ],
+  [
+   "https://www.parlamento-larioja.org/junta-electoral-car/proceso-electoral-2023/resultados-electorales",
+   "Parlamento de La Rioja, resultados electorales de 2023"
+  ]
+ ]
+}

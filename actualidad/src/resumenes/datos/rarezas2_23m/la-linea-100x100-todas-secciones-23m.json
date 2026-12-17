@@ -1,0 +1,18 @@
+{
+ "slug": "la-linea-100x100-todas-secciones-23m",
+ "fecha": "2026-12-17",
+ "titulo": "Una lista local, La Línea 100x100, ganó las 49 secciones de La Línea con el 75,2 %; el PP y el PSOE juntos sacaron el 14,7 %",
+ "entradilla": "Es el peor resultado de los dos grandes partidos en una ciudad de más de 50.000 habitantes. Dos meses después, en las generales, ganó el PP.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "La Línea de la Concepción",
+ "compara": "El voto de La Línea de la Concepción en las municipales de 2023, sección a sección, y en las generales de 2023.",
+ "limites": "Las secciones son las de 2023; su censo, el de las mesas, incluye a los europeos inscritos. Las secciones describen barrios, no personas. Los municipios de hasta 250 habitantes votan con listas abiertas y no entran. Sin voto exterior.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos) de cada sección, con todas las candidaturas. Participación: votantes / censo de las mesas. Concejales: los oficiales. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2023, generales de 2023 y 29N"
+  ]
+ ]
+}

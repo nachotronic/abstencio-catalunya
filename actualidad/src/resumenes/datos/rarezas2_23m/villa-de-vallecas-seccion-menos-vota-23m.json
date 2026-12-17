@@ -1,0 +1,22 @@
+{
+ "slug": "villa-de-vallecas-seccion-menos-vota-23m",
+ "fecha": "2026-12-17",
+ "titulo": "En una sección de Villa de Vallecas votó el 7,6 %: la participación más baja de una gran ciudad en las municipales",
+ "entradilla": "De 1.323 electores, fueron a votar 100. Es la sección de la Cañada Real, y en las generales tampoco llegó al 25 %.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "Madrid",
+ "compara": "La participación de cada sección censal de las ciudades de más de 100.000 habitantes en las municipales de 2023, y la de la sección 18-045 de Madrid en las generales de 2023 y del 29N.",
+ "limites": "Las secciones son las de 2023; su censo, el de las mesas, incluye a los europeos inscritos. Las secciones describen barrios, no personas. Los municipios de hasta 250 habitantes votan con listas abiertas y no entran. Sin voto exterior.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos) de cada sección, con todas las candidaturas. Participación: votantes / censo de las mesas. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2023, generales de 2023 y 29N"
+  ],
+  [
+   "https://www.ultimahora.es/noticias/comunidades/2023/08/09/1991821/comunidad-plantea-lineas-alta-tension-sectores-canada-real-luz-desde-hace-mas-dos-anos.html",
+   "Europa Press (Última Hora), los sectores 5 y 6 de la Cañada Real, sin luz desde octubre de 2020"
+  ]
+ ]
+}

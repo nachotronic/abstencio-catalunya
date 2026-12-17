@@ -1,0 +1,124 @@
+{
+  "pieza": "madrid-mas-madrid-psoe-empate-27-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Más Madrid sacó 6.335 votos más que el PSOE",
+      "cifra": "6.335",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['6.335']"
+    },
+    {
+      "texto": "A Más Madrid le faltaron 11.607 votos para el escaño",
+      "cifra": "11.607",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['11.607']"
+    },
+    {
+      "texto": "fuera de la Asamblea por unos 7.942 votos.",
+      "cifra": "7.942",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['7.942']"
+    },
+    {
+      "texto": "en Madrid, Más Madrid sacó 620.631 votos y el PSOE, 614.296:",
+      "cifra": "620.631",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['620.631']"
+    },
+    {
+      "texto": "620.631 votos y el PSOE, 614.296: 6.335 votos más, y",
+      "cifra": "614.296",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['614.296']"
+    },
+    {
+      "texto": "votos y el PSOE, 614.296: 6.335 votos más, y los mismos",
+      "cifra": "6.335",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['6.335']"
+    },
+    {
+      "texto": "Madrid le habrían hecho falta 11.607 votos más para el escaño",
+      "cifra": "11.607",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['11.607']"
+    },
+    {
+      "texto": "el escaño 28, y al PSOE, 17.942. El PP de Isabel Díaz",
+      "cifra": "17.942",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['17.942']"
+    },
+    {
+      "texto": "de Isabel Díaz Ayuso sacó 1.599.186 votos y 70 escaños:",
+      "cifra": "1.599.186",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['1.599.186']"
+    },
+    {
+      "texto": "la mayoría absoluta. Con 47.609 votos menos se habría",
+      "cifra": "47.609",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['47.609']"
+    },
+    {
+      "texto": "Podemos-IU-Alianza Verde sacó 161.032 votos, el 4,76 %. La",
+      "cifra": "161.032",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['161.032']"
+    },
+    {
+      "texto": "Verde sacó 161.032 votos, el 4,76 %. La barrera en Madrid",
+      "cifra": "4,76",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['4,76']"
+    },
+    {
+      "texto": "válidos: le faltaron unos 7.942 votos para entrar en",
+      "cifra": "7.942",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['7.942']"
+    },
+    {
+      "texto": "Podemos, fuera por 7.942 votos",
+      "cifra": "7.942",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/madrid-mas-madrid-psoe-empate-27-23m.json')['texto']['7.942']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Comunidad de Madrid y empataron a 27 escaños",
+      "fuente": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF"
+    },
+    {
+      "texto": "11.607 votos para el escaño 28. Podemos se quedó fuera",
+      "fuente": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF"
+    },
+    {
+      "texto": "más, y los mismos escaños, 27 cada uno, según el acta",
+      "fuente": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF"
+    },
+    {
+      "texto": "votos más para el escaño 28, y al PSOE, 17.942.",
+      "fuente": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF"
+    },
+    {
+      "texto": "Ayuso sacó 1.599.186 votos y 70 escaños: dos más que",
+      "fuente": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF"
+    },
+    {
+      "texto": "menos se habría quedado en 69.",
+      "fuente": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF"
+    },
+    {
+      "texto": "La barrera en Madrid es el 5 % de los votos válidos:",
+      "fuente": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF"
+    },
+    {
+      "texto": "la Asamblea, donde tenía 10 diputados.",
+      "fuente": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF"
+    },
+    {
+      "texto": "2027, con una Asamblea de 143 diputados: lo contamos",
+      "fuente": "https://mapaelectoral.es/actualidad/asamblea-madrid-143-diputados-23m/"
+    },
+    {
+      "texto": "contamos en la pieza de los 143.",
+      "fuente": "https://mapaelectoral.es/actualidad/asamblea-madrid-143-diputados-23m/"
+    },
+    {
+      "texto": "autonómicas del 28 de mayo de 2023 (135 en total)",
+      "fuente": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF"
+    }
+  ],
+  "ignorar": [],
+  "permitir_espana": []
+}

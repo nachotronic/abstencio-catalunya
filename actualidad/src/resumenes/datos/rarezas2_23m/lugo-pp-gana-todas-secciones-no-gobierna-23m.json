@@ -1,0 +1,22 @@
+{
+ "slug": "lugo-pp-gana-todas-secciones-no-gobierna-23m",
+ "fecha": "2026-12-17",
+ "titulo": "El PP ganó las 74 secciones de Lugo y no logró la alcaldía en 2023: con 12 de 25 concejales, PSOE y BNG sumaron 13",
+ "entradilla": "Llegó a la alcaldía en mayo de 2026, con una moción de censura y el voto de una concejala que había entrado en la lista socialista.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "Lugo",
+ "compara": "El voto de cada sección de Lugo en las municipales de 2023, los concejales de cada lista y la moción de censura de 2026.",
+ "limites": "Las secciones son las de 2023; su censo, el de las mesas, incluye a los europeos inscritos. Las secciones describen barrios, no personas. Los municipios de hasta 250 habitantes votan con listas abiertas y no entran. Sin voto exterior.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos) de cada sección, con todas las candidaturas. Participación: votantes / censo de las mesas. Concejales: los oficiales. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2023, generales de 2023 y 29N"
+  ],
+  [
+   "https://www.elespanol.com/quincemil/actualidad/provincia-de-lugo/20260507/pp-hace-alcaldia-lugo-prosperar-mocion-censura/1003744236893_0.html",
+   "El Español (con Europa Press), el PP se hace con la alcaldía de Lugo con una moción de censura, 7-5-2026"
+  ]
+ ]
+}

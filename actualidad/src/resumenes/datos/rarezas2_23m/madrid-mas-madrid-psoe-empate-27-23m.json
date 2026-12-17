@@ -1,0 +1,22 @@
+{
+ "slug": "madrid-mas-madrid-psoe-empate-27-23m",
+ "fecha": "2026-12-17",
+ "titulo": "Más Madrid sacó 6.335 votos más que el PSOE en la Comunidad de Madrid y empataron a 27 escaños",
+ "entradilla": "A Más Madrid le faltaron 11.607 votos para el escaño 28. Podemos se quedó fuera de la Asamblea por unos 7.942 votos.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "Comunidad de Madrid",
+ "compara": "Los votos y escaños de las elecciones a la Asamblea de Madrid de 2023.",
+ "limites": "Votos y escaños de las actas oficiales de la Junta Electoral publicadas en el boletín enlazado; los márgenes son cálculo propio con D'Hondt y la barrera de su ley electoral, suponiendo que los votos van o vienen de la abstención.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos). Márgenes: el menor número de votos que cambia el reparto, con la ley D'Hondt y la barrera de la comunidad. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF",
+   "BOCM núm. 136, 9-6-2023: acta de proclamación de la Junta Electoral Provincial de Madrid"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+   "BOE, Ley Orgánica 5/1985, del Régimen Electoral General"
+  ]
+ ]
+}

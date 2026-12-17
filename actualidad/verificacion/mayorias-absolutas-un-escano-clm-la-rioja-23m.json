@@ -1,0 +1,181 @@
+{
+  "pieza": "mayorias-absolutas-un-escano-clm-la-rioja-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "La de Page dependió de 1.476 votos en Ciudad Real.",
+      "cifra": "1.476",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['1.476']"
+    },
+    {
+      "texto": "El PSOE sacó 490.288 votos, el 45,04 %, y",
+      "cifra": "490.288",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['490.288']"
+    },
+    {
+      "texto": "PSOE sacó 490.288 votos, el 45,04 %, y 17 escaños; el",
+      "cifra": "45,04",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['45,04']"
+    },
+    {
+      "texto": "45,04 %, y 17 escaños; el PP, 366.312 y 12, y Vox, 139.607",
+      "cifra": "366.312",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['366.312']"
+    },
+    {
+      "texto": "PP, 366.312 y 12, y Vox, 139.607 y 4, según el acta publicada",
+      "cifra": "139.607",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['139.607']"
+    },
+    {
+      "texto": "con nuestro cálculo, con 1.476 votos menos allí el",
+      "cifra": "1.476",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['1.476']"
+    },
+    {
+      "texto": "total. Al PP le bastaban 1.107 votos más en Ciudad",
+      "cifra": "1.107",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['1.107']"
+    },
+    {
+      "texto": "El PP sacó 76.205 votos, el 45,4 %, y",
+      "cifra": "76.205",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['76.205']"
+    },
+    {
+      "texto": "PP sacó 76.205 votos, el 45,4 %, y 17 escaños; el",
+      "cifra": "45,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['45,4']"
+    },
+    {
+      "texto": "%, y 17 escaños; el PSOE, 53.562 y 12; Vox, 12.773 y",
+      "cifra": "53.562",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['53.562']"
+    },
+    {
+      "texto": "el PSOE, 53.562 y 12; Vox, 12.773 y 2, y Podemos-IU, 8.543",
+      "cifra": "12.773",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['12.773']"
+    },
+    {
+      "texto": "12.773 y 2, y Podemos-IU, 8.543 y 2, según el acta publicada",
+      "cifra": "8.543",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['8.543']"
+    },
+    {
+      "texto": "publicada en el BOR. Con 3.825 votos menos, el PP se",
+      "cifra": "3.825",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['3.825']"
+    },
+    {
+      "texto": "Riojano + España Vaciada, con 6.016 votos (3,6 %), se quedó",
+      "cifra": "6.016",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['6.016']"
+    },
+    {
+      "texto": "Vaciada, con 6.016 votos (3,6 %), se quedó fuera por",
+      "cifra": "3,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/mayorias-absolutas-un-escano-clm-la-rioja-23m.json')['texto']['3,6']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "en La Rioja, cada uno con 17 de 33",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "Rioja, cada uno con 17 de 33",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "escaño fue para Podemos-IU por 28 votos.",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "Capellán en La Rioja sacaron 17 de 33 escaños, uno más",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "en La Rioja sacaron 17 de 33 escaños, uno más de",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "490.288 votos, el 45,04 %, y 17 escaños; el PP, 366.312",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "escaños; el PP, 366.312 y 12, y Vox, 139.607 y 4,",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "366.312 y 12, y Vox, 139.607 y 4, según el acta publicada",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "allí el PSOE habría sacado 3 escaños en vez de 4,",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "sacado 3 escaños en vez de 4, y 16 en total. Al PP",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "3 escaños en vez de 4, y 16 en total. Al PP le bastaban",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "76.205 votos, el 45,4 %, y 17 escaños; el PSOE, 53.562",
+      "fuente": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=25595069-1-PDF-554640-X"
+    },
+    {
+      "texto": "escaños; el PSOE, 53.562 y 12; Vox, 12.773 y 2, y",
+      "fuente": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=25595069-1-PDF-554640-X"
+    },
+    {
+      "texto": "53.562 y 12; Vox, 12.773 y 2, y Podemos-IU, 8.543",
+      "fuente": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=25595069-1-PDF-554640-X"
+    },
+    {
+      "texto": "2, y Podemos-IU, 8.543 y 2, según el acta publicada",
+      "fuente": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=25595069-1-PDF-554640-X"
+    },
+    {
+      "texto": "el PP se habría quedado en 16.",
+      "fuente": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet?referencia=25595069-1-PDF-554640-X"
+    },
+    {
+      "texto": "rareza: el último de los 33 escaños fue para Podemos-IU,",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "Podemos-IU, su segundo, por 28 votos. Con 28 votos",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "segundo, por 28 votos. Con 28 votos menos de Podemos-IU,",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "menos de Podemos-IU, o con 42 más de Vox, ese escaño",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "fuera por la barrera del 5 %.",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "Rioja: el último escaño, por 28 votos",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "las autonómicas de 2023 (33 en cada parlamento;",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    },
+    {
+      "texto": "parlamento; la mayoría absoluta, 17)",
+      "fuente": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2023/06/16/pdf/2023_5411.pdf&tipo=rutaDocm"
+    }
+  ],
+  "ignorar": [],
+  "permitir_espana": []
+}

@@ -1,0 +1,152 @@
+{
+  "pieza": "secciones-mas-un-partido-grandes-ciudades-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "partido: una de Málaga, con el 84,1 % al PP, y otra de Valladolid,",
+      "cifra": "84,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/secciones-mas-un-partido-grandes-ciudades-23m.json')['texto']['84,1']"
+    },
+    {
+      "texto": "otra de Valladolid, con el 83,7 % al PSOE",
+      "cifra": "83,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/secciones-mas-un-partido-grandes-ciudades-23m.json')['texto']['83,7']"
+    },
+    {
+      "texto": "Solo 9 secciones de las ciudades",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['un_partido']['mas80']"
+    },
+    {
+      "texto": "en las municipales de 2023 349 de 415 votos válidos:",
+      "cifra": "349",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/secciones-mas-un-partido-grandes-ciudades-23m.json')['texto']['349']"
+    },
+    {
+      "texto": "municipales de 2023 349 de 415 votos válidos: el 84,1",
+      "cifra": "415",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['un_partido']['top'][0][6]"
+    },
+    {
+      "texto": "de 415 votos válidos: el 84,1 %. Vox fue segundo con",
+      "cifra": "84,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/secciones-mas-un-partido-grandes-ciudades-23m.json')['texto']['84,1']"
+    },
+    {
+      "texto": "84,1 %. Vox fue segundo con 25 y el PSOE sacó 10. Es",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['un_partido']['2906702010']['filas'][1][2]"
+    },
+    {
+      "texto": "segundo con 25 y el PSOE sacó 10. Es el porcentaje más",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['un_partido']['2906702010']['filas'][4][2]"
+    },
+    {
+      "texto": "04-011, en Delicias, sacó 297 de 355 votos (83,7 %).",
+      "cifra": "297",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/secciones-mas-un-partido-grandes-ciudades-23m.json')['texto']['297']"
+    },
+    {
+      "texto": "en Delicias, sacó 297 de 355 votos (83,7 %). El PP",
+      "cifra": "355",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['un_partido']['top'][1][6]"
+    },
+    {
+      "texto": "Delicias, sacó 297 de 355 votos (83,7 %). El PP se quedó en",
+      "cifra": "83,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/secciones-mas-un-partido-grandes-ciudades-23m.json')['texto']['83,7']"
+    },
+    {
+      "texto": "(83,7 %). El PP se quedó en 24.",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['un_partido']['4718604011']['filas'][1][2]"
+    },
+    {
+      "texto": "en la sección malagueña el 71,2 % y el PSOE, en la vallisoletana,",
+      "cifra": "71,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/secciones-mas-un-partido-grandes-ciudades-23m.json')['texto']['71,2']"
+    },
+    {
+      "texto": "PSOE, en la vallisoletana, el 74,2 %.",
+      "cifra": "74,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/secciones-mas-un-partido-grandes-ciudades-23m.json')['texto']['74,2']"
+    },
+    {
+      "texto": "más de 200 votos válidos, 9 dieron el 80 % o más",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['un_partido']['mas80']"
+    },
+    {
+      "texto": "% o más a una sola lista: 6 al PP y 3 al PSOE. Fuera",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['un_partido']['mas80_fam']['PP']"
+    },
+    {
+      "texto": "una sola lista: 6 al PP y 3 al PSOE. Fuera de los",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['un_partido']['mas80_fam']['PSOE']"
+    },
+    {
+      "texto": "una sección de Pamplona (64,7 %).",
+      "cifra": "64,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/secciones-mas-un-partido-grandes-ciudades-23m.json')['texto']['64,7']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "de las ciudades de más de 100.000 habitantes dieron el",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "En la sección 02-010 de Málaga, el PP",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "En la sección 02-010 de Málaga, el PP sacó",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "de las ciudades de más de 100.000 habitantes.",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "Valladolid: en la sección 04-011, en Delicias, sacó",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "Valladolid: en la sección 04-011, en Delicias, sacó 297",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "de las ciudades de más de 100.000 habitantes donde más",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "sección de una ciudad de más de 100.000 habitantes donde cada",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "de gran ciudad con más de 200 votos válidos, 9 dieron",
+      "motivo": "umbral de votos válidos para entrar en la comparación"
+    },
+    {
+      "texto": "municipales de 2023 (con 200 votos válidos o más)",
+      "motivo": "umbral de votos válidos para entrar en la comparación"
+    },
+    {
+      "texto": "100.000 habitantes dieron el 80 % o más a una lista",
+      "motivo": "umbral del 80 % que define las secciones contadas"
+    },
+    {
+      "texto": "votos válidos, 9 dieron el 80 % o más a una sola lista:",
+      "motivo": "umbral del 80 % que define las secciones contadas"
+    },
+    {
+      "texto": "secciones más volcadasLas diez secciones de las ciudades",
+      "motivo": "tamaño del ranking del gráfico"
+    }
+  ],
+  "permitir_espana": []
+}

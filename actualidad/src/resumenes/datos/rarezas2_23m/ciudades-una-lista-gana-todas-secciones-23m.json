@@ -1,0 +1,18 @@
+{
+ "slug": "ciudades-una-lista-gana-todas-secciones-23m",
+ "fecha": "2026-12-17",
+ "titulo": "En 23 ciudades de más de 50.000 habitantes una sola lista ganó en todas las secciones; en Fuenlabrada, el PSOE en las 119",
+ "entradilla": "El PP lo hizo en 16 ciudades, el PSOE o el PSC en 6 y una lista local en La Línea de la Concepción. Son las municipales de 2023, sección a sección.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "La lista más votada en cada sección censal de las ciudades de más de 50.000 habitantes en las municipales de 2023.",
+ "limites": "Las secciones son las de 2023; su censo, el de las mesas, incluye a los europeos inscritos. Las secciones describen barrios, no personas. Los municipios de hasta 250 habitantes votan con listas abiertas y no entran. Sin voto exterior. Las secciones con empate en cabeza no tienen ganador.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos) de cada sección, con todas las candidaturas. Participación: votantes / censo de las mesas. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2023, generales de 2023 y 29N"
+  ]
+ ]
+}

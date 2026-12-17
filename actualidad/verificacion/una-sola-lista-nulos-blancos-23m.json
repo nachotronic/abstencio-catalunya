@@ -1,0 +1,151 @@
+{
+  "pieza": "una-sola-lista-nulos-blancos-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "se presentó una lista y el 34,9 % de los votos fueron",
+      "cifra": "34,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['34,9']"
+    },
+    {
+      "texto": "fueron nulos; en Luzaide, el 29,6 % fue en blanco",
+      "cifra": "29,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['29,6']"
+    },
+    {
+      "texto": "En los 184 municipios con una sola",
+      "cifra": "184",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['n']"
+    },
+    {
+      "texto": "nulos y en blanco fueron el 19,1 %, siete veces más que",
+      "cifra": "19,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['19,1']"
+    },
+    {
+      "texto": "blanco fueron el 19,1 %, siete veces más que en el",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['media_nb'] / json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['espana_nb']"
+    },
+    {
+      "texto": "Villafranca del Campo (Teruel), con 301 habitantes, solo se",
+      "cifra": "301",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['301']"
+    },
+    {
+      "texto": "municipales de 2023. Votaron 195 de 251 electores, y",
+      "cifra": "195",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['44251']['vot']"
+    },
+    {
+      "texto": "municipales de 2023. Votaron 195 de 251 electores, y 68 votos",
+      "cifra": "251",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['44251']['censo']"
+    },
+    {
+      "texto": "Votaron 195 de 251 electores, y 68 votos fueron nulos:",
+      "cifra": "68",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['44251']['nu']"
+    },
+    {
+      "texto": "68 votos fueron nulos: el 34,9 %. Otros 11 fueron en",
+      "cifra": "34,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['34,9']"
+    },
+    {
+      "texto": "fueron nulos: el 34,9 %. Otros 11 fueron en blanco. El",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['44251']['bl']"
+    },
+    {
+      "texto": "fueron en blanco. El PP sacó 116 votos y los siete concejales.",
+      "cifra": "116",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['44251']['lista'][0][2]"
+    },
+    {
+      "texto": "El PP sacó 116 votos y los siete concejales.",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['44251']['lista'][0][4]"
+    },
+    {
+      "texto": "Es el récord de los 184 municipios de más de",
+      "cifra": "184",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['n']"
+    },
+    {
+      "texto": "Berbegal (Huesca), con el 29,5 %, y Bertizarana (Navarra),",
+      "cifra": "29,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['29,5']"
+    },
+    {
+      "texto": "Bertizarana (Navarra), con el 25,8 %. En Talayuelas (Cuenca),",
+      "cifra": "25,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['25,8']"
+    },
+    {
+      "texto": "lista del PSOE, fueron nulos 117 de 510 votos.",
+      "cifra": "117",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['16202']['nu']"
+    },
+    {
+      "texto": "PSOE, fueron nulos 117 de 510 votos.",
+      "cifra": "510",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['16202']['vot']"
+    },
+    {
+      "texto": "Luzaide/Valcarlos (Navarra): 37 de 125 votos (29,6 %),",
+      "cifra": "37",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['31248']['bl']"
+    },
+    {
+      "texto": "Luzaide/Valcarlos (Navarra): 37 de 125 votos (29,6 %), con",
+      "cifra": "125",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['31248']['vot']"
+    },
+    {
+      "texto": "(Navarra): 37 de 125 votos (29,6 %), con otros 27 nulos.",
+      "cifra": "29,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['29,6']"
+    },
+    {
+      "texto": "votos (29,6 %), con otros 27 nulos. La única lista,",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['31248']['nu']"
+    },
+    {
+      "texto": "agrupación independiente, sacó 61: menos votos que los",
+      "cifra": "61",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['detalle']['31248']['lista'][0][2]"
+    },
+    {
+      "texto": "En Ultzama (Navarra), con 1.647 habitantes, la única",
+      "cifra": "1.647",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['1.647']"
+    },
+    {
+      "texto": "lista era la de EH Bildu y el 27,3 % votó en blanco.",
+      "cifra": "27,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['27,3']"
+    },
+    {
+      "texto": "municipios con una sola lista, de 184 con listas cerradas",
+      "cifra": "184",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['n']"
+    },
+    {
+      "texto": "Los 184 municipios con una sola",
+      "cifra": "184",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['n']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "184 municipios de más de 250 habitantes donde solo",
+      "motivo": "umbral legal de las listas abiertas (municipios de más de 250 habitantes)"
+    }
+  ],
+  "permitir_espana": []
+}

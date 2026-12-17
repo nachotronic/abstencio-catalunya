@@ -1,0 +1,18 @@
+{
+ "slug": "terrassa-seccion-tres-votos-vox-23m",
+ "fecha": "2026-12-17",
+ "titulo": "Seis votos entre tres partidos: en una sección de Terrassa ganó Vox con 106, por delante de Tot per Terrassa (103) y el PSC (100)",
+ "entradilla": "Fue la única sección de Terrassa que ganó Vox en las municipales de 2023. En Vic hubo algo más raro: tres partidos empatados a 53 votos.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "Terrassa",
+ "compara": "Los votos de cada lista en las secciones censales de las municipales de 2023 donde las tres primeras quedaron a diez votos o menos.",
+ "limites": "Las secciones son las de 2023; su censo, el de las mesas, incluye a los europeos inscritos. Las secciones describen barrios, no personas. Los municipios de hasta 250 habitantes votan con listas abiertas y no entran. Sin voto exterior.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos) de cada sección, con todas las candidaturas. Participación: votantes / censo de las mesas. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2023, generales de 2023 y 29N"
+  ]
+ ]
+}
