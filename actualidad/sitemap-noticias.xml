@@ -1,30 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://mapaelectoral.es/actualidad/camerun-legislativas-biya-tchiroma-mapa/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>El partido de Tchiroma, que ganó a Biya en 4 de las 10 regiones de Camerún, boicotea las legislativas del 7 de febrero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/rarezas-municipales-autonomicas-2023-23m/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Un pueblo donde no votó nadie, 23 listas sin un solo voto y 1.012 ayuntamientos sin concejalas: las rarezas de las municipales</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://mapaelectoral.es/actualidad/sorteos-empates-concejales-alcaldes-23m/</loc>
-    <news:news>
-      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Monedas, dados y bolsas: cómo resuelve la ley un empate en unas municipales, y los sorteos de 2023</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://mapaelectoral.es/actualidad/provincia-a-coruna-municipales-23m/</loc>
     <news:news>
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
@@ -326,6 +302,166 @@
       <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>El PSOE ganó en 63 de los 137 municipios de más de 250 habitantes de la provincia de Zaragoza en mayo de 2023; el PP, en 48</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/almonte-tres-elecciones-tres-ganadores-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Almonte, tres elecciones y tres ganadores: una lista local en las municipales, el PP en las generales de julio y Vox el 29N</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/asturias-barbon-mayoria-escano-podemos-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Asturias: Barbón llegó justo a la mayoría, 23 de 45, gracias al único escaño de Podemos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/badalona-albiol-municipales-generales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>El PP de Albiol sacó el 55,7 % en las municipales de Badalona y el 16,6 % dos meses después, en las generales</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/badalona-vox-cero-votos-secciones-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Vox sacó 1.210 votos en Badalona en las municipales y ninguno en 3 de sus 149 secciones</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/cantabria-prc-psoe-606-votos-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Cantabria: 606 votos separaron al PRC del PSOE, y empataron a 8 escaños (67.523 frente a 66.917)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/ciudades-una-lista-gana-todas-secciones-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>En 23 ciudades de más de 50.000 habitantes una sola lista ganó en todas las secciones; en Fuenlabrada, el PSOE en las 119</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/la-linea-100x100-todas-secciones-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Una lista local, La Línea 100x100, ganó las 49 secciones de La Línea con el 75,2 %; el PP y el PSOE juntos sacaron el 14,7 %</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/lugo-pp-gana-todas-secciones-no-gobierna-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>El PP ganó las 74 secciones de Lugo y no gobernó: con 12 de 25 concejales, PSOE y BNG sumaron 13</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/madrid-mas-madrid-psoe-empate-27-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Más Madrid sacó 6.335 votos más que el PSOE en la Comunidad de Madrid y empataron a 27 escaños</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/manresa-sant-cugat-pp-psoe-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>En Manresa, el PP y el PSOE juntos sacaron el 19,1 % en las municipales; en Sant Cugat, el 21,8 %</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/mayorias-absolutas-un-escano-clm-la-rioja-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Dos mayorías absolutas por un escaño: el PSOE en Castilla-La Mancha y el PP en La Rioja, cada uno con 17 de 33</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/melilla-imbroda-sexta-vez-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Melilla: el PP sacó el 52,6 % y 14 de 25 escaños, e Imbroda fue elegido presidente por sexta vez</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/municipios-tres-ganadores-distintos-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>258 municipios tuvieron un ganador distinto en cada una de las tres últimas elecciones; el mayor, Donostia: PNV, PSOE y EH Bildu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/murcia-lopez-miras-investiduras-vox-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Murcia: López Miras ganó con 21 escaños, a 2 de la mayoría, y perdió dos investiduras en julio antes de pactar con Vox en septiembre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/navarra-upn-gana-gobierna-chivite-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Navarra: UPN ganó con 15 de 50 escaños y gobierna Chivite, la segunda, con 11 y la abstención de EH Bildu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/secciones-mas-un-partido-grandes-ciudades-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Las secciones de gran ciudad que más votaron a un solo partido: una de Málaga, con el 84,1 % al PP, y otra de Valladolid, con el 83,7 % al PSOE</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/terrassa-seccion-tres-votos-vox-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Seis votos entre tres partidos: en una sección de Terrassa ganó Vox con 106, por delante de Tot per Terrassa (103) y el PSC (100)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/una-sola-lista-nulos-blancos-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>En Villafranca del Campo solo se presentó una lista y el 34,9 % de los votos fueron nulos; en Luzaide, el 29,6 % fue en blanco</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/villa-de-vallecas-seccion-menos-vota-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>En una sección de Villa de Vallecas votó el 7,6 %: la participación más baja de una gran ciudad en las municipales</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/vox-gana-secciones-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Vox solo ganó 29 de las 26.843 secciones donde se presentó a las municipales</news:title>
     </news:news>
   </url>
 </urlset>

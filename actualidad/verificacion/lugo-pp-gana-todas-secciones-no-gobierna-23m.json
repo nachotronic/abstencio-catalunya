@@ -1,0 +1,119 @@
+{
+  "pieza": "lugo-pp-gana-todas-secciones-no-gobierna-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP ganó las 74 secciones de Lugo y",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['secciones']"
+    },
+    {
+      "texto": "de Lugo y no gobernó: con 12 de 25 concejales, PSOE",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][0][4]"
+    },
+    {
+      "texto": "Lugo y no gobernó: con 12 de 25 concejales, PSOE y BNG",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['esc']"
+    },
+    {
+      "texto": "concejales, PSOE y BNG sumaron 13",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][1][4] + json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][2][4]"
+    },
+    {
+      "texto": "la lista más votada en las 74 secciones censales de",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['secciones']"
+    },
+    {
+      "texto": "censales de Lugo, con entre el 34,7 % y el 58,1 % de los",
+      "cifra": "34,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/lugo-pp-gana-todas-secciones-no-gobierna-23m.json')['texto']['34,7']"
+    },
+    {
+      "texto": "con entre el 34,7 % y el 58,1 % de los votos. En toda",
+      "cifra": "58,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/lugo-pp-gana-todas-secciones-no-gobierna-23m.json')['texto']['58,1']"
+    },
+    {
+      "texto": "votos. En toda la ciudad sacó 21.459 votos, el 43,6 %, y",
+      "cifra": "21.459",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/lugo-pp-gana-todas-secciones-no-gobierna-23m.json')['texto']['21.459']"
+    },
+    {
+      "texto": "ciudad sacó 21.459 votos, el 43,6 %, y 12 de los 25 concejales.",
+      "cifra": "43,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/lugo-pp-gana-todas-secciones-no-gobierna-23m.json')['texto']['43,6']"
+    },
+    {
+      "texto": "21.459 votos, el 43,6 %, y 12 de los 25 concejales.",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][0][4]"
+    },
+    {
+      "texto": "votos, el 43,6 %, y 12 de los 25 concejales. Le faltó",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['esc']"
+    },
+    {
+      "texto": "El PSdeG-PSOE (8 concejales) y el BNG",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][1][4]"
+    },
+    {
+      "texto": "(8 concejales) y el BNG (5) sumaron 13 y siguieron",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][2][4]"
+    },
+    {
+      "texto": "concejales) y el BNG (5) sumaron 13 y siguieron gobernando,",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][1][4] + json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][2][4]"
+    },
+    {
+      "texto": "popular Elena Candia, con los 12 concejales del PP y",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][0][4]"
+    },
+    {
+      "texto": "Lugo las generales de 2023 (46,8 %) y las del 29N (48,4",
+      "cifra": "46,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/lugo-pp-gana-todas-secciones-no-gobierna-23m.json')['texto']['46,8']"
+    },
+    {
+      "texto": "2023 (46,8 %) y las del 29N (48,4 %).",
+      "cifra": "48,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/lugo-pp-gana-todas-secciones-no-gobierna-23m.json')['texto']['48,4']"
+    },
+    {
+      "texto": "secciones, en la pieza de las 23 ciudades, y la historia",
+      "cifra": "23",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'])"
+    },
+    {
+      "texto": "las municipales de 2023 (25 en total; la mayoría",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['esc']"
+    },
+    {
+      "texto": "total; la mayoría absoluta, 13)",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][1][4] + json('actualidad/src/resumenes/datos/rarezas2_23m.json')['lugo']['oficial'][2][4]"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "En el mandato pasaron tres alcaldes socialistas:",
+      "fuente": "https://www.elespanol.com/quincemil/actualidad/provincia-de-lugo/20260507/pp-hace-alcaldia-lugo-prosperar-mocion-censura/1003744236893_0.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "la ciudad, en Lugo ante el 23-M.",
+      "motivo": "nombre de la elección (23-M), no es un dato"
+    }
+  ],
+  "permitir_espana": []
+}

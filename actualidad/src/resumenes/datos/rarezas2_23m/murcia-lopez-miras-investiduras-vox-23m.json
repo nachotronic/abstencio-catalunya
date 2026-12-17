@@ -1,0 +1,30 @@
+{
+ "slug": "murcia-lopez-miras-investiduras-vox-23m",
+ "fecha": "2026-12-17",
+ "titulo": "Murcia: López Miras ganó con 21 escaños, a 2 de la mayoría, y perdió dos investiduras en julio antes de pactar con Vox en septiembre",
+ "entradilla": "Vox votó en contra el 7 y el 10 de julio de 2023. La investidura llegó el 7 de septiembre, el día en que expiraba el plazo, con dos consejerías para Vox.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "Región de Murcia",
+ "compara": "Los escaños de las autonómicas de 2023 en Murcia y las tres votaciones de investidura.",
+ "limites": "Escaños y votaciones, de las fuentes enlazadas.",
+ "calculo": "Escaños: los proclamados. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf",
+   "BORM núm. 135, 14-6-2023: resultados definitivos de las elecciones a la Asamblea Regional de Murcia"
+  ],
+  [
+   "https://www.idpbarcelona.net/docs/public/iccaa/2023/murcia_2023.pdf",
+   "Instituto de Derecho Público, Informe Comunidades Autónomas 2023: Región de Murcia"
+  ],
+  [
+   "https://www.elindependiente.com/espana/2023/07/10/vox-vuelve-a-votar-en-contra-y-hace-fracasar-la-investidura-de-lopez-miras-en-murcia/",
+   "El Independiente, Vox vuelve a votar en contra de López Miras, 10-7-2023"
+  ],
+  [
+   "https://theobjective.com/espana/politica/2023-09-07/lopez-miras-reelegido-presidente-murcia/",
+   "The Objective, López Miras reelegido presidente de Murcia, 7-9-2023"
+  ]
+ ]
+}

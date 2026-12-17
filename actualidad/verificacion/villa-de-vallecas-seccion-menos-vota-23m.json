@@ -1,0 +1,189 @@
+{
+  "pieza": "villa-de-vallecas-seccion-menos-vota-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Villa de Vallecas votó el 7,6 %: la participación",
+      "cifra": "7,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['7,6']"
+    },
+    {
+      "texto": "De 1.323 electores, fueron a",
+      "cifra": "1.323",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['1.323']"
+    },
+    {
+      "texto": "electores, fueron a votar 100. Es la sección de la",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['100']"
+    },
+    {
+      "texto": "Villa de Vallecas, había 1.323 electores en las municipales",
+      "cifra": "1.323",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['1.323']"
+    },
+    {
+      "texto": "de 2023 y fueron a votar 100: el 7,6 %. Es la participación",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['100']"
+    },
+    {
+      "texto": "y fueron a votar 100: el 7,6 %. Es la participación",
+      "cifra": "7,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['7,6']"
+    },
+    {
+      "texto": "participación más baja de las 13.756 secciones de las 64",
+      "cifra": "13.756",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['13.756']"
+    },
+    {
+      "texto": "las 13.756 secciones de las 64 ciudades de más de 100.000",
+      "cifra": "64",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vallecas']['ciudades_big']"
+    },
+    {
+      "texto": "habitantes. En todo Madrid votó el 69,2 %.",
+      "cifra": "69,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['69,2']"
+    },
+    {
+      "texto": "De esos 100 votos, 35 fueron al",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['100']"
+    },
+    {
+      "texto": "De esos 100 votos, 35 fueron al PSOE, 25 a",
+      "cifra": "35",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vallecas']['filas'][0][2]"
+    },
+    {
+      "texto": "votos, 35 fueron al PSOE, 25 a Más Madrid, 20 al",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vallecas']['filas'][1][2]"
+    },
+    {
+      "texto": "al PSOE, 25 a Más Madrid, 20 al PP, 8 a Vox y 8 a",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vallecas']['filas'][2][2]"
+    },
+    {
+      "texto": "25 a Más Madrid, 20 al PP, 8 a Vox y 8 a Podemos-IU.",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vallecas']['filas'][3][2]"
+    },
+    {
+      "texto": "Madrid, 20 al PP, 8 a Vox y 8 a Podemos-IU. Votaron",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vallecas']['filas'][3][2]"
+    },
+    {
+      "texto": "a Podemos-IU. Votaron en 2 mesas.",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vallecas']['mesas']"
+    },
+    {
+      "texto": "de julio de 2023 votaron 145 de 1.300 electores (11,2",
+      "cifra": "145",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vallecas']['g23'][1]"
+    },
+    {
+      "texto": "julio de 2023 votaron 145 de 1.300 electores (11,2 %),",
+      "cifra": "1.300",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['1.300']"
+    },
+    {
+      "texto": "votaron 145 de 1.300 electores (11,2 %), y el 29N, 281 de",
+      "cifra": "11,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['11,2']"
+    },
+    {
+      "texto": "electores (11,2 %), y el 29N, 281 de 1.274 (22,1 %): la",
+      "cifra": "281",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vallecas']['g26'][1]"
+    },
+    {
+      "texto": "(11,2 %), y el 29N, 281 de 1.274 (22,1 %): la participación",
+      "cifra": "1.274",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['1.274']"
+    },
+    {
+      "texto": "%), y el 29N, 281 de 1.274 (22,1 %): la participación",
+      "cifra": "22,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['22,1']"
+    },
+    {
+      "texto": "Polígono Sur de Sevilla (16,3 %) y una de Málaga (17,7",
+      "cifra": "16,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['16,3']"
+    },
+    {
+      "texto": "(16,3 %) y una de Málaga (17,7 %). En el otro extremo,",
+      "cifra": "17,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['17,7']"
+    },
+    {
+      "texto": "también en Madrid, llegó al 95,7 %.",
+      "cifra": "95,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['95,7']"
+    },
+    {
+      "texto": "municipales de 2023, entre las 13.756 de las 64 ciudades de",
+      "cifra": "13.756",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/villa-de-vallecas-seccion-menos-vota-23m.json')['texto']['13.756']"
+    },
+    {
+      "texto": "2023, entre las 13.756 de las 64 ciudades de más de 100.000",
+      "cifra": "64",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vallecas']['ciudades_big']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "En la sección 18-045 de Madrid, en el",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "En la sección 18-045 de Madrid, en el sur",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "las 64 ciudades de más de 100.000 habitantes. En todo",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "las 64 ciudades de más de 100.000 habitantes",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "secciónParticipación en la sección 18-045 de Madrid (Villa",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "secciónParticipación en la sección 18-045 de Madrid (Villa de",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "Valdemingómez. Los sectores 5 y 6 de la Cañada Real",
+      "motivo": "nombre de los sectores 5 y 6 de la Cañada Real (fuente enlazada)"
+    },
+    {
+      "texto": "Valdemingómez. Los sectores 5 y 6 de la Cañada Real llevaban",
+      "motivo": "nombre de los sectores 5 y 6 de la Cañada Real (fuente enlazada)"
+    },
+    {
+      "texto": "de las grandes ciudadesLas diez secciones censales con",
+      "motivo": "tamaño del ranking del gráfico"
+    },
+    {
+      "texto": "Tres elecciones en la misma",
+      "motivo": "número de elecciones comparadas (mayo y julio de 2023 y 29N)"
+    },
+    {
+      "texto": "generales tampoco llegó al 25 %.",
+      "motivo": "umbral del 25 % (la frase dice que no lo alcanzó)"
+    }
+  ],
+  "permitir_espana": []
+}

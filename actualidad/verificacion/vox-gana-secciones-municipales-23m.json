@@ -1,0 +1,132 @@
+{
+  "pieza": "vox-gana-secciones-municipales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Vox solo ganó 29 de las 26.843 secciones",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana']"
+    },
+    {
+      "texto": "Vox solo ganó 29 de las 26.843 secciones donde se presentó",
+      "cifra": "26.843",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['26.843']"
+    },
+    {
+      "texto": "Fue la lista más votada en 6 secciones de Palma,",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][0][2]"
+    },
+    {
+      "texto": "en 6 secciones de Palma, 5 de Murcia y 3 de Náquera,",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][1][2]"
+    },
+    {
+      "texto": "2023 en municipios que suman 26.843 secciones censales,",
+      "cifra": "26.843",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['26.843']"
+    },
+    {
+      "texto": "secciones censales, de las 33.601 de los municipios con",
+      "cifra": "33.601",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['33.601']"
+    },
+    {
+      "texto": "Fue la lista más votada en 29: el 0,11 %. Dos meses",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana']"
+    },
+    {
+      "texto": "lista más votada en 29: el 0,11 %. Dos meses después,",
+      "cifra": "0,11",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['0,11']"
+    },
+    {
+      "texto": "secciones ganó fue Palma, con 6, seguida de Murcia,",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][0][2]"
+    },
+    {
+      "texto": "6, seguida de Murcia, con 5, y Náquera (Valencia),",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][1][2]"
+    },
+    {
+      "texto": "y Náquera (Valencia), con 3. En el resto, una o",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][2][2]"
+    },
+    {
+      "texto": "pueblo: Roales (Zamora), con el 51,5 %, Puente de Génave",
+      "cifra": "51,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['51,5']"
+    },
+    {
+      "texto": "Vox quedó tercero con el 20,5 %, pero fue primero",
+      "cifra": "20,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['20,5']"
+    },
+    {
+      "texto": "20,5 %, pero fue primero en seis secciones, todas del",
+      "cifra": "seis",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][0][2]"
+    },
+    {
+      "texto": "mayoría absoluta y Vox ganó cinco secciones de los barrios",
+      "cifra": "cinco",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][1][2]"
+    },
+    {
+      "texto": "y Guadalupe, con hasta el 39,5 %.",
+      "cifra": "39,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['39,5']"
+    },
+    {
+      "texto": "municipales de 2023, por municipio (29 en total)",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana']"
+    },
+    {
+      "texto": "Murcia y 3 de Náquera, y en ocho pueblos de una sola",
+      "cifra": "ocho",
+      "calculo": "sum(1 for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana'] if x[3] == 1)"
+    },
+    {
+      "texto": "en las generales, ganó en 65.",
+      "cifra": "65",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana_g23']"
+    },
+    {
+      "texto": "julio, fue el más votado en 65 secciones, sin contar",
+      "cifra": "65",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana_g23']"
+    },
+    {
+      "texto": "Ejido, Lorca o Terrassa. En ocho municipios pequeños",
+      "cifra": "ocho",
+      "calculo": "sum(1 for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana'] if x[3] == 1)"
+    },
+    {
+      "texto": "(Ávila), donde le bastó el 22,9 %.",
+      "cifra": "22,9",
+      "calculo": "[x[3] for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['lista'] if x[0][:5] == '05100'][0]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "secciones, todas del distrito 04 de la ciudad. En Murcia,",
+      "motivo": "código de distrito censal"
+    },
+    {
+      "texto": "sección de Terrassa ganó por tres votos: la sección de",
+      "motivo": "nombre de la pieza enlazada (la sección de los tres empates)"
+    },
+    {
+      "texto": "votos: la sección de los tres empates.",
+      "motivo": "nombre de la pieza enlazada (la sección de los tres empates)"
+    }
+  ],
+  "permitir_espana": []
+}

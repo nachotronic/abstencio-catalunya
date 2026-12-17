@@ -1,0 +1,26 @@
+{
+ "slug": "melilla-imbroda-sexta-vez-23m",
+ "fecha": "2026-12-17",
+ "titulo": "Melilla: el PP sacó el 52,6 % y 14 de 25 escaños, e Imbroda fue elegido presidente por sexta vez",
+ "entradilla": "Había presidido la ciudad de 2000 a 2019. Coalición por Melilla, que gobernaba con el PSOE, bajó de 8 a 5 escaños.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "Melilla",
+ "compara": "Los votos y escaños de las elecciones a la Asamblea de Melilla de 2023 y la elección del presidente.",
+ "limites": "Votos y escaños de las actas oficiales de la Junta Electoral publicadas en el boletín enlazado; los márgenes son cálculo propio con D'Hondt y la barrera de la Ley Electoral (5 %), suponiendo que los votos van o vienen de la abstención.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos). Márgenes: el menor número de votos que cambia el reparto, con la ley D'Hondt y la barrera de la comunidad. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://www.boe.es/boe/dias/2023/11/01/pdfs/BOE-A-2023-22387.pdf",
+   "BOE-A-2023-22387: resumen de los resultados de las elecciones locales de 2023 (Ceuta y Melilla)"
+  ],
+  [
+   "https://www.boe.es/boe/dias/2023/07/08/pdfs/BOE-A-2023-15836.pdf",
+   "BOE, Real Decreto 605/2023, nombramiento del presidente de la Ciudad de Melilla"
+  ],
+  [
+   "https://www.ultimahora.es/noticias/nacional/2023/07/15/1976905/melilla-imbroda-afirma-nada-justifica-apetencia-anexionista-marruecos.html",
+   "EFE (Última Hora), toma de posesión de Imbroda, 15-7-2023"
+  ]
+ ]
+}

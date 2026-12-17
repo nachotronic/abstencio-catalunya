@@ -1,0 +1,22 @@
+{
+ "slug": "navarra-upn-gana-gobierna-chivite-23m",
+ "fecha": "2026-12-17",
+ "titulo": "Navarra: UPN ganó con 15 de 50 escaños y gobierna Chivite, la segunda, con 11 y la abstención de EH Bildu",
+ "entradilla": "Fue investida en segunda votación por 21 votos a 20. La primera fuerza no gobierna en Navarra desde 2015.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "Navarra",
+ "compara": "Los escaños de las elecciones al Parlamento de Navarra de 2023 y la votación de investidura.",
+ "limites": "Escaños y votación de investidura, de las fuentes enlazadas: no hemos podido abrir el acta de la Junta Electoral de Navarra.",
+ "calculo": "Escaños: los proclamados. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://www.idpbarcelona.net/docs/public/iccaa/2023/navarra_2023.pdf",
+   "Instituto de Derecho Público, Informe Comunidades Autónomas 2023: Navarra"
+  ],
+  [
+   "https://www.ultimahora.es/noticias/elecciones-23j/2023/08/15/1995081/maria-chivite-investida-presidenta-navarra.html",
+   "Europa Press (Última Hora), Chivite investida presidenta de Navarra, 15-8-2023"
+  ]
+ ]
+}

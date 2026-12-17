@@ -1,0 +1,26 @@
+{
+ "slug": "cantabria-prc-psoe-606-votos-23m",
+ "fecha": "2026-12-17",
+ "titulo": "Cantabria: 606 votos separaron al PRC del PSOE, y empataron a 8 escaños (67.523 frente a 66.917)",
+ "entradilla": "Ganó el PP con 15 de 35 escaños, y Buruaga fue presidenta con la abstención del PRC. Al PSOE le faltaron 2.802 votos para un noveno escaño.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "Cantabria",
+ "compara": "Los votos y escaños de las elecciones al Parlamento de Cantabria de 2023 y la investidura de la presidenta.",
+ "limites": "Votos y escaños de las actas oficiales de la Junta Electoral publicadas en el boletín enlazado; los márgenes son cálculo propio con D'Hondt y la barrera de su ley electoral, suponiendo que los votos van o vienen de la abstención.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos). Márgenes: el menor número de votos que cambia el reparto, con la ley D'Hondt y la barrera de la comunidad. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://www.cantabria.es/historico-resultados-elecciones",
+   "Gobierno de Cantabria, resultados de las elecciones al Parlamento de Cantabria (2023, definitivos)"
+  ],
+  [
+   "https://www.ondavasca.com/maria-jose-saenz-de-buruaga-nueva-presidenta-de-cantabria-gracias-a-la-abstencion-del-prc/",
+   "Europa Press (Onda Vasca), investidura de Sáenz de Buruaga, 3-7-2023"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+   "BOE, Ley Orgánica 5/1985, del Régimen Electoral General"
+  ]
+ ]
+}

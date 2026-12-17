@@ -1,0 +1,22 @@
+{
+ "slug": "asturias-barbon-mayoria-escano-podemos-23m",
+ "fecha": "2026-12-17",
+ "titulo": "Asturias: Barbón llegó justo a la mayoría, 23 de 45, gracias al único escaño de Podemos",
+ "entradilla": "Fue investido en primera votación, sin un solo voto en contra: en la Junta General no se puede votar «no».",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "Asturias",
+ "compara": "Los escaños de las autonómicas de 2023 en Asturias y la votación de investidura.",
+ "limites": "Escaños y votación, de las fuentes enlazadas: no hemos podido abrir el acta de la Junta Electoral de Asturias.",
+ "calculo": "Escaños: los proclamados. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://www.idpbarcelona.net/docs/public/iccaa/2023/asturias_2023.pdf",
+   "Instituto de Derecho Público, Informe Comunidades Autónomas 2023: Principado de Asturias"
+  ],
+  [
+   "https://www.boe.es/boe/dias/2023/07/20/pdfs/BOE-A-2023-16738.pdf",
+   "BOE, Real Decreto de nombramiento del presidente del Principado de Asturias, 20-7-2023"
+  ]
+ ]
+}

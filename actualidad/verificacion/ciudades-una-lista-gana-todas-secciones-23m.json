@@ -1,0 +1,114 @@
+{
+  "pieza": "ciudades-una-lista-gana-todas-secciones-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "En 23 ciudades de más de 50.000",
+      "cifra": "23",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'])"
+    },
+    {
+      "texto": "Fuenlabrada, el PSOE en las 119",
+      "cifra": "119",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'][0][5]"
+    },
+    {
+      "texto": "El PP lo hizo en 16 ciudades, el PSOE o",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['por_fam']['PP']"
+    },
+    {
+      "texto": "ciudades, el PSOE o el PSC en 6 y una lista local en",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['por_fam']['PSOE']"
+    },
+    {
+      "texto": "las municipales de 2023, en 23 de las 151 ciudades",
+      "cifra": "23",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'])"
+    },
+    {
+      "texto": "municipales de 2023, en 23 de las 151 ciudades de más de 50.000",
+      "cifra": "151",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['n50']"
+    },
+    {
+      "texto": "(Madrid): el PSOE ganó las 119, con el 54,3 % en toda",
+      "cifra": "119",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'][0][5]"
+    },
+    {
+      "texto": "PSOE ganó las 119, con el 54,3 % en toda la ciudad.",
+      "cifra": "54,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/ciudades-una-lista-gana-todas-secciones-23m.json')['texto']['54,3']"
+    },
+    {
+      "texto": "de Ardoz, con el PP en sus 81 secciones, y Santa Coloma",
+      "cifra": "81",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'][1][5]"
+    },
+    {
+      "texto": "Gramenet, con el PSC en las 88.",
+      "cifra": "88",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'][2][5]"
+    },
+    {
+      "texto": "De las 23, 16 son del PP, 6 del",
+      "cifra": "23",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'])"
+    },
+    {
+      "texto": "De las 23, 16 son del PP, 6 del PSOE",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['por_fam']['PP']"
+    },
+    {
+      "texto": "De las 23, 16 son del PP, 6 del PSOE o el PSC y",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['por_fam']['PSOE']"
+    },
+    {
+      "texto": "La Línea 100x100 ganó las 49 secciones con el 75,2",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'][3][5]"
+    },
+    {
+      "texto": "ganó las 49 secciones con el 75,2 % (su pieza). Ganar",
+      "cifra": "75,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/ciudades-una-lista-gana-todas-secciones-23m.json')['texto']['75,2']"
+    },
+    {
+      "texto": "alcaldía: en Lugo, el PP ganó las 74 y no gobernó hasta 2026",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'][4][5]"
+    },
+    {
+      "texto": "ciudades de una sola listaLas 23 ciudades de más de 50.000",
+      "cifra": "23",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'])"
+    },
+    {
+      "texto": "Las 23 ciudades Del color de",
+      "cifra": "23",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['barridas']['lista'])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "En 23 ciudades de más de 50.000 habitantes una sola",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "las 151 ciudades de más de 50.000 habitantes con listas",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "listaLas 23 ciudades de más de 50.000 habitantes donde la",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,105 @@
+{
+  "pieza": "manresa-sant-cugat-pp-psoe-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "el PSOE juntos sacaron el 19,1 % en las municipales;",
+      "cifra": "19,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['19,1']"
+    },
+    {
+      "texto": "municipales; en Sant Cugat, el 21,8 %",
+      "cifra": "21,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['21,8']"
+    },
+    {
+      "texto": "en Manresa (Barcelona) el 19,1 % de los votos: el PSC,",
+      "cifra": "19,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['19,1']"
+    },
+    {
+      "texto": "de los votos: el PSC, el 14,3 %, y el PP, el 4,8 %.",
+      "cifra": "14,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['14,3']"
+    },
+    {
+      "texto": "PSC, el 14,3 %, y el PP, el 4,8 %. Ganó ERC, seguida",
+      "cifra": "4,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['4,8']"
+    },
+    {
+      "texto": "los dos grandes sumaron el 21,8 %, en una ciudad donde",
+      "cifra": "21,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['21,8']"
+    },
+    {
+      "texto": "Entre las 151 ciudades de más de 50.000",
+      "cifra": "151",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['ppsoe']['n']"
+    },
+    {
+      "texto": "lista local que se llevó el 75,2 %, tuvo una cifra más",
+      "cifra": "75,2",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['ppsoe']['filas']['11022'][0][3]"
+    },
+    {
+      "texto": "tuvo una cifra más baja (14,7 %). La media de esas",
+      "cifra": "14,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['14,7']"
+    },
+    {
+      "texto": "media de esas ciudades fue el 59,7 %; en Benidorm, Torrejón",
+      "cifra": "59,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['59,7']"
+    },
+    {
+      "texto": "PSOE sumaron en Manresa el 40,7 % y en Sant Cugat, el",
+      "cifra": "40,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['40,7']"
+    },
+    {
+      "texto": "40,7 % y en Sant Cugat, el 43,1 %. El 29N, el 42,8 %",
+      "cifra": "43,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['43,1']"
+    },
+    {
+      "texto": "Cugat, el 43,1 %. El 29N, el 42,8 % y el 43,7 %. El voto",
+      "cifra": "42,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['42,8']"
+    },
+    {
+      "texto": "%. El 29N, el 42,8 % y el 43,7 %. El voto a los dos",
+      "cifra": "43,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/manresa-sant-cugat-pp-psoe-23m.json')['texto']['43,7']"
+    },
+    {
+      "texto": "habitantes donde menos sacaron, de 151",
+      "cifra": "151",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['ppsoe']['n']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "Concepción, las ciudades de más de 50.000 habitantes donde menos",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "las 151 ciudades de más de 50.000 habitantes con listas",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "quince ciudades de más de 50.000 habitantes donde menos",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "de Ardoz y Utrera pasó del 80 %.",
+      "motivo": "umbral del 80 % (la frase da los municipios que lo superan)"
+    },
+    {
+      "texto": "municipales de 2023: las quince ciudades de más de 50.000",
+      "motivo": "tamaño del gráfico (quince ciudades)"
+    }
+  ],
+  "permitir_espana": []
+}

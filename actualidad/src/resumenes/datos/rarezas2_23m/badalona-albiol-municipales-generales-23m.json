@@ -1,0 +1,22 @@
+{
+ "slug": "badalona-albiol-municipales-generales-23m",
+ "fecha": "2026-12-17",
+ "titulo": "El PP de Albiol sacó el 55,7 % en las municipales de Badalona y el 16,6 % dos meses después, en las generales",
+ "entradilla": "En una sección pasó del 71,6 % al 17,9 %. Ganó en 145 de las 149 secciones en mayo, y en julio sacó menos en todas.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "Badalona",
+ "compara": "El voto al PP en Badalona en las municipales de mayo de 2023, en las generales de julio de 2023 y el 29N, por ciudad y por sección.",
+ "limites": "Las secciones son las de 2023; su censo, el de las mesas, incluye a los europeos inscritos. Las secciones describen barrios, no personas. Los municipios de hasta 250 habitantes votan con listas abiertas y no entran. Sin voto exterior. Municipales y generales no son comparables uno a uno: en las municipales se vota a candidatos a alcalde.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos) de cada sección, con todas las candidaturas. Participación: votantes / censo de las mesas. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2023, generales de 2023 y 29N"
+  ],
+  [
+   "https://mapaelectoral.es/actualidad/albiol-badalona-pp-29n/",
+   "Mapa Electoral, Albiol y el PP en Badalona el 29N"
+  ]
+ ]
+}

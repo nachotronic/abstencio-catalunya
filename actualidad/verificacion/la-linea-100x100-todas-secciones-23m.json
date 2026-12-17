@@ -1,0 +1,122 @@
+{
+  "pieza": "la-linea-100x100-todas-secciones-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "La Línea 100x100, ganó las 49 secciones de La Línea",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['la_linea']['secciones']"
+    },
+    {
+      "texto": "secciones de La Línea con el 75,2 %; el PP y el PSOE juntos",
+      "cifra": "75,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['75,2']"
+    },
+    {
+      "texto": "el PSOE juntos sacaron el 14,7 %",
+      "cifra": "14,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['14,7']"
+    },
+    {
+      "texto": "de la Concepción (Cádiz) 17.238 votos, el 75,2 %, y",
+      "cifra": "17.238",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['17.238']"
+    },
+    {
+      "texto": "(Cádiz) 17.238 votos, el 75,2 %, y 22 de los 25 concejales.",
+      "cifra": "75,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['75,2']"
+    },
+    {
+      "texto": "17.238 votos, el 75,2 %, y 22 de los 25 concejales.",
+      "cifra": "22",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['la_linea']['oficial'][0][4]"
+    },
+    {
+      "texto": "votos, el 75,2 %, y 22 de los 25 concejales. Fue la más",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['la_linea']['esc']"
+    },
+    {
+      "texto": "Fue la más votada en las 49 secciones de la ciudad,",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['la_linea']['secciones']"
+    },
+    {
+      "texto": "de la ciudad, con entre el 51,9 % y el 83,1 % de los",
+      "cifra": "51,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['51,9']"
+    },
+    {
+      "texto": "con entre el 51,9 % y el 83,1 % de los votos.",
+      "cifra": "83,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['83,1']"
+    },
+    {
+      "texto": "El PSOE sacó el 9,3 % (2 concejales) y el",
+      "cifra": "9,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['9,3']"
+    },
+    {
+      "texto": "El PSOE sacó el 9,3 % (2 concejales) y el PP,",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['la_linea']['oficial'][1][4]"
+    },
+    {
+      "texto": "(2 concejales) y el PP, el 5,4 % (1): juntos, el 14,7",
+      "cifra": "5,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['5,4']"
+    },
+    {
+      "texto": "concejales) y el PP, el 5,4 % (1): juntos, el 14,7 %.",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['la_linea']['oficial'][2][4]"
+    },
+    {
+      "texto": "el 5,4 % (1): juntos, el 14,7 %. Es el porcentaje",
+      "cifra": "14,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['14,7']"
+    },
+    {
+      "texto": "papeleta, ganó el PP con el 35,5 %, seguido del PSOE",
+      "cifra": "35,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['35,5']"
+    },
+    {
+      "texto": "35,5 %, seguido del PSOE (32,1 %) y Vox (19,0 %). Votó",
+      "cifra": "32,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['32,1']"
+    },
+    {
+      "texto": "del PSOE (32,1 %) y Vox (19,0 %). Votó el 50,9 % del",
+      "cifra": "19,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['19,0']"
+    },
+    {
+      "texto": "%) y Vox (19,0 %). Votó el 50,9 % del censo, frente",
+      "cifra": "50,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['50,9']"
+    },
+    {
+      "texto": "50,9 % del censo, frente al 46,6 % de las municipales.",
+      "cifra": "46,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/la-linea-100x100-todas-secciones-23m.json')['texto']['46,6']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "partidos en una ciudad de más de 50.000 habitantes. Dos meses",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "partidos en una ciudad de más de 50.000 habitantes (la lista",
+      "motivo": "umbral de tamaño de ciudad (habitantes)"
+    },
+    {
+      "texto": "ciudad, en La Línea ante el 23-M.",
+      "motivo": "nombre de la elección (23-M), no es un dato"
+    }
+  ],
+  "permitir_espana": []
+}

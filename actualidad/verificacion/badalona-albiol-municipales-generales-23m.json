@@ -1,0 +1,156 @@
+{
+  "pieza": "badalona-albiol-municipales-generales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP de Albiol sacó el 55,7 % en las municipales",
+      "cifra": "55,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['55,7']"
+    },
+    {
+      "texto": "municipales de Badalona y el 16,6 % dos meses después,",
+      "cifra": "16,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['16,6']"
+    },
+    {
+      "texto": "En una sección pasó del 71,6 % al 17,9 %. Ganó en",
+      "cifra": "71,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['71,6']"
+    },
+    {
+      "texto": "sección pasó del 71,6 % al 17,9 %. Ganó en 145 de las",
+      "cifra": "17,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['17,9']"
+    },
+    {
+      "texto": "71,6 % al 17,9 %. Ganó en 145 de las 149 secciones",
+      "cifra": "145",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['pp_gana']"
+    },
+    {
+      "texto": "17,9 %. Ganó en 145 de las 149 secciones en mayo, y",
+      "cifra": "149",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['secciones']"
+    },
+    {
+      "texto": "García Albiol sacó en Badalona 50.163 votos, el 55,7 %, y",
+      "cifra": "50.163",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['50.163']"
+    },
+    {
+      "texto": "Badalona 50.163 votos, el 55,7 %, y 18 de los 27 concejales:",
+      "cifra": "55,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['55,7']"
+    },
+    {
+      "texto": "50.163 votos, el 55,7 %, y 18 de los 27 concejales:",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['oficial'][0][4]"
+    },
+    {
+      "texto": "votos, el 55,7 %, y 18 de los 27 concejales: la mayoría",
+      "cifra": "27",
+      "calculo": "sum(x[4] for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['oficial'])"
+    },
+    {
+      "texto": "PP sacó en la misma ciudad 16.405 votos, el 16,6 %. Ganó",
+      "cifra": "16.405",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['16.405']"
+    },
+    {
+      "texto": "misma ciudad 16.405 votos, el 16,6 %. Ganó el PSOE, con",
+      "cifra": "16,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['16,6']"
+    },
+    {
+      "texto": "16,6 %. Ganó el PSOE, con el 40,7 %.",
+      "cifra": "40,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['40,7']"
+    },
+    {
+      "texto": "fue la lista más votada en 145 de las 149 secciones",
+      "cifra": "145",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['pp_gana']"
+    },
+    {
+      "texto": "más votada en 145 de las 149 secciones de Badalona",
+      "cifra": "149",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['secciones']"
+    },
+    {
+      "texto": "municipales, y pasó del 50 % en 116. En todas sacó menos",
+      "cifra": "116",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['pp_mas50']"
+    },
+    {
+      "texto": "generales: la caída va de 12,9 a 53,6 puntos, con una",
+      "cifra": "12,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['12,9']"
+    },
+    {
+      "texto": "generales: la caída va de 12,9 a 53,6 puntos, con una mediana",
+      "cifra": "53,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['53,6']"
+    },
+    {
+      "texto": "puntos, con una mediana de 41,4.",
+      "cifra": "41,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['41,4']"
+    },
+    {
+      "texto": "Pomar, el PP sacó en mayo 325 de 454 votos válidos",
+      "cifra": "325",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['sec_ej_m'][0]"
+    },
+    {
+      "texto": "el PP sacó en mayo 325 de 454 votos válidos (71,6",
+      "cifra": "454",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['sec_ej_m'][1]"
+    },
+    {
+      "texto": "325 de 454 votos válidos (71,6 %), y en julio, 84 de",
+      "cifra": "71,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['71,6']"
+    },
+    {
+      "texto": "válidos (71,6 %), y en julio, 84 de 468 (17,9 %).",
+      "cifra": "84",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['sec_ej_g'][0]"
+    },
+    {
+      "texto": "(71,6 %), y en julio, 84 de 468 (17,9 %).",
+      "cifra": "468",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['sec_ej_g'][1]"
+    },
+    {
+      "texto": "%), y en julio, 84 de 468 (17,9 %).",
+      "cifra": "17,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['17,9']"
+    },
+    {
+      "texto": "catalana. El 29N el PP subió al 22,9 %, todavía lejos de",
+      "cifra": "22,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-albiol-municipales-generales-23m.json')['texto']['22,9']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "En la sección 06-003, en el barrio de",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "En la sección 06-003, en el barrio de Pomar,",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "las municipales, y pasó del 50 % en 116. En todas sacó",
+      "motivo": "umbral del 50 % que define la cifra de secciones (116)"
+    },
+    {
+      "texto": "2023 (generales), en las cinco secciones de Badalona",
+      "motivo": "tamaño del gráfico (cinco secciones)"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,122 @@
+{
+  "pieza": "almonte-tres-elecciones-tres-ganadores-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "PSOE quedaron a menos de 250 votos. En las municipales,",
+      "condicion": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][0][1] - json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][2][1] < 250"
+    },
+    {
+      "texto": "Ilusiona Almonte sacó el 47,3 % y 11 de 21 concejales.",
+      "cifra": "47,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/almonte-tres-elecciones-tres-ganadores-23m.json')['texto']['47,3']"
+    },
+    {
+      "texto": "Almonte sacó el 47,3 % y 11 de 21 concejales.",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['oficial'][0][4]"
+    },
+    {
+      "texto": "Almonte sacó el 47,3 % y 11 de 21 concejales.",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['esc']"
+    },
+    {
+      "texto": "sacó en Almonte (Huelva) 4.695 votos, el 47,3 %, y",
+      "cifra": "4.695",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/almonte-tres-elecciones-tres-ganadores-23m.json')['texto']['4.695']"
+    },
+    {
+      "texto": "(Huelva) 4.695 votos, el 47,3 %, y 11 de los 21 concejales.",
+      "cifra": "47,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/almonte-tres-elecciones-tres-ganadores-23m.json')['texto']['47,3']"
+    },
+    {
+      "texto": "4.695 votos, el 47,3 %, y 11 de los 21 concejales.",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['oficial'][0][4]"
+    },
+    {
+      "texto": "votos, el 47,3 %, y 11 de los 21 concejales. El PSOE",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['esc']"
+    },
+    {
+      "texto": "concejales. El PSOE quedó segundo (17,8 %) y el PP, tercero",
+      "cifra": "17,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/almonte-tres-elecciones-tres-ganadores-23m.json')['texto']['17,8']"
+    },
+    {
+      "texto": "(17,8 %) y el PP, tercero (14,7 %).",
+      "cifra": "14,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/almonte-tres-elecciones-tres-ganadores-23m.json')['texto']['14,7']"
+    },
+    {
+      "texto": "julio de 2023 ganó el PP, con 3.112 votos, solo 74 más que",
+      "cifra": "3.112",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/almonte-tres-elecciones-tres-ganadores-23m.json')['texto']['3.112']"
+    },
+    {
+      "texto": "PP, con 3.112 votos, solo 74 más que el PSOE. Y el",
+      "cifra": "74",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g23']['partidos'][0][1] - json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g23']['partidos'][1][1]"
+    },
+    {
+      "texto": "PSOE. Y el 29N ganó Vox, con 3.602 votos, 120 más que el",
+      "cifra": "3.602",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/almonte-tres-elecciones-tres-ganadores-23m.json')['texto']['3.602']"
+    },
+    {
+      "texto": "ganó Vox, con 3.602 votos, 120 más que el PP y 247",
+      "cifra": "120",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][0][1] - json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][1][1]"
+    },
+    {
+      "texto": "votos, 120 más que el PP y 247 más que el PSOE: tres",
+      "cifra": "247",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][0][1] - json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][2][1]"
+    },
+    {
+      "texto": "PP y 247 más que el PSOE: tres partidos en menos de",
+      "cifra": "tres",
+      "calculo": "len([p for p in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'] if json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][0][1] - p[1] < 250])"
+    },
+    {
+      "texto": "tres partidos en menos de 250 votos.",
+      "condicion": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][0][1] - json('actualidad/src/resumenes/datos/rarezas2_23m.json')['almonte']['g26']['partidos'][2][1] < 250"
+    },
+    {
+      "texto": "de El Rocío, es uno de los 258 municipios de España",
+      "cifra": "258",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['tres']['n']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "Almonte, tres elecciones y tres ganadores:",
+      "motivo": "número de elecciones comparadas (municipales y generales de 2023 y 29N)"
+    },
+    {
+      "texto": "Almonte, tres elecciones y tres ganadores: una lista",
+      "motivo": "número de elecciones comparadas (municipales y generales de 2023 y 29N)"
+    },
+    {
+      "texto": "distinto en cada una de las tres últimas elecciones (la",
+      "motivo": "número de elecciones comparadas"
+    },
+    {
+      "texto": "Almonte: tres elecciones, tres ganadoresLas",
+      "motivo": "número de elecciones comparadas (municipales y generales de 2023 y 29N)"
+    },
+    {
+      "texto": "Almonte: tres elecciones, tres ganadoresLas tres listas",
+      "motivo": "número de elecciones comparadas (municipales y generales de 2023 y 29N)"
+    },
+    {
+      "texto": "elecciones, tres ganadoresLas tres listas más votadas en",
+      "motivo": "número de elecciones comparadas (municipales y generales de 2023 y 29N)"
+    }
+  ],
+  "permitir_espana": []
+}

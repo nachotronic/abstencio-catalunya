@@ -1,0 +1,145 @@
+{
+  "pieza": "badalona-vox-cero-votos-secciones-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Vox sacó 1.210 votos en Badalona en",
+      "cifra": "1.210",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['1.210']"
+    },
+    {
+      "texto": "municipales y ninguno en 3 de sus 149 secciones",
+      "cifra": "3",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['vox_cero_vot'])"
+    },
+    {
+      "texto": "municipales y ninguno en 3 de sus 149 secciones",
+      "cifra": "149",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['secciones']"
+    },
+    {
+      "texto": "después, en las generales, sacó 7.906. Las municipales de",
+      "cifra": "7.906",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['7.906']"
+    },
+    {
+      "texto": "2023, Vox sacó en Badalona 1.210 votos, el 1,3 %, y se",
+      "cifra": "1.210",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['1.210']"
+    },
+    {
+      "texto": "Badalona 1.210 votos, el 1,3 %, y se quedó sin concejal.",
+      "cifra": "1,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['1,3']"
+    },
+    {
+      "texto": "se quedó sin concejal. En tres de las 149 secciones",
+      "cifra": "tres",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['vox_cero_vot'])"
+    },
+    {
+      "texto": "concejal. En tres de las 149 secciones de la ciudad",
+      "cifra": "149",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['secciones']"
+    },
+    {
+      "texto": "En cada una votaron entre 405 y 504 personas.",
+      "cifra": "405",
+      "calculo": "min(v[1] for v in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['vox_cero_vot'].values())"
+    },
+    {
+      "texto": "cada una votaron entre 405 y 504 personas.",
+      "cifra": "504",
+      "calculo": "max(v[1] for v in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['vox_cero_vot'].values())"
+    },
+    {
+      "texto": "generales, Vox sacó en Badalona 7.906 votos (8,0 %), y el",
+      "cifra": "7.906",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['7.906']"
+    },
+    {
+      "texto": "en Badalona 7.906 votos (8,0 %), y el 29N, 12.294",
+      "cifra": "8,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['8,0']"
+    },
+    {
+      "texto": "votos (8,0 %), y el 29N, 12.294 (10,2 %). En las tres",
+      "cifra": "12.294",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['12.294']"
+    },
+    {
+      "texto": "(8,0 %), y el 29N, 12.294 (10,2 %). En las tres secciones",
+      "cifra": "10,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['10,2']"
+    },
+    {
+      "texto": "29N, 12.294 (10,2 %). En las tres secciones donde no tuvo",
+      "cifra": "tres",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['vox_cero_vot'])"
+    },
+    {
+      "texto": "voto en mayo, en julio sacó 19, 7, 4 votos.",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['19']"
+    },
+    {
+      "texto": "en mayo, en julio sacó 19, 7, 4 votos.",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['7']"
+    },
+    {
+      "texto": "mayo, en julio sacó 19, 7, 4 votos.",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['4']"
+    },
+    {
+      "texto": "concentradas: el PP de Albiol sacó el 55,7 % y se quedó con buena",
+      "cifra": "55,7",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['oficial'][0][3]"
+    },
+    {
+      "texto": "contamos en la pieza del 55,7 % al 16,6 %. Su mejor",
+      "cifra": "55,7",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['oficial'][0][3]"
+    },
+    {
+      "texto": "en la pieza del 55,7 % al 16,6 %. Su mejor sección",
+      "cifra": "16,6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['g23']['partidos'][1][2]"
+    },
+    {
+      "texto": "fue una de Sant Roc, con 27 votos (9,1 %).",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['vox_max'][1]"
+    },
+    {
+      "texto": "de Sant Roc, con 27 votos (9,1 %).",
+      "cifra": "9,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['9,1']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "votó nadie: Centre · secc. 01-003, Dalt de la Vila",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "nadie: Centre · secc. 01-003, Dalt de la Vila · secc.",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "01-003, Dalt de la Vila · secc. 02-003, Casagemes · secc.",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "Dalt de la Vila · secc. 02-003, Casagemes · secc. 05-002.",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "02-003, Casagemes · secc. 05-002. En cada una votaron",
+      "motivo": "código de sección censal (distrito-sección)"
+    }
+  ],
+  "permitir_espana": []
+}

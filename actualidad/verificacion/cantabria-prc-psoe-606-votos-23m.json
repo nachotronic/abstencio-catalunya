@@ -1,0 +1,126 @@
+{
+  "pieza": "cantabria-prc-psoe-606-votos-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "y empataron a 8 escaños (67.523 frente a 66.917)",
+      "cifra": "67.523",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['67.523']"
+    },
+    {
+      "texto": "escaños (67.523 frente a 66.917)",
+      "cifra": "66.917",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['66.917']"
+    },
+    {
+      "texto": "PRC. Al PSOE le faltaron 2.802 votos para un noveno",
+      "cifra": "2.802",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['2.802']"
+    },
+    {
+      "texto": "Miguel Ángel Revilla sacó 67.523 votos y el PSOE, 66.917:",
+      "cifra": "67.523",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['67.523']"
+    },
+    {
+      "texto": "sacó 67.523 votos y el PSOE, 66.917: 606 votos de diferencia,",
+      "cifra": "66.917",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['66.917']"
+    },
+    {
+      "texto": "606 votos de diferencia, el 0,19 % de los votos válidos.",
+      "cifra": "0,19",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['0,19']"
+    },
+    {
+      "texto": "escaños. Ganó el PP, con 116.198 votos y 15 de los 35",
+      "cifra": "116.198",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['116.198']"
+    },
+    {
+      "texto": "PSOE le habrían hecho falta 2.802 votos más para sacar",
+      "cifra": "2.802",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['2.802']"
+    },
+    {
+      "texto": "noveno escaño, y al PRC, 2.196. Podemos-IU, con 13.395",
+      "cifra": "2.196",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['2.196']"
+    },
+    {
+      "texto": "PRC, 2.196. Podemos-IU, con 13.395 votos (el 4,1 %), se",
+      "cifra": "13.395",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['13.395']"
+    },
+    {
+      "texto": "Podemos-IU, con 13.395 votos (el 4,1 %), se quedó fuera por",
+      "cifra": "4,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/cantabria-prc-psoe-606-votos-23m.json')['texto']['4,1']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Cantabria: 606 votos separaron al PRC",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    },
+    {
+      "texto": "PRC del PSOE, y empataron a 8 escaños (67.523 frente",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    },
+    {
+      "texto": "Ganó el PP con 15 de 35 escaños, y Buruaga",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    },
+    {
+      "texto": "Ganó el PP con 15 de 35 escaños, y Buruaga fue",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    },
+    {
+      "texto": "votos y el PSOE, 66.917: 606 votos de diferencia,",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    },
+    {
+      "texto": "válidos. Los dos se quedaron con 8 escaños. Ganó el PP,",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    },
+    {
+      "texto": "el PP, con 116.198 votos y 15 de los 35 escaños, a",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    },
+    {
+      "texto": "116.198 votos y 15 de los 35 escaños, a tres de la",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    },
+    {
+      "texto": "y 15 de los 35 escaños, a tres de la mayoría absoluta.",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    },
+    {
+      "texto": "fuera por la barrera del 5 %.",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    },
+    {
+      "texto": "en segunda votación, con 15 votos a favor, 12 en",
+      "fuente": "https://www.ondavasca.com/maria-jose-saenz-de-buruaga-nueva-presidenta-de-cantabria-gracias-a-la-abstencion-del-prc/"
+    },
+    {
+      "texto": "votación, con 15 votos a favor, 12 en contra (PSOE y Vox)",
+      "fuente": "https://www.ondavasca.com/maria-jose-saenz-de-buruaga-nueva-presidenta-de-cantabria-gracias-a-la-abstencion-del-prc/"
+    },
+    {
+      "texto": "contra (PSOE y Vox) y las 8 abstenciones del PRC,",
+      "fuente": "https://www.ondavasca.com/maria-jose-saenz-de-buruaga-nueva-presidenta-de-cantabria-gracias-a-la-abstencion-del-prc/"
+    },
+    {
+      "texto": "autonómicas del 28 de mayo de 2023 (35 en total)",
+      "fuente": "https://www.cantabria.es/historico-resultados-elecciones"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "encuestas, en el calendario del 23-M y en la página de",
+      "motivo": "nombre de la elección (23-M), no es un dato"
+    }
+  ],
+  "permitir_espana": []
+}

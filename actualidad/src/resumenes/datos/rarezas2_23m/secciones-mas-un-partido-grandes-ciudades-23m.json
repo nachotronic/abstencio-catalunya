@@ -1,0 +1,18 @@
+{
+ "slug": "secciones-mas-un-partido-grandes-ciudades-23m",
+ "fecha": "2026-12-17",
+ "titulo": "Las secciones de gran ciudad que más votaron a un solo partido: una de Málaga, con el 84,1 % al PP, y otra de Valladolid, con el 83,7 % al PSOE",
+ "entradilla": "Solo 9 secciones de las ciudades de más de 100.000 habitantes dieron el 80 % o más a una lista en las municipales de 2023, y todas al PP o al PSOE.",
+ "antetitulo": "Rarezas del 23-M",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "El porcentaje de cada lista en las secciones censales de las ciudades de más de 100.000 habitantes en las municipales de 2023 y en las generales de 2023.",
+ "limites": "Las secciones son las de 2023; su censo, el de las mesas, incluye a los europeos inscritos. Las secciones describen barrios, no personas. Los municipios de hasta 250 habitantes votan con listas abiertas y no entran. Sin voto exterior. Solo secciones con 200 votos válidos o más.",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos) de cada sección, con todas las candidaturas. Participación: votantes / censo de las mesas. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2023, generales de 2023 y 29N"
+  ]
+ ]
+}

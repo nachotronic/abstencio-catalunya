@@ -1,0 +1,75 @@
+{
+  "pieza": "murcia-lopez-miras-investiduras-vox-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "en la Región de Murcia con 293.051 votos y 21 de los 45",
+      "cifra": "293.051",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/murcia-lopez-miras-investiduras-vox-23m.json')['texto']['293.051']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "Murcia: López Miras ganó con 21 escaños, a 2 de la mayoría,",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    },
+    {
+      "texto": "Miras ganó con 21 escaños, a 2 de la mayoría, y perdió",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    },
+    {
+      "texto": "Vox votó en contra el 7 y el 10 de julio de",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    },
+    {
+      "texto": "Murcia con 293.051 votos y 21 de los 45 escaños, a",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    },
+    {
+      "texto": "293.051 votos y 21 de los 45 escaños, a dos de la",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    },
+    {
+      "texto": "mayoría absoluta. El PSOE sacó 13 y Vox, 9, según los",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    },
+    {
+      "texto": "absoluta. El PSOE sacó 13 y Vox, 9, según los resultados",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    },
+    {
+      "texto": "circunscripción y una barrera del 3 %: la agrupación cartagenera",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    },
+    {
+      "texto": "MC-REG se quedó fuera con el 2,94 %.",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    },
+    {
+      "texto": "primera votación, sacó los 21 votos del PP, dos menos",
+      "fuente": "https://www.elindependiente.com/espana/2023/07/10/vox-vuelve-a-votar-en-contra-y-hace-fracasar-la-investidura-de-lopez-miras-en-murcia/"
+    },
+    {
+      "texto": "pero Vox votó en contra: 21 a 24, según El Independiente.",
+      "fuente": "https://www.elindependiente.com/espana/2023/07/10/vox-vuelve-a-votar-en-contra-y-hace-fracasar-la-investidura-de-lopez-miras-en-murcia/"
+    },
+    {
+      "texto": "Vox votó en contra: 21 a 24, según El Independiente.",
+      "fuente": "https://www.elindependiente.com/espana/2023/07/10/vox-vuelve-a-votar-en-contra-y-hace-fracasar-la-investidura-de-lopez-miras-en-murcia/"
+    },
+    {
+      "texto": "investido el 7 de septiembre con 30 votos, los del PP y",
+      "fuente": "https://www.idpbarcelona.net/docs/public/iccaa/2023/murcia_2023.pdf"
+    },
+    {
+      "texto": "autonómicas del 28 de mayo de 2023 (45 en total; la mayoría",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    },
+    {
+      "texto": "total; la mayoría absoluta, 23)",
+      "fuente": "https://www.juntaelectoralcentral.es/cs/jec/documentos/Resultados%20definitivos.pdf"
+    }
+  ],
+  "ignorar": [],
+  "permitir_espana": []
+}

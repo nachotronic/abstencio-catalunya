@@ -1,0 +1,62 @@
+{
+  "pieza": "municipios-tres-ganadores-distintos-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "258 municipios tuvieron",
+      "cifra": "258",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['tres']['n']"
+    },
+    {
+      "texto": "De los 5.207 municipios con listas",
+      "cifra": "5.207",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/municipios-tres-ganadores-distintos-23m.json')['texto']['5.207']"
+    },
+    {
+      "texto": "tuvieron un ganador claro, 258 eligieron a uno distinto",
+      "cifra": "258",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['tres']['n']"
+    },
+    {
+      "texto": "PSOE las generales de 2023 (25,0 %, por delante de EH",
+      "cifra": "25,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/municipios-tres-ganadores-distintos-23m.json')['texto']['25,0']"
+    },
+    {
+      "texto": "el PNV) y EH Bildu el 29N (29,1 %). Le siguen Telde",
+      "cifra": "29,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/municipios-tres-ganadores-distintos-23m.json')['texto']['29,1']"
+    },
+    {
+      "texto": "Los 258 municipios con tres",
+      "cifra": "258",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['tres']['n']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "distinto en cada una de las tres últimas elecciones;",
+      "motivo": "número de elecciones comparadas (municipales y generales de 2023 y 29N)"
+    },
+    {
+      "texto": "listas cerradas donde las tres últimas elecciones tuvieron",
+      "motivo": "número de elecciones comparadas (municipales y generales de 2023 y 29N)"
+    },
+    {
+      "texto": "29N, en los municipios con tres ganadores distintos",
+      "motivo": "número de elecciones comparadas (municipales y generales de 2023 y 29N)"
+    },
+    {
+      "texto": "Los 258 municipios con tres ganadores Del color",
+      "motivo": "número de elecciones comparadas (municipales y generales de 2023 y 29N)"
+    },
+    {
+      "texto": "dedo o el ratón para ver los tres ganadores y los votos",
+      "motivo": "número de elecciones comparadas (municipales y generales de 2023 y 29N)"
+    }
+  ],
+  "permitir_espana": []
+}

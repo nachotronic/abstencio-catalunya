@@ -1,0 +1,192 @@
+{
+  "pieza": "terrassa-seccion-tres-votos-vox-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Seis votos entre tres partidos:",
+      "cifra": "Seis",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['filas'][0][2] - json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['filas'][2][2]"
+    },
+    {
+      "texto": "de Terrassa ganó Vox con 106, por delante de Tot",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['filas'][0][2]"
+    },
+    {
+      "texto": "delante de Tot per Terrassa (103) y el PSC (100)",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['filas'][1][2]"
+    },
+    {
+      "texto": "Terrassa (103) y el PSC (100)",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['filas'][2][2]"
+    },
+    {
+      "texto": "En Vic hubo algo más raro: tres partidos empatados a",
+      "cifra": "tres",
+      "calculo": "len(set(x[1] for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['tri_lista'][0][4] if x[2] == 53))"
+    },
+    {
+      "texto": "tres partidos empatados a 53 votos.",
+      "cifra": "53",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['tri_lista'][0][2][0]"
+    },
+    {
+      "texto": "Grípia i Can Montllor, votaron 403 de 835 electores en",
+      "cifra": "403",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['vot']"
+    },
+    {
+      "texto": "Montllor, votaron 403 de 835 electores en las municipales",
+      "cifra": "835",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['censo']"
+    },
+    {
+      "texto": "municipales de 2023. Ganó Vox, con 106 votos, por delante de",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['filas'][0][2]"
+    },
+    {
+      "texto": "la lista de Jordi Ballart (103), y del PSC (100). Tres",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['filas'][1][2]"
+    },
+    {
+      "texto": "Ballart (103), y del PSC (100). Tres partidos en seis",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['filas'][2][2]"
+    },
+    {
+      "texto": "PSC (100). Tres partidos en seis votos. Es la única sección",
+      "cifra": "seis",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['filas'][0][2] - json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['filas'][2][2]"
+    },
+    {
+      "texto": "sección de Terrassa, de las 141, donde ganó Vox.",
+      "cifra": "141",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['secciones']"
+    },
+    {
+      "texto": "ganó Tot per Terrassa con el 33,5 % y 11 concejales; Vox",
+      "cifra": "33,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/terrassa-seccion-tres-votos-vox-23m.json')['texto']['33,5']"
+    },
+    {
+      "texto": "Terrassa con el 33,5 % y 11 concejales; Vox fue",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['oficial'][0][4]"
+    },
+    {
+      "texto": "concejales; Vox fue tercero, con el 10,5 %. En las generales",
+      "cifra": "10,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/terrassa-seccion-tres-votos-vox-23m.json')['texto']['10,5']"
+    },
+    {
+      "texto": "misma sección, el PSOE sacó 224 votos, Vox 89 y el PP",
+      "cifra": "224",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['g23'][1]"
+    },
+    {
+      "texto": "PSOE sacó 224 votos, Vox 89 y el PP 79.",
+      "cifra": "89",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['g23'][3]"
+    },
+    {
+      "texto": "224 votos, Vox 89 y el PP 79.",
+      "cifra": "79",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['g23'][2]"
+    },
+    {
+      "texto": "Hubo 92 secciones en España",
+      "cifra": "92",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['tri10']"
+    },
+    {
+      "texto": "ERC, Junts y el PSC sacaron 53 votos cada uno. En Córdoba,",
+      "cifra": "53",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['tri_lista'][0][2][0]"
+    },
+    {
+      "texto": "05-016, Con Andalucía ganó con 136 votos y el PSOE y el",
+      "cifra": "136",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['tri_lista'][1][2][0]"
+    },
+    {
+      "texto": "PSOE y el PP empataron con 135; en La Laguna, el PP,",
+      "cifra": "135",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['tri_lista'][1][2][1]"
+    },
+    {
+      "texto": "Canaria y el PSOE quedaron en 108, 107 y 106.",
+      "cifra": "108",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['tri_lista'][2][2][0]"
+    },
+    {
+      "texto": "el PSOE quedaron en 108, 107 y 106.",
+      "cifra": "107",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['tri_lista'][2][2][1]"
+    },
+    {
+      "texto": "PSOE quedaron en 108, 107 y 106.",
+      "cifra": "106",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['terrassa']['tri_lista'][2][2][2]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "En la sección 06-029 de Terrassa, en",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "En la sección 06-029 de Terrassa, en los",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "(Barcelona): en la sección 03-011, ERC, Junts y el",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "(Barcelona): en la sección 03-011, ERC, Junts y el PSC",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "En Córdoba, en la sección 05-016, Con Andalucía ganó",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "Córdoba, en la sección 05-016, Con Andalucía ganó",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "cada lista en la sección 06-029 de Terrassa (les",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "cada lista en la sección 06-029 de Terrassa (les Arenes,",
+      "motivo": "código de sección censal (distrito-sección)"
+    },
+    {
+      "texto": "listas más votadas quedaron a diez votos o menos. La más",
+      "motivo": "umbral de diez votos que define las secciones contadas"
+    },
+    {
+      "texto": "Seis votos entre tres partidos: en una sección",
+      "motivo": "las tres listas más votadas (definición)"
+    },
+    {
+      "texto": "Ballart (103), y del PSC (100). Tres partidos en seis votos.",
+      "motivo": "las tres listas más votadas (definición)"
+    },
+    {
+      "texto": "secciones en España donde las tres listas más votadas quedaron",
+      "motivo": "las tres listas más votadas (definición)"
+    },
+    {
+      "texto": "Tres votosVotos de cada lista",
+      "motivo": "las tres listas más votadas (definición)"
+    }
+  ],
+  "permitir_espana": []
+}
