@@ -18,11 +18,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['badalona']['secciones']"
     },
     {
-      "texto": "después, en las generales, sacó 7.906. Las municipales de",
-      "cifra": "7.906",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['7.906']"
-    },
-    {
       "texto": "2023, Vox sacó en Badalona 1.210 votos, el 1,3 %, y se",
       "cifra": "1.210",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['1.210']"
@@ -116,6 +111,16 @@
       "texto": "de Sant Roc, con 27 votos (9,1 %).",
       "cifra": "9,1",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['9,1']"
+    },
+    {
+      "texto": "después, en las generales, sacó 7.906. En las municipales,",
+      "cifra": "7.906",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['7.906']"
+    },
+    {
+      "texto": "municipales, el PP de Albiol sacó el 55,7 %.",
+      "cifra": "55,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/badalona-vox-cero-votos-secciones-23m.json')['texto']['55,7']"
     }
   ],
   "externas": [],

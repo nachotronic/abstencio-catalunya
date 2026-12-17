@@ -371,7 +371,7 @@ C9 = f'''
 Q9 = [('¿Cuántos votos sacó Vox en Badalona?', f'{n(vb)} en las municipales de 2023 ({p1(B["vox_m23_pct"])} %), {n(vg[1])} en las generales de 2023 y {n(vn[1])} el 29N.')]
 alta('badalona-vox-cero-votos-secciones-23m', 'Rarezas del 23-M',
      f'Vox sacó {n(vb)} votos en Badalona en las municipales y ninguno en 3 de sus {B["vox_secciones"]} secciones',
-     f'Dos meses después, en las generales, sacó {n(vg[1])}. Las municipales de Badalona fueron de Albiol, que se llevó el voto de la derecha.',
+     f'Dos meses después, en las generales, sacó {n(vg[1])}. En las municipales, el PP de Albiol sacó el {p1(B["oficial"][0][3])} %.',
      C9, Q9, F_GEN, [F_INT], 'Los votos de Vox en Badalona en las municipales de 2023, por sección, y en las generales de 2023 y del 29N.',
      LIM_SEC, CAL_SEC, figura_i=0, lugar='Badalona', secciones=True)
 
@@ -449,13 +449,13 @@ C12 = f'''
 <p data-tipo="dato">Entre las {PS['n']} ciudades de más de 50.000 habitantes con listas cerradas, solo La Línea de la Concepción, con una lista local que se llevó el 75,2 %, tuvo una cifra más baja ({p1(PS['lista'][0][3])} %). La media de esas ciudades fue el {p1(PS['media'])} %; en Benidorm, Torrejón de Ardoz y Utrera pasó del 80 %.</p>
 {g12a}
 <h2>En las generales, otra cosa</h2>
-<p data-tipo="dato">Dos meses después, en las generales de julio de 2023, el PP y el PSOE sumaron en Manresa el {p1(sm(Gm['g23']))} % y en Sant Cugat, el {p1(sm(Gs['g23']))} %. El 29N, el {p1(sm(Gm['g26']))} % y el {p1(sm(Gs['g26']))} %. El voto a los dos grandes se dobla en cuanto no se elige alcalde.</p>
+<p data-tipo="dato">Dos meses después, en las generales de julio de 2023, el PP y el PSOE sumaron en Manresa el {p1(sm(Gm['g23']))} % y en Sant Cugat, el {p1(sm(Gs['g23']))} %. El 29N, el {p1(sm(Gm['g26']))} % y el {p1(sm(Gs['g26']))} %. En las dos ciudades, los dos grandes partidos sacaron en las generales el doble, o casi, que en las municipales.</p>
 <p data-tipo="patrón">La lista la llenan ciudades catalanas, vascas, navarras y canarias, donde las municipales las ganan partidos de ámbito propio o listas locales: Pamplona (UPN), Bilbao (PNV), Telde, Barcelona, Girona o Donostia.</p>
 '''
 Q12 = [('¿Dónde sacan menos votos el PP y el PSOE?', f'En las municipales de 2023, entre las ciudades de más de 50.000 habitantes: La Línea de la Concepción ({p1(PS["lista"][0][3])} %), Manresa ({p1(ma[3])} %) y Sant Cugat ({p1(sc[3])} %).')]
 alta('manresa-sant-cugat-pp-psoe-23m', 'Rarezas del 23-M',
      f'En Manresa, el PP y el PSOE juntos sacaron el {p1(ma[3])} % en las municipales; en Sant Cugat, el {p1(sc[3])} %',
-     f'Son, tras La Línea de la Concepción, las ciudades de más de 50.000 habitantes donde menos sumaron los dos grandes partidos en 2023. En las generales, sacaron más del doble.',
+     f'Son, tras La Línea de la Concepción, las ciudades de más de 50.000 habitantes donde menos sumaron los dos grandes partidos en 2023. En las generales de julio, el doble o casi: el {p1(sm(Gm["g23"]))} % y el {p1(sm(Gs["g23"]))} %.',
      C12, Q12, F_GEN, [F_INT], 'El voto conjunto del PP y el PSOE (con el PSC) en las municipales de 2023 en las ciudades de más de 50.000 habitantes, y en las generales de 2023 y del 29N.',
      'Solo ciudades con listas cerradas. Las coaliciones en las que va el PSOE con otro nombre (PSC) cuentan como PSOE. Sin voto exterior.',
      'Porcentajes sobre votos válidos (candidaturas y blancos).', figura_i=0)
