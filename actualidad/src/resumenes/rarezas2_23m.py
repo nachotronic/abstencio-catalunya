@@ -221,7 +221,7 @@ alta('vox-gana-secciones-municipales-23m', 'Rarezas del 23-M',
      f'Vox solo ganó {VX["gana"]} de las {n(VX["con_lista"])} secciones donde se presentó a las municipales',
      f'Fue la lista más votada en {PM[0][2]} secciones de Palma, {PM[1][2]} de Murcia y {PM[2][2]} de Náquera, y en {NUM[len(UNA)]} pueblos de una sola sección. Dos meses después, en las generales, ganó en {VX["gana_g23"]}.',
      C3, Q3, F_MESA, [F_INT], 'Las secciones censales donde Vox fue la lista más votada en las municipales de 2023.', LIM_SEC, CAL_SEC, figura_i=0, secciones=True,
-     actualizado='2026-12-18', correcciones=f'18-12-2026: se añaden los municipios de listas abiertas, que no entran en el recuento de secciones. Vox ganó en {len(VX["municipios_gana"]) + len(AV["mayoria"])} municipios, no solo en los {len(VX["municipios_gana"])} de listas cerradas que daba la pregunta «¿En qué pueblos ganó Vox?».')
+     actualizado='2026-12-18 00:30', correcciones=f'18-12-2026: se añaden los municipios de listas abiertas, que no entran en el recuento de secciones. Vox ganó en {len(VX["municipios_gana"]) + len(AV["mayoria"])} municipios, no solo en los {len(VX["municipios_gana"])} de listas cerradas que daba la pregunta «¿En qué pueblos ganó Vox?».')
 
 # ================================================================================ 4. Una lista gana todas las secciones
 BA = D['barridas']
