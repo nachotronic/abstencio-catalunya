@@ -24,4 +24,5 @@ jobs:
           GSC_CREDENTIALS: ${{ secrets.GSC_CREDENTIALS }}
           GSC_DIAS: ${{ inputs.dias || '28' }}
           GSC_CORTE: ${{ inputs.corte || '2026-11-16' }}
-        run: python3 src/search_console.py | tee -a "$GITHUB_STEP_SUMMARY"
+          BING_WEBMASTER_KEY: ${{ secrets.BING_WEBMASTER_KEY }}
+        run: python3 src/seo_23m_diagnostico.py | tee -a "$GITHUB_STEP_SUMMARY"
