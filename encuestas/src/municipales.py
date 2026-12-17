@@ -251,6 +251,17 @@ def svg_evolucion(r, encs):
     return a.svg_evolucion(r, encs_v) if encs_v else ('', '')
 
 
+PIEZA_23M = {'castellon': 'castello'}   # slug de la pieza del 23-M cuando no coincide con el de la encuesta
+
+
+def pieza_23m(slug):
+    """<li> de «Sigue leyendo» con la pieza del 23-M (resultados de 2023) de la ciudad, si está publicada."""
+    ruta = f'{PIEZA_23M.get(slug, slug)}-municipales-23m'
+    tit = a.titular_pieza(ruta)
+    return (f'<li><a href="../../../actualidad/{ruta}/"><span class="kicker">Municipales 2023</span><b>{e(tit)}</b></a></li>'
+            if tit else '')
+
+
 def pagina_ciudad(slug, cc, r, actual, momento, vecinas):
     nombre = cc['nombre']
     busca = EN_TITULO.get(slug, nombre)
@@ -316,7 +327,7 @@ def pagina_ciudad(slug, cc, r, actual, momento, vecinas):
 <div class="faq">{''.join(f'<details><summary><h3>{e(q)}</h3></summary><p>{e(t)}</p></details>' for q, t in faq)}</div>
 <h2>Las otras capitales con encuestas</h2>
 <ul class="casas">{''.join(f'<li><a href="../{s}/">{e(n)}</a></li>' for s, n in vecinas)}</ul>
-<h2>Sigue leyendo</h2><ul class="sigue"><li><a href="../../../municipio/{FICHA[slug]}/"><span class="kicker">Tu municipio</span><b>{e(nombre)}: resultados de todas las elecciones y dónde votar</b></a></li><li><a href="../"><span class="kicker">Municipales 2027</span><b>Las encuestas de las capitales, ciudad a ciudad</b></a></li><li><a href="../../autonomicas-2027/"><span class="kicker">Autonómicas 2027</span><b>Las encuestas de las doce elecciones autonómicas del mismo día</b></a></li></ul>
+<h2>Sigue leyendo</h2><ul class="sigue">{pieza_23m(slug)}<li><a href="../../../municipio/{FICHA[slug]}/"><span class="kicker">Tu municipio</span><b>{e(nombre)}: resultados de todas las elecciones y dónde votar</b></a></li><li><a href="../"><span class="kicker">Municipales 2027</span><b>Las encuestas de las capitales, ciudad a ciudad</b></a></li><li><a href="../../autonomicas-2027/"><span class="kicker">Autonómicas 2027</span><b>Las encuestas de las doce elecciones autonómicas del mismo día</b></a></li></ul>
 <footer>Mapa Electoral · Datos con licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="../../../atlas/politica-editorial/">Política editorial</a></footer>
 </main>"""
     estilos = c.ESTILOS + a.CSS + '<style>.casas{columns:2;font-family:var(--ui);font-size:.95rem;padding-left:1.1rem}@media (max-width:520px){.casas{columns:1}}</style>'

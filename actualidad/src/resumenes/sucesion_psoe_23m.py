@@ -73,7 +73,12 @@ MU = pd.read_csv(RAIZ / 'generales-2026/descargas/municipios.csv', dtype={'mun_c
                  usecols=['mun_code', 'municipio', 'poblacion', 'M2023_gana', 'M2023_PSOE', 'M2023_vPSOE']).set_index('mun_code')
 g26, g23, _, _ = R.ganadores(R.M26, R.M23)
 MU['g26'], MU['g23'] = g26, g23
-PS = MU[MU.M2023_gana == 'PSOE']
+# Ganador de mayo de 2023 con TODAS las candidaturas, listas locales incluidas (municipales_23m_datos.py, familia(): las
+# listas «… - Candidatura de Progrés» cuentan como PSC). Corrección del 17-12-2026: M2023_gana de municipios.csv no tenía en
+# cuenta las listas locales y daba 2.740. Se excluyen los empates a votos en la primera plaza.
+M23 = pd.read_csv(SRC / 'resumenes/datos/municipales_23m.csv', dtype={'cod': str}).set_index('cod')
+GANA_PSOE = M23[(M23.gana_fam == 'PSOE') & ~((M23.listas > 1) & (M23.gana_votos == M23.segundo_votos))].index
+PS = MU[MU.index.isin(GANA_PSOE)]
 UMBRAL = 20000
 GR = PS[PS.poblacion >= UMBRAL].copy()
 N_PSOE_M23 = len(PS)
@@ -87,10 +92,10 @@ N_PP_A_PSOE = int(((GR.g23 == 'PP') & (GR.g26 == 'PSOE')).sum())
 N_TODOS_26 = int((PS.g26 == 'PSOE').sum())
 N_TODOS_23 = int((PS.g23 == 'PSOE').sum())
 POB_GR = int(GR.poblacion.sum())
-assert (N_PSOE_M23, N_GR, N23_PSOE, N26_PSOE, N26_PP) == (2740, 170, 111, 75, 92), (N_PSOE_M23, N_GR, N23_PSOE, N26_PSOE, N26_PP)
+assert N_PSOE_M23 == 2427, (N_PSOE_M23, N_GR, N23_PSOE, N26_PSOE, N26_PP)
 assert set(GR.index) <= set(R.M26.index)
 CAP = MU.loc[R.CAPITALES]
-CAP_PS = CAP[CAP.M2023_gana == 'PSOE']
+CAP_PS = CAP[CAP.index.isin(GANA_PSOE)]
 N_CAP = len(CAP_PS)
 N_CAP_26 = int((CAP_PS.g26 == 'PSOE').sum())
 CORTO = {'35016': 'Las Palmas de Gran Canaria', '03065': 'Elche', '46131': 'Gandia'}
@@ -153,16 +158,19 @@ g_crono = figura('Dos calendarios: el que fija la ley y el que no tiene el PSOE'
                  f'Fuentes: LOREG (arts. 42.3, 45, 47, 51 y 195), Servimedia, elDiario.es, El Español e Infobae. Cálculo propio de las fechas legales.',
                  leyenda=[('PSOE', rojo), ('Ley Electoral', 'var(--fg)')])
 
+_o = lambda G: [f'{R.nom(k)} {"uno" if v == 1 else n(v)}' for k, v in G.items() if k not in ('PSOE', 'PP')]
+OTROS = ' '.join(x for x in (f'En julio de 2023 ganó {", ".join(_o(G23))}.' if _o(G23) else '',
+                             f'El 29N ganó {", ".join(_o(G26))}.' if _o(G26) else '') if x) + (' ' if _o(G23) or _o(G26) else '')
 g_barras = figura(f'De {N23_PSOE} a {N26_PSOE}: dónde sigue ganando el PSOE',
                   f'Los {N_GR} municipios de {n(UMBRAL)} habitantes o más donde la lista del PSOE fue la más votada en las municipales de mayo de 2023: cuántos ganó el PSOE y cuántos el PP en las generales de julio de 2023 y en las del 29N',
                   barras([('PSOE, julio de 2023', N23_PSOE, rojo, n(N23_PSOE)), ('PP, julio de 2023', G23.get('PP', 0), 'var(--pp)', n(G23.get('PP', 0))),
                           ('PSOE, 29N', N26_PSOE, rojo, n(N26_PSOE)), ('PP, 29N', N26_PP, 'var(--pp)', n(N26_PP))],
                          N_GR, 'Municipios ganados por PSOE y PP en las generales', W=640, ml=170),
-                  'Fuente: Ministerio del Interior (municipales de 2023 lista a lista, por mesa; generales de 2023 sin voto exterior; 29N, escrutinio provisional sin voto exterior) e INE (padrón a 1-1-2023). En julio de 2023 Nueva Canarias ganó uno; el 29N, Vox dos y Coalición Canaria uno. Cálculo propio.',
+                  'Fuente: Ministerio del Interior (municipales de 2023 lista a lista, por mesa; generales de 2023 sin voto exterior; 29N, escrutinio provisional sin voto exterior) e INE (padrón a 1-1-2023). ' + OTROS + 'Cálculo propio.',
                   tabla=(['Ganador en las generales', 'Julio de 2023', '29N'],
                          [[R.nom(k), n(G23.get(k, 0)), n(G26.get(k, 0))] for k in ('PSOE', 'PP', 'VOX', 'CC', 'NC')]))
 
-# mapa: los 170, del color del ganador del 29N; el resto, gris
+# mapa: los N_GR, del color del ganador del 29N; el resto, gris
 EXTRA = {}
 for c, r in GR.iterrows():
     EXTRA[c] = (f'Municipales de mayo de 2023: el PSOE, lista más votada, con {n(int(r.M2023_vPSOE))} votos ({p(100 * r.M2023_PSOE)} %). '
@@ -200,6 +208,7 @@ cuerpo = f'''
 <p data-tipo="patron">Si la gestora de Armengol durase lo mismo desde la dimisión del 30 de noviembre, las primarias caerían hacia el {fl(SI_2016)} de 2027: dos meses después de las municipales y autonómicas. No es un plan de nadie, solo la medida del precedente. En 2016 no había elecciones a la vista y la gestora tenía por delante una investidura; ahora tiene una campaña.</p>
 
 <h2>Lo que se juega el PSOE en mayo</h2>
+<div class="caja"><p data-tipo="dato"><b>Corrección del 17 de diciembre.</b> La primera versión de esta pieza decía que la lista del PSOE había sido la más votada en 2.740 municipios, 170 de ellos de 20.000 habitantes o más. Ese cálculo no tenía en cuenta las listas locales, las que solo se presentan en un municipio. Con todas las candidaturas, son {n(N_PSOE_M23)} municipios y {N_GR} de esos grandes, y hemos rehecho con ellos todas las cifras y los gráficos de este apartado.</p></div>
 <p data-tipo="dato">En las municipales de mayo de 2023, la lista del PSOE (con el PSC en Cataluña) fue la más votada en {n(N_PSOE_M23)} municipios. De ellos, {N_GR} tienen {n(UMBRAL)} habitantes o más, el tamaño en el que la gestora acaba de abrir las primarias; suman {n(POB_GR)} habitantes. Que una lista sea la más votada no quiere decir que gobierne: los pactos deciden muchas alcaldías.</p>
 <p data-tipo="dato">Las generales no son unas municipales, y el voto al alcalde suele ir por su lado. Pero la comparación da la medida del desgaste. En las generales de julio de 2023, dos meses después de esas municipales, el PSOE fue el partido más votado en {N23_PSOE} de esos {N_GR} municipios. El 29N lo fue en {N26_PSOE}, y el PP, en {N26_PP}. En {N_PSOE_A_PP} el ganador pasó del PSOE al PP entre unas generales y otras, como en {", ".join(MAYORES[:-1])} y {MAYORES[-1]}; en {N_PP_A_PSOE}, del PP al PSOE.</p>
 {g_barras}
@@ -223,7 +232,7 @@ preguntas = [
 enlaces = (f'{L("psoe-capitales-ranking-29n", "Dónde cae el PSOE")} · {L("sanchez-116-diputados-psoe-29n", "Los 116 diputados de Sánchez")} · '
            f'<a href="{BASE}encuestas/">Encuestas</a>')
 foot = ('Calendario: Ley Orgánica 5/1985, del Régimen Electoral General, texto consolidado del BOE (arts. 42.3, 45, 47, 48, 51 y 195), '
-        'con los días contados desde la publicación de la convocatoria. Municipios: Ministerio del Interior (municipales de mayo de 2023, lista a lista, '
+        'con los días contados desde la publicación de la convocatoria. Municipios: Ministerio del Interior (municipales de mayo de 2023, lista a lista y con las listas locales, '
         'por mesa; generales de julio de 2023, sin voto exterior; 29N, escrutinio provisional sin voto exterior) e INE (padrón a 1-1-2023). '
         'Partido más votado en las generales: con las candidaturas de cada familia sumadas (PSC con el PSOE). '
         'Script: actualidad/src/resumenes/sucesion_psoe_23m.py.')
