@@ -7,23 +7,43 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "ganó en 45 de los",
-      "cifra": "45",
+      "texto": "ganó en 46 de los",
+      "cifra": "46",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 501 concejales;",
-      "cifra": "501",
+      "texto": "sacó 508 concejales y",
+      "cifra": "508",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PP en 45",
-      "cifra": "45",
+      "texto": "PSOE, 439. En",
+      "cifra": "439",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "sacó el 44,9 % de los votos y",
+      "cifra": "44,9",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "el 28,3 %. Así",
+      "cifra": "28,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "PP ganó en 46;",
+      "cifra": "46",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "el PSOE, en 36",
-      "cifra": "36",
+      "texto": "el PSOE, en 38",
+      "cifra": "38",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
@@ -37,8 +57,8 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_POR_MI_PUEBLO']"
     },
     {
-      "texto": "una lista local, en 2",
-      "cifra": "2",
+      "texto": "una lista local, en 3",
+      "cifra": "3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
@@ -52,14 +72,49 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "el PP sacó 508 concejales",
+      "cifra": "508",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, 439",
+      "cifra": "439",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Con Andalucía, 135",
+      "cifra": "135",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "Por mi Pueblo, 37",
+      "cifra": "37",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_POR_MI_PUEBLO']"
+    },
+    {
+      "texto": "locales se llevaron 52",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 99 municipios de más de 250",
+      "cifra": "99",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan con listas cerradas, el",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 44,9 %",
       "cifra": "44,9",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "44,9 % de los votos válidos y 501 concejales",
-      "cifra": "501",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSOE, el 28,3 %",
@@ -67,19 +122,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "28,3 % y 430",
-      "cifra": "430",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Con Andalucía, el 8,3 %",
       "cifra": "8,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_CON_ANDALUCÍA']"
-    },
-    {
-      "texto": "8,3 % y 135",
-      "cifra": "135",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_CON_ANDALUCÍA']"
     },
     {
       "texto": "Vox, el 6,9 %",
@@ -87,22 +132,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_VOX']"
     },
     {
-      "texto": "6,9 % y 29",
-      "cifra": "29",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_VOX']"
-    },
-    {
-      "texto": "locales se llevaron el 5,0 %",
+      "texto": "locales, el 5,0 %",
       "cifra": "5,0",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 48 concejales. Votó",
-      "cifra": "48",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 57,8 % del censo",
+      "texto": "Votó el 57,8 % de su censo",
       "cifra": "57,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['participacion']"
     },

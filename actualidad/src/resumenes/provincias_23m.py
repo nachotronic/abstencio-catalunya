@@ -36,6 +36,8 @@ WEB = RAIZ / 'actualidad/datos-provincias-23m'
 DAT = SRC / 'resumenes/datos/provincias_23m'
 FECHA = '2026-12-16'
 FECHA_TXT = '16 de diciembre de 2026'
+ACTUALIZADO = '2026-12-18 01:23'   # hora de Madrid de la corrección de las listas abiertas
+CORR_FECHA = '18-12-2026'
 INTERIOR = ('https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/',
             'Ministerio del Interior, área de descargas: municipales de mayo de 2023 (fichero 04202305_MUNI)')
 PARTIDOS = ('PP', 'PSOE', 'VOX', 'CS', 'BNG', 'ERC', 'JUNTS', 'PNV', 'BILDU', 'CC', 'UPN', 'CUP')
@@ -58,7 +60,15 @@ def leer():
                                  blancos=int(l[189:197]), nulos=int(l[197:205]), acand=int(l[205:213]), n_esc=int(l[213:216]),
                                  abierta=False, listas=[])
     for l in lee('11042305.DAT'):
-        mun[l[11:16]] = dict(cod=l[11:16], nombre=l[16:116].strip(), pj=l[116:119], abierta=True, listas=[])
+        # concejales de un municipio de listas abiertas (art. 179 LOREG): 3 hasta 100 habitantes (tipo 09) y 5 de 101 a 250 (tipo 08)
+        mun[l[11:16]] = dict(cod=l[11:16], nombre=l[16:116].strip(), pj=l[116:119], abierta=True, listas=[], n_esc=5 if l[:2] == '08' else 3)
+    elegidos = collections.Counter()
+    for l in lee('12042305.DAT'):   # candidatos de los municipios de listas abiertas; l[122] = 'S' si salió elegido
+        if l[122] == 'S':
+            elegidos[(l[9:14], l[14:20])] += 1
+    for (cod, cc), e in elegidos.items():
+        c = cand[cc]
+        mun[cod]['listas'].append(dict(siglas=c['siglas'], nombre=c['nombre'], cab=c['cab'], votos=0, esc=e, fam=familia(c['siglas'], c['nombre'])))
     for l in lee('06042305.DAT'):
         if l[14:16] == '99':
             c = cand[l[16:22]]
@@ -203,20 +213,35 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
         return sig_cab(x)   # mismas siglas en varios municipios = mismo partido (p. ej. «Con Andalucía, con X»)
 
     def nom(k):
-        return {'LOCAL': 'Listas locales', 'EMPATE': 'Empate', 'ABIERTA': 'Listas abiertas'}.get(k) or T['nombres'].get(k) or \
+        return {'LOCAL': 'Listas locales', 'EMPATE': 'Empate', 'ABIERTA': 'Listas abiertas', 'SINLISTA': 'Sin elección'}.get(k) or T['nombres'].get(k) or \
             {'PP': 'PP', 'VOX': 'Vox', 'CS': 'Ciudadanos', 'BNG': 'BNG'}.get(k, k)
 
     def col(k):
-        return T['colores'].get(k) or {'ABIERTA': '#cfcac3', 'EMPATE': COLF['EMPATE']}.get(k) or COLF.get(k) or COLF['LOCAL']
+        return T['colores'].get(k) or {'ABIERTA': '#cfcac3', 'SINLISTA': '#ece8e1', 'EMPATE': COLF['EMPATE']}.get(k) or COLF.get(k) or COLF['LOCAL']
 
-    gan, may, esc, vot = (collections.Counter() for _ in range(4))
+    gan, may, esc, vot, gan_ab = (collections.Counter() for _ in range(5))
     validos = votantes = censo = 0
     abiertas, ajust, mapa_v, mapa_t = [], [], {}, {}
     for m in ms:
         if m['abierta']:
+            # listas abiertas: se vota a personas; gana la candidatura con más concejales elegidos (fichero 12), empates en gris
             abiertas.append(m)
-            mapa_v[m['cod']] = 'ABIERTA'
-            mapa_t[m['cod']] = 'Listas abiertas (municipio de hasta 250 habitantes): se vota a personas, no a listas.'
+            L = sorted(m['listas'], key=lambda x: -x['esc'])
+            for x in L:
+                esc[clave(x)] += x['esc']
+            if not L:
+                mapa_v[m['cod']] = 'SINLISTA'
+                mapa_t[m['cod']] = 'Listas abiertas (hasta 250 habitantes). No salió elegido ningún candidato.'
+                continue
+            g = 'EMPATE' if len(L) > 1 and L[0]['esc'] == L[1]['esc'] else clave(L[0])
+            gan[g] += 1
+            gan_ab[g] += 1
+            if L[0]['esc'] * 2 > m['n_esc']:
+                may[clave(L[0])] += 1
+            mapa_v[m['cod']] = g
+            mapa_t[m['cod']] = ('Listas abiertas (hasta 250 habitantes): se vota a personas. Concejales elegidos\n'
+                                + ('Empate a concejales\n' if g == 'EMPATE' else '')
+                                + '\n'.join(f'{nom(clave(x)) if clave(x) != "LOCAL" else x["siglas"]}: {x["esc"]} de {m["n_esc"]}' for x in L[:3]))
             continue
         L = sorted(m['listas'], key=lambda x: -x['votos'])
         val = m['acand'] + m['blancos']
@@ -236,7 +261,7 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
         lin = [f'{nom(clave(x)) if clave(x) != "LOCAL" else x["siglas"]}: {n(x["votos"] / val * 100, 1)} %, {x["esc"]} de {m["n_esc"]}'
                for x in L[:3]]
         mapa_t[m['cod']] = ('Empate a votos\n' if g == 'EMPATE' else '') + '\n'.join(lin)
-    orden = [k for k, _ in sorted(vot.items(), key=lambda kv: -kv[1])]
+    orden = sorted((set(vot) | set(esc) | set(gan)) - {'EMPATE'}, key=lambda k: (-vot[k], -esc[k], -gan[k], k))
     if T.get('auto'):   # un color propio para cada candidatura sin color que gane algún municipio
         libres = iter(c for c in PALETA if c not in T['colores'].values())
         for k, _ in gan.most_common():
@@ -270,74 +295,126 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
     t_g1, t_g2 = nom(g1), nom(g2)
     nmc = nm - len(abiertas)
     V['cerradas'] = nmc
-    if T.get('auto') and len(abiertas) > .1 * nm:   # muchos pueblos de listas abiertas: se cuentan solo los de más de 250 habitantes
-        de_mun = f'de los {nmc} municipios de más de 250 habitantes de {pv}'
-        C(de_mun, str(nmc), 'cerradas')
-        C('de más de 250 habitantes', '250', 'umbral250')
+    # 18-12-2026: los municipios de listas abiertas cuentan (gana el partido con más concejales elegidos), así que se habla de todos
+    de_mun = f'de los {nm} municipios de {pv}'
+    C(de_mun, str(nm), 'municipios')
+    nm_t, de_nm = nm, f'de {nm}'
+    if abiertas:
         V['umbral250'] = 250
-        nm_t, de_nm = nmc, f'de {nmc} (los de más de 250 habitantes)'
-    else:
-        de_mun = f'de los {nm} municipios de {pv}'
-        C(de_mun, str(nm), 'municipios')
-        nm_t, de_nm = nm, f'de {nm}'
     titulo = (f'El {t_g1} ganó en {gan[g1]} {de_mun} en mayo de 2023; el {t_g2}, en {gan[g2]}'
               if not T.get('titulo') else T['titulo'])
-    C(f'ganó en {gan[g1]} de los', str(gan[g1]), f'gan_{sv(g1)}')
+    if gan[g1] == gan[g2]:   # empate en municipios ganados (Toledo: 99 y 99)
+        titulo = f'El {t_g1} y el {t_g2} ganaron en {gan[g1]} {de_mun} cada uno en mayo de 2023'
+        C(f'ganaron en {gan[g1]} de los', str(gan[g1]), f'gan_{sv(g2)}')
+    if gan[g1] != gan[g2]:
+        C(f'ganó en {gan[g1]} de los', str(gan[g1]), f'gan_{sv(g1)}')
     k_dip = D[0]
     v1, v2 = ([k for k in orden if k != 'LOCAL'] + [None, None])[:2] if T.get('auto') else (g1, g2)
-    entr = (f'Sumando todos los votos, el {nom(v1)} sacó el {n(V["pct_" + sv(v1)], 1)} % de los votos y {n(esc[v1])} concejales; '
-            f'el {nom(v2)}, el {n(V["pct_" + sv(v2)], 1)} % y {n(esc[v2])}. Así quedó la diputación, y así se juega el 23-M.')
-    C(f'y {n(esc[v1])} concejales;', n(esc[v1]), f'esc_{sv(v1)}')
+    if not abiertas:
+        entr = (f'Sumando todos los votos, el {nom(v1)} sacó el {n(V["pct_" + sv(v1)], 1)} % de los votos y {n(esc[v1])} concejales; '
+                f'el {nom(v2)}, el {n(V["pct_" + sv(v2)], 1)} % y {n(esc[v2])}. Así quedó la diputación, y así se juega el 23-M.')
+        C(f'y {n(esc[v1])} concejales;', n(esc[v1]), f'esc_{sv(v1)}')
+    else:   # los votos de las listas abiertas son a personas: el porcentaje es solo de los municipios de listas cerradas
+        e1, e2 = sorted((k for k in esc if k != 'LOCAL'), key=lambda k: -esc[k])[:2]
+        entr = (f'En toda la provincia, el {nom(e1)} sacó {n(esc[e1])} concejales y el {nom(e2)}, {n(esc[e2])}. En los municipios de más de '
+                f'250 habitantes, que votan con listas cerradas, el {nom(v1)} sacó el {n(V["pct_" + sv(v1)], 1)} % de los votos y el {nom(v2)}, '
+                f'el {n(V["pct_" + sv(v2)], 1)} %. Así quedó la diputación, y así se juega el 23-M.')
+        C(f'sacó {n(esc[e1])} concejales y', n(esc[e1]), f'esc_{sv(e1)}')
+        C(f'{nom(e2)}, {n(esc[e2])}. En', n(esc[e2]), f'esc_{sv(e2)}')
+        C('municipios de más de 250 habitantes, que votan', '250', 'umbral250')
+        C(f'sacó el {n(V["pct_" + sv(v1)], 1)} % de los votos y', n(V['pct_' + sv(v1)], 1), f'pct_{sv(v1)}')
+        C(f'el {n(V["pct_" + sv(v2)], 1)} %. Así', n(V['pct_' + sv(v2)], 1), f'pct_{sv(v2)}')
     if orden[0] != g1:   # el que más municipios gana no es el más votado
         pass
     P = []
     lista_gan = [(k, gan[k]) for k, _ in gan.most_common() if k != 'EMPATE']
     frase_gan = '; '.join(f'el {nom(k)}, en {v}' if k not in ('LOCAL',) else f'una lista local, en {v}' for k, v in lista_gan[1:5])
-    p1 = (f'En las municipales del 28 de mayo de 2023 se votó en los {nm} municipios de {pv}. La lista más votada fue la del {t_g1} en {gan[g1]}; '
-          f'{frase_gan}.')
-    C(f'fue la del {t_g1} en {gan[g1]}', str(gan[g1]), f'gan_{sv(g1)}')
+    if not abiertas:
+        p1 = (f'En las municipales del 28 de mayo de 2023 se votó en los {nm} municipios de {pv}. La lista más votada fue la del {t_g1} en {gan[g1]}; '
+              f'{frase_gan}.')
+        C(f'fue la del {t_g1} en {gan[g1]}', str(gan[g1]), f'gan_{sv(g1)}')
+    else:
+        p1 = (f'En las municipales del 28 de mayo de 2023 se votó en los {nm} municipios de {pv}. El {t_g1} ganó en {gan[g1]}; '
+              f'{frase_gan}.')
+        C(f'{t_g1} ganó en {gan[g1]};', str(gan[g1]), f'gan_{sv(g1)}')
     for k, v in lista_gan[1:5]:
         C((f'el {nom(k)}, en {v}' if k != 'LOCAL' else f'una lista local, en {v}'), str(v), f'gan_{sv(k)}')
     C(f'se votó en los {nm} municipios', str(nm), 'municipios')
-    if gan['EMPATE']:
-        p1 += f' En {gan["EMPATE"]} hubo empate a votos entre las dos primeras.'
-        C(f'En {gan["EMPATE"]} hubo empate', str(gan['EMPATE']), 'gan_EMPATE')
     if abiertas:
         if len(abiertas) == 1:
-            p1 += (f' En {abiertas[0]["nombre"]}, de hasta 250 habitantes, se vota con listas abiertas, a personas, y no entra en estas cuentas.')
+            p1 += (f' En {abiertas[0]["nombre"]}, de hasta 250 habitantes, se vota con listas abiertas, a personas, y cuenta como ganador '
+                   f'el partido que sacó más concejales.')
             C('de hasta 250 habitantes, se vota', '250', 'umbral250')
-            V['umbral250'] = 250
         else:
-            p1 += (f' En los {len(abiertas)} municipios de hasta 250 habitantes se vota con listas abiertas, a personas, y no entran en estas cuentas.')
+            p1 += (f' En los {len(abiertas)} municipios de hasta 250 habitantes se vota con listas abiertas, a personas: allí cuenta como ganador '
+                   f'el partido que sacó más concejales.')
             C(f'En los {len(abiertas)} municipios de hasta 250', str(len(abiertas)), 'abiertas')
+            C('municipios de hasta 250 habitantes se vota', '250', 'umbral250')
+    if gan['EMPATE']:
+        if gan_ab['EMPATE']:
+            p1 += (f' En {gan["EMPATE"]} hubo empate entre las dos primeras, a votos o, con listas abiertas, a concejales.')
+        else:
+            p1 += f' En {gan["EMPATE"]} hubo empate a votos entre las dos primeras.'
+        C(f'En {gan["EMPATE"]} hubo empate', str(gan['EMPATE']), 'gan_EMPATE')
+    nsin = sum(1 for v in mapa_v.values() if v == 'SINLISTA')
+    if nsin:
+        V['sin_eleccion'] = nsin
+        p1 += (f' En {"uno" if nsin == 1 else nsin} no salió elegido ningún concejal.')
+        if nsin > 1:
+            C(f'En {nsin} no salió', str(nsin), 'sin_eleccion')
     P.append(('dato', p1))
     tv = [k for k in orden if k != 'LOCAL' and esc[k]][:4]
-    p2 = ('Sumando todos los municipios, ' + '; '.join(
-        (f'el {nom(k)} sacó el {n(V["pct_" + sv(k)], 1)} % de los votos válidos y {n(esc[k])} concejales' if i == 0 else
-         f'el {nom(k)}, el {n(V["pct_" + sv(k)], 1)} % y {n(esc[k])}') for i, k in enumerate(tv))
-        + (f'. Las listas locales se llevaron el {n(V["pct_LOCAL"], 1)} % y {n(esc["LOCAL"])} concejales' if 'pct_LOCAL' in V else '')
-        + f'. Votó el {n(V["participacion"], 1)} % del censo.')
-    for i, k in enumerate(tv):
-        a = f'el {nom(k)} sacó el {n(V["pct_" + sv(k)], 1)} %' if i == 0 else f'el {nom(k)}, el {n(V["pct_" + sv(k)], 1)} %'
-        C(a, n(V['pct_' + sv(k)], 1), f'pct_{sv(k)}')
-        b = (f'{n(V["pct_" + sv(k)], 1)} % de los votos válidos y {n(esc[k])} concejales' if i == 0 else f'{n(V["pct_" + sv(k)], 1)} % y {n(esc[k])}')
-        C(b, n(esc[k]), f'esc_{sv(k)}')
-    if 'pct_LOCAL' in V:
-        C(f'locales se llevaron el {n(V["pct_LOCAL"], 1)} %', n(V['pct_LOCAL'], 1), 'pct_LOCAL')
-        C(f'% y {n(esc["LOCAL"])} concejales. Votó', n(esc['LOCAL']), 'esc_LOCAL')
-    C(f'Votó el {n(V["participacion"], 1)} % del censo', n(V['participacion'], 1), 'participacion')
-    P.append(('dato', p2))
+    if abiertas:
+        te = sorted([k for k in esc if k != 'LOCAL' and esc[k]], key=lambda k: -esc[k])[:4]
+        p2 = ('Sumando todos los municipios, ' + '; '.join(
+            (f'el {nom(k)} sacó {n(esc[k])} concejales' if i == 0 else f'el {nom(k)}, {n(esc[k])}') for i, k in enumerate(te))
+            + (f'. Las listas locales se llevaron {n(esc["LOCAL"])}' if esc['LOCAL'] else '')
+            + f'. En los {nmc} municipios de más de 250 habitantes, que votan con listas cerradas, ' + '; '.join(
+            (f'el {nom(k)} sacó el {n(V["pct_" + sv(k)], 1)} % de los votos válidos' if i == 0 else
+             f'el {nom(k)}, el {n(V["pct_" + sv(k)], 1)} %') for i, k in enumerate(tv))
+            + (f', y las listas locales, el {n(V["pct_LOCAL"], 1)} %' if vot['LOCAL'] else '')
+            + f'. Votó el {n(V["participacion"], 1)} % de su censo.')
+        for i, k in enumerate(te):
+            C(f'el {nom(k)} sacó {n(esc[k])} concejales' if i == 0 else f'el {nom(k)}, {n(esc[k])}', n(esc[k]), f'esc_{sv(k)}')
+        if esc['LOCAL']:
+            C(f'locales se llevaron {n(esc["LOCAL"])}', n(esc['LOCAL']), 'esc_LOCAL')
+        C(f'En los {nmc} municipios de más de 250', str(nmc), 'cerradas')
+        C('municipios de más de 250 habitantes, que votan con listas cerradas, el', '250', 'umbral250')
+        for i, k in enumerate(tv):
+            C(f'el {nom(k)} sacó el {n(V["pct_" + sv(k)], 1)} %' if i == 0 else f'el {nom(k)}, el {n(V["pct_" + sv(k)], 1)} %',
+              n(V['pct_' + sv(k)], 1), f'pct_{sv(k)}')
+        if vot['LOCAL']:
+            C(f'locales, el {n(V["pct_LOCAL"], 1)} %', n(V['pct_LOCAL'], 1), 'pct_LOCAL')
+        C(f'Votó el {n(V["participacion"], 1)} % de su censo', n(V['participacion'], 1), 'participacion')
+        P.append(('dato', p2))
+    else:
+        p2 = ('Sumando todos los municipios, ' + '; '.join(
+            (f'el {nom(k)} sacó el {n(V["pct_" + sv(k)], 1)} % de los votos válidos y {n(esc[k])} concejales' if i == 0 else
+             f'el {nom(k)}, el {n(V["pct_" + sv(k)], 1)} % y {n(esc[k])}') for i, k in enumerate(tv))
+            + (f'. Las listas locales se llevaron el {n(V["pct_LOCAL"], 1)} % y {n(esc["LOCAL"])} concejales' if 'pct_LOCAL' in V else '')
+            + f'. Votó el {n(V["participacion"], 1)} % del censo.')
+        for i, k in enumerate(tv):
+            a = f'el {nom(k)} sacó el {n(V["pct_" + sv(k)], 1)} %' if i == 0 else f'el {nom(k)}, el {n(V["pct_" + sv(k)], 1)} %'
+            C(a, n(V['pct_' + sv(k)], 1), f'pct_{sv(k)}')
+            b = (f'{n(V["pct_" + sv(k)], 1)} % de los votos válidos y {n(esc[k])} concejales' if i == 0 else f'{n(V["pct_" + sv(k)], 1)} % y {n(esc[k])}')
+            C(b, n(esc[k]), f'esc_{sv(k)}')
+        if 'pct_LOCAL' in V:
+            C(f'locales se llevaron el {n(V["pct_LOCAL"], 1)} %', n(V['pct_LOCAL'], 1), 'pct_LOCAL')
+            C(f'% y {n(esc["LOCAL"])} concejales. Votó', n(esc['LOCAL']), 'esc_LOCAL')
+        C(f'Votó el {n(V["participacion"], 1)} % del censo', n(V['participacion'], 1), 'participacion')
+        P.append(('dato', p2))
     # ---------------------------------------------------------------- HTML
     fu = {k: f'<a href="{u}">{esc_(t)}</a>' for k, (u, t) in T['fuentes'].items()}
     h = []
     for tipo, t in P:
         h.append(f'<p data-tipo="{tipo}">{t}</p>')
     # mapa
-    leyenda_k = [k for k, _ in gan.most_common()] + (['ABIERTA'] if abiertas else [])
+    leyenda_k = [k for k, _ in gan.most_common()] + (['SINLISTA'] if 'SINLISTA' in mapa_v.values() else [])
     json.dump(dict(prov=p, v=mapa_v, t=mapa_t, col={k: col(k) for k in set(mapa_v.values())}), open(WEB / f'{p}.json', 'w'), ensure_ascii=False,
               separators=(',', ':'))
     h.append(f'<figure><figcaption><span class="t">Quién ganó en cada municipio {de}</span><span class="s">Lista más votada en las municipales '
-             f'del 28 de mayo de 2023. Toca un municipio para ver sus resultados</span></figcaption>'
+             f'del 28 de mayo de 2023{"; en los municipios de listas abiertas, la que sacó más concejales" if abiertas else ""}. '
+             f'Toca un municipio para ver sus resultados</span></figcaption>'
              f'<div class="mapa-mun" data-src="../datos-provincias-23m/{p}.json" data-alt="Mapa de {pv} por municipios con la lista más votada en '
              f'las municipales de 2023: el {t_g1} en {gan[g1]} municipios y el {t_g2} en {gan[g2]}."></div>'
              '<div class="legend">' + ''.join(f'<span><i class="sw" style="background:{col(k)}"></i>{esc_(nom(k))}</span>' for k in leyenda_k) + '</div>'
@@ -347,11 +424,15 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
     filas = ''.join(f'<tr><td><i class="sw" style="background:{col(k)};display:inline-block;width:.7em;height:.7em;margin-right:.35em"></i>{esc_(nom(k))}</td>'
                     f'<td class="n">{gan[k]}</td><td class="n">{may[k]}</td><td class="n">{n(esc[k])}</td><td class="n">{n(vot[k])}</td>'
                     f'<td class="n">{n(vot[k] / validos * 100, 1)}</td></tr>' for k in orden if vot[k] / validos >= .005 or gan[k])
-    h.append(f'<figure><figcaption><span class="t">Los partidos en los {nm} municipios {de}</span><span class="s">Municipios donde fue la lista más '
-             f'votada, mayorías absolutas, concejales y votos en mayo de 2023</span></figcaption><div class="tbl"><table><thead><tr><th>Candidatura</th>'
+    h.append(f'<figure><figcaption><span class="t">Los partidos en los {nm} municipios {de}</span><span class="s">Municipios donde ganó, mayorías '
+             f'absolutas, concejales y votos en mayo de 2023</span></figcaption><div class="tbl"><table><thead><tr><th>Candidatura</th>'
              '<th class="n">Gana en</th><th class="n">Mayoría absoluta</th><th class="n">Concejales</th><th class="n">Votos</th><th class="n">%</th></tr></thead>'
-             f'<tbody>{filas}</tbody></table></div><div class="src">Fuente: Ministerio del Interior. Porcentaje sobre los votos válidos (candidaturas y '
-             'blancos). Sin los municipios de listas abiertas. Las listas locales van juntas; los partidos, con todas sus marcas en la provincia.</div></figure>')
+             f'<tbody>{filas}</tbody></table></div><div class="src">Fuente: Ministerio del Interior. ' + (
+             'Municipios ganados, mayorías absolutas y concejales: todos los municipios; en los de listas abiertas, gana el partido con más '
+             'concejales elegidos. Votos y porcentaje: solo los municipios de más de 250 habitantes, de listas cerradas, sobre los votos '
+             'válidos (candidaturas y blancos), porque con listas abiertas se vota a personas. ' if abiertas else
+             'Porcentaje sobre los votos válidos (candidaturas y blancos). ')
+             + 'Las listas locales van juntas; los partidos, con todas sus marcas en la provincia.</div></figure>')
     C(f'Los partidos en los {nm} municipios', str(nm), 'municipios')
     # diputación
     h.append(f'<h2>La Diputación {de}</h2>')
@@ -460,8 +541,12 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
            (f'¿Cuántos diputados tiene la Diputación {de}?',
             f'{ndip}. El PP, el PSOE y los demás partidos se los reparten partido judicial a partido judicial con los votos de las municipales.'),
            (f'¿Quién ganó las municipales de 2023 en {pv}?',
-            f'Sumando los votos de todos los municipios, el {nom(orden[0])}, con el {n(V["pct_" + sv(orden[0])], 1)} %. '
-            f'Por municipios, el {t_g1} fue la lista más votada en {gan[g1]} {de_nm}.')]
+            (f'Sumando los votos de todos los municipios, el {nom(orden[0])}, con el {n(V["pct_" + sv(orden[0])], 1)} %. '
+             f'Por municipios, el {t_g1} fue la lista más votada en {gan[g1]} {de_nm}.' if not abiertas else
+             f'Por municipios, el {t_g1} ganó en {gan[g1]} {de_nm}, contando en los de listas abiertas el partido con más concejales. '
+             f'En concejales, el {nom(max((k for k in esc if k != "LOCAL"), key=lambda k: esc[k]))}, con {n(max(v for k, v in esc.items() if k != "LOCAL"))}. '
+             f'En votos, que solo se pueden sumar en los municipios de más de 250 habitantes, el {nom(orden[0])}, con el '
+             f'{n(V["pct_" + sv(orden[0])], 1)} %.'))]
     for q, a in faq:
         h.append(f'<h3>{esc_(q)}</h3><p>{a}</p>')
     h.append('</div>')
@@ -474,12 +559,32 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
     titulo, entr = fix(titulo), fix(entr)
     cuerpo = fix(cuerpo)
     (SRC / f'{slug}.html').write_text(cabeza + cuerpo, encoding='utf-8')
-    tuit = fix(f'{T["nombre"]}, mayo de 2023: el {t_g1} gana en {gan[g1]} de los {nm_t} municipios'
-               f'{" de más de 250 habitantes" if nm_t != nm else ""}; el {t_g2}, en {gan[g2]}.\n\n'
-            f'Y así quedó la Diputación. El mapa, municipio a municipio:\n\nhttps://mapaelectoral.es/actualidad/{T["slug"]}/')
+    tuit = fix((f'{T["nombre"]}, mayo de 2023: el {t_g1} gana en {gan[g1]} de los {nm_t} municipios; el {t_g2}, en {gan[g2]}.\n\n'
+                if gan[g1] != gan[g2] else
+                f'{T["nombre"]}, mayo de 2023: empate. El {t_g1} gana en {gan[g1]} de los {nm_t} municipios, y el {t_g2}, en otros {gan[g2]}.\n\n')
+            + f'Y así quedó la Diputación. El mapa, municipio a municipio:\n\nhttps://mapaelectoral.es/actualidad/{T["slug"]}/')
     fuentes = [INTERIOR] + [tuple(v) for v in T['fuentes'].values()]
     meta = dict(slug=slug, prov=p, nombre=T['nombre'], titulo=titulo, entradilla=entr, tuit=tuit, lugar=f'provincia {de}',
                 antetitulo=f'Provincia {de}, ante el 23-M', fecha=FECHA, fuentes=fuentes, variables=V)
+    previo = DAT / f'{slug}.json'
+    if abiertas and previo.exists():   # corrección del 18-12-2026: los municipios de listas abiertas entran en las cuentas
+        A = json.loads(previo.read_text(encoding='utf-8'))
+        if A.get('correcciones'):
+            meta.update(actualizado=A['actualizado'], correcciones=A['correcciones'])
+        else:
+            O = A['variables']
+            antes = lambda var: O.get(var, 0)
+            cambios = [f'el {nom(k)} gana en {gan[k]} municipios, no en {antes("gan_" + sv(k))}' for k in (g1, g2)
+                       if gan[k] != antes('gan_' + sv(k))]
+            cambios += [f'el {nom(k)} tiene {n(esc[k])} concejales, no {n(antes("esc_" + sv(k)))}' for k in (v1, v2)
+                        if esc[k] != antes('esc_' + sv(k))]
+            meta.update(actualizado=ACTUALIZADO, correcciones=fix(
+                f'{CORR_FECHA}: {"el municipio" if len(abiertas) == 1 else f"los {len(abiertas)} municipios"} de hasta 250 habitantes, que votan '
+                f'con listas abiertas, no entraban en las cuentas por partido, aunque el texto hablaba de todos los municipios. Ahora cuentan '
+                f'sus concejales elegidos y, en cada uno, gana el partido con más concejales (los empates, en gris). '
+                + (('Con ello, ' + '; '.join(cambios) + '. ') if cambios else '')
+                + 'Cambian el titular, la entradilla, el mapa y la tabla. Los votos y los porcentajes siguen siendo los de los municipios de más '
+                'de 250 habitantes, porque con listas abiertas se vota a personas, no a listas. La diputación no cambia.'))
     (DAT / f'{slug}.json').write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding='utf-8')
     # declaración de las cifras para verificar_piezas.py
     ruta = f'actualidad/src/resumenes/datos/provincias_23m/{slug}.json'

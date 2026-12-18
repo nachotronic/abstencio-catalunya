@@ -2,17 +2,17 @@
   "pieza": "provincia-a-coruna-municipales-23m",
   "cifras": [
     {
-      "texto": "ganó en 52 de los",
-      "cifra": "52",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_PP']"
-    },
-    {
       "texto": "de los 93 municipios de la provincia de A Coruña",
       "cifra": "93",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "y 519 concejales; el",
+      "texto": "ganó en 52 de los",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "y 519 concejales;",
       "cifra": "519",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-a-coruna-municipales-23m.json')['variables']['esc_PP']"
     },

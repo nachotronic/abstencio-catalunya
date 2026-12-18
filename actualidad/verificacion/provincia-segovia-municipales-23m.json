@@ -2,44 +2,64 @@
   "pieza": "provincia-segovia-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 75 municipios de más de 250 habitantes de la provincia de Segovia",
-      "cifra": "75",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 208 municipios de la provincia de Segovia",
+      "cifra": "208",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
+      "texto": "ganó en 143 de los",
+      "cifra": "143",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "sacó 664 concejales y",
+      "cifra": "664",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "PSOE, 315. En",
+      "cifra": "315",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan",
       "cifra": "250",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['umbral250']"
     },
     {
-      "texto": "ganó en 49 de los",
-      "cifra": "49",
+      "texto": "sacó el 46,6 % de los votos y",
+      "cifra": "46,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "el 30,8 %. Así",
+      "cifra": "30,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "PP ganó en 143;",
+      "cifra": "143",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 341 concejales;",
-      "cifra": "341",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
-      "texto": "fue la del PP en 49",
-      "cifra": "49",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['gan_PP']"
-    },
-    {
-      "texto": "el PSOE, en 20",
-      "cifra": "20",
+      "texto": "el PSOE, en 44",
+      "cifra": "44",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "una lista local, en 5",
-      "cifra": "5",
+      "texto": "una lista local, en 14",
+      "cifra": "14",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
-      "texto": "Vox, en 1",
-      "cifra": "1",
+      "texto": "Vox, en 2",
+      "cifra": "2",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['gan_VOX']"
+    },
+    {
+      "texto": "IU, en 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['gan_I_U']"
     },
     {
       "texto": "se votó en los 208 municipios",
@@ -52,14 +72,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 3 hubo empate",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "el PP sacó 664 concejales",
+      "cifra": "664",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, 315",
+      "cifra": "315",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Vox, 27",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Ciudadanos, 15",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_CS']"
+    },
+    {
+      "texto": "locales se llevaron 75",
+      "cifra": "75",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 75 municipios de más de 250",
+      "cifra": "75",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan con listas cerradas, el",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 46,6 %",
       "cifra": "46,6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "46,6 % de los votos válidos y 341 concejales",
-      "cifra": "341",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSOE, el 30,8 %",
@@ -67,19 +127,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "30,8 % y 200",
-      "cifra": "200",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Vox, el 6,7 %",
       "cifra": "6,7",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['pct_VOX']"
-    },
-    {
-      "texto": "6,7 % y 19",
-      "cifra": "19",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_VOX']"
     },
     {
       "texto": "IU, el 5,0 %",
@@ -87,22 +137,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['pct_I_U']"
     },
     {
-      "texto": "5,0 % y 8",
-      "cifra": "8",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_I_U']"
-    },
-    {
-      "texto": "locales se llevaron el 6,7 %",
+      "texto": "locales, el 6,7 %",
       "cifra": "6,7",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 39 concejales. Votó",
-      "cifra": "39",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 70,3 % del censo",
+      "texto": "Votó el 70,3 % de su censo",
       "cifra": "70,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['participacion']"
     },

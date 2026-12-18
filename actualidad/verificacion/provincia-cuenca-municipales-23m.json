@@ -2,39 +2,64 @@
   "pieza": "provincia-cuenca-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 94 municipios de más de 250 habitantes de la provincia de Cuenca",
-      "cifra": "94",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 238 municipios de la provincia de Cuenca",
+      "cifra": "238",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
+      "texto": "ganó en 113 de los",
+      "cifra": "113",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "sacó 634 concejales y",
+      "cifra": "634",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP, 610. En",
+      "cifra": "610",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan",
       "cifra": "250",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['umbral250']"
     },
     {
-      "texto": "ganó en 48 de los",
-      "cifra": "48",
+      "texto": "sacó el 43,4 % de los votos y",
+      "cifra": "43,4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "el 40,0 %. Así",
+      "cifra": "40,0",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "PSOE ganó en 113;",
+      "cifra": "113",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 379 concejales;",
-      "cifra": "379",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "fue la del PSOE en 48",
-      "cifra": "48",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['gan_PSOE']"
-    },
-    {
-      "texto": "el PP, en 44",
-      "cifra": "44",
+      "texto": "el PP, en 111",
+      "cifra": "111",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "una lista local, en 1",
-      "cifra": "1",
+      "texto": "una lista local, en 4",
+      "cifra": "4",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['gan_LOCAL']"
+    },
+    {
+      "texto": "Vox, en 4",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['gan_VOX']"
+    },
+    {
+      "texto": "Ciudadanos, en 1",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['gan_CS']"
     },
     {
       "texto": "se votó en los 238 municipios",
@@ -42,14 +67,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "En 1 hubo empate",
-      "cifra": "1",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['gan_EMPATE']"
-    },
-    {
       "texto": "En los 144 municipios de hasta 250",
       "cifra": "144",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 5 hubo empate",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "el PSOE sacó 634 concejales",
+      "cifra": "634",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, 610",
+      "cifra": "610",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Vox, 33",
+      "cifra": "33",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Unidas Podemos-IU, 15",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
+    },
+    {
+      "texto": "locales se llevaron 29",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 94 municipios de más de 250",
+      "cifra": "94",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan con listas cerradas, el",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['umbral250']"
     },
     {
       "texto": "el PSOE sacó el 43,4 %",
@@ -57,19 +122,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "43,4 % de los votos válidos y 379 concejales",
-      "cifra": "379",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "el PP, el 40,0 %",
       "cifra": "40,0",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "40,0 % y 355",
-      "cifra": "355",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "Unidas Podemos-IU, el 4,9 %",
@@ -77,32 +132,17 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['pct_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
     },
     {
-      "texto": "4,9 % y 12",
-      "cifra": "12",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
-    },
-    {
       "texto": "Vox, el 4,5 %",
       "cifra": "4,5",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['pct_VOX']"
     },
     {
-      "texto": "4,5 % y 17",
-      "cifra": "17",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_VOX']"
-    },
-    {
-      "texto": "locales se llevaron el 3,5 %",
-      "cifra": "3,5",
+      "texto": "locales, el 2,9 %",
+      "cifra": "2,9",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 15 concejales. Votó",
-      "cifra": "15",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 75,4 % del censo",
+      "texto": "Votó el 75,4 % de su censo",
       "cifra": "75,4",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-cuenca-municipales-23m.json')['variables']['participacion']"
     },

@@ -12,18 +12,38 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 352 concejales;",
+      "texto": "sacó 352 concejales y",
       "cifra": "352",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PP en 41",
+      "texto": "PSdeG-PSOE, 230. En",
+      "cifra": "230",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "sacó el 44,7 % de los votos y",
+      "cifra": "44,7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "el 29,0 %. Así",
+      "cifra": "29,0",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "PP ganó en 41;",
       "cifra": "41",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "el PSdeG-PSOE, en 21",
-      "cifra": "21",
+      "texto": "el PSdeG-PSOE, en 22",
+      "cifra": "22",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
@@ -47,14 +67,44 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['umbral250']"
     },
     {
+      "texto": "el PP sacó 352 concejales",
+      "cifra": "352",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSdeG-PSOE, 230",
+      "cifra": "230",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el BNG, 84",
+      "cifra": "84",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_BNG']"
+    },
+    {
+      "texto": "Contamos, 16",
+      "cifra": "16",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_CONTAMOS']"
+    },
+    {
+      "texto": "locales se llevaron 24",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 66 municipios de más de 250",
+      "cifra": "66",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan con listas cerradas, el",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 44,7 %",
       "cifra": "44,7",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "44,7 % de los votos válidos y 352 concejales",
-      "cifra": "352",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSdeG-PSOE, el 29,0 %",
@@ -62,19 +112,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "29,0 % y 226",
-      "cifra": "226",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "el BNG, el 15,9 %",
       "cifra": "15,9",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['pct_BNG']"
-    },
-    {
-      "texto": "15,9 % y 84",
-      "cifra": "84",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_BNG']"
     },
     {
       "texto": "Contamos, el 2,4 %",
@@ -82,22 +122,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['pct_CONTAMOS']"
     },
     {
-      "texto": "2,4 % y 16",
-      "cifra": "16",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_CONTAMOS']"
-    },
-    {
-      "texto": "locales se llevaron el 4,0 %",
+      "texto": "locales, el 4,0 %",
       "cifra": "4,0",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 23 concejales. Votó",
-      "cifra": "23",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 71,9 % del censo",
+      "texto": "Votó el 71,9 % de su censo",
       "cifra": "71,9",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['participacion']"
     },

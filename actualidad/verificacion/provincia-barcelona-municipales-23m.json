@@ -2,43 +2,58 @@
   "pieza": "provincia-barcelona-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 273 municipios de más de 250 habitantes de la provincia de Barcelona",
-      "cifra": "273",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 311 municipios de la provincia de Barcelona",
+      "cifra": "311",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
+      "texto": "ganó en 91 de los",
+      "cifra": "91",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['gan_JUNTS']"
+    },
+    {
+      "texto": "sacó 986 concejales y",
+      "cifra": "986",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_AM']"
+    },
+    {
+      "texto": "PSC, 874. En",
+      "cifra": "874",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan",
       "cifra": "250",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['umbral250']"
     },
     {
-      "texto": "ganó en 77 de los",
-      "cifra": "77",
+      "texto": "sacó el 25,8 % de los votos y",
+      "cifra": "25,8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "el 16,2 %. Así",
+      "cifra": "16,2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['pct_JUNTS']"
+    },
+    {
+      "texto": "Junts ganó en 91;",
+      "cifra": "91",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['gan_JUNTS']"
     },
     {
-      "texto": "y 867 concejales;",
-      "cifra": "867",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "fue la de Junts en 77",
-      "cifra": "77",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['gan_JUNTS']"
-    },
-    {
-      "texto": "ERC, en 74",
-      "cifra": "74",
+      "texto": "ERC, en 90",
+      "cifra": "90",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['gan_AM']"
     },
     {
-      "texto": "el PSC, en 68",
-      "cifra": "68",
+      "texto": "el PSC, en 69",
+      "cifra": "69",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "una lista local, en 33",
-      "cifra": "33",
+      "texto": "una lista local, en 36",
+      "cifra": "36",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
@@ -57,14 +72,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 3 hubo empate",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "ERC sacó 986 concejales",
+      "cifra": "986",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_AM']"
+    },
+    {
+      "texto": "el PSC, 874",
+      "cifra": "874",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Junts, 859",
+      "cifra": "859",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_JUNTS']"
+    },
+    {
+      "texto": "Comuns, 179",
+      "cifra": "179",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_C']"
+    },
+    {
+      "texto": "locales se llevaron 412",
+      "cifra": "412",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 273 municipios de más de 250",
+      "cifra": "273",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan con listas cerradas, el",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PSC sacó el 25,8 %",
       "cifra": "25,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "25,8 % de los votos válidos y 867 concejales",
-      "cifra": "867",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
       "texto": "Junts, el 16,2 %",
@@ -72,19 +127,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['pct_JUNTS']"
     },
     {
-      "texto": "16,2 % y 792",
-      "cifra": "792",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_JUNTS']"
-    },
-    {
       "texto": "ERC, el 14,9 %",
       "cifra": "14,9",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['pct_AM']"
-    },
-    {
-      "texto": "14,9 % y 920",
-      "cifra": "920",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_AM']"
     },
     {
       "texto": "Comuns, el 11,0 %",
@@ -92,22 +137,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['pct_C']"
     },
     {
-      "texto": "11,0 % y 178",
-      "cifra": "178",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_C']"
-    },
-    {
-      "texto": "locales se llevaron el 6,8 %",
+      "texto": "locales, el 6,8 %",
       "cifra": "6,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 401 concejales. Votó",
-      "cifra": "401",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 55,3 % del censo",
+      "texto": "Votó el 55,3 % de su censo",
       "cifra": "55,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['participacion']"
     },

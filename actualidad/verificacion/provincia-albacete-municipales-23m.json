@@ -2,33 +2,48 @@
   "pieza": "provincia-albacete-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 78 municipios de más de 250 habitantes de la provincia de Albacete",
-      "cifra": "78",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 87 municipios de la provincia de Albacete",
+      "cifra": "87",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
+      "texto": "ganó en 47 de los",
+      "cifra": "47",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "sacó 379 concejales y",
+      "cifra": "379",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP, 324. En",
+      "cifra": "324",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan",
       "cifra": "250",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['umbral250']"
     },
     {
-      "texto": "ganó en 43 de los",
-      "cifra": "43",
+      "texto": "sacó el 39,6 % de los votos y",
+      "cifra": "39,6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "el 39,3 %. Así",
+      "cifra": "39,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "PSOE ganó en 47;",
+      "cifra": "47",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 359 concejales;",
-      "cifra": "359",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "fue la del PSOE en 43",
-      "cifra": "43",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['gan_PSOE']"
-    },
-    {
-      "texto": "el PP, en 29",
-      "cifra": "29",
+      "texto": "el PP, en 34",
+      "cifra": "34",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['gan_PP']"
     },
     {
@@ -52,14 +67,49 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "el PSOE sacó 379 concejales",
+      "cifra": "379",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, 324",
+      "cifra": "324",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Vox, 19",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Unidas Podemos-IU, 12",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
+    },
+    {
+      "texto": "locales se llevaron 33",
+      "cifra": "33",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 78 municipios de más de 250",
+      "cifra": "78",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan con listas cerradas, el",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PSOE sacó el 39,6 %",
       "cifra": "39,6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "39,6 % de los votos válidos y 359 concejales",
-      "cifra": "359",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
       "texto": "el PP, el 39,3 %",
@@ -67,19 +117,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['pct_PP']"
     },
     {
-      "texto": "39,3 % y 305",
-      "cifra": "305",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
       "texto": "Vox, el 10,1 %",
       "cifra": "10,1",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['pct_VOX']"
-    },
-    {
-      "texto": "10,1 % y 19",
-      "cifra": "19",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_VOX']"
     },
     {
       "texto": "Unidas Podemos-IU, el 3,8 %",
@@ -87,22 +127,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['pct_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
     },
     {
-      "texto": "3,8 % y 12",
-      "cifra": "12",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
-    },
-    {
-      "texto": "locales se llevaron el 2,8 %",
+      "texto": "locales, el 2,8 %",
       "cifra": "2,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 33 concejales. Votó",
-      "cifra": "33",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 70,7 % del censo",
+      "texto": "Votó el 70,7 % de su censo",
       "cifra": "70,7",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['participacion']"
     },

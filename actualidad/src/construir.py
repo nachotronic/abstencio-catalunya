@@ -6667,7 +6667,7 @@ for _f in sorted((pathlib.Path(__file__).parent / 'resumenes/datos/provincias_23
     PIEZAS += [dict(
         slug=_j['slug'], fecha=_j['fecha'], titulo=_j['titulo'], serie='29n', figura=2, descripcion=_j['entradilla'],
         compara=f'Las municipales de 2023 en todos los municipios de la {_j["lugar"]} y la diputación que salió de ellas.',
-        limites='La lista más votada no siempre gobierna: los pactos de la diputación salen de las fuentes citadas. Los municipios de hasta 250 habitantes votan con listas abiertas y no entran en las sumas por partido. Las listas de un mismo partido con nombres distintos se suman. Sin voto exterior.',
+        limites='La lista más votada no siempre gobierna: los pactos de la diputación salen de las fuentes citadas. Los municipios de hasta 250 habitantes votan con listas abiertas, a personas: cuentan sus concejales elegidos y, en cada uno, gana el partido con más concejales, pero sus votos no se suman a los de las listas. Las listas de un mismo partido con nombres distintos se suman. Sin voto exterior.',
         calculo="Porcentajes sobre votos válidos (candidaturas y blancos), con todas las candidaturas, también las listas locales; empates en gris. Concejales y diputados: los oficiales del fichero de Interior. Participación: votantes / censo. Script: actualidad/src/resumenes/provincias_23m.py.",
         fuentes=[tuple(x) for x in _j['fuentes']]
                 + [('https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672', 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)')],

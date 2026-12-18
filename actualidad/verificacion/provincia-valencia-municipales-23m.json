@@ -2,42 +2,62 @@
   "pieza": "provincia-valencia-municipales-23m",
   "cifras": [
     {
-      "texto": "ganó en 101 de los",
-      "cifra": "101",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_PP']"
-    },
-    {
       "texto": "de los 266 municipios de la provincia de Valencia",
       "cifra": "266",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "y 1031 concejales; el",
-      "cifra": "1031",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
-      "texto": "fue la del PP en 101",
-      "cifra": "101",
+      "texto": "ganó en 110 de los",
+      "cifra": "110",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "el PSPV-PSOE, en 94",
-      "cifra": "94",
+      "texto": "sacó 1076 concejales y",
+      "cifra": "1076",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "PSPV-PSOE, 1021. En",
+      "cifra": "1021",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "sacó el 32,5 % de los votos y",
+      "cifra": "32,5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['pct_PP']"
+    },
+    {
+      "texto": "el 29,3 %. Así",
+      "cifra": "29,3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['pct_PSOE']"
+    },
+    {
+      "texto": "PP ganó en 110;",
+      "cifra": "110",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_PP']"
+    },
+    {
+      "texto": "el PSPV-PSOE, en 99",
+      "cifra": "99",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "Compromís, en 21",
-      "cifra": "21",
+      "texto": "Compromís, en 22",
+      "cifra": "22",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_ACORD_PER_GUANYAR']"
     },
     {
-      "texto": "una lista local, en 14",
-      "cifra": "14",
+      "texto": "una lista local, en 17",
+      "cifra": "17",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
-      "texto": "el EUPV, en 6",
+      "texto": "EUPV, en 6",
       "cifra": "6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_EUPV_ENDAVANT']"
     },
@@ -47,14 +67,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "En 1 hubo empate",
-      "cifra": "1",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_EMPATE']"
-    },
-    {
       "texto": "En los 20 municipios de hasta 250",
       "cifra": "20",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 2 hubo empate",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "el PP sacó 1076 concejales",
+      "cifra": "1076",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSPV-PSOE, 1021",
+      "cifra": "1021",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Compromís, 395",
+      "cifra": "395",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_ACORD_PER_GUANYAR']"
+    },
+    {
+      "texto": "Vox, 115",
+      "cifra": "115",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "locales se llevaron 209",
+      "cifra": "209",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 246 municipios de más de 250",
+      "cifra": "246",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes, que votan con listas cerradas, el",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['umbral250']"
     },
     {
       "texto": "el PP sacó el 32,5 %",
@@ -62,19 +122,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['pct_PP']"
     },
     {
-      "texto": "32,5 % de los votos válidos y 1031 concejales",
-      "cifra": "1031",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
       "texto": "el PSPV-PSOE, el 29,3 %",
       "cifra": "29,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "29,3 % y 997",
-      "cifra": "997",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
       "texto": "Compromís, el 16,4 %",
@@ -82,32 +132,17 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['pct_ACORD_PER_GUANYAR']"
     },
     {
-      "texto": "16,4 % y 390",
-      "cifra": "390",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_ACORD_PER_GUANYAR']"
-    },
-    {
       "texto": "Vox, el 9,3 %",
       "cifra": "9,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['pct_VOX']"
     },
     {
-      "texto": "9,3 % y 115",
-      "cifra": "115",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_VOX']"
-    },
-    {
-      "texto": "locales se llevaron el 4,6 %",
+      "texto": "locales, el 4,6 %",
       "cifra": "4,6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 196 concejales. Votó",
-      "cifra": "196",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 71,1 % del censo",
+      "texto": "Votó el 71,1 % de su censo",
       "cifra": "71,1",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['participacion']"
     },
