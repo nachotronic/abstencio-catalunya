@@ -1,0 +1,5 @@
+4258162295	archivo
+12427
+9b6eb0b142ef147f8b96fb9056da2a7eda37479421bc9c76ce584dce42a8dd28  archivo-29n.tar.zst
+9b6eb0b142ef147f8b96fb9056da2a7eda37479421bc9c76ce584dce42a8dd28  archivo-29n.tar.zst.parte00
+estado: success
