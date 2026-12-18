@@ -5,7 +5,8 @@
 // Prueba primero el Worker (3 s) y, si no responde, la copia más reciente (mapaelectoral.es o raw.githubusercontent.com).
 (() => {
   const caja = document.getElementById('part-directo'); if (!caja) return;
-  const W = 'https://generales-directo.nachotronic.workers.dev/resultados.json';
+  // Desde el 18-12-2026 el escrutinio final está congelado en la web (data/directo/): ya no hay Worker
+  const W = 'https://mapaelectoral.es/generales-2026/data/directo/resultados.json';
   const COPIAS = ['https://mapaelectoral.es/generales-2026/data/directo/resultados.json', 'https://raw.githubusercontent.com/nachotronic/abstencio-catalunya/directo-espejo/resultados.json'];
   const CMPR = { '01': ['04', '11', '14', '18', '21', '23', '29', '41'], '02': ['22', '44', '50'], '03': ['33'], '04': ['07'], '05': ['35', '38'],
     '06': ['39'], '07': ['02', '13', '16', '19', '45'], '08': ['05', '09', '24', '34', '37', '40', '42', '47', '49'], '09': ['08', '17', '25', '43'],
@@ -81,5 +82,5 @@
     caja.hidden = false;
   }
   const tick = () => pide().then(pinta).catch(() => {});
-  tick(); setInterval(tick, 60000);
+  tick(); if (/\.workers\.dev\//.test(W)) setInterval(tick, 60000);   // datos congelados en la web: se leen una vez
 })();

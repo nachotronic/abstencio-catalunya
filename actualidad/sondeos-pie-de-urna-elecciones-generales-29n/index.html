@@ -307,11 +307,11 @@ aside.municipios-pieza .prov{color:var(--muted);font-size:.9em}
 <footer>Mapa Electoral · Datos con licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/nachotronic/abstencio-catalunya">Código y datos</a> · <a href="https://mapaelectoral.es/atlas/politica-editorial/">Política editorial</a></footer>
 </main>
 <script>const D={"REAL":{"PP":137,"PSOE":121,"VOX":33,"SUMAR":31},"GAD3":{"PP":[150,150],"PSOE":[112,112],"VOX":[31,31],"SUMAR":[27,27]},"SIGMA":{"PP":[145,150],"PSOE":[113,118],"VOX":[24,27],"SUMAR":[28,31]},"G_PPVOX":181,"R_PPVOX":170,"S_PPVOX":[169,177],"G_FALLO_PP":13,"S_FALLO_PP":8,"S_FALLO_PSOE":3};
-(function(){const U="https://generales-directo.nachotronic.workers.dev/pieurna.json";const t=document.getElementById('pu-t'),m=document.getElementById('pu-m'),f=document.getElementById('pu-f');
+(function(){const U="https://mapaelectoral.es/generales-2026/data/directo/pieurna.json";const t=document.getElementById('pu-t'),m=document.getElementById('pu-m'),f=document.getElementById('pu-f');
 function pinta(v){if(!v||!v.titular)return;t.textContent=v.titular;m.textContent='';const s=document.createElement('span');s.textContent='Sondeo de '+v.medio+(v.hora?', publicado a las '+v.hora.replace(':','.'):'')+'. Es una estimación, no un resultado. ';m.appendChild(s);
 if(v.enlace&&/^https:\/\//.test(v.enlace)){const a=document.createElement('a');a.href=v.enlace;a.rel='noopener';a.textContent='Ver en el medio';m.appendChild(a)}
 f.innerHTML='';(v.filas||[]).forEach(function(x){const tr=document.createElement('tr'),a=document.createElement('td'),b=document.createElement('td');a.textContent=x[0];b.textContent=x[1]+' escaños';a.style.padding=b.style.padding='.15rem .8rem .15rem 0';tr.appendChild(a);tr.appendChild(b);f.appendChild(tr)})}
 function lee(){fetch(U+'?t='+Date.now()).then(function(r){return r.ok?r.json():null}).then(pinta).catch(function(){})}
-lee();setInterval(lee,60000)})();</script>
+lee();/\.workers\.dev\//.test(U)&&setInterval(lee,60000)})();</script>
 </body>
 </html>
