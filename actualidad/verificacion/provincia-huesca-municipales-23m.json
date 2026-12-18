@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
-      "texto": "PP, 423. En",
+      "texto": "PP, 423. Así",
       "cifra": "423",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 36,3 % de los votos y",
-      "cifra": "36,3",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 33,8 %. Así",
-      "cifra": "33,8",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PSOE ganó en 104;",

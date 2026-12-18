@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-toledo-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSOE, 847. En",
+      "texto": "PSOE, 847. Así",
       "cifra": "847",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-toledo-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-toledo-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 40,7 % de los votos y",
-      "cifra": "40,7",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-toledo-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "el 39,5 %. Así",
-      "cifra": "39,5",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-toledo-municipales-23m.json')['variables']['pct_PP']"
     },
     {
       "texto": "PP ganó en 99;",

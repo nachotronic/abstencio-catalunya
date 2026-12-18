@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSOE, 390. En",
+      "texto": "PSOE, 390. Así",
       "cifra": "390",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 48,2 % de los votos y",
-      "cifra": "48,2",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 28,8 %. Así",
-      "cifra": "28,8",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PP ganó en 57;",

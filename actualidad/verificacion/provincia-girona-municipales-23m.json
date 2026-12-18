@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_JUNTS']"
     },
     {
-      "texto": "ERC, 664. En",
+      "texto": "ERC, 664. Así",
       "cifra": "664",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_AM']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 28,5 % de los votos y",
-      "cifra": "28,5",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['pct_JUNTS']"
-    },
-    {
-      "texto": "el 22,5 %. Así",
-      "cifra": "22,5",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['pct_AM']"
     },
     {
       "texto": "Junts ganó en 93;",

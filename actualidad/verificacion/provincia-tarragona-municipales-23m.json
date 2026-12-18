@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_AM']"
     },
     {
-      "texto": "Junts, 463. En",
+      "texto": "Junts, 463. Así",
       "cifra": "463",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_JUNTS']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 23,0 % de los votos y",
-      "cifra": "23,0",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['pct_AM']"
-    },
-    {
-      "texto": "el 21,9 %. Así",
-      "cifra": "21,9",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "ERC ganó en 71;",

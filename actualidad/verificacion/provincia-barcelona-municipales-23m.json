@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_AM']"
     },
     {
-      "texto": "PSC, 874. En",
+      "texto": "PSC, 874. Así",
       "cifra": "874",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 25,8 % de los votos y",
-      "cifra": "25,8",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "el 16,2 %. Así",
-      "cifra": "16,2",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-barcelona-municipales-23m.json')['variables']['pct_JUNTS']"
     },
     {
       "texto": "Junts ganó en 91;",

@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-caceres-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
-      "texto": "PP, 659. En",
+      "texto": "PP, 659. Así",
       "cifra": "659",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-caceres-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-caceres-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 40,0 % de los votos y",
-      "cifra": "40,0",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-caceres-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "el 39,5 %. Así",
-      "cifra": "39,5",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-caceres-municipales-23m.json')['variables']['pct_PP']"
     },
     {
       "texto": "PSOE ganó en 128;",

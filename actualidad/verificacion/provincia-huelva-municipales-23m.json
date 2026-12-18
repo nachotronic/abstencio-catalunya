@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
-      "texto": "PP, 328. En",
+      "texto": "PP, 328. Así",
       "cifra": "328",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 38,8 % de los votos y",
-      "cifra": "38,8",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 36,9 %. Así",
-      "cifra": "36,9",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PSOE ganó en 42;",

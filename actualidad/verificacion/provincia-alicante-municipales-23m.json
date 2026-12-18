@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSPV-PSOE, 541. En",
+      "texto": "PSPV-PSOE, 541. Así",
       "cifra": "541",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 39,0 % de los votos y",
-      "cifra": "39,0",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 30,4 %. Así",
-      "cifra": "30,4",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-alicante-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PP ganó en 66;",

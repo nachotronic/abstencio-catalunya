@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
-      "texto": "PP, 491. En",
+      "texto": "PP, 491. Así",
       "cifra": "491",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 40,0 % de los votos y",
-      "cifra": "40,0",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "el 30,3 %. Así",
-      "cifra": "30,3",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-guadalajara-municipales-23m.json')['variables']['pct_PP']"
     },
     {
       "texto": "PSOE ganó en 165;",

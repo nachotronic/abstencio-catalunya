@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSPV-PSOE, 394. En",
+      "texto": "PSPV-PSOE, 394. Así",
       "cifra": "394",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 38,0 % de los votos y",
-      "cifra": "38,0",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 32,1 %. Así",
-      "cifra": "32,1",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PP ganó en 70;",

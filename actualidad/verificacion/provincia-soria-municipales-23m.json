@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSOE, 234. En",
+      "texto": "PSOE, 234. Así",
       "cifra": "234",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 45,1 % de los votos y",
-      "cifra": "45,1",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "el 39,1 %. Así",
-      "cifra": "39,1",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-soria-municipales-23m.json')['variables']['pct_PP']"
     },
     {
       "texto": "PP ganó en 126;",

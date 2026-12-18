@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSOE, 439. En",
+      "texto": "PSOE, 439. Así",
       "cifra": "439",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 44,9 % de los votos y",
-      "cifra": "44,9",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 28,3 %. Así",
-      "cifra": "28,3",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-malaga-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PP ganó en 46;",

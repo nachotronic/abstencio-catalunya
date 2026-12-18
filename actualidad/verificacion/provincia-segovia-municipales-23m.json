@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSOE, 315. En",
+      "texto": "PSOE, 315. Así",
       "cifra": "315",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 46,6 % de los votos y",
-      "cifra": "46,6",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 30,8 %. Así",
-      "cifra": "30,8",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-segovia-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PP ganó en 143;",

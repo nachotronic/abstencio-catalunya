@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
-      "texto": "PP, 324. En",
+      "texto": "PP, 324. Así",
       "cifra": "324",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 39,6 % de los votos y",
-      "cifra": "39,6",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "el 39,3 %. Así",
-      "cifra": "39,3",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-albacete-municipales-23m.json')['variables']['pct_PP']"
     },
     {
       "texto": "PSOE ganó en 47;",

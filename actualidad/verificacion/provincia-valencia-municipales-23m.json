@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSPV-PSOE, 1021. En",
+      "texto": "PSPV-PSOE, 1021. Así",
       "cifra": "1021",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 32,5 % de los votos y",
-      "cifra": "32,5",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 29,3 %. Así",
-      "cifra": "29,3",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valencia-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PP ganó en 110;",

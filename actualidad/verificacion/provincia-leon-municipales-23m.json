@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-leon-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSOE, 584. En",
+      "texto": "PSOE, 584. Así",
       "cifra": "584",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-leon-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-leon-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 33,8 % de los votos y",
-      "cifra": "33,8",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-leon-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "el 33,3 %. Así",
-      "cifra": "33,3",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-leon-municipales-23m.json')['variables']['pct_PP']"
     },
     {
       "texto": "PP ganó en 102;",

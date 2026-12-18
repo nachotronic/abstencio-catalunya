@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
-      "texto": "PP, 643. En",
+      "texto": "PP, 643. Así",
       "cifra": "643",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 38,2 % de los votos y",
-      "cifra": "38,2",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 34,4 %. Así",
-      "cifra": "34,4",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PSOE ganó en 86;",

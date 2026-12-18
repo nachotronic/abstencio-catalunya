@@ -316,14 +316,10 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
         C(f'y {n(esc[v1])} concejales;', n(esc[v1]), f'esc_{sv(v1)}')
     else:   # los votos de las listas abiertas son a personas: el porcentaje es solo de los municipios de listas cerradas
         e1, e2 = sorted((k for k in esc if k != 'LOCAL'), key=lambda k: -esc[k])[:2]
-        entr = (f'En toda la provincia, el {nom(e1)} sacó {n(esc[e1])} concejales y el {nom(e2)}, {n(esc[e2])}. En los municipios de más de '
-                f'250 habitantes, que votan con listas cerradas, el {nom(v1)} sacó el {n(V["pct_" + sv(v1)], 1)} % de los votos y el {nom(v2)}, '
-                f'el {n(V["pct_" + sv(v2)], 1)} %. Así quedó la diputación, y así se juega el 23-M.')
+        entr = (f'En toda la provincia, el {nom(e1)} sacó {n(esc[e1])} concejales y el {nom(e2)}, {n(esc[e2])}. '
+                f'Así quedó la diputación, y así se juega el 23-M.')
         C(f'sacó {n(esc[e1])} concejales y', n(esc[e1]), f'esc_{sv(e1)}')
-        C(f'{nom(e2)}, {n(esc[e2])}. En', n(esc[e2]), f'esc_{sv(e2)}')
-        C('municipios de más de 250 habitantes, que votan', '250', 'umbral250')
-        C(f'sacó el {n(V["pct_" + sv(v1)], 1)} % de los votos y', n(V['pct_' + sv(v1)], 1), f'pct_{sv(v1)}')
-        C(f'el {n(V["pct_" + sv(v2)], 1)} %. Así', n(V['pct_' + sv(v2)], 1), f'pct_{sv(v2)}')
+        C(f'{nom(e2)}, {n(esc[e2])}. Así', n(esc[e2]), f'esc_{sv(e2)}')
     if orden[0] != g1:   # el que más municipios gana no es el más votado
         pass
     P = []

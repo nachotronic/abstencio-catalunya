@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
-      "texto": "PP, 579. En",
+      "texto": "PP, 579. Así",
       "cifra": "579",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 43,4 % de los votos y",
-      "cifra": "43,4",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "el 37,0 %. Así",
-      "cifra": "37,0",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_PP']"
     },
     {
       "texto": "PSOE ganó en 96;",

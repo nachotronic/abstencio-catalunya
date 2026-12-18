@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSOE, 330. En",
+      "texto": "PSOE, 330. Así",
       "cifra": "330",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 36,9 % de los votos y",
-      "cifra": "36,9",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 26,8 %. Así",
-      "cifra": "26,8",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PP ganó en 81;",

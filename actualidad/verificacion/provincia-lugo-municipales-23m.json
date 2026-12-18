@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "PSdeG-PSOE, 230. En",
+      "texto": "PSdeG-PSOE, 230. Así",
       "cifra": "230",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 44,7 % de los votos y",
-      "cifra": "44,7",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "el 29,0 %. Así",
-      "cifra": "29,0",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lugo-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
       "texto": "PP ganó en 41;",

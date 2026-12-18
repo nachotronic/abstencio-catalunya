@@ -17,24 +17,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lleida-municipales-23m.json')['variables']['esc_AM']"
     },
     {
-      "texto": "Junts, 668. En",
+      "texto": "Junts, 668. Así",
       "cifra": "668",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lleida-municipales-23m.json')['variables']['esc_JUNTS']"
-    },
-    {
-      "texto": "municipios de más de 250 habitantes, que votan",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lleida-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "sacó el 27,3 % de los votos y",
-      "cifra": "27,3",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lleida-municipales-23m.json')['variables']['pct_AM']"
-    },
-    {
-      "texto": "el 26,5 %. Así",
-      "cifra": "26,5",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-lleida-municipales-23m.json')['variables']['pct_JUNTS']"
     },
     {
       "texto": "Junts ganó en 104;",
