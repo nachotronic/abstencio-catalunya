@@ -1,6 +1,7 @@
-# Solo lectura de R2 (Nacho 18-12-2026, «¿Puedes descargar tú?»): lista el cubo generales-29n-descargas antes de vaciarlo y
-# deja el resumen en esta misma rama (archivo-29n/). No borra ni escribe nada en R2.
-name: "Archivo del 29N: listar R2"
+# Solo lectura de R2 (Nacho 18-12-2026, «¿Puedes descargar tú?»): copia los ficheros de la noche del 29N del cubo
+# generales-29n-descargas antes de vaciarlo, en un borrador de release (privado: solo lo ven quienes pueden escribir en
+# el repositorio). No borra ni escribe nada en R2.
+name: "Archivo del 29N: copiar R2"
 on:
   push:
     branches: [claude/project-thread-m2k9zq]
@@ -9,17 +10,30 @@ permissions:
   contents: write
 concurrency: { group: archivo29n, cancel-in-progress: false }
 jobs:
-  listar:
+  copiar:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: dee996483598974c337d0777f5ef047c
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/archivo29n/listar.py
-      - name: Guardar el resumen en la rama
+      - run: python3 .github/archivo29n/bajar.py
+      - name: Comprimir y subir como borrador de release
         run: |
-          mkdir -p archivo-29n && cp salida/resumen.json archivo-29n/ && gzip -c salida/claves.tsv > archivo-29n/claves.tsv.gz
+          cp archivo-29n/resumen.json archivo/resumen-cubo.json
+          tar -cf - archivo | zstd -19 -T0 -o archivo-29n.tar.zst
+          ls -l archivo-29n.tar.zst
+          split -b 1900M -d archivo-29n.tar.zst archivo-29n.tar.zst.parte
+          sha256sum archivo-29n.tar.zst* > SHA256SUMS
+          du -sb archivo > tamano.txt; find archivo -type f | wc -l >> tamano.txt
+          gh release create archivo-29n-r2 --draft --target "$GITHUB_SHA" --title "Archivo R2 de la noche del 29N (borrador privado)" \
+            --notes "Copia de generales-29n-descargas (descargas desde 28-11 y registro). Sin la prueba de medios del 25-26-11." \
+            archivo-29n.tar.zst.parte* SHA256SUMS tamano.txt
+      - name: Resultado en la rama
+        if: always()
+        run: |
+          mkdir -p archivo-29n; (cat tamano.txt SHA256SUMS 2>/dev/null; echo "estado: ${{ job.status }}") > archivo-29n/copia.txt
           git config user.name "github-actions[bot]"; git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
-          git add archivo-29n && git commit -m "Archivo del 29N: listado de R2 [skip ci]" && git push origin HEAD:${GITHUB_REF_NAME}
+          git add archivo-29n && git commit -m "Archivo del 29N: copia hecha [skip ci]" && git push origin HEAD:${GITHUB_REF_NAME}
