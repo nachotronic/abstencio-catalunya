@@ -107,7 +107,7 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-leon-municipales-23m.json')['variables']['cerradas']"
     },
     {
-      "texto": "municipios de más de 250 habitantes, que votan con listas cerradas, el",
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
       "cifra": "250",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-leon-municipales-23m.json')['variables']['umbral250']"
     },

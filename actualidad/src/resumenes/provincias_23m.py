@@ -379,7 +379,7 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
         if esc['LOCAL']:
             C(f'locales se llevaron {n(esc["LOCAL"])}', n(esc['LOCAL']), 'esc_LOCAL')
         C(f'En los {nmc} municipios de más de 250', str(nmc), 'cerradas')
-        C('municipios de más de 250 habitantes, que votan con listas cerradas, el', '250', 'umbral250')
+        C('más de 250 habitantes, que votan con listas cerradas,', '250', 'umbral250')
         for i, k in enumerate(tv):
             C(f'el {nom(k)} sacó el {n(V["pct_" + sv(k)], 1)} %' if i == 0 else f'el {nom(k)}, el {n(V["pct_" + sv(k)], 1)} %',
               n(V['pct_' + sv(k)], 1), f'pct_{sv(k)}')
