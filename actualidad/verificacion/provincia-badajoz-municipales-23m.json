@@ -7,23 +7,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "ganó en 91 de los",
-      "cifra": "91",
+      "texto": "ganó en 96 de los",
+      "cifra": "96",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 772 concejales;",
-      "cifra": "772",
+      "texto": "sacó 798 concejales y",
+      "cifra": "798",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
-      "texto": "fue la del PSOE en 91",
-      "cifra": "91",
+      "texto": "PP, 579. Así",
+      "cifra": "579",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "PSOE ganó en 96;",
+      "cifra": "96",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "el PP, en 52",
-      "cifra": "52",
+      "texto": "el PP, en 56",
+      "cifra": "56",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['gan_PP']"
     },
     {
@@ -52,14 +57,49 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "el PSOE sacó 798 concejales",
+      "cifra": "798",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, 579",
+      "cifra": "579",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Unidas Podemos-IU, 39",
+      "cifra": "39",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
+    },
+    {
+      "texto": "Juntos por Extremadura, 24",
+      "cifra": "24",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_J_U_E_X']"
+    },
+    {
+      "texto": "locales se llevaron 91",
+      "cifra": "91",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 156 municipios de más de 250",
+      "cifra": "156",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PSOE sacó el 43,4 %",
       "cifra": "43,4",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "43,4 % de los votos válidos y 772 concejales",
-      "cifra": "772",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
       "texto": "el PP, el 37,0 %",
@@ -67,19 +107,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_PP']"
     },
     {
-      "texto": "37,0 % y 562",
-      "cifra": "562",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
       "texto": "Unidas Podemos-IU, el 4,1 %",
       "cifra": "4,1",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
-    },
-    {
-      "texto": "4,1 % y 39",
-      "cifra": "39",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
     },
     {
       "texto": "Vox, el 3,8 %",
@@ -87,22 +117,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_VOX']"
     },
     {
-      "texto": "3,8 % y 9",
-      "cifra": "9",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_VOX']"
-    },
-    {
-      "texto": "locales se llevaron el 6,6 %",
+      "texto": "locales, el 6,6 %",
       "cifra": "6,6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 91 concejales. Votó",
-      "cifra": "91",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 72,2 % del censo",
+      "texto": "Votó el 72,2 % de su censo",
       "cifra": "72,2",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-badajoz-municipales-23m.json')['variables']['participacion']"
     },

@@ -7,23 +7,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "ganó en 40 de los",
-      "cifra": "40",
+      "texto": "ganó en 42 de los",
+      "cifra": "42",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 322 concejales;",
-      "cifra": "322",
+      "texto": "sacó 409 concejales y",
+      "cifra": "409",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP, 328. Así",
+      "cifra": "328",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PSOE en 40",
-      "cifra": "40",
+      "texto": "PSOE ganó en 42;",
+      "cifra": "42",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "el PP, en 27",
-      "cifra": "27",
+      "texto": "el PP, en 28",
+      "cifra": "28",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['gan_PP']"
     },
     {
@@ -52,14 +57,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 1 hubo empate",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "el PSOE sacó 409 concejales",
+      "cifra": "409",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, 328",
+      "cifra": "328",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Ahora Independientes, 29",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_AHORA_INDEPENDIENTES']"
+    },
+    {
+      "texto": "Con Andalucía, 27",
+      "cifra": "27",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_CON_ANDALUCÍA']"
+    },
+    {
+      "texto": "locales se llevaron 51",
+      "cifra": "51",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 76 municipios de más de 250",
+      "cifra": "76",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 38,8 %",
       "cifra": "38,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "38,8 % de los votos válidos y 322 concejales",
-      "cifra": "322",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSOE, el 36,9 %",
@@ -67,19 +112,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "36,9 % y 400",
-      "cifra": "400",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Con Andalucía, el 4,5 %",
       "cifra": "4,5",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['pct_CON_ANDALUCÍA']"
-    },
-    {
-      "texto": "4,5 % y 27",
-      "cifra": "27",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_CON_ANDALUCÍA']"
     },
     {
       "texto": "Vox, el 4,4 %",
@@ -87,22 +122,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['pct_VOX']"
     },
     {
-      "texto": "4,4 % y 10",
-      "cifra": "10",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_VOX']"
-    },
-    {
-      "texto": "locales se llevaron el 8,0 %",
+      "texto": "locales, el 8,0 %",
       "cifra": "8,0",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 49 concejales. Votó",
-      "cifra": "49",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 63,3 % del censo",
+      "texto": "Votó el 63,3 % de su censo",
       "cifra": "63,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huelva-municipales-23m.json')['variables']['participacion']"
     },

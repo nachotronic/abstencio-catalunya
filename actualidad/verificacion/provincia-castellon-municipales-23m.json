@@ -2,43 +2,43 @@
   "pieza": "provincia-castellon-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 86 municipios de más de 250 habitantes de la provincia de Castellón",
-      "cifra": "86",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 135 municipios de la provincia de Castellón",
+      "cifra": "135",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "ganó en 44 de los",
-      "cifra": "44",
+      "texto": "ganó en 70 de los",
+      "cifra": "70",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 397 concejales;",
-      "cifra": "397",
+      "texto": "sacó 508 concejales y",
+      "cifra": "508",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PP en 44",
-      "cifra": "44",
+      "texto": "PSPV-PSOE, 394. Así",
+      "cifra": "394",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP ganó en 70;",
+      "cifra": "70",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "el PSPV-PSOE, en 35",
-      "cifra": "35",
+      "texto": "el PSPV-PSOE, en 47",
+      "cifra": "47",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "una lista local, en 4",
-      "cifra": "4",
+      "texto": "una lista local, en 11",
+      "cifra": "11",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
-      "texto": "Compromís, en 3",
-      "cifra": "3",
+      "texto": "Compromís, en 7",
+      "cifra": "7",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['gan_ACORD_PER_GUANYAR']"
     },
     {
@@ -52,14 +52,49 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "el PP sacó 508 concejales",
+      "cifra": "508",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSPV-PSOE, 394",
+      "cifra": "394",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Compromís, 86",
+      "cifra": "86",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_ACORD_PER_GUANYAR']"
+    },
+    {
+      "texto": "Vox, 30",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "locales se llevaron 65",
+      "cifra": "65",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 86 municipios de más de 250",
+      "cifra": "86",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 38,0 %",
       "cifra": "38,0",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "38,0 % de los votos válidos y 397 concejales",
-      "cifra": "397",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSPV-PSOE, el 32,1 %",
@@ -67,19 +102,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "32,1 % y 332",
-      "cifra": "332",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Compromís, el 10,4 %",
       "cifra": "10,4",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['pct_ACORD_PER_GUANYAR']"
-    },
-    {
-      "texto": "10,4 % y 70",
-      "cifra": "70",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_ACORD_PER_GUANYAR']"
     },
     {
       "texto": "Vox, el 8,7 %",
@@ -87,22 +112,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['pct_VOX']"
     },
     {
-      "texto": "8,7 % y 30",
-      "cifra": "30",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_VOX']"
-    },
-    {
-      "texto": "locales se llevaron el 5,1 %",
+      "texto": "locales, el 5,1 %",
       "cifra": "5,1",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 47 concejales. Votó",
-      "cifra": "47",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 68,9 % del censo",
+      "texto": "Votó el 68,9 % de su censo",
       "cifra": "68,9",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-castellon-municipales-23m.json')['variables']['participacion']"
     },

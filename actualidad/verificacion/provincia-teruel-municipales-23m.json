@@ -2,49 +2,49 @@
   "pieza": "provincia-teruel-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 71 municipios de más de 250 habitantes de la provincia de Teruel",
-      "cifra": "71",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 235 municipios de la provincia de Teruel",
+      "cifra": "235",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "ganó en 27 de los",
-      "cifra": "27",
+      "texto": "ganó en 81 de los",
+      "cifra": "81",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 210 concejales;",
-      "cifra": "210",
+      "texto": "sacó 405 concejales y",
+      "cifra": "405",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PP en 27",
-      "cifra": "27",
+      "texto": "PSOE, 330. Así",
+      "cifra": "330",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP ganó en 81;",
+      "cifra": "81",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "el PSOE, en 24",
-      "cifra": "24",
+      "texto": "el PSOE, en 57",
+      "cifra": "57",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "el PAR, en 10",
-      "cifra": "10",
+      "texto": "el PAR, en 55",
+      "cifra": "55",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['gan_PAR']"
     },
     {
-      "texto": "Teruel Existe, en 5",
-      "cifra": "5",
+      "texto": "Teruel Existe, en 14",
+      "cifra": "14",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['gan_EXISTE']"
     },
     {
-      "texto": "Ganar: IU, en 2",
-      "cifra": "2",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['gan_G_IU']"
+      "texto": "Ciudadanos, en 3",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['gan_CS']"
     },
     {
       "texto": "se votó en los 235 municipios",
@@ -57,14 +57,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 18 hubo empate",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "el PP sacó 405 concejales",
+      "cifra": "405",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, 330",
+      "cifra": "330",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PAR, 219",
+      "cifra": "219",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PAR']"
+    },
+    {
+      "texto": "Teruel Existe, 111",
+      "cifra": "111",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_EXISTE']"
+    },
+    {
+      "texto": "locales se llevaron 8",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 71 municipios de más de 250",
+      "cifra": "71",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 36,9 %",
       "cifra": "36,9",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "36,9 % de los votos válidos y 210 concejales",
-      "cifra": "210",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSOE, el 26,8 %",
@@ -72,19 +112,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "26,8 % y 189",
-      "cifra": "189",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Teruel Existe, el 13,7 %",
       "cifra": "13,7",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['pct_EXISTE']"
-    },
-    {
-      "texto": "13,7 % y 61",
-      "cifra": "61",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_EXISTE']"
     },
     {
       "texto": "el PAR, el 7,3 %",
@@ -92,22 +122,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['pct_PAR']"
     },
     {
-      "texto": "7,3 % y 65",
-      "cifra": "65",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_PAR']"
-    },
-    {
-      "texto": "locales se llevaron el 0,2 %",
+      "texto": "locales, el 0,2 %",
       "cifra": "0,2",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 3 concejales. Votó",
-      "cifra": "3",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 72,8 % del censo",
+      "texto": "Votó el 72,8 % de su censo",
       "cifra": "72,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-teruel-municipales-23m.json')['variables']['participacion']"
     },

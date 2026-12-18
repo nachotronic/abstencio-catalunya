@@ -2,33 +2,33 @@
   "pieza": "provincia-tarragona-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 149 municipios de más de 250 habitantes de la provincia de Tarragona",
-      "cifra": "149",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 184 municipios de la provincia de Tarragona",
+      "cifra": "184",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "ganó en 52 de los",
-      "cifra": "52",
+      "texto": "ganó en 71 de los",
+      "cifra": "71",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['gan_AM']"
     },
     {
-      "texto": "y 494 concejales;",
-      "cifra": "494",
+      "texto": "sacó 579 concejales y",
+      "cifra": "579",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_AM']"
     },
     {
-      "texto": "fue la de ERC en 52",
-      "cifra": "52",
+      "texto": "Junts, 463. Así",
+      "cifra": "463",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_JUNTS']"
+    },
+    {
+      "texto": "ERC ganó en 71;",
+      "cifra": "71",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['gan_AM']"
     },
     {
-      "texto": "Junts, en 46",
-      "cifra": "46",
+      "texto": "Junts, en 56",
+      "cifra": "56",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['gan_JUNTS']"
     },
     {
@@ -37,13 +37,13 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "una lista local, en 11",
-      "cifra": "11",
+      "texto": "una lista local, en 14",
+      "cifra": "14",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
-      "texto": "Federació d'Independents de Catalunya, en 5",
-      "cifra": "5",
+      "texto": "Federació d'Independents de Catalunya, en 6",
+      "cifra": "6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['gan_F_I_C']"
     },
     {
@@ -52,14 +52,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "En 1 hubo empate",
-      "cifra": "1",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['gan_EMPATE']"
-    },
-    {
       "texto": "En los 35 municipios de hasta 250",
       "cifra": "35",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 2 hubo empate",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "ERC sacó 579 concejales",
+      "cifra": "579",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_AM']"
+    },
+    {
+      "texto": "Junts, 463",
+      "cifra": "463",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_JUNTS']"
+    },
+    {
+      "texto": "el PSC, 264",
+      "cifra": "264",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Ara Pacte Local, 53",
+      "cifra": "53",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_ARA_PL']"
+    },
+    {
+      "texto": "locales se llevaron 121",
+      "cifra": "121",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 149 municipios de más de 250",
+      "cifra": "149",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['umbral250']"
     },
     {
       "texto": "ERC sacó el 23,0 %",
@@ -67,19 +107,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['pct_AM']"
     },
     {
-      "texto": "23,0 % de los votos válidos y 494 concejales",
-      "cifra": "494",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_AM']"
-    },
-    {
       "texto": "el PSC, el 21,9 %",
       "cifra": "21,9",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "21,9 % y 260",
-      "cifra": "260",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
       "texto": "Junts, el 21,0 %",
@@ -87,32 +117,17 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['pct_JUNTS']"
     },
     {
-      "texto": "21,0 % y 422",
-      "cifra": "422",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_JUNTS']"
-    },
-    {
       "texto": "el PP, el 5,6 %",
       "cifra": "5,6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['pct_PP']"
     },
     {
-      "texto": "5,6 % y 28",
-      "cifra": "28",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
-      "texto": "locales se llevaron el 6,7 %",
+      "texto": "locales, el 6,7 %",
       "cifra": "6,7",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 106 concejales. Votó",
-      "cifra": "106",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 56,2 % del censo",
+      "texto": "Votó el 56,2 % de su censo",
       "cifra": "56,2",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-tarragona-municipales-23m.json')['variables']['participacion']"
     },

@@ -2,49 +2,49 @@
   "pieza": "provincia-salamanca-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 131 municipios de más de 250 habitantes de la provincia de Salamanca",
-      "cifra": "131",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 362 municipios de la provincia de Salamanca",
+      "cifra": "362",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "ganó en 83 de los",
-      "cifra": "83",
+      "texto": "ganó en 243 de los",
+      "cifra": "243",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 583 concejales;",
-      "cifra": "583",
+      "texto": "sacó 1207 concejales y",
+      "cifra": "1207",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PP en 83",
-      "cifra": "83",
+      "texto": "PSOE, 638. Así",
+      "cifra": "638",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP ganó en 243;",
+      "cifra": "243",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "el PSOE, en 38",
-      "cifra": "38",
+      "texto": "el PSOE, en 95",
+      "cifra": "95",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "una lista local, en 3",
-      "cifra": "3",
+      "texto": "España Vaciada, en 5",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['gan_ESPAÑA_VACIADA']"
+    },
+    {
+      "texto": "una lista local, en 5",
+      "cifra": "5",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
-      "texto": "Ciudadanos, en 2",
-      "cifra": "2",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['gan_CS']"
-    },
-    {
-      "texto": "IU, en 2",
-      "cifra": "2",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['gan_I_U']"
+      "texto": "UPL, en 4",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['gan_U_P_L']"
     },
     {
       "texto": "se votó en los 362 municipios",
@@ -57,14 +57,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 1 hubo empate",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "el PP sacó 1207 concejales",
+      "cifra": "1207",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, 638",
+      "cifra": "638",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Vox, 44",
+      "cifra": "44",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Ciudadanos, 40",
+      "cifra": "40",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_CS']"
+    },
+    {
+      "texto": "locales se llevaron 45",
+      "cifra": "45",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 131 municipios de más de 250",
+      "cifra": "131",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 47,8 %",
       "cifra": "47,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "47,8 % de los votos válidos y 583 concejales",
-      "cifra": "583",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSOE, el 30,4 %",
@@ -72,19 +112,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "30,4 % y 348",
-      "cifra": "348",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Vox, el 8,1 %",
       "cifra": "8,1",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['pct_VOX']"
-    },
-    {
-      "texto": "8,1 % y 27",
-      "cifra": "27",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_VOX']"
     },
     {
       "texto": "Ciudadanos, el 4,3 %",
@@ -92,22 +122,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['pct_CS']"
     },
     {
-      "texto": "4,3 % y 25",
-      "cifra": "25",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_CS']"
-    },
-    {
-      "texto": "locales se llevaron el 6,1 %",
+      "texto": "locales, el 6,1 %",
       "cifra": "6,1",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 35 concejales. Votó",
-      "cifra": "35",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 65,6 % del censo",
+      "texto": "Votó el 65,6 % de su censo",
       "cifra": "65,6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-salamanca-municipales-23m.json')['variables']['participacion']"
     },

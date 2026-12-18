@@ -2,49 +2,49 @@
   "pieza": "provincia-valladolid-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 90 municipios de más de 250 habitantes de la provincia de Valladolid",
-      "cifra": "90",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 225 municipios de la provincia de Valladolid",
+      "cifra": "225",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "ganó en 65 de los",
-      "cifra": "65",
+      "texto": "ganó en 165 de los",
+      "cifra": "165",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 432 concejales;",
-      "cifra": "432",
+      "texto": "sacó 808 concejales y",
+      "cifra": "808",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PP en 65",
-      "cifra": "65",
+      "texto": "PSOE, 335. Así",
+      "cifra": "335",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP ganó en 165;",
+      "cifra": "165",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "el PSOE, en 20",
-      "cifra": "20",
+      "texto": "el PSOE, en 38",
+      "cifra": "38",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "una lista local, en 3",
-      "cifra": "3",
+      "texto": "una lista local, en 11",
+      "cifra": "11",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
-      "texto": "Toma la Palabra, en 1",
-      "cifra": "1",
+      "texto": "Toma la Palabra, en 3",
+      "cifra": "3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['gan_TLP']"
     },
     {
-      "texto": "Centro Democrático, en 1",
-      "cifra": "1",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['gan_CCD']"
+      "texto": "Vox, en 2",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['gan_VOX']"
     },
     {
       "texto": "se votó en los 225 municipios",
@@ -57,14 +57,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 1 hubo empate",
+      "cifra": "1",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "el PP sacó 808 concejales",
+      "cifra": "808",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, 335",
+      "cifra": "335",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Vox, 53",
+      "cifra": "53",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Toma la Palabra, 43",
+      "cifra": "43",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_TLP']"
+    },
+    {
+      "texto": "locales se llevaron 75",
+      "cifra": "75",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 90 municipios de más de 250",
+      "cifra": "90",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 38,4 %",
       "cifra": "38,4",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "38,4 % de los votos válidos y 432 concejales",
-      "cifra": "432",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSOE, el 33,1 %",
@@ -72,19 +112,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "33,1 % y 244",
-      "cifra": "244",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Vox, el 10,3 %",
       "cifra": "10,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['pct_VOX']"
-    },
-    {
-      "texto": "10,3 % y 45",
-      "cifra": "45",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_VOX']"
     },
     {
       "texto": "Toma la Palabra, el 7,3 %",
@@ -92,22 +122,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['pct_TLP']"
     },
     {
-      "texto": "7,3 % y 29",
-      "cifra": "29",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_TLP']"
-    },
-    {
-      "texto": "locales se llevaron el 6,8 %",
+      "texto": "locales, el 6,8 %",
       "cifra": "6,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 47 concejales. Votó",
-      "cifra": "47",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 68,1 % del censo",
+      "texto": "Votó el 68,1 % de su censo",
       "cifra": "68,1",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-valladolid-municipales-23m.json')['variables']['participacion']"
     },

@@ -7,23 +7,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "ganó en 83 de los",
-      "cifra": "83",
+      "texto": "ganó en 86 de los",
+      "cifra": "86",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 624 concejales;",
-      "cifra": "624",
+      "texto": "sacó 747 concejales y",
+      "cifra": "747",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP, 643. Así",
+      "cifra": "643",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PSOE en 83",
-      "cifra": "83",
+      "texto": "PSOE ganó en 86;",
+      "cifra": "86",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "el PP, en 55",
-      "cifra": "55",
+      "texto": "el PP, en 59",
+      "cifra": "59",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['gan_PP']"
     },
     {
@@ -47,14 +52,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['municipios']"
     },
     {
+      "texto": "En los 7 municipios de hasta 250",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "En 3 hubo empate",
       "cifra": "3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['gan_EMPATE']"
     },
     {
-      "texto": "En los 7 municipios de hasta 250",
-      "cifra": "7",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['abiertas']"
+      "texto": "el PSOE sacó 747 concejales",
+      "cifra": "747",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, 643",
+      "cifra": "643",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Para la Gente, 128",
+      "cifra": "128",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_PARA_LA_GENTE']"
+    },
+    {
+      "texto": "Vox, 50",
+      "cifra": "50",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "locales se llevaron 127",
+      "cifra": "127",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 167 municipios de más de 250",
+      "cifra": "167",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['umbral250']"
     },
     {
       "texto": "el PP sacó el 38,2 %",
@@ -62,19 +107,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['pct_PP']"
     },
     {
-      "texto": "38,2 % de los votos válidos y 624 concejales",
-      "cifra": "624",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
       "texto": "el PSOE, el 34,4 %",
       "cifra": "34,4",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "34,4 % y 733",
-      "cifra": "733",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
       "texto": "Para la Gente, el 7,4 %",
@@ -82,32 +117,17 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['pct_PARA_LA_GENTE']"
     },
     {
-      "texto": "7,4 % y 128",
-      "cifra": "128",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_PARA_LA_GENTE']"
-    },
-    {
       "texto": "Vox, el 6,6 %",
       "cifra": "6,6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['pct_VOX']"
     },
     {
-      "texto": "6,6 % y 50",
-      "cifra": "50",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_VOX']"
-    },
-    {
-      "texto": "locales se llevaron el 6,2 %",
+      "texto": "locales, el 6,2 %",
       "cifra": "6,2",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 125 concejales. Votó",
-      "cifra": "125",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 64,1 % del censo",
+      "texto": "Votó el 64,1 % de su censo",
       "cifra": "64,1",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-granada-municipales-23m.json')['variables']['participacion']"
     },

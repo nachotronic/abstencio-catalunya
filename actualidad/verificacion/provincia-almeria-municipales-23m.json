@@ -2,33 +2,33 @@
   "pieza": "provincia-almeria-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 87 municipios de más de 250 habitantes de la provincia de Almería",
-      "cifra": "87",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 103 municipios de la provincia de Almería",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "ganó en 49 de los",
-      "cifra": "49",
+      "texto": "ganó en 57 de los",
+      "cifra": "57",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 473 concejales;",
-      "cifra": "473",
+      "texto": "sacó 514 concejales y",
+      "cifra": "514",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PP en 49",
-      "cifra": "49",
+      "texto": "PSOE, 390. Así",
+      "cifra": "390",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP ganó en 57;",
+      "cifra": "57",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "el PSOE, en 34",
-      "cifra": "34",
+      "texto": "el PSOE, en 42",
+      "cifra": "42",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
@@ -52,14 +52,49 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "el PP sacó 514 concejales",
+      "cifra": "514",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, 390",
+      "cifra": "390",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Vox, 32",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "UCIN, 15",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_UCIN']"
+    },
+    {
+      "texto": "locales se llevaron 38",
+      "cifra": "38",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 87 municipios de más de 250",
+      "cifra": "87",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 48,2 %",
       "cifra": "48,2",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "48,2 % de los votos válidos y 473 concejales",
-      "cifra": "473",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSOE, el 28,8 %",
@@ -67,19 +102,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "28,8 % y 355",
-      "cifra": "355",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Vox, el 9,2 %",
       "cifra": "9,2",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['pct_VOX']"
-    },
-    {
-      "texto": "9,2 % y 32",
-      "cifra": "32",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_VOX']"
     },
     {
       "texto": "Con Andalucía, el 3,5 %",
@@ -87,22 +112,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['pct_CON_ANDALUCÍA']"
     },
     {
-      "texto": "3,5 % y 13",
-      "cifra": "13",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_CON_ANDALUCÍA']"
-    },
-    {
-      "texto": "locales se llevaron el 5,0 %",
+      "texto": "locales, el 5,0 %",
       "cifra": "5,0",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 36 concejales. Votó",
-      "cifra": "36",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 60,3 % del censo",
+      "texto": "Votó el 60,3 % de su censo",
       "cifra": "60,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-almeria-municipales-23m.json')['variables']['participacion']"
     },

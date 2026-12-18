@@ -2,34 +2,39 @@
   "pieza": "provincia-girona-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 181 municipios de más de 250 habitantes de la provincia de Girona",
-      "cifra": "181",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 221 municipios de la provincia de Girona",
+      "cifra": "221",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "ganó en 77 de los",
-      "cifra": "77",
+      "texto": "ganó en 93 de los",
+      "cifra": "93",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['gan_JUNTS']"
     },
     {
-      "texto": "y 638 concejales;",
-      "cifra": "638",
+      "texto": "sacó 714 concejales y",
+      "cifra": "714",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_JUNTS']"
     },
     {
-      "texto": "fue la de Junts en 77",
-      "cifra": "77",
+      "texto": "ERC, 664. Así",
+      "cifra": "664",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_AM']"
+    },
+    {
+      "texto": "Junts ganó en 93;",
+      "cifra": "93",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['gan_JUNTS']"
     },
     {
-      "texto": "ERC, en 61",
-      "cifra": "61",
+      "texto": "ERC, en 77",
+      "cifra": "77",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['gan_AM']"
+    },
+    {
+      "texto": "una lista local, en 15",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
       "texto": "el PSC, en 12",
@@ -37,13 +42,8 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "una lista local, en 11",
-      "cifra": "11",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['gan_LOCAL']"
-    },
-    {
-      "texto": "CUP, en 6",
-      "cifra": "6",
+      "texto": "CUP, en 7",
+      "cifra": "7",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['gan_AMUNT']"
     },
     {
@@ -52,14 +52,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "En 1 hubo empate",
-      "cifra": "1",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['gan_EMPATE']"
-    },
-    {
       "texto": "En los 40 municipios de hasta 250",
       "cifra": "40",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['abiertas']"
+    },
+    {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 3 hubo empate",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "Junts sacó 714 concejales",
+      "cifra": "714",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_JUNTS']"
+    },
+    {
+      "texto": "ERC, 664",
+      "cifra": "664",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_AM']"
+    },
+    {
+      "texto": "el PSC, 151",
+      "cifra": "151",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "CUP, 101",
+      "cifra": "101",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_AMUNT']"
+    },
+    {
+      "texto": "locales se llevaron 119",
+      "cifra": "119",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 181 municipios de más de 250",
+      "cifra": "181",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['umbral250']"
     },
     {
       "texto": "Junts sacó el 28,5 %",
@@ -67,19 +107,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['pct_JUNTS']"
     },
     {
-      "texto": "28,5 % de los votos válidos y 638 concejales",
-      "cifra": "638",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_JUNTS']"
-    },
-    {
       "texto": "ERC, el 22,5 %",
       "cifra": "22,5",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['pct_AM']"
-    },
-    {
-      "texto": "22,5 % y 576",
-      "cifra": "576",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_AM']"
     },
     {
       "texto": "el PSC, el 14,2 %",
@@ -87,32 +117,17 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "14,2 % y 147",
-      "cifra": "147",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "CUP, el 8,4 %",
       "cifra": "8,4",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['pct_AMUNT']"
     },
     {
-      "texto": "8,4 % y 94",
-      "cifra": "94",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_AMUNT']"
-    },
-    {
-      "texto": "locales se llevaron el 4,3 %",
+      "texto": "locales, el 4,3 %",
       "cifra": "4,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 103 concejales. Votó",
-      "cifra": "103",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 54,0 % del censo",
+      "texto": "Votó el 54,0 % de su censo",
       "cifra": "54,0",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-girona-municipales-23m.json')['variables']['participacion']"
     },

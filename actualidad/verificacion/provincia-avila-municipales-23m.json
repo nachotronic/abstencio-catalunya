@@ -2,48 +2,48 @@
   "pieza": "provincia-avila-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 72 municipios de más de 250 habitantes de la provincia de Ávila",
-      "cifra": "72",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 248 municipios de la provincia de Ávila",
+      "cifra": "248",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "ganó en 52 de los",
-      "cifra": "52",
+      "texto": "ganó en 186 de los",
+      "cifra": "186",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "y 325 concejales;",
-      "cifra": "325",
+      "texto": "sacó 798 concejales y",
+      "cifra": "798",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PP en 52",
-      "cifra": "52",
+      "texto": "PSOE, 224. Así",
+      "cifra": "224",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP ganó en 186;",
+      "cifra": "186",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "Por Ávila, en 8",
-      "cifra": "8",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['gan_XAV']"
-    },
-    {
-      "texto": "el PSOE, en 6",
-      "cifra": "6",
+      "texto": "el PSOE, en 25",
+      "cifra": "25",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "Partido Nuestra Tierra, en 4",
-      "cifra": "4",
+      "texto": "Por Ávila, en 20",
+      "cifra": "20",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['gan_XAV']"
+    },
+    {
+      "texto": "Partido Nuestra Tierra, en 7",
+      "cifra": "7",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['gan_PNTAV']"
     },
     {
-      "texto": "una lista local, en 1",
-      "cifra": "1",
+      "texto": "una lista local, en 4",
+      "cifra": "4",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
@@ -57,14 +57,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 4 hubo empate",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "el PP sacó 798 concejales",
+      "cifra": "798",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PSOE, 224",
+      "cifra": "224",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "Por Ávila, 142",
+      "cifra": "142",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_XAV']"
+    },
+    {
+      "texto": "Partido Nuestra Tierra, 43",
+      "cifra": "43",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_PNTAV']"
+    },
+    {
+      "texto": "locales se llevaron 33",
+      "cifra": "33",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 72 municipios de más de 250",
+      "cifra": "72",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 41,5 %",
       "cifra": "41,5",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "41,5 % de los votos válidos y 325 concejales",
-      "cifra": "325",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSOE, el 20,8 %",
@@ -72,19 +112,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "20,8 % y 121",
-      "cifra": "121",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Por Ávila, el 19,5 %",
       "cifra": "19,5",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['pct_XAV']"
-    },
-    {
-      "texto": "19,5 % y 74",
-      "cifra": "74",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_XAV']"
     },
     {
       "texto": "Vox, el 6,4 %",
@@ -92,22 +122,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['pct_VOX']"
     },
     {
-      "texto": "6,4 % y 17",
-      "cifra": "17",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_VOX']"
-    },
-    {
-      "texto": "locales se llevaron el 5,4 %",
-      "cifra": "5,4",
+      "texto": "locales, el 4,8 %",
+      "cifra": "4,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 20 concejales. Votó",
-      "cifra": "20",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 71,3 % del censo",
+      "texto": "Votó el 71,3 % de su censo",
       "cifra": "71,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-avila-municipales-23m.json')['variables']['participacion']"
     },

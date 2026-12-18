@@ -4,7 +4,7 @@
  "nombre": "A Coruña",
  "titulo": "El PP ganó en 52 de los 93 municipios de la provincia de A Coruña en mayo de 2023; el PSdeG-PSOE, en 26",
  "entradilla": "Sumando todos los votos, el PP sacó el 37,2 % de los votos y 519 concejales; el PSdeG-PSOE, el 26,6 % y 343. Así quedó la diputación, y así se juega el 23-M.",
- "tuit": "A Coruña, mayo de 2023: el PP gana en 52 de los 93 municipios; el PSdeG-PSOE, en 26.\n\nY así quedó la Diputación. El mapa, municipio a municipio:",
+ "tuit": "A Coruña, mayo de 2023: el PP gana en 52 de los 93 municipios; el PSdeG-PSOE, en 26.\n\nY así quedó la Diputación. El mapa, municipio a municipio:\n\nhttps://mapaelectoral.es/actualidad/provincia-a-coruna-municipales-23m/",
  "lugar": "provincia de A Coruña",
  "antetitulo": "Provincia de A Coruña, ante el 23-M",
  "fecha": "2026-12-16",
@@ -118,6 +118,7 @@
   "dip_PSDEG_PSOE": 10,
   "dip_B_N_G": 6,
   "dip_AV": 1,
+  "cerradas": 93,
   "dip_PSDEG_PSOE+dip_B_N_G": 16,
   "n_pj": 7,
   "ajuste_1": 13,
@@ -125,5 +126,6 @@
   "umbral20": 20,
   "diez": 10,
   "ciudades": 14
- }
+ },
+ "actualizado": "2026-12-18 01:23"
 }

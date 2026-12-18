@@ -2,17 +2,17 @@
   "pieza": "provincia-sevilla-municipales-23m",
   "cifras": [
     {
-      "texto": "ganó en 57 de los",
-      "cifra": "57",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PSOE']"
-    },
-    {
       "texto": "de los 106 municipios de la provincia de Sevilla",
       "cifra": "106",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "y 665 concejales; el",
+      "texto": "ganó en 57 de los",
+      "cifra": "57",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['gan_PSOE']"
+    },
+    {
+      "texto": "y 665 concejales;",
       "cifra": "665",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-sevilla-municipales-23m.json')['variables']['esc_PSOE']"
     },

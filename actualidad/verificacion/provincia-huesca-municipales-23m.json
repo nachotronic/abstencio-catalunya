@@ -2,48 +2,48 @@
   "pieza": "provincia-huesca-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 103 municipios de más de 250 habitantes de la provincia de Huesca",
-      "cifra": "103",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 202 municipios de la provincia de Huesca",
+      "cifra": "202",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "ganó en 55 de los",
-      "cifra": "55",
+      "texto": "ganó en 104 de los",
+      "cifra": "104",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 287 concejales;",
-      "cifra": "287",
+      "texto": "sacó 601 concejales y",
+      "cifra": "601",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP, 423. Así",
+      "cifra": "423",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PSOE en 55",
-      "cifra": "55",
+      "texto": "PSOE ganó en 104;",
+      "cifra": "104",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "el PP, en 32",
-      "cifra": "32",
+      "texto": "el PP, en 59",
+      "cifra": "59",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "el PAR, en 6",
-      "cifra": "6",
+      "texto": "el PAR, en 14",
+      "cifra": "14",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['gan_PAR']"
     },
     {
-      "texto": "Ciudadanos, en 5",
-      "cifra": "5",
+      "texto": "Ciudadanos, en 8",
+      "cifra": "8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['gan_CS']"
     },
     {
-      "texto": "una lista local, en 4",
-      "cifra": "4",
+      "texto": "una lista local, en 7",
+      "cifra": "7",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
@@ -57,14 +57,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 4 hubo empate",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "el PSOE sacó 601 concejales",
+      "cifra": "601",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, 423",
+      "cifra": "423",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "el PAR, 72",
+      "cifra": "72",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_PAR']"
+    },
+    {
+      "texto": "Ciudadanos, 55",
+      "cifra": "55",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_CS']"
+    },
+    {
+      "texto": "locales se llevaron 41",
+      "cifra": "41",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 103 municipios de más de 250",
+      "cifra": "103",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 36,3 %",
       "cifra": "36,3",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "36,3 % de los votos válidos y 287 concejales",
-      "cifra": "287",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSOE, el 33,8 %",
@@ -72,19 +112,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "33,8 % y 395",
-      "cifra": "395",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Vox, el 5,6 %",
       "cifra": "5,6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['pct_VOX']"
-    },
-    {
-      "texto": "5,6 % y 14",
-      "cifra": "14",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_VOX']"
     },
     {
       "texto": "el PAR, el 4,8 %",
@@ -92,22 +122,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['pct_PAR']"
     },
     {
-      "texto": "4,8 % y 40",
-      "cifra": "40",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_PAR']"
-    },
-    {
-      "texto": "locales se llevaron el 3,8 %",
-      "cifra": "3,8",
+      "texto": "locales, el 3,0 %",
+      "cifra": "3,0",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 29 concejales. Votó",
-      "cifra": "29",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 67,5 % del censo",
+      "texto": "Votó el 67,5 % de su censo",
       "cifra": "67,5",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-huesca-municipales-23m.json')['variables']['participacion']"
     },

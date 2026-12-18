@@ -7,23 +7,28 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "ganó en 53 de los",
-      "cifra": "53",
+      "texto": "ganó en 57 de los",
+      "cifra": "57",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 467 concejales;",
-      "cifra": "467",
+      "texto": "sacó 488 concejales y",
+      "cifra": "488",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
-      "texto": "fue la del PSOE en 53",
-      "cifra": "53",
+      "texto": "PP, 409. Así",
+      "cifra": "409",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "PSOE ganó en 57;",
+      "cifra": "57",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "el PP, en 36",
-      "cifra": "36",
+      "texto": "el PP, en 40",
+      "cifra": "40",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['gan_PP']"
     },
     {
@@ -47,14 +52,49 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "el PSOE sacó 488 concejales",
+      "cifra": "488",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, 409",
+      "cifra": "409",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Vox, 44",
+      "cifra": "44",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_VOX']"
+    },
+    {
+      "texto": "Unidas Podemos-IU, 21",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
+    },
+    {
+      "texto": "locales se llevaron 28",
+      "cifra": "28",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 94 municipios de más de 250",
+      "cifra": "94",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PSOE sacó el 41,6 %",
       "cifra": "41,6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['pct_PSOE']"
-    },
-    {
-      "texto": "41,6 % de los votos válidos y 467 concejales",
-      "cifra": "467",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_PSOE']"
     },
     {
       "texto": "el PP, el 39,9 %",
@@ -62,19 +102,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['pct_PP']"
     },
     {
-      "texto": "39,9 % y 392",
-      "cifra": "392",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_PP']"
-    },
-    {
       "texto": "Vox, el 8,9 %",
       "cifra": "8,9",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['pct_VOX']"
-    },
-    {
-      "texto": "8,9 % y 44",
-      "cifra": "44",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_VOX']"
     },
     {
       "texto": "Unidas Podemos-IU, el 3,0 %",
@@ -82,22 +112,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['pct_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
     },
     {
-      "texto": "3,0 % y 21",
-      "cifra": "21",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_UNIDAS_PODEMOS_IZQUIERDA_UNIDA']"
-    },
-    {
-      "texto": "locales se llevaron el 3,8 %",
+      "texto": "locales, el 3,8 %",
       "cifra": "3,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 28 concejales. Votó",
-      "cifra": "28",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 71,0 % del censo",
+      "texto": "Votó el 71,0 % de su censo",
       "cifra": "71,0",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-ciudad-real-municipales-23m.json')['variables']['participacion']"
     },

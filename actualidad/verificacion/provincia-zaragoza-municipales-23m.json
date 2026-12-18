@@ -2,49 +2,49 @@
   "pieza": "provincia-zaragoza-municipales-23m",
   "cifras": [
     {
-      "texto": "de los 137 municipios de más de 250 habitantes de la provincia de Zaragoza",
-      "cifra": "137",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['cerradas']"
+      "texto": "de los 293 municipios de la provincia de Zaragoza",
+      "cifra": "293",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['municipios']"
     },
     {
-      "texto": "de más de 250 habitantes",
-      "cifra": "250",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['umbral250']"
-    },
-    {
-      "texto": "ganó en 63 de los",
-      "cifra": "63",
+      "texto": "ganó en 117 de los",
+      "cifra": "117",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "y 454 concejales;",
-      "cifra": "454",
+      "texto": "sacó 702 concejales y",
+      "cifra": "702",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "PP, 637. Así",
+      "cifra": "637",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_PP']"
     },
     {
-      "texto": "fue la del PSOE en 63",
-      "cifra": "63",
+      "texto": "PSOE ganó en 117;",
+      "cifra": "117",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['gan_PSOE']"
     },
     {
-      "texto": "el PP, en 48",
-      "cifra": "48",
+      "texto": "el PP, en 102",
+      "cifra": "102",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['gan_PP']"
     },
     {
-      "texto": "una lista local, en 8",
-      "cifra": "8",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['gan_LOCAL']"
-    },
-    {
-      "texto": "Ciudadanos, en 6",
-      "cifra": "6",
+      "texto": "Ciudadanos, en 20",
+      "cifra": "20",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['gan_CS']"
     },
     {
-      "texto": "CHA, en 5",
-      "cifra": "5",
+      "texto": "CHA, en 15",
+      "cifra": "15",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['gan_CHA']"
+    },
+    {
+      "texto": "una lista local, en 11",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['gan_LOCAL']"
     },
     {
       "texto": "se votó en los 293 municipios",
@@ -57,14 +57,54 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['abiertas']"
     },
     {
+      "texto": "municipios de hasta 250 habitantes se vota",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
+      "texto": "En 6 hubo empate",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['gan_EMPATE']"
+    },
+    {
+      "texto": "el PSOE sacó 702 concejales",
+      "cifra": "702",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_PSOE']"
+    },
+    {
+      "texto": "el PP, 637",
+      "cifra": "637",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_PP']"
+    },
+    {
+      "texto": "Ciudadanos, 107",
+      "cifra": "107",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_CS']"
+    },
+    {
+      "texto": "CHA, 85",
+      "cifra": "85",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_CHA']"
+    },
+    {
+      "texto": "locales se llevaron 77",
+      "cifra": "77",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_LOCAL']"
+    },
+    {
+      "texto": "En los 137 municipios de más de 250",
+      "cifra": "137",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['cerradas']"
+    },
+    {
+      "texto": "más de 250 habitantes, que votan con listas cerradas,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['umbral250']"
+    },
+    {
       "texto": "el PP sacó el 36,6 %",
       "cifra": "36,6",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['pct_PP']"
-    },
-    {
-      "texto": "36,6 % de los votos válidos y 454 concejales",
-      "cifra": "454",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_PP']"
     },
     {
       "texto": "el PSOE, el 29,0 %",
@@ -72,19 +112,9 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['pct_PSOE']"
     },
     {
-      "texto": "29,0 % y 500",
-      "cifra": "500",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_PSOE']"
-    },
-    {
       "texto": "Vox, el 10,5 %",
       "cifra": "10,5",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['pct_VOX']"
-    },
-    {
-      "texto": "10,5 % y 31",
-      "cifra": "31",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_VOX']"
     },
     {
       "texto": "IU, el 5,1 %",
@@ -92,22 +122,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['pct_ZGZ']"
     },
     {
-      "texto": "5,1 % y 23",
-      "cifra": "23",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_ZGZ']"
-    },
-    {
-      "texto": "locales se llevaron el 2,9 %",
+      "texto": "locales, el 2,9 %",
       "cifra": "2,9",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['pct_LOCAL']"
     },
     {
-      "texto": "% y 67 concejales. Votó",
-      "cifra": "67",
-      "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['esc_LOCAL']"
-    },
-    {
-      "texto": "Votó el 67,8 % del censo",
+      "texto": "Votó el 67,8 % de su censo",
       "cifra": "67,8",
       "calculo": "json('actualidad/src/resumenes/datos/provincias_23m/provincia-zaragoza-municipales-23m.json')['variables']['participacion']"
     },
