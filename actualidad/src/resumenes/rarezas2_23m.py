@@ -91,7 +91,7 @@ SALIDA_CIFRAS = SRC / 'resumenes' / 'datos' / 'cifras_rarezas2_23m'
 SALIDA_CIFRAS.mkdir(exist_ok=True)
 
 
-def alta(slug, corto, h1, dek, cuerpo, preguntas, foot, fuentes, compara, limites, calculo, figura_i=0, scripts='', lugar='España', secciones=False):
+def alta(slug, corto, h1, dek, cuerpo, preguntas, foot, fuentes, compara, limites, calculo, figura_i=0, scripts='', lugar='España', secciones=False, **extra):
     if secciones:
         cuerpo, scripts = ESTILO_SEC + cuerpo, scripts + JS_SEC
     PIEZAS.append(slug)
@@ -100,7 +100,7 @@ def alta(slug, corto, h1, dek, cuerpo, preguntas, foot, fuentes, compara, limite
     pieza(slug, corto, h1, dek, FECHA, mapa23m.ESTILO + cuerpo if 'data-m23' in cuerpo else cuerpo, preguntas, ENL, foot, scripts=scripts)
     meta = dict(slug=slug, fecha=FECHA_ISO, titulo=h1, entradilla=dek, antetitulo=corto, figura=figura_i, lugar=lugar,
                 compara=compara, limites=limites, calculo=calculo + ' Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).',
-                fuentes=fuentes)
+                fuentes=fuentes, **extra)
     (SALIDA_META / f'{slug}.json').write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding='utf-8')
     # registro de cifras para la verificación: cada número que formateó n() desde la pieza anterior, con su valor sin redondear
     vistos = {}
@@ -189,35 +189,76 @@ alta('badalona-albiol-municipales-generales-23m', 'Rarezas del 23-M',
      'El voto al PP en Badalona en las municipales de mayo de 2023, en las generales de julio de 2023 y el 29N, por ciudad y por sección.',
      LIM_SEC + ' Municipales y generales no son comparables uno a uno: en las municipales se vota a candidatos a alcalde.', CAL_SEC, figura_i=0, lugar='Badalona', secciones=True)
 
-# ================================================================================ 3. Vox gana 29 secciones
+# ================================================================================ 3. Vox gana 29 secciones (reportaje: alcaldías y pueblos)
 VX = D['vox']
-assert VX['gana'] == 29 and VX['con_lista'] == 26867
+assert VX['gana'] == 29 and VX['con_lista'] == 26867 and VX['gana_g26'] == 455 and VX['mun_g26'] == 78
 PM = VX['por_municipio']
+AV = VX['abiertas']   # municipios de listas abiertas: mayoría de concejales de Vox
+CE = VX['cerradas']
 UNA = [x for x in VX['municipios_gana'] if x[3] == 1]   # pueblos de una sola sección donde Vox fue la más votada
-PROV = {'49': 'Zamora', '23': 'Jaén', '05': 'Ávila'}
-NUM = {7: 'siete', 8: 'ocho', 9: 'nueve'}
-g3a = figura('Dónde ganó Vox', f'Secciones censales donde Vox fue la lista más votada en las municipales de 2023, por municipio ({VX["gana"]} en total)',
+MG = VX['municipios_gana']
+FG = VX['filas_gana']
+GANA = len(MG) + len(AV['mayoria'])
+assert GANA == 31
+NUM = {4: 'cuatro', 7: 'siete', 8: 'ocho', 9: 'nueve'}
+PUB = 'https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html'
+TOB = 'https://theobjective.com/espana/politica/2023-06-17/vox-140-ciudades-capitales-provincia/'
+fv = lambda i, s: [f for f in FG[i]['filas'] if f[0] == s][0]          # fila de una lista en un municipio de listas cerradas
+TO, PU = VX['pactos']['19280'], VX['pactos']['13068']
+tv = lambda F, s: [f for f in F if f[0] == s][0]
+MAY = VX['mayores_g26']
+g3c = figura('De mayo a noviembre', 'Secciones censales donde Vox fue el partido más votado, sin empates en cabeza',
+             barras([('Municipales, mayo de 2023', VX['gana'], 'var(--vox)', n(VX['gana'])),
+                     ('Generales, julio de 2023', VX['gana_g23'], 'var(--vox)', n(VX['gana_g23'])),
+                     ('Generales, 29N de 2026', VX['gana_g26'], 'var(--vox)', n(VX['gana_g26']))],
+                    VX['gana_g26'], 'Secciones ganadas por Vox en tres elecciones', W=640, ml=210),
+             F_GEN + ' En las municipales, solo los municipios de listas cerradas, los de más de 250 habitantes.',
+             tabla=(['Elección', 'Secciones', 'Municipios'],
+                    [['Municipales, mayo de 2023', n(VX['gana']), n(len(MG))], ['Generales, julio de 2023', n(VX['gana_g23']), n(VX['mun_g23'])],
+                     ['Generales, 29N de 2026', n(VX['gana_g26']), n(VX['mun_g26'])]]))
+FILAS_P = ([[c, n(p), f'{fv(i, "VOX")[4]} de {FG[i]["esc"]}', p1(fv(i, 'VOX')[3]) + ' %', 'Cerrada: lista más votada'] for i, c, p, _ in MG]
+           + [[c, n(p), f'{k} de {t}', '', 'Abierta: mayoría de concejales'] for _, c, p, k, t in sorted(AV['mayoria'], key=lambda r: -r[2])]
+           + [[c, n(p), f'{k} de {t}', '', 'Abierta: empate en cabeza'] for _, c, p, k, t in AV['empate']])
+g3p = figura('Los pueblos donde ganó Vox', f'Voto a Vox en los {len(MG)} municipios de listas cerradas donde fue la lista más votada en las municipales de 2023. En la tabla, también los {len(AV["mayoria"])} de listas abiertas donde se llevó la mayoría de los concejales y los {len(AV["empate"])} donde empató',
+             barras([(c, fv(i, 'VOX')[3], 'var(--vox)', p1(fv(i, 'VOX')[3]) + ' %') for i, c, *_ in MG], 60, '% de Vox en los pueblos donde fue la lista más votada', W=640, ml=190),
+             F_MUN + ' Población: padrón de 2022, la del fichero oficial.',
+             tabla=(['Municipio', 'Habitantes', 'Concejales de Vox', '% de Vox', 'Lista'], FILAS_P))
+g3a = figura('Las secciones de mayo', f'Secciones censales donde Vox fue la lista más votada en las municipales de 2023, por municipio ({VX["gana"]} en total)',
              barras([(c, k, 'var(--vox)', str(k)) for _, c, k in PM[:10]], max(k for *_, k in PM), 'Secciones ganadas por Vox', W=640, ml=200),
              F_MESA + ' Sin las secciones con empate en cabeza.',
              tabla=(['Sección', 'Municipio', 'Votos de Vox', '% de Vox', 'Segunda lista'],
                     [[nsec(s), c, n(v), p1(p) + ' %', f'{sg(f[1][0])} ({n(f[1][2])})'] for s, c, v, p, f in VX['lista']]))
 CAP = [x for x in VX['lista'] if x[0][:5] in ('07040', '30030')]
 C3 = f'''
-<p data-tipo="dato">Vox presentó lista en las municipales de 2023 en municipios que suman {n(VX['con_lista'])} secciones censales, de las {n(VX['secciones_cerradas'])} de los municipios con listas cerradas. Fue la lista más votada en {VX['gana']}: el {n(100 * VX['gana'] / VX['con_lista'], 2)} %. Dos meses después, en las generales de julio, fue el más votado en {VX['gana_g23']} secciones, sin contar empates.</p>
-<p data-tipo="dato">La ciudad donde más secciones ganó fue Palma, con {PM[0][2]}, seguida de Murcia, con {PM[1][2]}, y Náquera (Valencia), con {PM[2][2]}. En el resto, una o dos: en Llucmajor, Orihuela, El Ejido, Lorca o Terrassa. En {NUM[len(UNA)]} municipios pequeños con una sola sección, ganar la sección es ganar el pueblo: Roales (Zamora), con el {p1(VX['lista'][0][3])} %, Puente de Génave (Jaén), {', '.join(c for _, c, *_ in UNA if c not in ('Roales', 'Puente de Génave', 'El Hornillo'))} y El Hornillo (Ávila), donde le bastó el {p1(next(x[3] for x in VX['lista'] if x[0][:5] == '05100'))} %.</p>
+<p data-tipo="contexto">Valdelageve tiene {n(66)} habitantes, olivos y cerezos, y queda en Salamanca, cerca ya de la provincia de Cáceres. Su alcalde, Crescencio Martín Matas, revalidó el cargo en mayo de 2023 con Vox. Antes había gobernado el pueblo con el PP, en 2019, y con el PSOE, en 2015 y en 2007, <a href="{PUB}">según contó a Público</a>. Es uno de los 33 alcaldes que sacó Vox en las municipales de 2023, frente a los siete que tenía.</p>
+<p data-tipo="contexto">El recuento es de Público, que en julio de 2023 hizo la <a href="{PUB}">radiografía de esas 33 alcaldías</a>: ninguno de los municipios supera los {n(7800)} habitantes, 16 tienen menos de 100 y solo cinco pasan de {n(1000)}: Náquera (Valencia), La Puebla de Don Rodrigo (Ciudad Real), Torrejón del Rey (Guadalajara), Rascafría (Madrid) y Puente de Génave (Jaén). La mayoría están en Castilla y León y Castilla-La Mancha. Solo tres los gobierna una mujer: Belén Manzano en Torrejón del Rey, María Luisa López en La Puebla de Don Rodrigo y Lourdes García Montes en Becedillas (Ávila). Y muchos de los alcaldes ya lo habían sido con otras siglas: «la mayoría de estas conquistas han supuesto cambios de chaqueta», resume el diario.</p>
+{g3c}
+<h2>Ganar el pueblo y ganar la alcaldía</h2>
+<p data-tipo="dato">Los datos del Ministerio del Interior cuentan otra cosa, que se parece pero no es lo mismo: dónde fue Vox la lista más votada. En los municipios de más de 250 habitantes, que votan con listas cerradas, ganó en {len(MG)}, el mayor de ellos Náquera, con {n(MG[0][2])} habitantes, donde sacó {fv(MG[0][0], 'VOX')[4]} de los {FG[MG[0][0]]['esc']} concejales. Solo en dos tuvo mayoría absoluta: Puente de Génave, con {fv('23071', 'VOX')[4]} de {FG['23071']['esc']} concejales y el {p1(fv('23071', 'VOX')[3])} % de los votos, y Roales (Zamora), con {fv('49178', 'VOX')[4]} de {FG['49178']['esc']} y el {p1(fv('49178', 'VOX')[3])} %. En el otro extremo, en El Hornillo (Ávila) le bastó el {p1(fv('05100', 'VOX')[3])} % para quedar primero, dos votos por delante de la segunda lista.</p>
+<p data-tipo="dato">Los municipios más pequeños votan con listas abiertas, a personas y no a partidos. En {len(AV['mayoria'])} de ellos, la mayoría de los concejales elegidos iban en las candidaturas de Vox: Valdelageve, Sequeros y Madroñal (Salamanca), Cardeñuela Riopico y Berzosa de Bureba (Burgos), Barruelo del Valle y La Mudarra (Valladolid), Santa María de las Hoyas y Villasayas (Soria), entre otros. En otros {len(AV['empate'])}, Becedillas entre ellos, empató en cabeza. Suman {GANA} municipios ganados, todos por debajo de los {n(8000)} habitantes.</p>
+<p data-tipo="dato">Los dos recuentos no casan uno a uno porque el alcalde lo elige el pleno. En Torrejón del Rey ganó el PSOE, con {tv(TO, 'PSOE')[4]} de los 13 concejales; Vox y el PP sacaron {tv(TO, 'VOX')[4]} cada uno, con {n(tv(TO, 'VOX')[2])} y {n(tv(TO, 'PP')[2])} votos, y fue el concejal de Contigo el que <a href="{PUB}">decidió que la alcaldesa fuera la candidata de Vox</a> y no el del PP. En La Puebla de Don Rodrigo, el PSOE ganó con el {p1(tv(PU, 'PSOE')[3])} % y Vox, segundo con el {p1(tv(PU, 'VOX')[3])} %, se quedó con la alcaldía.</p>
+{g3p}
+<h2>Cambios de chaqueta</h2>
+<p data-tipo="contexto">En los pueblos se vota a la persona más que al partido, y Vox ganó muchos de ellos con candidatos que ya mandaban allí. Mauricio Ángulo gobernó Sequeros durante doce años con el PP; en mayo de 2023 se presentó con todo su equipo en las listas de Vox y revalidó sus cuatro concejales, <a href="{PUB}">según Público</a>. En Santa María de las Hoyas, la lista del PP fue sustituida por la de Vox, con un alcalde, Paul Emmanuel Michel, que ya había ganado en 2011 con los populares. En Villasayas, Miguel Contreras, que gobernó con el PP en 2007, se llevó 24 votos de los 58 vecinos del pueblo. Algunos de estos pueblos ya conocían a Vox: Cardeñuela Riopico y Barruelo del Valle estuvieron entre las tres primeras alcaldías del partido, en 2015, y Roales y Hontecillas llegaron en 2019.</p>
+<h2>Las secciones de mayo</h2>
+<p data-tipo="dato">En las ciudades, Vox apenas fue primero en ningún barrio. Presentó {n(CE['listas'])} listas en los municipios de listas cerradas y sacó {n(CE['votos'])} votos, el {p1(CE['pct'])} % de los válidos, y {n(CE['concejales'])} concejales en {n(CE['mun_concejales'])} municipios; en los de listas abiertas, sus candidaturas lograron otros {n(AV['electos'])} concejales en {n(AV['con_electos'])} pueblos. Pero solo fue la lista más votada en {VX['gana']} de las {n(VX['con_lista'])} secciones censales donde se presentó: el {n(100 * VX['gana'] / VX['con_lista'], 2)} %.</p>
+<p data-tipo="dato">La ciudad donde más secciones ganó fue Palma, con {PM[0][2]}, seguida de Murcia, con {PM[1][2]}, y Náquera, con {PM[2][2]}. En el resto, una o dos: en Llucmajor, Orihuela, El Ejido, Lorca o Terrassa, y en {NUM[len(UNA)]} pueblos de una sola sección, donde ganar la sección es ganar el municipio. En Palma, el PP ganó la alcaldía con mayoría relativa y Vox quedó tercero con el {p1([f[3] for f in VX['palma'] if f[0] == 'VOX'][0])} %, pero fue primero en seis secciones, todas del distrito 04. En Murcia, el PP sacó mayoría absoluta y Vox ganó cinco secciones de los barrios de Era Alta y Guadalupe, con hasta el {p1(max(x[3] for x in CAP if x[0][:5] == '30030'))} %.</p>
 {g3a}
-<h2>Palma y Murcia</h2>
-<p data-tipo="dato">En Palma, el PP ganó la alcaldía con mayoría relativa y Vox quedó tercero con el {p1(next(f[3] for f in VX['palma'] if f[0] == 'VOX'))} %, pero fue primero en seis secciones, todas del distrito 04 de la ciudad. En Murcia, el PP sacó mayoría absoluta y Vox ganó cinco secciones de los barrios de Era Alta y Guadalupe, con hasta el {p1(max(x[3] for x in CAP if x[0][:5] == '30030'))} %.</p>
 {msec('palma')}
 {msec('murcia')}
-<p data-tipo="contexto">En las municipales pesan los candidatos locales, y Vox tenía pocos conocidos: lo contamos en {L('rarezas-municipales-autonomicas-2023-23m', 'la cara menos conocida de Vox')}. En una sección de Terrassa ganó por tres votos: {L('terrassa-seccion-tres-votos-vox-23m', 'la sección de los tres empates')}.</p>
+<h2>Del pueblo a las generales</h2>
+<p data-tipo="dato">Dos meses después de las municipales, en las generales de julio de 2023, Vox fue el partido más votado en {VX['gana_g23']} secciones y {VX['mun_g23']} municipios, todos pequeños: los mayores, Pioz (Guadalajara) y Ontígola (Toledo), no llegan a {n(5100)} habitantes. El 29N ganó en {n(VX['gana_g26'])} secciones y {VX['mun_g26']} municipios, y entre ellos ya había dos de más de {n(25000)} habitantes: {L('vicar-municipales-23m', 'Vícar')} (Almería), con el {p1(MAY[0][3])} %, y {L('almonte-tres-elecciones-tres-ganadores-23m', 'Almonte')} (Huelva), con el {p1(MAY[1][3])} %.</p>
+<p data-tipo="contexto">Ganar no lo es todo en unas municipales. Tras las de 2023, Vox entró a gobernar con el PP en 140 municipios, <a href="{TOB}">según el recuento de The Objective</a> de junio de 2023, entre ellos cinco capitales: Burgos, Toledo, Guadalajara, Valladolid y Ciudad Real. El 23 de mayo de 2027 se verá si el voto que sacó el 29N le alcanza para ganar también alcaldías propias fuera de los pueblos. En las municipales pesan los candidatos locales, y Vox tenía pocos conocidos: lo contamos en {L('rarezas-municipales-autonomicas-2023-23m', 'la cara menos conocida de Vox')}. En una sección de Terrassa ganó por tres votos: {L('terrassa-seccion-tres-votos-vox-23m', 'la sección de los tres empates')}.</p>
 '''
-Q3 = [('¿En cuántas secciones ganó Vox en las municipales de 2023?', f'En {VX["gana"]} de las {n(VX["con_lista"])} donde se presentó: {PM[0][2]} en Palma, {PM[1][2]} en Murcia y {PM[2][2]} en Náquera.'),
-      ('¿En qué pueblos ganó Vox las municipales de 2023?', 'Entre los municipios con listas cerradas, fue la lista más votada en ' + ', '.join(c for _, c, *_ in VX['municipios_gana'][:-1]) + ' y ' + VX['municipios_gana'][-1][1] + '.')]
+Q3 = [('¿Cuántos alcaldes sacó Vox en las municipales de 2023?', f'33, según el recuento de Público de julio de 2023, frente a siete antes de las elecciones. Ninguno en un municipio de más de {n(7800)} habitantes; el mayor es Náquera (Valencia).'),
+      ('¿En qué pueblos ganó Vox las municipales de 2023?', f'En {GANA}. Entre los municipios con listas cerradas, fue la lista más votada en {len(MG)}: ' + ', '.join(c for _, c, *_ in MG[:-1]) + ' y ' + MG[-1][1] + f'. En los de hasta 250 habitantes, que votan con listas abiertas, se llevó la mayoría de los concejales en {len(AV["mayoria"])}, y empató en cabeza en otros {len(AV["empate"])}.'),
+      ('¿En cuántas secciones ganó Vox?', f'En las municipales de 2023, en {VX["gana"]} de las {n(VX["con_lista"])} donde se presentó: {PM[0][2]} en Palma, {PM[1][2]} en Murcia y {PM[2][2]} en Náquera. En las generales de julio de 2023, en {VX["gana_g23"]}, y el 29N, en {n(VX["gana_g26"])}.')]
 alta('vox-gana-secciones-municipales-23m', 'Rarezas del 23-M',
-     f'Vox solo ganó {VX["gana"]} de las {n(VX["con_lista"])} secciones donde se presentó a las municipales',
-     f'Fue la lista más votada en {PM[0][2]} secciones de Palma, {PM[1][2]} de Murcia y {PM[2][2]} de Náquera, y en {NUM[len(UNA)]} pueblos de una sola sección. Dos meses después, en las generales, ganó en {VX["gana_g23"]}.',
-     C3, Q3, F_MESA, [F_INT], 'Las secciones censales donde Vox fue la lista más votada en las municipales de 2023.', LIM_SEC, CAL_SEC, figura_i=0, secciones=True)
+     f'Vox sacó 33 alcaldes en 2023, todos en pueblos de menos de {n(8000)} habitantes',
+     f'Ganó en {GANA} municipios y fue la lista más votada en {VX["gana"]} de las {n(VX["con_lista"])} secciones donde se presentó. El 29N, en las generales, ganó en {n(VX["gana_g26"])} secciones y {VX["mun_g26"]} municipios.',
+     C3, Q3, F_GEN, [F_INT, [PUB, 'Público, «Radiografía de las 33 alcaldías de Vox», 12-7-2023'], [TOB, 'The Objective, Vox gobernará con el PP en 140 municipios, 17-6-2023']],
+     'Los municipios y las secciones censales donde Vox fue la lista más votada en las municipales de 2023, y sus alcaldías.', LIM_SEC, CAL_SEC + ' Municipios de listas abiertas: concejales elegidos de cada candidatura (fichero 12 de Interior).', figura_i=0, secciones=True,
+     actualizado='2026-12-18 08:00', correcciones=f'18-12-2026: la pieza se reescribe. La primera versión solo contaba los {len(MG)} municipios de listas cerradas donde ganó Vox; con los de listas abiertas son {GANA}, y Vox sacó 33 alcaldes, según Público. Cambian el título y la entradilla.')
 
 # ================================================================================ 4. Una lista gana todas las secciones
 BA = D['barridas']

@@ -3,29 +3,189 @@
   "_datos_disponibles": {},
   "cifras": [
     {
-      "texto": "Fue la lista más votada en 6 secciones de Palma,",
-      "cifra": "6",
-      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][0][2]"
+      "texto": "Ganó en 31 municipios y fue la",
+      "cifra": "31",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana']) + len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['mayoria'])"
     },
     {
-      "texto": "en 6 secciones de Palma, 5 de Murcia y 3 de Náquera,",
-      "cifra": "5",
-      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][1][2]"
-    },
-    {
-      "texto": "secciones censales, de las 33.601 de los municipios con",
-      "cifra": "33.601",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['33.601']"
-    },
-    {
-      "texto": "Fue la lista más votada en 29: el 0,11 %. Dos meses",
+      "texto": "fue la lista más votada en 29 de las 26.867 secciones",
       "cifra": "29",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana']"
     },
     {
-      "texto": "lista más votada en 29: el 0,11 %. Dos meses después,",
+      "texto": "lista más votada en 29 de las 26.867 secciones donde se presentó.",
+      "cifra": "26.867",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['con_lista']"
+    },
+    {
+      "texto": "en las generales, ganó en 455 secciones y 78 municipios.",
+      "cifra": "455",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana_g26']"
+    },
+    {
+      "texto": "generales, ganó en 455 secciones y 78 municipios.",
+      "cifra": "78",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['mun_g26']"
+    },
+    {
+      "texto": "Valdelageve tiene 66 habitantes, olivos y",
+      "cifra": "66",
+      "calculo": "[x for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['mayoria'] if x[1] == 'Valdelageve'][0][2]"
+    },
+    {
+      "texto": "listas cerradas, ganó en 9, el mayor de ellos Náquera,",
+      "cifra": "9",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana'])"
+    },
+    {
+      "texto": "mayor de ellos Náquera, con 7.728 habitantes, donde sacó",
+      "cifra": "7.728",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana'][0][2]"
+    },
+    {
+      "texto": "7.728 habitantes, donde sacó 4 de los 13 concejales.",
+      "cifra": "4",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['filas_gana']['46178']['filas'][0][4]"
+    },
+    {
+      "texto": "habitantes, donde sacó 4 de los 13 concejales. Solo en",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['filas_gana']['46178']['esc']"
+    },
+    {
+      "texto": "absoluta: Puente de Génave, con 6 de 11 concejales y el",
+      "cifra": "6",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['filas_gana']['23071']['filas'][0][4]"
+    },
+    {
+      "texto": "Puente de Génave, con 6 de 11 concejales y el 49,2",
+      "cifra": "11",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['filas_gana']['23071']['esc']"
+    },
+    {
+      "texto": "con 6 de 11 concejales y el 49,2 % de los votos, y Roales",
+      "cifra": "49,2",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['filas_gana']['23071']['filas'][0][3]"
+    },
+    {
+      "texto": "votos, y Roales (Zamora), con 5 de 9 y el 51,5 %. En",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['filas_gana']['49178']['filas'][0][4]"
+    },
+    {
+      "texto": "Roales (Zamora), con 5 de 9 y el 51,5 %. En el otro",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['filas_gana']['49178']['esc']"
+    },
+    {
+      "texto": "(Zamora), con 5 de 9 y el 51,5 %. En el otro extremo,",
+      "cifra": "51,5",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['filas_gana']['49178']['filas'][0][3]"
+    },
+    {
+      "texto": "Hornillo (Ávila) le bastó el 22,9 % para quedar primero,",
+      "cifra": "22,9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['filas_gana']['05100']['filas'][0][3]"
+    },
+    {
+      "texto": "personas y no a partidos. En 22 de ellos, la mayoría",
+      "cifra": "22",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['mayoria'])"
+    },
+    {
+      "texto": "(Soria), entre otros. En otros 4, Becedillas entre ellos,",
+      "cifra": "4",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['empate'])"
+    },
+    {
+      "texto": "ellos, empató en cabeza. Suman 31 municipios ganados,",
+      "cifra": "31",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana']) + len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['mayoria'])"
+    },
+    {
+      "texto": "del Rey ganó el PSOE, con 5 de los 13 concejales;",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['pactos']['19280'][0][4]"
+    },
+    {
+      "texto": "ganó el PSOE, con 5 de los 13 concejales; Vox y el",
+      "cifra": "13",
+      "calculo": "sum([f[4] for f in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['pactos']['19280']])"
+    },
+    {
+      "texto": "concejales; Vox y el PP sacaron 3 cada uno, con 555 y",
+      "cifra": "3",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['pactos']['19280'][1][4]"
+    },
+    {
+      "texto": "PP sacaron 3 cada uno, con 555 y 552 votos, y fue el",
+      "cifra": "555",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['pactos']['19280'][1][2]"
+    },
+    {
+      "texto": "sacaron 3 cada uno, con 555 y 552 votos, y fue el concejal",
+      "cifra": "552",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['pactos']['19280'][2][2]"
+    },
+    {
+      "texto": "Rodrigo, el PSOE ganó con el 46,9 % y Vox, segundo con",
+      "cifra": "46,9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['pactos']['13068'][0][3]"
+    },
+    {
+      "texto": "46,9 % y Vox, segundo con el 32,9 %, se quedó con la alcaldía.",
+      "cifra": "32,9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['pactos']['13068'][1][3]"
+    },
+    {
+      "texto": "en ningún barrio. Presentó 1.655 listas en los municipios",
+      "cifra": "1.655",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['cerradas']['listas']"
+    },
+    {
+      "texto": "de listas cerradas y sacó 1.601.947 votos, el 7,2 % de los",
+      "cifra": "1.601.947",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['cerradas']['votos']"
+    },
+    {
+      "texto": "sacó 1.601.947 votos, el 7,2 % de los válidos, y",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['cerradas']['pct']"
+    },
+    {
+      "texto": "el 7,2 % de los válidos, y 1.548 concejales en 887 municipios;",
+      "cifra": "1.548",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['cerradas']['concejales']"
+    },
+    {
+      "texto": "válidos, y 1.548 concejales en 887 municipios; en los de",
+      "cifra": "887",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['cerradas']['mun_concejales']"
+    },
+    {
+      "texto": "candidaturas lograron otros 123 concejales en 81 pueblos.",
+      "cifra": "123",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['electos']"
+    },
+    {
+      "texto": "lograron otros 123 concejales en 81 pueblos. Pero solo fue",
+      "cifra": "81",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['con_electos']"
+    },
+    {
+      "texto": "fue la lista más votada en 29 de las 26.867 secciones",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana']"
+    },
+    {
+      "texto": "lista más votada en 29 de las 26.867 secciones censales donde",
+      "cifra": "26.867",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['con_lista']"
+    },
+    {
+      "texto": "censales donde se presentó: el 0,11 %.",
       "cifra": "0,11",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['0,11']"
+      "calculo": "100 * json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana'] / json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['con_lista']"
     },
     {
       "texto": "secciones ganó fue Palma, con 6, seguida de Murcia,",
@@ -33,24 +193,24 @@
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][0][2]"
     },
     {
-      "texto": "6, seguida de Murcia, con 5, y Náquera (Valencia),",
+      "texto": "6, seguida de Murcia, con 5, y Náquera, con 3. En",
       "cifra": "5",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][1][2]"
     },
     {
-      "texto": "y Náquera (Valencia), con 3. En el resto, una o",
+      "texto": "Murcia, con 5, y Náquera, con 3. En el resto, una o",
       "cifra": "3",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['por_municipio'][2][2]"
     },
     {
-      "texto": "pueblo: Roales (Zamora), con el 51,5 %, Puente de Génave",
-      "cifra": "51,5",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['51,5']"
+      "texto": "Ejido, Lorca o Terrassa, y en ocho pueblos de una sola",
+      "cifra": "ocho",
+      "calculo": "len([x for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana'] if x[3] == 1])"
     },
     {
       "texto": "Vox quedó tercero con el 20,5 %, pero fue primero",
       "cifra": "20,5",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['20,5']"
+      "calculo": "[f[3] for f in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['palma'] if f[0] == 'VOX'][0]"
     },
     {
       "texto": "20,5 %, pero fue primero en seis secciones, todas del",
@@ -65,59 +225,153 @@
     {
       "texto": "y Guadalupe, con hasta el 39,5 %.",
       "cifra": "39,5",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['39,5']"
+      "calculo": "max([x[3] for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['lista'] if x[0][:5] == '30030'])"
+    },
+    {
+      "texto": "el partido más votado en 65 secciones y 36 municipios,",
+      "cifra": "65",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana_g23']"
+    },
+    {
+      "texto": "votado en 65 secciones y 36 municipios, todos pequeños:",
+      "cifra": "36",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['mun_g23']"
+    },
+    {
+      "texto": "habitantes. El 29N ganó en 455 secciones y 78 municipios,",
+      "cifra": "455",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana_g26']"
+    },
+    {
+      "texto": "29N ganó en 455 secciones y 78 municipios, y entre",
+      "cifra": "78",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['mun_g26']"
+    },
+    {
+      "texto": "habitantes: Vícar (Almería), con el 34,5 %, y Almonte (Huelva),",
+      "cifra": "34,5",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['mayores_g26'][0][3]"
+    },
+    {
+      "texto": "Almonte (Huelva), con el 29,9 %.",
+      "cifra": "29,9",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['mayores_g26'][1][3]"
+    },
+    {
+      "texto": "ganó VoxVoto a Vox en los 9 municipios de listas",
+      "cifra": "9",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana'])"
+    },
+    {
+      "texto": "En la tabla, también los 22 de listas abiertas donde",
+      "cifra": "22",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['mayoria'])"
+    },
+    {
+      "texto": "mayoría de los concejales y los 4 donde empató",
+      "cifra": "4",
+      "calculo": "len(json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['abiertas']['empate'])"
     },
     {
       "texto": "municipales de 2023, por municipio (29 en total)",
       "cifra": "29",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana']"
-    },
-    {
-      "texto": "Murcia y 3 de Náquera, y en ocho pueblos de una sola",
-      "cifra": "ocho",
-      "calculo": "sum(1 for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana'] if x[3] == 1)"
-    },
-    {
-      "texto": "en las generales, ganó en 65.",
-      "cifra": "65",
-      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana_g23']"
-    },
-    {
-      "texto": "julio, fue el más votado en 65 secciones, sin contar",
-      "cifra": "65",
-      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana_g23']"
-    },
-    {
-      "texto": "Ejido, Lorca o Terrassa. En ocho municipios pequeños",
-      "cifra": "ocho",
-      "calculo": "sum(1 for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['municipios_gana'] if x[3] == 1)"
-    },
-    {
-      "texto": "(Ávila), donde le bastó el 22,9 %.",
-      "cifra": "22,9",
-      "calculo": "[x[3] for x in json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['lista'] if x[0][:5] == '05100'][0]"
-    },
-    {
-      "texto": "Vox solo ganó 29 de las 26.867 secciones",
-      "cifra": "29",
-      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['vox']['gana']"
-    },
-    {
-      "texto": "Vox solo ganó 29 de las 26.867 secciones donde se presentó",
-      "cifra": "26.867",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['26.867']"
-    },
-    {
-      "texto": "2023 en municipios que suman 26.867 secciones censales,",
-      "cifra": "26.867",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/vox-gana-secciones-municipales-23m.json')['texto']['26.867']"
     }
   ],
-  "externas": [],
+  "externas": [
+    {
+      "texto": "Vox sacó 33 alcaldes en 2023, todos",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "a Público. Es uno de los 33 alcaldes que sacó Vox",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "municipales de 2023, frente a los siete que tenía.",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "hizo la radiografía de esas 33 alcaldías: ninguno de",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "los municipios supera los 7.800 habitantes, 16 tienen",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "supera los 7.800 habitantes, 16 tienen menos de 100",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "habitantes, 16 tienen menos de 100 y solo cinco pasan de",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "tienen menos de 100 y solo cinco pasan de 1.000: Náquera",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "100 y solo cinco pasan de 1.000: Náquera (Valencia),",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "Castilla-La Mancha. Solo tres los gobierna una mujer:",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "gobernó Sequeros durante doce años con el PP; en mayo",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "listas de Vox y revalidó sus cuatro concejales, según Público.",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "con el PP en 2007, se llevó 24 votos de los 58 vecinos",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "se llevó 24 votos de los 58 vecinos del pueblo.",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "Valle estuvieron entre las tres primeras alcaldías del",
+      "fuente": "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html"
+    },
+    {
+      "texto": "entró a gobernar con el PP en 140 municipios, según",
+      "fuente": "https://theobjective.com/espana/politica/2023-06-17/vox-140-ciudades-capitales-provincia/"
+    },
+    {
+      "texto": "de 2023, entre ellos cinco capitales: Burgos, Toledo,",
+      "fuente": "https://theobjective.com/espana/politica/2023-06-17/vox-140-ciudades-capitales-provincia/"
+    }
+  ],
   "ignorar": [
     {
-      "texto": "secciones, todas del distrito 04 de la ciudad. En Murcia,",
+      "texto": "todos en pueblos de menos de 8.000 habitantes",
+      "motivo": "umbral redondo: el mayor de los municipios, Náquera, tiene 7.728 habitantes (en la pieza)"
+    },
+    {
+      "texto": "los municipios de más de 250 habitantes, que votan",
+      "motivo": "umbral legal de las listas abiertas (municipios de hasta 250 habitantes)"
+    },
+    {
+      "texto": "ganados, todos por debajo de los 8.000 habitantes.",
+      "motivo": "umbral redondo: el mayor de los municipios, Náquera, tiene 7.728 habitantes"
+    },
+    {
+      "texto": "secciones, todas del distrito 04. En Murcia, el PP sacó",
       "motivo": "código de distrito censal"
+    },
+    {
+      "texto": "Ontígola (Toledo), no llegan a 5.100 habitantes. El 29N ganó",
+      "motivo": "umbral redondo: el mayor, Pioz, tiene 5.013 habitantes (mayores_g23 en rarezas2_23m.json)"
+    },
+    {
+      "texto": "ellos ya había dos de más de 25.000 habitantes: Vícar (Almería),",
+      "motivo": "umbral redondo: Almonte, el segundo, tiene 25.448 habitantes (mayores_g26 en rarezas2_23m.json)"
     },
     {
       "texto": "sección de Terrassa ganó por tres votos: la sección de",

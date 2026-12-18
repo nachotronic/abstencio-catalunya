@@ -129,6 +129,39 @@ def gana_gen(g, nivel):
     return d.idxmax(axis=1)
 
 
+def gana_vox(d):
+    """Filas (secciones o municipios) donde Vox fue el más votado, sin empates en cabeza."""
+    mx = d[PARTIDOS].max(axis=1)
+    return int(((d.VOX == mx) & (d[PARTIDOS].eq(mx, axis=0).sum(axis=1) == 1)).sum())
+
+
+def mayores_vox(g, T, k=4):
+    d = g.groupby('mun_code')[PARTIDOS + ['val']].sum()
+    mx = d[PARTIDOS].max(axis=1)
+    w = d[(d.VOX == mx) & (d[PARTIDOS].eq(mx, axis=0).sum(axis=1) == 1)]
+    r = [[i, T.at[i, 'nombre'], int(T.at[i, 'pob']), r1(100 * x.VOX / x.val)] for i, x in w.iterrows() if i in T.index]
+    return sorted(r, key=lambda t: -t[2])[:k]
+
+
+def abiertas_vox(T):
+    """Municipios de listas abiertas (hasta 250 habitantes, fichero 12): dónde fueron de Vox la mayoría de los concejales elegidos."""
+    z = zipfile.ZipFile(ZIP)
+    c03 = campos(lee(z, '03'), [(9, 14), (15, 64), (65, 214)], ['cand', 'siglas', 'nom']).set_index('cand')
+    m12 = campos(lee(z, '12'), [(10, 11), (12, 14), (15, 20), (120, 122), (123, 123)], ['prov', 'mun', 'cand', 'votos', 'eleg'])
+    m12['ine'] = m12.prov + m12.mun
+    m12['fam'] = [familia(i, c03.siglas.get(c, ''), c03.nom.get(c, '')) for i, c in zip(m12.ine, m12.cand)]
+    m11 = campos(lee(z, '11'), [(12, 13), (14, 16), (17, 116), (126, 128)], ['prov', 'mun', 'nombre', 'pob'])
+    nom11 = dict(zip(m11.prov + m11.mun, m11.nombre.str.strip()))
+    pob11 = dict(zip(m11.prov + m11.mun, pd.to_numeric(m11.pob)))
+    e = m12[m12.eleg == 'S']
+    cnt = e.groupby(['ine', 'fam']).size().unstack(fill_value=0)
+    mx = cnt.max(axis=1)
+    solo = cnt[(cnt.VOX == mx) & (cnt.eq(mx, axis=0).sum(axis=1) == 1)]
+    empate = cnt[(cnt.VOX == mx) & (cnt.eq(mx, axis=0).sum(axis=1) > 1)]
+    fila = lambda i: [i, nom11.get(i, i), int(pob11.get(i, 0)), int(cnt.loc[i, 'VOX']), int(cnt.loc[i].sum())]
+    return {'con_electos': int((cnt.VOX > 0).sum()), 'electos': int(cnt.VOX.sum()), 'con_candidatos': int(m12[m12.fam == 'VOX'].ine.nunique()), 'mayoria': [fila(i) for i in solo.index], 'empate': [fila(i) for i in empate.index]}
+
+
 def main():
     T, L, AB = oficial()
     S, V = secciones()
@@ -200,10 +233,23 @@ def main():
         'municipios_gana': sorted([[i, T.at[i, 'nombre'], int(T.at[i, 'pob']), int((S.mun == i).sum())] for i, x in L[~L.ine.isin(AB)].sort_values('votos').groupby('ine').tail(1).set_index('ine').iterrows()
                                    if x.fam == 'VOX'], key=lambda t: -t[2]),
         # generales de julio de 2023: secciones donde Vox fue el más votado, sin empates en cabeza
+        'abiertas': abiertas_vox(T),
         'gana_g23': int(((G['g23'][PARTIDOS].max(axis=1) == G['g23'].VOX) & (G['g23'][PARTIDOS].eq(G['g23'][PARTIDOS].max(axis=1), axis=0).sum(axis=1) == 1)).sum()),
+        'gana_g26': gana_vox(G['g26']),
+        'mun_g23': gana_vox(G['g23'].groupby('mun_code')[PARTIDOS].sum()), 'mun_g26': gana_vox(G['g26'].groupby('mun_code')[PARTIDOS].sum()),
+        # los cuatro municipios más poblados donde Vox fue el más votado: [ine, nombre, población, % de Vox]
+        'mayores_g23': mayores_vox(G['g23'], T), 'mayores_g26': mayores_vox(G['g26'], T),
+        # listas cerradas: listas, votos, concejales y municipios con concejales de Vox; % sobre los válidos de esos municipios
+        'cerradas': {'listas': int((L.fam == 'VOX').sum()), 'votos': int(L[L.fam == 'VOX'].votos.sum()),
+                     'concejales': int(L[L.fam == 'VOX'].conc.sum()), 'mun_concejales': int(L[(L.fam == 'VOX') & (L.conc > 0)].ine.nunique()),
+                     'pct': r1(100 * L[L.fam == 'VOX'].votos.sum() / T[~T.index.isin(AB)].val.sum())},
+        # alcaldías de Vox sin ser la lista más votada (Torrejón del Rey, La Puebla de Don Rodrigo; Público, 12-7-2023)
+        'pactos': {i: filas_mun(L, T, i, 5) for i in ('19280', '13068')},
         'palma_sec': int((S.mun == '07040').sum()), 'murcia_sec': int((S.mun == '30030').sum()),
         'palma': filas_mun(L, T, '07040', 6), 'murcia': filas_mun(L, T, '30030', 6),
     }
+
+    O['vox']['filas_gana'] = {m[0]: {'esc': int(T.at[m[0], 'esc']), 'filas': filas_mun(L, T, m[0], 5)} for m in O['vox']['municipios_gana']}
 
     # 4. Ciudades de más de 50.000 habitantes donde una lista ganó todas las secciones
     WW = W.assign(mun=W.index.str[:5])

@@ -1,18 +1,28 @@
 {
  "slug": "vox-gana-secciones-municipales-23m",
  "fecha": "2026-12-17",
- "titulo": "Vox solo ganó 29 de las 26.867 secciones donde se presentó a las municipales",
- "entradilla": "Fue la lista más votada en 6 secciones de Palma, 5 de Murcia y 3 de Náquera, y en ocho pueblos de una sola sección. Dos meses después, en las generales, ganó en 65.",
+ "titulo": "Vox sacó 33 alcaldes en 2023, todos en pueblos de menos de 8.000 habitantes",
+ "entradilla": "Ganó en 31 municipios y fue la lista más votada en 29 de las 26.867 secciones donde se presentó. El 29N, en las generales, ganó en 455 secciones y 78 municipios.",
  "antetitulo": "Rarezas del 23-M",
  "figura": 0,
  "lugar": "España",
- "compara": "Las secciones censales donde Vox fue la lista más votada en las municipales de 2023.",
+ "compara": "Los municipios y las secciones censales donde Vox fue la lista más votada en las municipales de 2023, y sus alcaldías.",
  "limites": "Las secciones son las de 2023; su censo, el de las mesas, incluye a los europeos inscritos. Las secciones describen barrios, no personas. Los municipios de hasta 250 habitantes votan con listas abiertas y no entran. Sin voto exterior.",
- "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos) de cada sección, con todas las candidaturas. Participación: votantes / censo de las mesas. Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
+ "calculo": "Porcentajes sobre votos válidos (candidaturas y blancos) de cada sección, con todas las candidaturas. Participación: votantes / censo de las mesas. Municipios de listas abiertas: concejales elegidos de cada candidatura (fichero 12 de Interior). Script: actualidad/src/resumenes/rarezas2_23m.py (datos de rarezas2_23m_datos.py).",
  "fuentes": [
   [
    "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
    "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2023, generales de 2023 y 29N"
+  ],
+  [
+   "https://www.publico.es/politica/radiografia-33-alcaldias-vox-tres-mujeres-12-exediles-pp-gobiernan-espana-vaciada.html",
+   "Público, «Radiografía de las 33 alcaldías de Vox», 12-7-2023"
+  ],
+  [
+   "https://theobjective.com/espana/politica/2023-06-17/vox-140-ciudades-capitales-provincia/",
+   "The Objective, Vox gobernará con el PP en 140 municipios, 17-6-2023"
   ]
- ]
+ ],
+ "actualizado": "2026-12-18 08:00",
+ "correcciones": "18-12-2026: la pieza se reescribe. La primera versión solo contaba los 9 municipios de listas cerradas donde ganó Vox; con los de listas abiertas son 31, y Vox sacó 33 alcaldes, según Público. Cambian el título y la entradilla."
 }

@@ -97,8 +97,13 @@ def cargar_construir(codigo=None, ref=None):
 
 
 def base_ciudades_23m(piezas, ref):
-    """construir.py lee los JSON de las ciudades del disco, que es la rama: en la base, los campos salen de los JSON de ref."""
-    d = 'actualidad/src/resumenes/datos/ciudades_23m'
+    """construir.py lee los JSON de las ciudades (y de las rarezas del 23-M) del disco, que es la rama: en la base, los
+    campos salen de los JSON de ref."""
+    for d in ('actualidad/src/resumenes/datos/ciudades_23m', 'actualidad/src/resumenes/datos/rarezas2_23m'):
+        _base_json(piezas, ref, d)
+
+
+def _base_json(piezas, ref, d):
     en_disco = {pathlib.Path(f).stem for f in glob.glob(os.path.join(RAIZ, d, '*.json'))}
     en_ref = {}
     for n in (git('ls-tree', '--name-only', f'{ref}:{d}') or '').split():
