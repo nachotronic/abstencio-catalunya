@@ -1,0 +1,25 @@
+# Solo lectura de R2 (Nacho 18-12-2026, «¿Puedes descargar tú?»): lista el cubo generales-29n-descargas antes de vaciarlo y
+# deja el resumen en esta misma rama (archivo-29n/). No borra ni escribe nada en R2.
+name: "Archivo del 29N: listar R2"
+on:
+  push:
+    branches: [claude/project-thread-m2k9zq]
+    paths: ['.github/archivo29n/**', '.github/workflows/archivo-29n.yml']
+permissions:
+  contents: write
+concurrency: { group: archivo29n, cancel-in-progress: false }
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_WORKERS_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: dee996483598974c337d0777f5ef047c
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/archivo29n/listar.py
+      - name: Guardar el resumen en la rama
+        run: |
+          mkdir -p archivo-29n && cp salida/resumen.json archivo-29n/ && gzip -c salida/claves.tsv > archivo-29n/claves.tsv.gz
+          git config user.name "github-actions[bot]"; git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git add archivo-29n && git commit -m "Archivo del 29N: listado de R2 [skip ci]" && git push origin HEAD:${GITHUB_REF_NAME}
