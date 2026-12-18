@@ -514,7 +514,7 @@ for i, d in UL['detalle'].items():
 g13a = figura('Más votos nulos', f'Porcentaje de votos nulos en los municipios con una sola lista, de {UL["n"]} con listas cerradas',
               barras([(c.split('/')[0], p, '#555555', p1(p) + ' %') for i, c, pb, k, vt, p in UL['nulos']], 40, 'Nulos', W=640, ml=210), F_MUN,
               tabla=(['Municipio', 'Habitantes', 'Nulos', 'Votantes', '% nulos'], [[c, n(pb), str(k), str(vt), p1(p) + ' %'] for i, c, pb, k, vt, p in UL['nulos']]))
-g13b = figura('Más votos en blanco', 'Porcentaje de votos en blanco en los municipios con una sola lista',
+g13b = figura('Más votos en blanco', f'Porcentaje de votos en blanco en los municipios con una sola lista, de {UL["n"]} con listas cerradas',
               barras([(c.split('/')[0], p, '#9a9a9a', p1(p) + ' %') for i, c, pb, k, vt, p in UL['blancos']], 40, 'En blanco', W=640, ml=210), F_MUN,
               tabla=(['Municipio', 'Habitantes', 'En blanco', 'Votantes', '% en blanco'], [[c, n(pb), str(k), str(vt), p1(p) + ' %'] for i, c, pb, k, vt, p in UL['blancos']]))
 C13 = f'''
@@ -525,17 +525,18 @@ C13 = f'''
 <p data-tipo="dato">El voto en blanco tiene su propio récord en Luzaide/Valcarlos (Navarra): {LZ['bl']} de {LZ['vot']} votos ({p1(100 * LZ['bl'] / LZ['vot'])} %), con otros {LZ['nu']} nulos. La única lista, una agrupación independiente, sacó {LZ['lista'][0][2]}: menos votos que los blancos y nulos juntos. En Ultzama (Navarra), con {n(UZ['pob'])} habitantes, la única lista era la de EH Bildu y el {p1(100 * UZ['bl'] / UZ['vot'])} % votó en blanco.</p>
 {g13b}
 <p data-tipo="patrón">En estos {UL['n']} municipios, los blancos y nulos fueron el {p1(UL['media_nb'])} % de los votos, frente al {p1(UL['espana_nb'])} % del conjunto de municipios con listas cerradas. Y se votó menos: el {p1(UL['part_una'])} %, frente al {p1(UL['part_resto'])} %. Muchos están en Navarra, donde la única lista era a menudo de EH Bildu o de una agrupación local.</p>
-<figure><figcaption><strong>Los {UL['n']} municipios con una sola lista</strong> Cuanto más oscuro, más votos nulos y en blanco. Pasa el dedo o el ratón por un municipio</figcaption>{mapa23m.caja('u')}<p class="src">{F_MUN}</p></figure>
+<figure><figcaption><strong>Los {UL['n']} municipios de más de 250 habitantes con una sola lista</strong> Cuanto más oscuro, más votos nulos y en blanco. Pasa el dedo o el ratón por un municipio</figcaption>{mapa23m.caja('u')}<p class="src">{F_MUN}</p></figure>
 <p data-tipo="contexto">Cuántos municipios tuvieron una sola lista, o ninguna, y de qué partido era, en {L('municipios-una-sola-lista-23m', 'los municipios sin elección')}.</p>
 '''
 Q13 = [('¿Qué pasa si solo se presenta una lista a las municipales?', 'Se vota igual: la lista saca todos los concejales si supera el 5 % de los votos válidos. Los vecinos pueden votar en blanco o nulo, y en algunos pueblos lo hicieron muchos.'),
-       ('¿Dónde hubo más votos nulos?', f'Entre los municipios con una sola lista, en Villafranca del Campo (Teruel): el {p1(100 * VF["nu"] / VF["vot"])} %.')]
+       ('¿Dónde hubo más votos nulos?', f'Entre los {UL["n"]} municipios de más de 250 habitantes con una sola lista, en Villafranca del Campo (Teruel): el {p1(100 * VF["nu"] / VF["vot"])} %.')]
 alta('una-sola-lista-nulos-blancos-23m', 'Rarezas del 23-M',
      f'En Villafranca del Campo solo se presentó una lista y el {p1(100 * VF["nu"] / VF["vot"])} % de los votos fueron nulos; en Luzaide, el {p1(100 * LZ["bl"] / LZ["vot"])} % fue en blanco',
-     f'En los {UL["n"]} municipios con una sola lista en las municipales de 2023, los votos nulos y en blanco fueron el {p1(UL["media_nb"])} %, siete veces más que en el resto.',
+     f'En los {UL["n"]} municipios de más de 250 habitantes con una sola lista en las municipales de 2023, los votos nulos y en blanco fueron el {p1(UL["media_nb"])} %, siete veces más que en el resto.',
      C13, Q13, F_MUN, [F_INT], 'Los votos nulos y en blanco en los municipios donde solo se presentó una candidatura en las municipales de 2023.',
      'Solo municipios de más de 250 habitantes (listas cerradas). En los de listas abiertas cada elector vota a varias personas.',
-     'Nulos y blancos: porcentaje de los votantes. Participación: votantes / censo.', figura_i=0, scripts=js({'M23': {'u': M13}}))
+     'Nulos y blancos: porcentaje de los votantes. Participación: votantes / censo.', figura_i=0, scripts=js({'M23': {'u': M13}}),
+     actualizado='2026-12-18 01:30', correcciones=f'18-12-2026: se precisa que los {UL["n"]} municipios con una sola lista son los de más de 250 habitantes, los de listas cerradas. Contando los de listas abiertas, hubo 299.')
 
 # ================================================================================ comunidades: actas oficiales
 

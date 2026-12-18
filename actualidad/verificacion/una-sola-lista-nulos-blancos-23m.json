@@ -15,11 +15,6 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['29,6']"
     },
     {
-      "texto": "En los 184 municipios con una sola",
-      "cifra": "184",
-      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['n']"
-    },
-    {
       "texto": "nulos y en blanco fueron el 19,1 %, siete veces más que",
       "cifra": "19,1",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_rarezas2_23m/una-sola-lista-nulos-blancos-23m.json')['texto']['19,1']"
@@ -135,7 +130,12 @@
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['n']"
     },
     {
-      "texto": "Los 184 municipios con una sola",
+      "texto": "En los 184 municipios de más de 250",
+      "cifra": "184",
+      "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['n']"
+    },
+    {
+      "texto": "Los 184 municipios de más de 250 habitantes con",
       "cifra": "184",
       "calculo": "json('actualidad/src/resumenes/datos/rarezas2_23m.json')['una_lista']['n']"
     }
@@ -145,6 +145,14 @@
     {
       "texto": "184 municipios de más de 250 habitantes donde solo",
       "motivo": "umbral legal de las listas abiertas (municipios de más de 250 habitantes)"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes con una sola lista en las mu",
+      "motivo": "umbral legal de las listas abiertas (municipios de hasta 250 habitantes)"
+    },
+    {
+      "texto": "municipios de más de 250 habitantes con una sola lista Cuanto",
+      "motivo": "umbral legal de las listas abiertas (municipios de hasta 250 habitantes)"
     }
   ],
   "permitir_espana": []
