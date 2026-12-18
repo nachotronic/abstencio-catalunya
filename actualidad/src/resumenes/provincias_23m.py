@@ -554,7 +554,7 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
     plantilla = (SRC / 'viveiro-municipales-23m.html').read_text(encoding='utf-8')
     cabeza = plantilla[:plantilla.find('</style>') + len('</style>')].replace('<title>Viveiro ante el 23-M</title>', f'<title>{esc_(T["nombre"])} ante el 23-M</title>')
     cuerpo = (f'\n<main>\n<span class="draft">Borrador para revisión · no publicado</span>\n<h1>{esc_(titulo)}</h1>\n<p class="dek">{esc_(entr)}</p>\n'
-              f'<div class="byline">Nacho G. del Álamo · {FECHA_TXT}</div>\n' + '\n'.join(h) + '\n</main>\n<script>/* Mapa interactivo en graficos.js (.mapa-mun) */</script>\n')
+              f'<div class="byline">Nacho G. del Álamo · {FECHA_TXT}</div>\n' + '\n'.join(h) + '\n<div class="foot">Fuente: Ministerio del Interior, municipales del 28 de mayo de 2023.</div>\n</main>\n<script>/* Mapa interactivo en graficos.js (.mapa-mun) */</script>\n')
     slug = T['slug']
     titulo, entr = fix(titulo), fix(entr)
     cuerpo = fix(cuerpo)
