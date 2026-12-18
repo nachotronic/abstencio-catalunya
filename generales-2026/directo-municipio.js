@@ -53,7 +53,7 @@
       .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(F => pinta(F, famDe, FAM, nombre))
       .catch(() => { const e = caja.querySelector('.d-estado'); if (e) e.textContent = 'Sin conexión con los resultados, reintentando…'; });
-    tick(); setInterval(tick, 60000);
+    tick(); if (/\.workers\.dev\//.test(url)) setInterval(tick, 60000);   // datos congelados en la web: se leen una vez
   }).catch(() => {});
 
   function pinta(F, famDe, FAM, nombre) {

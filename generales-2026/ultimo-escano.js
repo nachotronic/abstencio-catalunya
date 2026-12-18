@@ -6,7 +6,8 @@
 // Prueba primero el Worker (3 s) y, si no responde, la copia más reciente (mapaelectoral.es o raw.githubusercontent.com).
 (() => {
   const caja = document.getElementById('ultimo-escano'); if (!caja) return;
-  const W = 'https://generales-directo.nachotronic.workers.dev/resultados.json';
+  // Desde el 18-12-2026 el escrutinio final está congelado en la web (data/directo/): ya no hay Worker
+  const W = 'https://mapaelectoral.es/generales-2026/data/directo/resultados.json';
   const COPIAS = ['https://mapaelectoral.es/generales-2026/data/directo/resultados.json', 'https://raw.githubusercontent.com/nachotronic/abstencio-catalunya/directo-espejo/resultados.json'];
   const COL = [[/^PP\b|^PP-|^P\.P\.|^UPN-PP|^U\.P\.N\.|^UPN/, '#1d84ce', 'PP'], [/PSOE(?! ?\(?H)|^PSC\b|^PSC-|^PSE-EE|^PSDEG|^PSIB|^PSN/, '#e30613', 'PSOE'], [/^VOX$/, '#5ac035', 'Vox'],
     [/FRENTE AMPLIO|FRONT AMPLI|FRONTE AMPLA|FRONTE ZABALA|^FA$|^COMUNS|^ARAM[EÉ]S|PODEMOS, IU, SUMAR|^COMPROM/, '#a2275f', 'Frente Amplio'], [/^SUMAR$/, '#a2275f', 'Sumar'], [/^PODEMOS$/, '#6a3d9a', 'Podemos'],
@@ -115,5 +116,5 @@
     }).join('') + '</ol>';
   }
   const tick = () => pide().then(pinta).catch(() => { if (!ULT) est.textContent = 'Sin conexión con el escrutinio, reintentando…'; });
-  tick(); setInterval(tick, 60000);
+  tick(); if (/\.workers\.dev\//.test(W)) setInterval(tick, 60000);   // datos congelados en la web: se leen una vez
 })();

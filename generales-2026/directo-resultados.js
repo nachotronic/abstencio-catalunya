@@ -68,7 +68,7 @@
         if (/^Escrutado/.test(e.textContent)) { if (!caja.querySelector('.d-sinc')) e.insertAdjacentHTML('afterend', '<p class="d-sinc" style="font-size:12px;color:var(--muted)">Sin conexión con el directo: estos son los datos de la última foto publicada. Reintentando…</p>'); }
         else e.textContent = 'Sin conexión con los resultados, reintentando…';
       });
-    tick(); setInterval(tick, 30000);   // cada 30 s: los primeros datos, lo antes posible (Nacho, 24-11)
+    tick(); if (/\.workers\.dev\//.test(url)) setInterval(tick, 30000);   // cada 30 s: los primeros datos, lo antes posible (Nacho, 24-11)
   }).catch(() => {});
 
   function pinta(F, grupo, nombre) {

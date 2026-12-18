@@ -1013,7 +1013,7 @@
         aplica(await r.json(), first); first = false;
       } catch (e) { $('#d-estado').textContent = 'sin conexión con los resultados, reintentando…'; }
     };
-    await tick(); setInterval(tick, 30000);   // cada 30 s: los primeros datos, lo antes posible (Nacho, 24-11)
+    await tick(); if (/\.workers\.dev\//.test(url)) setInterval(tick, 30000);   // cada 30 s: los primeros datos, lo antes posible (Nacho, 24-11)
   }
   // ---------- sondeo a pie de urna, la noche del 29N, del cierre de los colegios a los primeros datos de Interior. El titular lo
   // pone a mano el workflow «Directo 29N: sondeo a pie de urna» en el Worker, que no lo sirve antes de su hora (PIEURNA_DESDE);
@@ -1024,7 +1024,7 @@
     const pu = async () => {
       try { const r = await pideDirecto(PUURL); pieUrna(r.ok ? await r.json() : null); } catch (e) { /* sin red: se queda como está */ }
     };
-    pu(); setInterval(pu, 60000);
+    pu(); if (/\.workers\.dev\//.test(PUURL)) setInterval(pu, 60000);   // con el escrutinio congelado en la web (18-12-2026), una sola lectura
   }
   function pieUrna(P) {
     let b = document.getElementById('pie-urna');
