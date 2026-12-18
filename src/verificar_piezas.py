@@ -97,9 +97,10 @@ def cargar_construir(codigo=None, ref=None):
 
 
 def base_ciudades_23m(piezas, ref):
-    """construir.py lee los JSON de las ciudades (y de las rarezas del 23-M) del disco, que es la rama: en la base, los
+    """construir.py lee los JSON de las ciudades (y de las rarezas y las provincias del 23-M) del disco, que es la rama: en la base, los
     campos salen de los JSON de ref."""
-    for d in ('actualidad/src/resumenes/datos/ciudades_23m', 'actualidad/src/resumenes/datos/rarezas2_23m'):
+    for d in ('actualidad/src/resumenes/datos/ciudades_23m', 'actualidad/src/resumenes/datos/rarezas2_23m',
+              'actualidad/src/resumenes/datos/provincias_23m'):
         _base_json(piezas, ref, d)
 
 

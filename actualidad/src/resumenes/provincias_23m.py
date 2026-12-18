@@ -563,6 +563,8 @@ def provincia(p, cand, mun, pjn, dpj, dip, ciudades):
     meta = dict(slug=slug, prov=p, nombre=T['nombre'], titulo=titulo, entradilla=entr, tuit=tuit, lugar=f'provincia {de}',
                 antetitulo=f'Provincia {de}, ante el 23-M', fecha=FECHA, fuentes=fuentes, variables=V)
     previo = DAT / f'{slug}.json'
+    if not abiertas and previo.exists():   # 18-12-2026: se añade la ficha de método y fuentes; las cifras no cambian
+        meta['actualizado'] = json.loads(previo.read_text(encoding='utf-8')).get('actualizado', ACTUALIZADO)
     if abiertas and previo.exists():   # corrección del 18-12-2026: los municipios de listas abiertas entran en las cuentas
         A = json.loads(previo.read_text(encoding='utf-8'))
         if A.get('correcciones'):
