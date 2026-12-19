@@ -384,6 +384,90 @@
    "cifra": "17",
    "calculo": "RES['FR']['grid'][1][0]-RES['FR']['grid'][1][2]",
    "_donde": "intertítulo"
+  },
+  {
+   "texto": "sacó el 29,99 % de los votos a candidatos",
+   "cifra": "29,99",
+   "calculo": "100*AR['lla']/AR['val']"
+  },
+  {
+   "texto": "candidatos, 7.884.199 votos, según el recuento",
+   "cifra": "7.884.199",
+   "calculo": "AR['lla']"
+  },
+  {
+   "texto": "del censo de 2022 en los 527 departamentos",
+   "cifra": "527",
+   "calculo": "AR['n']"
+  },
+  {
+   "texto": "Milei sacó el 26,7 % en el tercio con menos",
+   "cifra": "26,7",
+   "calculo": "AR['t'][0][1]"
+  },
+  {
+   "texto": "el 30,6 % en el del medio",
+   "cifra": "30,6",
+   "calculo": "AR['t'][1][1]"
+  },
+  {
+   "texto": "y el 30,9 % en el tercio con más",
+   "cifra": "30,9",
+   "calculo": "AR['t'][2][1]"
+  },
+  {
+   "texto": "El modelo da −0,3 puntos por desviación típica de universitarios",
+   "cifra": "0,3",
+   "calculo": "-AR['b_u']"
+  },
+  {
+   "texto": "de universitarios (unos 5 puntos), una cifra",
+   "cifra": "5",
+   "calculo": "AR['sd_u']"
+  },
+  {
+   "texto": "Palermo), con un 42,3 % de universitarios",
+   "cifra": "42,3",
+   "calculo": "AR['ej'][0][1]"
+  },
+  {
+   "texto": "Milei sacó el 17,3 %. En los grandes",
+   "cifra": "17,3",
+   "calculo": "100*AR['ej'][0][3]/AR['ej'][0][4]"
+  },
+  {
+   "texto": "el 22,6 % en La Matanza",
+   "cifra": "22,6",
+   "calculo": "100*AR['ej'][3][3]/AR['ej'][3][4]"
+  },
+  {
+   "texto": "La Matanza (4,3 % de universitarios)",
+   "cifra": "4,3",
+   "calculo": "AR['ej'][3][1]"
+  },
+  {
+   "texto": "y el 25,0 % en José C. Paz",
+   "cifra": "25,0",
+   "calculo": "100*AR['ej'][1][3]/AR['ej'][1][4]"
+  },
+  {
+   "texto": "José C. Paz (2,8 %)",
+   "cifra": "2,8",
+   "calculo": "AR['ej'][1][1]"
+  },
+  {
+   "texto": "el 54,2 % en Tupungato",
+   "cifra": "54,2",
+   "calculo": "100*AR['ej'][2][3]/AR['ej'][2][4]"
+  },
+  {
+   "texto": "Tupungato (Mendoza), con un 3,8 % de universitarios",
+   "cifra": "3,8",
+   "calculo": "AR['ej'][2][1]"
+  },
+  {
+   "texto": "Milei sacó el 26,7 % en el tercio con menos universitarios, el 30,6 % en el del medio y el 30,9 % en el tercio con más. El modelo da −0,3 puntos",
+   "condicion": "AR['p_u']>0.05"
   }
  ],
  "externas": [
@@ -436,6 +520,14 @@
   {
    "texto": "porcentaje de mayores de 9 años con título universitario",
    "motivo": "Definición de la población de referencia del ISTAT (mayores de 9 años)"
+  },
+  {
+   "texto": "porcentaje de mayores de 25 años con título",
+   "motivo": "Definición de la población de referencia (mayores de 25 años)"
+  },
+  {
+   "texto": "En la Comuna 14 de Buenos Aires",
+   "motivo": "Nombre de la comuna, no un dato"
   }
  ],
  "permitir_espana": []
