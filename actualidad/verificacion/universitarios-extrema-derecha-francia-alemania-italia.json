@@ -1,0 +1,442 @@
+{
+ "pieza": "universitarios-extrema-derecha-francia-alemania-italia",
+ "cifras": [
+  {
+   "texto": "Reagrupamiento Nacional sacó el 40,6 % en los municipios",
+   "cifra": "40,6",
+   "calculo": "RES['FR']['grid'][1][0]",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "titulados universitarios y el 24,0 % en los que tienen",
+   "cifra": "24,0",
+   "calculo": "RES['FR']['grid'][1][2]",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "porcentaje de titulados es de 0,76; en los españoles, por",
+   "cifra": "0,76",
+   "calculo": "RES['FR']['r_ur']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "españoles, por sección censal, de 0,86. Para saber cuál de",
+   "cifra": "0,86",
+   "calculo": "RES['ES']['r_ur']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "el 23,34 %. Subió en los 96 departamentos de la",
+   "cifra": "96",
+   "calculo": "sum(r[4]>r[5] for r in MF['rows'])",
+   "_donde": "dato"
+  },
+  {
+   "texto": "Hemos cruzado su voto en 13.037 municipios de más de",
+   "cifra": "13.037",
+   "calculo": "RES['FR']['n']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "renta media, el RN sacó el 40,6 % donde hay pocos titulados",
+   "cifra": "40,6",
+   "calculo": "RES['FR']['grid'][1][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "hay pocos titulados y el 24,0 % donde hay muchos:",
+   "cifra": "24,0",
+   "calculo": "RES['FR']['grid'][1][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "24,0 % donde hay muchos: 16,6 puntos menos. En los",
+   "cifra": "16,6",
+   "calculo": "RES['FR']['grid'][1][0]-RES['FR']['grid'][1][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "En los de renta baja, del 38,3 % al 21,9 %. En los",
+   "cifra": "38,3",
+   "calculo": "RES['FR']['grid'][0][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "renta baja, del 38,3 % al 21,9 %. En los de renta alta,",
+   "cifra": "21,9",
+   "calculo": "RES['FR']['grid'][0][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "En los de renta alta, del 40,2 % al 27,2 %. Es la mayor",
+   "cifra": "40,2",
+   "calculo": "RES['FR']['grid'][2][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "renta alta, del 40,2 % al 27,2 %. Es la mayor diferencia",
+   "cifra": "27,2",
+   "calculo": "RES['FR']['grid'][2][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "la mayor diferencia de los cuatro países.",
+   "cifra": "cuatro",
+   "calculo": "len(BR)",
+   "_donde": "dato"
+  },
+  {
+   "texto": "el RN sube con la renta: 21,9 %, 24,0 % y 27,2 %.",
+   "cifra": "21,9",
+   "calculo": "RES['FR']['grid'][0][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "sube con la renta: 21,9 %, 24,0 % y 27,2 %. Un modelo",
+   "cifra": "24,0",
+   "calculo": "RES['FR']['grid'][1][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "la renta: 21,9 %, 24,0 % y 27,2 %. Un modelo con las",
+   "cifra": "27,2",
+   "calculo": "RES['FR']['grid'][2][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "típica más de titulados (unos 10 puntos) va con −9,3",
+   "cifra": "10",
+   "calculo": "RES['FR']['sd_u']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "(unos 10 puntos) va con −9,3 puntos de voto al RN.",
+   "cifra": "9,3",
+   "calculo": "-RES['FR']['b_u']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "típica más de renta (unos 3.400 euros) va con +5,1 puntos.",
+   "cifra": "3.400",
+   "calculo": "round(RES['FR']['sd_r'],-2)",
+   "_donde": "dato"
+  },
+  {
+   "texto": "(unos 3.400 euros) va con +5,1 puntos.",
+   "cifra": "5,1",
+   "calculo": "RES['FR']['b_r']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "típica más de renta va con +0,7 puntos de su voto. Se",
+   "cifra": "0,7",
+   "calculo": "RES['FR']['rec_b_r']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "pasa del 50 % en el Aisne (50,6 %) y se queda en el",
+   "cifra": "50,6",
+   "calculo": "[r[4] for r in MF['rows'] if r[1]=='Aisne'][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "(50,6 %) y se queda en el 8,5 % en París, el departamento",
+   "cifra": "8,5",
+   "calculo": "[r[4] for r in MF['rows'] if r[1]=='Paris'][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "departamento con más titulados (64,7 % de los mayores de",
+   "cifra": "64,7",
+   "calculo": "max(r[6] for r in MF['rows'])",
+   "_donde": "dato"
+  },
+  {
+   "texto": "Meuse, están todos entre el 19 % y el 23 % de titulados.",
+   "cifra": "19",
+   "calculo": "min(r[6] for r in sorted(MF['rows'],key=lambda r:-r[4])[:5])",
+   "_donde": "dato"
+  },
+  {
+   "texto": "todos entre el 19 % y el 23 % de titulados.",
+   "cifra": "23",
+   "calculo": "max(r[6] for r in sorted(MF['rows'],key=lambda r:-r[4])[:5])",
+   "_donde": "dato"
+  },
+  {
+   "texto": "La AfD sacó el 20,8 % de los segundos votos",
+   "cifra": "20,8",
+   "calculo": "100*sum(r[3] for r in MD['rows'])/sum(r[9] for r in MD['rows'])",
+   "_donde": "dato"
+  },
+  {
+   "texto": "del 23 de febrero de 2025, 10.328.780 votos, según la Bundeswahlleiterin,",
+   "cifra": "10.328.780",
+   "calculo": "sum(r[3] for r in MD['rows'])",
+   "_donde": "dato"
+  },
+  {
+   "texto": "Hemos cruzado su voto en los 400 distritos (Kreise) con",
+   "cifra": "400",
+   "calculo": "len(MD['rows'])",
+   "_donde": "dato"
+  },
+  {
+   "texto": "los hemos separado. En los 324 distritos del oeste,",
+   "cifra": "324",
+   "calculo": "RES['DE']['n_oeste']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "renta, la AfD saca entre 5,8 y 7,5 puntos más en",
+   "cifra": "5,8",
+   "calculo": "min(RES['DE']['grid'][i][0]-RES['DE']['grid'][i][2] for i in range(3))",
+   "_donde": "dato"
+  },
+  {
+   "texto": "renta, la AfD saca entre 5,8 y 7,5 puntos más en el tercio",
+   "cifra": "7,5",
+   "calculo": "max(RES['DE']['grid'][i][0]-RES['DE']['grid'][i][2] for i in range(3))",
+   "_donde": "dato"
+  },
+  {
+   "texto": "En los de renta media, el 21,2 % frente al 15,4 %.",
+   "cifra": "21,2",
+   "calculo": "RES['DE']['grid'][1][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "media, el 21,2 % frente al 15,4 %.",
+   "cifra": "15,4",
+   "calculo": "RES['DE']['grid'][1][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "titulados, la AfD saca el 22,0 %, el 21,2 % y el 21,8",
+   "cifra": "22,0",
+   "calculo": "RES['DE']['grid'][0][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "la AfD saca el 22,0 %, el 21,2 % y el 21,8 % de la",
+   "cifra": "21,2",
+   "calculo": "RES['DE']['grid'][1][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "el 22,0 %, el 21,2 % y el 21,8 % de la renta más baja",
+   "cifra": "21,8",
+   "calculo": "RES['DE']['grid'][2][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "más alta. El modelo con los 400 distritos, comparando",
+   "cifra": "400",
+   "calculo": "len(MD['rows'])",
+   "_donde": "dato"
+  },
+  {
+   "texto": "los del mismo estado, da −3,8 puntos por cada desviación",
+   "cifra": "3,8",
+   "calculo": "-RES['DE']['b_u']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "típica más de titulados (unos 6 puntos) y nada por la",
+   "cifra": "6",
+   "calculo": "RES['DE']['sd_u']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "donde la AfD sacó de media el 36,2 % en los 75 distritos",
+   "cifra": "36,2",
+   "calculo": "RES['DE']['afd_este']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "de media el 36,2 % en los 75 distritos de los cinco",
+   "cifra": "75",
+   "calculo": "RES['DE']['n_este']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "en los 75 distritos de los cinco estados, el patrón es",
+   "cifra": "cinco",
+   "calculo": "RES['DE']['estados_este']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "el patrón es más fuerte: −6,2 puntos por desviación",
+   "cifra": "6,2",
+   "calculo": "-RES['DE']['b_u_este']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "con más titulados del este (36,0 %), votó a la AfD un",
+   "cifra": "36,0",
+   "calculo": "[r[5] for r in MD['rows'] if r[1]=='Jena (ciudad)'][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "(36,0 %), votó a la AfD un 18,9 %; Mansfeld-Südharz,",
+   "cifra": "18,9",
+   "calculo": "[r[4] for r in MD['rows'] if r[1]=='Jena (ciudad)'][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "Mansfeld-Südharz, el que menos tiene (10,3 %), un 44,3 %. Ya lo",
+   "cifra": "10,3",
+   "calculo": "[r[5] for r in MD['rows'] if r[1]=='Mansfeld-Südharz'][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "menos tiene (10,3 %), un 44,3 %. Ya lo vimos en Sajonia-Anhalt,",
+   "cifra": "44,3",
+   "calculo": "[r[4] for r in MD['rows'] if r[1]=='Mansfeld-Südharz'][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "Hemos cruzado su voto en 6.570 municipios de más de",
+   "cifra": "6.570",
+   "calculo": "RES['IT']['n']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "alta se ve la línea: del 28,5 % donde hay pocos titulados",
+   "cifra": "28,5",
+   "calculo": "RES['IT']['grid'][2][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "donde hay pocos titulados al 24,8 % donde hay muchos.",
+   "cifra": "24,8",
+   "calculo": "RES['IT']['grid'][2][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "media, la diferencia es de 0,7 puntos, y en los de",
+   "cifra": "0,7",
+   "calculo": "RES['IT']['grid'][1][0]-RES['IT']['grid'][1][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "titulados. El modelo da −1,7 puntos por desviación",
+   "cifra": "1,7",
+   "calculo": "-RES['IT']['b_u']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "típica de titulados (unos 3 puntos), y la renta",
+   "cifra": "3",
+   "calculo": "RES['IT']['sd_u']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "del Gobierno de Meloni, da −1,0 puntos.",
+   "cifra": "1,0",
+   "calculo": "-RES['IT']['b_lega']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "España, Vox sacó el 29N el 17,5 % en las secciones de",
+   "cifra": "17,5",
+   "calculo": "RES['ES']['grid'][0][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "pocos universitarios y el 13,0 % en las de renta baja",
+   "cifra": "13,0",
+   "calculo": "RES['ES']['grid'][0][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "En las de renta media, del 17,2 % al 14,6 %. En las",
+   "cifra": "17,2",
+   "calculo": "RES['ES']['grid'][1][0]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "renta media, del 17,2 % al 14,6 %. En las de renta alta,",
+   "cifra": "14,6",
+   "calculo": "RES['ES']['grid'][1][2]",
+   "_donde": "dato"
+  },
+  {
+   "texto": "de universitarios va con −2,0 puntos de voto a Vox.",
+   "cifra": "2,0",
+   "calculo": "-RES['ES']['b_u']",
+   "_donde": "dato"
+  },
+  {
+   "texto": "titulados, con la misma renta, en cuatro países. Gráfico: Mapa",
+   "cifra": "cuatro",
+   "calculo": "len(BR)",
+   "_donde": "pie"
+  },
+  {
+   "texto": "misma renta (media de los tres tramos de renta)",
+   "cifra": "tres",
+   "calculo": "len(RES['FR']['grid'])",
+   "_donde": "pie"
+  },
+  {
+   "texto": "Francia: 17 puntos menos donde hay",
+   "cifra": "17",
+   "calculo": "RES['FR']['grid'][1][0]-RES['FR']['grid'][1][2]",
+   "_donde": "intertítulo"
+  }
+ ],
+ "externas": [
+  {
+   "texto": "9 de junio de 2024 con el 31,37 % de los votos válidos,",
+   "fuente": "https://public.opendatasoft.com/explore/dataset/electionref-france-resultats-europeennes-bureau-vote-millesime/"
+  },
+  {
+   "texto": "31,37 % de los votos válidos, 7.765.936 votos, según los datos",
+   "fuente": "https://public.opendatasoft.com/explore/dataset/electionref-france-resultats-europeennes-bureau-vote-millesime/"
+  },
+  {
+   "texto": "francés. En 2019 había sacado el 23,34 %. Subió en los 96 departamentos",
+   "fuente": "https://public.opendatasoft.com/explore/dataset/electionref-france-resultats-europeennes-bureau-vote-millesime/"
+  },
+  {
+   "texto": "por Éric Zemmour, sacó el 5,47 % y va al revés que",
+   "fuente": "https://public.opendatasoft.com/explore/dataset/electionref-france-resultats-europeennes-bureau-vote-millesime/"
+  },
+  {
+   "texto": "septiembre de 2022 con el 26 % de los votos a la",
+   "fuente": "https://www.money.it/Elezioni-politiche-2022-risultati-ufficiali-maggioranza-centrodestra"
+  }
+ ],
+ "ignorar": [
+  {
+   "texto": "13.037 municipios de más de 300 votos válidos con dos",
+   "motivo": "Umbral del análisis (municipios con al menos 300 votos válidos), no un dato"
+  },
+  {
+   "texto": "porcentaje de mayores de 15 años que ya no estudian",
+   "motivo": "Definición de la población de referencia del INSEE (mayores de 15 años que no estudian)"
+  },
+  {
+   "texto": "En el mapa, el RN pasa del 50 % en el Aisne (50,6",
+   "motivo": "Umbral redondo (el 50 %), no un dato; el dato es el 50,6 % que sigue"
+  },
+  {
+   "texto": "(64,7 % de los mayores de 15 años que no estudian).",
+   "motivo": "Definición de la población de referencia del INSEE"
+  },
+  {
+   "texto": "porcentaje de mayores de 15 años con un título universitario",
+   "motivo": "Definición de la población de referencia del Zensus (mayores de 15 años)"
+  },
+  {
+   "texto": "6.570 municipios de más de 300 votos válidos con el",
+   "motivo": "Umbral del análisis (municipios con al menos 300 votos válidos), no un dato"
+  },
+  {
+   "texto": "porcentaje de mayores de 9 años con título universitario",
+   "motivo": "Definición de la población de referencia del ISTAT (mayores de 9 años)"
+  }
+ ],
+ "permitir_espana": []
+}
