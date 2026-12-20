@@ -8,6 +8,10 @@ Registro de trabajo con visitas y pistas sin confirmar: /mnt/project-files/audie
 
 # uso: 'cita' (declaraciones o trabajo citado), 'mapa' (mapa insertado con /insertar/), 'imagen' (captura con crédito), 'enlace'
 CITAS = [
+    dict(fecha='2026-12-18', medio='Hortaleza Periódico Vecinal', uso='cita', firma='Adrián Domínguez',
+         titular='¿Qué ha pasado el 29N en Hortaleza?',
+         url='https://www.periodicohortaleza.org/que-ha-pasado-el-29n-en-hortaleza/',
+         nota='Cita «Mapa Electoral, 2026» y enlaza nuestra pieza sobre la generación de 2008 y su primer voto, al explicar el voto joven a Vox en el distrito.'),
     dict(fecha='2026-12-09', medio='La Razón', uso='cita', firma='David G. Maciejewski',
          titular='Mapa de la expansión territorial de Vox: ¿le favorece o le perjudica gobernar con el PP?',
          url='https://www.larazon.es/espana/mapa-expansion-territorial-vox-favorece-perjudica-gobernar_202612096b13126dd5ef9f61f4ba0c7e.html',
