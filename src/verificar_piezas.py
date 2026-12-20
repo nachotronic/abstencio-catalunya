@@ -148,6 +148,25 @@ def solo_tipo_titulares(base, ruta):
     return _TIPO_TITULARES.sub('', antes) == _TIPO_TITULARES.sub('', ahora)
 
 
+# Bloques de navegación que construir.py rehace en TODAS las piezas cada vez que entra una nueva («Sigue leyendo», lista
+# de la serie). Una página que solo cambia ahí no tiene texto, cifras ni enlaces nuevos que comprobar; si se comprobaran
+# las ~1.000, la Action se corta a los 25 minutos con cada pieza nueva (#958, #963).
+_NAVEGACION = re.compile(r'<h2>(?:Serie|Sèrie) «[^<]*</h2><ol class="serie">.*?</ol>'
+                         r'|<h2>(?:Sigue leyendo|Segueix llegint|Continua llegint)</h2><ul class="sigue seis">.*?</ul>', re.S)
+
+
+def solo_navegacion(base, ruta):
+    antes = git('show', f'{base}:{ruta}')
+    if antes is None:
+        return False
+    try:
+        ahora = open(os.path.join(RAIZ, ruta), encoding='utf-8').read()
+    except OSError:
+        return False
+    limpia = lambda t: _NAVEGACION.sub('', _TIPO_TITULARES.sub('', t))
+    return limpia(antes) == limpia(ahora)
+
+
 def slugs_cambiados(base, piezas):
     nombres = (git('diff', '--name-only', f'{base}...HEAD') or '').split()
     slugs = set()
@@ -156,7 +175,7 @@ def slugs_cambiados(base, piezas):
              or re.match(r'actualidad/verificacion/([^/]+)\.json$', n) or re.match(r'img/compartir/actualidad-([^/]+)\.jpg$', n)
              or re.match(r'img/actualidad/fotos/([^/]+)\.jpg$', n))
         if m and m.group(1) in piezas:
-            if n.endswith('/index.html') and solo_tipo_titulares(base, n):
+            if n.endswith('/index.html') and (solo_tipo_titulares(base, n) or solo_navegacion(base, n)):
                 continue
             slugs.add(m.group(1))
     # líneas de construir.py cambiadas: la pieza es la del dict que las contiene
