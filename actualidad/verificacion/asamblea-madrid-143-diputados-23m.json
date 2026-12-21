@@ -84,12 +84,16 @@
       "fuente": "https://www.elespanol.com/madrid/comunidad/20260707/asamblea-madrid-escanos-numero-diputados-aumentara-elecciones/1003744312661_0.html"
     },
     {
-      "texto": "de Isabel Díaz Ayuso sacó 71 en 2023, cuatro por",
+      "texto": "de Isabel Díaz Ayuso sacó 70 en 2023, dos por",
       "fuente": "https://es.wikipedia.org/wiki/Elecciones_a_la_Asamblea_de_Madrid_de_2023"
     },
     {
-      "texto": "Díaz Ayuso sacó 71 en 2023, cuatro por encima de la mayoría",
+      "texto": "Díaz Ayuso sacó 70 en 2023, dos por encima de la mayoría",
       "fuente": "https://es.wikipedia.org/wiki/Elecciones_a_la_Asamblea_de_Madrid_de_2023"
+    },
+    {
+      "texto": "Fueron 70, dos por encima de los 68 que la marcaban",
+      "fuente": "https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF"
     }
   ],
   "ignorar": [
@@ -120,6 +124,10 @@
     {
       "texto": "habitantes. Divididos entre 50.000, salen 143 diputados:",
       "motivo": "umbral, artículo o regla de la Ley Electoral / Estatuto, no un dato calculado"
+    },
+    {
+      "texto": "el PP sacó 71 diputados en 2023, cuatro por encima de la mayoría absoluta",
+      "motivo": "cifra errónea de la primera versión, citada en la nota de corrección"
     }
   ],
   "permitir_espana": []

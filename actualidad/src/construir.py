@@ -6549,7 +6549,7 @@ PIEZAS += [dict(
     enlaces=[], lugar='España')]
 ANTETITULOS['comunidades-quien-gano-29n-23m'] = 'Las doce del 23-M'
 PIEZAS += [dict(
-    slug='asamblea-madrid-143-diputados-23m', fecha='2026-12-11',
+    slug='asamblea-madrid-143-diputados-23m', fecha='2026-12-11', actualizado='2026-12-21 14:15', correcciones='21-12-2026: el PP sacó 70 diputados en 2023, no 71 (dos por encima de la mayoría absoluta, no cuatro).',
     titulo='La Asamblea de Madrid pasará de 135 a 143 diputados el 23-M', serie='29n', figura=0,
     descripcion='La Comunidad de Madrid tiene 7.168.732 habitantes según el padrón oficial de 2026, 418.396 más que en el de 2022, con el que se votó en 2023. El Estatuto da un diputado por cada 50.000. La mayoría absoluta sube de 68 a 72 escaños.',
     compara='El número de diputados de la Asamblea de Madrid que sale de la regla del Estatuto con la población oficial de cada año, de 2011 a 2027.',
