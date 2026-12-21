@@ -24,7 +24,7 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
-| 2026-12-19 | [`universitarios-extrema-derecha-francia-alemania-italia`](https://mapaelectoral.es/actualidad/universitarios-extrema-derecha-francia-alemania-italia/) | Menos universitarios, más extrema derecha: el patrón de Vox se repite en Francia y Alemania | gráfico |
+| 2026-12-21 | [`universitarios-extrema-derecha-francia-alemania-italia`](https://mapaelectoral.es/actualidad/universitarios-extrema-derecha-francia-alemania-italia/) | Menos universitarios, más extrema derecha: el patrón de Vox se repite en Francia y Alemania | gráfico |
 | 2026-12-17 | [`almonte-tres-elecciones-tres-ganadores-23m`](https://mapaelectoral.es/actualidad/almonte-tres-elecciones-tres-ganadores-23m/) | Almonte, tres elecciones y tres ganadores: una lista local en las municipales, el PP en las generales de julio y Vox el 29N | primer gráfico de la pieza |
 | 2026-12-17 | [`asturias-barbon-mayoria-escano-podemos-23m`](https://mapaelectoral.es/actualidad/asturias-barbon-mayoria-escano-podemos-23m/) | Asturias: Barbón llegó justo a la mayoría, 23 de 45, gracias al único escaño de Podemos | primer gráfico de la pieza |
 | 2026-12-17 | [`badalona-albiol-municipales-generales-23m`](https://mapaelectoral.es/actualidad/badalona-albiol-municipales-generales-23m/) | El PP de Albiol sacó el 55,7 % en las municipales de Badalona y el 16,6 % dos meses después, en las generales | primer gráfico de la pieza |
