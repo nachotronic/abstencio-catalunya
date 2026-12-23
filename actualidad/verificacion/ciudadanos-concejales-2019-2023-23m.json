@@ -101,6 +101,11 @@
       "texto": "Aragón, con 112 listas y 174 concejales.",
       "cifra": "174",
       "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['cs']['tu_aragon']['concejales']"
+    },
+    {
+      "texto": "Las cifras no incluyen los 174 concejales de la coalición",
+      "cifra": "174",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['cs']['tu_aragon']['concejales']"
     }
   ],
   "externas": [],
@@ -115,7 +120,7 @@
     },
     {
       "texto": "Cuatro añosCiudadanos en las",
-      "motivo": "«cuatro años» entre 2019 y 2023"
+      "motivo": "título del gráfico: años entre las dos elecciones"
     }
   ],
   "permitir_espana": []

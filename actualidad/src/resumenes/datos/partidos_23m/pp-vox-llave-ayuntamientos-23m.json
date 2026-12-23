@@ -1,12 +1,12 @@
 {
  "slug": "pp-vox-llave-ayuntamientos-23m",
  "fecha": "2026-12-23",
- "titulo": "PP y Vox se necesitaban para la mayoría absoluta en 196 ayuntamientos, con 8,1 millones de vecinos",
- "entradilla": "Entre ellos, 17 capitales, de Valencia y Sevilla a Zaragoza. En 98, al PP le faltó un solo concejal. Sumar no fue siempre gobernar juntos.",
+ "titulo": "PP y Vox se necesitaban para la mayoría absoluta en 200 ayuntamientos, con 8,1 millones de vecinos",
+ "entradilla": "Entre ellos, 17 capitales, de Valencia y Sevilla a Zaragoza. En 102, al PP le faltó un solo concejal. Sumar no fue siempre gobernar juntos.",
  "antetitulo": "Los partidos en los ayuntamientos",
  "figura": 0,
  "lugar": "España",
- "compara": "Los municipios de listas cerradas donde, con los concejales de 2023, PP y Vox sumaban la mayoría absoluta y ninguno la tenía solo.",
+ "compara": "Los municipios donde, con los concejales de 2023, PP y Vox sumaban la mayoría absoluta y ninguno la tenía solo.",
  "limites": "El código nacional deja fuera las coaliciones que Interior cuenta aparte (UPN, Ciudadanos-Tú Aragón y otras); en 2019, el PP de Navarra fue dentro de Navarra Suma. En los municipios de 250 habitantes o menos se vota a personas, no a listas: allí no hay votos de lista, solo concejales. La cuenta es aritmética: no dice quién gobernó. Las listas de gobiernos PP-Vox de la prensa no son completas.",
  "calculo": "Concejales, listas y votos de cada candidatura en el fichero oficial de Interior por municipio (06 para las listas cerradas y 12, candidato a candidato, para los municipios de 250 habitantes o menos). Partido de cada lista: su código de acumulación nacional en Interior, que incluye al PSC y a las federaciones del PSOE. Script: actualidad/src/resumenes/partidos_23m.py (datos de partidos_23m_datos.py). Mayoría absoluta: la mitad más uno de los concejales del pleno. Cruce con las listas de prensa por el nombre del municipio.",
  "fuentes": [

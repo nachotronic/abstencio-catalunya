@@ -197,9 +197,9 @@ O['vox29']['record_sin'] = [[c, nombre(c), int(pob.get(c, 0)), int(r.VOX), round
 O['vox29']['votos_fuera_8087'] = int(M26[~M26.index.isin(todos)].VOX.sum())
 O['vox29']['listas_2019'] = int(D19[D19.p == 'VOX'].ine.nunique())
 
-# ------------------------------------------------------------------ 5. PP y Vox se necesitan (listas cerradas)
-tot = C23.groupby('ine').electos.sum()
-sp = lambda p: C23[C23.p == p].groupby('ine').electos.sum().reindex(tot.index, fill_value=0)
+# ------------------------------------------------------------------ 5. PP y Vox se necesitan (listas cerradas y abiertas)
+tot = D23.groupby('ine').electos.sum()
+sp = lambda p: D23[D23.p == p].groupby('ine').electos.sum().reindex(tot.index, fill_value=0)
 pp, vx, ps = sp('PP'), sp('VOX'), sp('PSOE')
 need = tot // 2 + 1
 llave = (pp < need) & (vx < need) & (pp + vx >= need) & (vx > 0)
@@ -211,6 +211,7 @@ O['llave'] = dict(n=int(llave.sum()), pob=int(pob.reindex(tot[llave].index).sum(
 O['llave']['pp_solo_absoluta'] = int((pp >= need).sum())
 O['llave']['vox_mas_que_falta'] = int((llave & (vx >= need - pp)).sum())
 O['llave']['falta_uno'] = int((llave & (need - pp == 1)).sum())
+O['llave']['abiertas'] = [c for c in tot[llave].index if c in set(D23[D23.abierta].ine)]
 
 # ------------------------------------------------------------------ 6. PP y Vox, más de la mitad del voto: municipales y 29N
 v23 = C23[C23.p.isin(['PP', 'VOX'])].groupby('ine').votos.sum().reindex(cerr, fill_value=0) / VAL

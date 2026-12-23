@@ -3,16 +3,6 @@
   "_datos_disponibles": {},
   "cifras": [
     {
-      "texto": "Vox sacó el 7,2 % de los votos en las",
-      "cifra": "7,2",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['7,2'] * 1"
-    },
-    {
-      "texto": "votos en las municipales y el 2,5 % de los concejales",
-      "cifra": "2,5",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['2,5'] * 1"
-    },
-    {
       "texto": "Cada concejal le costó 1.035 votos, casi el triple",
       "cifra": "1.035",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.035'] * 1"
@@ -36,16 +26,6 @@
       "texto": "votan con listas cerradas: el 7,2 % de los votos válidos.",
       "cifra": "7,2",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['7,2'] * 1"
-    },
-    {
-      "texto": "que votan a personas, sacó 1.671 concejales de los 66.976",
-      "cifra": "1.671",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.671'] * 1"
-    },
-    {
-      "texto": "sacó 1.671 concejales de los 66.976 de toda España: el 2,5",
-      "cifra": "66.976",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['66.976'] * 1"
     },
     {
       "texto": "66.976 de toda España: el 2,5 %.",
@@ -125,6 +105,36 @@
     {
       "texto": "España, incluidos más de seis mil donde no tuvo lista",
       "condicion": "json('actualidad/src/resumenes/datos/partidos_23m.json')['vox29']['municipios_sin_lista'] > 6000"
+    },
+    {
+      "texto": "Vox sacó el 7,2 % de los votos y el",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['7,2'] * 1"
+    },
+    {
+      "texto": "el 7,2 % de los votos y el 2,8 % de los concejales",
+      "cifra": "2,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['2,8'] * 1"
+    },
+    {
+      "texto": "esos mismos municipios sacó 1.548 de los 55.880 concejales:",
+      "cifra": "1.548",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.548'] * 1"
+    },
+    {
+      "texto": "municipios sacó 1.548 de los 55.880 concejales: el 2,8 %.",
+      "cifra": "55.880",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['55.880'] * 1"
+    },
+    {
+      "texto": "los 55.880 concejales: el 2,8 %.",
+      "cifra": "2,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['2,8'] * 1"
+    },
+    {
+      "texto": "votan a personas, Vox tiene 1.671 concejales de los 66.976",
+      "cifra": "1.671",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.671'] * 1"
     }
   ],
   "externas": [],

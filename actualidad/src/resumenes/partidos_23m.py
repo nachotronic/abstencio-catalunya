@@ -145,6 +145,7 @@ alta('pp-mas-concejales-que-psoe-23m', 'Los partidos en los ayuntamientos',
 CE = O['cerradas']
 vpct = pc(CE['votos']['VOX'], CE['validos'])
 vcpct = pc(C23['VOX'], T23)
+vccpct = pc(CE['concejales_p']['VOX'], CE['concejales'])   # mismo universo que el voto: listas cerradas
 vpc = {p: CE['validos'] * CE['votos'][p] / CE['validos'] / CE['concejales_p'][p] for p in ('PP', 'PSOE', 'VOX')}
 TR = O['tramos']
 VP = O['vox_puesto']
@@ -158,7 +159,8 @@ g2b = figura('Dónde se presentó Vox', 'Porcentaje de los municipios de cada ta
                     [[t['tramo'], n(t['municipios']), n(t['VOX']['listas']), n(t['votos_por_concejal'])] for t in TR]))
 t0, t4 = TR[0], TR[-1]
 C2 = f'''
-<p data-tipo="dato">En las municipales de 2023, Vox sacó {n(CE['votos']['VOX'])} votos en los municipios de más de 250 habitantes, los que votan con listas cerradas: el {p1(vpct)} % de los votos válidos. Con esos votos y con los de los pueblos más pequeños, que votan a personas, sacó {n(C23['VOX'])} concejales de los {n(T23)} de toda España: el {p1(vcpct)} %.</p>
+<p data-tipo="dato">En las municipales de 2023, Vox sacó {n(CE['votos']['VOX'])} votos en los municipios de más de 250 habitantes, los que votan con listas cerradas: el {p1(vpct)} % de los votos válidos. En esos mismos municipios sacó {n(CE['concejales_p']['VOX'])} de los {n(CE['concejales'])} concejales: el {p1(vccpct)} %.</p>
+<p data-tipo="dato">Sumando los pueblos más pequeños, que votan a personas, Vox tiene {n(C23['VOX'])} concejales de los {n(T23)} de toda España: el {p1(vcpct)} %.</p>
 <p data-tipo="dato">Cada concejal de Vox le costó {n(vpc['VOX'])} votos. Al PP, {n(vpc['PP'])}, y al PSOE, {n(vpc['PSOE'])}. Es la cuenta en los municipios de listas cerradas: votos del partido entre concejales del partido.</p>
 {g2a}
 <h2>Por qué le cuesta más</h2>
@@ -168,9 +170,9 @@ C2 = f'''
 <p data-tipo="contexto">Vox no ha publicado cuántas listas quiere presentar en mayo de 2027. El 29N, en las generales, sacó votos en casi todos los municipios de España, incluidos más de seis mil donde no tuvo lista en 2023: lo contamos en {L('vox-sin-lista-municipios-29n-23m', 'la pieza sobre esos municipios')}.</p>
 '''
 Q2 = [('¿Cuántos concejales tiene Vox?', f'{n(C23["VOX"])}, el {p1(vcpct)} % de los {n(T23)} de las municipales de 2023. En 2019 tenía {n(C19["VOX"])}.'),
-      ('¿Qué porcentaje de voto sacó Vox en las municipales de 2023?', f'El {p1(vpct)} % de los votos válidos en los municipios de listas cerradas, con {n(CE["votos"]["VOX"])} votos.')]
+      ('¿Qué porcentaje de voto sacó Vox en las municipales de 2023?', f'El {p1(vpct)} % de los votos válidos en los municipios de listas cerradas, con {n(CE["votos"]["VOX"])} votos. En esos municipios sacó el {p1(vccpct)} % de los concejales.')]
 alta('vox-votos-concejales-23m', 'Los partidos en los ayuntamientos',
-     f'Vox sacó el {p1(vpct)} % de los votos en las municipales y el {p1(vcpct)} % de los concejales',
+     f'Vox sacó el {p1(vpct)} % de los votos y el {p1(vccpct)} % de los concejales en los municipios de listas cerradas',
      f'Cada concejal le costó {n(vpc["VOX"])} votos, casi el triple que al PP ({n(vpc["PP"])}) y al PSOE ({n(vpc["PSOE"])}). Vox se presentó sobre todo en las ciudades, donde los concejales son caros.',
      C2, Q2, F_M23, [F_INT, F_LOREG],
      'Votos y concejales de Vox, el PP y el PSOE en las municipales de 2023, por tamaño del municipio; listas y concejales de Vox en 2019 y 2023.',
@@ -256,7 +258,7 @@ ROT = {nz(x.split('|')[0]) for x in lista_txt('ROTOS').split(';')}
 partes = lambda x: {nz(y) for y in str(x).split('/')}   # «Elx/Elche», «Castelló de la Plana»…
 en_coal = [r for r in LL['lista'] if partes(r[1]) & COAL]
 en_rot = [r for r in LL['lista'] if partes(r[1]) & ROT]
-(DATOS / 'partidos_23m_prensa.json').write_text(json.dumps({'nota': 'Municipios de los 196 que aparecen en las listas de gobiernos PP-Vox (COALICION) y de gobiernos rotos (ROTOS) de vox_gobierna_29n.py (Público y Newtral)',
+(DATOS / 'partidos_23m_prensa.json').write_text(json.dumps({'nota': f'Municipios de los {LL["n"]} que aparecen en las listas de gobiernos PP-Vox (COALICION) y de gobiernos rotos (ROTOS) de vox_gobierna_29n.py (Público y Newtral)',
                                                             'coalicion': [r[1] for r in en_coal], 'rotos': [r[1] for r in en_rot]}, ensure_ascii=False, indent=1), encoding='utf-8')
 TOP = LL['lista'][:25]
 
@@ -279,12 +281,13 @@ def apiladas(filas, W=640, ml=150, alto=28):
     return ''.join(o)
 
 
-g5 = figura('Los mayores de los 196', 'Concejales del PP (azul) y de Vox (verde) sobre el total del pleno en 2023, en los 12 municipios más poblados donde se necesitaban',
+g5 = figura(f'Los mayores de los {LL["n"]}', 'Concejales del PP (azul) y de Vox (verde) sobre el total del pleno en 2023, en los 12 municipios más poblados donde se necesitaban',
             apiladas([(nm(r[1]), r[3], r[4], r[5]) for r in LL['lista'][:12]]),
             F_M23, tabla=(['Municipio', 'Habitantes', 'PP', 'Vox', 'PSOE', 'Concejales', 'Mayoría'], [[nm(r[1]), n(r[2]), r[3], r[4], r[6], r[5], r[5] // 2 + 1] for r in TOP]))
 C5 = f'''
 <p data-tipo="dato">En las municipales de 2023, en {LL['n']} ayuntamientos ni el PP ni Vox sacaron solos la mayoría absoluta y entre los dos sí la tenían. En esos municipios viven {p1(LL['pob'] / 1e6)} millones de personas. {LL['mas_20000']} tienen más de 20.000 habitantes y {len(LL['capitales'])} son capitales: {', '.join(nm(x) for x in LL['capitales'][:-1])} y {nm(LL['capitales'][-1])}.</p>
-<p data-tipo="dato">En {LL['falta_uno']} de los {LL['n']}, al PP le faltó un solo concejal para gobernar sin depender de nadie. El PP sacó la mayoría absoluta sola en {n(LL['pp_solo_absoluta'])} municipios de listas cerradas.</p>
+<p data-tipo="dato">En {LL['falta_uno']} de los {LL['n']}, al PP le faltó un solo concejal para gobernar sin depender de nadie. El PP sacó la mayoría absoluta sola en {n(LL['pp_solo_absoluta'])} municipios.</p>
+<p data-tipo="dato">La cuenta incluye los pueblos de 250 habitantes o menos, que votan con listas abiertas: {len(LL['abiertas'])} de los {LL['n']} son de esos.</p>
 {g5}
 <h2>Sumar no es gobernar</h2>
 <p data-tipo="contexto">Que los números den no quiere decir que gobernaran juntos. Para ser alcalde basta la mayoría absoluta del pleno en la primera votación; si nadie la tiene, lo es el cabeza de la lista más votada (Ley Electoral, art. 196). En esos municipios, el resto del pleno no llegaba a la mayoría: Vox podía hacer alcalde al PP votándolo en la investidura, sin entrar en el gobierno.</p>
@@ -299,7 +302,7 @@ alta('pp-vox-llave-ayuntamientos-23m', 'Los partidos en los ayuntamientos',
      f'Entre ellos, {len(LL["capitales"])} capitales, de Valencia y Sevilla a Zaragoza. En {LL["falta_uno"]}, al PP le faltó un solo concejal. Sumar no fue siempre gobernar juntos.',
      C5, Q5, F_M23, [F_INT, F_LOREG, [TOBJ, 'The Objective, Vox entra en 140 gobiernos municipales (17-6-2023)'],
                      [PUBLICO, 'Público, PP y Vox gobiernan juntos en 97 municipios (4-4-2026)'], [PUBLICO_ROT, 'Público, las alcaldías de Vox un año después del 28M']],
-     'Los municipios de listas cerradas donde, con los concejales de 2023, PP y Vox sumaban la mayoría absoluta y ninguno la tenía solo.',
+     'Los municipios donde, con los concejales de 2023, PP y Vox sumaban la mayoría absoluta y ninguno la tenía solo.',
      LIM + ' La cuenta es aritmética: no dice quién gobernó. Las listas de gobiernos PP-Vox de la prensa no son completas.',
      CAL + ' Mayoría absoluta: la mitad más uno de los concejales del pleno. Cruce con las listas de prensa por el nombre del municipio.')
 
@@ -389,7 +392,7 @@ Q8 = [('¿Cuántos concejales tiene Ciudadanos?', f'{n(C23["CS"])} con sus sigla
       ('¿En qué capitales tiene concejal Ciudadanos?', f'En {CS["capitales_concejal"][0]} y {CS["capitales_concejal"][1]}, uno en cada una.')]
 alta('ciudadanos-concejales-2019-2023-23m', 'Los partidos en los ayuntamientos',
      f'Ciudadanos pasó de {n(C19["CS"])} concejales a {n(C23["CS"])} en cuatro años',
-     f'En 2019 tenía concejales en {CS["capitales_concejal_2019"]} capitales; en 2023, en dos: {CS["capitales_concejal"][0]} y {CS["capitales_concejal"][1]}. Su mayor plaza es {M8[1]}, con {M8[3]} de {M8[4]} concejales.',
+     f'En 2019 tenía concejales en {CS["capitales_concejal_2019"]} capitales; en 2023, en dos: {CS["capitales_concejal"][0]} y {CS["capitales_concejal"][1]}. Su mayor plaza es {M8[1]}, con {M8[3]} de {M8[4]} concejales. Las cifras no incluyen los {CS["tu_aragon"]["concejales"]} concejales de la coalición Ciudadanos-Tú Aragón.',
      C8, Q8, F_M, [F_INT, [CS_23J, 'Valencia Plaza, Cs renuncia a presentarse a las elecciones generales (30-5-2023)']],
      'Concejales, listas, votos y alcaldías de Ciudadanos en las municipales de 2019 y de 2023.',
      LIM, CAL)

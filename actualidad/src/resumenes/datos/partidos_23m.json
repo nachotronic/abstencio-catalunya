@@ -2638,8 +2638,8 @@
 "listas_2019": 709
 },
 "llave": {
-"n": 196,
-"pob": 8120148,
+"n": 200,
+"pob": 8120672,
 "mas_20000": 71,
 "capitales": [
 "Albacete",
@@ -4424,11 +4424,53 @@
 1,
 7,
 3
+],
+[
+"40164",
+"Rapariegos",
+198,
+2,
+2,
+5,
+1
+],
+[
+"34050",
+"Castrillo de Don Juan",
+190,
+2,
+2,
+5,
+1
+],
+[
+"05025",
+"Becedillas",
+78,
+1,
+1,
+3,
+1
+],
+[
+"05079",
+"Gallegos de Altamiros",
+58,
+1,
+1,
+3,
+0
 ]
 ],
-"pp_solo_absoluta": 1469,
-"vox_mas_que_falta": 196,
-"falta_uno": 98
+"pp_solo_absoluta": 2914,
+"vox_mas_que_falta": 200,
+"falta_uno": 102,
+"abiertas": [
+"05025",
+"05079",
+"34050",
+"40164"
+]
 },
 "mitad": {
 "municipios": 5272,

@@ -3,7 +3,7 @@
   "_datos_disponibles": {},
   "cifras": [
     {
-      "texto": "en 196 ayuntamientos, con 8,1 millones de vecinos",
+      "texto": "en 200 ayuntamientos, con 8,1 millones de vecinos",
       "cifra": "8,1 millones",
       "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-llave-ayuntamientos-23m.json')['texto']['8,1'] * 1e6"
     },
@@ -13,13 +13,8 @@
       "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-llave-ayuntamientos-23m.json')['texto']['8,1'] * 1e6"
     },
     {
-      "texto": "mayoría absoluta sola en 1.469 municipios de listas",
-      "cifra": "1.469",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-llave-ayuntamientos-23m.json')['texto']['1.469'] * 1"
-    },
-    {
-      "texto": "para la mayoría absoluta en 196 ayuntamientos, con 8,1",
-      "cifra": "196",
+      "texto": "para la mayoría absoluta en 200 ayuntamientos, con 8,1",
+      "cifra": "200",
       "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
     },
     {
@@ -28,13 +23,13 @@
       "calculo": "len(json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['capitales'])"
     },
     {
-      "texto": "y Sevilla a Zaragoza. En 98, al PP le faltó un solo",
-      "cifra": "98",
+      "texto": "y Sevilla a Zaragoza. En 102, al PP le faltó un solo",
+      "cifra": "102",
       "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['falta_uno']"
     },
     {
-      "texto": "las municipales de 2023, en 196 ayuntamientos ni el",
-      "cifra": "196",
+      "texto": "las municipales de 2023, en 200 ayuntamientos ni el",
+      "cifra": "200",
       "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
     },
     {
@@ -48,34 +43,44 @@
       "calculo": "len(json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['capitales'])"
     },
     {
-      "texto": "En 98 de los 196, al PP le",
-      "cifra": "98",
+      "texto": "En 102 de los 200, al PP le",
+      "cifra": "102",
       "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['falta_uno']"
     },
     {
-      "texto": "En 98 de los 196, al PP le faltó un solo",
-      "cifra": "196",
+      "texto": "En 102 de los 200, al PP le faltó un solo",
+      "cifra": "200",
       "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
     },
     {
-      "texto": "votada (Ley Electoral, art. 196). En esos municipios,",
-      "cifra": "196",
-      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
-    },
-    {
-      "texto": "con nombre en esas listas, 56 están entre los 196",
+      "texto": "con nombre en esas listas, 56 están entre los 200",
       "cifra": "56",
       "calculo": "len(json('actualidad/src/resumenes/datos/partidos_23m_prensa.json')['coalicion'])"
     },
     {
-      "texto": "56 están entre los 196 de esta pieza",
-      "cifra": "196",
+      "texto": "56 están entre los 200 de esta pieza",
+      "cifra": "200",
       "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
     },
     {
-      "texto": "entre los 196 de esta pieza y 5, entre los que rompieron",
+      "texto": "entre los 200 de esta pieza y 5, entre los que rompieron",
       "cifra": "5",
       "calculo": "len(json('actualidad/src/resumenes/datos/partidos_23m_prensa.json')['rotos'])"
+    },
+    {
+      "texto": "mayoría absoluta sola en 2.914 municipios.",
+      "cifra": "2.914",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-llave-ayuntamientos-23m.json')['texto']['2.914'] * 1"
+    },
+    {
+      "texto": "votan con listas abiertas: 4 de los 200 son de esos.",
+      "cifra": "4",
+      "calculo": "len(json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['abiertas'])"
+    },
+    {
+      "texto": "listas abiertas: 4 de los 200 son de esos.",
+      "cifra": "200",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
     }
   ],
   "externas": [
@@ -108,6 +113,14 @@
     {
       "texto": "del pleno en 2023, en los 12 municipios más poblados",
       "motivo": "número de filas del gráfico"
+    },
+    {
+      "texto": "votada (Ley Electoral, art. 196). En esos municipios,",
+      "motivo": "artículo de la Ley Electoral"
+    },
+    {
+      "texto": "cuenta incluye los pueblos de 250 habitantes o menos,",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
     }
   ],
   "permitir_espana": []
