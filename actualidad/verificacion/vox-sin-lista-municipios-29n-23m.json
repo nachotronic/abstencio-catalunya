@@ -1,0 +1,154 @@
+{
+  "pieza": "vox-sin-lista-municipios-29n-23m",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "Vox no tuvo lista en 6.164 municipios en 2023 y",
+      "cifra": "6.164",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['6.164'] * 1"
+    },
+    {
+      "texto": "municipios en 2023 y allí sacó 605.540 votos el 29N",
+      "cifra": "605.540",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['605.540'] * 1"
+    },
+    {
+      "texto": "Es el 13,3 % de su voto en las",
+      "cifra": "13,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['13,3'] * 1"
+    },
+    {
+      "texto": "2023, Vox presentó lista en 1.923 de los 8.087 municipios",
+      "cifra": "1.923",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['1.923'] * 1"
+    },
+    {
+      "texto": "presentó lista en 1.923 de los 8.087 municipios que eligieron",
+      "cifra": "8.087",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['8.087'] * 1"
+    },
+    {
+      "texto": "concejales. En los otros 6.164 no se le pudo votar.",
+      "cifra": "6.164",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['6.164'] * 1"
+    },
+    {
+      "texto": "las generales, sacó allí 605.540 votos: el 13,3 % de",
+      "cifra": "605.540",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['605.540'] * 1"
+    },
+    {
+      "texto": "sacó allí 605.540 votos: el 13,3 % de los 4.555.225 que",
+      "cifra": "13,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['13,3'] * 1"
+    },
+    {
+      "texto": "605.540 votos: el 13,3 % de los 4.555.225 que tuvo en España sin",
+      "cifra": "4.555.225",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['4.555.225'] * 1"
+    },
+    {
+      "texto": "2023, Vox sacó el 29N el 16,9 % de los votos válidos.",
+      "cifra": "16,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['16,9'] * 1"
+    },
+    {
+      "texto": "válidos. Donde no la tuvo, el 12,2 %: menos, pero no muy",
+      "cifra": "12,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['12,2'] * 1"
+    },
+    {
+      "texto": "comunidades. En Don Benito (37.310 habitantes) sacó el",
+      "cifra": "37.310",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['37.310'] * 1"
+    },
+    {
+      "texto": "(37.310 habitantes) sacó el 29N 4.021 votos, el 17,1 %; en",
+      "cifra": "4.021",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['4.021'] * 1"
+    },
+    {
+      "texto": "sacó el 29N 4.021 votos, el 17,1 %; en Onda (25.099),",
+      "cifra": "17,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['17,1'] * 1"
+    },
+    {
+      "texto": "votos, el 17,1 %; en Onda (25.099), 3.466, el 23,2 %;",
+      "cifra": "25.099",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['25.099'] * 1"
+    },
+    {
+      "texto": "17,1 %; en Onda (25.099), 3.466, el 23,2 %; en Narón",
+      "cifra": "3.466",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['3.466'] * 1"
+    },
+    {
+      "texto": "Onda (25.099), 3.466, el 23,2 %; en Narón (38.938),",
+      "cifra": "23,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['23,2'] * 1"
+    },
+    {
+      "texto": "3.466, el 23,2 %; en Narón (38.938), 2.251, el 9,1 %.",
+      "cifra": "38.938",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['38.938'] * 1"
+    },
+    {
+      "texto": "23,2 %; en Narón (38.938), 2.251, el 9,1 %.",
+      "cifra": "2.251",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['2.251'] * 1"
+    },
+    {
+      "texto": "Narón (38.938), 2.251, el 9,1 %.",
+      "cifra": "9,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-sin-lista-municipios-29n-23m.json')['texto']['9,1'] * 1"
+    },
+    {
+      "texto": "en las generales. De los 78 municipios donde Vox",
+      "cifra": "78",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['vox29']['gana']"
+    },
+    {
+      "texto": "el más votado el 29N, en 38 no se presentó a las",
+      "cifra": "38",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['vox29']['gana_sin_lista']"
+    },
+    {
+      "texto": "partido más votado el 29N en 78 municipios. En 38 de",
+      "cifra": "78",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['vox29']['gana']"
+    },
+    {
+      "texto": "29N en 78 municipios. En 38 de ellos no tuvo lista",
+      "cifra": "38",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['vox29']['gana_sin_lista']"
+    },
+    {
+      "texto": "Los 78 municipios que ganó",
+      "cifra": "78",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['vox29']['gana']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "candidatos: en un municipio de 1.000 habitantes, siete titulares",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "municipio de 1.000 habitantes, siete titulares y sus suplentes",
+      "motivo": "concejales que elige un municipio de 251 a 1.000 habitantes (art. 179)"
+    },
+    {
+      "texto": "suplentes (Ley Electoral, arts. 179 y 187).",
+      "motivo": "número de artículo de la Ley Electoral"
+    },
+    {
+      "texto": "(Ley Electoral, arts. 179 y 187).",
+      "motivo": "número de artículo de la Ley Electoral"
+    }
+  ],
+  "permitir_espana": []
+}

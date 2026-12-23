@@ -1,0 +1,22 @@
+{
+ "slug": "pp-lista-mas-votada-capitales-23m",
+ "fecha": "2026-12-23",
+ "titulo": "El PP fue la lista más votada en 30 capitales en 2023; en 2019, el PSOE lo fue en 25",
+ "entradilla": "En todos los municipios, el PP fue la más votada en 3.373 y el PSOE, en 2.426. Allí donde ganó el PP viven 22,7 millones de personas.",
+ "antetitulo": "Los partidos en los ayuntamientos",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "La lista más votada en cada municipio y en cada capital en las municipales de 2019 y de 2023, y en las generales del 29N.",
+ "limites": "El código nacional deja fuera las coaliciones que Interior cuenta aparte (UPN, Ciudadanos-Tú Aragón y otras); en 2019, el PP de Navarra fue dentro de Navarra Suma. En los municipios de 250 habitantes o menos se vota a personas, no a listas: allí no hay votos de lista, solo concejales. En los municipios de listas abiertas cuenta la lista con más concejales; los empates no cuentan. Más votada no es alcaldía.",
+ "calculo": "Concejales, listas y votos de cada candidatura en el fichero oficial de Interior por municipio (06 para las listas cerradas y 12, candidato a candidato, para los municipios de 250 habitantes o menos). Partido de cada lista: su código de acumulación nacional en Interior, que incluye al PSC y a las federaciones del PSOE. Script: actualidad/src/resumenes/partidos_23m.py (datos de partidos_23m_datos.py). Empates: los municipios donde las dos primeras listas sacan los mismos votos (o concejales, en listas abiertas) no se asignan.",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2019 y 2023 y generales del 29N"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+   "BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)"
+  ]
+ ]
+}

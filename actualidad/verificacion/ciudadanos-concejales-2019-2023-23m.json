@@ -1,0 +1,122 @@
+{
+  "pieza": "ciudadanos-concejales-2019-2023-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Ciudadanos pasó de 2.787 concejales a 391 en",
+      "cifra": "2.787",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['2.787'] * 1"
+    },
+    {
+      "texto": "pasó de 2.787 concejales a 391 en cuatro años",
+      "cifra": "391",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['391'] * 1"
+    },
+    {
+      "texto": "2019 tenía concejales en 46 capitales; en 2023,",
+      "cifra": "46",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['46'] * 1"
+    },
+    {
+      "texto": "de 2019, Ciudadanos sacó 2.787 concejales con 2.108",
+      "cifra": "2.787",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['2.787'] * 1"
+    },
+    {
+      "texto": "sacó 2.787 concejales con 2.108 listas. En las de 2023,",
+      "cifra": "2.108",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['2.108'] * 1"
+    },
+    {
+      "texto": "2.108 listas. En las de 2023, 391 con 651. Sus votos en",
+      "cifra": "391",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['391'] * 1"
+    },
+    {
+      "texto": "listas. En las de 2023, 391 con 651. Sus votos en los municipios",
+      "cifra": "651",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['651'] * 1"
+    },
+    {
+      "texto": "listas cerradas bajaron de 1.979.627 a 299.312.",
+      "cifra": "1.979.627",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['1.979.627'] * 1"
+    },
+    {
+      "texto": "cerradas bajaron de 1.979.627 a 299.312.",
+      "cifra": "299.312",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['299.312'] * 1"
+    },
+    {
+      "texto": "2019 tenía concejales en 46 de las 52 capitales.",
+      "cifra": "46",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['46'] * 1"
+    },
+    {
+      "texto": "fue la lista más votada en 39 municipios en 2023,",
+      "cifra": "39",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['39'] * 1"
+    },
+    {
+      "texto": "municipios en 2023, frente a 148 en 2019, y sacó la mayoría",
+      "cifra": "148",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/ciudadanos-concejales-2019-2023-23m.json')['texto']['148'] * 1"
+    },
+    {
+      "texto": "plaza es El Astillero, con 15 de 17 concejales.",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['cs']['mayores'][0][3]"
+    },
+    {
+      "texto": "es El Astillero, con 15 de 17 concejales.",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['cs']['mayores'][0][4]"
+    },
+    {
+      "texto": "capitales. En 2023 se presentó en 47 y solo los sacó en dos,",
+      "cifra": "47",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['cs']['capitales_lista']"
+    },
+    {
+      "texto": "sacó la mayoría absoluta en 32. El mayor es El Astillero",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['2023']['absolutas']['CS']"
+    },
+    {
+      "texto": "Astillero (Cantabria), donde sacó 15 de sus 17 concejales.",
+      "cifra": "15",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['cs']['mayores'][0][3]"
+    },
+    {
+      "texto": "(Cantabria), donde sacó 15 de sus 17 concejales.",
+      "cifra": "17",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['cs']['mayores'][0][4]"
+    },
+    {
+      "texto": "Ciudadanos-Tú Aragón, con 112 listas y 174 concejales.",
+      "cifra": "112",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['cs']['tu_aragon']['listas']"
+    },
+    {
+      "texto": "Aragón, con 112 listas y 174 concejales.",
+      "cifra": "174",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['cs']['tu_aragon']['concejales']"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "2.787 concejales a 391 en cuatro años",
+      "motivo": "años entre las dos elecciones"
+    },
+    {
+      "texto": "tenía concejales en 46 de las 52 capitales. En 2023 se",
+      "motivo": "número fijo de capitales (50 provincias, Ceuta y Melilla)"
+    },
+    {
+      "texto": "Cuatro añosCiudadanos en las",
+      "motivo": "«cuatro años» entre 2019 y 2023"
+    }
+  ],
+  "permitir_espana": []
+}

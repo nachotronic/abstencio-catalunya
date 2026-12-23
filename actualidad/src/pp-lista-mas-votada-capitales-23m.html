@@ -1,0 +1,79 @@
+<title>Los partidos en los ayuntamientos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8; --acc:#a2275f;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+  --pp:#1d84ce;--psoe:#e30613;--vox:#5ac035;--sumar:#a2275f;--pod:#6a3d9a;--erc:#f5b324;--junts:#20c0b2;--pnv:#2b8a3e;
+  --bildu:#a5c400;--bng:#7ab8e6;--cc:#f7d417;--otros:#b7b1b4;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e; --acc:#d0679a;
+  --pp:#4fa8ea;--psoe:#ff5a5f;--vox:#74d651;--sumar:#d0679a;--pod:#9a72c9;--otros:#5a5458; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e; --acc:#d0679a;
+  --pp:#4fa8ea;--psoe:#ff5a5f;--vox:#74d651;--sumar:#d0679a;--pod:#9a72c9;--otros:#5a5458; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--acc)} a:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}
+blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}
+blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}
+.faq h3{font-size:1.05rem;margin:1.2rem 0 .3rem}
+.resumen{font-family:var(--ui);border:1px solid var(--rule);border-radius:6px;padding:.8rem 1rem;margin:1.6rem 0}
+.resumen b{display:block;margin-bottom:.3rem}
+.resumen ul{margin:0;padding-left:1.1rem} .resumen li{margin-bottom:.25rem}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}}
+</style>
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>El PP fue la lista más votada en 30 capitales en 2023; en 2019, el PSOE lo fue en 25</h1>
+<p class="dek">En todos los municipios, el PP fue la más votada en 3.373 y el PSOE, en 2.426. Allí donde ganó el PP viven 22,7 millones de personas.</p>
+<div class="byline">Nacho G. del Álamo · 23 de diciembre de 2026</div>
+
+<p data-tipo="dato">En las municipales de 2023, el PP fue la lista más votada en 30 de las 52 capitales de provincia, Ceuta y Melilla, y el PSOE, en 14. En 2019 era al revés: el PSOE ganó en 25 y el PP, en 13. En las demás ganaron listas de otros partidos, como el PNV en Bilbao o EH Bildu en Vitoria.</p>
+<figure>
+<figcaption><span class="t">Las capitales</span><span class="s">Capitales de provincia, Ceuta y Melilla donde cada partido fue la lista más votada en las municipales</span></figcaption>
+<div class="chart"><svg viewBox="0 0 640 112" role="img" aria-label="Capitales por partido"><text x="162" y="21.0" text-anchor="end" class="lab">PP · 2019</text><rect x="170" y="8" width="100.0" height="17" fill="#9cc4e8" rx="2"><title>PP · 2019: 13</title></rect><text x="276.0" y="21.0">13</text><text x="162" y="47.0" text-anchor="end" class="lab">PP · 2023</text><rect x="170" y="34" width="230.8" height="17" fill="var(--pp)" rx="2"><title>PP · 2023: 30</title></rect><text x="406.8" y="47.0">30</text><text x="162" y="73.0" text-anchor="end" class="lab">PSOE · 2019</text><rect x="170" y="60" width="192.3" height="17" fill="#f0a3a0" rx="2"><title>PSOE · 2019: 25</title></rect><text x="368.3" y="73.0">25</text><text x="162" y="99.0" text-anchor="end" class="lab">PSOE · 2023</text><rect x="170" y="86" width="107.7" height="17" fill="var(--psoe)" rx="2"><title>PSOE · 2023: 14</title></rect><text x="283.7" y="99.0">14</text></svg></div>
+
+<div class="src">Fuente: Ministerio del Interior, ficheros oficiales de las municipales del 26 de mayo de 2019 y del 28 de mayo de 2023 (candidaturas, votos y concejales de cada municipio). Partido de cada lista según el código nacional de Interior. Cálculo propio.</div><details><summary>Ver la tabla</summary><div class="tbl"><table><thead><tr><th>Lista más votada</th><th class="n">2019</th><th class="n">2023</th></tr></thead><tbody><tr><td>PP</td><td class="n">13</td><td class="n">30</td></tr><tr><td>PSOE</td><td class="n">25</td><td class="n">14</td></tr><tr><td>Podemos y sus coaliciones</td><td class="n">1</td><td class="n">0</td></tr><tr><td>Otras</td><td class="n">13</td><td class="n">8</td></tr></tbody></table></div></details>
+</figure>
+
+<h2>En todos los municipios</h2>
+<p data-tipo="dato">Contando todos los municipios, el PP fue la lista más votada en 3.373 y el PSOE, en 2.426: 947 más para el PP. En 2019 ya iba delante, pero por menos: 2.945 frente a 2.762. En los municipios donde ganó el PP viven 22,7 millones de personas; donde ganó el PSOE, 14,4 millones.</p>
+<p data-tipo="dato">El 29N, en las generales, el PP fue el más votado en 4.569 municipios y el PSOE, en 2.451. Vox, en 78; en las municipales de 2023, en 31.</p>
+<figure>
+<figcaption><span class="t">Todos los municipios</span><span class="s">Municipios donde cada partido fue la lista más votada (en los de listas abiertas, la de más concejales)</span></figcaption>
+<div class="chart"><svg viewBox="0 0 640 112" role="img" aria-label="Municipios por partido"><text x="162" y="21.0" text-anchor="end" class="lab">PP · 2019</text><rect x="170" y="8" width="336.6" height="17" fill="#9cc4e8" rx="2"><title>PP · 2019: 2.945</title></rect><text x="512.6" y="21.0">2.945</text><text x="162" y="47.0" text-anchor="end" class="lab">PP · 2023</text><rect x="170" y="34" width="385.5" height="17" fill="var(--pp)" rx="2"><title>PP · 2023: 3.373</title></rect><text x="561.5" y="47.0">3.373</text><text x="162" y="73.0" text-anchor="end" class="lab">PSOE · 2019</text><rect x="170" y="60" width="315.7" height="17" fill="#f0a3a0" rx="2"><title>PSOE · 2019: 2.762</title></rect><text x="491.7" y="73.0">2.762</text><text x="162" y="99.0" text-anchor="end" class="lab">PSOE · 2023</text><rect x="170" y="86" width="277.3" height="17" fill="var(--psoe)" rx="2"><title>PSOE · 2023: 2.426</title></rect><text x="453.3" y="99.0">2.426</text></svg></div>
+
+<div class="src">Fuente: Ministerio del Interior, ficheros oficiales de las municipales del 26 de mayo de 2019 y del 28 de mayo de 2023 (candidaturas, votos y concejales de cada municipio). Partido de cada lista según el código nacional de Interior. Cálculo propio.</div><details><summary>Ver la tabla</summary><div class="tbl"><table><thead><tr><th>Lista más votada</th><th class="n">2019</th><th class="n">2023</th><th class="n">29N (generales)</th></tr></thead><tbody><tr><td>PP</td><td class="n">2.945</td><td class="n">3.373</td><td class="n">4.569</td></tr><tr><td>PSOE</td><td class="n">2.762</td><td class="n">2.426</td><td class="n">2.451</td></tr><tr><td>Vox</td><td class="n">6</td><td class="n">31</td><td class="n">78</td></tr><tr><td>Ciudadanos</td><td class="n">148</td><td class="n">39</td><td class="n">–</td></tr></tbody></table></div></details>
+</figure>
+
+<p data-tipo="contexto">Ser la lista más votada no es tener la alcaldía. Si ninguna lista tiene la mayoría absoluta, el alcalde sale de los pactos del pleno, y solo si nadie suma la mitad más uno lo es el cabeza de la lista más votada (Ley Electoral, art. 196). Las mayorías absolutas de 2023, en <a href="https://mapaelectoral.es/actualidad/mayorias-absolutas-ayuntamientos-23m/">esta pieza</a>.</p>
+<h2>Preguntas frecuentes</h2>
+<div class="faq"><h3>¿En cuántas capitales ganó el PP las municipales de 2023?</h3><p>Fue la lista más votada en 30 de las 52. El PSOE, en 14.</p><h3>¿En cuántos municipios fue el PP la lista más votada?</h3><p>En 3.373, frente a 2.426 del PSOE.</p></div>
+<p><a href="https://mapaelectoral.es/actualidad/rarezas-municipales-autonomicas-2023-23m/">Las rarezas de 2023</a> · <a href="https://mapaelectoral.es/actualidad/calendario-elecciones-mayo-2027-23m/">El calendario del 23-M</a> · <a href="https://mapaelectoral.es/actualidad/municipios-psoe-municipales-pp-29n-23m/">Del PSOE al PP, municipio a municipio</a></p><div class="foot">Fuente: Ministerio del Interior, ficheros oficiales de las municipales del 26 de mayo de 2019 y del 28 de mayo de 2023 (candidaturas, votos y concejales de cada municipio). Partido de cada lista según el código nacional de Interior. Cálculo propio.</div>
+</main>
+<script>/* Gráficos en SVG estático: sin interacción */</script>

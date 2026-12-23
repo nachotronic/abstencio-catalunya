@@ -1,0 +1,176 @@
+{
+  "pieza": "concejalas-psoe-pp-vox-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El 43,5 % de los concejales",
+      "cifra": "43,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['43,5'] * 1"
+    },
+    {
+      "texto": "son mujeres; en el PP, el 37,1 %, y en Vox, el 32,7",
+      "cifra": "37,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['37,1'] * 1"
+    },
+    {
+      "texto": "PP, el 37,1 %, y en Vox, el 32,7 %",
+      "cifra": "32,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['32,7'] * 1"
+    },
+    {
+      "texto": "paridad: allí las mujeres son el 36,4 % de los concejales.",
+      "cifra": "36,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['36,4'] * 1"
+    },
+    {
+      "texto": "De los 66.976 concejales elegidos",
+      "cifra": "66.976",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['66.976'] * 1"
+    },
+    {
+      "texto": "las municipales de 2023, 27.209 son mujeres: el 40,6",
+      "cifra": "27.209",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['27.209'] * 1"
+    },
+    {
+      "texto": "2023, 27.209 son mujeres: el 40,6 %. En el PSOE son el",
+      "cifra": "40,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['40,6'] * 1"
+    },
+    {
+      "texto": "40,6 %. En el PSOE son el 43,5 % de sus concejales;",
+      "cifra": "43,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['43,5'] * 1"
+    },
+    {
+      "texto": "concejales; en el PP, el 37,1 %, y en Vox, el 32,7",
+      "cifra": "37,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['37,1'] * 1"
+    },
+    {
+      "texto": "PP, el 37,1 %, y en Vox, el 32,7 %. Los tres tienen más",
+      "cifra": "32,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['32,7'] * 1"
+    },
+    {
+      "texto": "que en 2019, cuando eran el 41,9 %, el 33,9 % y el 29,1",
+      "cifra": "41,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['41,9'] * 1"
+    },
+    {
+      "texto": "cuando eran el 41,9 %, el 33,9 % y el 29,1 %.",
+      "cifra": "33,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['33,9'] * 1"
+    },
+    {
+      "texto": "el 41,9 %, el 33,9 % y el 29,1 %.",
+      "cifra": "29,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['29,1'] * 1"
+    },
+    {
+      "texto": "habitantes, las mujeres son el 46,5 % de los concejales;",
+      "cifra": "46,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['46,5'] * 1"
+    },
+    {
+      "texto": "los de 3.000 o menos, el 36,4 %. En los grandes, el",
+      "cifra": "36,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['36,4'] * 1"
+    },
+    {
+      "texto": "%. En los grandes, el PP (45,9 %) está cerca del PSOE",
+      "cifra": "45,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['45,9'] * 1"
+    },
+    {
+      "texto": "(45,9 %) está cerca del PSOE (48,8 %). En los pequeños,",
+      "cifra": "48,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['48,8'] * 1"
+    },
+    {
+      "texto": "los pequeños, el PP baja al 32,1 % y el PSOE, al 39,6",
+      "cifra": "32,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['32,1'] * 1"
+    },
+    {
+      "texto": "baja al 32,1 % y el PSOE, al 39,6 %. El PP tiene 14.905",
+      "cifra": "39,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['39,6'] * 1"
+    },
+    {
+      "texto": "PSOE, al 39,6 %. El PP tiene 14.905 concejales en esos municipios,",
+      "cifra": "14.905",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/concejalas-psoe-pp-vox-23m.json')['texto']['14.905'] * 1"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "diferencia está en los pueblos de 3.000 habitantes o menos,",
+      "motivo": "umbral de población de la ley de paridad"
+    },
+    {
+      "texto": "y en Vox, el 32,7 %. Los tres tienen más concejalas",
+      "motivo": "partidos nombrados en la misma frase"
+    },
+    {
+      "texto": "los municipios de más de 5.000 habitantes, las mujeres",
+      "motivo": "umbral de población de la ley de paridad o tramo de tamaño"
+    },
+    {
+      "texto": "los concejales; en los de 3.000 o menos, el 36,4 %.",
+      "motivo": "umbral de población de la ley de paridad"
+    },
+    {
+      "texto": "municipios, casi dos de cada tres de los suyos.",
+      "motivo": "partidos nombrados en la misma frase"
+    },
+    {
+      "texto": "salvo en los municipios de 3.000 habitantes o menos (Ley",
+      "motivo": "umbral de población de la ley de paridad"
+    },
+    {
+      "texto": "los municipios de más de 5.000 habitantes; en los de",
+      "motivo": "umbral de población de la ley de paridad o tramo de tamaño"
+    },
+    {
+      "texto": "5.000 habitantes; en los de 3.000 a 5.000 sigue la regla",
+      "motivo": "umbral de población de la ley de paridad"
+    },
+    {
+      "texto": "habitantes; en los de 3.000 a 5.000 sigue la regla del 40",
+      "motivo": "umbral de población de la ley de paridad o tramo de tamaño"
+    },
+    {
+      "texto": "regla del 40 %, y en los de 3.000 o menos sigue sin exigirse",
+      "motivo": "umbral de población de la ley de paridad"
+    },
+    {
+      "texto": "lista tuviera al menos un 40 % de cada sexo, salvo",
+      "motivo": "regla legal del 40 % de cada sexo"
+    },
+    {
+      "texto": "habitantes o menos (Ley Orgánica 3/2007). Para el 23-M",
+      "motivo": "número y año de la ley"
+    },
+    {
+      "texto": "Orgánica 3/2007). Para el 23-M de 2027 cambia: la",
+      "motivo": "número de la ley"
+    },
+    {
+      "texto": "2027 cambia: la Ley Orgánica 2/2024 obliga a listas",
+      "motivo": "número y año de la ley"
+    },
+    {
+      "texto": "5.000 sigue la regla del 40 %, y en los de 3.000",
+      "motivo": "regla legal del 40 % de cada sexo"
+    }
+  ],
+  "permitir_espana": [],
+  "ignorar_calidad": [
+    {
+      "texto": "9.050",
+      "motivo": "la última fila son todos los concejales de todos los partidos, no la suma de PSOE, PP y Vox"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "pieza": "podemos-sin-concejales-capitales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "En Madrid sacó el 4,9 %, a 0,1 puntos de la",
+      "cifra": "4,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['4,9'] * 1"
+    },
+    {
+      "texto": "En Madrid sacó el 4,9 %, a 0,1 puntos de la barrera;",
+      "cifra": "0,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['0,1'] * 1"
+    },
+    {
+      "texto": "barrera; en Zaragoza, el 4,5 %. En 2019 tenía concejales",
+      "cifra": "4,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['4,5'] * 1"
+    },
+    {
+      "texto": "En Madrid, Podemos-IU sacó 80.219 votos, el 4,9 % de los",
+      "cifra": "80.219",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['80.219'] * 1"
+    },
+    {
+      "texto": "Podemos-IU sacó 80.219 votos, el 4,9 % de los válidos: a",
+      "cifra": "4,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['4,9'] * 1"
+    },
+    {
+      "texto": "el 4,9 % de los válidos: a 0,1 puntos de la barrera",
+      "cifra": "0,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['0,1'] * 1"
+    },
+    {
+      "texto": "En Zaragoza se quedó en el 4,5 % y en Valencia, en",
+      "cifra": "4,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['4,5'] * 1"
+    },
+    {
+      "texto": "4,5 % y en Valencia, en el 2,3 %. En 13 municipios",
+      "cifra": "2,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['2,3'] * 1"
+    },
+    {
+      "texto": "listas con Podemos sacaron 603 concejales con 887 listas",
+      "cifra": "603",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['603'] * 1"
+    },
+    {
+      "texto": "sacaron 603 concejales con 887 listas en 2023, frente",
+      "cifra": "887",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['887'] * 1"
+    },
+    {
+      "texto": "listas en 2023, frente a 800 con 901 en 2019.",
+      "cifra": "800",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['800'] * 1"
+    },
+    {
+      "texto": "en 2023, frente a 800 con 901 en 2019.",
+      "cifra": "901",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/podemos-sin-concejales-capitales-23m.json')['texto']['901'] * 1"
+    },
+    {
+      "texto": "quedaron sin concejales en 28 de las 49 capitales",
+      "cifra": "28",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_lista'] - json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_concejal']"
+    },
+    {
+      "texto": "sin concejales en 28 de las 49 capitales donde se presentaron",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_lista']"
+    },
+    {
+      "texto": "2019 tenía concejales en 36 capitales; en 2023,",
+      "cifra": "36",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_concejal_2019']"
+    },
+    {
+      "texto": "36 capitales; en 2023, en 21.",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_concejal']"
+    },
+    {
+      "texto": "nombre se presentaron en 49 de las 52 capitales",
+      "cifra": "49",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_lista']"
+    },
+    {
+      "texto": "quedaron sin concejales en 28. En 2019 tenían concejales",
+      "cifra": "28",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_lista'] - json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_concejal']"
+    },
+    {
+      "texto": "2019 tenían concejales en 36 capitales; en 2023,",
+      "cifra": "36",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_concejal_2019']"
+    },
+    {
+      "texto": "36 capitales; en 2023, en 21. En las capitales pasaron",
+      "cifra": "21",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_concejal']"
+    },
+    {
+      "texto": "las capitales pasaron de 85 concejales a 32.",
+      "cifra": "85",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_concejales_2019']"
+    },
+    {
+      "texto": "pasaron de 85 concejales a 32.",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['capitales_concejales']"
+    },
+    {
+      "texto": "Valencia, en el 2,3 %. En 13 municipios grandes se",
+      "cifra": "13",
+      "calculo": "len([r for r in json('actualidad/src/resumenes/datos/partidos_23m.json')['podemos']['fuera'] if r[4] >= 4])"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "presentaron en 49 de las 52 capitales y se quedaron",
+      "motivo": "número fijo de capitales (50 provincias, Ceuta y Melilla)"
+    },
+    {
+      "texto": "puntos de la barrera del 5 % que hace falta para",
+      "motivo": "barrera legal del 5 % (Ley Electoral, art. 180)"
+    },
+    {
+      "texto": "quedaron entre el 4 % y el 5 %.",
+      "motivo": "barrera legal del 5 % (Ley Electoral, art. 180)"
+    },
+    {
+      "texto": "Luis Martínez-Almeida, con 29 de los 57 concejales.",
+      "motivo": "concejales del PP en el Ayuntamiento de Madrid en 2023 (fichero oficial de Interior)"
+    },
+    {
+      "texto": "Martínez-Almeida, con 29 de los 57 concejales.",
+      "motivo": "concejales del Ayuntamiento de Madrid"
+    },
+    {
+      "texto": "votos válidos (barrera del 5 %)",
+      "motivo": "barrera legal del 5 % (Ley Electoral, art. 180)"
+    },
+    {
+      "texto": "ayuntamiento (Ley Electoral, art. 180). En Zaragoza se quedó",
+      "motivo": "número de artículo de la Ley Electoral"
+    },
+    {
+      "texto": "grandes se quedaron entre el 4 % y el 5 %.",
+      "motivo": "umbral elegido por la pieza"
+    }
+  ],
+  "permitir_espana": []
+}

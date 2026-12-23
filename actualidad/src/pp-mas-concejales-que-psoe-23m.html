@@ -1,0 +1,80 @@
+<title>Los partidos en los ayuntamientos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8; --acc:#a2275f;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+  --pp:#1d84ce;--psoe:#e30613;--vox:#5ac035;--sumar:#a2275f;--pod:#6a3d9a;--erc:#f5b324;--junts:#20c0b2;--pnv:#2b8a3e;
+  --bildu:#a5c400;--bng:#7ab8e6;--cc:#f7d417;--otros:#b7b1b4;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e; --acc:#d0679a;
+  --pp:#4fa8ea;--psoe:#ff5a5f;--vox:#74d651;--sumar:#d0679a;--pod:#9a72c9;--otros:#5a5458; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e; --acc:#d0679a;
+  --pp:#4fa8ea;--psoe:#ff5a5f;--vox:#74d651;--sumar:#d0679a;--pod:#9a72c9;--otros:#5a5458; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--acc)} a:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}
+blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}
+blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}
+.faq h3{font-size:1.05rem;margin:1.2rem 0 .3rem}
+.resumen{font-family:var(--ui);border:1px solid var(--rule);border-radius:6px;padding:.8rem 1rem;margin:1.6rem 0}
+.resumen b{display:block;margin-bottom:.3rem}
+.resumen ul{margin:0;padding-left:1.1rem} .resumen li{margin-bottom:.25rem}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}}
+</style>
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>El PP tiene 2.634 concejales más que el PSOE; en 2019 era el PSOE el que le sacaba 1.977</h1>
+<p class="dek">En las municipales de 2023, el PP sacó 23.426 concejales y el PSOE, 20.792. En las de 2019, el PSOE tuvo 22.341 y el PP, 20.364.</p>
+<div class="byline">Nacho G. del Álamo · 23 de diciembre de 2026</div>
+
+<p data-tipo="dato">En las municipales del 28 de mayo de 2023 se eligieron 66.976 concejales en toda España. El PP sacó 23.426 y el PSOE, 20.792: 2.634 más para el PP. Cuatro años antes era al revés. En las de 2019, el PSOE tuvo 22.341 concejales y el PP, 20.364: 1.977 más para el PSOE.</p>
+<p data-tipo="dato">El PP ganó 3.062 concejales y el PSOE perdió 1.549. En esos cuatro años, los cambios más grandes fueron los de otros dos partidos: Ciudadanos bajó de 2.787 concejales a 391, y Vox subió de 530 a 1.671.</p>
+<figure>
+<figcaption><span class="t">El PP pasa delante en concejales</span><span class="s">Concejales elegidos en las municipales de 2019 y de 2023, por partido</span></figcaption>
+<div class="chart"><svg viewBox="0 0 640 216" role="img" aria-label="Concejales por partido"><text x="162" y="21.0" text-anchor="end" class="lab">PP · 2019</text><rect x="170" y="8" width="339.4" height="17" fill="#9cc4e8" rx="2"><title>PP · 2019: 20.364</title></rect><text x="515.4" y="21.0">20.364</text><text x="162" y="47.0" text-anchor="end" class="lab">PP · 2023</text><rect x="170" y="34" width="390.4" height="17" fill="var(--pp)" rx="2"><title>PP · 2023: 23.426</title></rect><text x="566.4" y="47.0">23.426</text><text x="162" y="73.0" text-anchor="end" class="lab">PSOE · 2019</text><rect x="170" y="60" width="372.4" height="17" fill="#f0a3a0" rx="2"><title>PSOE · 2019: 22.341</title></rect><text x="548.4" y="73.0">22.341</text><text x="162" y="99.0" text-anchor="end" class="lab">PSOE · 2023</text><rect x="170" y="86" width="346.5" height="17" fill="var(--psoe)" rx="2"><title>PSOE · 2023: 20.792</title></rect><text x="522.5" y="99.0">20.792</text><text x="162" y="125.0" text-anchor="end" class="lab">Vox · 2019</text><rect x="170" y="112" width="8.8" height="17" fill="#a9d08e" rx="2"><title>Vox · 2019: 530</title></rect><text x="184.8" y="125.0">530</text><text x="162" y="151.0" text-anchor="end" class="lab">Vox · 2023</text><rect x="170" y="138" width="27.8" height="17" fill="var(--vox)" rx="2"><title>Vox · 2023: 1.671</title></rect><text x="203.8" y="151.0">1.671</text><text x="162" y="177.0" text-anchor="end" class="lab">Ciudadanos · 2019</text><rect x="170" y="164" width="46.4" height="17" fill="#f5b98a" rx="2"><title>Ciudadanos · 2019: 2.787</title></rect><text x="222.4" y="177.0">2.787</text><text x="162" y="203.0" text-anchor="end" class="lab">Ciudadanos · 2023</text><rect x="170" y="190" width="6.5" height="17" fill="#eb6109" rx="2"><title>Ciudadanos · 2023: 391</title></rect><text x="182.5" y="203.0">391</text></svg></div>
+
+<div class="src">Fuente: Ministerio del Interior, ficheros oficiales de las municipales del 26 de mayo de 2019 y del 28 de mayo de 2023 (candidaturas, votos y concejales de cada municipio). Partido de cada lista según el código nacional de Interior. Cálculo propio.</div><details><summary>Ver la tabla</summary><div class="tbl"><table><thead><tr><th>Partido</th><th class="n">2019</th><th class="n">2023</th><th class="n">Diferencia</th></tr></thead><tbody><tr><td>PP</td><td class="n">20.364</td><td class="n">23.426</td><td class="n">+3.062</td></tr><tr><td>PSOE</td><td class="n">22.341</td><td class="n">20.792</td><td class="n">-1.549</td></tr><tr><td>Vox</td><td class="n">530</td><td class="n">1.671</td><td class="n">+1.141</td></tr><tr><td>Ciudadanos</td><td class="n">2.787</td><td class="n">391</td><td class="n">-2.396</td></tr></tbody></table></div></details>
+</figure>
+
+<h2>Dónde está la diferencia</h2>
+<p data-tipo="dato">El PP tiene al menos un concejal en 6.099 municipios y el PSOE, en 5.757. En 2019 estaban casi empatados: 5.855 y 5.879. El PSOE presentó más listas en las dos elecciones: 7.350 en 2023, frente a 7.007 del PP.</p>
+<p data-tipo="dato">En las capitales, el cambio es aún mayor. El PP pasó de 385 a 557 concejales en las 50 capitales de provincia, Ceuta y Melilla; el PSOE, de 452 a 440. Ciudadanos tenía 157 concejales en las capitales y se quedó con 2.</p>
+<figure>
+<figcaption><span class="t">En las 52 capitales</span><span class="s">Concejales en las capitales de provincia, Ceuta y Melilla, en 2019 y 2023</span></figcaption>
+<div class="chart"><svg viewBox="0 0 640 216" role="img" aria-label="Concejales en las capitales"><text x="162" y="21.0" text-anchor="end" class="lab">PP · 2019</text><rect x="170" y="8" width="256.7" height="17" fill="#9cc4e8" rx="2"><title>PP · 2019: 385</title></rect><text x="432.7" y="21.0">385</text><text x="162" y="47.0" text-anchor="end" class="lab">PP · 2023</text><rect x="170" y="34" width="371.3" height="17" fill="var(--pp)" rx="2"><title>PP · 2023: 557</title></rect><text x="547.3" y="47.0">557</text><text x="162" y="73.0" text-anchor="end" class="lab">PSOE · 2019</text><rect x="170" y="60" width="301.3" height="17" fill="#f0a3a0" rx="2"><title>PSOE · 2019: 452</title></rect><text x="477.3" y="73.0">452</text><text x="162" y="99.0" text-anchor="end" class="lab">PSOE · 2023</text><rect x="170" y="86" width="293.3" height="17" fill="var(--psoe)" rx="2"><title>PSOE · 2023: 440</title></rect><text x="469.3" y="99.0">440</text><text x="162" y="125.0" text-anchor="end" class="lab">Vox · 2019</text><rect x="170" y="112" width="35.3" height="17" fill="#a9d08e" rx="2"><title>Vox · 2019: 53</title></rect><text x="211.3" y="125.0">53</text><text x="162" y="151.0" text-anchor="end" class="lab">Vox · 2023</text><rect x="170" y="138" width="88.7" height="17" fill="var(--vox)" rx="2"><title>Vox · 2023: 133</title></rect><text x="264.7" y="151.0">133</text><text x="162" y="177.0" text-anchor="end" class="lab">Ciudadanos · 2019</text><rect x="170" y="164" width="104.7" height="17" fill="#f5b98a" rx="2"><title>Ciudadanos · 2019: 157</title></rect><text x="280.7" y="177.0">157</text><text x="162" y="203.0" text-anchor="end" class="lab">Ciudadanos · 2023</text><rect x="170" y="190" width="1.5" height="17" fill="#eb6109" rx="2"><title>Ciudadanos · 2023: 2</title></rect><text x="177.3" y="203.0">2</text></svg></div>
+
+<div class="src">Fuente: Ministerio del Interior, ficheros oficiales de las municipales del 26 de mayo de 2019 y del 28 de mayo de 2023 (candidaturas, votos y concejales de cada municipio). Partido de cada lista según el código nacional de Interior. Cálculo propio.</div><details><summary>Ver la tabla</summary><div class="tbl"><table><thead><tr><th>Partido</th><th class="n">2019</th><th class="n">2023</th></tr></thead><tbody><tr><td>PP</td><td class="n">385</td><td class="n">557</td></tr><tr><td>PSOE</td><td class="n">452</td><td class="n">440</td></tr><tr><td>Vox</td><td class="n">53</td><td class="n">133</td></tr><tr><td>Ciudadanos</td><td class="n">157</td><td class="n">2</td></tr></tbody></table></div></details>
+</figure>
+
+<p data-tipo="contexto">Un concejal no es un alcalde: la alcaldía la decide la votación del pleno, y ahí cuentan los pactos. Pero los concejales dicen cuánta gente tiene cada partido en los ayuntamientos, y con ellos se reparten los diputados provinciales: según los concejales de cada partido en cada partido judicial (Ley Electoral, arts. 204 a 206). Las próximas municipales son el 23 de mayo de 2027: <a href="https://mapaelectoral.es/actualidad/calendario-elecciones-mayo-2027-23m/">el calendario, aquí</a>.</p>
+<h2>Preguntas frecuentes</h2>
+<div class="faq"><h3>¿Cuántos concejales tiene el PP?</h3><p>23.426, de los 66.976 que se eligieron en las municipales de 2023, según el fichero oficial de Interior.</p><h3>¿Y el PSOE?</h3><p>20.792. En 2019 tenía 22.341 y era el partido con más concejales.</p></div>
+<p><a href="https://mapaelectoral.es/actualidad/rarezas-municipales-autonomicas-2023-23m/">Las rarezas de 2023</a> · <a href="https://mapaelectoral.es/actualidad/calendario-elecciones-mayo-2027-23m/">El calendario del 23-M</a> · <a href="https://mapaelectoral.es/actualidad/municipios-psoe-municipales-pp-29n-23m/">Del PSOE al PP, municipio a municipio</a></p><div class="foot">Fuente: Ministerio del Interior, ficheros oficiales de las municipales del 26 de mayo de 2019 y del 28 de mayo de 2023 (candidaturas, votos y concejales de cada municipio). Partido de cada lista según el código nacional de Interior. Cálculo propio.</div>
+</main>
+<script>/* Gráficos en SVG estático: sin interacción */</script>

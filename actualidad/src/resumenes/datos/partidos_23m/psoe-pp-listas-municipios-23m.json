@@ -1,0 +1,22 @@
+{
+ "slug": "psoe-pp-listas-municipios-23m",
+ "fecha": "2026-12-23",
+ "titulo": "En 1.077 municipios no se pudo votar al PP en las municipales de 2023; 720 están en Cataluña",
+ "entradilla": "El PSOE presentó lista en 7.356 municipios y el PP, en 7.010. Vox, en 1.923, pero en los grandes: allí vive el 82,1 % del censo.",
+ "antetitulo": "Los partidos en los ayuntamientos",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "Los municipios donde cada partido nacional presentó lista en las municipales de 2023 y en las de 2019, y el censo que cubren.",
+ "limites": "El código nacional deja fuera las coaliciones que Interior cuenta aparte (UPN, Ciudadanos-Tú Aragón y otras); en 2019, el PP de Navarra fue dentro de Navarra Suma. En los municipios de 250 habitantes o menos se vota a personas, no a listas: allí no hay votos de lista, solo concejales.",
+ "calculo": "Concejales, listas y votos de cada candidatura en el fichero oficial de Interior por municipio (06 para las listas cerradas y 12, candidato a candidato, para los municipios de 250 habitantes o menos). Partido de cada lista: su código de acumulación nacional en Interior, que incluye al PSC y a las federaciones del PSOE. Script: actualidad/src/resumenes/partidos_23m.py (datos de partidos_23m_datos.py). Presencia: la lista con el código nacional del partido o una coalición con sus siglas (AV-SLT-PP en Santa Lucía de Tirajana, PSIB-PSOE-EUIB…). Censo: el de las mesas de Interior en 2023.",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2019 y 2023 y generales del 29N"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+   "BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)"
+  ]
+ ]
+}

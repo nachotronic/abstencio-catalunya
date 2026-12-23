@@ -1,0 +1,22 @@
+{
+ "slug": "ciudadanos-concejales-2019-2023-23m",
+ "fecha": "2026-12-23",
+ "titulo": "Ciudadanos pasó de 2.787 concejales a 391 en cuatro años",
+ "entradilla": "En 2019 tenía concejales en 46 capitales; en 2023, en dos: Ciudad Real y Segovia. Su mayor plaza es El Astillero, con 15 de 17 concejales.",
+ "antetitulo": "Los partidos en los ayuntamientos",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "Concejales, listas, votos y alcaldías de Ciudadanos en las municipales de 2019 y de 2023.",
+ "limites": "El código nacional deja fuera las coaliciones que Interior cuenta aparte (UPN, Ciudadanos-Tú Aragón y otras); en 2019, el PP de Navarra fue dentro de Navarra Suma. En los municipios de 250 habitantes o menos se vota a personas, no a listas: allí no hay votos de lista, solo concejales.",
+ "calculo": "Concejales, listas y votos de cada candidatura en el fichero oficial de Interior por municipio (06 para las listas cerradas y 12, candidato a candidato, para los municipios de 250 habitantes o menos). Partido de cada lista: su código de acumulación nacional en Interior, que incluye al PSC y a las federaciones del PSOE. Script: actualidad/src/resumenes/partidos_23m.py (datos de partidos_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2019 y 2023 y generales del 29N"
+  ],
+  [
+   "https://valenciaplaza.com/valenciaplaza/cs-renuncia-a-presentarse-a-las-elecciones-generales-tras-el-fracaso-de-las-municipales-y-autonomicas",
+   "Valencia Plaza, Cs renuncia a presentarse a las elecciones generales (30-5-2023)"
+  ]
+ ]
+}

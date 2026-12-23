@@ -20,10 +20,21 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (863)
+## Pendientes (874)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
+| 2026-12-23 | [`ciudadanos-concejales-2019-2023-23m`](https://mapaelectoral.es/actualidad/ciudadanos-concejales-2019-2023-23m/) | Ciudadanos pasó de 2.787 concejales a 391 en cuatro años | primer gráfico de la pieza |
+| 2026-12-23 | [`concejalas-psoe-pp-vox-23m`](https://mapaelectoral.es/actualidad/concejalas-psoe-pp-vox-23m/) | El 43,5 % de los concejales del PSOE son mujeres; en el PP, el 37,1 %, y en Vox, el 32,7 % | primer gráfico de la pieza |
+| 2026-12-23 | [`podemos-sin-concejales-capitales-23m`](https://mapaelectoral.es/actualidad/podemos-sin-concejales-capitales-23m/) | Las listas de Podemos se quedaron sin concejales en 28 de las 49 capitales donde se presentaron | primer gráfico de la pieza |
+| 2026-12-23 | [`pp-lista-mas-votada-capitales-23m`](https://mapaelectoral.es/actualidad/pp-lista-mas-votada-capitales-23m/) | El PP fue la lista más votada en 30 capitales en 2023; en 2019, el PSOE lo fue en 25 | primer gráfico de la pieza |
+| 2026-12-23 | [`pp-mas-concejales-que-psoe-23m`](https://mapaelectoral.es/actualidad/pp-mas-concejales-que-psoe-23m/) | El PP tiene 2.634 concejales más que el PSOE; en 2019 era el PSOE el que le sacaba 1.977 | primer gráfico de la pieza |
+| 2026-12-23 | [`pp-vox-llave-ayuntamientos-23m`](https://mapaelectoral.es/actualidad/pp-vox-llave-ayuntamientos-23m/) | PP y Vox se necesitaban para la mayoría absoluta en 196 ayuntamientos, con 8,1 millones de vecinos | primer gráfico de la pieza |
+| 2026-12-23 | [`pp-vox-mitad-voto-municipios-29n-23m`](https://mapaelectoral.es/actualidad/pp-vox-mitad-voto-municipios-29n-23m/) | PP y Vox pasaron de la mitad del voto en 3.115 municipios el 29N; en las municipales de 2023, en 1.515 | primer gráfico de la pieza |
+| 2026-12-23 | [`psoe-pp-listas-municipios-23m`](https://mapaelectoral.es/actualidad/psoe-pp-listas-municipios-23m/) | En 1.077 municipios no se pudo votar al PP en las municipales de 2023; 720 están en Cataluña | primer gráfico de la pieza |
+| 2026-12-23 | [`vox-20-por-ciento-sin-lista-23m`](https://mapaelectoral.es/actualidad/vox-20-por-ciento-sin-lista-23m/) | En 1.557 municipios Vox sacó el 20 % o más el 29N y no tuvo lista en las municipales | primer gráfico de la pieza |
+| 2026-12-23 | [`vox-sin-lista-municipios-29n-23m`](https://mapaelectoral.es/actualidad/vox-sin-lista-municipios-29n-23m/) | Vox no tuvo lista en 6.164 municipios en 2023 y allí sacó 605.540 votos el 29N | primer gráfico de la pieza |
+| 2026-12-23 | [`vox-votos-concejales-23m`](https://mapaelectoral.es/actualidad/vox-votos-concejales-23m/) | Vox sacó el 7,2 % de los votos en las municipales y el 2,5 % de los concejales | primer gráfico de la pieza |
 | 2026-12-21 | [`universitarios-extrema-derecha-francia-alemania-italia`](https://mapaelectoral.es/actualidad/universitarios-extrema-derecha-francia-alemania-italia/) | Menos universitarios, más extrema derecha: el patrón de Vox se repite en Francia y Alemania | gráfico |
 | 2026-12-17 | [`almonte-tres-elecciones-tres-ganadores-23m`](https://mapaelectoral.es/actualidad/almonte-tres-elecciones-tres-ganadores-23m/) | Almonte, tres elecciones y tres ganadores: una lista local en las municipales, el PP en las generales de julio y Vox el 29N | primer gráfico de la pieza |
 | 2026-12-17 | [`asturias-barbon-mayoria-escano-podemos-23m`](https://mapaelectoral.es/actualidad/asturias-barbon-mayoria-escano-podemos-23m/) | Asturias: Barbón llegó justo a la mayoría, 23 de 45, gracias al único escaño de Podemos | primer gráfico de la pieza |

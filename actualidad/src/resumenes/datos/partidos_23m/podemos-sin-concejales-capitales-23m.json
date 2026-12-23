@@ -1,0 +1,22 @@
+{
+ "slug": "podemos-sin-concejales-capitales-23m",
+ "fecha": "2026-12-23",
+ "titulo": "Las listas de Podemos se quedaron sin concejales en 28 de las 49 capitales donde se presentaron",
+ "entradilla": "En Madrid sacó el 4,9 %, a 0,1 puntos de la barrera; en Zaragoza, el 4,5 %. En 2019 tenía concejales en 36 capitales; en 2023, en 21.",
+ "antetitulo": "Los partidos en los ayuntamientos",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "Concejales y votos de las listas con Podemos en el nombre en las municipales de 2019 y de 2023, sobre todo en las capitales.",
+ "limites": "El código nacional deja fuera las coaliciones que Interior cuenta aparte (UPN, Ciudadanos-Tú Aragón y otras); en 2019, el PP de Navarra fue dentro de Navarra Suma. En los municipios de 250 habitantes o menos se vota a personas, no a listas: allí no hay votos de lista, solo concejales. Podemos: listas con «PODEM» en las siglas o en el nombre oficial; las coaliciones cambian de una elección a otra.",
+ "calculo": "Concejales, listas y votos de cada candidatura en el fichero oficial de Interior por municipio (06 para las listas cerradas y 12, candidato a candidato, para los municipios de 250 habitantes o menos). Partido de cada lista: su código de acumulación nacional en Interior, que incluye al PSC y a las federaciones del PSOE. Script: actualidad/src/resumenes/partidos_23m.py (datos de partidos_23m_datos.py). Barrera: 5 % de los votos válidos (candidaturas y blancos).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2019 y 2023 y generales del 29N"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+   "BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)"
+  ]
+ ]
+}

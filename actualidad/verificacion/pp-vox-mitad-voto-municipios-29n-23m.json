@@ -1,0 +1,146 @@
+{
+  "pieza": "pp-vox-mitad-voto-municipios-29n-23m",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "pasaron de la mitad del voto en 3.115 municipios el 29N; en",
+      "cifra": "3.115",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['3.115'] * 1"
+    },
+    {
+      "texto": "las municipales de 2023, en 1.515",
+      "cifra": "1.515",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['1.515'] * 1"
+    },
+    {
+      "texto": "Se suman 1.704, entre ellos Valencia,",
+      "cifra": "1.704",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['1.704'] * 1"
+    },
+    {
+      "texto": "Valladolid, Gijón y Elche. En 937 de ellos, el más votado",
+      "cifra": "937",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['937'] * 1"
+    },
+    {
+      "texto": "mitad de los votos válidos en 1.515 de los 5.272 municipios",
+      "cifra": "1.515",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['1.515'] * 1"
+    },
+    {
+      "texto": "votos válidos en 1.515 de los 5.272 municipios de más de",
+      "cifra": "5.272",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['5.272'] * 1"
+    },
+    {
+      "texto": "generales, lo hicieron en 3.115. En esos municipios",
+      "cifra": "3.115",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['3.115'] * 1"
+    },
+    {
+      "texto": "En esos municipios viven 29,2 millones de personas; en los",
+      "cifra": "29,2 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['29,2'] * 1e6"
+    },
+    {
+      "texto": "personas; en los de 2023, 16,1 millones.",
+      "cifra": "16,1 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['16,1'] * 1e6"
+    },
+    {
+      "texto": "Son 1.704 municipios que se suman.",
+      "cifra": "1.704",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['1.704'] * 1"
+    },
+    {
+      "texto": "más grandes, Valencia (del 49,4 % en las municipales",
+      "cifra": "49,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['49,4'] * 1"
+    },
+    {
+      "texto": "49,4 % en las municipales al 53,2 % el 29N), Valladolid",
+      "cifra": "53,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['53,2'] * 1"
+    },
+    {
+      "texto": "el 29N), Valladolid (del 47,9 al 57,6 %), Gijón (del",
+      "cifra": "47,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['47,9'] * 1"
+    },
+    {
+      "texto": "29N), Valladolid (del 47,9 al 57,6 %), Gijón (del 24,7",
+      "cifra": "57,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['57,6'] * 1"
+    },
+    {
+      "texto": "47,9 al 57,6 %), Gijón (del 24,7 al 50,4 %) y Elche (del",
+      "cifra": "24,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['24,7'] * 1"
+    },
+    {
+      "texto": "57,6 %), Gijón (del 24,7 al 50,4 %) y Elche (del 48,8",
+      "cifra": "50,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['50,4'] * 1"
+    },
+    {
+      "texto": "24,7 al 50,4 %) y Elche (del 48,8 al 59,8 %). Solo en",
+      "cifra": "48,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['48,8'] * 1"
+    },
+    {
+      "texto": "50,4 %) y Elche (del 48,8 al 59,8 %). Solo en 104 pasó",
+      "cifra": "59,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['59,8'] * 1"
+    },
+    {
+      "texto": "48,8 al 59,8 %). Solo en 104 pasó lo contrario.",
+      "cifra": "104",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['104'] * 1"
+    },
+    {
+      "texto": "En 937 de esos 1.704 municipios,",
+      "cifra": "937",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['937'] * 1"
+    },
+    {
+      "texto": "En 937 de esos 1.704 municipios, la lista",
+      "cifra": "1.704",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['1.704'] * 1"
+    },
+    {
+      "texto": "2023 fue la del PSOE, y en 367, una lista local o de",
+      "cifra": "367",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['367'] * 1"
+    },
+    {
+      "texto": "sacaron allí de media el 22,6 % de los votos en las",
+      "cifra": "22,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['22,6'] * 1"
+    },
+    {
+      "texto": "De 1.515 a 3.115Municipios de",
+      "cifra": "1.515",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['1.515'] * 1"
+    },
+    {
+      "texto": "Los 1.704 municipios que se sumanMunicipios",
+      "cifra": "1.704",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-mitad-voto-municipios-29n-23m.json')['texto']['1.704'] * 1"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "5.272 municipios de más de 250 habitantes. El 29N,",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
+    },
+    {
+      "texto": "De 1.515 a 3.115Municipios de listas",
+      "motivo": "título del gráfico (las dos cifras se declaran en el texto)"
+    }
+  ],
+  "permitir_espana": []
+}

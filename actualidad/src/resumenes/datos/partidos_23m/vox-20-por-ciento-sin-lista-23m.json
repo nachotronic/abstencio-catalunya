@@ -1,0 +1,22 @@
+{
+ "slug": "vox-20-por-ciento-sin-lista-23m",
+ "fecha": "2026-12-23",
+ "titulo": "En 1.557 municipios Vox sacó el 20 % o más el 29N y no tuvo lista en las municipales",
+ "entradilla": "Son pueblos pequeños: 1.240 tienen 1.000 habitantes o menos. 607 están en Castilla y León. Allí Vox tiene votantes y no tiene concejales.",
+ "antetitulo": "Los partidos en los ayuntamientos",
+ "figura": 1,
+ "lugar": "España",
+ "compara": "El voto a Vox del 29N en los municipios donde no presentó lista en las municipales de 2023.",
+ "limites": "El código nacional deja fuera las coaliciones que Interior cuenta aparte (UPN, Ciudadanos-Tú Aragón y otras); en 2019, el PP de Navarra fue dentro de Navarra Suma. En los municipios de 250 habitantes o menos se vota a personas, no a listas: allí no hay votos de lista, solo concejales. 29N sin voto exterior. En los pueblos muy pequeños, unos pocos votos mueven mucho el porcentaje.",
+ "calculo": "Concejales, listas y votos de cada candidatura en el fichero oficial de Interior por municipio (06 para las listas cerradas y 12, candidato a candidato, para los municipios de 250 habitantes o menos). Partido de cada lista: su código de acumulación nacional en Interior, que incluye al PSC y a las federaciones del PSOE. Script: actualidad/src/resumenes/partidos_23m.py (datos de partidos_23m_datos.py). Porcentajes sobre votos válidos (candidaturas y blancos).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2019 y 2023 y generales del 29N"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+   "BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)"
+  ]
+ ]
+}
