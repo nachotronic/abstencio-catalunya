@@ -1,0 +1,196 @@
+{
+  "pieza": "vox-votos-concejales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Cada concejal le costó 1.035 votos, casi el triple",
+      "cifra": "1.035",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.035'] * 1"
+    },
+    {
+      "texto": "casi el triple que al PP (386) y al PSOE (351). Vox",
+      "cifra": "386",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['386'] * 1"
+    },
+    {
+      "texto": "que al PP (386) y al PSOE (351). Vox se presentó sobre",
+      "cifra": "351",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['351'] * 1"
+    },
+    {
+      "texto": "municipales de 2023, Vox sacó 1.601.947 votos en los municipios",
+      "cifra": "1.601.947",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.601.947'] * 1"
+    },
+    {
+      "texto": "votan con listas cerradas: el 7,2 % de los votos válidos.",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['7,2'] * 1"
+    },
+    {
+      "texto": "66.976 de toda España: el 2,5 %.",
+      "cifra": "2,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['2,5'] * 1"
+    },
+    {
+      "texto": "concejal de Vox le costó 1.035 votos. Al PP, 386, y",
+      "cifra": "1.035",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.035'] * 1"
+    },
+    {
+      "texto": "costó 1.035 votos. Al PP, 386, y al PSOE, 351. Es",
+      "cifra": "386",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['386'] * 1"
+    },
+    {
+      "texto": "votos. Al PP, 386, y al PSOE, 351. Es la cuenta en los",
+      "cifra": "351",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['351'] * 1"
+    },
+    {
+      "texto": "eligen siete, hubo de media 48 votos válidos por concejal;",
+      "cifra": "48",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['48'] * 1"
+    },
+    {
+      "texto": "ciudades de más de 100.000, 4.790. Vox se presentó en",
+      "cifra": "4.790",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['4.790'] * 1"
+    },
+    {
+      "texto": "100.000 habitantes y solo en el 10,9 % de los municipios",
+      "cifra": "10,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['10,9'] * 1"
+    },
+    {
+      "texto": "tercera o la cuarta lista en 1.189 de los 1.655 municipios",
+      "cifra": "1.189",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.189'] * 1"
+    },
+    {
+      "texto": "cuarta lista en 1.189 de los 1.655 municipios de listas",
+      "cifra": "1.655",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.655'] * 1"
+    },
+    {
+      "texto": "concejales. En 2019 sacó 530 concejales con 709 listas;",
+      "cifra": "530",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['530'] * 1"
+    },
+    {
+      "texto": "2019 sacó 530 concejales con 709 listas; en 2023, 1.671",
+      "cifra": "709",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['709'] * 1"
+    },
+    {
+      "texto": "con 709 listas; en 2023, 1.671 con 1.923. En los pueblos",
+      "cifra": "1.671",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.671'] * 1"
+    },
+    {
+      "texto": "listas; en 2023, 1.671 con 1.923. En los pueblos de 250",
+      "cifra": "1.923",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.923'] * 1"
+    },
+    {
+      "texto": "menos presentó candidatos en 268 y sacó 123 concejales.",
+      "cifra": "268",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['268'] * 1"
+    },
+    {
+      "texto": "candidatos en 268 y sacó 123 concejales.",
+      "cifra": "123",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['123'] * 1"
+    },
+    {
+      "texto": "España, incluidos más de seis mil donde no tuvo lista",
+      "condicion": "json('actualidad/src/resumenes/datos/partidos_23m.json')['vox29']['municipios_sin_lista'] > 6000"
+    },
+    {
+      "texto": "Vox sacó el 7,2 % de los votos y el",
+      "cifra": "7,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['7,2'] * 1"
+    },
+    {
+      "texto": "el 7,2 % de los votos y el 2,8 % de los concejales",
+      "cifra": "2,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['2,8'] * 1"
+    },
+    {
+      "texto": "esos mismos municipios sacó 1.548 de los 55.880 concejales:",
+      "cifra": "1.548",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.548'] * 1"
+    },
+    {
+      "texto": "municipios sacó 1.548 de los 55.880 concejales: el 2,8 %.",
+      "cifra": "55.880",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['55.880'] * 1"
+    },
+    {
+      "texto": "los 55.880 concejales: el 2,8 %.",
+      "cifra": "2,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['2,8'] * 1"
+    },
+    {
+      "texto": "votan a personas, Vox tiene 1.671 concejales de los 66.976",
+      "cifra": "1.671",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-votos-concejales-23m.json')['texto']['1.671'] * 1"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "los municipios de más de 250 habitantes, los que",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
+    },
+    {
+      "texto": "según el municipio. En los de 251 a 1.000 habitantes,",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "municipio. En los de 251 a 1.000 habitantes, que eligen",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "1.000 habitantes, que eligen siete, hubo de media 48 votos",
+      "motivo": "concejales que elige un municipio de 251 a 1.000 habitantes (art. 179)"
+    },
+    {
+      "texto": "en las ciudades de más de 100.000, 4.790. Vox se presentó",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "todas las ciudades de más de 100.000 habitantes y solo en",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "10,9 % de los municipios de 251 a 1.000. Sus votos están,",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "de los municipios de 251 a 1.000. Sus votos están, sobre",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "D'Hondt y la barrera del 5 % de cada ayuntamiento",
+      "motivo": "barrera legal del 5 % (Ley Electoral, art. 180)"
+    },
+    {
+      "texto": "1.923. En los pueblos de 250 habitantes o menos presentó",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
+    },
+    {
+      "texto": "de listas cerradas (más de 250 habitantes), municipales",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
+    },
+    {
+      "texto": "ayuntamiento (Ley Electoral, arts. 163 y 180) dan algo más",
+      "motivo": "número de artículo de la Ley Electoral"
+    },
+    {
+      "texto": "(Ley Electoral, arts. 163 y 180) dan algo más de concejales",
+      "motivo": "número de artículo de la Ley Electoral"
+    }
+  ],
+  "permitir_espana": []
+}

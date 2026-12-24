@@ -1,0 +1,78 @@
+<title>Los partidos en los ayuntamientos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8; --acc:#a2275f;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+  --pp:#1d84ce;--psoe:#e30613;--vox:#5ac035;--sumar:#a2275f;--pod:#6a3d9a;--erc:#f5b324;--junts:#20c0b2;--pnv:#2b8a3e;
+  --bildu:#a5c400;--bng:#7ab8e6;--cc:#f7d417;--otros:#b7b1b4;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e; --acc:#d0679a;
+  --pp:#4fa8ea;--psoe:#ff5a5f;--vox:#74d651;--sumar:#d0679a;--pod:#9a72c9;--otros:#5a5458; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e; --acc:#d0679a;
+  --pp:#4fa8ea;--psoe:#ff5a5f;--vox:#74d651;--sumar:#d0679a;--pod:#9a72c9;--otros:#5a5458; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--acc)} a:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}
+blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}
+blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}
+.faq h3{font-size:1.05rem;margin:1.2rem 0 .3rem}
+.resumen{font-family:var(--ui);border:1px solid var(--rule);border-radius:6px;padding:.8rem 1rem;margin:1.6rem 0}
+.resumen b{display:block;margin-bottom:.3rem}
+.resumen ul{margin:0;padding-left:1.1rem} .resumen li{margin-bottom:.25rem}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}}
+</style>
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>El 43,5 % de los concejales del PSOE son mujeres; en el PP, el 37,1 %, y en Vox, el 32,7 %</h1>
+<p class="dek">La diferencia está en los pueblos de 3.000 habitantes o menos, donde la ley no obliga a la paridad: allí las mujeres son el 36,4 % de los concejales.</p>
+<div class="byline">Nacho G. del Álamo · 23 de diciembre de 2026</div>
+
+<p data-tipo="dato">De los 66.976 concejales elegidos en las municipales de 2023, 27.209 son mujeres: el 40,6 %. En el PSOE son el 43,5 % de sus concejales; en el PP, el 37,1 %, y en Vox, el 32,7 %. Los tres tienen más concejalas que en 2019, cuando eran el 41,9 %, el 33,9 % y el 29,1 %.</p>
+<figure>
+<figcaption><span class="t">Concejalas por partido</span><span class="s">Porcentaje de mujeres entre los concejales elegidos, en 2019 y 2023</span></figcaption>
+<div class="chart"><svg viewBox="0 0 640 216" role="img" aria-label="Mujeres concejales"><text x="142" y="21.0" text-anchor="end" class="lab">PSOE · 2019</text><rect x="150" y="8" width="351.7" height="17" fill="#f0a3a0" rx="2"><title>PSOE · 2019: 41,9 %</title></rect><text x="507.7" y="21.0">41,9 %</text><text x="142" y="47.0" text-anchor="end" class="lab">PSOE · 2023</text><rect x="150" y="34" width="365.6" height="17" fill="var(--psoe)" rx="2"><title>PSOE · 2023: 43,5 %</title></rect><text x="521.6" y="47.0">43,5 %</text><text x="142" y="73.0" text-anchor="end" class="lab">PP · 2019</text><rect x="150" y="60" width="284.7" height="17" fill="#9cc4e8" rx="2"><title>PP · 2019: 33,9 %</title></rect><text x="440.7" y="73.0">33,9 %</text><text x="142" y="99.0" text-anchor="end" class="lab">PP · 2023</text><rect x="150" y="86" width="312.0" height="17" fill="var(--pp)" rx="2"><title>PP · 2023: 37,1 %</title></rect><text x="468.0" y="99.0">37,1 %</text><text x="142" y="125.0" text-anchor="end" class="lab">Vox · 2019</text><rect x="150" y="112" width="244.1" height="17" fill="#a9d08e" rx="2"><title>Vox · 2019: 29,1 %</title></rect><text x="400.1" y="125.0">29,1 %</text><text x="142" y="151.0" text-anchor="end" class="lab">Vox · 2023</text><rect x="150" y="138" width="274.5" height="17" fill="var(--vox)" rx="2"><title>Vox · 2023: 32,7 %</title></rect><text x="430.5" y="151.0">32,7 %</text><text x="142" y="177.0" text-anchor="end" class="lab">Total · 2019</text><rect x="150" y="164" width="322.9" height="17" fill="#bbbbbb" rx="2"><title>Total · 2019: 38,4 %</title></rect><text x="478.9" y="177.0">38,4 %</text><text x="142" y="203.0" text-anchor="end" class="lab">Total · 2023</text><rect x="150" y="190" width="341.2" height="17" fill="var(--muted)" rx="2"><title>Total · 2023: 40,6 %</title></rect><text x="497.2" y="203.0">40,6 %</text></svg></div>
+
+<div class="src">Fuente: Ministerio del Interior, ficheros oficiales de las municipales del 26 de mayo de 2019 y del 28 de mayo de 2023 (candidaturas, votos y concejales de cada municipio). Partido de cada lista según el código nacional de Interior. Cálculo propio. Sexo de cada concejal, del fichero de candidatos.</div><details><summary>Ver la tabla</summary><div class="tbl"><table><thead><tr><th>Partido</th><th class="n">Concejalas 2023</th><th class="n">Concejales 2023</th><th class="n">% mujeres 2023</th><th class="n">% mujeres 2019</th></tr></thead><tbody><tr><td>PSOE</td><td class="n">9.050</td><td class="n">20.792</td><td class="n">43,5 %</td><td class="n">41,9 %</td></tr><tr><td>PP</td><td class="n">8.702</td><td class="n">23.426</td><td class="n">37,1 %</td><td class="n">33,9 %</td></tr><tr><td>Vox</td><td class="n">546</td><td class="n">1.671</td><td class="n">32,7 %</td><td class="n">29,1 %</td></tr><tr><td>Todos los partidos</td><td class="n">27.209</td><td class="n">66.976</td><td class="n">40,6 %</td><td class="n">38,4 %</td></tr></tbody></table></div></details>
+</figure>
+
+<h2>La diferencia está en los pueblos</h2>
+<p data-tipo="dato">En los municipios de más de 5.000 habitantes, las mujeres son el 46,5 % de los concejales; en los de 3.000 o menos, el 36,4 %. En los grandes, el PP (45,9 %) está cerca del PSOE (48,8 %). En los pequeños, el PP baja al 32,1 % y el PSOE, al 39,6 %. El PP tiene 14.905 concejales en esos municipios, casi dos de cada tres de los suyos.</p>
+<figure>
+<figcaption><span class="t">Donde la ley obliga y donde no</span><span class="s">Porcentaje de mujeres entre los concejales elegidos en 2023, por tamaño del municipio</span></figcaption>
+<div class="chart"><svg viewBox="0 0 640 242" role="img" aria-label="Mujeres por tamaño"><text x="222" y="21.0" text-anchor="end" class="lab">Hasta 3.000 hab. · PSOE</text><rect x="230" y="8" width="269.6" height="17" fill="var(--psoe)" rx="2"><title>Hasta 3.000 hab. · PSOE: 39,6 %</title></rect><text x="505.6" y="21.0">39,6 %</text><text x="222" y="47.0" text-anchor="end" class="lab">Hasta 3.000 hab. · PP</text><rect x="230" y="34" width="218.4" height="17" fill="var(--pp)" rx="2"><title>Hasta 3.000 hab. · PP: 32,1 %</title></rect><text x="454.4" y="47.0">32,1 %</text><text x="222" y="73.0" text-anchor="end" class="lab">Hasta 3.000 hab. · Vox</text><rect x="230" y="60" width="152.0" height="17" fill="var(--vox)" rx="2"><title>Hasta 3.000 hab. · Vox: 22,4 %</title></rect><text x="388.0" y="73.0">22,4 %</text><text x="222" y="99.0" text-anchor="end" class="lab">De 3.001 a 5.000 hab. · PSOE</text><rect x="230" y="86" width="332.1" height="17" fill="var(--psoe)" rx="2"><title>De 3.001 a 5.000 hab. · PSOE: 48,8 %</title></rect><text x="568.1" y="99.0">48,8 %</text><text x="222" y="125.0" text-anchor="end" class="lab">De 3.001 a 5.000 hab. · PP</text><rect x="230" y="112" width="313.1" height="17" fill="var(--pp)" rx="2"><title>De 3.001 a 5.000 hab. · PP: 46,0 %</title></rect><text x="549.1" y="125.0">46,0 %</text><text x="222" y="151.0" text-anchor="end" class="lab">De 3.001 a 5.000 hab. · Vox</text><rect x="230" y="138" width="216.4" height="17" fill="var(--vox)" rx="2"><title>De 3.001 a 5.000 hab. · Vox: 31,8 %</title></rect><text x="452.4" y="151.0">31,8 %</text><text x="222" y="177.0" text-anchor="end" class="lab">Más de 5.000 hab. · PSOE</text><rect x="230" y="164" width="332.1" height="17" fill="var(--psoe)" rx="2"><title>Más de 5.000 hab. · PSOE: 48,8 %</title></rect><text x="568.1" y="177.0">48,8 %</text><text x="222" y="203.0" text-anchor="end" class="lab">Más de 5.000 hab. · PP</text><rect x="230" y="190" width="312.2" height="17" fill="var(--pp)" rx="2"><title>Más de 5.000 hab. · PP: 45,9 %</title></rect><text x="548.2" y="203.0">45,9 %</text><text x="222" y="229.0" text-anchor="end" class="lab">Más de 5.000 hab. · Vox</text><rect x="230" y="216" width="247.5" height="17" fill="var(--vox)" rx="2"><title>Más de 5.000 hab. · Vox: 36,4 %</title></rect><text x="483.5" y="229.0">36,4 %</text></svg></div>
+
+<div class="src">Fuente: Ministerio del Interior, ficheros oficiales de las municipales del 28 de mayo de 2023 (candidaturas, votos y concejales de cada municipio). Partido de cada lista según el código nacional de Interior. Cálculo propio. Tamaño: padrón a 1-1-2022.</div><details><summary>Ver la tabla</summary><div class="tbl"><table><thead><tr><th>Habitantes</th><th class="n">PSOE</th><th class="n">PP</th><th class="n">Vox</th><th class="n">Todos</th></tr></thead><tbody><tr><td>Hasta 3.000</td><td class="n">39,6 %</td><td class="n">32,1 %</td><td class="n">22,4 %</td><td class="n">36,4 %</td></tr><tr><td>De 3.001 a 5.000</td><td class="n">48,8 %</td><td class="n">46,0 %</td><td class="n">31,8 %</td><td class="n">46,6 %</td></tr><tr><td>Más de 5.000</td><td class="n">48,8 %</td><td class="n">45,9 %</td><td class="n">36,4 %</td><td class="n">46,5 %</td></tr></tbody></table></div></details>
+</figure>
+
+<p data-tipo="contexto">En 2023, la ley obligaba a que cada lista tuviera al menos un 40 % de cada sexo, salvo en los municipios de 3.000 habitantes o menos (<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115">Ley Orgánica 3/2007</a>). Para el 23-M de 2027 cambia: la <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15936">Ley Orgánica 2/2024</a> obliga a listas paritarias, con mujeres y hombres alternados, en los municipios de más de 5.000 habitantes; en los de 3.000 a 5.000 sigue la regla del 40 %, y en los de 3.000 o menos sigue sin exigirse nada.</p>
+<h2>Preguntas frecuentes</h2>
+<div class="faq"><h3>¿Qué porcentaje de concejales son mujeres?</h3><p>El 40,6 % de los elegidos en 2023: 27.209 de 66.976.</p><h3>¿Qué cambia en las listas de 2027?</h3><p>En los municipios de más de 5.000 habitantes, las listas tendrán que alternar mujeres y hombres (Ley Orgánica 2/2024).</p></div>
+<p><a href="https://mapaelectoral.es/actualidad/rarezas-municipales-autonomicas-2023-23m/">Las rarezas de 2023</a> · <a href="https://mapaelectoral.es/actualidad/calendario-elecciones-mayo-2027-23m/">El calendario del 23-M</a> · <a href="https://mapaelectoral.es/actualidad/municipios-psoe-municipales-pp-29n-23m/">Del PSOE al PP, municipio a municipio</a></p><div class="foot">Fuente: Ministerio del Interior, ficheros oficiales de las municipales del 26 de mayo de 2019 y del 28 de mayo de 2023 (candidaturas, votos y concejales de cada municipio). Partido de cada lista según el código nacional de Interior. Cálculo propio.</div>
+</main>
+<script>/* Gráficos en SVG estático: sin interacción */</script>

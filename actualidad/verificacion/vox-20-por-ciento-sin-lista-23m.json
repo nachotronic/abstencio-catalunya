@@ -1,0 +1,162 @@
+{
+  "pieza": "vox-20-por-ciento-sin-lista-23m",
+  "_datos_disponibles": {
+    "D": "dict",
+    "GG": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "En 1.557 municipios Vox sacó",
+      "cifra": "1.557",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['1.557'] * 1"
+    },
+    {
+      "texto": "Son pueblos pequeños: 1.240 tienen 1.000 habitantes",
+      "cifra": "1.240",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['1.240'] * 1"
+    },
+    {
+      "texto": "1.000 habitantes o menos. 607 están en Castilla y",
+      "cifra": "607",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['607'] * 1"
+    },
+    {
+      "texto": "los votos válidos o más en 2.535 municipios. En 1.557",
+      "cifra": "2.535",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['2.535'] * 1"
+    },
+    {
+      "texto": "más en 2.535 municipios. En 1.557 de ellos no tuvo lista",
+      "cifra": "1.557",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['1.557'] * 1"
+    },
+    {
+      "texto": "concejales. Con el 25 % o más hay 574 municipios sin lista",
+      "cifra": "574",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['574'] * 1"
+    },
+    {
+      "texto": "Vox, y con el 30 % o más, 179.",
+      "cifra": "179",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['179'] * 1"
+    },
+    {
+      "texto": "todos son pueblos pequeños: 1.240 tienen 1.000 habitantes",
+      "cifra": "1.240",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['1.240'] * 1"
+    },
+    {
+      "texto": "1.000 habitantes o menos, y 794 de ellos, 250 o menos,",
+      "cifra": "794",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['794'] * 1"
+    },
+    {
+      "texto": "personas y no a listas. Solo 42 pasan de 5.000. 607",
+      "cifra": "42",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['42'] * 1"
+    },
+    {
+      "texto": "listas. Solo 42 pasan de 5.000. 607 están en Castilla y",
+      "cifra": "607",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['607'] * 1"
+    },
+    {
+      "texto": "con más es Salamanca, con 124.",
+      "cifra": "124",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['124'] * 1"
+    },
+    {
+      "texto": "18 de 35 votos válidos, el 51,4 %. En pueblos así, unos",
+      "cifra": "51,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['51,4'] * 1"
+    },
+    {
+      "texto": "suplentes (Ley Electoral, arts. 179, 184 y 187). Que Vox",
+      "cifra": "179",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['179'] * 1"
+    },
+    {
+      "texto": "Dónde estánLos 1.557 municipios donde Vox",
+      "cifra": "1.557",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/vox-20-por-ciento-sin-lista-23m.json')['texto']['1.557'] * 1"
+    },
+    {
+      "texto": "habitantes: Vox sacó el 29N 18 de 35 votos válidos,",
+      "cifra": "18",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['vox29']['record_sin'][0][3]"
+    },
+    {
+      "texto": "habitantes: Vox sacó el 29N 18 de 35 votos válidos, el 51,4",
+      "cifra": "35",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['vox29']['record_sin'][0][5]"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "pueblos pequeños: 1.240 tienen 1.000 habitantes o menos.",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "El 29N, Vox sacó el 20 % de los votos válidos",
+      "motivo": "umbral elegido por la pieza"
+    },
+    {
+      "texto": "pueblos pequeños: 1.240 tienen 1.000 habitantes o menos,",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "o menos, y 794 de ellos, 250 o menos, donde se vota",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
+    },
+    {
+      "texto": "listas. Solo 42 pasan de 5.000. 607 están en Castilla",
+      "motivo": "umbral de población de la ley de paridad o tramo de tamaño"
+    },
+    {
+      "texto": "la Sombría (Burgos), con 57 habitantes: Vox sacó",
+      "motivo": "concejales del Ayuntamiento de Madrid"
+    },
+    {
+      "texto": "En un pueblo de menos de 250 habitantes basta con",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
+    },
+    {
+      "texto": "pocos vecinos; en uno de 1.000, la lista tiene siete",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "de 1.000, la lista tiene siete titulares y suplentes",
+      "motivo": "concejales que elige un municipio de 251 a 1.000 habitantes (art. 179)"
+    },
+    {
+      "texto": "(Ley Electoral, arts. 179, 184 y 187). Que Vox tenga",
+      "motivo": "diputados de PP y Vox en el Congreso tras el 29N (resultado oficial, citado en otras piezas)"
+    },
+    {
+      "texto": "municipios donde Vox sacó el 20 % o más el 29N y no",
+      "motivo": "umbral elegido por la pieza"
+    },
+    {
+      "texto": "tiene concejales. Con el 25 % o más hay 574 municipios",
+      "motivo": "umbral elegido por la pieza"
+    },
+    {
+      "texto": "sin lista de Vox, y con el 30 % o más, 179.",
+      "motivo": "umbral elegido por la pieza"
+    },
+    {
+      "texto": "Electoral, arts. 179, 184 y 187). Que Vox tenga votos",
+      "motivo": "número de artículo de la Ley Electoral"
+    },
+    {
+      "texto": "Por provinciaLas ocho provincias con más municipios",
+      "motivo": "número de filas del gráfico"
+    },
+    {
+      "texto": "municipios Vox sacó el 20 % o más el 29N y no tuvo lista",
+      "motivo": "umbral elegido por la pieza"
+    }
+  ],
+  "permitir_espana": []
+}

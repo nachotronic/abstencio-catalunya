@@ -1,0 +1,189 @@
+{
+  "pieza": "pp-mas-concejales-que-psoe-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "El PP tiene 2.634 concejales más que el",
+      "cifra": "2.634",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['2.634'] * 1"
+    },
+    {
+      "texto": "el PSOE el que le sacaba 1.977",
+      "cifra": "1.977",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['1.977'] * 1"
+    },
+    {
+      "texto": "municipales de 2023, el PP sacó 23.426 concejales y el PSOE,",
+      "cifra": "23.426",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['23.426'] * 1"
+    },
+    {
+      "texto": "23.426 concejales y el PSOE, 20.792. En las de 2019, el",
+      "cifra": "20.792",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['20.792'] * 1"
+    },
+    {
+      "texto": "las de 2019, el PSOE tuvo 22.341 y el PP, 20.364.",
+      "cifra": "22.341",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['22.341'] * 1"
+    },
+    {
+      "texto": "PSOE tuvo 22.341 y el PP, 20.364.",
+      "cifra": "20.364",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['20.364'] * 1"
+    },
+    {
+      "texto": "mayo de 2023 se eligieron 66.976 concejales en toda España.",
+      "cifra": "66.976",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['66.976'] * 1"
+    },
+    {
+      "texto": "en toda España. El PP sacó 23.426 y el PSOE, 20.792: 2.634",
+      "cifra": "23.426",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['23.426'] * 1"
+    },
+    {
+      "texto": "PP sacó 23.426 y el PSOE, 20.792: 2.634 más para el PP.",
+      "cifra": "20.792",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['20.792'] * 1"
+    },
+    {
+      "texto": "23.426 y el PSOE, 20.792: 2.634 más para el PP. Cuatro",
+      "cifra": "2.634",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['2.634'] * 1"
+    },
+    {
+      "texto": "las de 2019, el PSOE tuvo 22.341 concejales y el PP,",
+      "cifra": "22.341",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['22.341'] * 1"
+    },
+    {
+      "texto": "22.341 concejales y el PP, 20.364: 1.977 más para el PSOE.",
+      "cifra": "20.364",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['20.364'] * 1"
+    },
+    {
+      "texto": "concejales y el PP, 20.364: 1.977 más para el PSOE.",
+      "cifra": "1.977",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['1.977'] * 1"
+    },
+    {
+      "texto": "El PP ganó 3.062 concejales y el PSOE",
+      "cifra": "3.062",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['3.062'] * 1"
+    },
+    {
+      "texto": "concejales y el PSOE perdió 1.549. En esos cuatro años,",
+      "cifra": "1.549",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['1.549'] * 1"
+    },
+    {
+      "texto": "partidos: Ciudadanos bajó de 2.787 concejales a 391, y",
+      "cifra": "2.787",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['2.787'] * 1"
+    },
+    {
+      "texto": "bajó de 2.787 concejales a 391, y Vox subió de 530",
+      "cifra": "391",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['391'] * 1"
+    },
+    {
+      "texto": "concejales a 391, y Vox subió de 530 a 1.671.",
+      "cifra": "530",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['530'] * 1"
+    },
+    {
+      "texto": "391, y Vox subió de 530 a 1.671.",
+      "cifra": "1.671",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['1.671'] * 1"
+    },
+    {
+      "texto": "tiene al menos un concejal en 6.099 municipios y el PSOE,",
+      "cifra": "6.099",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['6.099'] * 1"
+    },
+    {
+      "texto": "municipios y el PSOE, en 5.757. En 2019 estaban casi",
+      "cifra": "5.757",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['5.757'] * 1"
+    },
+    {
+      "texto": "2019 estaban casi empatados: 5.855 y 5.879. El PSOE presentó",
+      "cifra": "5.855",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['5.855'] * 1"
+    },
+    {
+      "texto": "estaban casi empatados: 5.855 y 5.879. El PSOE presentó más",
+      "cifra": "5.879",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['5.879'] * 1"
+    },
+    {
+      "texto": "listas en las dos elecciones: 7.350 en 2023, frente a 7.007",
+      "cifra": "7.350",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['7.350'] * 1"
+    },
+    {
+      "texto": "elecciones: 7.350 en 2023, frente a 7.007 del PP.",
+      "cifra": "7.007",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['7.007'] * 1"
+    },
+    {
+      "texto": "aún mayor. El PP pasó de 385 a 557 concejales en",
+      "cifra": "385",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['385'] * 1"
+    },
+    {
+      "texto": "mayor. El PP pasó de 385 a 557 concejales en las 50",
+      "cifra": "557",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['557'] * 1"
+    },
+    {
+      "texto": "Ceuta y Melilla; el PSOE, de 452 a 440. Ciudadanos tenía",
+      "cifra": "452",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['452'] * 1"
+    },
+    {
+      "texto": "Melilla; el PSOE, de 452 a 440. Ciudadanos tenía 157",
+      "cifra": "440",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['440'] * 1"
+    },
+    {
+      "texto": "452 a 440. Ciudadanos tenía 157 concejales en las capitales",
+      "cifra": "157",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['157'] * 1"
+    },
+    {
+      "texto": "capitales y se quedó con 2.",
+      "cifra": "2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-mas-concejales-que-psoe-23m.json')['texto']['2'] * 1"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "PSOE perdió 1.549. En esos cuatro años, los cambios más",
+      "motivo": "años entre las dos elecciones"
+    },
+    {
+      "texto": "385 a 557 concejales en las 50 capitales de provincia,",
+      "motivo": "número fijo de capitales de provincia"
+    },
+    {
+      "texto": "En las 52 capitalesConcejales",
+      "motivo": "número fijo de capitales (50 provincias, Ceuta y Melilla)"
+    },
+    {
+      "texto": "20.792: 2.634 más para el PP. Cuatro años antes era al revés.",
+      "motivo": "«cuatro años» entre 2019 y 2023"
+    },
+    {
+      "texto": "judicial (Ley Electoral, arts. 204 a 206). Las próximas",
+      "motivo": "número de artículo de la Ley Electoral"
+    },
+    {
+      "texto": "(Ley Electoral, arts. 204 a 206). Las próximas municipales",
+      "motivo": "número de artículo de la Ley Electoral"
+    }
+  ],
+  "permitir_espana": []
+}

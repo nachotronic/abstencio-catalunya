@@ -1,0 +1,26 @@
+{
+ "slug": "concejalas-psoe-pp-vox-23m",
+ "fecha": "2026-12-23",
+ "titulo": "El 43,5 % de los concejales del PSOE son mujeres; en el PP, el 37,1 %, y en Vox, el 32,7 %",
+ "entradilla": "La diferencia está en los pueblos de 3.000 habitantes o menos, donde la ley no obliga a la paridad: allí las mujeres son el 36,4 % de los concejales.",
+ "antetitulo": "Los partidos en los ayuntamientos",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "El porcentaje de mujeres entre los concejales de cada partido en las municipales de 2019 y de 2023, por tamaño del municipio.",
+ "limites": "El código nacional deja fuera las coaliciones que Interior cuenta aparte (UPN, Ciudadanos-Tú Aragón y otras); en 2019, el PP de Navarra fue dentro de Navarra Suma. En los municipios de 250 habitantes o menos se vota a personas, no a listas: allí no hay votos de lista, solo concejales. Mide a los concejales elegidos el día de la elección, no a los que se sientan hoy en el pleno tras renuncias y sustituciones.",
+ "calculo": "Concejales, listas y votos de cada candidatura en el fichero oficial de Interior por municipio (06 para las listas cerradas y 12, candidato a candidato, para los municipios de 250 habitantes o menos). Partido de cada lista: su código de acumulación nacional en Interior, que incluye al PSC y a las federaciones del PSOE. Script: actualidad/src/resumenes/partidos_23m.py (datos de partidos_23m_datos.py). Sexo: el del fichero de candidatos de Interior.",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2019 y 2023 y generales del 29N"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115",
+   "BOE, Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres"
+  ],
+  [
+   "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15936",
+   "BOE, Ley Orgánica 2/2024, de representación paritaria"
+  ]
+ ]
+}

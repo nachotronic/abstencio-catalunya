@@ -1,0 +1,34 @@
+{
+ "slug": "pp-vox-llave-ayuntamientos-23m",
+ "fecha": "2026-12-23",
+ "titulo": "PP y Vox se necesitaban para la mayoría absoluta en 200 ayuntamientos, con 8,1 millones de vecinos",
+ "entradilla": "Entre ellos, 17 capitales, de Valencia y Sevilla a Zaragoza. En 102, al PP le faltó un solo concejal. Sumar no fue siempre gobernar juntos.",
+ "antetitulo": "Los partidos en los ayuntamientos",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "Los municipios donde, con los concejales de 2023, PP y Vox sumaban la mayoría absoluta y ninguno la tenía solo.",
+ "limites": "El código nacional deja fuera las coaliciones que Interior cuenta aparte (UPN, Ciudadanos-Tú Aragón y otras); en 2019, el PP de Navarra fue dentro de Navarra Suma. En los municipios de 250 habitantes o menos se vota a personas, no a listas: allí no hay votos de lista, solo concejales. La cuenta es aritmética: no dice quién gobernó. Las listas de gobiernos PP-Vox de la prensa no son completas.",
+ "calculo": "Concejales, listas y votos de cada candidatura en el fichero oficial de Interior por municipio (06 para las listas cerradas y 12, candidato a candidato, para los municipios de 250 habitantes o menos). Partido de cada lista: su código de acumulación nacional en Interior, que incluye al PSC y a las federaciones del PSOE. Script: actualidad/src/resumenes/partidos_23m.py (datos de partidos_23m_datos.py). Mayoría absoluta: la mitad más uno de los concejales del pleno. Cruce con las listas de prensa por el nombre del municipio.",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2019 y 2023 y generales del 29N"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+   "BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)"
+  ],
+  [
+   "https://theobjective.com/espana/politica/2023-06-17/vox-140-ciudades-capitales-provincia/",
+   "The Objective, Vox entra en 140 gobiernos municipales (17-6-2023)"
+  ],
+  [
+   "https://www.publico.es/politica/pp-vox-resisten-mano-97-municipios-censura-cultural-mociones-antiaborto-criminalizacion-burka.html",
+   "Público, PP y Vox gobiernan juntos en 97 municipios (4-4-2026)"
+  ],
+  [
+   "https://www.publico.es/politica/alcaldias-vox-ano-despues-28m-pasado-municipios-gobierna-extrema-derecha.html",
+   "Público, las alcaldías de Vox un año después del 28M"
+  ]
+ ]
+}

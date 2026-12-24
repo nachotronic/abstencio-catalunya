@@ -1,0 +1,161 @@
+{
+  "pieza": "psoe-pp-listas-municipios-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "En 1.077 municipios no se pudo",
+      "cifra": "1.077",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['1.077'] * 1"
+    },
+    {
+      "texto": "las municipales de 2023; 720 están en Cataluña",
+      "cifra": "720",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['720'] * 1"
+    },
+    {
+      "texto": "El PSOE presentó lista en 7.356 municipios y el PP,",
+      "cifra": "7.356",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['7.356'] * 1"
+    },
+    {
+      "texto": "7.356 municipios y el PP, en 7.010. Vox, en 1.923, pero",
+      "cifra": "7.010",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['7.010'] * 1"
+    },
+    {
+      "texto": "el PP, en 7.010. Vox, en 1.923, pero en los grandes:",
+      "cifra": "1.923",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['1.923'] * 1"
+    },
+    {
+      "texto": "los grandes: allí vive el 82,1 % del censo.",
+      "cifra": "82,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['82,1'] * 1"
+    },
+    {
+      "texto": "el PSOE presentó lista en 7.356 de los 8.087 municipios",
+      "cifra": "7.356",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['7.356'] * 1"
+    },
+    {
+      "texto": "presentó lista en 7.356 de los 8.087 municipios que eligieron",
+      "cifra": "8.087",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['8.087'] * 1"
+    },
+    {
+      "texto": "concejales, donde vive el 98,8 % del censo. El PP,",
+      "cifra": "98,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['98,8'] * 1"
+    },
+    {
+      "texto": "98,8 % del censo. El PP, en 7.010, con el 96,5 %. En 1.077",
+      "cifra": "7.010",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['7.010'] * 1"
+    },
+    {
+      "texto": "censo. El PP, en 7.010, con el 96,5 %. En 1.077 municipios",
+      "cifra": "96,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['96,5'] * 1"
+    },
+    {
+      "texto": "7.010, con el 96,5 %. En 1.077 municipios no se pudo",
+      "cifra": "1.077",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['1.077'] * 1"
+    },
+    {
+      "texto": "en coalición; al PSOE, en 731.",
+      "cifra": "731",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['731'] * 1"
+    },
+    {
+      "texto": "municipios sin lista del PP, 720 están en Cataluña, de",
+      "cifra": "720",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['720'] * 1"
+    },
+    {
+      "texto": "están en Cataluña, de sus 947 municipios, y 201 en",
+      "cifra": "947",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['947'] * 1"
+    },
+    {
+      "texto": "de sus 947 municipios, y 201 en Navarra, donde la",
+      "cifra": "201",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['201'] * 1"
+    },
+    {
+      "texto": "sobre todo como UPN. Hay 72 municipios de más de",
+      "cifra": "72",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['72'] * 1"
+    },
+    {
+      "texto": "habitantes sin lista del PP y 5 sin lista del PSOE.",
+      "cifra": "5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['5'] * 1"
+    },
+    {
+      "texto": "mayor sin el PP es Olot, con 36.716 habitantes.",
+      "cifra": "36.716",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['36.716'] * 1"
+    },
+    {
+      "texto": "Vox tuvo lista en 1.923 municipios, frente a",
+      "cifra": "1.923",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['1.923'] * 1"
+    },
+    {
+      "texto": "1.923 municipios, frente a 709 en 2019: pocos, pero",
+      "cifra": "709",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['709'] * 1"
+    },
+    {
+      "texto": "los grandes, donde vive el 82,1 % del censo. Ciudadanos",
+      "cifra": "82,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['82,1'] * 1"
+    },
+    {
+      "texto": "censo. Ciudadanos bajó de 2.108 listas en 2019 a 651.",
+      "cifra": "2.108",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['2.108'] * 1"
+    },
+    {
+      "texto": "de 2.108 listas en 2019 a 651. Las listas con Podemos",
+      "cifra": "651",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['651'] * 1"
+    },
+    {
+      "texto": "o en el nombre llegaron a 887 municipios, con el 66,5",
+      "cifra": "887",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['887'] * 1"
+    },
+    {
+      "texto": "a 887 municipios, con el 66,5 % del censo.",
+      "cifra": "66,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['66,5'] * 1"
+    },
+    {
+      "texto": "municipales de 2023, de los 8.087 que eligieron concejales",
+      "cifra": "8.087",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/psoe-pp-listas-municipios-23m.json')['texto']['8.087'] * 1"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "Hay 72 municipios de más de 5.000 habitantes sin lista",
+      "motivo": "umbral de población de la ley de paridad o tramo de tamaño"
+    },
+    {
+      "texto": "candidatos. Las listas para el 23-M se presentan entre",
+      "motivo": "nombre de la elección"
+    },
+    {
+      "texto": "23-M se presentan entre el 14 y el 19 de abril de",
+      "motivo": "nombre de la elección"
+    },
+    {
+      "texto": "2027 (Ley Electoral, art. 45), según el calendario.",
+      "motivo": "número de artículo de la Ley Electoral"
+    }
+  ],
+  "permitir_espana": []
+}

@@ -1,0 +1,126 @@
+<title>Los partidos en los ayuntamientos</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&family=Barlow+Semi+Condensed:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#fbfaf8; --fg:#1d1a1c; --muted:#5d585b; --rule:#e2dddf; --grid:#ebe7e8; --acc:#a2275f;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --ui:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
+  --pp:#1d84ce;--psoe:#e30613;--vox:#5ac035;--sumar:#a2275f;--pod:#6a3d9a;--erc:#f5b324;--junts:#20c0b2;--pnv:#2b8a3e;
+  --bildu:#a5c400;--bng:#7ab8e6;--cc:#f7d417;--otros:#b7b1b4;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e; --acc:#d0679a;
+  --pp:#4fa8ea;--psoe:#ff5a5f;--vox:#74d651;--sumar:#d0679a;--pod:#9a72c9;--otros:#5a5458; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18161a; --fg:#f1edef; --muted:#b5aeb2; --rule:#343036; --grid:#2c282e; --acc:#d0679a;
+  --pp:#4fa8ea;--psoe:#ff5a5f;--vox:#74d651;--sumar:#d0679a;--pod:#9a72c9;--otros:#5a5458; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--serif);font-size:18px;line-height:1.62}
+main{max-width:46rem;margin:0 auto;padding-block:2.5rem 4rem;padding-inline:16px}
+.draft{font-family:var(--ui);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:.15rem .5rem;border-radius:3px}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.12;font-weight:800;text-wrap:balance;margin:.8rem 0 .9rem}
+.dek{font-size:1.15rem;line-height:1.5;color:var(--muted);margin:0 0 1rem}
+.byline{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.6rem}
+h2{font-size:1.35rem;line-height:1.25;margin:2.4rem 0 .6rem;text-wrap:balance}
+p{margin:0 0 1rem}
+figure{margin:1.8rem 0 2rem;font-family:var(--ui)}
+figcaption .t{font-weight:600;font-size:1.1rem;display:block;line-height:1.25}
+figcaption .s{color:var(--muted);font-size:.98rem;display:block;margin-top:.15rem}
+.src{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+.chart{margin-top:.7rem}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--ui);fill:var(--muted);font-size:13px}
+svg .lab{fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--fg);margin-top:.4rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.tbl{overflow-x:auto} table{border-collapse:collapse;font-family:var(--ui);font-size:.98rem;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--rule)} td.n,th.n{text-align:right}
+details{font-family:var(--ui);margin-top:.5rem} summary{cursor:pointer;color:var(--muted)}
+a{color:var(--acc)} a:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+blockquote.cita{margin:1.8rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--rule)}
+blockquote.cita p{font-size:1.12rem;line-height:1.5;margin:0 0 .4rem}
+blockquote.cita footer{font-family:var(--ui);font-size:.95rem;color:var(--muted)}
+.faq h3{font-size:1.05rem;margin:1.2rem 0 .3rem}
+.resumen{font-family:var(--ui);border:1px solid var(--rule);border-radius:6px;padding:.8rem 1rem;margin:1.6rem 0}
+.resumen b{display:block;margin-bottom:.3rem}
+.resumen ul{margin:0;padding-left:1.1rem} .resumen li{margin-bottom:.25rem}
+.foot{font-family:var(--ui);font-size:.95rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:.8rem}
+@media (max-width:520px){body{font-size:17px}}
+</style>
+<main>
+<span class="draft">Borrador para revisión · no publicado</span>
+<h1>Vox no tuvo lista en 6.164 municipios en 2023 y allí sacó 605.540 votos el 29N</h1>
+<p class="dek">Es el 13,3 % de su voto en las generales. De los 78 municipios donde Vox fue el más votado el 29N, en 38 no se presentó a las municipales.</p>
+<div class="byline">Nacho G. del Álamo · 23 de diciembre de 2026</div>
+<style>
+.m29{position:relative;margin:.6rem 0}.m29 svg{display:block;width:100%;height:auto}.m29 .can{max-width:62%;margin-top:.3rem}
+.m29 path{stroke:var(--bg);stroke-width:.25;stroke-linejoin:round}.m29 path:hover{stroke:var(--fg);stroke-width:.8}.m29 path.mk{stroke:var(--fg);stroke-width:1.5px;vector-effect:non-scaling-stroke}
+.m29 .rot{font-family:var(--ui);font-size:.9rem;color:var(--muted);margin:.2rem 0}
+.m29 .cargando{font-family:var(--ui);color:var(--muted);font-size:.95rem}
+.m29tip{position:absolute;z-index:6;pointer-events:none;background:var(--bg);color:var(--fg);border:1px solid var(--rule);border-radius:6px;
+ box-shadow:0 4px 14px rgba(0,0,0,.18);font-family:var(--ui);font-size:.88rem;line-height:1.3;padding:.45rem .6rem;width:max-content;min-width:15.5rem;max-width:calc(100vw - 1.5rem)}
+.m29tip b{font-size:1rem}.m29tip table{width:100%;border-collapse:collapse;margin-top:.3rem;font-variant-numeric:tabular-nums}
+.m29tip td{padding:.08rem .15rem;border:0;white-space:nowrap}.m29tip td.n{text-align:right}.m29tip i{display:inline-block;width:.65em;height:.65em;border-radius:2px;margin-right:.3em}
+.m29tip .s{color:var(--muted)}
+</style>
+
+<p data-tipo="dato">En las municipales de 2023, Vox presentó lista en 1.923 de los 8.087 municipios que eligieron concejales. En los otros 6.164 no se le pudo votar. El 29N, en las generales, sacó allí 605.540 votos: el 13,3 % de los 4.555.225 que tuvo en España sin contar el voto exterior.</p>
+<p data-tipo="dato">Donde tuvo lista en 2023, Vox sacó el 29N el 16,9 % de los votos válidos. Donde no la tuvo, el 12,2 %: menos, pero no muy lejos.</p>
+<figure>
+<figcaption><span class="t">Con lista y sin lista</span><span class="s">Voto a Vox el 29N, en porcentaje de los votos válidos, según tuviera o no lista en las municipales de 2023</span></figcaption>
+<div class="chart"><svg viewBox="0 0 640 60" role="img" aria-label="Voto a Vox el 29N"><text x="262" y="21.0" text-anchor="end" class="lab">Municipios con lista de Vox en 2023</text><rect x="270" y="8" width="254.0" height="17" fill="var(--vox)" rx="2"><title>Municipios con lista de Vox en 2023: 16,9 %</title></rect><text x="530.0" y="21.0">16,9 %</text><text x="262" y="47.0" text-anchor="end" class="lab">Municipios sin lista de Vox en 2023</text><rect x="270" y="34" width="183.5" height="17" fill="#a9d08e" rx="2"><title>Municipios sin lista de Vox en 2023: 12,2 %</title></rect><text x="459.5" y="47.0">12,2 %</text></svg></div>
+
+<div class="src">Fuente: Ministerio del Interior: municipales del 28 de mayo de 2023 (fichero oficial por municipio) y escrutinio del 29N, sin voto exterior. Cálculo propio.</div><details><summary>Ver la tabla</summary><div class="tbl"><table><thead><tr><th>Municipios</th><th class="n">Número</th><th class="n">Votos a Vox el 29N</th><th class="n">% de válidos</th></tr></thead><tbody><tr><td>Con lista de Vox en 2023</td><td class="n">1.923</td><td class="n">3.949.159</td><td class="n">16,9 %</td></tr><tr><td>Sin lista de Vox en 2023</td><td class="n">6.164</td><td class="n">605.540</td><td class="n">12,2 %</td></tr></tbody></table></div></details>
+</figure>
+
+<h2>Ganó donde no se presentó</h2>
+<p data-tipo="dato">Vox fue el partido más votado el 29N en 78 municipios. En 38 de ellos no tuvo lista en las municipales de 2023.</p>
+<figure>
+<figcaption><span class="t">Los 78 municipios que ganó Vox el 29N</span><span class="s">En verde oscuro, los que no tuvieron lista de Vox en las municipales de 2023; en verde claro, los que sí</span></figcaption>
+<div class="chart"><div class="m29" data-m29="v"></div></div>
+<div class="legend"><span><i class="sw" style="background:var(--vox)"></i>Sin lista de Vox en 2023</span><span><i class="sw" style="background:#a9d08e"></i>Con lista de Vox en 2023</span></div>
+<div class="src">Fuente: Ministerio del Interior: municipales del 28 de mayo de 2023 (fichero oficial por municipio) y escrutinio del 29N, sin voto exterior. Cálculo propio. Toca un municipio para ver sus votos del 29N.</div>
+</figure>
+
+<p data-tipo="dato">Los municipios más grandes donde Vox no se presentó en 2023 están en varias comunidades. En Don Benito (37.310 habitantes) sacó el 29N 4.021 votos, el 17,1 %; en Onda (25.099), 3.466, el 23,2 %; en Narón (38.938), 2.251, el 9,1 %.</p>
+<p data-tipo="contexto">Un voto en unas generales no es un voto en unas municipales: en mayo se vota a vecinos con nombre y apellidos, y en muchos pueblos pequeños el que manda es el candidato. Pero el mapa dice dónde tiene Vox votantes y no tiene concejales. Para presentar lista hace falta reunir candidatos: en un municipio de 1.000 habitantes, siete titulares y sus suplentes (Ley Electoral, arts. 179 y 187).</p>
+<h2>Preguntas frecuentes</h2>
+<div class="faq"><h3>¿En cuántos municipios no se presentó Vox en las municipales de 2023?</h3><p>En 6.164 de los 8.087 que eligieron concejales. Presentó lista en 1.923.</p><h3>¿Cuántos votos sacó Vox el 29N en esos municipios?</h3><p>605.540, el 13,3 % de su voto sin contar el exterior.</p></div>
+<p><a href="https://mapaelectoral.es/actualidad/rarezas-municipales-autonomicas-2023-23m/">Las rarezas de 2023</a> · <a href="https://mapaelectoral.es/actualidad/calendario-elecciones-mayo-2027-23m/">El calendario del 23-M</a> · <a href="https://mapaelectoral.es/actualidad/municipios-psoe-municipales-pp-29n-23m/">Del PSOE al PP, municipio a municipio</a></p><div class="foot">Fuente: Ministerio del Interior: municipales del 28 de mayo de 2023 (fichero oficial por municipio) y escrutinio del 29N, sin voto exterior. Cálculo propio.</div>
+</main>
+<script>const D={"M29":{"v":{"modo":"lista","cods":["10083","10159","10180","10199","16110","16131","16143","16147","16160","16231","17158","17226","18006","19020","19039","19076","19150","19160","19220","19230","19239","19271","19279","19314","19318","19322","19901","21005","22164","23071","24158","29058","29065","29077","34167","34170","37118","38044","40072","40080","42092","42106","42187","43109","44005","44020","44053","44159","44183","44208","44260","44263","44264","45123","45183","45199","45201","46176","47211","47216","50003","50082","50108","50132","50182","50211","50212","04078","04087","04101","04102","04904","05251","09052","09133","09326","09429","09455"],"colores":{"10083":"var(--vox)","10159":"var(--vox)","10180":"#a9d08e","10199":"#a9d08e","16110":"var(--vox)","16131":"var(--vox)","16143":"#a9d08e","16147":"var(--vox)","16160":"var(--vox)","16231":"#a9d08e","17158":"#a9d08e","17226":"#a9d08e","18006":"#a9d08e","19020":"var(--vox)","19039":"#a9d08e","19076":"var(--vox)","19150":"var(--vox)","19160":"#a9d08e","19220":"#a9d08e","19230":"#a9d08e","19239":"#a9d08e","19271":"var(--vox)","19279":"var(--vox)","19314":"var(--vox)","19318":"var(--vox)","19322":"var(--vox)","19901":"var(--vox)","21005":"#a9d08e","22164":"var(--vox)","23071":"#a9d08e","24158":"#a9d08e","29058":"#a9d08e","29065":"var(--vox)","29077":"var(--vox)","34167":"var(--vox)","34170":"#a9d08e","37118":"var(--vox)","38044":"#a9d08e","40072":"var(--vox)","40080":"var(--vox)","42092":"var(--vox)","42106":"var(--vox)","42187":"#a9d08e","43109":"#a9d08e","44005":"var(--vox)","44020":"var(--vox)","44053":"var(--vox)","44159":"#a9d08e","44183":"var(--vox)","44208":"#a9d08e","44260":"var(--vox)","44263":"#a9d08e","44264":"#a9d08e","45123":"#a9d08e","45183":"#a9d08e","45199":"#a9d08e","45201":"#a9d08e","46176":"#a9d08e","47211":"#a9d08e","47216":"var(--vox)","50003":"var(--vox)","50082":"var(--vox)","50108":"var(--vox)","50132":"#a9d08e","50182":"#a9d08e","50211":"var(--vox)","50212":"var(--vox)","04078":"#a9d08e","04087":"#a9d08e","04101":"#a9d08e","04102":"#a9d08e","04904":"var(--vox)","05251":"#a9d08e","09052":"#a9d08e","09133":"var(--vox)","09326":"#a9d08e","09429":"var(--vox)","09455":"#a9d08e"},"extra":{"10083":"Municipales de 2023: sin lista de Vox","10159":"Municipales de 2023: sin lista de Vox","10180":"Municipales de 2023: con lista de Vox","10199":"Municipales de 2023: con lista de Vox","16110":"Municipales de 2023: sin lista de Vox","16131":"Municipales de 2023: sin lista de Vox","16143":"Municipales de 2023: con lista de Vox","16147":"Municipales de 2023: sin lista de Vox","16160":"Municipales de 2023: sin lista de Vox","16231":"Municipales de 2023: con lista de Vox","17158":"Municipales de 2023: con lista de Vox","17226":"Municipales de 2023: con lista de Vox","18006":"Municipales de 2023: con lista de Vox","19020":"Municipales de 2023: sin lista de Vox","19039":"Municipales de 2023: con lista de Vox","19076":"Municipales de 2023: sin lista de Vox","19150":"Municipales de 2023: sin lista de Vox","19160":"Municipales de 2023: con lista de Vox","19220":"Municipales de 2023: con lista de Vox","19230":"Municipales de 2023: con lista de Vox","19239":"Municipales de 2023: con lista de Vox","19271":"Municipales de 2023: sin lista de Vox","19279":"Municipales de 2023: sin lista de Vox","19314":"Municipales de 2023: sin lista de Vox","19318":"Municipales de 2023: sin lista de Vox","19322":"Municipales de 2023: sin lista de Vox","19901":"Municipales de 2023: sin lista de Vox","21005":"Municipales de 2023: con lista de Vox","22164":"Municipales de 2023: sin lista de Vox","23071":"Municipales de 2023: con lista de Vox","24158":"Municipales de 2023: con lista de Vox","29058":"Municipales de 2023: con lista de Vox","29065":"Municipales de 2023: sin lista de Vox","29077":"Municipales de 2023: sin lista de Vox","34167":"Municipales de 2023: sin lista de Vox","34170":"Municipales de 2023: con lista de Vox","37118":"Municipales de 2023: sin lista de Vox","38044":"Municipales de 2023: con lista de Vox","40072":"Municipales de 2023: sin lista de Vox","40080":"Municipales de 2023: sin lista de Vox","42092":"Municipales de 2023: sin lista de Vox","42106":"Municipales de 2023: sin lista de Vox","42187":"Municipales de 2023: con lista de Vox","43109":"Municipales de 2023: con lista de Vox","44005":"Municipales de 2023: sin lista de Vox","44020":"Municipales de 2023: sin lista de Vox","44053":"Municipales de 2023: sin lista de Vox","44159":"Municipales de 2023: con lista de Vox","44183":"Municipales de 2023: sin lista de Vox","44208":"Municipales de 2023: con lista de Vox","44260":"Municipales de 2023: sin lista de Vox","44263":"Municipales de 2023: con lista de Vox","44264":"Municipales de 2023: con lista de Vox","45123":"Municipales de 2023: con lista de Vox","45183":"Municipales de 2023: con lista de Vox","45199":"Municipales de 2023: con lista de Vox","45201":"Municipales de 2023: con lista de Vox","46176":"Municipales de 2023: con lista de Vox","47211":"Municipales de 2023: con lista de Vox","47216":"Municipales de 2023: sin lista de Vox","50003":"Municipales de 2023: sin lista de Vox","50082":"Municipales de 2023: sin lista de Vox","50108":"Municipales de 2023: sin lista de Vox","50132":"Municipales de 2023: con lista de Vox","50182":"Municipales de 2023: con lista de Vox","50211":"Municipales de 2023: sin lista de Vox","50212":"Municipales de 2023: sin lista de Vox","04078":"Municipales de 2023: con lista de Vox","04087":"Municipales de 2023: con lista de Vox","04101":"Municipales de 2023: con lista de Vox","04102":"Municipales de 2023: con lista de Vox","04904":"Municipales de 2023: sin lista de Vox","05251":"Municipales de 2023: con lista de Vox","09052":"Municipales de 2023: con lista de Vox","09133":"Municipales de 2023: sin lista de Vox","09326":"Municipales de 2023: con lista de Vox","09429":"Municipales de 2023: sin lista de Vox","09455":"Municipales de 2023: con lista de Vox"},"etiqueta":"Municipios donde Vox ganó el 29N, con y sin lista de Vox en las municipales de 2023"}}};
+(()=>{const BASE='/actualidad/datos-29n/';let G=null,U=null;
+const fmt=(x,d=1)=>(x/10).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
+const fmn=x=>String(x).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const sg=x=>(x>0?'+':x<0?'−':'')+fmt(Math.abs(x));
+const GG={};const carga=f=>(GG[f]&&U)?Promise.resolve():Promise.all([GG[f]?Promise.resolve(GG[f]):fetch(BASE+f).then(r=>r.json()),U?Promise.resolve(U):fetch(BASE+'municipios.json').then(r=>r.json())]).then(([g,u])=>{GG[f]=g;U=u});
+const iF=k=>U.fams.indexOf(k);
+function pop(c,extra){const m=U.mun[c];if(!m)return'';let h=`<b>${m[0]}</b> <span class="s">· ${m[1]}</span><br>`;
+ h+=`Participación: ${m[3]!=null?fmt(m[3])+' %':'–'}${m[3]!=null&&m[4]!=null?` <span class="s">(${sg(m[3]-m[4])} desde 2023)</span>`:''}`;
+ h+='<table>'+m[5].slice(0,6).map(([i,v,a,b])=>`<tr><td><i style="background:${U.colores[i]}"></i>${/^(08|17|25|43)/.test(c)&&U.fams[i]==='PSOE'?'PSC':U.nombres[i]}</td><td class="n">${fmn(v)}</td><td class="n">${fmt(a)} %</td><td class="n s">${b==null?'':sg(a-b)}</td></tr>`).join('')+'</table>';
+ if(extra)h+=`<div class="s" style="margin-top:.25rem">${extra}</div>`;return h}
+function color(c,o){if(o.colores&&o.colores[c])return o.colores[c];const m=U.mun[c];if(!m||!m[5].length)return'var(--grid)';const md=o.modo;
+ if(md==='ganador'||md==='cambio'||md==='lista'){if(md==='lista'&&!(o.cods||[]).includes(c))return'var(--grid)';
+  if(md==='cambio'&&!(o.cods||[]).includes(c))return'var(--grid)';if(o.c)return o.c;const a=m[5];if(a.length>1&&a[0][1]===a[1][1])return'#8a8486';return U.colores[a[0][0]]}
+ const k=md.split(':')[1],i=iF(k),x=m[5].find(z=>z[0]===i);
+ if(md.startsWith('voto:')){const v=x?x[2]:0,t=o.tramos;let j=0;while(j<t.length&&v>=t[j]*10)j++;return j?`color-mix(in srgb,${U.colores[i]} ${Math.round(100*j/t.length)}%,var(--bg))`:'var(--grid)'}
+ if(md.startsWith('dif:')){if(!x||x[3]==null)return'var(--grid)';const d=x[2]-x[3],t=o.tramos;let j=0;while(j<t.length&&Math.abs(d)>=t[j]*10)j++;
+  return d>=0?`color-mix(in srgb,${U.colores[i]} ${Math.round(100*j/t.length)}%,var(--bg))`:`color-mix(in srgb,#6b6b6b ${Math.round(100*j/t.length)}%,var(--bg))`}
+ if(md==='part'){const v=m[3]||0,t=o.tramos;let j=0;while(j<t.length&&v>=t[j]*10)j++;return`color-mix(in srgb,#3a5a9b ${Math.round(100*j/t.length)}%,var(--bg))`}
+ if(md==='dpart'){if(m[3]==null||m[4]==null)return'var(--grid)';const d=m[3]-m[4],t=o.tramos;let j=0;while(j<t.length&&Math.abs(d)>=t[j]*10)j++;
+  return`color-mix(in srgb,${d>=0?'#2f6db5':'#c0563a'} ${Math.round(100*j/t.length)}%,var(--bg))`}
+ return'var(--grid)'}
+function pinta(box){const o=D.M29[box.dataset.m29];const G=GG[o.geo||'geo.json'];const sol=o.solo?new Set(o.solo):null;const mk=o.marca?new Set(o.marca):null;const svg=(cam,H,cls,et)=>{let s=`<svg class="${cls}" viewBox="0 0 ${G.W} ${H}" role="img" aria-label="${et}">`;
+  const ks=Object.keys(cam);if(mk)ks.sort((x,y)=>mk.has(x)-mk.has(y));for(const c of ks){if(sol&&!sol.has(c.slice(0,2)))continue;s+=`<path data-k="${c}" fill="${color(c,o)}" d="${cam[c]}"${mk&&mk.has(c)?' class="mk"':''}/>`}return s+'</svg>'};
+ let h=svg(G.pen,G.H,'pen',o.etiqueta||'Mapa municipal');if(G.can&&(!sol||[...sol].some(p=>p==='35'||p==='38')))h+='<p class="rot">Canarias</p>'+svg(G.can,G.HC,'can','Canarias');
+ box.innerHTML=h;if(sol){const v=box.querySelector('svg.pen');try{const b=v.getBBox();if(b.width)v.setAttribute('viewBox',`${b.x-2} ${b.y-2} ${b.width+4} ${b.height+4}`)}catch(e){}}const t=document.createElement('div');t.className='m29tip';t.hidden=true;box.appendChild(t);let toque=0;
+ const ver=ev=>{const e=ev.target.closest&&ev.target.closest('[data-k]');if(!e){t.hidden=true;return}const q=ev.touches?ev.touches[0]:ev,r=box.getBoundingClientRect();
+  t.innerHTML=pop(e.dataset.k,(o.extra||{})[e.dataset.k]);t.hidden=false;const w=t.offsetWidth,x=q.clientX-r.left,y=q.clientY-r.top;
+  t.style.left=Math.min(Math.max(x-w/2,0),box.clientWidth-w)+'px';t.style.top=(y>t.offsetHeight+16?y-t.offsetHeight-12:y+18)+'px'};
+ box.addEventListener('mousemove',ver);box.addEventListener('click',ver);box.addEventListener('touchstart',ev=>{toque=Date.now();ver(ev)},{passive:true});
+ box.addEventListener('mouseleave',()=>{if(Date.now()-toque>1000)t.hidden=true})}
+const cajas=[...document.querySelectorAll('[data-m29]')];if(!cajas.length)return;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);carga(D.M29[e.target.dataset.m29].geo||'geo.json').then(()=>pinta(e.target)).catch(()=>{e.target.innerHTML='<p class="cargando">No se ha podido cargar el mapa.</p>'})}}),{rootMargin:'400px'});
+cajas.forEach(b=>{b.innerHTML='<p class="cargando">Cargando el mapa…</p>';io.observe(b)})})();
+</script>
+<script>/* Gráficos en SVG estático: sin interacción */</script>

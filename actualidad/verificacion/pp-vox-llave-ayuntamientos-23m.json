@@ -1,0 +1,127 @@
+{
+  "pieza": "pp-vox-llave-ayuntamientos-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "en 200 ayuntamientos, con 8,1 millones de vecinos",
+      "cifra": "8,1 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-llave-ayuntamientos-23m.json')['texto']['8,1'] * 1e6"
+    },
+    {
+      "texto": "En esos municipios viven 8,1 millones de personas. 71 tienen",
+      "cifra": "8,1 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-llave-ayuntamientos-23m.json')['texto']['8,1'] * 1e6"
+    },
+    {
+      "texto": "para la mayoría absoluta en 200 ayuntamientos, con 8,1",
+      "cifra": "200",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
+    },
+    {
+      "texto": "Entre ellos, 17 capitales, de Valencia",
+      "cifra": "17",
+      "calculo": "len(json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['capitales'])"
+    },
+    {
+      "texto": "y Sevilla a Zaragoza. En 102, al PP le faltó un solo",
+      "cifra": "102",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['falta_uno']"
+    },
+    {
+      "texto": "las municipales de 2023, en 200 ayuntamientos ni el",
+      "cifra": "200",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
+    },
+    {
+      "texto": "8,1 millones de personas. 71 tienen más de 20.000",
+      "cifra": "71",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['mas_20000']"
+    },
+    {
+      "texto": "más de 20.000 habitantes y 17 son capitales: Albacete,",
+      "cifra": "17",
+      "calculo": "len(json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['capitales'])"
+    },
+    {
+      "texto": "En 102 de los 200, al PP le",
+      "cifra": "102",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['falta_uno']"
+    },
+    {
+      "texto": "En 102 de los 200, al PP le faltó un solo",
+      "cifra": "200",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
+    },
+    {
+      "texto": "con nombre en esas listas, 56 están entre los 200",
+      "cifra": "56",
+      "calculo": "len(json('actualidad/src/resumenes/datos/partidos_23m_prensa.json')['coalicion'])"
+    },
+    {
+      "texto": "56 están entre los 200 de esta pieza",
+      "cifra": "200",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
+    },
+    {
+      "texto": "entre los 200 de esta pieza y 5, entre los que rompieron",
+      "cifra": "5",
+      "calculo": "len(json('actualidad/src/resumenes/datos/partidos_23m_prensa.json')['rotos'])"
+    },
+    {
+      "texto": "mayoría absoluta sola en 2.914 municipios.",
+      "cifra": "2.914",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-vox-llave-ayuntamientos-23m.json')['texto']['2.914'] * 1"
+    },
+    {
+      "texto": "votan con listas abiertas: 4 de los 200 son de esos.",
+      "cifra": "4",
+      "calculo": "len(json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['abiertas'])"
+    },
+    {
+      "texto": "listas abiertas: 4 de los 200 son de esos.",
+      "cifra": "200",
+      "calculo": "json('actualidad/src/resumenes/datos/partidos_23m.json')['llave']['n']"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "contó que Vox entraba en 140 equipos de gobierno",
+      "fuente": "https://theobjective.com/espana/politica/2023-06-17/vox-140-ciudades-capitales-provincia/"
+    },
+    {
+      "texto": "de 2026, Público cifró en 97 los municipios donde",
+      "fuente": "https://www.publico.es/politica/pp-vox-resisten-mano-97-municipios-censura-cultural-mociones-antiaborto-criminalizacion-burka.html"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "personas. 71 tienen más de 20.000 habitantes y 17 son",
+      "motivo": "tramo de tamaño del municipio"
+    },
+    {
+      "texto": "equipos de gobierno municipal, cinco de ellos en capitales",
+      "motivo": "capitales nombradas en la misma frase (The Objective)"
+    },
+    {
+      "texto": "El 29N, PP y Vox sumaron 184 de los 350 diputados",
+      "motivo": "diputados de PP y Vox en el Congreso tras el 29N (resultado oficial, citado en otras piezas)"
+    },
+    {
+      "texto": "y Vox sumaron 184 de los 350 diputados del Congreso.",
+      "motivo": "diputados del Congreso"
+    },
+    {
+      "texto": "del pleno en 2023, en los 12 municipios más poblados",
+      "motivo": "número de filas del gráfico"
+    },
+    {
+      "texto": "votada (Ley Electoral, art. 196). En esos municipios,",
+      "motivo": "artículo de la Ley Electoral"
+    },
+    {
+      "texto": "cuenta incluye los pueblos de 250 habitantes o menos,",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
+    }
+  ],
+  "permitir_espana": []
+}

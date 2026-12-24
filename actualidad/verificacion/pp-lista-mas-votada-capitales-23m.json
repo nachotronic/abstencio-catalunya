@@ -1,0 +1,118 @@
+{
+  "pieza": "pp-lista-mas-votada-capitales-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "fue la lista más votada en 30 capitales en 2023; en",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['30'] * 1"
+    },
+    {
+      "texto": "en 2019, el PSOE lo fue en 25",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['25'] * 1"
+    },
+    {
+      "texto": "el PP fue la más votada en 3.373 y el PSOE, en 2.426.",
+      "cifra": "3.373",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['3.373'] * 1"
+    },
+    {
+      "texto": "votada en 3.373 y el PSOE, en 2.426. Allí donde ganó el",
+      "cifra": "2.426",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['2.426'] * 1"
+    },
+    {
+      "texto": "Allí donde ganó el PP viven 22,7 millones de personas.",
+      "cifra": "22,7 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['22,7'] * 1e6"
+    },
+    {
+      "texto": "fue la lista más votada en 30 de las 52 capitales",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['30'] * 1"
+    },
+    {
+      "texto": "y Melilla, y el PSOE, en 14. En 2019 era al revés:",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['14'] * 1"
+    },
+    {
+      "texto": "al revés: el PSOE ganó en 25 y el PP, en 13. En las",
+      "cifra": "25",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['25'] * 1"
+    },
+    {
+      "texto": "PSOE ganó en 25 y el PP, en 13. En las demás ganaron",
+      "cifra": "13",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['13'] * 1"
+    },
+    {
+      "texto": "fue la lista más votada en 3.373 y el PSOE, en 2.426:",
+      "cifra": "3.373",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['3.373'] * 1"
+    },
+    {
+      "texto": "votada en 3.373 y el PSOE, en 2.426: 947 más para el PP.",
+      "cifra": "2.426",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['2.426'] * 1"
+    },
+    {
+      "texto": "3.373 y el PSOE, en 2.426: 947 más para el PP. En 2019",
+      "cifra": "947",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['947'] * 1"
+    },
+    {
+      "texto": "delante, pero por menos: 2.945 frente a 2.762. En los",
+      "cifra": "2.945",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['2.945'] * 1"
+    },
+    {
+      "texto": "por menos: 2.945 frente a 2.762. En los municipios donde",
+      "cifra": "2.762",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['2.762'] * 1"
+    },
+    {
+      "texto": "municipios donde ganó el PP viven 22,7 millones de personas; donde ganó",
+      "cifra": "22,7 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['22,7'] * 1e6"
+    },
+    {
+      "texto": "personas; donde ganó el PSOE, 14,4 millones.",
+      "cifra": "14,4 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['14,4'] * 1e6"
+    },
+    {
+      "texto": "el PP fue el más votado en 4.569 municipios y el PSOE,",
+      "cifra": "4.569",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['4.569'] * 1"
+    },
+    {
+      "texto": "municipios y el PSOE, en 2.451. Vox, en 78; en las",
+      "cifra": "2.451",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['2.451'] * 1"
+    },
+    {
+      "texto": "el PSOE, en 2.451. Vox, en 78; en las municipales",
+      "cifra": "78",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['78'] * 1"
+    },
+    {
+      "texto": "las municipales de 2023, en 31.",
+      "cifra": "31",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_partidos_23m/pp-lista-mas-votada-capitales-23m.json')['texto']['31'] * 1"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "lista más votada en 30 de las 52 capitales de provincia,",
+      "motivo": "número fijo de capitales (50 provincias, Ceuta y Melilla)"
+    },
+    {
+      "texto": "votada (Ley Electoral, art. 196). Las mayorías absolutas",
+      "motivo": "número de artículo de la Ley Electoral"
+    }
+  ],
+  "permitir_espana": []
+}

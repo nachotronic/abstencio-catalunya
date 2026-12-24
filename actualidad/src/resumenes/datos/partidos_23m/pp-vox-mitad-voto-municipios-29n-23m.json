@@ -1,0 +1,18 @@
+{
+ "slug": "pp-vox-mitad-voto-municipios-29n-23m",
+ "fecha": "2026-12-23",
+ "titulo": "PP y Vox pasaron de la mitad del voto en 3.115 municipios el 29N; en las municipales de 2023, en 1.515",
+ "entradilla": "Se suman 1.704, entre ellos Valencia, Valladolid, Gijón y Elche. En 937 de ellos, el más votado en las municipales fue el PSOE.",
+ "antetitulo": "Los partidos en los ayuntamientos",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "La suma del voto de PP y Vox en cada municipio de listas cerradas en las municipales de 2023 y en las generales del 29N.",
+ "limites": "Municipales y generales no son comparables uno a uno: en las municipales hay listas locales y se vota a candidatos a alcalde. 29N sin voto exterior. Solo municipios de más de 250 habitantes.",
+ "calculo": "Concejales, listas y votos de cada candidatura en el fichero oficial de Interior por municipio (06 para las listas cerradas y 12, candidato a candidato, para los municipios de 250 habitantes o menos). Partido de cada lista: su código de acumulación nacional en Interior, que incluye al PSC y a las federaciones del PSOE. Script: actualidad/src/resumenes/partidos_23m.py (datos de partidos_23m_datos.py). Porcentajes sobre votos válidos (candidaturas y blancos). 29N: PP con UPN-PP en Navarra.",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 2019 y 2023 y generales del 29N"
+  ]
+ ]
+}
