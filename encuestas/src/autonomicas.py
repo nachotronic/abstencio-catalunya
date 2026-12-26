@@ -167,6 +167,10 @@ def color(p, encs):
     return '#9a9a9a'
 
 
+# Parlamentos que cambian de tamaño en 2027: la Asamblea de Madrid tiene un diputado por cada 50.000 habitantes (Estatuto,
+# art. 10.2) y con el padrón de 2026 pasa de 135 a 143 (pieza asamblea-madrid-143-diputados-23m). Las encuestas publicadas
+# siguen repartiendo los 135 de 2023, así que cc['escanos'] (con el que se filtran) se queda; esto es lo que se elige en 2027.
+ESCANOS_2027 = {'comunidad-de-madrid': (143, 72)}
 CON_EL = {'PP', 'PSOE', 'PRC', 'FORO'}
 el = lambda p: ('el ' if p in CON_EL else '') + NOMBRE.get(p, p)
 al = lambda p: ('al ' if p in CON_EL else 'a ') + NOMBRE.get(p, p)
@@ -201,6 +205,9 @@ def frase(cc, r):
         t += (f' En escaños, {el(p1)} saca entre {a} y {b} en {"la encuesta que los publica" if k == 1 else f"las {k} encuestas que los publican"}; '
               f'la mayoría absoluta está en {cc["mayoria"]} de {cc["escanos"]}.') if a != b else (
               f' En escaños, {el(p1)} saca {a}; la mayoría absoluta está en {cc["mayoria"]} de {cc["escanos"]}.')
+    if rg and cc['slug'] in ESCANOS_2027:
+        e27, m27 = ESCANOS_2027[cc['slug']]
+        t += f' Las encuestas reparten los {cc["escanos"]} escaños de 2023: en 2027 serán {e27} y la mayoría absoluta estará en {m27}.'
     if n < 3:
         t += f' Con {"una sola encuesta" if n == 1 else "dos encuestas"}, esta cifra es poco más que un dato aislado: la mediana tendrá sentido cuando se publiquen más.'
     return t
@@ -307,6 +314,9 @@ def titular_pieza(ruta):
 def enlaces_23m(slug, prefijo):
     """<li> de «Sigue leyendo» con las piezas del 23-M de la comunidad."""
     out = []
+    if (RAIZ / 'elecciones/autonomicas-2027' / slug / 'index.html').exists():   # página «Elecciones <comunidad> 2027»
+        out.append(f'<li><a href="{prefijo}elecciones/autonomicas-2027/{slug}/"><span class="kicker">Elecciones de 2027</span>'
+                   f'<b>Quién se presenta, encuestas y resultado de 2023</b></a></li>')
     for s in PIEZAS_23M.get(slug, []):
         ruta = f'{s}-municipales-23m'
         tit = titular_pieza(ruta)
@@ -333,7 +343,7 @@ def pagina_ccaa(slug, cc, r, hoy, actual, momento, vecinas):
     n_int = sum(1 for x in encs if x['interna'])
     hist, mapa = PIEZAS[slug]
     faq = [(f'¿Cuándo son las elecciones autonómicas {de(slug, nombre)}?',
-            f'El 23 de mayo de 2027, cuarto domingo de mayo, el mismo día que las municipales en toda España. Se eligen los {cc["escanos"]} escaños de {PARLAMENTO[slug]}; la mayoría absoluta está en {cc["mayoria"]}.'),
+            f'El 23 de mayo de 2027, cuarto domingo de mayo, el mismo día que las municipales en toda España. Se eligen los {ESCANOS_2027.get(slug, (cc["escanos"], cc["mayoria"]))[0]} escaños de {PARLAMENTO[slug]}; la mayoría absoluta está en {ESCANOS_2027.get(slug, (cc["escanos"], cc["mayoria"]))[1]}.'),
            (f'¿Quién ganaría las elecciones en {con_art(slug, nombre)} según las encuestas?', p1),
            ('¿Qué encuestas entran en la mediana?',
             f'La más reciente de cada empresa publicada en los últimos doce meses. No entran los sondeos encargados por un partido ({n_int} de las {len(encs)} encuestas de esta página lo son) '

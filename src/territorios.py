@@ -3955,6 +3955,8 @@ def main():
         f.write_text(html, encoding='utf-8')
     for sec in ('elecciones', 'municipio', 'temas'):   # un sitemap por carpeta: solo puede listar URL de su carpeta
         rutas = sorted(r for r, _ in pags if r.startswith(sec + '/'))
+        if sec == 'elecciones':   # «Elecciones <comunidad> 2027», que escribe src/elecciones_2027.py
+            rutas = sorted(set(rutas) | {f'elecciones/autonomicas-2027/{p.parent.name}/' for p in (ROOT / 'elecciones/autonomicas-2027').glob('*/index.html')})
         (ROOT / sec / 'sitemap.xml').write_text(sitemap(rutas), encoding='utf-8')
     (OUT / 'llms.txt').write_text(llms(resumen), encoding='utf-8')
     portada()

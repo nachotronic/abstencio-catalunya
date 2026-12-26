@@ -363,8 +363,9 @@ C6 = f'''
 <p data-tipo="dato">El Gobierno aprobó el 2 de diciembre las cifras oficiales de población a 1 de enero de 2026 (<a href="{RD_PADRON}">Real Decreto 1089/2026</a>). Según el <a href="{INE_PADRON}">INE</a>, la Comunidad de Madrid tiene {n(MAD[2026])} habitantes. Divididos entre 50.000, salen {E27} diputados: ocho más que los 135 de 2023, que se calcularon con el padrón de 2022 ({n(MAD[2022])} habitantes). La mayoría absoluta pasa de {MAY23} a {MAY27} escaños.</p>
 {g6b}
 <p data-tipo="contexto">El presidente de la Asamblea, Enrique Ossorio, ya había adelantado en julio esa cifra de 143 y que el hemiciclo se ampliaría con diez escaños nuevos, según <a href="{ELESPANOL_ASAMBLEA}">El Español</a>. El número exacto lo fijará el decreto de convocatoria que la presidenta de la Comunidad firmará a finales de marzo, con estas cifras de población.</p>
-<p data-tipo="contexto">Con 135 diputados, el PP de Isabel Díaz Ayuso sacó 71 en 2023, cuatro por encima de la mayoría absoluta (<a href="{W_MAD23}">resultados de 2023</a>). Las encuestas de las autonómicas madrileñas de 2027 están en <a href="{ENC_AUT}comunidad-de-madrid/">esta página</a>.</p>
-'''
+<p data-tipo="contexto">Con 135 diputados, el PP de Isabel Díaz Ayuso sacó 70 en 2023, dos por encima de la mayoría absoluta (<a href="{W_MAD23}">resultados de 2023</a>). Las encuestas de las autonómicas madrileñas de 2027 están en <a href="{ENC_AUT}comunidad-de-madrid/">esta página</a>.</p>
+
+<p data-tipo="dato"><b>Corrección del 21 de diciembre.</b> La primera versión de esta pieza decía que el PP sacó 71 diputados en 2023, cuatro por encima de la mayoría absoluta. Fueron 70, dos por encima de los 68 que la marcaban, según los <a href="https://www.bocm.es/boletin/CM_Orden_BOCM/2023/06/09/BOCM-20230609-72.PDF">resultados oficiales publicados en el BOCM</a>.</p>'''
 Q6 = [('¿Cuántos diputados tendrá la Asamblea de Madrid en 2027?',
        f'{E27}, según las cifras oficiales de población a 1 de enero de 2026 ({n(MAD[2026])} habitantes) y la regla del Estatuto: un diputado por cada 50.000 habitantes o fracción superior a 25.000.'),
       ('¿Cuál será la mayoría absoluta en la Asamblea de Madrid?', f'{MAY27} diputados, frente a los {MAY23} de la legislatura que empezó en 2023.')]
