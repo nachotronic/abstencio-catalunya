@@ -1,0 +1,247 @@
+{
+  "pieza": "despues-municipales-23m-constitucion-alcalde",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "tuvo la mayoría absoluta en 1.369 ayuntamientos, y el",
+      "cifra": "1.369",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['1.369'] * 1"
+    },
+    {
+      "texto": "alcalde lo decidió el pleno. En doce capitales, el elegido",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_NOMAS'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "municipales de mayo de 2023 hubo 5.272 ayuntamientos con listas",
+      "cifra": "5.272",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['5.272'] * 1"
+    },
+    {
+      "texto": "más de 250 habitantes. En 3.903 una lista tuvo la mayoría",
+      "cifra": "3.903",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['3.903'] * 1"
+    },
+    {
+      "texto": "noche electoral. En los otros 1.369 no la tuvo nadie, y",
+      "cifra": "1.369",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['1.369'] * 1"
+    },
+    {
+      "texto": "nadie, y en ellos vive el 55,6 % de la población de",
+      "cifra": "55,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['55,6'] * 1"
+    },
+    {
+      "texto": "1.000 habitantes, solo el 9,6 % se quedó sin mayoría",
+      "cifra": "9,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['9,6'] * 1"
+    },
+    {
+      "texto": "los de más de 100.000, el 64,1 %: 41 de 64. En los",
+      "cifra": "64,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['64,1'] * 1"
+    },
+    {
+      "texto": "más de 100.000, el 64,1 %: 41 de 64. En los ayuntamientos",
+      "cifra": "41",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['alcalde']['N_G100_SIN'] *1"
+    },
+    {
+      "texto": "100.000, el 64,1 %: 41 de 64. En los ayuntamientos",
+      "cifra": "64",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['alcalde']['N_G100'] *1"
+    },
+    {
+      "texto": "más votada fue del PP en 460 y del PSOE en 434; en",
+      "cifra": "460",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['460'] * 1"
+    },
+    {
+      "texto": "del PP en 460 y del PSOE en 434; en 209 fue una lista",
+      "cifra": "434",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['434'] * 1"
+    },
+    {
+      "texto": "460 y del PSOE en 434; en 209 fue una lista local",
+      "cifra": "209",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['209'] * 1"
+    },
+    {
+      "texto": "de la lista más votada en doce. Las más pobladas son",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_NOMAS'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "fue la lista más votada en siete de esas doce y se quedó",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_PSOE_PIERDE'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "más votada en siete de esas doce y se quedó sin la alcaldía:",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_NOMAS'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "Salellas, de Guanyem Girona. En tres capitales gallegas pasó",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_PP_PIERDE'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "Uno de cada cuatro ayuntamientos lo decidió",
+      "cifra": "cuatro",
+      "calculo": "1 / (json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['alcalde']['N_SIN'] /json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['alcalde']['N_CE'] )",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "Doce capitales con otro alcalde",
+      "cifra": "Doce",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_NOMAS'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "Los 1.369 ayuntamientos donde",
+      "cifra": "1.369",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['1.369'] * 1"
+    },
+    {
+      "texto": "Doce capitales, otro alcaldeColor",
+      "cifra": "Doce",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_NOMAS'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "Melilla. En negrita, las doce en las que no coinciden",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_NOMAS'] *1",
+      "tolerancia": 0.5
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "Del 23-M al 12 de junio: cómo",
+      "motivo": "23-M"
+    },
+    {
+      "texto": "Quién será alcalde se sabrá veinte días después. La Ley",
+      "motivo": "art. 195"
+    },
+    {
+      "texto": "de las elecciones» (art. 195). En 2027 ese día cae",
+      "motivo": "artículo"
+    },
+    {
+      "texto": "alcalde, y la regla cabe en tres líneas del artículo",
+      "motivo": "expresión"
+    },
+    {
+      "texto": "tres líneas del artículo 196: pueden ser candidatos",
+      "motivo": "artículo"
+    },
+    {
+      "texto": "listas cerradas, los de más de 250 habitantes. En 3.903",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
+    },
+    {
+      "texto": "cuenta. Entre los municipios de 251 a 1.000 habitantes,",
+      "motivo": "tramo de tamaño"
+    },
+    {
+      "texto": "Entre los municipios de 251 a 1.000 habitantes, solo el",
+      "motivo": "tramo de tamaño"
+    },
+    {
+      "texto": "absoluta; en los de más de 100.000, el 64,1 %: 41 de 64.",
+      "motivo": "tramo de tamaño"
+    },
+    {
+      "texto": "número impar de concejales (3, 5, 7… hasta 25, y en",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "número impar de concejales (3, 5, 7… hasta 25, y en las",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "impar de concejales (3, 5, 7… hasta 25, y en las",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "concejales (3, 5, 7… hasta 25, y en las ciudades de",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "en las ciudades de más de 100.000 habitantes se añade",
+      "motivo": "tramo de tamaño"
+    },
+    {
+      "texto": "aunque haga falta sumar a tres o cuatro listas.",
+      "motivo": "expresión"
+    },
+    {
+      "texto": "haga falta sumar a tres o cuatro listas.",
+      "motivo": "expresión"
+    },
+    {
+      "texto": "En las 50 capitales de provincia,",
+      "motivo": "capitales de provincia"
+    },
+    {
+      "texto": "junio no tiene asegurados los cuatro años. El artículo 197",
+      "motivo": "mandato"
+    },
+    {
+      "texto": "cuatro años. El artículo 197 permite destituirlo",
+      "motivo": "artículo"
+    },
+    {
+      "texto": "queda convocado «para las doce horas del décimo día",
+      "motivo": "cita literal del art. 197"
+    },
+    {
+      "texto": "ese párrafo en su sentencia 134/2025.",
+      "motivo": "número de sentencia"
+    },
+    {
+      "texto": "Tres capitales cambiaron",
+      "motivo": "Pamplona, Jaén y Lugo, citadas una a una"
+    },
+    {
+      "texto": "En los municipios de 100 a 250 habitantes la",
+      "motivo": "umbral legal (art. 196)"
+    },
+    {
+      "texto": "En los municipios de 100 a 250 habitantes la regla",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
+    },
+    {
+      "texto": "candidatos. Según el mismo artículo 196, «pueden ser candidatos",
+      "motivo": "artículo"
+    },
+    {
+      "texto": "sistema mayoritario» (art. 179). Las listas abiertas",
+      "motivo": "artículo"
+    },
+    {
+      "texto": "El 23-M habrá además autonómicas",
+      "motivo": "23-M"
+    },
+    {
+      "texto": "habrá además autonómicas en diez comunidades y en Ceuta",
+      "motivo": "comunidades que votan el 23-M"
+    },
+    {
+      "texto": "el pleno en junio, en las 50 capitales de provincia,",
+      "motivo": "capitales de provincia"
+    }
+  ],
+  "permitir_espana": []
+}

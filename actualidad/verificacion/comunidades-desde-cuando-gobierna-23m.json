@@ -1,0 +1,98 @@
+{
+  "pieza": "comunidades-desde-cuando-gobierna-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "gobierna cada partido en las 12 comunidades del 23-M",
+      "cifra": "12",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_CCAA'] *1"
+    },
+    {
+      "texto": "en Murcia: en mayo serán 32 años. En seis de las",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['comunidades']['AN_comunidad-de-madrid'] *1"
+    },
+    {
+      "texto": "en mayo serán 32 años. En seis de las doce, el gobierno",
+      "cifra": "seis",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_CAMBIO_2023'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "serán 32 años. En seis de las doce, el gobierno cambió",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_CCAA'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "asambleas de Ceuta y Melilla. En tres de ellas gobierna el",
+      "cifra": "tres",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_MAS20'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "cambia, en mayo cumplirá 32 años seguidos en el",
+      "cifra": "32",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['comunidades']['AN_comunidad-de-madrid'] *1"
+    },
+    {
+      "texto": "Vivas preside desde 2001: 26 años en mayo, el mismo",
+      "cifra": "26",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['comunidades']['AN_ceuta'] *1"
+    },
+    {
+      "texto": "PSOE: socialistas han sido siete de sus nueve presidentes,",
+      "cifra": "siete",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['ASTURIAS_PSOE'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "socialistas han sido siete de sus nueve presidentes, y las dos",
+      "cifra": "nueve",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['ASTURIAS_N'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "Cada una de las doce tiene su página de las",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_CCAA'] *1",
+      "tolerancia": 0.5
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "en las 12 comunidades del 23-M",
+      "motivo": "23-M, fecha de las elecciones"
+    },
+    {
+      "texto": "2027 votan sus parlamentos diez comunidades autónomas",
+      "motivo": "comunidades que votan el 23-M (calendario electoral)"
+    },
+    {
+      "texto": "partido desde hace más de veinte años. Los dos casos",
+      "motivo": "umbral redondo"
+    },
+    {
+      "texto": "con mayoría absoluta tras cuatro años de Eduardo de Castro,",
+      "motivo": "mandato 2019-2023 de De Castro"
+    },
+    {
+      "texto": "2019, con un solo diputado de 25.",
+      "motivo": "diputados de la Asamblea de Melilla"
+    },
+    {
+      "texto": "Cuarenta años de presidentesPartido",
+      "motivo": "titular redondo de 1983 a 2027"
+    },
+    {
+      "texto": "ciudad autónoma que vota el 23-M, desde su primer gobierno.",
+      "motivo": "23-M, fecha de las elecciones"
+    },
+    {
+      "texto": "cada comunidad que vota el 23-M; más oscuro, más años",
+      "motivo": "23-M, fecha de las elecciones"
+    }
+  ],
+  "permitir_espana": []
+}

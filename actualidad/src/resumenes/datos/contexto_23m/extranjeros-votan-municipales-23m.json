@@ -1,0 +1,26 @@
+{
+ "slug": "extranjeros-votan-municipales-23m",
+ "fecha": "2026-12-28",
+ "titulo": "Los extranjeros que votan el 23-M: dónde pesan más",
+ "entradilla": "En San Fulgencio eran cuatro de cada diez electores en 2023; en toda España, 415.080, el 1,2 %. Los de la UE tienen hasta el 30 de diciembre para inscribirse para el 23-M; los de otros trece países, hasta el 15 de enero.",
+ "antetitulo": "Los extranjeros en el censo",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "Electores extranjeros en el censo de cada municipio en las municipales de 2019 y 2023, y residentes de países con acuerdo a los que escribe el INE para 2027.",
+ "limites": "Censo de extranjeros del escrutinio de Interior (415.080 en 2023); el INE dio 414.581 antes de las elecciones. Las cartas del INE no son electores: votará quien se inscriba.",
+ "calculo": "Fichero 05 (cols. 158-165) y 11 (137-139) de Interior: censo de extranjeros residentes en el escrutinio, por municipio, sobre el censo de escrutinio.",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 1979 a 2023"
+  ],
+  [
+   "https://www.ine.es/dyngs/Prensa/EM2027CEREUE.htm",
+   "INE, nota de prensa: ciudadanos de la UE en las municipales de 2027 (30-9-2026)"
+  ],
+  [
+   "https://www.ine.es/dyngs/Prensa/EM2027CEREARV.htm",
+   "INE, nota de prensa: acuerdos de reciprocidad de voto (30-11-2026)"
+  ]
+ ]
+}

@@ -1,0 +1,171 @@
+{
+  "pieza": "participacion-avances-horas-municipales-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "14:00 de 2023 había votado el 36,6 % del censo; a las 18:00,",
+      "cifra": "36,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['36,6'] * 1"
+    },
+    {
+      "texto": "del censo; a las 18:00, el 51,4 %, y al cierre, el 63,8",
+      "cifra": "51,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['51,4'] * 1"
+    },
+    {
+      "texto": "el 51,4 %, y al cierre, el 63,8 %. Se votó más temprano",
+      "cifra": "63,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['63,8'] * 1"
+    },
+    {
+      "texto": "de 2023 ya había votado el 36,6 % del censo; a las 18:00,",
+      "cifra": "36,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['36,6'] * 1"
+    },
+    {
+      "texto": "del censo; a las 18:00, el 51,4 %, y al cierre, el 63,8",
+      "cifra": "51,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['51,4'] * 1"
+    },
+    {
+      "texto": "el 51,4 %, y al cierre, el 63,8 %. Dicho de otra forma:",
+      "cifra": "63,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['63,8'] * 1"
+    },
+    {
+      "texto": "votado el equivalente al 57,4 % de todos los que votaron",
+      "cifra": "57,4",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['57,4'] * 1"
+    },
+    {
+      "texto": "14:00 de 2019 había votado el 35,0 % del censo, 1,6 puntos",
+      "cifra": "35,0",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['35,0'] * 1"
+    },
+    {
+      "texto": "votado el 35,0 % del censo, 1,6 puntos menos que en",
+      "cifra": "1,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['1,6'] * 1"
+    },
+    {
+      "texto": "en 2023, y a las 18:00, el 49,8 %. Pero al final de",
+      "cifra": "49,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['49,8'] * 1"
+    },
+    {
+      "texto": "de 2023 fue más baja: el 63,8 %, frente al 65,1 %",
+      "cifra": "63,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['63,8'] * 1"
+    },
+    {
+      "texto": "baja: el 63,8 %, frente al 65,1 % de 2019. Los avances",
+      "cifra": "65,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['65,1'] * 1"
+    },
+    {
+      "texto": "votado el equivalente al 53,9 % de los votantes finales.",
+      "cifra": "53,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['53,9'] * 1"
+    },
+    {
+      "texto": "participación era La Rioja, con el 43,7 %, y la que menos, Melilla,",
+      "cifra": "43,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['43,7'] * 1"
+    },
+    {
+      "texto": "que menos, Melilla, con el 23,2 %.",
+      "cifra": "23,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['23,2'] * 1"
+    },
+    {
+      "texto": "las 14:00 había votado el 46,8 % del censo y al cierre,",
+      "cifra": "46,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['46,8'] * 1"
+    },
+    {
+      "texto": "del censo y al cierre, el 78,6 %. En las ciudades de",
+      "cifra": "78,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['78,6'] * 1"
+    },
+    {
+      "texto": "ciudades de más de 100.000, el 35,7 % a las 14:00 y el 62,1",
+      "cifra": "35,7",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['35,7'] * 1"
+    },
+    {
+      "texto": "el 35,7 % a las 14:00 y el 62,1 % al cierre.",
+      "cifra": "62,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/participacion-avances-horas-municipales-23m.json')['texto']['62,1'] * 1"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "conoce la participación el 23-M y cómo iba en 2023",
+      "motivo": "23-M"
+    },
+    {
+      "texto": "los colegios abrirán a las nueve de la mañana y cerrarán",
+      "motivo": "horario legal (art. 84)"
+    },
+    {
+      "texto": "la mañana y cerrarán a las ocho de la tarde. Es lo que",
+      "motivo": "horario legal (art. 84)"
+    },
+    {
+      "texto": "votación «se iniciará a las nueve horas» y «continuará",
+      "motivo": "horario legal (art. 84)"
+    },
+    {
+      "texto": "sin interrupción hasta las veinte horas» (art. 84). Entre",
+      "motivo": "cita del art. 84"
+    },
+    {
+      "texto": "hasta las veinte horas» (art. 84). Entre medias, el Ministerio",
+      "motivo": "artículo"
+    },
+    {
+      "texto": "municipio. En los de más de 250 habitantes, a las 14:00",
+      "motivo": "umbral de las listas cerradas"
+    },
+    {
+      "texto": "antes se vota. En los de 251 a 1.000 habitantes,",
+      "motivo": "tramo de tamaño"
+    },
+    {
+      "texto": "se vota. En los de 251 a 1.000 habitantes, a las 14:00",
+      "motivo": "tramo de tamaño"
+    },
+    {
+      "texto": "En las ciudades de más de 100.000, el 35,7 % a las 14:00",
+      "motivo": "tramo de tamaño"
+    },
+    {
+      "texto": "esta pieza. La noche del 23-M, el recuento de cada",
+      "motivo": "23-M"
+    },
+    {
+      "texto": "Las tres horas de la jornadaParticipación",
+      "motivo": "las tres horas de los datos"
+    },
+    {
+      "texto": "los municipios de más de 250 habitantes",
+      "motivo": "umbral de las listas cerradas"
+    },
+    {
+      "texto": "los municipios de más de 250 habitantes",
+      "motivo": "umbral de las listas cerradas"
+    },
+    {
+      "texto": "los municipios de más de 250 habitantes. Más oscuro,",
+      "motivo": "umbral de las listas cerradas"
+    },
+    {
+      "texto": "dedo o el ratón para ver las tres horas y 2019",
+      "motivo": "las tres horas de los datos"
+    }
+  ],
+  "permitir_espana": []
+}

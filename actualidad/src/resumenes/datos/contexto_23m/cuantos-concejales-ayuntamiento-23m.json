@@ -1,0 +1,22 @@
+{
+ "slug": "cuantos-concejales-ayuntamiento-23m",
+ "fecha": "2026-12-28",
+ "titulo": "Cuántos concejales elige tu ayuntamiento: de 3 a 59",
+ "entradilla": "Madrid tendrá un concejal por cada 59.095 vecinos. Los municipios de 1.000 habitantes o menos eligen el 38,8 % de los concejales con el 2,9 % de la población.",
+ "antetitulo": "Cuántos concejales",
+ "figura": 1,
+ "lugar": "España",
+ "compara": "Concejales que elige cada municipio el 23-M según su población oficial, y habitantes por concejal en cada tramo de la escala.",
+ "limites": "Escala legal aplicada a todos los municipios: en los de concejo abierto no se eligen concejales. La cifra definitiva de cada municipio la publica el decreto de convocatoria.",
+ "calculo": "Concejales de 2027: art. 179 con el padrón a 1-1-2026 (municipales_23m_datos.py).",
+ "fuentes": [
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+   "BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)"
+  ],
+  [
+   "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458",
+   "BOE, Real Decreto 1089/2026, cifras oficiales de población a 1-1-2026"
+  ]
+ ]
+}

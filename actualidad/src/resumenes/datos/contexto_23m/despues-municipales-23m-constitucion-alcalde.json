@@ -1,0 +1,26 @@
+{
+ "slug": "despues-municipales-23m-constitucion-alcalde",
+ "fecha": "2026-12-28",
+ "titulo": "Del 23-M al 12 de junio: cómo se elige al alcalde si nadie tiene mayoría",
+ "entradilla": "En 2023, ninguna lista tuvo la mayoría absoluta en 1.369 ayuntamientos, y el alcalde lo decidió el pleno. En doce capitales, el elegido no era de la lista más votada.",
+ "antetitulo": "Cómo se elige al alcalde",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "La regla de elección del alcalde y el resultado de 2023: ayuntamientos con y sin mayoría absoluta, y lista más votada frente a alcalde en las 52 capitales.",
+ "limites": "Mayoría absoluta: la de concejales de una lista en el reparto oficial. Los alcaldes de las capitales salen de las piezas de cada ciudad (Wikipedia y webs municipales); no hay un registro oficial de alcaldes al día para todos los municipios.",
+ "calculo": "Concejales y listas de cada municipio: fichero oficial de Interior de 2023 (municipales_23m_datos.py). Lista más votada en cada capital: la de más votos; alcalde de 2023: el elegido en la constitución de junio.",
+ "fuentes": [
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+   "BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)"
+  ],
+  [
+   "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-14587",
+   "BOE, sentencia del Tribunal Constitucional 134/2025, de 10 de junio"
+  ],
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 1979 a 2023"
+  ]
+ ]
+}

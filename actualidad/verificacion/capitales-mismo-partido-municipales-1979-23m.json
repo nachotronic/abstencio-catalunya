@@ -1,0 +1,139 @@
+{
+  "pieza": "capitales-mismo-partido-municipales-1979-23m",
+  "_datos_disponibles": {},
+  "cifras": [
+    {
+      "texto": "Pamplona y Salamanca llevan 10 seguidas con el mismo",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['capitales']['RACHA_SAL'] *1"
+    },
+    {
+      "texto": "ganador; Cuenca ha cambiado 8 veces.",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['capitales']['CAMB_CUENCA'] *1"
+    },
+    {
+      "texto": "más votada en Bilbao con el 39,3 % de los votos. Desde",
+      "cifra": "39,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/capitales-mismo-partido-municipales-1979-23m.json')['texto']['39,3'] * 1"
+    },
+    {
+      "texto": "resultado fue el de 1995, con el 26,6 %, y el mejor, el de",
+      "cifra": "26,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/capitales-mismo-partido-municipales-1979-23m.json')['texto']['26,6'] * 1"
+    },
+    {
+      "texto": "mejor, el de 2011, con el 44,2 %. Todos los alcaldes",
+      "cifra": "44,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/capitales-mismo-partido-municipales-1979-23m.json')['texto']['44,2'] * 1"
+    },
+    {
+      "texto": "sido la lista más votada en 10 municipales seguidas,",
+      "cifra": "10",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['RACHA_PAMPLONA'] *1"
+    },
+    {
+      "texto": "siguen Murcia y Oviedo, con 9 victorias seguidas del",
+      "cifra": "9",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['RACHA_MURCIA'] *1"
+    },
+    {
+      "texto": "fue la lista más votada en 36 de las 52. Cuatro años",
+      "cifra": "36",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['capitales']['UCD_1979'] *1"
+    },
+    {
+      "texto": "lista más votada en 36 de las 52. Cuatro años después,",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_CAPS'] *1"
+    },
+    {
+      "texto": "Gobierno, el PSOE ganó en 34. Su máximo fue ese año.",
+      "cifra": "34",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['capitales']['PSOE_1983'] *1"
+    },
+    {
+      "texto": "del PP llegó en 1995, con 43 capitales, y en 2023",
+      "cifra": "43",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['capitales']['PP_MAX'] *1"
+    },
+    {
+      "texto": "fue la lista más votada en 30, frente a 14 del PSOE.",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['capitales']['PP_2023'] *1"
+    },
+    {
+      "texto": "más votada en 30, frente a 14 del PSOE.",
+      "cifra": "14",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['capitales']['PSOE_2023'] *1"
+    },
+    {
+      "texto": "que ha cambiado de ganador 8 veces en once relevos",
+      "cifra": "8",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['capitales']['CAMB_CUENCA'] *1"
+    },
+    {
+      "texto": "Pontevedra y Vitoria lo han hecho 7 veces. En San Sebastián,",
+      "cifra": "7",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['CAMB_PONTEVEDRA'] *1"
+    },
+    {
+      "texto": "Vitoria y Ceuta han ganado cinco listas distintas, el",
+      "cifra": "cinco",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['DIST_MAX'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "distintas, el récord de las 52: en San Sebastián y",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_CAPS'] *1"
+    },
+    {
+      "texto": "ponen de acuerdo: en 2023, en doce capitales el alcalde",
+      "cifra": "doce",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_NOMAS'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "Doce elecciones, 52 capitalesLista más votada",
+      "cifra": "52",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_CAPS'] *1"
+    }
+  ],
+  "externas": [],
+  "ignorar": [
+    {
+      "texto": "ha votado lo mismo en las doce municipales",
+      "motivo": "las doce municipales de 1979 a 2023"
+    },
+    {
+      "texto": "entonces se han celebrado once municipales más y el",
+      "motivo": "número de municipales entre 1983 y 2023"
+    },
+    {
+      "texto": "mismo. Es la única de las 50 capitales de provincia,",
+      "motivo": "capitales de provincia de España"
+    },
+    {
+      "texto": "ha votado lo mismo en las doce. Su peor resultado fue",
+      "motivo": "las doce municipales de 1979 a 2023"
+    },
+    {
+      "texto": "más votada en 36 de las 52. Cuatro años después, con Felipe",
+      "motivo": "intervalo entre elecciones"
+    },
+    {
+      "texto": "Alicante o Almería. En las tres sigue siéndolo: no han",
+      "motivo": "las tres ciudades citadas"
+    },
+    {
+      "texto": "cambiado de ganador 8 veces en once relevos posibles. Pontevedra",
+      "motivo": "relevos posibles entre doce elecciones"
+    },
+    {
+      "texto": "Doce elecciones, 52 capitalesLista",
+      "motivo": "las doce municipales de 1979 a 2023"
+    }
+  ],
+  "permitir_espana": []
+}

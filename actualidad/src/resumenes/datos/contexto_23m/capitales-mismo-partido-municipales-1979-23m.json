@@ -1,0 +1,22 @@
+{
+ "slug": "capitales-mismo-partido-municipales-1979-23m",
+ "fecha": "2026-12-28",
+ "titulo": "Bilbao, la única capital que ha votado lo mismo en las doce municipales",
+ "entradilla": "El PNV ha sido la lista más votada en todas desde 1979. Pamplona y Salamanca llevan 10 seguidas con el mismo ganador; Cuenca ha cambiado 8 veces.",
+ "antetitulo": "Las capitales desde 1979",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "La lista más votada en cada una de las 52 capitales en las doce municipales de 1979 a 2023.",
+ "limites": "Lista más votada no es alcaldía. En 1983 y 1987, AP cuenta como PP; CiU y Junts, juntos; el PSC, con el PSOE. En Oviedo falta 1983 en los ficheros de Interior.",
+ "calculo": "Ganador de cada municipal: el de las piezas de cada ciudad (ciudades_23m_datos.py), de los ficheros de Interior por municipio (1979-2007) y por mesa (2011-2023).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 1979 a 2023"
+  ],
+  [
+   "https://mapaelectoral.es/actualidad/bilbao-municipales-23m/",
+   "Mapa Electoral, piezas de las municipales de cada ciudad (alcaldes y resultados desde 1979)"
+  ]
+ ]
+}

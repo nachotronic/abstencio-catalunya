@@ -1,0 +1,26 @@
+{
+ "slug": "participacion-avances-horas-municipales-23m",
+ "fecha": "2026-12-28",
+ "titulo": "A qué hora se conoce la participación el 23-M y cómo iba en 2023",
+ "entradilla": "A las 14:00 de 2023 había votado el 36,6 % del censo; a las 18:00, el 51,4 %, y al cierre, el 63,8 %. Se votó más temprano que en 2019, pero al final votó menos gente.",
+ "antetitulo": "La participación, hora a hora",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "Participación a las 14:00, a las 18:00 y al cierre de las municipales de 2019 y 2023, por comunidad, tamaño y municipio.",
+ "limites": "Solo municipios de más de 250 habitantes: en el fichero de los pequeños hay avances incoherentes. Los porcentajes van sobre el censo de escrutinio, el que usa Interior.",
+ "calculo": "Fichero 05 de Interior: votantes del primer avance (cols. 174-181), del segundo (182-189) y votantes finales (blancos, nulos y votos a candidaturas), sobre el censo de escrutinio (150-157).",
+ "fuentes": [
+  [
+   "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
+   "Ministerio del Interior, resultados electorales (área de descargas): municipales de 1979 a 2023"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672",
+   "BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)"
+  ],
+  [
+   "https://www.vozpopuli.com/espana/elecciones-municipales-2023/resultados-provisionale-28-m-sabran-22-30-habra-cifras-participacion-14-00-18-00.html",
+   "Vozpópuli, 27-5-2023: datos de participación a las 14:00 y a las 18:00"
+  ]
+ ]
+}

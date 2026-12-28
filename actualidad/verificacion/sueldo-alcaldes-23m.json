@@ -1,0 +1,210 @@
+{
+  "pieza": "sueldo-alcaldes-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "El de Madrid, 110.688 euros en 2024; la mitad",
+      "cifra": "110.688",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['110.688'] * 1"
+    },
+    {
+      "texto": "los de pueblos de menos de 1.000 habitantes, nada. El",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['1.000'] * 1"
+    },
+    {
+      "texto": "quince sueldos más altos hay cuatro vascos.",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_VASCOS15'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "El alcalde de Madrid cobró 110.688 euros en 2024. Es el",
+      "cifra": "110.688",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['110.688'] * 1"
+    },
+    {
+      "texto": "el sueldo más alto de los 6.932 alcaldes de los que",
+      "cifra": "6.932",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['6.932'] * 1"
+    },
+    {
+      "texto": "dato. En el otro extremo, 2.290 alcaldes no cobraron",
+      "cifra": "2.290",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['2.290'] * 1"
+    },
+    {
+      "texto": "cobraron nada del ayuntamiento; 2.136 de ellos, en pueblos",
+      "cifra": "2.136",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['2.136'] * 1"
+    },
+    {
+      "texto": "ellos, en pueblos de menos de 1.000 habitantes. Son las",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['1.000'] * 1"
+    },
+    {
+      "texto": "son cifras brutas anuales. 1.195 ayuntamientos no enviaron",
+      "cifra": "1.195",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['1.195'] * 1"
+    },
+    {
+      "texto": "de municipios de menos de 1.000 habitantes no cobró",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['1.000'] * 1"
+    },
+    {
+      "texto": "tramo es cero. En los de 1.000 a 5.000 habitantes,",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['1.000'] * 1"
+    },
+    {
+      "texto": "es cero. En los de 1.000 a 5.000 habitantes, la mediana",
+      "cifra": "5.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['5.000'] * 1"
+    },
+    {
+      "texto": "habitantes, la mediana fue de 28.176 euros; en los de 20.001",
+      "cifra": "28.176",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['28.176'] * 1"
+    },
+    {
+      "texto": "euros; en los de 20.001 a 50.000, de 52.106, y en las",
+      "cifra": "50.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['50.000'] * 1"
+    },
+    {
+      "texto": "los de 20.001 a 50.000, de 52.106, y en las ciudades de",
+      "cifra": "52.106",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['52.106'] * 1"
+    },
+    {
+      "texto": "ciudades de más de 300.000, de 88.929. En total, los ayuntamientos",
+      "cifra": "88.929",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['88.929'] * 1"
+    },
+    {
+      "texto": "ayuntamientos con dato pagaron 110,7 millones de euros a sus alcaldes.",
+      "cifra": "110,7 millones",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['sueldos']['TOT6'] * 1"
+    },
+    {
+      "texto": "«únicamente asistencias». Solo el 23,6 % de los alcaldes con",
+      "cifra": "23,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['23,6'] * 1"
+    },
+    {
+      "texto": "municipio. La de 2023 lo fijó en 116.160,05 euros para los de más",
+      "cifra": "116.160,05",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['116.160,05'] * 1"
+    },
+    {
+      "texto": "de 500.000 habitantes y en 46.464,02 para los de 1.000 a",
+      "cifra": "46.464,02",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['46.464,02'] * 1"
+    },
+    {
+      "texto": "en 46.464,02 para los de 1.000 a 5.000; en los de menos",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['1.000'] * 1"
+    },
+    {
+      "texto": "46.464,02 para los de 1.000 a 5.000; en los de menos de",
+      "cifra": "5.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['5.000'] * 1"
+    },
+    {
+      "texto": "5.000; en los de menos de 1.000, solo prevé sueldos",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['1.000'] * 1"
+    },
+    {
+      "texto": "de Madrid van Bilbao, con 105.557 euros, y Barcelona,",
+      "cifra": "105.557",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['105.557'] * 1"
+    },
+    {
+      "texto": "105.557 euros, y Barcelona, con 104.000. El alcalde de Bilbao,",
+      "cifra": "104.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['104.000'] * 1"
+    },
+    {
+      "texto": "de Bilbao, una ciudad de 354.095 habitantes, cobró más",
+      "cifra": "354.095",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['354.095'] * 1"
+    },
+    {
+      "texto": "Barcelona, que tiene casi cinco veces más. Entre los",
+      "cifra": "cinco",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['BCN_BIL'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "quince sueldos más altos hay cuatro ayuntamientos vascos,",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_VASCOS15'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "vascos, entre ellos Getxo, con 75.513 habitantes y 92.201",
+      "cifra": "75.513",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['75.513'] * 1"
+    },
+    {
+      "texto": "Getxo, con 75.513 habitantes y 92.201 euros, más que el alcalde",
+      "cifra": "92.201",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/sueldo-alcaldes-23m.json')['texto']['92.201'] * 1"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "por dedicación parcial, de 17.424,64 a 34.848,05 euros.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128"
+    },
+    {
+      "texto": "dedicación parcial, de 17.424,64 a 34.848,05 euros.",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "de Barcelona, y entre los quince sueldos más altos hay",
+      "motivo": "tamaño de la lista del gráfico"
+    },
+    {
+      "texto": "de 28.176 euros; en los de 20.001 a 50.000, de 52.106,",
+      "motivo": "tramo de tamaño"
+    },
+    {
+      "texto": "en las ciudades de más de 300.000, de 88.929. En total,",
+      "motivo": "tramo de tamaño"
+    },
+    {
+      "texto": "legal. Siguiendo el artículo 75 de la Ley de Bases del",
+      "motivo": "artículo"
+    },
+    {
+      "texto": "Local, el ISPA distingue tres regímenes: dedicación",
+      "motivo": "regímenes de dedicación"
+    },
+    {
+      "texto": "euros para los de más de 500.000 habitantes y en 46.464,02",
+      "motivo": "tramo de la ley de presupuestos"
+    },
+    {
+      "texto": "cinco veces más. Entre los quince sueldos más altos hay",
+      "motivo": "tamaño de la lista del gráfico"
+    },
+    {
+      "texto": "ayuntamientos que salgan del 23-M se constituyen el",
+      "motivo": "23-M"
+    },
+    {
+      "texto": "Los quince sueldos más altosLo",
+      "motivo": "tamaño de la lista del gráfico"
+    }
+  ],
+  "permitir_espana": []
+}
