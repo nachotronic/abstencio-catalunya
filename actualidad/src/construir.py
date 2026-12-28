@@ -4310,8 +4310,8 @@ def imagen_carrusel(q, pre):
 PIEZAS += [
     dict(
         slug='eeuu-elecciones-medio-mandato-mapa', fecha='2026-10-30', actualizado='2026-12-28 14:30',
-        titulo='Los demócratas ganan la Cámara con 260 escaños y arrebatan 30 a los republicanos: el mapa, distrito a distrito', serie='internacional',
-        descripcion='Con el recuento terminado, los demócratas tienen 260 de los 435 escaños de la Cámara de Representantes y los republicanos, 175. Treinta distritos pasan a los demócratas y uno, el 2.º de Maine, a los republicanos. En el Senado, los demócratas tienen 56 de los 100 escaños.',
+        titulo='Los demócratas ganan la Cámara con 260 escaños, 45 más que en 2024: el mapa, distrito a distrito', serie='internacional',
+        descripcion='Con el recuento terminado, los demócratas tienen 260 de los 435 escaños de la Cámara de Representantes y los republicanos, 175. Son 45 más que los 215 que ganaron en 2024. En el Senado, los demócratas tienen 56 de los 100 escaños.',
         compara='Los escaños de la Cámara y del Senado de cada partido, y los ganadores de cada carrera al Senado, a la Cámara y a gobernador; en los distritos que cambian de partido, la ventaja en el recuento de 2026 frente a la ventaja republicana de 2024.',
         limites='Son los ganadores que dan, con el recuento terminado, Associated Press, a través de The New York Times, y NBC News; solo damos un escaño por ganado cuando lo dan las dos. En Iowa, Maine y Carolina del Sur, el ganador del Senado lo dan la mesa de decisión de The New York Times y NBC News. El mapa de los resultados usa los distritos de 2026; el recorrido en 3D dibuja los de 2024, con la altura de la ventaja demócrata en 2026; la ventaja de 2024 del texto se mide con los límites de 2024. Las ventajas de 2026 son las del recuento del 28 de diciembre a las 13.21, hora peninsular.',
         fuentes=[('https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html', 'Associated Press, resultados de la Cámara de 2026, a través de The New York Times (en directo, 3 y 4-11-2026)'),

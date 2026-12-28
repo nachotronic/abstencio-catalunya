@@ -157,11 +157,6 @@
    "calculo": "DIR['D']-218"
   },
   {
-   "texto": "42 más de los 218 de la mayoría, y 175 para",
-   "cifra": "218",
-   "calculo": "len(DIR['dist'])//2+1"
-  },
-  {
    "texto": "24 demócratas y 12 republicanos",
    "cifra": "12",
    "calculo": "sum(1 for x in DIR['senado']['governor'] if x['confirmado']=='R')"
@@ -215,11 +210,6 @@
    "texto": "dan por ganados los 435 escaños de la Cámara",
    "cifra": "435",
    "calculo": "DIR['D']+DIR['R']+DIR['O']"
-  },
-  {
-   "texto": "Treinta distritos pasan de los republicanos",
-   "cifra": "Treinta",
-   "calculo": "DIR['cambios_D']"
   },
   {
    "texto": "demócratas: cuatro en Pensilvania",
@@ -385,6 +375,26 @@
    "texto": "Seis gobiernos cambian de manos",
    "cifra": "Seis",
    "calculo": "sum(1 for x in DIR['senado']['governor'] if x['confirmado']=='D' and x['cambio'])"
+  },
+  {
+   "texto": "criterio de The New York Times, treinta distritos pasan",
+   "cifra": "treinta",
+   "calculo": "DIR['cambios_D']"
+  },
+  {
+   "texto": "mayoría y 45 más de los 215",
+   "cifra": "45",
+   "calculo": "DIR['D']-215"
+  },
+  {
+   "texto": "42 más de los 218 de la mayoría y 45",
+   "cifra": "218",
+   "calculo": "218"
+  },
+  {
+   "texto": "ganaron en 2024, y 175 para los republicanos",
+   "cifra": "175",
+   "calculo": "DIR['R']"
   }
  ],
  "externas": [
@@ -432,6 +442,10 @@
   {
    "texto": "todo el estado en más de tres décadas. Gina Hinojosa",
    "fuente": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-senate.html"
+  },
+  {
+   "texto": "45 más de los 215 que ganaron en 2024",
+   "fuente": "https://history.house.gov/Institution/Election-Statistics/Election-Statistics/"
   }
  ],
  "ignorar": [],
