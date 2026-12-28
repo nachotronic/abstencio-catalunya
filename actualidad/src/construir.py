@@ -6083,6 +6083,10 @@ ANTETITULOS['mayorias-congreso-senado-elecciones-generales-29n'] = 'Las mayoría
 
 
 PORTADA_FIJAS = {   # slug: último día (incluido) en que va fija al principio del carrusel de la portada
+    # Nacho, 28-12-2026 21:05: «No veo en el carrusel eua ni serbia ni aus»: las tres internacionales del día, detrás de Feijóo
+    'serbia-presidenciales-saicic-boicot-mapa': '2026-12-30',
+    'eeuu-elecciones-medio-mandato-mapa': '2026-12-30',
+    'victoria-australia-coalicion-74-escanos-mapa': '2026-12-30',
     # 23-11-2026: la de las encuestas de Andorra, delante durante la veda, detrás solo de la pieza nueva de cada día (Nacho: «Sí, primera»)
     'encuestas-andorra-29n': '2026-11-29',
     # Nacho, 25-11-2026 («pasa los cambios»): piezas de servicio fijas los últimos días; (primer día, último día), los dos incluidos
@@ -6801,7 +6805,7 @@ PORTADA_EXTERNAS = [
 # Las de EE. UU. van delante en el carrusel Internacional de la portada y en /internacional/, con un bloque propio.
 INTER_DESTACADAS = ['camerun-legislativas-biya-tchiroma-mapa', 'gambia-barrow-darboe-mapa-circunscripciones', 'sajonia-anhalt-afd-mapa-municipios', 'cabo-verde-presidenciales-neves-rosa-mapa', 'paraguay-pena-destituido-mapa-departamentos', 'nueva-zelanda-resultados-mapa', 'eeuu-elecciones-medio-mandato-mapa', 'eeuu-resultados-medio-mandato-2026']
 INTER_FUERA_CARRUSEL = {'nueva-zelanda-elecciones-mapa-circunscripciones', 'eeuu-noche-electoral-guia-horarios'}   # coordinador, 7-11-2026: con los resultados publicados, la previa sale del carrusel Internacional de la portada (sigue en /internacional/)
-INTER_EN_ACTUALIDAD = {'eeuu-resultados-medio-mandato-2026'}   # editor, 4-11-2026 8.20: la de la Cámara sale, para no repetir cifras distintas seguidas   # Nacho, 4-11-2026 6.18: la guía fuera del carrusel de Actualidad   # internacionales que sí van en el carrusel de Actualidad mientras estén fijas (Nacho, 3-11-2026)
+INTER_EN_ACTUALIDAD = {'eeuu-resultados-medio-mandato-2026', 'serbia-presidenciales-saicic-boicot-mapa', 'eeuu-elecciones-medio-mandato-mapa', 'victoria-australia-coalicion-74-escanos-mapa'}   # editor, 4-11-2026 8.20: la de la Cámara sale, para no repetir cifras distintas seguidas   # Nacho, 4-11-2026 6.18: la guía fuera del carrusel de Actualidad   # internacionales que sí van en el carrusel de Actualidad mientras estén fijas (Nacho, 3-11-2026)
 
 
 def externa(x, pre=''):
