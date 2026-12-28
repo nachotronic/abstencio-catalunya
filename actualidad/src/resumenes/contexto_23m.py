@@ -62,7 +62,7 @@ F_INT = [INTERIOR, 'Ministerio del Interior, resultados electorales (área de de
 F_LOREG = [LOREG, 'BOE, Ley Orgánica 5/1985, del Régimen Electoral General (texto consolidado)']
 COLF = {'PP': 'var(--pp)', 'PSOE': 'var(--psoe)', 'VOX': 'var(--vox)', 'BILDU': 'var(--bildu)', 'PNV': 'var(--pnv)', 'ERC': 'var(--erc)',
         'JUNTS': 'var(--junts)', 'BNG': 'var(--bng)', 'CC': 'var(--cc)', 'CS': '#eb6109', 'IZQ': 'var(--sumar)', 'IU': '#b3001b',
-        'UCD': '#2a9d3c', 'CDS': '#3f9e55', 'EA': '#4f9d2d', 'UPN': '#0f4c8a', 'PRC': '#a8b400', 'FORO': '#0b5c8f',
+        'UCD': '#e8862a', 'CDS': '#3f9e55', 'EA': '#4f9d2d', 'UPN': '#0f4c8a', 'PRC': '#a8b400', 'FORO': '#0b5c8f',
         'GB': '#c5003e', 'CPM': '#00897b', 'PFC': '#6d6d9e', 'GIL': '#c27c0e', 'URAS': '#5b7fa6', 'IND': '#8c6d4f',
         'OTRO': 'var(--otros)', 'LOCAL': '#8c6d4f'}
 NOMF = {'PP': 'PP', 'PSOE': 'PSOE', 'VOX': 'Vox', 'BILDU': 'EH Bildu', 'PNV': 'PNV', 'ERC': 'ERC', 'JUNTS': 'Junts', 'BNG': 'BNG',
