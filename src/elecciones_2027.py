@@ -138,7 +138,7 @@ CCAA = {
         candidatos=[
             ('CCa', 'Fernando Clavijo', 'Coalición Canaria anunció el 25 de septiembre de 2026 que será su candidato; lo tenía que ratificar su Consejo Político Nacional el 3 de octubre.',
              'https://rtvc.es/clavijo-concurrira-como-candidato-de-cc-a-presidir-canarias-25-septiembre-2026/', 'RTVC, 25-9-2026'),
-            ('PSOE', 'Ángel Víctor Torres', 'Secretario general del PSOE canario. El 14 de septiembre de 2026 anunció que se presentaba a las primarias para ser el candidato.',
+            ('PSOE', 'Ángel Víctor Torres', 'El 14 de septiembre de 2026 expresó su voluntad de presentarse a las primarias del PSOE para ser el candidato.',
              'https://diariodeavisos.elespanol.com/2026/09/torres-presidencia-canarias-2027/', 'Diario de Avisos, 14-9-2026')],
         sin_candidato='Del PP, Nueva Canarias y Vox no hemos encontrado un anuncio formal de candidatura.',
         piezas=[], publicado='2026-12-28',
