@@ -6461,7 +6461,7 @@ ANTETITULOS['camerun-legislativas-biya-tchiroma-mapa'] = 'Camerún, región a re
 # Serbia: presidenciales del 27-12 (Nacho, 28-12-2026 12:09: «Cuatro muy amplias... mapas gráficos dinámicos flujos»)
 PIEZAS += [dict(
     slug='serbia-presidenciales-saicic-boicot-mapa', fecha='2026-12-28',
-    titulo='Serbia elige a Saičić con el 85 %: nueve de cada diez votantes de Vučić se quedaron en casa', serie='internacional',
+    titulo='Serbia elige a Saičić con el 85 %: nueve de cada diez votantes de Vučić se habrían quedado en casa', serie='internacional',
     descripcion='Radomir Saičić, el candidato de los estudiantes, gana las presidenciales con el 84,75 % de los votos. Votó el 32,7 % del censo, menos de la mitad que en las legislativas de octubre. El partido de Aleksandar Vučić boicoteó la elección, y el recuento colegio a colegio indica que casi todos sus votantes de octubre se abstuvieron.',
     compara='Las presidenciales de Serbia del 27 de diciembre de 2026 frente a las legislativas del 25 de octubre de 2026, en los 25 distritos, en los municipios y colegio a colegio, con una estimación de los flujos de votos entre las dos elecciones.',
     limites='Los resultados de diciembre son provisionales: faltan 111 de los 8.307 colegios, casi todos en el extranjero (80 de 81). Los flujos son una estimación ecológica a partir de los resultados por colegio, no una encuesta: describen la pauta que mejor encaja con los datos, no lo que hizo cada votante, y solo usan los 7.420 colegios cuyo censo cambió menos de un 5 % entre las dos elecciones. El mapa no incluye Kosovo (55 colegios), el extranjero ni las prisiones, que sí cuentan en los totales nacionales. Las correlaciones entre municipios son asociaciones, no causas.',

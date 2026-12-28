@@ -8,7 +8,7 @@
    "_donde": "titular"
   },
   {
-   "texto": "nueve de cada diez votantes de Vučić se quedaron en casa",
+   "texto": "nueve de cada diez votantes de Vučić se habrían quedado en casa",
    "condicion": "0.85<=D['F'][0][4]<0.95",
    "_donde": "titular"
   },
