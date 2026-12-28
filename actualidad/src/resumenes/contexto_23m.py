@@ -156,6 +156,8 @@ def nom_cap(s, anio=None):
         return 'AP (hoy PP)'
     if s == 'PSOE':
         return 'PSOE (PSC en Cataluña)'
+    if s == 'CC' and anio and int(anio) < 1993:
+        return 'ATI-AIC (hoy CC)'
     return NOM_P.get(s, s)
 
 
@@ -267,10 +269,10 @@ C1 = f'''
 '''
 Q1 = [('¿Cuándo se elige a los alcaldes después del 23-M?', 'El sábado 12 de junio de 2027, veinte días después de las elecciones, en el pleno en que se constituye cada ayuntamiento (Ley Electoral, art. 195). Si hay recurso contra la proclamación de los concejales, a los cuarenta días.'),
       ('¿Qué pasa si ninguna lista tiene mayoría absoluta?', 'Los cabezas de lista se votan en el pleno. Si ninguno saca la mayoría absoluta de los concejales, es alcalde el cabeza de la lista más votada (art. 196). Si empatan a votos, se sortea.'),
-      ('¿Cuántos ayuntamientos se quedaron sin mayoría absoluta en 2023?', f'{n(N_SIN)} de los {n(N_CE)} de listas cerradas, según los datos oficiales de Interior.')]
+      ('¿Cuántos ayuntamientos se quedaron sin mayoría absoluta en 2023?', f'{n(N_SIN)} de los {n(N_CE)} de más de 250 habitantes, los que votan con listas cerradas, según los datos oficiales de Interior. En los más pequeños se vota a candidatos y el alcalde se elige con otra regla.')]
 alta('despues-municipales-23m-constitucion-alcalde', 'Cómo se elige al alcalde',
      'Del 23-M al 12 de junio: cómo se elige al alcalde si nadie tiene mayoría',
-     f'En 2023, ninguna lista tuvo la mayoría absoluta en {n(N_SIN)} ayuntamientos, y el alcalde lo decidió el pleno. En doce capitales, el elegido no era de la lista más votada.',
+     f'En 2023, ninguna lista tuvo la mayoría absoluta en {n(N_SIN)} de los {n(N_CE)} ayuntamientos de más de 250 habitantes, y el alcalde lo decidió el pleno. En doce capitales, el elegido no era de la lista más votada.',
      C1, Q1, 'Ley Orgánica 5/1985, del Régimen Electoral General, arts. 179, 195, 196 y 197, texto consolidado del BOE. Ministerio del Interior, municipales de 2023. Script: actualidad/src/resumenes/contexto_23m.py.',
      [F_LOREG, [TC_134, 'BOE, sentencia del Tribunal Constitucional 134/2025, de 10 de junio'], F_INT],
      'La regla de elección del alcalde y el resultado de 2023: ayuntamientos con y sin mayoría absoluta, y lista más votada frente a alcalde en las 52 capitales.',
@@ -333,7 +335,7 @@ def rejilla_capitales():
 g2a = figura('Doce elecciones, 52 capitales', 'Lista más votada en cada capital de provincia, Ceuta y Melilla en las municipales de 1979 a 2023. Arriba, las que menos han cambiado. Toca una casilla para ver el partido y su porcentaje',
              rejilla_capitales(), 'Fuente: Ministerio del Interior (municipales de 1979 a 2023; de 2011 a 2023, por mesa) e INE. AP en 1983 y 1987, con el color del PP; CiU y Junts, juntos. En Oviedo, Interior no tiene los datos de 1983. Cálculo propio.',
              leyenda=[('PP (AP)', COLF['PP']), ('PSOE', COLF['PSOE']), ('UCD', COLF['UCD']), ('PNV', COLF['PNV']), ('IU', COLF['IU']), ('Confluencias de izquierda', COLF['IZQ']),
-                      ('CiU / Junts', COLF['JUNTS']), ('Coalición Canaria', COLF['CC']), ('Listas locales', COLF['LOCAL'])])
+                      ('CiU / Junts', COLF['JUNTS']), ('Coalición Canaria (antes ATI-AIC)', COLF['CC']), ('Listas locales', COLF['LOCAL'])])
 PART_SERIE = ['PP', 'PSOE', 'UCD', 'IZQ']
 g2b = figura('El vuelco de 1995', 'Capitales donde cada partido fue la lista más votada en cada municipal',
              barras(sum([[(f'{y} · PP', CUENTA[y].get('PP', 0), COLF['PP'], str(CUENTA[y].get('PP', 0))), (f'{y} · PSOE', CUENTA[y].get('PSOE', 0), COLF['PSOE'], str(CUENTA[y].get('PSOE', 0)))]
@@ -782,7 +784,7 @@ g7c = figura('Antes y después del Brexit', 'Electores extranjeros en el censo d
 c1, c2, c3 = TOP7.index[:3]
 C7 = f'''
 <p data-tipo="contexto">Los extranjeros no votan en las generales ni en las autonómicas, pero sí pueden hacerlo en las municipales. Los de los otros 26 países de la Unión Europea, y los de trece países que tienen un acuerdo con España: Bolivia, Cabo Verde, Chile, Colombia, Corea, Ecuador, Islandia, Noruega, Nueva Zelanda, Paraguay, Perú, Reino Unido y Trinidad y Tobago, según el <a href="{INE_ARV}">INE</a>. No basta con vivir aquí: hay que estar empadronado e inscrito en un censo especial, el de extranjeros residentes (CERE).</p>
-<p data-tipo="contexto">Los plazos para el 23-M ya corren. Para los ciudadanos de la UE, «el plazo para manifestar la voluntad de votar en las próximas elecciones municipales finaliza el 30 de diciembre de 2026», según el <a href="{INE_UE}">INE</a>; el trámite se hace en el ayuntamiento o en la sede electrónica del INE. Quien ya lo hizo antes mantiene su condición de elector «sin necesidad de cumplimentar una nueva declaración»: a 30 de septiembre había {n(345312)} electores de la UE inscritos para las municipales. Los nacionales de los trece países con acuerdo tienen que solicitar la inscripción del 1 de diciembre de 2026 al 15 de enero de 2027, y haber residido en España «legal e ininterrumpidamente» al menos los cinco años anteriores, o tres en el caso del Reino Unido (<a href="{INE_ARV}">INE</a>).</p>
+<p data-tipo="contexto">Los plazos para el 23-M ya corren. Para los ciudadanos de la UE, «el plazo para manifestar la voluntad de votar en las próximas elecciones municipales finaliza el 30 de diciembre de 2026», según el <a href="{INE_UE}">INE</a>; el trámite se hace en el ayuntamiento o en la sede electrónica del INE. Quien ya lo hizo antes mantiene su condición de elector «sin necesidad de cumplimentar una nueva declaración»: a 30 de septiembre había {n(345312)} electores de la UE inscritos para las municipales. Los nacionales de los trece países con acuerdo tienen que solicitar la inscripción del 1 de diciembre de 2026 al 15 de enero de 2027, y haber residido en España «legal e ininterrumpidamente» al menos los cinco años anteriores, o tres en el caso del Reino Unido y más de tres en el de Noruega (<a href="{INE_ARV}">INE</a>).</p>
 <h2>Cuatro de cada diez en San Fulgencio</h2>
 <p data-tipo="dato">En las municipales de 2023 hubo {n(CERE23)} electores extranjeros en el censo de los municipios, según los ficheros oficiales de Interior: el {p1(PCT_ES)} % de todo el censo. Pesan poco en el total y mucho en algunos sitios. En {nom_mun(c1)} ({PROVN[c1[:2]]}), los extranjeros eran el {p1(TOP7.at[c1, 'pct'])} % del censo; en {nom_mun(c2)} ({PROVN[c2[:2]]}), el {p1(TOP7.at[c2, 'pct'])} %, y en {nom_mun(c3)} ({PROVN[c3[:2]]}), el {p1(TOP7.at[c3, 'pct'])} %. En {N20} municipios pasaban del 20 % del censo, y en {N10}, del 10 %.</p>
 {g7a}

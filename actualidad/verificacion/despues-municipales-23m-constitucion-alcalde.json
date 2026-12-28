@@ -5,11 +5,6 @@
   },
   "cifras": [
     {
-      "texto": "tuvo la mayoría absoluta en 1.369 ayuntamientos, y el",
-      "cifra": "1.369",
-      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['1.369'] * 1"
-    },
-    {
       "texto": "alcalde lo decidió el pleno. En doce capitales, el elegido",
       "cifra": "doce",
       "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_NOMAS'] *1",
@@ -122,6 +117,16 @@
       "cifra": "doce",
       "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_NOMAS'] *1",
       "tolerancia": 0.5
+    },
+    {
+      "texto": "tuvo la mayoría absoluta en 1.369 de los 5.272 ayuntamientos",
+      "cifra": "1.369",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['1.369'] * 1"
+    },
+    {
+      "texto": "absoluta en 1.369 de los 5.272 ayuntamientos de más",
+      "cifra": "5.272",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/despues-municipales-23m-constitucion-alcalde.json')['texto']['5.272'] * 1"
     }
   ],
   "externas": [],
@@ -241,6 +246,10 @@
     {
       "texto": "el pleno en junio, en las 50 capitales de provincia,",
       "motivo": "capitales de provincia"
+    },
+    {
+      "texto": "5.272 ayuntamientos de más de 250 habitantes, y el alcalde",
+      "motivo": "umbral legal de las listas abiertas (art. 184)"
     }
   ],
   "permitir_espana": []
