@@ -1,0 +1,89 @@
+{
+ "pieza": "victoria-australia-coalicion-74-escanos-mapa",
+ "cifras": [
+  {
+   "texto": "Victoria: la Coalición pasa de 28 a 74 escaños con casi",
+   "cifra": "28",
+   "calculo": "sum(1 for x in D['d'].values() if x['w22'] in ('LIB','NAT'))",
+   "_donde": "titular"
+  },
+  {
+   "texto": "la Coalición pasa de 28 a 74 escaños con casi el",
+   "cifra": "74",
+   "calculo": "sum(1 for x in D['d'].values() if x['w'] in ('LIB','NAT'))",
+   "_donde": "titular"
+  },
+  {
+   "texto": "mismo voto que en 2022, el 35 %",
+   "cifra": "35",
+   "calculo": "100*sum(x['fp']['COA'] for x in D['d'].values() if x['fp'])/sum(sum(x['fp'].values()) for x in D['d'].values() if x['fp'])",
+   "_donde": "titular"
+  },
+  {
+   "texto": "laboristas se hunden del 37 % al 18 % de las primeras",
+   "cifra": "37",
+   "calculo": "100*sum(x['fp22']['ALP'] for x in D['d'].values() if x['fp22'])/sum(sum(x['fp22'].values()) for x in D['d'].values() if x['fp22'])",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "laboristas se hunden del 37 % al 18 % de las primeras preferencias",
+   "cifra": "18",
+   "calculo": "100*sum(x['fp']['ALP'] for x in D['d'].values() if x['fp'])/sum(sum(x['fp'].values()) for x in D['d'].values() if x['fp'])",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "preferencias y One Nation salta del 0,2 % al 20,5 %. Con el",
+   "cifra": "0,2",
+   "calculo": "100*sum(x['fp22']['ONV'] for x in D['d'].values() if x['fp22'])/sum(sum(x['fp22'].values()) for x in D['d'].values() if x['fp22'])",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "Nation salta del 0,2 % al 20,5 %. Con el voto preferencial,",
+   "cifra": "20,5",
+   "calculo": "100*sum(x['fp']['ONV'] for x in D['d'].values() if x['fp'])/sum(sum(x['fp'].values()) for x in D['d'].values() if x['fp'])",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "Con el voto preferencial, ocho de cada diez papeletas",
+   "_donde": "entradilla",
+   "condicion": "0.75<=(lambda r:r['COA']/sum(r.values()))({x[1]:x[2] for x in D['tr'] if x[0]=='ONV'})<0.85"
+  },
+  {
+   "texto": "liberal-nacional, que gana 74 de los 88 distritos.",
+   "cifra": "74",
+   "calculo": "sum(1 for x in D['d'].values() if x['w'] in ('LIB','NAT'))",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "liberal-nacional, que gana 74 de los 88 distritos.",
+   "cifra": "88",
+   "calculo": "len(D['d'])",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "Casi los mismos votos, 46 escaños más",
+   "cifra": "46",
+   "calculo": "sum(1 for x in D['d'].values() if x['w'] in ('LIB','NAT'))-sum(1 for x in D['d'].values() if x['w22'] in ('LIB','NAT'))",
+   "_donde": "intertítulo"
+  },
+  {
+   "texto": "fueron las preferencias: ocho de cada diez de One",
+   "_donde": "intertítulo",
+   "condicion": "0.75<=(lambda r:r['COA']/sum(r.values()))({x[1]:x[2] for x in D['tr'] if x[0]=='ONV'})<0.85"
+  },
+  {
+   "texto": "Los 88 escaños, en 2022 y en",
+   "cifra": "88",
+   "calculo": "len(D['d'])",
+   "_donde": "pie"
+  },
+  {
+   "texto": "casi el mismo voto que en 2022",
+   "condicion": "abs((100*sum(x['fp']['COA'] for x in D['d'].values() if x['fp'])/sum(sum(x['fp'].values()) for x in D['d'].values() if x['fp']))-(100*sum(x['fp22']['COA'] for x in D['d'].values() if x['fp22'])/sum(sum(x['fp22'].values()) for x in D['d'].values() if x['fp22'])))<1.5",
+   "_donde": "titular"
+  }
+ ],
+ "externas": [],
+ "ignorar": [],
+ "permitir_espana": []
+}

@@ -1,0 +1,86 @@
+{
+ "pieza": "feijoo-investidura-186-escanos-rajoy-2011",
+ "cifras": [
+  {
+   "texto": "Los 186 escaños de Rajoy, ahora",
+   "cifra": "186",
+   "calculo": "sum(p['pp']+p['vx'] for p in D['p'].values())",
+   "_donde": "titular"
+  },
+  {
+   "texto": "dos: PP y Vox los suman con cuatro puntos más de voto que",
+   "_donde": "titular",
+   "condicion": "4<=(100*(D['t26']['pp']+D['t26']['vx'])/D['t26']['val'])-(100*D['t11']['pp']/D['t11']['val'])<5"
+  },
+  {
+   "texto": "diputados que tuvo Rajoy en 2011, 186, pero repartidos entre",
+   "cifra": "186",
+   "calculo": "sum(p['pp']+p['vx'] for p in D['p'].values())",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "partidos. PP y Vox suman el 49,1 % de los votos válidos,",
+   "cifra": "49,1",
+   "calculo": "100*(D['t26']['pp']+D['t26']['vx'])/D['t26']['val']",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "votos válidos, frente al 44,6 % del PP de entonces,",
+   "cifra": "44,6",
+   "calculo": "100*D['t11']['pp']/D['t11']['val']",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "entonces, y tienen mayoría en 33 provincias, cinco menos.",
+   "cifra": "33",
+   "calculo": "sum(1 for p in D['p'].values() if 2*(p['pp']+p['vx'])>p['e'])",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "mayoría en 33 provincias, cinco menos. En una sola lista,",
+   "_donde": "entradilla",
+   "condicion": "(sum(1 for p in D['p'].values() if 2*p['pp11']>p['e11']))-(sum(1 for p in D['p'].values() if 2*(p['pp']+p['vx'])>p['e']))==5"
+  },
+  {
+   "texto": "mismos votos, habrían sacado 193 escaños.",
+   "cifra": "193",
+   "calculo": "sum(D['fus'].values())",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "mismo número, otro reparto: 33 provincias con mayoría,",
+   "cifra": "33",
+   "calculo": "sum(1 for p in D['p'].values() if 2*(p['pp']+p['vx'])>p['e'])",
+   "_donde": "intertítulo"
+  },
+  {
+   "texto": "33 provincias con mayoría, cinco menos que en 2011",
+   "_donde": "intertítulo",
+   "condicion": "(sum(1 for p in D['p'].values() if 2*p['pp11']>p['e11']))-(sum(1 for p in D['p'].values() if 2*(p['pp']+p['vx'])>p['e']))==5"
+  },
+  {
+   "texto": "Cuatro puntos más de voto para",
+   "_donde": "intertítulo",
+   "condicion": "4<=(100*(D['t26']['pp']+D['t26']['vx'])/D['t26']['val'])-(100*D['t11']['pp']/D['t11']['val'])<5"
+  },
+  {
+   "texto": "salen los votos del bloque: ocho de cada diez ya votaban",
+   "_donde": "intertítulo",
+   "condicion": "0.75<=(lambda b:(b[0]+b[1])/sum(b))([r[0]+r[1] for r in D['F']])<0.85"
+  },
+  {
+   "texto": "186 escaños en 2011 y en",
+   "cifra": "186",
+   "calculo": "sum(p['pp']+p['vx'] for p in D['p'].values())",
+   "_donde": "pie"
+  },
+  {
+   "texto": "diputados que tuvo Rajoy en 2011, 186",
+   "condicion": "sum(p['pp11'] for p in D['p'].values())==186 and D['t11']['s']==186",
+   "_donde": "entradilla"
+  }
+ ],
+ "externas": [],
+ "ignorar": [],
+ "permitir_espana": []
+}
