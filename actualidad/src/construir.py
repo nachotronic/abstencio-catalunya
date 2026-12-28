@@ -6494,6 +6494,24 @@ PIEZAS += [dict(
     foto=dict(src='img/actualidad/fotos/feijoo-investidura-186-escanos-rajoy-2011.jpg', ancho=1280, alto=720, grafico=True,
               pie='Provincias donde PP y Vox tienen más de la mitad de los diputados tras el 29N.', fuente='Ministerio del Interior, escrutinio provisional'))]
 ANTETITULOS['feijoo-investidura-186-escanos-rajoy-2011'] = 'La investidura de Feijóo'
+# Victoria (Australia): elecciones estatales del 28-11-2026 (Nacho, 28-12-2026 12:09: «Cuatro muy amplias... mapas gráficos dinámicos flujos»)
+PIEZAS += [dict(
+    slug='victoria-australia-coalicion-74-escanos-mapa', fecha='2026-12-28',
+    titulo='Victoria: la Coalición pasa de 28 a 74 escaños con casi el mismo voto que en 2022, el 35 %', serie='internacional',
+    descripcion='En el estado australiano de Victoria, los laboristas se hunden del 37 % al 18 % de las primeras preferencias y One Nation salta del 0,2 % al 20,5 %. Con el voto preferencial, ocho de cada diez papeletas de One Nation que se repartieron acabaron en la Coalición liberal-nacional, que gana 74 de los 88 distritos.',
+    compara='Las elecciones a la Asamblea Legislativa de Victoria del 28 de noviembre de 2026 frente a las de 2022, distrito a distrito, con el reparto completo de preferencias de cada distrito.',
+    limites='2022 se compara con los 87 distritos que votaron el 26 de noviembre de 2022; Narracan votó en una elección suplementaria en enero de 2023. Los traspasos de preferencias cuentan papeletas en el momento de cada eliminación (incluidas las que el candidato eliminado había recibido antes), no votantes, y dependen de qué candidatos quedan en cada distrito.',
+    calculo='Primeras preferencias sobre los votos válidos. Coalición = Partido Liberal + Partido Nacional. Traspasos: suma, en los 88 repartos de preferencias de la VEC, de las papeletas que pasan de cada candidato eliminado a cada candidato que sigue en carrera, por grupo de partido. Bipartidista: recuento Coalición-laboristas de la VEC.',
+    fuentes=[('https://www.vec.vic.gov.au/results/2026-results/district-election-page', 'Victorian Electoral Commission (VEC), resultados de 2026 por distrito y reparto de preferencias'),
+             ('https://www.vec.vic.gov.au/results/2026-results/election-downloads-page', 'VEC, descargas de 2026: recuento bipartidista por distrito'),
+             ('https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results', 'VEC, resultados de 2022 por distrito y bipartidista'),
+             ('https://www.vec.vic.gov.au/results/state-election-results/state-by-elections-timeline/narracan-district-supplementary-election-results', 'VEC, elección suplementaria de Narracan (2023)'),
+             ('https://discover.data.vic.gov.au/dataset/vicmap-admin-rest-api', 'Vicmap Admin (Gobierno de Victoria), distritos de la Asamblea Legislativa'),
+             ('https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320', 'ABC News, Jess Wilson será la 51.ª primera ministra de Victoria (28-11-2026)')],
+    enlaces=[], lugar='Victoria (Australia)',
+    foto=dict(src='img/actualidad/fotos/victoria-australia-coalicion-74-escanos-mapa.jpg', ancho=1280, alto=720, grafico=True,
+              pie='Ganador de cada distrito de Victoria en las elecciones del 28 de noviembre de 2026.', fuente='VEC; contornos de Vicmap Admin'))]
+ANTETITULOS['victoria-australia-coalicion-74-escanos-mapa'] = 'Victoria, el vuelco'
 # La sucesión del PSOE y el calendario del 23-M (Nacho, 9-12-2026 23:49: «Tenemos que hacer algún tema chulo sobre la sucesión del PSOE
 # y cómo afecta a la fecha y plazos de elecciones mayo»; 10-12 8:30, enfoque A: los días que quedan hasta la convocatoria)
 PIEZAS += [dict(
