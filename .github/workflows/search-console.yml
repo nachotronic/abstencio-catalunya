@@ -24,4 +24,4 @@ jobs:
           GSC_CREDENTIALS: ${{ secrets.GSC_CREDENTIALS }}
           GSC_DIAS: ${{ inputs.dias || '28' }}
           GSC_CORTE: ${{ inputs.corte || '2026-11-16' }}
-        run: python3 src/gsc_municipales_tmp.py
+        run: python3 src/search_console.py | tee -a "$GITHUB_STEP_SUMMARY"
