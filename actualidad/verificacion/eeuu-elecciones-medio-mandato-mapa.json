@@ -2,114 +2,9 @@
  "pieza": "eeuu-elecciones-medio-mandato-mapa",
  "cifras": [
   {
-   "texto": "Los demócratas ganan la Cámara con 252 escaños",
-   "cifra": "252",
-   "calculo": "DIR['D']",
-   "origen": "titular"
-  },
-  {
-   "texto": "y arrebatan 28 a los republicanos",
-   "cifra": "28",
-   "calculo": "DIR['cambios_D'] if DIR['cambios_R']==0 else -1",
-   "origen": "titular"
-  },
-  {
-   "texto": "hora peninsular, hay 413 de los 435 escaños",
-   "cifra": "413",
-   "calculo": "DIR['D']+DIR['R']+DIR['O']",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "hay 413 de los 435 escaños de la Cámara",
-   "cifra": "435",
-   "calculo": "len(DIR['dist'])",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "decididos: 252 para los demócratas y 161",
-   "cifra": "252",
-   "calculo": "DIR['D']",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "252 para los demócratas y 161 para los republicanos. De los 22",
-   "cifra": "161",
-   "calculo": "DIR['R']",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "De los 22 por decidir, 4 son de California",
-   "cifra": "22",
-   "calculo": "DIR['pendientes']",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "por decidir, 4 son de California",
-   "cifra": "4",
-   "calculo": "len([w for w in DIR['dist'].values() if w[0][:2]=='CA' and not w[1]])",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "tienen la mayoría: 51 escaños, y 54 con",
-   "cifra": "51",
-   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D' and CALL.get(x['estado'])=='ap')",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "51 escaños, y 54 con los pendientes",
-   "cifra": "54",
-   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "hora peninsular, hay 413 de los 435 escaños",
-   "cifra": "413",
-   "calculo": "DIR['D']+DIR['R']+DIR['O']"
-  },
-  {
-   "texto": "hay 413 de los 435 escaños de la Cámara",
-   "cifra": "435",
-   "calculo": "len(DIR['dist'])"
-  },
-  {
-   "texto": "decididos: 252 para los demócratas, 34",
-   "cifra": "252",
-   "calculo": "DIR['D']"
-  },
-  {
-   "texto": "252 para los demócratas, 34 más",
-   "cifra": "34",
+   "texto": "260 para los demócratas, 42 más",
+   "cifra": "42",
    "calculo": "DIR['D']-218"
-  },
-  {
-   "texto": "34 más de los 218 de la mayoría, y 161 para",
-   "cifra": "218",
-   "calculo": "len(DIR['dist'])//2+1"
-  },
-  {
-   "texto": "de la mayoría, y 161 para los republicanos",
-   "cifra": "161",
-   "calculo": "DIR['R']"
-  },
-  {
-   "texto": "Faltan 22; cuatro de ellos",
-   "cifra": "22",
-   "calculo": "DIR['pendientes']"
-  },
-  {
-   "texto": "De momento, 28 distritos cambian de",
-   "cifra": "28",
-   "calculo": "DIR['cambios_D']"
-  },
-  {
-   "texto": "favor de los demócratas: cuatro en Pensilvania, tres",
-   "cifra": "cuatro",
-   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0].startswith('PA-'))"
-  },
-  {
-   "texto": "los demócratas tienen 51 escaños, contando",
-   "cifra": "51",
-   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D' and CALL.get(x['estado'])=='ap')"
   },
   {
    "texto": "contando los 34 que no se renovaban",
@@ -122,44 +17,19 @@
    "calculo": "DIR['senado']['senate_nbc_bop']['bar']['rep']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='R')"
   },
   {
-   "texto": "Otros tres escaños, en Carolina",
-   "cifra": "tres",
-   "calculo": "sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D' and CALL.get(x['estado'])!='ap')"
-  },
-  {
-   "texto": "con ellos sumarían 54",
-   "cifra": "54",
-   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')"
-  },
-  {
-   "texto": "los demócratas tienen 252 escaños, 34",
-   "cifra": "252",
+   "texto": "los demócratas tienen 260 escaños, 42",
+   "cifra": "260",
    "calculo": "DIR['D']"
   },
   {
-   "texto": "252 escaños, 34 más de los",
-   "cifra": "34",
+   "texto": "260 escaños, 42 más de los",
+   "cifra": "42",
    "calculo": "DIR['D']-218"
   },
   {
-   "texto": "34 más de los 218 de la mayoría, y los republicanos",
+   "texto": "42 más de los 218 de la mayoría, y los republicanos",
    "cifra": "218",
    "calculo": "len(DIR['dist'])//2+1"
-  },
-  {
-   "texto": "y los republicanos 161; faltan 22",
-   "cifra": "161",
-   "calculo": "DIR['R']"
-  },
-  {
-   "texto": "republicanos 161; faltan 22.",
-   "cifra": "22",
-   "calculo": "DIR['pendientes']"
-  },
-  {
-   "texto": "Los demócratas arrebatan 28 distritos a los republicanos",
-   "cifra": "28",
-   "calculo": "len(F3D) if DIR['cambios_R']==0 else -1"
   },
   {
    "texto": "Se elegían 36 gobernadores",
@@ -167,34 +37,177 @@
    "calculo": "len(DIR['senado']['governor'])"
   },
   {
-   "texto": "Los demócratas ganan 22 y los republicanos",
-   "cifra": "22",
+   "texto": "Los demócratas ganan 24 y los republicanos",
+   "cifra": "24",
    "calculo": "sum(1 for x in DIR['senado']['governor'] if x['confirmado']=='D')"
   },
   {
-   "texto": "y los republicanos 12; faltan 2",
+   "texto": "los demócratas tienen 260 de los 435",
+   "cifra": "260",
+   "calculo": "DIR['D']"
+  },
+  {
+   "texto": "tienen 260 de los 435 de la Cámara",
+   "cifra": "435",
+   "calculo": "len(DIR['dist'])"
+  },
+  {
+   "texto": "frente a 175 republicanos, y 56",
+   "cifra": "175",
+   "calculo": "DIR['R']"
+  },
+  {
+   "texto": "republicanos, y 56 de los 100 del Senado",
+   "cifra": "56",
+   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')"
+  },
+  {
+   "texto": "56 de los 100 del Senado",
+   "cifra": "100",
+   "calculo": "100"
+  },
+  {
+   "texto": "del Senado, frente a 44. El 7",
+   "cifra": "44",
+   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['rep']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='R')"
+  },
+  {
+   "texto": "dan por ganados los 435 escaños de la Cámara",
+   "cifra": "435",
+   "calculo": "DIR['D']+DIR['R']+DIR['O']"
+  },
+  {
+   "texto": "demócratas: cuatro en Pensilvania",
+   "cifra": "cuatro",
+   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0][:2]=='PA')"
+  },
+  {
+   "texto": "Pensilvania, tres en Colorado",
+   "cifra": "tres",
+   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0][:2]=='CO')"
+  },
+  {
+   "texto": "Colorado, tres en Iowa",
+   "cifra": "tres",
+   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0][:2]=='IA')"
+  },
+  {
+   "texto": "Iowa, tres en Míchigan",
+   "cifra": "tres",
+   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0][:2]=='MI')"
+  },
+  {
+   "texto": "los demócratas tienen 56 de los 100 escaños, contando",
+   "cifra": "56",
+   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')"
+  },
+  {
+   "texto": "tienen 56 de los 100 escaños, contando",
+   "cifra": "100",
+   "calculo": "100"
+  },
+  {
+   "texto": "y los republicanos 44: arrebatan 9 y no pierden",
+   "cifra": "9",
+   "calculo": "sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D' and x['cambio'])"
+  },
+  {
+   "texto": "mayoría, y los republicanos 175.",
+   "cifra": "175",
+   "calculo": "DIR['R']"
+  },
+  {
+   "texto": "Los demócratas arrebatan 30 distritos",
+   "cifra": "30",
+   "calculo": "DIR['cambios_D']"
+  },
+  {
+   "texto": "Los demócratas ganan 24 y los republicanos 12",
    "cifra": "12",
    "calculo": "sum(1 for x in DIR['senado']['governor'] if x['confirmado']=='R')"
   },
   {
-   "texto": "Los demócratas arrebatan cinco a los republicanos: Georgia",
-   "cifra": "cinco",
+   "texto": "Los demócratas arrebatan seis a los republicanos",
+   "cifra": "seis",
    "calculo": "sum(1 for x in DIR['senado']['governor'] if x['confirmado']=='D' and x['cambio'])"
   },
   {
-   "texto": "cuatro en Pensilvania, tres en Iowa, tres en Míchigan",
-   "cifra": "tres",
-   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0].startswith('IA-'))"
+   "texto": "Cámara con 260 escaños",
+   "cifra": "260",
+   "calculo": "DIR['D']"
   },
   {
-   "texto": "Faltan 22; cuatro de ellos, en California",
-   "cifra": "cuatro",
-   "calculo": "len([w for w in DIR['dist'].values() if w[0][:2]=='CA' and not w[1]])"
+   "texto": "los demócratas tienen 260 de los 435 escaños de la Cámara",
+   "cifra": "260",
+   "calculo": "DIR['D']"
   },
   {
-   "texto": "Estos son los 28 distritos que ganan los demócratas",
-   "cifra": "28",
+   "texto": "260 de los 435 escaños de la Cámara de Representantes",
+   "cifra": "435",
+   "calculo": "len(DIR['dist'])"
+  },
+  {
+   "texto": "los demócratas tienen 56 de los 100 escaños.",
+   "cifra": "56",
+   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')"
+  },
+  {
+   "texto": "tienen 56 de los 100 escaños.",
+   "cifra": "100",
+   "calculo": "100"
+  },
+  {
+   "texto": "Estos son los 30 distritos que ganan los demócratas",
+   "cifra": "30",
    "calculo": "len(F3D)",
+   "_gen": "recorrido"
+  },
+  {
+   "texto": "Jake Johnson gana a Brad Finstad por 0,1 puntos",
+   "cifra": "0,1",
+   "calculo": "round([f for f in F3D if f[0]=='MN-1'][0][5],1)",
+   "_gen": "recorrido"
+  },
+  {
+   "texto": "con el 100% del voto esperado ya contado",
+   "cifra": "100",
+   "calculo": "[f for f in F3D if f[0]=='MN-1'][0][6]",
+   "_gen": "recorrido"
+  },
+  {
+   "texto": "Brad Finstad lo ganó para los republicanos por 17,1 puntos",
+   "cifra": "17,1",
+   "calculo": "round([f for f in F3D if f[0]=='MN-1'][0][3],1)",
+   "_gen": "recorrido"
+  },
+  {
+   "texto": "Minnesota, distrito 1.",
+   "cifra": "1",
+   "calculo": "int('MN-1'.split('-')[1])",
+   "_gen": "recorrido"
+  },
+  {
+   "texto": "Eileen Laubacher gana a Lauren Boebert por 0,9 puntos",
+   "cifra": "0,9",
+   "calculo": "round([f for f in F3D if f[0]=='CO-4'][0][5],1)",
+   "_gen": "recorrido"
+  },
+  {
+   "texto": "con el 100% del voto esperado ya contado",
+   "cifra": "100",
+   "calculo": "[f for f in F3D if f[0]=='CO-4'][0][6]",
+   "_gen": "recorrido"
+  },
+  {
+   "texto": "Lauren Boebert lo ganó para los republicanos por 11,6 puntos",
+   "cifra": "11,6",
+   "calculo": "round([f for f in F3D if f[0]=='CO-4'][0][3],1)",
+   "_gen": "recorrido"
+  },
+  {
+   "texto": "Colorado, distrito 4.",
+   "cifra": "4",
+   "calculo": "int('CO-4'.split('-')[1])",
    "_gen": "recorrido"
   },
   {
@@ -204,8 +217,8 @@
    "_gen": "recorrido"
   },
   {
-   "texto": "con el 99% del voto esperado ya contado",
-   "cifra": "99",
+   "texto": "con el 100% del voto esperado ya contado",
+   "cifra": "100",
    "calculo": "[f for f in F3D if f[0]=='SC-1'][0][6]",
    "_gen": "recorrido"
   },
@@ -222,54 +235,6 @@
    "_gen": "recorrido"
   },
   {
-   "texto": "Sean McCann gana a Bill Huizenga por 1,8 puntos",
-   "cifra": "1,8",
-   "calculo": "round([f for f in F3D if f[0]=='MI-4'][0][5],1)",
-   "_gen": "recorrido"
-  },
-  {
-   "texto": "con el 97% del voto esperado ya contado",
-   "cifra": "97",
-   "calculo": "[f for f in F3D if f[0]=='MI-4'][0][6]",
-   "_gen": "recorrido"
-  },
-  {
-   "texto": "Bill Huizenga lo ganó para los republicanos por 11,7 puntos",
-   "cifra": "11,7",
-   "calculo": "round([f for f in F3D if f[0]=='MI-4'][0][3],1)",
-   "_gen": "recorrido"
-  },
-  {
-   "texto": "Míchigan, distrito 4.",
-   "cifra": "4",
-   "calculo": "int('MI-4'.split('-')[1])",
-   "_gen": "recorrido"
-  },
-  {
-   "texto": "Shannon Taylor gana a Rob Wittman por 2,5 puntos",
-   "cifra": "2,5",
-   "calculo": "round([f for f in F3D if f[0]=='VA-1'][0][5],1)",
-   "_gen": "recorrido"
-  },
-  {
-   "texto": "con el 99% del voto esperado ya contado",
-   "cifra": "99",
-   "calculo": "[f for f in F3D if f[0]=='VA-1'][0][6]",
-   "_gen": "recorrido"
-  },
-  {
-   "texto": "Robert J. Wittman lo ganó para los republicanos por 12,8 puntos",
-   "cifra": "12,8",
-   "calculo": "round([f for f in F3D if f[0]=='VA-1'][0][3],1)",
-   "_gen": "recorrido"
-  },
-  {
-   "texto": "Virginia, distrito 1.",
-   "cifra": "1",
-   "calculo": "int('VA-1'.split('-')[1])",
-   "_gen": "recorrido"
-  },
-  {
    "texto": "Andy Barr lo ganó para los republicanos por 26,1 puntos en 2024",
    "cifra": "26,1",
    "calculo": "round([f for f in F3D if f[0]=='KY-6'][0][3],1)",
@@ -282,8 +247,8 @@
    "_gen": "recorrido"
   },
   {
-   "texto": "con el 99% del voto esperado contado",
-   "cifra": "99",
+   "texto": "con el 100% del voto esperado contado",
+   "cifra": "100",
    "calculo": "[f for f in F3D if f[0]=='KY-6'][0][6]",
    "_gen": "recorrido"
   },
@@ -336,25 +301,82 @@
    "_gen": "recorrido"
   },
   {
-   "texto": "Christina Bohannan por 9,2",
-   "cifra": "9,2",
+   "texto": "Christina Bohannan por 9,6",
+   "cifra": "9,6",
    "calculo": "round([f for f in F3D if f[0]=='IA-1'][0][5],1)",
    "_gen": "recorrido"
   },
   {
-   "texto": "Manny Rutinel por 14,7",
-   "cifra": "14,7",
+   "texto": "Manny Rutinel por 14,9",
+   "cifra": "14,9",
    "calculo": "round([f for f in F3D if f[0]=='CO-8'][0][5],1)",
    "_gen": "recorrido"
   },
   {
-   "texto": "Bob Brooks por 12,2",
-   "cifra": "12,2",
+   "texto": "Bob Brooks por 12,6",
+   "cifra": "12,6",
    "calculo": "round([f for f in F3D if f[0]=='PA-7'][0][5],1)",
    "_gen": "recorrido"
+  },
+  {
+   "texto": "criterio de The New York Times, treinta distritos pasan",
+   "cifra": "treinta",
+   "calculo": "DIR['cambios_D']"
+  },
+  {
+   "texto": "mayoría y 45 más de los 215",
+   "cifra": "45",
+   "calculo": "DIR['D']-215"
+  },
+  {
+   "texto": "Cámara con 260 escaños, 45 más que en 2024",
+   "cifra": "45",
+   "calculo": "DIR['D']-215"
+  },
+  {
+   "texto": "y los republicanos, 175. Son 45",
+   "cifra": "175",
+   "calculo": "DIR['R']"
+  },
+  {
+   "texto": "Son 45 más que los 215",
+   "cifra": "45",
+   "calculo": "DIR['D']-215"
+  },
+  {
+   "texto": "42 más de los 218 de la mayoría y 45",
+   "cifra": "218",
+   "calculo": "218"
+  },
+  {
+   "texto": "ganaron en 2024, y 175 para los republicanos",
+   "cifra": "175",
+   "calculo": "DIR['R']"
   }
  ],
- "externas": [],
+ "externas": [
+  {
+   "texto": "actualización, eran 252 y 161 en la Cámara, con 22 por decidir",
+   "fuente": "https://www.nbcnews.com/politics/2026-elections/house-results",
+   "nota": "recuento del 7-11-2026 a las 22.53 (AP vía NYT y NBC), el de la versión anterior de esta pieza"
+  },
+  {
+   "texto": "NBC News da a los demócratas 48 escaños ganados y 4 perdidos: una ganancia neta de 44",
+   "fuente": "https://www.nbcnews.com/politics/2026-elections/house-results"
+  },
+  {
+   "texto": "que gana Paul LePage con el 50,8 % del voto frente al 49,2 %",
+   "fuente": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
+  },
+  {
+   "texto": "lo gana Gabe Firment, republicano, con el 57,9 %",
+   "fuente": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
+  },
+  {
+   "texto": "45 más de los 215 que ganaron en 2024",
+   "fuente": "https://history.house.gov/Institution/Election-Statistics/Election-Statistics/"
+  }
+ ],
  "ignorar": [],
  "permitir_espana": []
 }

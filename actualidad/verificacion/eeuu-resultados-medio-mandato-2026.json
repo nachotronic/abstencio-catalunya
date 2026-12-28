@@ -2,34 +2,9 @@
  "pieza": "eeuu-resultados-medio-mandato-2026",
  "cifras": [
   {
-   "texto": "los republicanos. Faltan 22.",
-   "cifra": "22",
-   "calculo": "DIR['pendientes']"
-  },
-  {
-   "texto": "De momento, 28 distritos cambian de",
-   "cifra": "28",
-   "calculo": "DIR['cambios_D']"
-  },
-  {
-   "texto": "favor de los demócratas: cuatro en Pensilvania, tres",
-   "cifra": "cuatro",
-   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0].startswith('PA-'))"
-  },
-  {
    "texto": "En el Senado se elegían 35 de los 100 escaños.",
    "cifra": "35",
    "calculo": "len(DIR['senado']['senate'])"
-  },
-  {
-   "texto": "17 para los demócratas y 13 para los republicanos.",
-   "cifra": "13",
-   "calculo": "sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='R' and CALL.get(x['estado'])=='ap')"
-  },
-  {
-   "texto": "elegían, los demócratas suman 51, contando a los dos",
-   "cifra": "51",
-   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D' and CALL.get(x['estado'])=='ap')"
   },
   {
    "texto": "ellos, y los republicanos 44. La mayoría está en",
@@ -47,18 +22,8 @@
    "calculo": "100//2"
   },
   {
-   "texto": "saca el 52,5 % frente al 45,5 % del republicano Mike",
-   "cifra": "45,5",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='MI'][0]['pct']['Mike Rogers']"
-  },
-  {
-   "texto": "y Maine. En seis de esos siete estados ganó Trump las",
-   "cifra": "siete",
-   "calculo": "sum(1 for x in DIR['senado']['senate'] if x['cambio'] and x['confirmado']=='D')"
-  },
-  {
-   "texto": "hermano, Lindsey Graham. Con el 99,0 % del voto estimado",
-   "cifra": "99,0",
+   "texto": "hermano, Lindsey Graham. Con el 100,0 % del voto estimado",
+   "cifra": "100,0",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='SC'][0]['eevp']"
   },
   {
@@ -72,103 +37,93 @@
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='SC'][0]['pct']['Darline Graham']"
   },
   {
-   "texto": "estado, Ken Paxton, por el 55,1 % frente al 43,0 %,",
+   "texto": "estado, Ken Paxton, por el 55,1 % frente al 42,9 %,",
    "cifra": "55,1",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='TX'][0]['pct']['James Talarico']"
   },
   {
-   "texto": "Paxton, por el 55,1 % frente al 43,0 %, con el 99,0 % del",
-   "cifra": "43,0",
+   "texto": "Paxton, por el 55,1 % frente al 42,9 %, con el 100,0 % del",
+   "cifra": "42,9",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='TX'][0]['pct']['Ken Paxton']"
   },
   {
-   "texto": "frente al 43,0 %, con el 99,0 % del voto estimado",
-   "cifra": "99,0",
+   "texto": "frente al 42,9 %, con el 100,0 % del voto estimado",
+   "cifra": "100,0",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='TX'][0]['eevp']"
   },
   {
-   "texto": "un cuarto mandato, por el 52,8 % frente al 45,7 %.",
+   "texto": "un cuarto mandato, por el 52,8 % frente al 45,6 %.",
    "cifra": "52,8",
    "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='TX'][0]['pct']['Gina Hinojosa']"
   },
   {
-   "texto": "mandato, por el 52,8 % frente al 45,7 %.",
-   "cifra": "45,7",
+   "texto": "mandato, por el 52,8 % frente al 45,6 %.",
+   "cifra": "45,6",
    "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='TX'][0]['pct']['Greg Abbott']"
   },
   {
-   "texto": "vuelve al Senado: gana por el 50,0 % frente al 45,2 % a",
-   "cifra": "50,0",
+   "texto": "vuelve al Senado: gana por el 50,2 % frente al 44,9 % a",
+   "cifra": "50,2",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='OH'][0]['pct']['Sherrod Brown']"
   },
   {
-   "texto": "gana por el 50,0 % frente al 45,2 % a Jon Husted, que",
-   "cifra": "45,2",
+   "texto": "gana por el 50,2 % frente al 44,9 % a Jon Husted, que",
+   "cifra": "44,9",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='OH'][0]['pct']['Jon Husted']"
   },
   {
-   "texto": "gana a Ashley Hinson, por el 50,5 % frente al 46,4 %,",
+   "texto": "gana a Ashley Hinson, por el 50,5 % frente al 46,3 %,",
    "cifra": "50,5",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='IA'][0]['pct']['Josh Turek']"
   },
   {
-   "texto": "Hinson, por el 50,5 % frente al 46,4 %, el escaño que deja",
-   "cifra": "46,4",
+   "texto": "Hinson, por el 50,5 % frente al 46,3 %, el escaño que deja",
+   "cifra": "46,3",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='IA'][0]['pct']['Ashley Hinson']"
   },
   {
-   "texto": "senador Roger Marshall por el 51,0 % frente al 46,0 %.",
-   "cifra": "51,0",
+   "texto": "senador Roger Marshall por el 51,2 % frente al 45,8 %.",
+   "cifra": "51,2",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='KS'][0]['pct']['Adam Hamilton']"
   },
   {
-   "texto": "Marshall por el 51,0 % frente al 46,0 %.",
-   "cifra": "46,0",
+   "texto": "Marshall por el 51,2 % frente al 45,8 %.",
+   "cifra": "45,8",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='KS'][0]['pct']['Roger Marshall']"
   },
   {
-   "texto": "a Michael Whatley, por el 58,7 % frente al 39,1 %,",
-   "cifra": "58,7",
+   "texto": "a Michael Whatley, por el 58,8 % frente al 39,1 %,",
+   "cifra": "58,8",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='NC'][0]['pct']['Roy Cooper']"
   },
   {
-   "texto": "Whatley, por el 58,7 % frente al 39,1 %, el escaño del republicano",
-   "cifra": "39,1",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='NC'][0]['pct']['Michael Whatley']"
-  },
-  {
-   "texto": "senadora desde 1997, por el 53,1 % frente al 46,8 %,",
-   "cifra": "53,1",
+   "texto": "senadora desde 1997, por el 52,8 % frente al 47,1 %,",
+   "cifra": "52,8",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='ME'][0]['pct']['Troy Jackson']"
   },
   {
-   "texto": "1997, por el 53,1 % frente al 46,8 %, con el 93,6 % del",
-   "cifra": "46,8",
+   "texto": "1997, por el 52,8 % frente al 47,1 %, con el 100,0 % del",
+   "cifra": "47,1",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='ME'][0]['pct']['Susan Collins']"
   },
   {
-   "texto": "frente al 46,8 %, con el 93,6 % del voto estimado",
-   "cifra": "93,6",
+   "texto": "frente al 42,9 %, con el 100,0 % del voto estimado",
+   "cifra": "100,0",
    "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='ME'][0]['eevp']"
   },
   {
-   "texto": "demócrata Scott Colom tiene el 49,1 % y la senadora republicana",
-   "cifra": "49,1",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='MS'][0]['pct']['Scott Colom']"
-  },
-  {
-   "texto": "Los demócratas arrebatan cinco gobiernos a los republicanos,",
-   "cifra": "cinco",
+   "texto": "Los demócratas arrebatan seis gobiernos a los republicanos,",
+   "cifra": "seis",
    "calculo": "sum(1 for x in DIR['senado']['governor'] if x['cambio'] and x['confirmado']=='D')"
   },
   {
-   "texto": "a Vivek Ramaswamy por el 52,3 % frente al 44,4 %;",
-   "cifra": "52,3",
+   "texto": "a Vivek Ramaswamy por el 52,6 % frente al 44,1 %;",
+   "cifra": "52,6",
    "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='OH'][0]['pct']['Amy Acton']"
   },
   {
-   "texto": "Ramaswamy por el 52,3 % frente al 44,4 %; en Iowa, Rob Sand",
-   "cifra": "44,4",
+   "texto": "Ramaswamy por el 52,6 % frente al 44,1 %; en Iowa, Rob Sand",
+   "cifra": "44,1",
    "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='OH'][0]['pct']['Vivek Ramaswamy']"
   },
   {
@@ -192,227 +147,254 @@
    "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='SC'][0]['pct']['Jermaine Johnson']"
   },
   {
-   "texto": "el recuento sigue: con el 99 % del voto estimado",
-   "cifra": "99",
-   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='KS'][0]['eevp']"
-  },
-  {
-   "texto": "demócrata Cindy Holscher tiene el 50,3 % y el republicano Ty",
-   "cifra": "50,3",
-   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='KS'][0]['pct']['Cindy Holscher']"
-  },
-  {
-   "texto": "Los cinco gobiernos que pasan",
-   "cifra": "cinco",
+   "texto": "Los seis gobiernos que pasan",
+   "cifra": "seis",
    "calculo": "sum(1 for x in DIR['senado']['governor'] if x['cambio'] and x['confirmado']=='D')"
   },
   {
-   "texto": "En el Senado tienen 51 de los 100 escaños",
-   "cifra": "51",
-   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D' and CALL.get(x['estado'])=='ap')",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "tienen 51 de los 100 escaños, y 54",
-   "cifra": "100",
-   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+DIR['senado']['senate_nbc_bop']['bar']['rep']['notUpForElection']+len(DIR['senado']['senate'])",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "de los 100 escaños, y 54 con los pendientes",
-   "cifra": "54",
-   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "en la Cámara, 252 escaños, 34",
-   "cifra": "252",
-   "calculo": "DIR['D']",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "252 escaños, 34 más de los 218",
-   "cifra": "34",
-   "calculo": "DIR['D']-218",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "34 más de los 218 de la mayoría, frente",
-   "cifra": "218",
-   "calculo": "len(DIR['dist'])//2+1",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "frente a 161 republicanos, con 22",
-   "cifra": "161",
-   "calculo": "DIR['R']",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "republicanos, con 22 por decidir",
-   "cifra": "22",
-   "calculo": "DIR['pendientes']",
-   "origen": "entradilla"
-  },
-  {
-   "texto": "hora peninsular, hay 413 de los 435",
-   "cifra": "413",
-   "calculo": "DIR['D']+DIR['R']+DIR['O']"
-  },
-  {
-   "texto": "hay 413 de los 435 escaños",
-   "cifra": "435",
-   "calculo": "len(DIR['dist'])"
-  },
-  {
-   "texto": "decididos: 252 para los demócratas, 34",
-   "cifra": "252",
-   "calculo": "DIR['D']"
-  },
-  {
-   "texto": "252 para los demócratas, 34 más",
-   "cifra": "34",
+   "texto": "260 para los demócratas, 42 más",
+   "cifra": "42",
    "calculo": "DIR['D']-218"
   },
   {
-   "texto": "34 más de los 218 de la mayoría, y 161 para",
-   "cifra": "218",
-   "calculo": "len(DIR['dist'])//2+1"
-  },
-  {
-   "texto": "de la mayoría, y 161 para los republicanos. Faltan 22.",
-   "cifra": "161",
-   "calculo": "DIR['R']"
-  },
-  {
-   "texto": "Hay 30 carreras decididas",
-   "cifra": "30",
-   "calculo": "sum(1 for x in DIR['senado']['senate'] if x['confirmado'] and CALL.get(x['estado'])=='ap')"
-  },
-  {
-   "texto": "JD Vance. El escaño 51 llegó",
-   "cifra": "51",
-   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D' and CALL.get(x['estado'])=='ap')"
-  },
-  {
-   "texto": "Otros tres escaños, en Iowa",
-   "cifra": "tres",
-   "calculo": "sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D' and CALL.get(x['estado'])!='ap')"
-  },
-  {
-   "texto": "los demócratas tendrían 54 senadores",
-   "cifra": "54",
-   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')"
-  },
-  {
-   "texto": "Los demócratas arrebatan cuatro escaños a los republicanos, en Carolina",
-   "cifra": "cuatro",
-   "calculo": "sum(1 for x in DIR['senado']['senate'] if x['cambio'] and x['confirmado']=='D' and CALL.get(x['estado'])=='ap')"
-  },
-  {
-   "texto": "Cindy Hyde-Smith, el 48,8 %, con el 97",
-   "cifra": "48,8",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='MS'][0]['pct']['Cindy Hyde-Smith']"
-  },
-  {
-   "texto": "el 48,8 %, con el 97 % del voto",
-   "cifra": "97",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='MS'][0]['eevp']"
-  },
-  {
-   "texto": "el 47,9 %, con el 74 % contado",
-   "cifra": "74",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='AK'][0]['eevp']"
-  },
-  {
-   "texto": "Kurt Alme, con el 48,3 %",
-   "cifra": "48,3",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='MT'][0]['pct']['Kurt Alme']"
-  },
-  {
-   "texto": "Pete Ricketts, con el 50,1 %",
-   "cifra": "50,1",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='NE'][0]['pct']['Pete Ricketts']"
-  },
-  {
-   "texto": "frente al 43,9 % del independiente Dan Osborn",
-   "cifra": "43,9",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='NE'][0]['pct']['Dan Osborn']"
-  },
-  {
-   "texto": "Se elegían 36 gobernadores, y hay 34",
-   "cifra": "36",
-   "calculo": "len(DIR['senado']['governor'])"
-  },
-  {
-   "texto": "y hay 34 decididos",
-   "cifra": "34",
-   "calculo": "sum(1 for x in DIR['senado']['governor'] if x['confirmado'])"
-  },
-  {
-   "texto": "decididos: 22 demócratas",
-   "cifra": "22",
-   "calculo": "sum(1 for x in DIR['senado']['governor'] if x['confirmado']=='D')"
-  },
-  {
-   "texto": "22 demócratas y 12 republicanos",
+   "texto": "24 demócratas y 12 republicanos",
    "cifra": "12",
    "calculo": "sum(1 for x in DIR['senado']['governor'] if x['confirmado']=='R')"
   },
   {
-   "texto": "Ty Masterson, el 49,7 %",
-   "cifra": "49,7",
+   "texto": "Joe Lombardo, por el 51,7 %",
+   "cifra": "51,7",
+   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='NV'][0]['pct']['Aaron Ford']"
+  },
+  {
+   "texto": "por el 51,7 % frente al 43,9 %",
+   "cifra": "43,9",
+   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='NV'][0]['pct']['Joe Lombardo']"
+  },
+  {
+   "texto": "42,9 %, con el 100,0 % del voto",
+   "cifra": "100,0",
+   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='NV'][0]['eevp']"
+  },
+  {
+   "texto": "los demócratas tienen 260 de los 435",
+   "cifra": "260",
+   "calculo": "DIR['D']"
+  },
+  {
+   "texto": "tienen 260 de los 435 de la Cámara",
+   "cifra": "435",
+   "calculo": "len(DIR['dist'])"
+  },
+  {
+   "texto": "frente a 175 republicanos, y 56",
+   "cifra": "175",
+   "calculo": "DIR['R']"
+  },
+  {
+   "texto": "republicanos, y 56 de los 100 del Senado",
+   "cifra": "56",
+   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')"
+  },
+  {
+   "texto": "56 de los 100 del Senado",
+   "cifra": "100",
+   "calculo": "100"
+  },
+  {
+   "texto": "del Senado, frente a 44. El 7",
+   "cifra": "44",
+   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['rep']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='R')"
+  },
+  {
+   "texto": "dan por ganados los 435 escaños de la Cámara",
+   "cifra": "435",
+   "calculo": "DIR['D']+DIR['R']+DIR['O']"
+  },
+  {
+   "texto": "demócratas: cuatro en Pensilvania",
+   "cifra": "cuatro",
+   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0][:2]=='PA')"
+  },
+  {
+   "texto": "Pensilvania, tres en Colorado",
+   "cifra": "tres",
+   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0][:2]=='CO')"
+  },
+  {
+   "texto": "Colorado, tres en Iowa",
+   "cifra": "tres",
+   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0][:2]=='IA')"
+  },
+  {
+   "texto": "Iowa, tres en Míchigan",
+   "cifra": "tres",
+   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0][:2]=='MI')"
+  },
+  {
+   "texto": "los demócratas ganan 22 y los republicanos 13",
+   "cifra": "22",
+   "calculo": "sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')"
+  },
+  {
+   "texto": "ganan 22 y los republicanos 13.",
+   "cifra": "13",
+   "calculo": "sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='R')"
+  },
+  {
+   "texto": "los demócratas suman 56, contando",
+   "cifra": "56",
+   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')"
+  },
+  {
+   "texto": "El escaño 51 llegó",
+   "cifra": "51",
+   "calculo": "51"
+  },
+  {
+   "texto": "demócrata: saca el 52,6 %",
+   "cifra": "52,6",
+   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='MI'][0]['pct']['Abdul El-Sayed']"
+  },
+  {
+   "texto": "frente al 45,4 % de Mike Rogers",
+   "cifra": "45,4",
+   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='MI'][0]['pct']['Mike Rogers']"
+  },
+  {
+   "texto": "Los demócratas arrebatan nueve escaños",
+   "cifra": "nueve",
+   "calculo": "sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D' and x['cambio'])"
+  },
+  {
+   "texto": "republicana, por el 49,4 %",
+   "cifra": "49,4",
+   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='MS'][0]['pct']['Scott Colom']"
+  },
+  {
+   "texto": "49,4 % frente al 48,5 %",
+   "cifra": "48,5",
+   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='MS'][0]['pct']['Cindy Hyde-Smith']"
+  },
+  {
+   "texto": "republicano, por el 50,1 %",
+   "cifra": "50,1",
+   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='AK'][0]['pct']['Mary Peltola']"
+  },
+  {
+   "texto": "50,1 % frente al 45,8 %",
+   "cifra": "45,8",
+   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='AK'][0]['pct']['Dan Sullivan']"
+  },
+  {
+   "texto": "Kurt Alme, republicano, con el 48,1 %",
+   "cifra": "48,1",
+   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='MT'][0]['pct']['Kurt Alme']"
+  },
+  {
+   "texto": "Estados Unidos: 56 de los 100 escaños del Senado",
+   "cifra": "56",
+   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['dem']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='D')"
+  },
+  {
+   "texto": "56 de los 100 escaños del Senado y 260",
+   "cifra": "100",
+   "calculo": "100"
+  },
+  {
+   "texto": "del Senado y 260 de los 435 de la Cámara",
+   "cifra": "260",
+   "calculo": "DIR['D']"
+  },
+  {
+   "texto": "y 260 de los 435 de la Cámara, frente",
+   "cifra": "435",
+   "calculo": "len(DIR['dist'])"
+  },
+  {
+   "texto": "Cámara, frente a 44 y 175",
+   "cifra": "44",
+   "calculo": "DIR['senado']['senate_nbc_bop']['bar']['rep']['notUpForElection']+sum(1 for x in DIR['senado']['senate'] if x['confirmado']=='R')"
+  },
+  {
+   "texto": "frente a 44 y 175 republicanos",
+   "cifra": "175",
+   "calculo": "DIR['R']"
+  },
+  {
+   "texto": "republicano, con el 49,8 %",
+   "cifra": "49,8",
+   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='NE'][0]['pct']['Pete Ricketts']"
+  },
+  {
+   "texto": "49,8 % frente al 44,2 %",
+   "cifra": "44,2",
+   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='NE'][0]['pct']['Dan Osborn']"
+  },
+  {
+   "texto": "Se elegían 36 gobernadores",
+   "cifra": "36",
+   "calculo": "len(DIR['senado']['governor'])"
+  },
+  {
+   "texto": "43,9 %, con el 100,0 % del voto estimado",
+   "cifra": "100,0",
+   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='NV'][0]['eevp']"
+  },
+  {
+   "texto": "republicano, por el 50,5 %",
+   "cifra": "50,5",
+   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='KS'][0]['pct']['Cindy Holscher']"
+  },
+  {
+   "texto": "50,5 % frente al 49,5 %",
+   "cifra": "49,5",
    "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='KS'][0]['pct']['Ty Masterson']"
   },
   {
-   "texto": "Katie Hobbs, con el 55,6 %",
-   "cifra": "55,6",
+   "texto": "Kreiss-Tomkins, demócrata, gana con el 51,1 %",
+   "cifra": "51,1",
+   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='AK'][0]['pct']['Jonathan Kreiss-Tomkins']"
+  },
+  {
+   "texto": "Hobbs, demócrata, con el 55,7 %",
+   "cifra": "55,7",
    "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='AZ'][0]['pct']['Katie Hobbs']"
   },
   {
-   "texto": "Tina Kotek, con el 53,3 %",
+   "texto": "Kotek, demócrata, con el 53,3 %",
    "cifra": "53,3",
    "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='OR'][0]['pct']['Tina Kotek']"
   },
   {
-   "texto": "Jim Pillen, con el 50,5 %",
-   "cifra": "50,5",
+   "texto": "Pillen, republicano, con el 50,2 %",
+   "cifra": "50,2",
    "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='NE'][0]['pct']['Jim Pillen']"
   },
   {
-   "texto": "Joe Lombardo, por el 51,6 %",
-   "cifra": "51,6",
-   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='NV'][0]['pct']['Aaron Ford']"
+   "texto": "Seis gobiernos cambian de manos",
+   "cifra": "Seis",
+   "calculo": "sum(1 for x in DIR['senado']['governor'] if x['confirmado']=='D' and x['cambio'])"
   },
   {
-   "texto": "por el 51,6 % frente al 44,0 %",
-   "cifra": "44,0",
-   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='NV'][0]['pct']['Joe Lombardo']"
+   "texto": "criterio de The New York Times, treinta distritos pasan",
+   "cifra": "treinta",
+   "calculo": "DIR['cambios_D']"
   },
   {
-   "texto": "44,0 %, con el 94,8 % del voto",
-   "cifra": "94,8",
-   "calculo": "[x for x in DIR['senado']['governor'] if x['estado']=='NV'][0]['eevp']"
+   "texto": "mayoría y 45 más de los 215",
+   "cifra": "45",
+   "calculo": "DIR['D']-215"
   },
   {
-   "texto": "Cinco gobiernos cambian de",
-   "cifra": "Cinco",
-   "calculo": "sum(1 for x in DIR['senado']['governor'] if x['cambio'] and x['confirmado']=='D')"
+   "texto": "42 más de los 218 de la mayoría y 45",
+   "cifra": "218",
+   "calculo": "218"
   },
   {
-   "texto": "cuatro en Pensilvania, tres en Iowa, tres en Míchigan",
-   "cifra": "tres",
-   "calculo": "sum(1 for v in DIR['dist'].values() if v[2] and v[1]=='D' and v[0].startswith('IA-'))"
-  },
-  {
-   "texto": "Mary Peltola tiene el 48,2 %",
-   "cifra": "48,2",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='AK'][0]['pct']['Mary Peltola']"
-  },
-  {
-   "texto": "Dan Sullivan, el 47,9 %",
-   "cifra": "47,9",
-   "calculo": "[x for x in DIR['senado']['senate'] if x['estado']=='AK'][0]['pct']['Dan Sullivan']"
+   "texto": "ganaron en 2024, y 175 para los republicanos",
+   "cifra": "175",
+   "calculo": "DIR['R']"
   }
  ],
  "externas": [
@@ -433,16 +415,37 @@
    "fuente": "https://history.house.gov/Institution/Election-Statistics/Election-Statistics/"
   },
   {
-   "texto": "del Sur, Iowa y Maine. En seis de esos siete estados",
+   "texto": "aprobación del presidente en el 37,3 %, según el promedio",
+   "fuente": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin"
+  },
+  {
+   "texto": "actualización, eran 252 y 161 en la Cámara, con 22 por decidir",
+   "fuente": "https://www.nbcnews.com/politics/2026-elections/house-results",
+   "nota": "recuento del 7-11-2026 a las 22.53 (AP vía NYT y NBC), el de la versión anterior de esta pieza"
+  },
+  {
+   "texto": "NBC News da a los demócratas 48 escaños ganados y 4 perdidos: una ganancia neta de 44",
+   "fuente": "https://www.nbcnews.com/politics/2026-elections/house-results"
+  },
+  {
+   "texto": "que gana Paul LePage con el 50,8 % del voto frente al 49,2 %",
+   "fuente": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
+  },
+  {
+   "texto": "lo gana Gabe Firment, republicano, con el 57,9 %",
+   "fuente": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-house.html"
+  },
+  {
+   "texto": "En ocho de esos nueve estados ganó Trump",
    "fuente": "https://en.wikipedia.org/wiki/2024_United_States_presidential_election"
   },
   {
-   "texto": "todo el estado en más de tres décadas. La demócrata",
+   "texto": "todo el estado en más de tres décadas. Gina Hinojosa",
    "fuente": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-senate.html"
   },
   {
-   "texto": "aprobación del presidente en el 37,3 %, según el promedio",
-   "fuente": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin"
+   "texto": "45 más de los 215 que ganaron en 2024",
+   "fuente": "https://history.house.gov/Institution/Election-Statistics/Election-Statistics/"
   }
  ],
  "ignorar": [],
