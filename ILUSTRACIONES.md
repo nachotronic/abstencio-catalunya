@@ -20,11 +20,12 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (875)
+## Pendientes (876)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
 | 2026-12-28 | [`serbia-presidenciales-saicic-boicot-mapa`](https://mapaelectoral.es/actualidad/serbia-presidenciales-saicic-boicot-mapa/) | Serbia elige a Saičić con el 85 %: nueve de cada diez votantes de Vučić se habrían quedado en casa | gráfico |
+| 2026-12-28 | [`feijoo-investidura-186-escanos-rajoy-2011`](https://mapaelectoral.es/actualidad/feijoo-investidura-186-escanos-rajoy-2011/) | Los 186 escaños de Rajoy, ahora entre dos: PP y Vox los suman con cuatro puntos más de voto que el PP de 2011 | gráfico |
 | 2026-12-23 | [`ciudadanos-concejales-2019-2023-23m`](https://mapaelectoral.es/actualidad/ciudadanos-concejales-2019-2023-23m/) | Ciudadanos pasó de 2.787 concejales a 391 en cuatro años | primer gráfico de la pieza |
 | 2026-12-23 | [`concejalas-psoe-pp-vox-23m`](https://mapaelectoral.es/actualidad/concejalas-psoe-pp-vox-23m/) | El 43,5 % de los concejales del PSOE son mujeres; en el PP, el 37,1 %, y en Vox, el 32,7 % | primer gráfico de la pieza |
 | 2026-12-23 | [`podemos-sin-concejales-capitales-23m`](https://mapaelectoral.es/actualidad/podemos-sin-concejales-capitales-23m/) | Las listas de Podemos se quedaron sin concejales en 28 de las 49 capitales donde se presentaron | primer gráfico de la pieza |

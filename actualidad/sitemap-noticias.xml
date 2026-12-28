@@ -8,4 +8,12 @@
       <news:title>Serbia elige a Saičić con el 85 %: nueve de cada diez votantes de Vučić se habrían quedado en casa</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/feijoo-investidura-186-escanos-rajoy-2011/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Los 186 escaños de Rajoy, ahora entre dos: PP y Vox los suman con cuatro puntos más de voto que el PP de 2011</news:title>
+    </news:news>
+  </url>
 </urlset>
