@@ -1,0 +1,48 @@
+{
+ "pieza": "serbia-presidenciales-saicic-boicot-mapa",
+ "cifras": [
+  {
+   "texto": "Serbia elige a Saičić con el 85 %",
+   "cifra": "85",
+   "calculo": "100*D['rik']['sa']/D['rik']['b']",
+   "_donde": "titular"
+  },
+  {
+   "texto": "nueve de cada diez votantes de Vučić se quedaron en casa",
+   "condicion": "0.85<=D['F'][0][4]<0.95",
+   "_donde": "titular"
+  },
+  {
+   "texto": "las presidenciales con el 84,75 % de los votos",
+   "cifra": "84,75",
+   "calculo": "100*D['rik']['sa']/D['rik']['b']",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "Votó el 32,7 % del censo",
+   "cifra": "32,7",
+   "calculo": "100*D['rik']['g']/D['rik']['e']",
+   "_donde": "entradilla"
+  },
+  {
+   "texto": "Saičić gana en los 25 distritos",
+   "condicion": "len(D['d'])==25 and all(e['sa']>max(e['da'],e['ka']) for e in D['d'].values())",
+   "_donde": "intertítulo"
+  },
+  {
+   "texto": "la participación va del 41 % al 18 %",
+   "cifra": "41",
+   "calculo": "max(100*e['g']/e['e'] for e in D['d'].values())",
+   "_donde": "intertítulo"
+  },
+  {
+   "texto": "la participación va del 41 % al 18 %",
+   "cifra": "18",
+   "calculo": "min(100*e['g']/e['e'] for e in D['d'].values())",
+   "_donde": "intertítulo"
+  }
+ ],
+ "externas": [],
+ "ignorar": [],
+ "permitir_espana": []
+}

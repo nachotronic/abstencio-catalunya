@@ -6458,6 +6458,24 @@ PIEZAS += [dict(
     foto=dict(src='img/actualidad/fotos/camerun-legislativas-biya-tchiroma-mapa.jpg', ancho=1280, alto=720, ia=True,
               pie='Paul Biya e Issa Tchiroma, a ambos lados de una urna, sobre trozos de papel con los colores de Camerún: un collage.'))]
 ANTETITULOS['camerun-legislativas-biya-tchiroma-mapa'] = 'Camerún, región a región'
+# Serbia: presidenciales del 27-12 (Nacho, 28-12-2026 12:09: «Cuatro muy amplias... mapas gráficos dinámicos flujos»)
+PIEZAS += [dict(
+    slug='serbia-presidenciales-saicic-boicot-mapa', fecha='2026-12-28',
+    titulo='Serbia elige a Saičić con el 85 %: nueve de cada diez votantes de Vučić se quedaron en casa', serie='internacional',
+    descripcion='Radomir Saičić, el candidato de los estudiantes, gana las presidenciales con el 84,75 % de los votos. Votó el 32,7 % del censo, menos de la mitad que en las legislativas de octubre. El partido de Aleksandar Vučić boicoteó la elección, y el recuento colegio a colegio indica que casi todos sus votantes de octubre se abstuvieron.',
+    compara='Las presidenciales de Serbia del 27 de diciembre de 2026 frente a las legislativas del 25 de octubre de 2026, en los 25 distritos, en los municipios y colegio a colegio, con una estimación de los flujos de votos entre las dos elecciones.',
+    limites='Los resultados de diciembre son provisionales: faltan 111 de los 8.307 colegios, casi todos en el extranjero (80 de 81). Los flujos son una estimación ecológica a partir de los resultados por colegio, no una encuesta: describen la pauta que mejor encaja con los datos, no lo que hizo cada votante, y solo usan los 7.420 colegios cuyo censo cambió menos de un 5 % entre las dos elecciones. El mapa no incluye Kosovo (55 colegios), el extranjero ni las prisiones, que sí cuentan en los totales nacionales. Las correlaciones entre municipios son asociaciones, no causas.',
+    calculo='Votos de cada candidatura entre los válidos y participación sobre el censo de los colegios, sumando los ficheros de la RIK por colegio. Flujos: programación lineal (lphom; Romero, Pavía, Martín y Romero, 2020) con cinco orígenes (lista de Vučić, Lista Estudiantil, SPS, resto de listas y nulos, abstención) y cinco destinos (Saičić, Dačić, Karić, nulos, abstención), con el censo de octubre de cada colegio ajustado al de diciembre; el mismo cálculo por distrito y, como comprobación, con los municipios en lugar de los colegios.',
+    fuentes=[('https://www.rik.parlament.gov.rs/542645/rezultati/824732/', 'Comisión Electoral de la República de Serbia (RIK), resultados de las presidenciales de 2026 y de las legislativas de 2026 por colegio electoral'),
+             ('https://www.openstreetmap.org/relation/1677007', 'OpenStreetMap, contornos de los distritos administrativos de Serbia (ODbL), vía polygons.openstreetmap.fr, simplificados'),
+             ('https://www.deia.eus/mundo/2026/12/26/serbia-prepara-elegir-presidente-plena-conmocion-tragedia-baric-11892712.html', 'Deia, «Serbia se prepara para elegir presidente en plena conmoción por la tragedia de Barič» (26-12-2026)'),
+             ('https://cyprus-mail.com/2026/12/28/serbias-saicic-wins-presidential-election-amid-boycott', 'Reuters (en Cyprus Mail), «Serbia’s Saicic wins presidential election amid boycott» (28-12-2026)'),
+             ('https://en.wikipedia.org/wiki/Elections_in_Serbia', 'Wikipedia, Elections in Serbia: participación oficial en las presidenciales de 2022'),
+             ('https://doi.org/10.1080/02664763.2020.1804842', 'Romero, Pavía, Martín y Romero, «Assessing uncertainty of voter transitions estimated from aggregated data», Journal of Applied Statistics (2020)')],
+    enlaces=[], lugar='Serbia',
+    foto=dict(src='img/actualidad/fotos/serbia-presidenciales-saicic-boicot-mapa.jpg', ancho=1280, alto=720, grafico=True,
+              pie='Participación en cada distrito de Serbia en las presidenciales del 27 de diciembre de 2026.', fuente='RIK, resultados por colegio; contornos de OpenStreetMap'))]
+ANTETITULOS['serbia-presidenciales-saicic-boicot-mapa'] = 'Serbia, la elección del boicot'
 # La sucesión del PSOE y el calendario del 23-M (Nacho, 9-12-2026 23:49: «Tenemos que hacer algún tema chulo sobre la sucesión del PSOE
 # y cómo afecta a la fecha y plazos de elecciones mayo»; 10-12 8:30, enfoque A: los días que quedan hasta la convocatoria)
 PIEZAS += [dict(
