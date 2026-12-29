@@ -6464,7 +6464,7 @@ PIEZAS += [dict(
 ANTETITULOS['camerun-legislativas-biya-tchiroma-mapa'] = 'Camerún, región a región'
 # Serbia: presidenciales del 27-12 (Nacho, 28-12-2026 12:09: «Cuatro muy amplias... mapas gráficos dinámicos flujos»)
 PIEZAS += [dict(
-    slug='serbia-presidenciales-saicic-boicot-mapa', fecha='2026-12-28', actualizado='2026-12-29 23:30',
+    slug='serbia-presidenciales-saicic-boicot-mapa', fecha='2026-12-28', actualizado='2026-12-29 23:05',
     titulo='Serbia elige a Saičić con el 85 %: nueve de cada diez votantes de Vučić se habrían quedado en casa', serie='internacional',
     descripcion='Radomir Saičić, el candidato de los estudiantes, gana las presidenciales con el 84,9 % de los votos. Votó el 33,2 % del censo, menos de la mitad que en las legislativas de octubre. El partido de Aleksandar Vučić boicoteó la elección, y el recuento colegio a colegio indica que casi todos sus votantes de octubre se abstuvieron.',
     compara='Las presidenciales de Serbia del 27 de diciembre de 2026 frente a las legislativas del 25 de octubre de 2026, en los 25 distritos, en los municipios y colegio a colegio, con una estimación de los flujos de votos entre las dos elecciones.',
