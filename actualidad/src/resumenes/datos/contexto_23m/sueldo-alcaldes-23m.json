@@ -1,0 +1,30 @@
+{
+ "slug": "sueldo-alcaldes-23m",
+ "fecha": "2026-12-28",
+ "titulo": "Cuánto cobra un alcalde",
+ "entradilla": "El de Madrid, 110.688 euros en 2024; la mitad de los de pueblos de menos de 1.000 habitantes, nada. El de Bilbao cobró más que el de Barcelona, y entre los quince sueldos más altos hay cuatro vascos.",
+ "antetitulo": "Cuánto cobra un alcalde",
+ "figura": 1,
+ "lugar": "España",
+ "compara": "Lo que cobró el alcalde de cada ayuntamiento en 2024, por tamaño del municipio, y el límite legal por población.",
+ "limites": "Datos comunicados por cada ayuntamiento, sin comprobar por el ministerio: 1.195 no los enviaron y la lista no es definitiva. Incluye asistencias; son cifras brutas anuales. Dos municipios del fichero no existían en 2023 y no salen en el mapa.",
+ "calculo": "Cada fila del ISPA se casa con su código INE por nombre y provincia (contexto_23m_datos.py). Tamaño: padrón a 1-1-2026.",
+ "fuentes": [
+  [
+   "https://digital.gob.es/funcion-publica/dgfp/espacio-ispa/estadisticas/informac_estad_2024",
+   "Secretaría de Estado de Función Pública, ISPA 2025 (retribuciones de 2024)"
+  ],
+  [
+   "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/dgfp/ispa/ispa2025/retrib_2024/retribuciones_alcaldes.xlsx",
+   "ISPA 2025, retribuciones de los alcaldes (hoja de cálculo)"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128",
+   "BOE, Ley 31/2022, de Presupuestos Generales del Estado para 2023"
+  ],
+  [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+   "BOE, Ley 7/1985, reguladora de las Bases del Régimen Local"
+  ]
+ ]
+}

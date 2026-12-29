@@ -24,4 +24,60 @@
       <news:title>Victoria: la Coalición pasa de 28 a 74 escaños con casi el mismo voto que en 2022, el 35 %</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/capitales-mismo-partido-municipales-1979-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Bilbao, la única capital que ha votado lo mismo en las doce municipales</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/comunidades-desde-cuando-gobierna-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Desde cuándo gobierna cada partido en las 12 comunidades del 23-M</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/cuantos-concejales-ayuntamiento-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Cuántos concejales elige tu ayuntamiento: de 3 a 59</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/despues-municipales-23m-constitucion-alcalde/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Del 23-M al 12 de junio: cómo se elige al alcalde si nadie tiene mayoría</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/extranjeros-votan-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Los extranjeros que votan el 23-M: dónde pesan más</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/participacion-avances-horas-municipales-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>A qué hora se conoce la participación el 23-M y cómo iba en 2023</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://mapaelectoral.es/actualidad/sueldo-alcaldes-23m/</loc>
+    <news:news>
+      <news:publication><news:name>Mapa Electoral</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Cuánto cobra un alcalde</news:title>
+    </news:news>
+  </url>
 </urlset>

@@ -1,0 +1,235 @@
+{
+  "pieza": "extranjeros-votan-municipales-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "En San Fulgencio eran cuatro de cada diez electores",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['39,6'] * 10 / 100",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "en 2023; en toda España, 415.080, el 1,2 %. Los de la",
+      "cifra": "415.080",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['415.080'] * 1"
+    },
+    {
+      "texto": "toda España, 415.080, el 1,2 %. Los de la UE tienen",
+      "cifra": "1,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['1,2'] * 1"
+    },
+    {
+      "texto": "a 30 de septiembre había 345.312 electores de la UE inscritos",
+      "cifra": "345.312",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['345.312'] * 1"
+    },
+    {
+      "texto": "municipales de 2023 hubo 415.080 electores extranjeros",
+      "cifra": "415.080",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['415.080'] * 1"
+    },
+    {
+      "texto": "oficiales de Interior: el 1,2 % de todo el censo.",
+      "cifra": "1,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['1,2'] * 1"
+    },
+    {
+      "texto": "(Alicante), los extranjeros eran el 39,6 % del censo; en Arboleas",
+      "cifra": "39,6",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['39,6'] * 1"
+    },
+    {
+      "texto": "en Arboleas (Almería), el 29,8 %, y en Els Poblets",
+      "cifra": "29,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['29,8'] * 1"
+    },
+    {
+      "texto": "Els Poblets (Alicante), el 26,8 %. En 38 municipios",
+      "cifra": "26,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['26,8'] * 1"
+    },
+    {
+      "texto": "(Alicante), el 26,8 %. En 38 municipios pasaban del",
+      "cifra": "38",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extranjeros']['N20'] *1"
+    },
+    {
+      "texto": "del 20 % del censo, y en 173, del 10 %.",
+      "cifra": "173",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['173'] * 1"
+    },
+    {
+      "texto": "Diez de los quince municipios",
+      "cifra": "Diez",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['N_ALI7'] *1",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "Cruz de Tenerife, con el 3,5 % del censo, seguida",
+      "cifra": "3,5",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['3,5'] * 1"
+    },
+    {
+      "texto": "seguida de Alicante, con el 3,3 %.",
+      "cifra": "3,3",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['3,3'] * 1"
+    },
+    {
+      "texto": "En 2019 había 466.676 extranjeros en el censo",
+      "cifra": "466.676",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['466.676'] * 1"
+    },
+    {
+      "texto": "las municipales; en 2023, 415.080: 51.596 menos. La caída",
+      "cifra": "415.080",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['415.080'] * 1"
+    },
+    {
+      "texto": "municipales; en 2023, 415.080: 51.596 menos. La caída coincide",
+      "cifra": "51.596",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['51.596'] * 1"
+    },
+    {
+      "texto": "como Mazarrón, que pasó de 4.264 a 1.838, o Teulada,",
+      "cifra": "4.264",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['4.264'] * 1"
+    },
+    {
+      "texto": "Mazarrón, que pasó de 4.264 a 1.838, o Teulada, de 3.720",
+      "cifra": "1.838",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['1.838'] * 1"
+    },
+    {
+      "texto": "4.264 a 1.838, o Teulada, de 3.720 a 1.380. Desde la salida",
+      "cifra": "3.720",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['3.720'] * 1"
+    },
+    {
+      "texto": "1.838, o Teulada, de 3.720 a 1.380. Desde la salida del",
+      "cifra": "1.380",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['1.380'] * 1"
+    },
+    {
+      "texto": "23-M, el INE ha escrito a 453.484 residentes de los trece",
+      "cifra": "453.484",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['453.484'] * 1"
+    },
+    {
+      "texto": "acuerdo para que se inscriban. 233.871 son británicos, más",
+      "cifra": "233.871",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['233.871'] * 1"
+    },
+    {
+      "texto": "Les siguen los colombianos (61.408) y los ecuatorianos",
+      "cifra": "61.408",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['61.408'] * 1"
+    },
+    {
+      "texto": "(61.408) y los ecuatorianos (55.404). A los ciudadanos de",
+      "cifra": "55.404",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['55.404'] * 1"
+    },
+    {
+      "texto": "inscrito antes les envió 515.363 cartas en septiembre.",
+      "cifra": "515.363",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['515.363'] * 1"
+    },
+    {
+      "texto": "Cuatro de cada diez en San",
+      "cifra": "Cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/extranjeros-votan-municipales-23m.json')['texto']['39,6'] * 10 / 100",
+      "tolerancia": 0.5
+    }
+  ],
+  "externas": [
+    {
+      "texto": "para el 23-M; los de otros trece países, hasta el 15",
+      "fuente": "https://www.ine.es/dyngs/Prensa/EM2027CEREARV.htm"
+    },
+    {
+      "texto": "la Unión Europea, y los de trece países que tienen un",
+      "fuente": "https://www.ine.es/dyngs/Prensa/EM2027CEREARV.htm"
+    },
+    {
+      "texto": "municipales. Los nacionales de los trece países con acuerdo tienen",
+      "fuente": "https://www.ine.es/dyngs/Prensa/EM2027CEREARV.htm"
+    },
+    {
+      "texto": "ininterrumpidamente» al menos los cinco años anteriores, o tres",
+      "fuente": "https://www.ine.es/dyngs/Prensa/EM2027CEREARV.htm"
+    },
+    {
+      "texto": "cinco años anteriores, o tres en el caso del Reino",
+      "fuente": "https://www.ine.es/dyngs/Prensa/EM2027CEREARV.htm"
+    },
+    {
+      "texto": "mismo trámite que los otros doce países: pedir la inscripción",
+      "fuente": "https://www.ine.es/dyngs/Prensa/EM2027CEREARV.htm"
+    },
+    {
+      "texto": "453.484 residentes de los trece países con acuerdo para",
+      "fuente": "https://www.ine.es/dyngs/Prensa/EM2027CEREARV.htm"
+    },
+    {
+      "texto": "de la UEResidentes de los trece países con acuerdo de",
+      "fuente": "https://www.ine.es/dyngs/Prensa/EM2027CEREARV.htm"
+    },
+    {
+      "texto": "del Reino Unido y más de tres en el de Noruega (INE).",
+      "fuente": "https://www.ine.es/dyngs/Prensa/EM2027CEREARV.htm"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "extranjeros que votan el 23-M: dónde pesan más",
+      "motivo": "23-M"
+    },
+    {
+      "texto": "Fulgencio eran cuatro de cada diez electores en 2023; en",
+      "motivo": "cuatro de cada diez"
+    },
+    {
+      "texto": "para inscribirse para el 23-M; los de otros trece",
+      "motivo": "23-M"
+    },
+    {
+      "texto": "municipales. Los de los otros 26 países de la Unión Europea,",
+      "motivo": "Estados de la UE además de España"
+    },
+    {
+      "texto": "Los plazos para el 23-M ya corren. Para los",
+      "motivo": "23-M"
+    },
+    {
+      "texto": "38 municipios pasaban del 20 % del censo, y en 173,",
+      "motivo": "umbral"
+    },
+    {
+      "texto": "del censo, y en 173, del 10 %.",
+      "motivo": "umbral"
+    },
+    {
+      "texto": "Diez de los quince municipios de la lista",
+      "motivo": "tamaño de la lista del gráfico"
+    },
+    {
+      "texto": "Para el 23-M, el INE ha escrito",
+      "motivo": "23-M"
+    },
+    {
+      "texto": "Cuatro de cada diez en San Fulgencio",
+      "motivo": "cuatro de cada diez"
+    },
+    {
+      "texto": "porcentaje, en los municipios de 1.000 electores o más",
+      "motivo": "umbral del gráfico"
+    },
+    {
+      "texto": "inscriban en el censo del 23-M",
+      "motivo": "23-M"
+    }
+  ],
+  "permitir_espana": []
+}

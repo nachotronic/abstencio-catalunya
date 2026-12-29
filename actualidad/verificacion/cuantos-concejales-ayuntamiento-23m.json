@@ -1,0 +1,292 @@
+{
+  "pieza": "cuantos-concejales-ayuntamiento-23m",
+  "_datos_disponibles": {
+    "D": "dict"
+  },
+  "cifras": [
+    {
+      "texto": "elige tu ayuntamiento: de 3 a 59",
+      "cifra": "59",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['C26_MAD'] *1"
+    },
+    {
+      "texto": "tendrá un concejal por cada 59.095 vecinos. Los municipios",
+      "cifra": "59.095",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['59.095'] * 1"
+    },
+    {
+      "texto": "vecinos. Los municipios de 1.000 habitantes o menos eligen",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['1.000'] * 1"
+    },
+    {
+      "texto": "habitantes o menos eligen el 38,8 % de los concejales",
+      "cifra": "38,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['38,8'] * 1"
+    },
+    {
+      "texto": "de los concejales con el 2,9 % de la población.",
+      "cifra": "2,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['2,9'] * 1"
+    },
+    {
+      "texto": "la Ley Electoral: «Hasta 100 residentes, 3; de 101",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['100'] * 1"
+    },
+    {
+      "texto": "«Hasta 100 residentes, 3; de 101 a 250, 5; de 251 a 1.000,",
+      "cifra": "101",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['101'] * 1"
+    },
+    {
+      "texto": "100 residentes, 3; de 101 a 250, 5; de 251 a 1.000,",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['250'] * 1"
+    },
+    {
+      "texto": "residentes, 3; de 101 a 250, 5; de 251 a 1.000, 7…», y así",
+      "cifra": "251",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['251'] * 1"
+    },
+    {
+      "texto": "de 101 a 250, 5; de 251 a 1.000, 7…», y así hasta los",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['1.000'] * 1"
+    },
+    {
+      "texto": "sea un número par» (art. 179). Para el 23-M cuenta",
+      "cifra": "179",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['179'] * 1"
+    },
+    {
+      "texto": "padrón de 2026, la escala da 67.650 concejales. En 2023",
+      "cifra": "67.650",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['67.650'] * 1"
+    },
+    {
+      "texto": "2023 la misma cuenta daba 67.461 y el escrutinio dejó",
+      "cifra": "67.461",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['67.461'] * 1"
+    },
+    {
+      "texto": "concejo abierto. Madrid elegirá 59, la cifra más alta;",
+      "cifra": "59",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['C26_MAD'] *1"
+    },
+    {
+      "texto": "cifra más alta; Barcelona, 43, y Valencia, 33. En",
+      "cifra": "43",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['C26_BCN'] *1"
+    },
+    {
+      "texto": "Barcelona, 43, y Valencia, 33. En el otro extremo,",
+      "cifra": "33",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['C26_VAL'] *1"
+    },
+    {
+      "texto": "Valencia, 33. En el otro extremo, 1.423 municipios de 100 habitantes",
+      "cifra": "1.423",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['1.423'] * 1"
+    },
+    {
+      "texto": "extremo, 1.423 municipios de 100 habitantes o menos eligen",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['100'] * 1"
+    },
+    {
+      "texto": "habitantes o menos eligen 3, y 1.443, de 101 a 250, eligen",
+      "cifra": "1.443",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['1.443'] * 1"
+    },
+    {
+      "texto": "menos eligen 3, y 1.443, de 101 a 250, eligen 5.",
+      "cifra": "101",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['101'] * 1"
+    },
+    {
+      "texto": "eligen 3, y 1.443, de 101 a 250, eligen 5.",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['250'] * 1"
+    },
+    {
+      "texto": "habrá un concejal por cada 59.095 habitantes. En los pueblos",
+      "cifra": "59.095",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['59.095'] * 1"
+    },
+    {
+      "texto": "habitantes. En los pueblos de 101 a 250 habitantes, uno",
+      "cifra": "101",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['101'] * 1"
+    },
+    {
+      "texto": "habitantes. En los pueblos de 101 a 250 habitantes, uno por",
+      "cifra": "250",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['250'] * 1"
+    },
+    {
+      "texto": "habitantes, uno por cada 33; en los de 100 o menos,",
+      "cifra": "33",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['HPC_250'] *1"
+    },
+    {
+      "texto": "uno por cada 33; en los de 100 o menos, uno por cada",
+      "cifra": "100",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['100'] * 1"
+    },
+    {
+      "texto": "100 o menos, uno por cada 19. Los municipios de 1.000",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['HPC_100'] *1"
+    },
+    {
+      "texto": "cada 19. Los municipios de 1.000 habitantes o menos son",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['1.000'] * 1"
+    },
+    {
+      "texto": "habitantes o menos son el 61,2 % de todos y eligen",
+      "cifra": "61,2",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['61,2'] * 1"
+    },
+    {
+      "texto": "61,2 % de todos y eligen el 38,8 % de los concejales,",
+      "cifra": "38,8",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['38,8'] * 1"
+    },
+    {
+      "texto": "concejales, aunque en ellos vive el 2,9 % de la población. Las",
+      "cifra": "2,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['2,9'] * 1"
+    },
+    {
+      "texto": "100.000 habitantes, con el 41,1 % de la población, eligen",
+      "cifra": "41,1",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['41,1'] * 1"
+    },
+    {
+      "texto": "de la población, eligen el 2,9 % de los concejales.",
+      "cifra": "2,9",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['2,9'] * 1"
+    },
+    {
+      "texto": "muchos. El efecto es que casi cuatro de cada diez concejales",
+      "cifra": "cuatro",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['concejales']['PCT_CONC_PEQ'] / 10",
+      "tolerancia": 0.5
+    },
+    {
+      "texto": "concejales se eligen en pueblos de 1.000 habitantes o menos:",
+      "cifra": "1.000",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['1.000'] * 1"
+    },
+    {
+      "texto": "concejales de 2023, y el de 2026, 435 ayuntamientos han cambiado",
+      "cifra": "435",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['435'] * 1"
+    },
+    {
+      "texto": "sistema mayoritario» (art. 179.2). Y el número de concejales",
+      "cifra": "179",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['179'] * 1"
+    },
+    {
+      "texto": "más uno. En Madrid pasa de 29 a 30. Cómo se elige",
+      "cifra": "29",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['MAY_MAD_22'] *1"
+    },
+    {
+      "texto": "uno. En Madrid pasa de 29 a 30. Cómo se elige al alcalde",
+      "cifra": "30",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['MAY_MAD_26'] *1"
+    },
+    {
+      "texto": "Un concejal por cada 59.095 vecinos, o por cada",
+      "cifra": "59.095",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['59.095'] * 1"
+    },
+    {
+      "texto": "59.095 vecinos, o por cada 19",
+      "cifra": "19",
+      "calculo": "json('actualidad/src/resumenes/datos/contexto_23m_variables.json')['extra']['HPC_100'] *1"
+    },
+    {
+      "texto": "de concejales del artículo 179 de la Ley Electoral,",
+      "cifra": "179",
+      "calculo": "json('actualidad/src/resumenes/datos/cifras_contexto_23m/cuantos-concejales-ayuntamiento-23m.json')['texto']['179'] * 1"
+    }
+  ],
+  "externas": [
+    {
+      "texto": "67.461 y el escrutinio dejó 66.976 concejales elegidos:",
+      "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+    }
+  ],
+  "ignorar": [
+    {
+      "texto": "elige tu ayuntamiento: de 3 a 59",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "Electoral: «Hasta 100 residentes, 3; de 101 a 250, 5; de",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "residentes, 3; de 101 a 250, 5; de 251 a 1.000, 7…»,",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "a 250, 5; de 251 a 1.000, 7…», y así hasta los 25",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "1.000, 7…», y así hasta los 25 concejales de los municipios",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "concejales de los municipios de 50.001 a 100.000 habitantes.",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "los municipios de 50.001 a 100.000 habitantes. A partir",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "«un Concejal más por cada 100.000 residentes o fracción,",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "par» (art. 179). Para el 23-M cuenta el padrón oficial",
+      "motivo": "23-M"
+    },
+    {
+      "texto": "habitantes o menos eligen 3, y 1.443, de 101 a 250,",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "1.443, de 101 a 250, eligen 5.",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "población. Las ciudades de más de 100.000 habitantes, con el 41,1",
+      "motivo": "escala del art. 179"
+    },
+    {
+      "texto": "oposición, y en un pueblo de 80 vecinos tres concejales",
+      "motivo": "ejemplo"
+    },
+    {
+      "texto": "en un pueblo de 80 vecinos tres concejales ya son muchos.",
+      "motivo": "escala del art. 179 (mínimo de concejales)"
+    },
+    {
+      "texto": "es que casi cuatro de cada diez concejales se eligen",
+      "motivo": "cuatro de cada diez"
+    },
+    {
+      "texto": "y cada uno elige al menos tres.",
+      "motivo": "escala del art. 179 (mínimo de concejales)"
+    }
+  ],
+  "permitir_espana": []
+}

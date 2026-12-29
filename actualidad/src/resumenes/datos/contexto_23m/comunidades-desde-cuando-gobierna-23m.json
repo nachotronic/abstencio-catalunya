@@ -1,0 +1,26 @@
+{
+ "slug": "comunidades-desde-cuando-gobierna-23m",
+ "fecha": "2026-12-28",
+ "titulo": "Desde cuándo gobierna cada partido en las 12 comunidades del 23-M",
+ "entradilla": "El PP lleva desde 1995 en Madrid y en Murcia: en mayo serán 32 años. En seis de las doce, el gobierno cambió de partido en 2023.",
+ "antetitulo": "Las doce del 23-M",
+ "figura": 0,
+ "lugar": "España",
+ "compara": "Partido del presidente de cada una de las doce comunidades y ciudades que votan el 23-M, desde su primer gobierno.",
+ "limites": "Años contados por año de toma de posesión, hasta mayo de 2027. Los presidentes que cambiaron de partido durante el mandato cuentan con el partido con el que fueron elegidos.",
+ "calculo": "Lista de presidentes de cada pieza de historia (actualidad/src/comunidades/piezas/*.py). Años seguidos: desde la primera toma de posesión del partido actual sin interrupción.",
+ "fuentes": [
+  [
+   "https://www.historiaelectoral.com/",
+   "Historia Electoral (historiaelectoral.com)"
+  ],
+  [
+   "https://mapaelectoral.es/actualidad/madrid-historia-electoral/",
+   "Mapa Electoral, historia electoral de cada comunidad"
+  ],
+  [
+   "https://mapaelectoral.es/elecciones/autonomicas-2027/comunidad-de-madrid/",
+   "Mapa Electoral, elecciones autonómicas de 2027 (una página por comunidad)"
+  ]
+ ]
+}

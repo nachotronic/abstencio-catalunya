@@ -20,13 +20,20 @@ El buzón (`img/actualidad/buzon/`) existe para no pisar nunca un gráfico: algu
 - Nada de violencia ni de imitar una fotografía: en la web sale con el pie «Ilustración generada con IA para Mapa Electoral».
 - Una ilustración por pieza, sin repetir otra ya publicada.
 
-## Pendientes (877)
+## Pendientes (884)
 
 | Fecha | Pieza (slug = nombre del fichero) | Titular | Cabecera ahora |
 |---|---|---|---|
 | 2026-12-28 | [`serbia-presidenciales-saicic-boicot-mapa`](https://mapaelectoral.es/actualidad/serbia-presidenciales-saicic-boicot-mapa/) | Serbia elige a Saičić con el 85 %: nueve de cada diez votantes de Vučić se habrían quedado en casa | gráfico |
 | 2026-12-28 | [`feijoo-investidura-186-escanos-rajoy-2011`](https://mapaelectoral.es/actualidad/feijoo-investidura-186-escanos-rajoy-2011/) | Los 186 escaños de Rajoy, ahora entre dos: PP y Vox los suman con cuatro puntos más de voto que el PP de 2011 | gráfico |
 | 2026-12-28 | [`victoria-australia-coalicion-74-escanos-mapa`](https://mapaelectoral.es/actualidad/victoria-australia-coalicion-74-escanos-mapa/) | Victoria: la Coalición pasa de 28 a 74 escaños con casi el mismo voto que en 2022, el 35 % | gráfico |
+| 2026-12-28 | [`capitales-mismo-partido-municipales-1979-23m`](https://mapaelectoral.es/actualidad/capitales-mismo-partido-municipales-1979-23m/) | Bilbao, la única capital que ha votado lo mismo en las doce municipales | primer gráfico de la pieza |
+| 2026-12-28 | [`comunidades-desde-cuando-gobierna-23m`](https://mapaelectoral.es/actualidad/comunidades-desde-cuando-gobierna-23m/) | Desde cuándo gobierna cada partido en las 12 comunidades del 23-M | primer gráfico de la pieza |
+| 2026-12-28 | [`cuantos-concejales-ayuntamiento-23m`](https://mapaelectoral.es/actualidad/cuantos-concejales-ayuntamiento-23m/) | Cuántos concejales elige tu ayuntamiento: de 3 a 59 | primer gráfico de la pieza |
+| 2026-12-28 | [`despues-municipales-23m-constitucion-alcalde`](https://mapaelectoral.es/actualidad/despues-municipales-23m-constitucion-alcalde/) | Del 23-M al 12 de junio: cómo se elige al alcalde si nadie tiene mayoría | primer gráfico de la pieza |
+| 2026-12-28 | [`extranjeros-votan-municipales-23m`](https://mapaelectoral.es/actualidad/extranjeros-votan-municipales-23m/) | Los extranjeros que votan el 23-M: dónde pesan más | primer gráfico de la pieza |
+| 2026-12-28 | [`participacion-avances-horas-municipales-23m`](https://mapaelectoral.es/actualidad/participacion-avances-horas-municipales-23m/) | A qué hora se conoce la participación el 23-M y cómo iba en 2023 | primer gráfico de la pieza |
+| 2026-12-28 | [`sueldo-alcaldes-23m`](https://mapaelectoral.es/actualidad/sueldo-alcaldes-23m/) | Cuánto cobra un alcalde | primer gráfico de la pieza |
 | 2026-12-23 | [`ciudadanos-concejales-2019-2023-23m`](https://mapaelectoral.es/actualidad/ciudadanos-concejales-2019-2023-23m/) | Ciudadanos pasó de 2.787 concejales a 391 en cuatro años | primer gráfico de la pieza |
 | 2026-12-23 | [`concejalas-psoe-pp-vox-23m`](https://mapaelectoral.es/actualidad/concejalas-psoe-pp-vox-23m/) | El 43,5 % de los concejales del PSOE son mujeres; en el PP, el 37,1 %, y en Vox, el 32,7 % | primer gráfico de la pieza |
 | 2026-12-23 | [`podemos-sin-concejales-capitales-23m`](https://mapaelectoral.es/actualidad/podemos-sin-concejales-capitales-23m/) | Las listas de Podemos se quedaron sin concejales en 28 de las 49 capitales donde se presentaron | primer gráfico de la pieza |
