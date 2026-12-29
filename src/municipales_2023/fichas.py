@@ -184,7 +184,25 @@ QUITA = re.compile(r'<!--m23:a-->.*?<!--m23:b-->|<!--m23:c-->.*?<!--m23:d-->', r
 VERMAPA = re.compile(r'<p><a class="vermapa" href="(?:\.\./)+\?m=(\d{5})">')
 
 
+def piezas_ciudad():
+    """Ficha (municipio/<prov>/<mun>) -> pieza «<ciudad>-municipales-23m» que la enlaza (una sola ficha por pieza)."""
+    m = {}
+    for p in sorted((RAIZ / 'actualidad').glob('*-municipales-23m/index.html')):
+        if p.parent.name.startswith('provincia-'):
+            continue
+        fs = {x for x in re.findall(r'href="\.\./\.\./municipio/([a-z0-9-]+/[a-z0-9-]+)/"', p.read_text(encoding='utf-8')) if x != 'barrios'}
+        if len(fs) == 1:
+            m[fs.pop()] = p.parent.name
+    return m
+
+
+def enlace_pieza(slug, nombre):
+    return (f'<p class="m23-pieza"><a href="../../../actualidad/{slug}/">Elecciones municipales en {escape(nombre)}: '
+            'quién gobierna y el resultado de 2023, sección a sección</a></p>')
+
+
 def main():
+    PIEZAS = piezas_ciudad()
     rutas = {}
     for f in (RAIZ / 'municipio').glob('*/*/index.html'):
         s = f.read_text(encoding='utf-8')
@@ -198,7 +216,11 @@ def main():
         import html as _h
         nombre = _h.unescape(nombre)
         m = VERMAPA.search(s)
-        s = s[:m.start()] + bloque_a(cod, nombre) + s[m.start():]
+        bloque = bloque_a(cod, nombre)
+        pieza = PIEZAS.get('/'.join(f.parent.parts[-2:]))
+        if pieza and bloque:   # enlace a la pieza de la ciudad (búsquedas «quién gobierna en X», «municipales X»)
+            bloque = bloque.replace('</section><!--m23:b-->', enlace_pieza(pieza, nombre) + '</section><!--m23:b-->')
+        s = s[:m.start()] + bloque + s[m.start():]
         i = s.find('<h2>Más datos</h2>')
         if i < 0:
             i = s.find('<h2>Método y fuentes</h2>')

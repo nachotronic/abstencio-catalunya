@@ -685,6 +685,21 @@ CMPR_INTERIOR = {'01': ['04', '11', '14', '18', '21', '23', '29', '41'], '02': [
                  '14': ['01', '20', '48'], '15': ['30'], '16': ['26'], '17': ['03', '12', '46'], '18': ['51'], '19': ['52']}
 
 
+# comunidades que votan el 23-5-2027 -> su página «Elecciones <comunidad> 2027» (src/elecciones_2027.py); clave = t de bloque_mapa
+AUTONOMICAS_2027 = {'c03': 'asturias', 'c04': 'illes-balears', 'c05': 'canarias', 'c06': 'cantabria', 'c07': 'castilla-la-mancha',
+                    'c12': 'comunidad-de-madrid', 'c13': 'navarra', 'c15': 'region-de-murcia', 'c16': 'la-rioja', 'c17': 'comunitat-valenciana',
+                    'c18': 'ceuta', 'c19': 'melilla', '51': 'ceuta', '52': 'melilla'}
+
+
+def enlace_2027(t, nombre, raiz):
+    s = AUTONOMICAS_2027.get(t)
+    if not s or not (ROOT / 'elecciones/autonomicas-2027' / s / 'index.html').exists():
+        return ''
+    return (f'<p class="ccaa-2027"><b>Próximas elecciones, el 23 de mayo de 2027.</b> '
+            f'<a href="{raiz}elecciones/autonomicas-2027/{s}/">Elecciones autonómicas en {escape(nombre)}: quién se presenta, encuestas y resultado de 2023</a>'
+            f' · <a href="{raiz}encuestas/autonomicas-2027/{s}/">Encuestas</a></p>')
+
+
 def bloque_mapa(nombre, provs, raiz, comunidad):
     """Mapa solo de esta comunidad o provincia, sin nada alrededor, con sus municipios y secciones (insertar/?t=, Nacho 24-11).
     Se carga al bajar hasta él (loading=lazy): la página no pesa más al abrirse."""
@@ -697,6 +712,7 @@ def bloque_mapa(nombre, provs, raiz, comunidad):
     directo = (f'<div id="part-directo" {attr} hidden style="border:1px solid var(--rule,#ddd);border-left:4px solid #c0392b;border-radius:6px;padding:12px 14px;margin:1.2rem 0 1.6rem" aria-live="polite"></div>'
                f'<script src="{raiz}generales-2026/participacion-directo.js" defer></script>')
     directo = ''   # 14-12-2026: tras el 29N el resultado y la participación ya van arriba, en el bloque del 29N
+    directo += enlace_2027(t, nombre, raiz)
     return (directo + '<h2 id="mapa-territorio">Mapa por municipios y secciones</h2>'
             f'<p>El partido más votado en cada municipio de {escape(nombre)} y, al acercarte, en cada sección censal. '
             'Pulsa en un municipio para ver su resultado y cambia de elección en el desplegable.</p>'
