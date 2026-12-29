@@ -12,6 +12,3 @@ jobs:
       - run: pip install -q google-auth requests
       - run: python .github/audiencia/mar29.py
         env: {CF: "${{ secrets.CLOUDFLARE_API_TOKEN }}"}
-      - run: python .github/audiencia/gsc29.py
-        if: always()
-        env: {GSC_CREDENTIALS: "${{ secrets.GSC_CREDENTIALS }}"}
