@@ -6815,6 +6815,8 @@ PORTADA_EXTERNAS = [
 # Las de EE. UU. van delante en el carrusel Internacional de la portada y en /internacional/, con un bloque propio.
 INTER_DESTACADAS = ['camerun-legislativas-biya-tchiroma-mapa', 'gambia-barrow-darboe-mapa-circunscripciones', 'sajonia-anhalt-afd-mapa-municipios', 'cabo-verde-presidenciales-neves-rosa-mapa', 'paraguay-pena-destituido-mapa-departamentos', 'nueva-zelanda-resultados-mapa', 'eeuu-elecciones-medio-mandato-mapa', 'eeuu-resultados-medio-mandato-2026']
 INTER_FUERA_CARRUSEL = {'nueva-zelanda-elecciones-mapa-circunscripciones', 'eeuu-noche-electoral-guia-horarios'}   # coordinador, 7-11-2026: con los resultados publicados, la previa sale del carrusel Internacional de la portada (sigue en /internacional/)
+# Piezas de otras series que tratan elecciones de fuera y también van en el carrusel Internacional (Nacho, 30-12-2026)
+INTER_EXTRA = {'universitarios-extrema-derecha-francia-alemania-italia', 'izquierda-europa-consejo-europeo-29n'}
 INTER_EN_ACTUALIDAD = {'eeuu-resultados-medio-mandato-2026', 'serbia-presidenciales-saicic-boicot-mapa', 'eeuu-elecciones-medio-mandato-mapa', 'victoria-australia-coalicion-74-escanos-mapa'}   # editor, 4-11-2026 8.20: la de la Cámara sale, para no repetir cifras distintas seguidas   # Nacho, 4-11-2026 6.18: la guía fuera del carrusel de Actualidad   # internacionales que sí van en el carrusel de Actualidad mientras estén fijas (Nacho, 3-11-2026)
 
 
@@ -6963,14 +6965,13 @@ def franja_serie(todas, clave, cabecera, sub, pre=''):
     if clave == 'municipales':
         return franja_municipales(todas, pre)
     todas_url = f'{pre}internacional/' if clave == 'internacional' else f'{pre}actualidad/#{"29n" if clave == "mapa" else clave}'   # Internacional tiene página propia (Nacho, 2-11-2026)
-    serie = [q for q in todas if (es_mapa_ccaa(q) if clave == 'mapa' else q['serie'] == clave)]
+    serie = [q for q in todas if (es_mapa_ccaa(q) if clave == 'mapa' else q['serie'] == clave or clave == 'internacional' and q['slug'] in INTER_EXTRA)]
     if clave == 'mapa':   # la última publicada delante
         serie = sorted(serie[::-1], key=lambda q: q['fecha'], reverse=True)
     if clave in ('historia', 'internacional'):   # las más nuevas delante: al final del carrusel no se veían (Nacho, 23-10-2026)
         serie = sorted(serie[::-1], key=lambda q: q['fecha'], reverse=True)
-    if clave == 'internacional':
-        serie = sorted(serie, key=lambda q: INTER_DESTACADAS.index(q['slug']) if q['slug'] in INTER_DESTACADAS else len(INTER_DESTACADAS))
-        serie = [q for q in serie if q['slug'] not in INTER_FUERA_CARRUSEL]
+    # Internacional: todas, por fecha de publicación, la más reciente delante (Nacho, 30-12-2026: «faltan piezas en el carrusel de int»,
+    # «Deberían estar ordenados por fecha de publicación»); ya ordenada arriba. INTER_DESTACADAS e INTER_FUERA_CARRUSEL ya no cuentan.
     from veda import en_veda, es_pieza_de_encuestas
     if en_veda() and clave != 'internacional':   # veda de encuestas del 29N (src/veda.py): fuera las que hablan de encuestas
         serie = [q for q in serie if not es_pieza_de_encuestas(q['slug'], q['titulo'])]
