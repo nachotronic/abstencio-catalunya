@@ -13,14 +13,14 @@
    "_donde": "titular"
   },
   {
-   "texto": "las presidenciales con el 84,75 % de los votos",
-   "cifra": "84,75",
+   "texto": "las presidenciales con el 84,9 % de los votos",
+   "cifra": "84,9",
    "calculo": "100*D['rik']['sa']/D['rik']['b']",
    "_donde": "entradilla"
   },
   {
-   "texto": "Votó el 32,7 % del censo",
-   "cifra": "32,7",
+   "texto": "Votó el 33,2 % del censo",
+   "cifra": "33,2",
    "calculo": "100*D['rik']['g']/D['rik']['e']",
    "_donde": "entradilla"
   },
