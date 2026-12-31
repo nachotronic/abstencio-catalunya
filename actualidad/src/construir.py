@@ -6849,6 +6849,9 @@ def franja_portada(todas, pre=''):
     # Cerradas las urnas, fuera del carrusel lo que solo servía para votar (Nacho, 29-11-2026 20:32: «Voto por correo y mesa etc se puede quitar»)
     if hoy >= '2026-11-29':
         recientes = [q for q in recientes if q['slug'] not in PORTADA_FUERA_TRAS_VOTAR]
+    # Las del 23-M tienen su carrusel justo debajo: aquí solo la del día, las fijas y las de PORTADA_DELANTE en fecha
+    # (Nacho, 31-12-2026: «Sí. Sacamos de actualidad»)
+    recientes = [q for q in recientes if not q['slug'].endswith('-23m') or q['slug'] in fijas or hoy <= PORTADA_DELANTE.get(q['slug'], '')]
     ult = [q for q in recientes if not q['slug'].endswith(('-barrio-a-barrio-29n', '-barri-a-barri-29n')) and not es_mapa_ccaa(q) and not es_participacion_ccaa(q) and (q['serie'] not in ('historia', 'internacional') or q['slug'] in fijas and q['slug'] in INTER_EN_ACTUALIDAD)][:PORTADA_N]
     # Las de PORTADA_FINAL, al final del carrusel, después de todas las demás (Nacho, 30-11-2026)
     fin = sorted([q for q in recientes if q['slug'] in PORTADA_FINAL], key=lambda q: PORTADA_FINAL.index(q['slug']))
